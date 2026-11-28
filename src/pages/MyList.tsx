@@ -62,10 +62,15 @@ const MyList = () => {
       />
       <Navigation />
       <main className="pt-24 pb-16 container mx-auto px-6">
-        <h1 className="text-4xl font-bold mb-6 flex items-center gap-3">
-          <Heart className="w-8 h-8 text-primary" />
-          My list
-        </h1>
+        <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
+          <h1 className="text-4xl font-bold flex items-center gap-3">
+            <Heart className="w-8 h-8 text-primary" />
+            My list
+          </h1>
+          <Button asChild variant="outline">
+            <Link to="/download-my-data">Download my data</Link>
+          </Button>
+        </div>
 
         {recent.length > 0 && (
           <section className="mb-10 space-y-4">

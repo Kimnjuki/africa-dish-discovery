@@ -250,6 +250,23 @@ const staticPages = [
   { path: "/install", priority: "0.6", changefreq: "monthly" },
   { path: "/privacy-policy", priority: "0.3", changefreq: "yearly" },
   { path: "/terms-of-service", priority: "0.3", changefreq: "yearly" },
+  { path: "/academy", priority: "0.75", changefreq: "monthly" },
+  { path: "/collections", priority: "0.8", changefreq: "weekly" },
+  { path: "/fuel-saving-cooking", priority: "0.75", changefreq: "monthly" },
+  { path: "/press", priority: "0.4", changefreq: "monthly" },
+  // Academy lessons
+  { path: "/academy/mise-en-place-african-kitchen", priority: "0.65", changefreq: "monthly" },
+  { path: "/academy/know-your-heat-jiko-gas-electric", priority: "0.65", changefreq: "monthly" },
+  { path: "/academy/tempering-spices-and-pepper-bases", priority: "0.65", changefreq: "monthly" },
+  { path: "/academy/ugali-and-swallow-texture", priority: "0.65", changefreq: "monthly" },
+  { path: "/academy/safe-fermentation-basics", priority: "0.65", changefreq: "monthly" },
+  { path: "/academy/diaspora-grocery-strategy", priority: "0.65", changefreq: "monthly" },
+  // Seasonal collections
+  { path: "/collections/ramadan-iftar", priority: "0.7", changefreq: "weekly" },
+  { path: "/collections/eid-celebration", priority: "0.7", changefreq: "weekly" },
+  { path: "/collections/christmas-african-feast", priority: "0.7", changefreq: "weekly" },
+  { path: "/collections/independence-day-cookout", priority: "0.7", changefreq: "weekly" },
+  { path: "/collections/back-to-school-meal-prep", priority: "0.7", changefreq: "weekly" },
   // Keyword pillars + comparison guides (cluster SEO)
   ...listSeoPillarPaths().map((path) => ({
     path,

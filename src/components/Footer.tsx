@@ -43,6 +43,15 @@ const Footer = () => {
               <Link to="/blog" className="block text-sm text-background/80 hover:text-primary transition-colors">
                 Food Blog
               </Link>
+              <Link to="/collections" className="block text-sm text-background/80 hover:text-primary transition-colors">
+                Seasonal collections
+              </Link>
+              <Link to="/academy" className="block text-sm text-background/80 hover:text-primary transition-colors">
+                Cooking Academy
+              </Link>
+              <Link to="/fuel-saving-cooking" className="block text-sm text-background/80 hover:text-primary transition-colors">
+                Fuel-saving cooking
+              </Link>
             </div>
           </div>
 
@@ -77,6 +86,12 @@ const Footer = () => {
               </Link>
               <Link to="/contact" className="block text-sm text-background/80 hover:text-primary transition-colors">
                 Contact
+              </Link>
+              <Link to="/press" className="block text-sm text-background/80 hover:text-primary transition-colors">
+                Press kit
+              </Link>
+              <Link to="/download-my-data" className="block text-sm text-background/80 hover:text-primary transition-colors">
+                Download my data
               </Link>
               <Link to="/privacy-policy" className="block text-sm text-background/80 hover:text-primary transition-colors">
                 Privacy Policy

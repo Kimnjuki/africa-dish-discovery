@@ -58,6 +58,12 @@ const Household = lazy(() => import("./pages/Household"));
 const CuisineMap = lazy(() => import("./pages/CuisineMap"));
 const SeoPillar = lazy(() => import("./pages/SeoPillar"));
 const ComparisonGuide = lazy(() => import("./pages/ComparisonGuide"));
+const Academy = lazy(() => import("./pages/Academy"));
+const AcademyLesson = lazy(() => import("./pages/AcademyLesson"));
+const SeasonalCollections = lazy(() => import("./pages/SeasonalCollections"));
+const FuelSaving = lazy(() => import("./pages/FuelSaving"));
+const DataExport = lazy(() => import("./pages/DataExport"));
+const PressKit = lazy(() => import("./pages/PressKit"));
 const ImportRecipe = lazy(() => import("./pages/ImportRecipe"));
 const CreatorStudio = lazy(() => import("./pages/CreatorStudio"));
 const CreatorProfile = lazy(() => import("./pages/CreatorProfile"));
@@ -153,6 +159,13 @@ const App = () => (
               <Route path="/guides/ugali-vs-fufu" element={<ComparisonGuide />} />
               <Route path="/guides/jollof-vs-fried-rice" element={<ComparisonGuide />} />
               <Route path="/guides/nyama-choma-vs-suya" element={<ComparisonGuide />} />
+              <Route path="/academy" element={<Academy />} />
+              <Route path="/academy/:slug" element={<AcademyLesson />} />
+              <Route path="/collections" element={<SeasonalCollections />} />
+              <Route path="/collections/:slug" element={<SeasonalCollections />} />
+              <Route path="/fuel-saving-cooking" element={<FuelSaving />} />
+              <Route path="/download-my-data" element={<DataExport />} />
+              <Route path="/press" element={<PressKit />} />
               {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
               <Route path="*" element={<NotFound />} />
             </Routes>

@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-11-28
+
+### Added (competitive feature gaps)
+- **F19** `/download-my-data` — JSON + CSV export of recipe box, pantry, meal plan, grocery, cook packs (Yummly anti-lock-in).
+- **F24** `/academy` + lesson pages — African kitchen fundamentals.
+- **F25** `/collections` — seasonal/holiday curated collections with calendar-aware “now featuring”.
+- **F26** `/fuel-saving-cooking` — low-tech / fuel-efficient methods hub.
+- **F30** Recipe video embed + VideoObject schema when `video_url` is set.
+- **F31** Free starter e-cookbook download after newsletter signup.
+- **F39** `/press` media kit page.
+- Gap audit: `docs/FEATURE_GAP_AUDIT.md`.
+
 ## 2026-11-14
 
 ### Added

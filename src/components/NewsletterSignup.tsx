@@ -4,6 +4,7 @@ import { Input } from "@/components/ui/input";
 import { Mail, ArrowRight, Sparkles, CheckCircle2 } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 import { supabase } from "@/integrations/supabase/client";
+import { downloadStarterEbook } from "@/lib/ebookLeadMagnet";
 
 interface NewsletterSignupProps {
   variant?: "default" | "hero" | "footer" | "inline" | "blog";
@@ -91,17 +92,30 @@ export const NewsletterSignup = ({ variant = "default", source = "website" }: Ne
     }
   };
 
-  // Success state
+  // Success state — deliver free starter e-cookbook (F31 lead magnet)
   if (subscribed && variant !== "footer") {
     return (
       <div className="bg-gradient-to-r from-primary/10 to-accent/10 rounded-2xl p-8 text-center border border-primary/20">
         <div className="inline-flex items-center justify-center w-16 h-16 bg-primary/20 rounded-full mb-4">
           <CheckCircle2 className="w-8 h-8 text-primary" />
         </div>
-        <h3 className="text-2xl font-bold text-foreground mb-2">You're In! 🎉</h3>
-        <p className="text-muted-foreground">
-          Check your inbox for a welcome email with your first exclusive recipe.
+        <h3 className="text-2xl font-bold text-foreground mb-2">You're in</h3>
+        <p className="text-muted-foreground mb-4">
+          Download your free starter African cookbook (12 landmark recipes), then watch your inbox
+          for weekly tips.
         </p>
+        <Button
+          type="button"
+          onClick={() => {
+            downloadStarterEbook();
+            toast({
+              title: "Cookbook downloaded",
+              description: "Open the file for links to all 12 starter recipes.",
+            });
+          }}
+        >
+          Download free starter cookbook
+        </Button>
       </div>
     );
   }

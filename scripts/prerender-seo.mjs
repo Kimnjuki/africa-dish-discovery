@@ -155,6 +155,10 @@ const hubs = [
   ["install", "Install LadhaQuest | Offline Recipes", "Install LadhaQuest for offline access to authentic African recipes.", "Install LadhaQuest"],
   ["privacy-policy", "Privacy Policy | LadhaQuest", "How LadhaQuest collects, uses, and protects personal information.", "Privacy Policy"],
   ["terms-of-service", "Terms of Service | LadhaQuest", "The terms that apply when you use LadhaQuest.", "Terms of Service"],
+  ["academy", "Cooking Academy | LadhaQuest", "African kitchen fundamentals: heat, spices, ugali texture, and diaspora grocery strategy.", "Cooking Academy"],
+  ["collections", "Seasonal Collections | LadhaQuest", "Holiday and seasonal African recipe collections for Ramadan, Eid, Christmas, and more.", "Seasonal collections"],
+  ["fuel-saving-cooking", "Fuel-Saving Cooking | LadhaQuest", "Low-tech and fuel-efficient African cooking: haybox, pressure, solar, and charcoal tips.", "Fuel-saving cooking"],
+  ["press", "Press Kit | LadhaQuest", "Media kit, boilerplate, and press contact for LadhaQuest.", "Press kit"],
 ];
 
 async function fetchAfricanRecipes() {

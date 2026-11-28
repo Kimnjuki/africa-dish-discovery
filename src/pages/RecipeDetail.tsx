@@ -34,6 +34,7 @@ import { isAfricanRecipe } from "@/lib/africaFilter";
 import { RecipeSeoEnrichmentBlock } from "@/components/seo/RecipeSeoEnrichment";
 import { RecipeDirectAnswer } from "@/components/recipe/RecipeDirectAnswer";
 import { RecipeSubstitutionsSummary } from "@/components/recipe/RecipeSubstitutionsSummary";
+import { RecipeVideoEmbed } from "@/components/recipe/RecipeVideoEmbed";
 import { FaqSchema } from "@/components/seo/FaqSchema";
 import { buildDefaultRecipeFaqs } from "@/lib/defaultRecipeFaqs";
 import {
@@ -471,6 +472,19 @@ const RecipeDetail = () => {
                 </div>
 
                 <div className="lg:col-span-2 space-y-6">
+                  {recipe.video_url && (
+                    <Card>
+                      <CardHeader><CardTitle>Watch how it&apos;s made</CardTitle></CardHeader>
+                      <CardContent>
+                        <RecipeVideoEmbed
+                          videoUrl={recipe.video_url}
+                          recipeName={title}
+                          recipeUrl={`https://www.ladhaquest.com/recipe/${slug}`}
+                        />
+                      </CardContent>
+                    </Card>
+                  )}
+
                   <Card>
                     <CardHeader><CardTitle>Method</CardTitle></CardHeader>
                     <CardContent>

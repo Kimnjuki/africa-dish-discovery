@@ -67,6 +67,8 @@ const Navigation = () => {
     { label: "Browse All", href: "/recipe-index" },
     { label: "Map", href: "/cuisine-map" },
     { label: "Meals", href: "/meals" },
+    { label: "Collections", href: "/collections" },
+    { label: "Academy", href: "/academy" },
     { label: "Staples", href: "/african-staple-foods" },
     { label: "Ingredients", href: "/african-ingredients" },
     { label: "Blog", href: "/blog" },

@@ -41,6 +41,7 @@ export interface CookableRecipe {
   ethnic_group?: string | null;
   occasion_tags?: string[] | null;
   image_url?: string | null;
+  video_url?: string | null;
   ingredients?: IngredientValue[] | null;
   steps?: StepValue[] | null;
   prep_time?: number | null;

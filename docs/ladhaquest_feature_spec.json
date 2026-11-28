@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "project": "ladhaquest.com",
+    "document": "Competitive feature research and implementation spec",
+    "generated": "2026-11-28",
+    "audited_in_repo": "2026-11-28",
+    "audit_doc": "docs/FEATURE_GAP_AUDIT.md",
+    "note": "Full feature backlog F01–F40 was audited against the Vite+React+Supabase codebase. EXISTS features were not rebuilt. Missing differentiators shipped in the same change set are listed under shipped_missing."
+  },
+  "shipped_missing": ["F19", "F24", "F25", "F26", "F30", "F31-ebook", "F39"],
+  "deferred": ["F22-gallery", "F23", "F28", "F08-voice-polish", "F32-payments"],
+  "gsc_sitemap": "https://www.ladhaquest.com/sitemap.xml"
+}
