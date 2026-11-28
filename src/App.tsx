@@ -12,6 +12,7 @@ import { AdminGate } from "@/components/AdminGate";
 import { RequireAuth } from "@/components/RequireAuth";
 import { AuthUrlErrorRedirect } from "@/components/AuthUrlErrorRedirect";
 import { CanonicalPathRedirect } from "@/components/seo/CanonicalPathRedirect";
+import { OrganizationSchema } from "@/components/seo/OrganizationSchema";
 
 // Eager load only the most critical pages
 import Index from "./pages/Index";
@@ -55,6 +56,8 @@ const RecipeDetail = lazy(() => import("./pages/RecipeDetail"));
 const MyList = lazy(() => import("./pages/MyList"));
 const Household = lazy(() => import("./pages/Household"));
 const CuisineMap = lazy(() => import("./pages/CuisineMap"));
+const SeoPillar = lazy(() => import("./pages/SeoPillar"));
+const ComparisonGuide = lazy(() => import("./pages/ComparisonGuide"));
 const ImportRecipe = lazy(() => import("./pages/ImportRecipe"));
 const CreatorStudio = lazy(() => import("./pages/CreatorStudio"));
 const CreatorProfile = lazy(() => import("./pages/CreatorProfile"));
@@ -88,6 +91,7 @@ const App = () => (
       <OfflineIndicator />
       <OfflinePantrySyncHost />
       <CookieConsent />
+      <OrganizationSchema />
       <BrowserRouter>
         <AuthUrlErrorRedirect />
         <CanonicalPathRedirect />
@@ -135,6 +139,20 @@ const App = () => (
               <Route path="/admin/data-quality" element={<AdminGate><AdminDataQuality /></AdminGate>} />
               <Route path="/recipe/:slug" element={<RecipeDetail />} />
               <Route path="/cuisine-map" element={<CuisineMap />} />
+              {/* Keyword pillars (Ubersuggest/Ahrefs cluster landing pages) */}
+              <Route path="/kenyan-recipes" element={<SeoPillar />} />
+              <Route path="/nigerian-recipes" element={<SeoPillar />} />
+              <Route path="/ghanaian-recipes" element={<SeoPillar />} />
+              <Route path="/ethiopian-recipes" element={<SeoPillar />} />
+              <Route path="/south-african-recipes" element={<SeoPillar />} />
+              <Route path="/west-african-recipes" element={<SeoPillar />} />
+              <Route path="/african-staple-foods" element={<SeoPillar />} />
+              <Route path="/vegetarian-african-recipes" element={<SeoPillar />} />
+              <Route path="/african-ingredients" element={<SeoPillar />} />
+              <Route path="/african-diaspora-recipes" element={<SeoPillar />} />
+              <Route path="/guides/ugali-vs-fufu" element={<ComparisonGuide />} />
+              <Route path="/guides/jollof-vs-fried-rice" element={<ComparisonGuide />} />
+              <Route path="/guides/nyama-choma-vs-suya" element={<ComparisonGuide />} />
               {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
               <Route path="*" element={<NotFound />} />
             </Routes>

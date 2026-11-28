@@ -32,7 +32,17 @@ import { resolveRecipeSeo, toCanonicalUrl } from "@/lib/recipeSeoOverrides";
 import { getRecipeSeoEnrichment } from "@/lib/recipeSeoEnrichment";
 import { isAfricanRecipe } from "@/lib/africaFilter";
 import { RecipeSeoEnrichmentBlock } from "@/components/seo/RecipeSeoEnrichment";
-import { Clock, Users, ChefHat, Utensils, Lightbulb, Globe2, Minus, Plus, BookOpen } from "lucide-react";
+import { RecipeDirectAnswer } from "@/components/recipe/RecipeDirectAnswer";
+import { RecipeSubstitutionsSummary } from "@/components/recipe/RecipeSubstitutionsSummary";
+import { FaqSchema } from "@/components/seo/FaqSchema";
+import { buildDefaultRecipeFaqs } from "@/lib/defaultRecipeFaqs";
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@/components/ui/accordion";
+import { Clock, Users, ChefHat, Utensils, Lightbulb, Globe2, Minus, Plus, BookOpen, HelpCircle } from "lucide-react";
 import { withParsedRecipeFields, type CookableRecipe } from "@/types/content";
 import { cacheRecipe, getCachedRecipes, isBrowserOffline } from "@/lib/offlineStore";
 import { trackRecipeView } from "@/lib/recentlyViewed";
@@ -272,6 +282,19 @@ const RecipeDetail = () => {
             ? "That recipe could not be found. Browse authentic African recipes on LadhaQuest."
             : seo.description
         }
+        keywords={
+          missing
+            ? undefined
+            : [
+                title,
+                country && `${country} recipe`,
+                country && `${country} food`,
+                ...(enrichment?.keyPhrases || []),
+                "african recipes",
+              ]
+                .filter(Boolean)
+                .join(", ")
+        }
         canonical={toCanonicalUrl(missing ? "/recipe-index" : `/recipe/${slug}`)}
         ogImage={recipe?.image_url || undefined}
         type="article"
@@ -363,7 +386,13 @@ const RecipeDetail = () => {
                     )}
                     <NutritionBadge calories={recipe.calories} protein={recipe.protein} carbs={recipe.carbs} fats={recipe.fats} />
                   </div>
-                  <p className="text-muted-foreground mb-4">{recipe.summary || recipe.brief_description}</p>
+                  <RecipeDirectAnswer
+                    name={title}
+                    country={country}
+                    summary={recipe.summary}
+                    briefDescription={recipe.brief_description}
+                    category={recipe.category}
+                  />
                   <div className="mb-5 grid grid-cols-3 gap-2 text-xs sm:gap-3 sm:text-sm">
                     <div className="rounded-md border p-2 sm:p-3"><Clock className="mb-1 h-4 w-4 text-primary" />Prep {recipe.prep_time || recipe.prep_time_minutes || "—"} min</div>
                     <div className="rounded-md border p-2 sm:p-3"><Clock className="mb-1 h-4 w-4 text-primary" />Cook {recipe.cook_time || recipe.cook_time_minutes || "—"} min</div>
@@ -426,6 +455,7 @@ const RecipeDetail = () => {
                     </CardContent>
                   </Card>
                   <IngredientChecklist ingredients={recipe.ingredients} multiplier={mult} country={country} dishName={title} />
+                  <RecipeSubstitutionsSummary ingredients={recipe.ingredients} country={country} />
                   <RecipeShopLinks recipeId={recipe.id} recipeSlug={recipe.slug || slug} country={country} />
                   <RecipeProvenance
                     recipeName={recipe.name}
@@ -468,6 +498,66 @@ const RecipeDetail = () => {
 
                   {enrichment && slug && (
                     <RecipeSeoEnrichmentBlock slug={slug} enrichment={enrichment} />
+                  )}
+
+                  {!enrichment?.faqs?.length && slug && (
+                    <>
+                      <FaqSchema
+                        faqs={buildDefaultRecipeFaqs({
+                          name: title,
+                          country,
+                          prepTime: recipe.prep_time ?? recipe.prep_time_minutes,
+                          cookTime: recipe.cook_time ?? recipe.cook_time_minutes,
+                          servings: recipe.servings,
+                        })}
+                        idKey={`${slug}-default`}
+                      />
+                      <Card>
+                        <CardHeader>
+                          <CardTitle className="flex items-center gap-2">
+                            <HelpCircle className="w-5 h-5 text-primary" />
+                            Frequently asked questions
+                          </CardTitle>
+                        </CardHeader>
+                        <CardContent>
+                          <Accordion type="multiple" className="w-full">
+                            {buildDefaultRecipeFaqs({
+                              name: title,
+                              country,
+                              prepTime: recipe.prep_time ?? recipe.prep_time_minutes,
+                              cookTime: recipe.cook_time ?? recipe.cook_time_minutes,
+                              servings: recipe.servings,
+                            }).map((item, i) => (
+                              <AccordionItem key={i} value={`default-faq-${i}`}>
+                                <AccordionTrigger className="text-left text-sm sm:text-base">
+                                  {item.q}
+                                </AccordionTrigger>
+                                <AccordionContent className="text-muted-foreground">
+                                  {item.a}
+                                </AccordionContent>
+                              </AccordionItem>
+                            ))}
+                          </Accordion>
+                          <p className="mt-4 text-sm">
+                            <Link to="/african-ingredients" className="text-primary hover:underline">
+                              African ingredients & substitutions
+                            </Link>
+                            {" · "}
+                            <Link to="/african-diaspora-recipes" className="text-primary hover:underline">
+                              Cooking African food abroad
+                            </Link>
+                            {country && (
+                              <>
+                                {" · "}
+                                <Link to={countryPath(country)} className="text-primary hover:underline">
+                                  {country} food guide
+                                </Link>
+                              </>
+                            )}
+                          </p>
+                        </CardContent>
+                      </Card>
+                    </>
                   )}
 
                   {(recipe.history || encyclopediaSlug) && (

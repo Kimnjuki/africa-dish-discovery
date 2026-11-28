@@ -20,6 +20,7 @@ import {
   countryDisplayName,
   countryPostgrestOr,
 } from "@/lib/countryCanonical";
+import { countryRecipePillar } from "@/lib/countryRecipePillars";
 
 interface Recipe {
   id: string;
@@ -177,6 +178,25 @@ const CountryRecipes = () => {
           <h1 className="text-4xl md:text-5xl font-bold flex items-center gap-3">
             <span className="text-5xl">{flag}</span> {country} Food Guide
           </h1>
+          {canonicalSlug && countryRecipePillar(canonicalSlug) && (
+            <p className="mt-3 text-sm text-muted-foreground">
+              Looking for search-friendly recipe collections?{" "}
+              <Link
+                to={countryRecipePillar(canonicalSlug)!.path}
+                className="font-medium text-primary hover:underline"
+              >
+                {countryRecipePillar(canonicalSlug)!.label}
+              </Link>
+              {" · "}
+              <Link to="/african-staple-foods" className="text-primary hover:underline">
+                African staple foods
+              </Link>
+              {" · "}
+              <Link to="/african-diaspora-recipes" className="text-primary hover:underline">
+                Diaspora cooking
+              </Link>
+            </p>
+          )}
           <p className="text-muted-foreground mt-2 flex items-center gap-1">
             <MapPin className="h-4 w-4" /> {recipes.length} authentic recipes
             {region ? ` · ${region}` : ""}

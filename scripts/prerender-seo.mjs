@@ -13,6 +13,8 @@ import { getRecipeSeoEnrichment } from "../src/lib/recipeSeoEnrichment.mjs";
 import { ATLAS_FAQS, ATLAS_SEO, ATLAS_WINNER_CLUSTERS } from "../src/lib/atlasSeo.mjs";
 import { recipeSchemaImageList, toAbsoluteImageUrl } from "../src/lib/recipeSchemaImages.mjs";
 import { getHubSeoContent } from "../src/lib/hubSeoContent.mjs";
+import { SEO_PILLARS } from "../src/lib/seoPillars.mjs";
+import { COMPARISON_GUIDES } from "../src/lib/comparisonGuides.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = resolve(__dirname, "..");
@@ -401,8 +403,72 @@ function exploreListHtml(canonical) {
           </ul>`;
 }
 
+function richGuideMain({ h1, intro, directAnswer, sections, faqs, links, canonical }) {
+  const sectionHtml = (sections || [])
+    .map((section) => {
+      const h2 = section.heading ? `<h2>${escapeHtml(section.heading)}</h2>` : "";
+      const paras = (section.paragraphs || []).map((p) => `<p>${escapeHtml(p)}</p>`).join("\n");
+      return `${h2}\n${paras}`;
+    })
+    .join("\n");
+  const faqHtml =
+    faqs && faqs.length
+      ? `<h2>Frequently asked questions</h2>
+          <dl>${faqs
+            .map(
+              (f) =>
+                `<dt>${escapeHtml(f.q)}</dt><dd>${escapeHtml(f.a)}</dd>`
+            )
+            .join("")}</dl>`
+      : "";
+  const linkHtml =
+    links && links.length
+      ? `<h2>Explore related pages</h2><ul>${links
+          .map((l) => `<li><a href="${escapeHtml(l.href)}">${escapeHtml(l.label)}</a></li>`)
+          .join("")}</ul>`
+      : exploreListHtml(canonical);
+  return `<main>
+          <h1>${escapeHtml(h1)}</h1>
+          ${directAnswer ? `<p><strong>${escapeHtml(directAnswer)}</strong></p>` : ""}
+          ${intro ? `<p>${escapeHtml(intro)}</p>` : ""}
+          ${sectionHtml}
+          ${faqHtml}
+          ${linkHtml}
+        </main>`;
+}
+
 function hubMainHtml(path, { h1, description, canonical }) {
-  const hub = getHubSeoContent(path.startsWith("/") ? path : `/${path}`);
+  const key = path.startsWith("/") ? path : `/${path}`;
+  const hub = getHubSeoContent(key);
+  const pillar = SEO_PILLARS.find((p) => p.path === key);
+  const comparison = COMPARISON_GUIDES.find((g) => g.path === key);
+
+  if (pillar) {
+    return richGuideMain({
+      h1: pillar.h1,
+      intro: pillar.intro,
+      directAnswer: pillar.directAnswer,
+      sections: pillar.sections,
+      faqs: pillar.faqs,
+      links: [
+        ...(pillar.relatedCountries || []),
+        ...(pillar.relatedPillars || []),
+      ],
+      canonical,
+    });
+  }
+  if (comparison) {
+    return richGuideMain({
+      h1: comparison.h1,
+      intro: comparison.intro,
+      directAnswer: comparison.directAnswer,
+      sections: comparison.sections,
+      faqs: comparison.faqs,
+      links: [...comparison.recipeLinks, ...comparison.related],
+      canonical,
+    });
+  }
+
   const heading = escapeHtml(hub?.h1 || h1);
   if (hub) {
     const sections = hub.sections
@@ -625,6 +691,36 @@ for (const [path, title, description, h1] of hubs) {
       canonical,
       h1,
       path: `/${path}`,
+    })
+  );
+  hubCount++;
+}
+
+for (const pillar of SEO_PILLARS) {
+  const rel = pillar.path.replace(/^\//, "");
+  publishHtml(
+    rel,
+    shellPage(baseHtml, {
+      title: pillar.title,
+      description: pillar.description,
+      canonical: `${site}${pillar.path}`,
+      h1: pillar.h1,
+      path: pillar.path,
+    })
+  );
+  hubCount++;
+}
+
+for (const guide of COMPARISON_GUIDES) {
+  const rel = guide.path.replace(/^\//, "");
+  publishHtml(
+    rel,
+    shellPage(baseHtml, {
+      title: guide.title,
+      description: guide.description,
+      canonical: `${site}${guide.path}`,
+      h1: guide.h1,
+      path: guide.path,
     })
   );
   hubCount++;

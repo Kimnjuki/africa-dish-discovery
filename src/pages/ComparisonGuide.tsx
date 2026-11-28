@@ -1,0 +1,109 @@
+import { Link, useLocation } from "react-router-dom";
+import Navigation from "@/components/Navigation";
+import Footer from "@/components/Footer";
+import { PageMeta } from "@/components/seo/PageMeta";
+import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
+import { FaqSchema } from "@/components/seo/FaqSchema";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { getComparisonGuide } from "@/lib/comparisonGuides";
+import NotFound from "@/pages/NotFound";
+
+const ComparisonGuide = () => {
+  const { pathname } = useLocation();
+  const guide = getComparisonGuide(pathname);
+
+  if (!guide) return <NotFound />;
+
+  return (
+    <div className="min-h-screen bg-background">
+      <PageMeta
+        title={guide.title}
+        description={guide.description}
+        keywords={guide.keywords}
+        canonical={`https://www.ladhaquest.com${guide.path}`}
+      />
+      <FaqSchema faqs={guide.faqs} idKey={guide.path} />
+      <Navigation />
+      <main className="pt-20 pb-16">
+        <div className="container mx-auto max-w-3xl px-4 sm:px-6">
+          <Breadcrumbs
+            items={[
+              { label: "Home", href: "/" },
+              { label: "Guides", href: "/african-staple-foods" },
+              { label: guide.h1 },
+            ]}
+          />
+          <header className="mb-8">
+            <h1 className="mb-4 text-3xl font-bold tracking-tight sm:text-4xl">{guide.h1}</h1>
+            <p className="mb-4 rounded-md border border-primary/20 bg-primary/5 p-4 text-base leading-relaxed sm:text-lg">
+              {guide.directAnswer}
+            </p>
+            <p className="text-muted-foreground leading-relaxed">{guide.intro}</p>
+          </header>
+
+          {guide.sections.map((section) => (
+            <section key={section.heading} className="mb-8">
+              <h2 className="mb-3 text-xl font-semibold sm:text-2xl">{section.heading}</h2>
+              {section.paragraphs.map((p) => (
+                <p key={p.slice(0, 48)} className="mb-3 text-muted-foreground leading-relaxed">
+                  {p}
+                </p>
+              ))}
+            </section>
+          ))}
+
+          <Card className="mb-8">
+            <CardHeader>
+              <CardTitle>Cook or explore next</CardTitle>
+            </CardHeader>
+            <CardContent>
+              <ul className="space-y-2">
+                {guide.recipeLinks.map((l) => (
+                  <li key={l.href}>
+                    <Link to={l.href} className="font-medium text-primary hover:underline">
+                      {l.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </CardContent>
+          </Card>
+
+          {guide.faqs.length > 0 && (
+            <Card className="mb-8">
+              <CardHeader>
+                <CardTitle>FAQ</CardTitle>
+              </CardHeader>
+              <CardContent className="space-y-4">
+                {guide.faqs.map((f) => (
+                  <div key={f.q}>
+                    <h3 className="font-medium">{f.q}</h3>
+                    <p className="mt-1 text-sm text-muted-foreground">{f.a}</p>
+                  </div>
+                ))}
+              </CardContent>
+            </Card>
+          )}
+
+          {guide.related.length > 0 && (
+            <section>
+              <h2 className="mb-3 text-lg font-semibold">Related comparisons</h2>
+              <ul className="space-y-2">
+                {guide.related.map((l) => (
+                  <li key={l.href}>
+                    <Link to={l.href} className="text-primary hover:underline">
+                      {l.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
+        </div>
+      </main>
+      <Footer />
+    </div>
+  );
+};
+
+export default ComparisonGuide;

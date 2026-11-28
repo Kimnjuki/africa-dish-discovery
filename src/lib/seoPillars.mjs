@@ -1,0 +1,503 @@
+/**
+ * Keyword pillar pages for Ubersuggest/Ahrefs-style cluster SEO.
+ * Africa-first topical authority: country hubs, regional guides, diet, staples, diaspora.
+ */
+
+/**
+ * @typedef {{ q: string, a: string }} Faq
+ * @typedef {{
+ *   path: string,
+ *   title: string,
+ *   description: string,
+ *   h1: string,
+ *   keywords: string,
+ *   intro: string,
+ *   directAnswer: string,
+ *   sections: { heading: string, paragraphs: string[] }[],
+ *   faqs: Faq[],
+ *   featuredSlugs?: string[],
+ *   countrySlug?: string,
+ *   continent?: string,
+ *   dietTag?: string,
+ *   relatedPillars?: { href: string, label: string }[],
+ *   relatedCountries?: { href: string, label: string }[],
+ * }} SeoPillar
+ */
+
+/** @type {SeoPillar[]} */
+export const SEO_PILLARS = [
+  {
+    path: "/kenyan-recipes",
+    title: "Kenyan Recipes | Traditional Food & Dinner Ideas",
+    description:
+      "Cook authentic Kenyan recipes at home — ugali, nyama choma, chapati, sukuma wiki, and mahamri with steps, tips, and diaspora-friendly swaps.",
+    h1: "Kenyan Recipes: Traditional Food, Street Snacks & Dinner Ideas",
+    keywords:
+      "Kenyan recipes, traditional Kenyan food, easy Kenyan recipes, Kenyan dinner ideas, Kenyan street food, ugali recipe Kenya, nyama choma, mahamri, sukuma wiki",
+    intro:
+      "Kenyan cooking centers on maize, greens, grilled meat, coconut coasts, and East African breads. This hub collects traditional Kenyan recipes for weeknights, street-food cravings, and festive tables.",
+    directAnswer:
+      "Kenyan recipes typically pair a starch such as ugali or chapati with sukuma wiki, stews, or grilled nyama choma. Start with ugali, then add greens, beans, or meat depending on your pantry.",
+    sections: [
+      {
+        heading: "Staples every Kenyan cook knows",
+        paragraphs: [
+          "Ugali is the daily swallow made from maize flour. Chapati and mandazi cover soft breads and fried dough. Sukuma wiki (collard greens) is the everyday vegetable side, while githeri combines maize and beans for a filling one-pot meal.",
+          "Coastal Kenya leans into coconut, seafood, and Swahili spices. Inland and highland cooking highlights beef, goat, chicken, and hearty stews. Browse the full Kenya food guide for pantry notes and meal structure.",
+        ],
+      },
+      {
+        heading: "Easy Kenyan dinner ideas",
+        paragraphs: [
+          "For beginners abroad: ugali with sukuma wiki, beef stew with chapati, or coconut bean stew. Street-food fans can start with mahamri or grilled meat marinades before attempting longer weekend cooks.",
+          "Each recipe on LadhaQuest includes local names, substitutions for hard-to-find ingredients, and links to related East African dishes so you can build a full Kenyan menu.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What are the most popular Kenyan recipes for beginners?",
+        a: "Start with ugali, sukuma wiki, Kenyan chapati, and a simple beef or bean stew. These use accessible ingredients and teach core Kenyan textures and seasoning.",
+      },
+      {
+        q: "What is traditionally served with ugali?",
+        a: "Ugali is usually served with sukuma wiki, meat stew, fish, or beans. It is meant to scoop sauces rather than be eaten alone.",
+      },
+      {
+        q: "Can I cook Kenyan food without specialty stores?",
+        a: "Yes. Many dishes work with maize flour, collard greens, beans, tomatoes, onions, and common spices. LadhaQuest recipes list diaspora-friendly substitutions where needed.",
+      },
+    ],
+    featuredSlugs: [
+      "beef-stew-ugali-kenya",
+      "ugali",
+      "sukuma-wiki",
+      "kenyan-chapati",
+      "mahamri",
+      "nyama-choma",
+    ],
+    countrySlug: "kenya",
+    relatedPillars: [
+      { href: "/african-staple-foods", label: "African staple foods" },
+      { href: "/african-diaspora-recipes", label: "Diaspora cooking guides" },
+      { href: "/vegetarian-african-recipes", label: "Vegetarian African recipes" },
+    ],
+    relatedCountries: [
+      { href: "/country/kenya", label: "Kenya food guide" },
+      { href: "/country/tanzania", label: "Tanzania" },
+      { href: "/country/uganda", label: "Uganda" },
+    ],
+  },
+  {
+    path: "/nigerian-recipes",
+    title: "Nigerian Recipes | Jollof, Egusi & Home Cooking",
+    description:
+      "Authentic Nigerian recipes including jollof rice, egusi soup, pepper soup, suya, and party classics with local names and practical substitutions.",
+    h1: "Nigerian Recipes: Jollof, Egusi, Pepper Soup & More",
+    keywords:
+      "Nigerian recipes, Nigerian food, easy Nigerian jollof rice recipe, egusi soup, Nigerian pepper soup, suya",
+    intro:
+      "Nigerian food is bold, pepper-forward, and built for sharing. This hub gathers West Africa’s most searched Nigerian recipes for home cooks and diaspora kitchens.",
+    directAnswer:
+      "Core Nigerian recipes include jollof rice, egusi soup with swallow, pepper soup, suya, and fried plantain. Start with jollof or egusi if you want the flavors people search for most.",
+    sections: [
+      {
+        heading: "Party food and everyday pots",
+        paragraphs: [
+          "Jollof rice anchors celebrations. Egusi, egusi soup, and other seed-thickened soups pair with eba, pounded yam, or wheat swallow. Pepper soup is the light, aromatic broth for cold nights or recovery meals.",
+          "Street classics like suya bring smoky spice. Many recipes scale well for meal prep — cook a base stew once and rotate swallows or rice through the week.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What is the easiest Nigerian recipe for beginners?",
+        a: "Jollof rice and pepper soup are approachable once you have a blender for peppers and tomatoes. Egusi is next if you can find melon seeds or a close substitute.",
+      },
+      {
+        q: "Where can I find Nigerian ingredients abroad?",
+        a: "African grocery stores stock egusi, iru, palm oil, and suya spice. LadhaQuest lists substitutions such as pumpkin seeds for egusi and chili blends for suya when specialty shops are far away.",
+      },
+    ],
+    featuredSlugs: [
+      "jollof-rice-nigeria",
+      "egusi-soup-nigeria",
+      "suya-nigeria",
+      "pepper-soup",
+    ],
+    countrySlug: "nigeria",
+    relatedPillars: [
+      { href: "/west-african-recipes", label: "West African recipes" },
+      { href: "/african-ingredients", label: "African ingredients guide" },
+    ],
+    relatedCountries: [
+      { href: "/country/nigeria", label: "Nigeria food guide" },
+      { href: "/country/ghana", label: "Ghana" },
+      { href: "/country/senegal", label: "Senegal" },
+    ],
+  },
+  {
+    path: "/ghanaian-recipes",
+    title: "Ghanaian Recipes | Waakye, Banku & Home Classics",
+    description:
+      "Cook Ghanaian recipes such as waakye, banku and tilapia, groundnut soup, and jollof with authentic steps and ingredient swaps.",
+    h1: "Ghanaian Recipes: Waakye, Banku, Groundnut Soup & More",
+    keywords:
+      "Ghanaian recipes, Ghanaian food, Ghanaian waakye recipe, banku and tilapia, Ghanaian groundnut soup",
+    intro:
+      "Ghanaian cooking balances fermented flavors, peanut soups, grilled fish, and rice-and-bean plates. Use this hub for classic Ghanaian recipes and weeknight adaptations.",
+    directAnswer:
+      "Popular Ghanaian recipes include waakye, banku with tilapia, groundnut soup, red red, and Ghanaian jollof. Fermented corn dough and peanut bases define many home and street meals.",
+    sections: [
+      {
+        heading: "What to cook first from Ghana",
+        paragraphs: [
+          "Banku and tilapia teaches fermented corn dough and grilled fish. Waakye is the rice-and-beans plate with shito and sides. Groundnut soup is a weeknight-friendly peanut stew that works with chicken or vegetarian proteins.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What is waakye?",
+        a: "Waakye is a Ghanaian rice and beans dish cooked with sorghum leaves for color, typically served with shito, eggs, pasta, and protein.",
+      },
+    ],
+    featuredSlugs: ["banku-and-tilapia-ghana", "waakye", "groundnut-soup"],
+    countrySlug: "ghana",
+    relatedPillars: [
+      { href: "/west-african-recipes", label: "West African recipes" },
+      { href: "/nigerian-recipes", label: "Nigerian recipes" },
+    ],
+    relatedCountries: [{ href: "/country/ghana", label: "Ghana food guide" }],
+  },
+  {
+    path: "/ethiopian-recipes",
+    title: "Ethiopian Recipes | Injera, Doro Wat & Fasting Dishes",
+    description:
+      "Authentic Ethiopian recipes including injera, doro wat, shiro, and vegetarian fasting platters with berbere guidance and substitutions.",
+    h1: "Ethiopian Recipes: Injera, Doro Wat & Vegetarian Wot",
+    keywords:
+      "Ethiopian recipes, injera recipe Ethiopian, doro wat, vegan Ethiopian recipes, berbere",
+    intro:
+      "Ethiopian cuisine is built on injera, berbere-spiced stews, and one of the world’s richest Orthodox fasting repertoires. This hub covers iconic Ethiopian recipes for beginners and experienced cooks.",
+    directAnswer:
+      "Start Ethiopian cooking with injera (or a practical flatbread swap) plus a berbere stew such as doro wat or lentil misir wot. Vegetarian fasting dishes make excellent vegan African dinners.",
+    sections: [
+      {
+        heading: "Injera, berbere, and shared platters",
+        paragraphs: [
+          "Injera is both bread and utensil. Wot stews — chicken, lentils, chickpeas, greens — are spooned onto the injera for communal eating. Fasting days produced deep vegan technique without meat or dairy.",
+          "If teff is scarce, recipes note workable alternatives while keeping sour notes and stew textures recognizable.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What can I substitute for berbere spice?",
+        a: "Blend paprika, cayenne, garlic powder, ginger, fenugreek, and warm spices. It will not be identical, but it carries heat and aroma for home cooking abroad.",
+      },
+      {
+        q: "Are Ethiopian recipes often vegetarian?",
+        a: "Yes. Orthodox fasting traditions created many lentil, split pea, cabbage, and greens dishes that are naturally vegan when cooked with oil instead of niter kibbeh.",
+      },
+    ],
+    featuredSlugs: ["doro-wat-ethiopia", "ethiopian-injera", "shiro", "misir-wot"],
+    countrySlug: "ethiopia",
+    relatedPillars: [
+      { href: "/vegetarian-african-recipes", label: "Vegetarian African recipes" },
+      { href: "/african-ingredients", label: "African ingredients & spices" },
+    ],
+    relatedCountries: [{ href: "/country/ethiopia", label: "Ethiopia food guide" }],
+  },
+  {
+    path: "/south-african-recipes",
+    title: "South African Recipes | Braai, Bobotie & Cape Malay",
+    description:
+      "South African recipes from braai sides and bobotie to bunny chow and Cape Malay curries, with home-cook friendly methods.",
+    h1: "South African Recipes: Braai Classics, Bobotie & Bunny Chow",
+    keywords:
+      "South African recipes, bobotie, bunny chow, Cape Malay, braai recipes",
+    intro:
+      "South African food spans braai culture, Cape Malay spice, township favorites, and Indian-influenced curries. This hub gathers approachable South African recipes for global kitchens.",
+    directAnswer:
+      "Signature South African recipes include bobotie, bunny chow, chakalaka, pap, and braai marinades. Cape Malay dishes bring fragrant curry spices to weeknight cooking.",
+    sections: [
+      {
+        heading: "From braai to Cape kitchens",
+        paragraphs: [
+          "Bobotie is a spiced mince bake with egg topping. Bunny chow is a hollowed loaf filled with curry. Chakalaka and pap round out braai plates. Explore the country guide for festive and everyday meal patterns.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What is bobotie?",
+        a: "Bobotie is a Cape Malay–influenced baked dish of spiced minced meat topped with an egg custard, often served with yellow rice and chutney.",
+      },
+    ],
+    featuredSlugs: ["bobotie-south-africa", "bunny-chow", "chakalaka"],
+    countrySlug: "south-africa",
+    relatedPillars: [
+      { href: "/african-staple-foods", label: "African staple foods" },
+      { href: "/african-diaspora-recipes", label: "Diaspora cooking" },
+    ],
+    relatedCountries: [{ href: "/country/south-africa", label: "South Africa food guide" }],
+  },
+  {
+    path: "/west-african-recipes",
+    title: "West African Recipes | Jollof, Fufu, Stews & More",
+    description:
+      "Explore West African recipes from Nigeria, Ghana, Senegal, and beyond — jollof rice, fufu, thieboudienne, peanut soups, and pepper stews.",
+    h1: "West African Recipes: Jollof, Fufu, Peanut Soups & Coastal Classics",
+    keywords:
+      "West African recipes, Nigerian food, Ghanaian food, Senegalese recipes, jollof rice recipe, fufu recipe West Africa",
+    intro:
+      "West Africa is a rice, pepper, palm oil, and swallow region — from Nigerian party jollof to Senegalese thieboudienne and Ghanaian groundnut soup. Use this regional hub to discover recipes by country and technique.",
+    directAnswer:
+      "West African recipes often feature jollof or broken rice, pepper sauces, peanut or seed-thickened soups, and swallows such as fufu, eba, or banku. Pick a country hub, then cook a rice dish or soup first.",
+    sections: [
+      {
+        heading: "Regional flavors that travel well",
+        paragraphs: [
+          "Nigeria and Ghana share jollof debates and pepper bases. Senegal’s thieboudienne is a one-pot fish and rice landmark. Sierra Leone, Liberia, Côte d’Ivoire, and others extend cassava-leaf and peanut traditions.",
+          "For diaspora cooks, prioritize blender sauces, pantry spices, and substitutions listed on each recipe so you can cook without a full African market nearby.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What is the difference between Nigerian and Ghanaian jollof?",
+        a: "Both are tomato-pepper rice dishes, but techniques, spice blends, and side pairings differ by household and country. Compare recipes from each country hub to taste the contrast.",
+      },
+      {
+        q: "What is fufu in West African cooking?",
+        a: "Fufu is a smooth swallow made from cassava, plantain, yam, or mixes, used to scoop soups and stews. Texture matters as much as flavor.",
+      },
+    ],
+    featuredSlugs: [
+      "jollof-rice-nigeria",
+      "egusi-soup-nigeria",
+      "banku-and-tilapia-ghana",
+      "chicken-yassa-senegal",
+    ],
+    continent: "Africa",
+    relatedPillars: [
+      { href: "/nigerian-recipes", label: "Nigerian recipes" },
+      { href: "/ghanaian-recipes", label: "Ghanaian recipes" },
+      { href: "/african-staple-foods", label: "Staple foods" },
+    ],
+    relatedCountries: [
+      { href: "/country/nigeria", label: "Nigeria" },
+      { href: "/country/ghana", label: "Ghana" },
+      { href: "/country/senegal", label: "Senegal" },
+      { href: "/country/liberia", label: "Liberia" },
+    ],
+  },
+  {
+    path: "/african-staple-foods",
+    title: "African Staple Foods | Ugali, Fufu, Injera, Rice & More",
+    description:
+      "Learn African staple foods — ugali, fufu, injera, jollof rice, yams, and cassava — with recipes, definitions, and cooking guides.",
+    h1: "African Staple Foods: What to Cook and How They Differ",
+    keywords:
+      "African staple foods, African food recipes, traditional African dishes, what is ugali made of, fufu recipe, injera, cassava recipes African",
+    intro:
+      "Staple foods carry African meals: maize swallows, cassava doughs, teff flatbreads, rice pots, and yam. This guide explains the staples and links to authentic recipes.",
+    directAnswer:
+      "Major African staples include ugali (maize), fufu (cassava/plantain/yam), injera (teff), jollof and thieboudienne (rice), and pap or sadza across Southern Africa. Choose the staple that matches the sauce you want to scoop.",
+    sections: [
+      {
+        heading: "Swallows, breads, and rice pots",
+        paragraphs: [
+          "Ugali, pap, sadza, and nsima are maize porridges with regional names. Fufu and banku bring fermented or pounded textures. Injera is a sour flatbread platter. Rice dishes dominate West African celebrations and Senegalese tables.",
+          "Compare ugali vs fufu when you are deciding which starch fits a stew, and browse country hubs for local serving customs.",
+        ],
+      },
+      {
+        heading: "Cassava, yam, and plantain",
+        paragraphs: [
+          "Cassava leaves, boiled yam, fried plantain, and gari expand the staple map beyond maize and rice. Many recipes include diaspora swaps so you can cook with supermarket produce.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What is ugali made of?",
+        a: "Ugali is typically made from white maize flour (mealie meal) cooked with water into a firm porridge that can be sliced or scooped.",
+      },
+      {
+        q: "Is fufu the same as ugali?",
+        a: "No. Ugali is usually maize-based and firm; fufu is often cassava, plantain, or yam based and smoother. See our comparison guide for textures and pairings.",
+      },
+    ],
+    featuredSlugs: [
+      "beef-stew-ugali-kenya",
+      "ethiopian-injera",
+      "jollof-rice-nigeria",
+      "banku-and-tilapia-ghana",
+    ],
+    relatedPillars: [
+      { href: "/guides/ugali-vs-fufu", label: "Ugali vs fufu" },
+      { href: "/kenyan-recipes", label: "Kenyan recipes" },
+      { href: "/west-african-recipes", label: "West African recipes" },
+    ],
+    relatedCountries: [
+      { href: "/country/kenya", label: "Kenya" },
+      { href: "/country/nigeria", label: "Nigeria" },
+      { href: "/country/ethiopia", label: "Ethiopia" },
+      { href: "/country/ghana", label: "Ghana" },
+    ],
+  },
+  {
+    path: "/vegetarian-african-recipes",
+    title: "Vegetarian & Vegan African Recipes | Plant-Based Meals",
+    description:
+      "Vegetarian African recipes and vegan African food ideas — Ethiopian fasting dishes, bean stews, plantain plates, and greens.",
+    h1: "Vegetarian and Vegan African Recipes",
+    keywords:
+      "vegetarian African recipes, vegan African food, African vegetarian dishes, vegan Ethiopian recipes, African bean stew, plantain recipes vegan",
+    intro:
+      "African vegetarian cooking is not an afterthought — fasting traditions, bean stews, greens, and plantain dishes make complete meals. This collection highlights plant-forward African recipes.",
+    directAnswer:
+      "Strong vegetarian African recipes include Ethiopian lentil and chickpea wot, Kenyan githeri or sukuma wiki, West African bean stews, peanut soups without meat, and plantain sides. Many are naturally vegan.",
+    sections: [
+      {
+        heading: "Fasting kitchens and everyday greens",
+        paragraphs: [
+          "Ethiopia and Eritrea offer deep vegan technique. Across East and Southern Africa, collards, beans, and maize create filling plates. West African red red, bean porridge, and vegetable soups travel well for meal prep.",
+          "Filter recipes carefully for stock or fish powder if you need fully vegan results, and use our ingredient swaps for specialty spices.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What are good vegan Ethiopian recipes?",
+        a: "Misir wot (red lentils), shiro, gomen (greens), and cabbage dishes served with injera are classic fasting-plate staples.",
+      },
+      {
+        q: "Can African stews be made without meat?",
+        a: "Yes. Peanut soups, bean stews, egusi with mushrooms, and tomato-pepper sauces work with vegetables and legumes when recipes are adapted carefully.",
+      },
+    ],
+    featuredSlugs: ["ethiopian-injera", "sukuma-wiki", "shiro", "misir-wot"],
+    dietTag: "vegetarian",
+    relatedPillars: [
+      { href: "/ethiopian-recipes", label: "Ethiopian recipes" },
+      { href: "/african-ingredients", label: "Ingredient swaps" },
+      { href: "/african-diaspora-recipes", label: "Cook African food abroad" },
+    ],
+  },
+  {
+    path: "/african-ingredients",
+    title: "African Ingredients & Substitutions | Spices, Staples, Swaps",
+    description:
+      "African ingredients guide covering egusi, berbere, suya spice, cassava leaves, and practical substitutes for diaspora cooking.",
+    h1: "African Ingredients, Spices & Food Substitutes",
+    keywords:
+      "African ingredients, African spices, African food substitutes, substitute for berbere, what is egusi, suya spice substitute, African cooking ingredients list",
+    intro:
+      "Knowing African ingredients — and what to use when you cannot find them — is the competitive edge for diaspora cooks. This guide pairs definitions with substitutions and recipe links.",
+    directAnswer:
+      "Essential African ingredients include egusi, berbere, suya spice, palm oil, iru, teff, cassava leaves, and plantain. When specialty stores are unavailable, use the swaps listed on each recipe and in our substitution graph.",
+    sections: [
+      {
+        heading: "Specialty items worth hunting",
+        paragraphs: [
+          "Egusi (melon seeds) thickens Nigerian soups. Berbere powers Ethiopian stews. Suya spice coats grilled meats. Palm oil, fermented locust beans (iru/dawadawa), and dried fish build depth that salt alone cannot replace.",
+          "Start with a short shopping list: one oil, one spice blend, one leafy green or seed thickener, then expand as you cook more often.",
+        ],
+      },
+      {
+        heading: "Where to buy African food online or locally",
+        paragraphs: [
+          "Look for African, Caribbean, or international markets, then online specialty grocers for dried goods. Fresh cassava leaves and certain fermented products may need frozen or dried forms abroad.",
+          "Use the interactive ingredients browser for categories, and open recipe pages for market-aware substitutions while you cook.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What is egusi?",
+        a: "Egusi are melon seeds ground and used to thicken West African soups. Pumpkin seeds are a common diaspora substitute with a milder flavor.",
+      },
+      {
+        q: "What can I use instead of berbere?",
+        a: "A mix of paprika, cayenne, garlic, ginger, and warm spices approximates heat and color. Buy jarred berbere when you can for authenticity.",
+      },
+      {
+        q: "Is there a suya spice substitute?",
+        a: "Blend ground peanuts or peanut powder with paprika, cayenne, ginger, onion powder, and salt. It will be close for home grilling.",
+      },
+    ],
+    featuredSlugs: ["egusi-soup-nigeria", "doro-wat-ethiopia", "suya-nigeria"],
+    relatedPillars: [
+      { href: "/ingredients", label: "Browse ingredients tool" },
+      { href: "/african-diaspora-recipes", label: "Diaspora cooking guide" },
+      { href: "/west-african-recipes", label: "West African recipes" },
+    ],
+  },
+  {
+    path: "/african-diaspora-recipes",
+    title: "African Recipes Abroad | Easy Ingredients & Beginner Guides",
+    description:
+      "African recipes for beginners cooking abroad — easy-to-find ingredients, meal prep ideas, grocery tips, and authentic methods adapted for the US, UK, and beyond.",
+    h1: "African Diaspora Recipes: Cook Authentic Food Abroad",
+    keywords:
+      "African food abroad, African recipes for beginners, African recipes with easy to find ingredients, how to cook African food in the US, African meal prep ideas",
+    intro:
+      "Cooking African food outside the continent should feel possible on a weeknight. This hub focuses on beginner-friendly African recipes, grocery strategies, and substitutions that keep flavor honest.",
+    directAnswer:
+      "To cook African food abroad, start with dishes that use supermarket staples — tomato-pepper rice, bean stews, greens, grilled marinades — then add one specialty spice or seed at a time. LadhaQuest recipes list swaps for hard-to-find items.",
+    sections: [
+      {
+        heading: "A practical diaspora pantry",
+        paragraphs: [
+          "Stock maize flour or polenta alternatives for ugali-style swallows, good paprika and cayenne, peanut butter for groundnut soups, canned tomatoes, onions, garlic, ginger, and frozen greens. Add egusi, berbere, or suya spice when you find them.",
+          "Meal prep works well with stews and sauces: cook once, refrigerate, and rotate rice, chapati, or store-bought flatbreads through the week.",
+        ],
+      },
+      {
+        heading: "Beginner African cooking path",
+        paragraphs: [
+          "Week 1: jollof or a simple stew. Week 2: ugali with greens. Week 3: a peanut soup or bean dish. Week 4: an Ethiopian lentil wot. Use country hubs for cultural context and the ingredients pillar for substitutions.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How do I cook African food in the US with local groceries?",
+        a: "Choose recipes with listed substitutions, shop international aisles for spices, and use frozen greens or spinach when cassava leaves or ugwu are unavailable.",
+      },
+      {
+        q: "What African meal prep ideas work for busy weeks?",
+        a: "Batch tomato-pepper bases, peanut soups, and bean stews. Pair with rice, store-bought chapati, or quick ugali during the week.",
+      },
+    ],
+    featuredSlugs: [
+      "jollof-rice-nigeria",
+      "beef-stew-ugali-kenya",
+      "chicken-yassa-senegal",
+      "bobotie-south-africa",
+    ],
+    relatedPillars: [
+      { href: "/african-ingredients", label: "Ingredients & swaps" },
+      { href: "/kenyan-recipes", label: "Kenyan recipes" },
+      { href: "/west-african-recipes", label: "West African recipes" },
+      { href: "/vegetarian-african-recipes", label: "Vegetarian options" },
+    ],
+  },
+];
+
+/** @type {Map<string, SeoPillar>} */
+const byPath = new Map(SEO_PILLARS.map((p) => [p.path, p]));
+
+/** @param {string} path */
+export function getSeoPillar(path) {
+  if (!path) return null;
+  const key = path.startsWith("/") ? path : `/${path}`;
+  return byPath.get(key) || null;
+}
+
+export function listSeoPillarPaths() {
+  return SEO_PILLARS.map((p) => p.path);
+}

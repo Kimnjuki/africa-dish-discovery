@@ -20,6 +20,8 @@ import {
   listCanonicalRedirects,
   toCountrySlug as canonicalToCountrySlug,
 } from "../src/lib/countryCanonical.mjs";
+import { listSeoPillarPaths } from "../src/lib/seoPillars.mjs";
+import { listComparisonGuidePaths } from "../src/lib/comparisonGuides.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = resolve(__dirname, "..");
@@ -248,6 +250,17 @@ const staticPages = [
   { path: "/install", priority: "0.6", changefreq: "monthly" },
   { path: "/privacy-policy", priority: "0.3", changefreq: "yearly" },
   { path: "/terms-of-service", priority: "0.3", changefreq: "yearly" },
+  // Keyword pillars + comparison guides (cluster SEO)
+  ...listSeoPillarPaths().map((path) => ({
+    path,
+    priority: "0.85",
+    changefreq: "weekly",
+  })),
+  ...listComparisonGuidePaths().map((path) => ({
+    path,
+    priority: "0.75",
+    changefreq: "monthly",
+  })),
 ];
 
 console.log("Fetching content from Supabase…");
