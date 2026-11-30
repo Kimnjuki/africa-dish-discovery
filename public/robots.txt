@@ -18,51 +18,18 @@
 #           augmented generation, grounding, or other real-time taking of content for
 #           generative AI search answers).
 # ai-train: training or fine-tuning AI models.
-# use:      how AI systems may consume the content (immediate, reference, or full).
+# use:      how AI systems may consume content (immediate, reference, or full).
 
 # ANY RESTRICTIONS EXPRESSED VIA CONTENT SIGNALS ARE EXPRESS RESERVATIONS OF
 # RIGHTS UNDER ARTICLE 4 OF THE EUROPEAN UNION DIRECTIVE 2019/790 ON COPYRIGHT
 # AND RELATED RIGHTS IN THE DIGITAL SINGLE MARKET.
 
 # BEGIN Cloudflare Managed content
-# Googlebot and Bingbot use this group, so search stays allowed and private
-# app routes stay out of the index.
+# (Cloudflare rewrites this block at the edge — do not put Google Disallows here.)
 
 User-agent: *
 Content-Signal: search=yes,ai-train=no,use=reference
 Allow: /
-
-# App-only surfaces (auth / personalization) — avoid crawl budget waste
-Disallow: /auth
-Disallow: /my-list
-Disallow: /household
-Disallow: /pantry
-Disallow: /meal-planner
-Disallow: /meal-planner-calendar
-Disallow: /import-recipe
-Disallow: /submit-recipe
-Disallow: /offline-recipes
-Disallow: /editorial-review
-Disallow: /admin/
-Disallow: /recipe-uploader
-Disallow: /image-verification
-Disallow: /image-scraper
-Disallow: /recipe-gallery
-
-# Cultural stories canonicalize to /dish/ and are noindex — save crawl budget
-Disallow: /story/
-
-# Query/prefill URLs — not index targets (canonicals + sitemap use clean paths)
-Disallow: /contact?*
-Disallow: /recipes?*
-Disallow: /cuisine-map?*
-Disallow: /recipe-index?*q=
-
-# Service workers only — keep /assets/ crawlable so Google can render JS/CSS.
-# Assets still send X-Robots-Tag: noindex via nginx so they are not indexed as pages.
-Disallow: /registerSW.js
-Disallow: /sw.js
-Disallow: /*workbox-*.js$
 
 # Training crawlers
 User-agent: Amazonbot
@@ -204,5 +171,41 @@ User-agent: ChathiveCrawler
 Disallow: /
 
 # END Cloudflare Managed Content
+
+# LadhaQuest crawl rules — MUST stay outside the CF managed block (CF rewrites
+# everything between BEGIN/END and was dropping these Disallows at the edge).
+User-agent: *
+Allow: /
+
+# App-only surfaces (auth / personalization)
+Disallow: /auth
+Disallow: /my-list
+Disallow: /household
+Disallow: /pantry
+Disallow: /meal-planner
+Disallow: /meal-planner-calendar
+Disallow: /import-recipe
+Disallow: /submit-recipe
+Disallow: /offline-recipes
+Disallow: /editorial-review
+Disallow: /admin/
+Disallow: /recipe-uploader
+Disallow: /image-verification
+Disallow: /image-scraper
+Disallow: /recipe-gallery
+
+# Stories consolidate to /dish/ (nginx 301) — save crawl budget
+Disallow: /story/
+
+# Query/prefill URLs — not index targets
+Disallow: /contact?*
+Disallow: /recipes?*
+Disallow: /cuisine-map?*
+Disallow: /recipe-index?*q=
+
+# Service workers (assets stay crawlable for rendering)
+Disallow: /registerSW.js
+Disallow: /sw.js
+Disallow: /*workbox-*.js$
 
 Sitemap: https://www.ladhaquest.com/sitemap.xml
