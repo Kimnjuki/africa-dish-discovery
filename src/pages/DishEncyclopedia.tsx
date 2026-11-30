@@ -296,7 +296,8 @@ const DishEncyclopedia = () => {
                     <SaveButton type="dish" slug={dishSlug || ""} id={dish?.id} label={title} />
                     {country && (
                       <Button asChild variant="ghost">
-                        <Link to={`/cuisine-map?country=${encodeURIComponent(country)}`}>On the map</Link>
+                        {/* Bare /cuisine-map — ?country= is robots-disallowed + noindex */}
+                        <Link to="/cuisine-map">On the map</Link>
                       </Button>
                     )}
                   </div>
