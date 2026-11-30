@@ -30,7 +30,10 @@ export function OrganizationSchema() {
           publisher: { "@id": `${SITE}/#organization` },
           potentialAction: {
             "@type": "SearchAction",
-            target: `${SITE}/recipe-index?q={search_term_string}`,
+            target: {
+              "@type": "EntryPoint",
+              urlTemplate: `${SITE}/recipe-index?q={search_term_string}`,
+            },
             "query-input": "required name=search_term_string",
           },
         },
