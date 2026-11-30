@@ -186,6 +186,82 @@ async function fetchAfricanRecipes() {
   return rows;
 }
 
+async function fetchDishes() {
+  const pageSize = 1000;
+  let from = 0;
+  const rows = [];
+  while (true) {
+    const res = await fetch(
+      `${url}/rest/v1/dishes?select=slug,name,summary,country,continent,cultural_significance,original_name_native,region,updated_at,created_at&slug=not.is.null&order=slug.asc&offset=${from}&limit=${pageSize}`,
+      {
+        headers: {
+          apikey: key,
+          Authorization: `Bearer ${key}`,
+          Range: `${from}-${from + pageSize - 1}`,
+        },
+      }
+    );
+    if (!res.ok) throw new Error(`dishes fetch ${res.status}`);
+    const batch = await res.json();
+    if (!Array.isArray(batch) || !batch.length) break;
+    rows.push(...batch);
+    if (batch.length < pageSize) break;
+    from += pageSize;
+  }
+  return rows;
+}
+
+function wordCount(text) {
+  return String(text || "")
+    .replace(/<[^>]+>/g, " ")
+    .split(/\s+/)
+    .filter(Boolean).length;
+}
+
+function dishRedirectHtml(slug) {
+  const target = `${site}/recipe/${slug}`;
+  return `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="robots" content="noindex, follow" />
+  <link rel="canonical" href="${target}" />
+  <meta http-equiv="refresh" content="0;url=/recipe/${escapeHtml(slug)}" />
+  <title>Redirecting to recipe…</title>
+  <script>location.replace("/recipe/${escapeHtml(slug)}");</script>
+</head>
+<body>
+  <p>This dish is published as a recipe. <a href="/recipe/${escapeHtml(slug)}">Continue to the recipe</a>.</p>
+</body>
+</html>`;
+}
+
+function writeDishRecipeRedirectMap(pairs) {
+  const nginxPath = resolve(root, "nginx.conf");
+  if (!existsSync(nginxPath)) return;
+  let conf = readFileSync(nginxPath, "utf8");
+  const start = "# BEGIN_AUTO_DISH_RECIPE_REDIRECTS";
+  const end = "# END_AUTO_DISH_RECIPE_REDIRECTS";
+  const i = conf.indexOf(start);
+  const j = conf.indexOf(end);
+  if (i < 0 || j < 0 || j < i) {
+    console.warn("prerender-seo: dish→recipe redirect markers missing in nginx.conf");
+    return;
+  }
+  const lines = pairs
+    .sort((a, b) => a[0].localeCompare(b[0]))
+    .map(([dishPath, recipePath]) => `    ${dishPath}    ${recipePath};`)
+    .join("\n");
+  const block = `${start}
+map $lq_canon_path $lq_dish_recipe_redirect {
+    default "";
+${lines}
+}
+${end}`;
+  conf = conf.slice(0, i) + block + conf.slice(j + end.length);
+  writeFileSync(nginxPath, conf);
+}
+
 function clipMeta(text, max = 155) {
   const clean = stripHtml(text);
   if (clean.length <= max) return clean;
@@ -750,11 +826,14 @@ for (const post of readStaticBlog()) {
 
 let written = 0;
 let countryCount = 0;
+let dishCount = 0;
+let dishRedirectCount = 0;
 if (!url || !key) {
   console.warn("prerender-seo: no Supabase credentials — skipping recipe and country shells");
 } else {
   try {
     const recipes = await fetchAfricanRecipes();
+    const recipeSlugSet = new Set(recipes.map((r) => r.slug).filter(Boolean));
     const countries = new Map();
     for (const recipe of recipes) {
       if (!recipe.slug) continue;
@@ -781,6 +860,78 @@ if (!url || !key) {
       );
       countryCount++;
     }
+
+    // Dish encyclopedia shells — stop Soft 404 from homepage SPA fallback.
+    const dishes = await fetchDishes();
+    const dishRedirectPairs = [];
+    for (const dish of dishes) {
+      if (!dish?.slug || String(dish.slug).length < 3) continue;
+      const continent = String(dish.continent || "").toLowerCase();
+      const isAfrica = continent === "africa";
+      // Same slug as a recipe → hard redirect target (nginx map + HTML fallback).
+      if (recipeSlugSet.has(dish.slug)) {
+        dishRedirectPairs.push([`/dish/${dish.slug}`, `/recipe/${dish.slug}`]);
+        for (const rootDir of [distDir, publicDir]) {
+          const dir = resolve(rootDir, `dish/${dish.slug}`);
+          mkdirSync(dir, { recursive: true });
+          writeFileSync(resolve(dir, "index.html"), dishRedirectHtml(dish.slug));
+        }
+        dishRedirectCount++;
+        continue;
+      }
+      if (!isAfrica) {
+        // Non-African dish: noindex shell → atlas (avoid Soft 404 + off-brand indexation).
+        let out = shellPage(baseHtml, {
+          title: `${dish.name || dish.slug} | LadhaQuest`,
+          description: clipMeta(dish.summary || `Dish entry for ${dish.name || dish.slug}.`),
+          canonical: `${site}/atlas`,
+          h1: dish.name || dish.slug,
+          path: `/dish/${dish.slug}`,
+        });
+        out = out.replace(
+          /content="index, follow[^"]*"/i,
+          'content="noindex, follow"'
+        );
+        publishHtml(`dish/${dish.slug}`, out);
+        dishCount++;
+        continue;
+      }
+      const culture = String(dish.cultural_significance || "").trim();
+      const summary = String(dish.summary || "").trim();
+      const thin = wordCount(`${summary} ${culture}`) < 40;
+      const title = `${dish.name} — Dish Guide | LadhaQuest`;
+      const description = clipMeta(
+        summary ||
+          culture.slice(0, 155) ||
+          `${dish.name} from ${dish.country || "Africa"}: names, region, and cultural context on LadhaQuest.`
+      );
+      let out = shellPage(baseHtml, {
+        title: title.length <= 60 ? title : `${String(dish.name).slice(0, 40)} | LadhaQuest`,
+        description,
+        canonical: thin ? `${site}/atlas` : `${site}/dish/${dish.slug}`,
+        h1: dish.name || dish.slug,
+        path: `/dish/${dish.slug}`,
+      });
+      // Inject cultural body so crawlers see real words (not homepage shell).
+      const bodyHtml = `<main>
+          <h1>${escapeHtml(dish.name || dish.slug)}</h1>
+          ${dish.country ? `<p><strong>Country:</strong> ${escapeHtml(dish.country)}</p>` : ""}
+          ${dish.original_name_native ? `<p><strong>Also known as:</strong> ${escapeHtml(dish.original_name_native)}</p>` : ""}
+          ${summary ? `<p>${escapeHtml(summary)}</p>` : ""}
+          ${culture ? `<h2>Cultural history</h2><p>${escapeHtml(culture.slice(0, 2500))}</p>` : ""}
+          <p><a href="/atlas">African food atlas</a> · <a href="/countries">Recipes by country</a></p>
+        </main>`;
+      out = out.replace(/<main>[\s\S]*?<\/main>/i, bodyHtml);
+      if (thin) {
+        out = out.replace(
+          /content="index, follow[^"]*"/i,
+          'content="noindex, follow"'
+        );
+      }
+      publishHtml(`dish/${dish.slug}`, out);
+      dishCount++;
+    }
+    writeDishRecipeRedirectMap(dishRedirectPairs);
   } catch (err) {
     console.warn("prerender-seo: Supabase fetch failed — shipping vite dist without recipe shells");
     console.warn(err?.cause?.message || err?.message || err);
@@ -793,6 +944,8 @@ console.log(
       prerenderedHubs: hubCount,
       prerenderedCountries: countryCount,
       prerenderedRecipes: written,
+      prerenderedDishes: dishCount,
+      dishRecipeRedirects: dishRedirectCount,
       output: "dist and public HTML shells",
     },
     null,

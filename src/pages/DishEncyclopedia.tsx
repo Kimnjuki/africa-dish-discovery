@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
-import { Link, useParams } from "react-router-dom";
+import { Link, Navigate, useParams } from "react-router-dom";
+import { isAfricanRecipe } from "@/lib/africaFilter";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { PageMeta } from "@/components/seo/PageMeta";
@@ -139,12 +140,25 @@ const DishEncyclopedia = () => {
     dishSlug,
   });
   const missing = !loading && !dish && !recipe;
-  // Same-slug recipe owns the indexable URL — encyclopedia stays for UX but
-  // noindexes to stop GSC "Google chose different canonical" collisions.
+  // Same-slug recipe owns the indexable URL — hard client redirect (nginx 301s too).
   const sameSlugRecipe = Boolean(recipe?.slug && dishSlug && recipe.slug === dishSlug);
+  const cultureText = `${dish?.summary || ""} ${dish?.cultural_significance || ""}`.trim();
+  const thinContent =
+    !missing &&
+    !sameSlugRecipe &&
+    cultureText.split(/\s+/).filter(Boolean).length < 40 &&
+    !recipe;
+  const nonAfrican =
+    !missing &&
+    Boolean(dish) &&
+    !isAfricanRecipe({
+      is_african: (dish as { is_african?: boolean | null })?.is_african,
+      continent: dish?.continent,
+    }) &&
+    !isAfricanRecipe(recipe);
 
   const jsonLd = useMemo(() => {
-    if (!title || missing || sameSlugRecipe) return null;
+    if (!title || missing || sameSlugRecipe || thinContent || nonAfrican) return null;
     return {
       "@context": "https://schema.org",
       "@type": "Article",
@@ -154,7 +168,11 @@ const DishEncyclopedia = () => {
       description:
         dish?.summary || recipe?.summary || `Encyclopedia entry for ${title} from ${country}.`,
     };
-  }, [title, country, dish, recipe, missing, sameSlugRecipe]);
+  }, [title, country, dish, recipe, missing, sameSlugRecipe, thinContent, nonAfrican]);
+
+  if (!loading && sameSlugRecipe && recipePath) {
+    return <Navigate to={recipePath} replace />;
+  }
 
   if (cooking && recipe) {
     return (
@@ -178,13 +196,13 @@ const DishEncyclopedia = () => {
             : seo.description
         }
         canonical={toCanonicalUrl(
-          missing
+          missing || thinContent || nonAfrican
             ? "/atlas"
             : sameSlugRecipe && recipePath
               ? recipePath
               : `/dish/${dishSlug}`
         )}
-        noIndex={missing || sameSlugRecipe}
+        noIndex={missing || sameSlugRecipe || thinContent || nonAfrican}
       />
       {jsonLd && <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>}
       <Navigation />
@@ -322,13 +340,8 @@ const DishEncyclopedia = () => {
                             <>
                               <p>{linkStory ? culturalExcerpt(full) : full}</p>
                               {linkStory && (
-                                <p className="not-prose pt-3">
-                                  <Link
-                                    to={`/story/${storySlug}`}
-                                    className="text-sm font-medium text-primary hover:underline"
-                                  >
-                                    Read the full cultural story
-                                  </Link>
+                                <p className="not-prose pt-3 text-sm text-muted-foreground">
+                                  Full cultural notes are included above for this encyclopedia entry.
                                 </p>
                               )}
                               <SourceCitations

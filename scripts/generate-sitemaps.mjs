@@ -344,7 +344,7 @@ for (const row of recipeCountries) {
 
 const uniqueDishes = new Map();
 for (const d of dishes) {
-  if (!d.slug) continue;
+  if (!d.slug || String(d.slug).length < 3) continue;
   // Prefer recipe URL when the same slug exists (canonical consolidation).
   if (uniqueRecipes.has(d.slug)) continue;
   const continent = String(d.continent || "").toLowerCase();
@@ -352,6 +352,10 @@ for (const d of dishes) {
   const isAfrica =
     continent === "africa" || (country && africanCountryNames.has(country));
   if (!isAfrica) continue;
+  // Soft-404 guard: only sitemap dishes with real crawlable copy.
+  const copy = `${d.summary || ""} ${d.cultural_significance || ""}`.trim();
+  const words = copy.split(/\s+/).filter(Boolean).length;
+  if (words < 40) continue;
   uniqueDishes.set(d.slug, d);
 }
 

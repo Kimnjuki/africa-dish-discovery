@@ -273,6 +273,10 @@ const RecipeDetail = () => {
   const african = isAfricanRecipe(recipe);
   // Soft-404 guard: missing recipes must not self-canonicalize as indexable URLs.
   const missing = !loading && !recipe;
+  const emptyMethod =
+    Boolean(recipe) &&
+    (!Array.isArray(recipe?.steps) || recipe.steps.length === 0) &&
+    (!Array.isArray(recipe?.ingredients) || recipe.ingredients.length === 0);
 
   return (
     <div className="min-h-screen">
@@ -299,7 +303,7 @@ const RecipeDetail = () => {
         canonical={toCanonicalUrl(missing ? "/recipe-index" : `/recipe/${slug}`)}
         ogImage={recipe?.image_url || undefined}
         type="article"
-        noIndex={missing || (Boolean(recipe) && !african)}
+        noIndex={missing || emptyMethod || (Boolean(recipe) && !african)}
       />
       {recipe && (
         <RecipeSchema
