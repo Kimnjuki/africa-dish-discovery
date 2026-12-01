@@ -167,10 +167,10 @@ const hubs = [
   ["ingredients", "African Cooking Ingredients Guide", "Spices, staples, produce, and how they are used in African kitchens.", "African cooking ingredients"],
   ["blog", "African Food Blog | LadhaQuest", "Guides and cooking stories covering Jollof, Egusi, Doro Wat, and more.", "African food blog"],
   ["about", "About LadhaQuest | Our Mission", "LadhaQuest shares authentic African recipes, local ingredients, and culinary heritage.", "About LadhaQuest"],
-  ["contact", "Contact Us | LadhaQuest", "Contact the LadhaQuest team about recipes, partnerships, or questions.", "Contact LadhaQuest"],
+  ["contact", "Contact LadhaQuest | Partnerships & Support", "Contact the LadhaQuest team about recipes, partnerships, press, or product questions.", "Contact LadhaQuest"],
   ["install", "Install LadhaQuest | Offline Recipes", "Install LadhaQuest for offline access to authentic African recipes.", "Install LadhaQuest"],
-  ["privacy-policy", "Privacy Policy | LadhaQuest", "How LadhaQuest collects, uses, and protects personal information.", "Privacy Policy"],
-  ["terms-of-service", "Terms of Service | LadhaQuest", "The terms that apply when you use LadhaQuest.", "Terms of Service"],
+  ["privacy-policy", "Privacy Policy | How LadhaQuest Uses Data", "How LadhaQuest collects, uses, and protects personal information across the site and app.", "Privacy Policy"],
+  ["terms-of-service", "Terms of Service | Using LadhaQuest", "The terms that apply when you browse recipes, create accounts, or use LadhaQuest tools.", "Terms of Service"],
   ["academy", "Cooking Academy | LadhaQuest", "African kitchen fundamentals: heat, spices, ugali texture, and diaspora grocery strategy.", "Cooking Academy"],
   ["collections", "Seasonal Collections | LadhaQuest", "Holiday and seasonal African recipe collections for Ramadan, Eid, Christmas, and more.", "Seasonal collections"],
   ["fuel-saving-cooking", "Fuel-Saving Cooking | LadhaQuest", "Low-tech and fuel-efficient African cooking: haybox, pressure, solar, and charcoal tips.", "Fuel-saving cooking"],
@@ -921,6 +921,7 @@ if (!url || !key) {
       fetchRatingsByRecipeId(),
     ]);
     const recipeSlugSet = new Set(recipes.map((r) => r.slug).filter(Boolean));
+    /** @type {Map<string, { name: string, recipes: { slug: string, name: string }[] }>} */
     const countries = new Map();
     for (const recipe of recipes) {
       if (!recipe.slug) continue;
@@ -932,22 +933,85 @@ if (!url || !key) {
       const name = String(recipe.country || "").trim();
       if (!name) continue;
       const slug = name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
-      if (slug && !countries.has(slug)) countries.set(slug, name);
+      if (!slug) continue;
+      if (!countries.has(slug)) countries.set(slug, { name, recipes: [] });
+      const bucket = countries.get(slug);
+      if (bucket.recipes.length < 24) {
+        bucket.recipes.push({ slug: recipe.slug, name: recipe.name || recipe.slug });
+      }
     }
-    for (const [slug, name] of countries) {
-      publishHtml(
-        `country/${slug}`,
-        shellPage(baseHtml, {
-          title: `${name} Food Guide | LadhaQuest`.length <= 60
-            ? `${name} Food Guide | LadhaQuest`
-            : `${name} Recipes | LadhaQuest`,
-          description: clipMeta(
-            `Explore authentic ${name} recipes on LadhaQuest, with local dishes, ingredients, and cooking context.`
-          ),
-          canonical: `${site}/country/${slug}`,
-          h1: `${name} recipes`,
-        })
+    for (const [slug, info] of countries) {
+      const name = info.name;
+      const title =
+        `${name} Food Guide | LadhaQuest`.length <= 60
+          ? `${name} Food Guide | LadhaQuest`
+          : `${name} Recipes | LadhaQuest`;
+      const description = clipMeta(
+        `Explore authentic ${name} recipes on LadhaQuest — local dishes, ingredients, cultural context, and step-by-step methods from African kitchens.`
       );
+      const canonical = `${site}/country/${slug}`;
+      const h1 = `${name} recipes`;
+      const recipeLinks = info.recipes
+        .map(
+          (r) =>
+            `<li><a href="/recipe/${escapeHtml(r.slug)}">${escapeHtml(r.name)}</a></li>`
+        )
+        .join("");
+      const jsonLd = {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        name: `${name} Recipes`,
+        description,
+        url: canonical,
+        about: { "@type": "Country", name },
+        isPartOf: { "@type": "WebSite", name: "LadhaQuest", url: site },
+        mainEntity: {
+          "@type": "ItemList",
+          itemListOrder: "https://schema.org/ItemListOrderAscending",
+          numberOfItems: info.recipes.length,
+          itemListElement: info.recipes.map((r, i) => ({
+            "@type": "ListItem",
+            position: i + 1,
+            name: r.name,
+            url: `${site}/recipe/${r.slug}`,
+          })),
+        },
+      };
+      let out = shellPage(baseHtml, {
+        title,
+        description,
+        canonical,
+        h1,
+        path: `/country/${slug}`,
+      });
+      // Country-specific body (path must not fall through to homepage hub copy).
+      out = injectSeoMain(
+        out,
+        `<main>
+          <h1>${escapeHtml(h1)}</h1>
+          <p>${escapeHtml(description)}</p>
+          <p>
+            This ${escapeHtml(name)} food guide collects authentic dishes you can cook at home —
+            with local names, pantry-friendly substitutions, and cultural context. Open any recipe
+            for ingredients, timings, and step-by-step instructions.
+          </p>
+          <h2>Popular ${escapeHtml(name)} dishes</h2>
+          <ul>${recipeLinks || `<li><a href="/recipe-index?country=${encodeURIComponent(name)}">Browse all ${escapeHtml(name)} recipes</a></li>`}</ul>
+          <h2>More ways to explore ${escapeHtml(name)} cooking</h2>
+          <ul>
+            <li><a href="/recipe-index?country=${encodeURIComponent(name)}">Full ${escapeHtml(name)} recipe index</a></li>
+            <li><a href="/countries">All African country guides</a></li>
+            <li><a href="/atlas">African food atlas</a></li>
+            <li><a href="/cuisine-map">Cuisine map</a></li>
+          </ul>
+        </main>`
+      );
+      // Replace homepage WebSite JSON-LD with country CollectionPage/ItemList.
+      out = out.replace(
+        /<script type="application\/ld\+json">[\s\S]*?<\/script>/i,
+        `<script type="application/ld+json">${JSON.stringify(jsonLd)}</script>`
+      );
+      publishHtml(`country/${slug}`, out);
       countryCount++;
     }
 
@@ -1021,6 +1085,23 @@ if (!url || !key) {
       publishHtml(`dish/${dish.slug}`, out);
       dishCount++;
     }
+    // Any /dish/{recipeSlug} deep link should 301 even when dishes table has no row
+    // (Screaming Frog found Soft-404 SPA shells for /dish/cachupa etc.).
+    const redirected = new Set(dishRedirectPairs.map(([dishPath]) => dishPath));
+    for (const recipe of recipes) {
+      if (!recipe?.slug) continue;
+      const dishPath = `/dish/${recipe.slug}`;
+      if (redirected.has(dishPath)) continue;
+      dishRedirectPairs.push([dishPath, `/recipe/${recipe.slug}`]);
+      for (const rootDir of [distDir, publicDir]) {
+        const dir = resolve(rootDir, `dish/${recipe.slug}`);
+        mkdirSync(dir, { recursive: true });
+        writeFileSync(resolve(dir, "index.html"), dishRedirectHtml(recipe.slug));
+      }
+      dishRedirectCount++;
+      redirected.add(dishPath);
+    }
+
     writeDishRecipeRedirectMap(dishRedirectPairs);
   } catch (err) {
     console.warn("prerender-seo: Supabase fetch failed — shipping vite dist without recipe shells");
