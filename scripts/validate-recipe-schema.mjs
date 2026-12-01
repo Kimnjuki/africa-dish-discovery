@@ -70,6 +70,31 @@ function validateRecipeSchema(label, schema) {
     typeof schema.description === "string" && schema.description.trim().length > 0,
     "description is present (recommended)"
   );
+
+  // aggregateRating is optional — only validate shape when present (never invent ratings).
+  if (schema.aggregateRating) {
+    const ar = schema.aggregateRating;
+    assert(ar["@type"] === "AggregateRating", 'aggregateRating.@type is "AggregateRating"');
+    assert(typeof ar.ratingValue === "number" && ar.ratingValue > 0, "aggregateRating.ratingValue > 0");
+    assert(
+      (typeof ar.ratingCount === "number" && ar.ratingCount > 0) ||
+        (typeof ar.reviewCount === "number" && ar.reviewCount > 0),
+      "aggregateRating has ratingCount or reviewCount > 0"
+    );
+  }
+
+  // nutrition is optional — validate shape when present (never invent macros).
+  if (schema.nutrition) {
+    const n = schema.nutrition;
+    assert(n["@type"] === "NutritionInformation", 'nutrition.@type is "NutritionInformation"');
+    assert(
+      typeof n.calories === "string" ||
+        typeof n.proteinContent === "string" ||
+        typeof n.carbohydrateContent === "string" ||
+        typeof n.fatContent === "string",
+      "nutrition has at least one macro field"
+    );
+  }
 }
 
 // ── Fixture 1: Minimal valid recipe (Organization author) ──────────────────
@@ -111,6 +136,34 @@ validateRecipeSchema("Person author", {
     { "@type": "HowToStep", position: 1, text: "Mix teff flour with water and ferment for 2–3 days." },
     { "@type": "HowToStep", position: 2, text: "Cook on a large flat pan." },
   ],
+});
+
+// ── Fixture 2b: Recipe with real aggregateRating ───────────────────────────
+validateRecipeSchema("With aggregateRating", {
+  "@context": "https://schema.org/",
+  "@type": "Recipe",
+  name: "Egusi Soup",
+  image: ["https://www.ladhaquest.com/images/egusi.jpg"],
+  author: { "@type": "Organization", name: "LadhaQuest", url: "https://www.ladhaquest.com" },
+  description: "West African melon-seed soup.",
+  recipeYield: "6 servings",
+  recipeIngredient: ["egusi", "palm oil", "spinach"],
+  recipeInstructions: [{ "@type": "HowToStep", position: 1, text: "Fry egusi until it forms a paste." }],
+  aggregateRating: {
+    "@type": "AggregateRating",
+    ratingValue: 4.6,
+    ratingCount: 12,
+    reviewCount: 12,
+    bestRating: 5,
+    worstRating: 1,
+  },
+  nutrition: {
+    "@type": "NutritionInformation",
+    calories: "450 calories",
+    proteinContent: "28 g",
+    carbohydrateContent: "12 g",
+    fatContent: "32 g",
+  },
 });
 
 // ── Fixture 3: Intentionally invalid — missing recipeIngredient ───────────

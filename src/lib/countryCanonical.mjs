@@ -8,6 +8,17 @@
 
 /** @typedef {{ slug: string, name: string, aliases: string[] }} CountryRecord */
 
+/**
+ * African hubs that stay indexable under /country/{slug}.
+ * Other COUNTRIES entries are alias maps only — their /country/* URLs
+ * redirect to /countries so Google does not enrich off-brand Recipe items
+ * (e.g. Halloumi Fries on /country/cyprus).
+ */
+export const INDEXABLE_AFRICAN_COUNTRY_SLUGS = new Set([
+  "cape-verde",
+  "sao-tome-and-principe",
+]);
+
 /** @type {CountryRecord[]} */
 export const COUNTRIES = [
   // African island / Lusophone aliases (keep one indexable hub each).
@@ -60,6 +71,11 @@ export const COUNTRIES = [
   { slug: "venezuela", name: "Venezuela", aliases: ["VE", "Ve"] },
   { slug: "vietnam", name: "Vietnam", aliases: ["VN", "Vn"] },
 ];
+
+/** @type {Set<string>} */
+const nonAfricanCountryHubs = new Set(
+  COUNTRIES.map((c) => c.slug).filter((slug) => !INDEXABLE_AFRICAN_COUNTRY_SLUGS.has(slug))
+);
 
 /**
  * Labels that are not a single place. They produced near-empty country pages
@@ -129,26 +145,44 @@ for (const country of COUNTRIES) {
 
 /**
  * Preferred country slug, or null when the slug should not be an indexable page.
- * Unknown place-like slugs pass through unchanged.
+ * Unknown place-like African slugs pass through unchanged.
+ * Non-African hub labels (cyprus, italy, …) return null so they collapse to /countries.
  * @param {string} slug
  * @returns {string | null}
  */
 export function canonicalCountrySlug(slug) {
   const s = toCountrySlug(slug);
   if (!s || nonPlace.has(s)) return null;
+  const canonical = aliasToCanonical.get(s) || s;
+  if (nonAfricanCountryHubs.has(canonical)) return null;
+  return canonical;
+}
+
+/** Display helper that still resolves aliases even for non-indexable hubs. */
+function resolvedCountrySlug(slug) {
+  const s = toCountrySlug(slug);
+  if (!s || nonPlace.has(s)) return s;
   return aliasToCanonical.get(s) || s;
 }
 
 /** @param {string} slug */
 export function countryDisplayName(slug) {
-  const canonical = canonicalCountrySlug(slug) || toCountrySlug(slug);
-  return displayBySlug.get(canonical) || titleCaseSlug(canonical);
+  const resolved = resolvedCountrySlug(slug) || toCountrySlug(slug);
+  return displayBySlug.get(resolved) || titleCaseSlug(resolved);
 }
 
 /** Raw `recipes.country` values that belong on this canonical page. @param {string} slug */
 export function countryQueryNames(slug) {
   const canonical = canonicalCountrySlug(slug);
-  if (!canonical) return [];
+  if (!canonical) {
+    // Still allow query names for known non-African labels (admin/tools), but
+    // indexable pages never call this for those hubs after redirect.
+    const resolved = resolvedCountrySlug(slug);
+    if (!resolved) return [];
+    const listed = queryNamesBySlug.get(resolved);
+    if (listed) return listed;
+    return [countryDisplayName(resolved)];
+  }
   const listed = queryNamesBySlug.get(canonical);
   if (listed) return listed;
   return [countryDisplayName(canonical)];
@@ -184,8 +218,8 @@ export function facetCountryLabel(rawCountryName) {
 
 /** @param {string} a @param {string} b */
 export function sameCountry(a, b) {
-  const sa = canonicalCountrySlug(toCountrySlug(a));
-  const sb = canonicalCountrySlug(toCountrySlug(b));
+  const sa = resolvedCountrySlug(toCountrySlug(a));
+  const sb = resolvedCountrySlug(toCountrySlug(b));
   if (sa && sb) return sa === sb;
   return String(a || "").trim().toLowerCase() === String(b || "").trim().toLowerCase();
 }
@@ -198,11 +232,24 @@ export function listCanonicalRedirects() {
   /** @type {{ from: string, to: string }[]} */
   const redirects = [{ from: "/index.html", to: "/" }];
   const seen = new Set(redirects.map((r) => r.from));
+
+  // Non-African hubs + their aliases → /countries (Africa-first crawl surface).
+  for (const slug of nonAfricanCountryHubs) {
+    const from = `/country/${slug}`;
+    if (!seen.has(from)) {
+      seen.add(from);
+      redirects.push({ from, to: "/countries" });
+    }
+  }
   for (const [alias, slug] of aliasToCanonical) {
     const from = `/country/${alias}`;
     if (seen.has(from)) continue;
     seen.add(from);
-    redirects.push({ from, to: `/country/${slug}` });
+    if (nonAfricanCountryHubs.has(slug)) {
+      redirects.push({ from, to: "/countries" });
+    } else {
+      redirects.push({ from, to: `/country/${slug}` });
+    }
   }
   for (const slug of NON_PLACE_COUNTRY_SLUGS) {
     const from = `/country/${slug}`;

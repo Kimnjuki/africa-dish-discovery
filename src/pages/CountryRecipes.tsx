@@ -135,17 +135,22 @@ const CountryRecipes = () => {
     [recipes, activeCategory]
   );
 
+  // Use ItemList/ListItem — not nested Recipe nodes. Incomplete Recipe entities on
+  // country hubs trigger Google enrichment noise (aggregateRating, nutrition, etc.).
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
     name: `${country} Recipes`,
     about: { "@type": "Country", name: country },
-    hasPart: recipes.slice(0, 20).map(r => ({
-      "@type": "Recipe",
-      name: r.name,
-      url: `https://www.ladhaquest.com/recipe/${r.slug}`,
-      image: r.image_url || undefined,
-    })),
+    mainEntity: {
+      "@type": "ItemList",
+      itemListElement: recipes.slice(0, 20).map((r, i) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        name: r.name,
+        url: `https://www.ladhaquest.com/recipe/${r.slug}`,
+      })),
+    },
   };
 
   if (needsRedirect) {

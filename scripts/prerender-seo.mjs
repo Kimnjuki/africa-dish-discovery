@@ -12,6 +12,7 @@ import { resolveRecipeSeo, toCanonicalUrl } from "../src/lib/recipeSeoOverrides.
 import { getRecipeSeoEnrichment } from "../src/lib/recipeSeoEnrichment.mjs";
 import { ATLAS_FAQS, ATLAS_SEO, ATLAS_WINNER_CLUSTERS } from "../src/lib/atlasSeo.mjs";
 import { recipeSchemaImageList, toAbsoluteImageUrl } from "../src/lib/recipeSchemaImages.mjs";
+import { buildRecipeNutrition } from "../src/lib/recipeSchemaNutrition.mjs";
 import { getHubSeoContent } from "../src/lib/hubSeoContent.mjs";
 import { SEO_PILLARS } from "../src/lib/seoPillars.mjs";
 import { COMPARISON_GUIDES } from "../src/lib/comparisonGuides.mjs";
@@ -167,7 +168,7 @@ async function fetchAfricanRecipes() {
   const rows = [];
   while (true) {
     const res = await fetch(
-      `${url}/rest/v1/recipes?select=slug,name,summary,brief_description,country,image_url,prep_time,cook_time,servings,ingredients,steps,cuisine_type,category,updated_at,created_at,is_african,continent&or=(is_african.eq.true,continent.eq.Africa)&slug=not.is.null&order=slug.asc&offset=${from}&limit=${pageSize}`,
+      `${url}/rest/v1/recipes?select=id,slug,name,summary,brief_description,country,image_url,prep_time,cook_time,servings,ingredients,steps,cuisine_type,category,calories,protein,carbs,fats,updated_at,created_at,is_african,continent&or=(is_african.eq.true,continent.eq.Africa)&slug=not.is.null&order=slug.asc&offset=${from}&limit=${pageSize}`,
       {
         headers: {
           apikey: key,
@@ -184,6 +185,41 @@ async function fetchAfricanRecipes() {
     from += pageSize;
   }
   return rows;
+}
+
+/** Map recipe_id → { average, count } from real community ratings only. */
+async function fetchRatingsByRecipeId() {
+  const pageSize = 1000;
+  let from = 0;
+  const map = new Map();
+  while (true) {
+    const res = await fetch(
+      `${url}/rest/v1/recipe_ratings_summary?select=recipe_id,average_rating,total_reviews&total_reviews=gt.0&offset=${from}&limit=${pageSize}`,
+      {
+        headers: {
+          apikey: key,
+          Authorization: `Bearer ${key}`,
+          Range: `${from}-${from + pageSize - 1}`,
+        },
+      }
+    );
+    if (!res.ok) {
+      console.warn(`prerender-seo: ratings fetch ${res.status} — continuing without aggregateRating`);
+      return map;
+    }
+    const batch = await res.json();
+    if (!Array.isArray(batch) || !batch.length) break;
+    for (const row of batch) {
+      const count = Number(row.total_reviews) || 0;
+      const average = Number(row.average_rating) || 0;
+      if (row.recipe_id && count > 0 && average > 0) {
+        map.set(row.recipe_id, { average, count });
+      }
+    }
+    if (batch.length < pageSize) break;
+    from += pageSize;
+  }
+  return map;
 }
 
 async function fetchDishes() {
@@ -270,7 +306,7 @@ function clipMeta(text, max = 155) {
   return `${(cut > 60 ? sliced.slice(0, cut) : sliced).trim()}…`;
 }
 
-function injectMeta(html, recipe) {
+function injectMeta(html, recipe, rating = null) {
   const seo = resolveRecipeSeo({
     slug: recipe.slug,
     name: recipe.name,
@@ -324,6 +360,21 @@ function injectMeta(html, recipe) {
     dateModified: recipe.updated_at || recipe.created_at || undefined,
   };
 
+  const nutrition = buildRecipeNutrition(recipe);
+  if (nutrition) schema.nutrition = nutrition;
+
+  // Only emit aggregateRating from real community reviews — never invent scores.
+  if (rating && rating.count > 0 && rating.average > 0) {
+    schema.aggregateRating = {
+      "@type": "AggregateRating",
+      ratingValue: Number(rating.average.toFixed(2)),
+      ratingCount: rating.count,
+      reviewCount: rating.count,
+      bestRating: 5,
+      worstRating: 1,
+    };
+  }
+
   const enrichment = getRecipeSeoEnrichment(recipe.slug);
   const faqBlock =
     enrichment?.faqs?.length > 0
@@ -362,10 +413,21 @@ function injectMeta(html, recipe) {
         }
       : null;
 
+  const nutritionBlock = nutrition
+    ? `<h2>Nutrition (estimated per serving)</h2>
+    <ul>
+      ${nutrition.calories ? `<li>Calories: ${escapeHtml(String(nutrition.calories).replace(/ calories$/i, ""))}</li>` : ""}
+      ${nutrition.proteinContent ? `<li>Protein: ${escapeHtml(nutrition.proteinContent)}</li>` : ""}
+      ${nutrition.carbohydrateContent ? `<li>Carbs: ${escapeHtml(nutrition.carbohydrateContent)}</li>` : ""}
+      ${nutrition.fatContent ? `<li>Fat: ${escapeHtml(nutrition.fatContent)}</li>` : ""}
+    </ul>`
+    : "";
+
   const noscript = `<noscript>
   <article>
     <p>${escapeHtml(description)}</p>
     <p><strong>Country:</strong> ${escapeHtml(recipe.country || "Africa")}</p>
+    ${nutritionBlock}
     <h2>Ingredients</h2>
     <ul>${ingredients.map((i) => `<li>${escapeHtml(i)}</li>`).join("")}</ul>
     <h2>Method</h2>
@@ -828,16 +890,24 @@ let written = 0;
 let countryCount = 0;
 let dishCount = 0;
 let dishRedirectCount = 0;
+let recipesWithRatings = 0;
+let recipesWithNutrition = 0;
 if (!url || !key) {
   console.warn("prerender-seo: no Supabase credentials — skipping recipe and country shells");
 } else {
   try {
-    const recipes = await fetchAfricanRecipes();
+    const [recipes, ratingsById] = await Promise.all([
+      fetchAfricanRecipes(),
+      fetchRatingsByRecipeId(),
+    ]);
     const recipeSlugSet = new Set(recipes.map((r) => r.slug).filter(Boolean));
     const countries = new Map();
     for (const recipe of recipes) {
       if (!recipe.slug) continue;
-      publishHtml(`recipe/${recipe.slug}`, injectMeta(baseHtml, recipe));
+      const rating = ratingsById.get(recipe.id) || null;
+      if (rating) recipesWithRatings++;
+      if (buildRecipeNutrition(recipe)) recipesWithNutrition++;
+      publishHtml(`recipe/${recipe.slug}`, injectMeta(baseHtml, recipe, rating));
       written++;
       const name = String(recipe.country || "").trim();
       if (!name) continue;
@@ -944,6 +1014,8 @@ console.log(
       prerenderedHubs: hubCount,
       prerenderedCountries: countryCount,
       prerenderedRecipes: written,
+      recipesWithAggregateRating: recipesWithRatings,
+      recipesWithNutrition,
       prerenderedDishes: dishCount,
       dishRecipeRedirects: dishRedirectCount,
       output: "dist and public HTML shells",

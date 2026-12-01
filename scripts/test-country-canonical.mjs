@@ -14,7 +14,6 @@ import {
   listCanonicalRedirects,
   sameCountry,
 } from "../src/lib/countryCanonical.mjs";
-import { canonicalForFacetUrl } from "../src/lib/facetIndexation.ts";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const nginx = readFileSync(resolve(root, "nginx.conf"), "utf8");
@@ -26,25 +25,32 @@ function assert(cond, message) {
   }
 }
 
-assert(canonicalCountrySlug("it") === "italy", "it → italy");
-assert(canonicalCountrySlug("usa") === "united-states", "usa → united-states");
-assert(canonicalCountrySlug("us") === "united-states", "us → united-states");
-assert(canonicalCountrySlug("italy") === "italy", "italy stays italy");
+assert(canonicalCountrySlug("it") === null, "it is non-African → not indexable");
+assert(canonicalCountrySlug("usa") === null, "usa is non-African → not indexable");
+assert(canonicalCountrySlug("cyprus") === null, "cyprus is non-African → not indexable");
+assert(canonicalCountrySlug("cy") === null, "cy collapses with cyprus → not indexable");
+assert(canonicalCountrySlug("italy") === null, "italy is non-African → not indexable");
 assert(canonicalCountrySlug("greece-usa") === null, "fusion labels are not indexable");
-assert(canonicalCountrySlug("el-salvador") === "el-salvador", "real countries pass through");
+assert(canonicalCountrySlug("nigeria") === "nigeria", "African countries stay indexable");
+assert(canonicalCountrySlug("cape-verde") === "cape-verde", "African island hubs stay indexable");
+assert(canonicalCountrySlug("el-salvador") === "el-salvador", "unknown place-like slugs pass through");
 assert(countryDisplayName("it") === "Italy", "display name for alias slug");
-assert(countryPath("USA") === "/country/united-states", "country path uses the full slug");
+assert(countryPath("USA") === "/countries", "non-African country path collapses to index");
+assert(countryPath("Cyprus") === "/countries", "cyprus path collapses to index");
+assert(countryPath("Nigeria") === "/country/nigeria", "African country path stays on hub");
 assert(countryPath("Greece USA") === "/countries", "fusion labels link to the country index");
 assert(countryQueryNames("italy").includes("Italy"), "Italy query includes Italy");
 assert(countryQueryNames("italy").includes("IT"), "Italy query includes IT");
 assert(sameCountry("IT", "Italy"), "IT and Italy are the same country");
 assert(!sameCountry("Italy", "France"), "Italy and France stay distinct");
-assert(facetCountryLabel("USA") === "United States", "facet label collapses USA");
-
-const facet = canonicalForFacetUrl(new URLSearchParams("country=IT"));
+assert(facetCountryLabel("USA") === "USA", "non-indexable facet keeps raw label");
 assert(
-  facet === "https://www.ladhaquest.com/recipe-index?country=Italy",
-  `facet canonical collapses IT, got ${facet}`
+  redirectsHave(listCanonicalRedirects(), "/country/cyprus", "/countries"),
+  "cyprus redirects to /countries"
+);
+assert(
+  redirectsHave(listCanonicalRedirects(), "/country/cy", "/countries"),
+  "cy redirects to /countries"
 );
 
 const redirects = listCanonicalRedirects();
@@ -54,6 +60,10 @@ for (const redirect of redirects) {
   const to = redirect.to.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   const re = new RegExp(`${from}\\s+${to}\\s*;`);
   assert(re.test(nginx), `nginx missing ${redirect.from} → ${redirect.to}`);
+}
+
+function redirectsHave(list, from, to) {
+  return list.some((r) => r.from === from && r.to === to);
 }
 
 assert(nginx.includes("location @spa"), "SPA fallback is a named location");

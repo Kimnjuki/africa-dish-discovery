@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+import { useState, useEffect, useMemo } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -10,7 +10,6 @@ import { NutritionBadge } from "@/components/NutritionBadge";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { EnhancedRecipePreparation } from "@/components/enhanced/EnhancedRecipePreparation";
-import { RecipeSchema } from "@/components/seo/RecipeSchema";
 import { PageMeta } from "@/components/seo/PageMeta";
 import { AdvancedSearch } from "@/components/search/AdvancedSearch";
 import RecipeImagePlaceholder from "@/components/RecipeImagePlaceholder";
@@ -67,6 +66,26 @@ const Recipes = () => {
     setFilteredRecipes(results);
     setAiEnhanced(isAiEnhanced);
   };
+
+  // Hub pages must not emit full Recipe JSON-LD (missing ratings/instructions).
+  // Point crawlers at canonical recipe URLs via ItemList instead.
+  const itemListJsonLd = useMemo(() => {
+    if (filteredRecipes.length === 0) return null;
+    return {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      name: "African Recipes",
+      mainEntity: {
+        "@type": "ItemList",
+        itemListElement: filteredRecipes.slice(0, 30).map((r, i) => ({
+          "@type": "ListItem",
+          position: i + 1,
+          name: r.name,
+          url: `https://www.ladhaquest.com/recipe/${r.slug || toSlug(r.name)}`,
+        })),
+      },
+    };
+  }, [filteredRecipes]);
 
   const fetchRecipes = async () => {
     try {
@@ -196,6 +215,12 @@ const Recipes = () => {
         keywords="african recipes, nigerian jollof rice, ghanaian fufu, ethiopian injera, kenyan nyama choma, african food, west african recipes, east african cuisine"
         canonical="https://www.ladhaquest.com/recipes"
       />
+      {itemListJsonLd && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListJsonLd) }}
+        />
+      )}
       <Navigation />
       
       {/* Header with Hero Image */}
@@ -247,7 +272,6 @@ const Recipes = () => {
                 const href = `/recipe/${recipe.slug || toSlug(recipe.name)}`;
                 return (
                 <Card key={recipe.id} className="group relative hover:shadow-warm transition-all duration-300 overflow-hidden">
-                  <RecipeSchema recipe={recipe} />
                   <div className="relative">
                     <Link to={href} className="block">
                       <RecipeImagePlaceholder

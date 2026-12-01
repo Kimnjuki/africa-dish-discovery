@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import type { IngredientValue, StepValue } from "@/types/content";
 import { recipeSchemaImageList } from "@/lib/recipeSchemaImages";
+import { buildRecipeNutrition } from "@/lib/recipeSchemaNutrition";
 
 export interface RecipeSchemaRating {
   average: number;
@@ -88,24 +89,6 @@ function buildKeywords(recipe: RecipeSchemaProps["recipe"]): string {
   return unique.slice(0, 24).join(", ");
 }
 
-function buildNutrition(recipe: RecipeSchemaProps["recipe"]) {
-  if (
-    recipe.calories == null &&
-    recipe.protein == null &&
-    recipe.carbs == null &&
-    recipe.fats == null
-  ) {
-    return undefined;
-  }
-  return {
-    "@type": "NutritionInformation",
-    ...(recipe.calories != null ? { calories: `${recipe.calories} calories` } : {}),
-    ...(recipe.protein != null ? { proteinContent: `${recipe.protein} g` } : {}),
-    ...(recipe.carbs != null ? { carbohydrateContent: `${recipe.carbs} g` } : {}),
-    ...(recipe.fats != null ? { fatContent: `${recipe.fats} g` } : {}),
-  };
-}
-
 function suitableForDiet(tags?: string[] | null): string[] | undefined {
   if (!tags?.length) return undefined;
   const map: Record<string, string> = {
@@ -190,7 +173,7 @@ export const RecipeSchema = ({
             url: slug ? `${siteOrigin}/recipe/${slug}#step${index + 1}` : undefined,
           }))
         : [],
-      nutrition: buildNutrition(recipe),
+      nutrition: buildRecipeNutrition(recipe),
       suitableForDiet: suitableForDiet(recipe.dietary_tags),
       isAccessibleForFree: true,
       mainEntityOfPage: slug ? `${siteOrigin}/recipe/${slug}` : undefined,
@@ -200,6 +183,7 @@ export const RecipeSchema = ({
       schema.aggregateRating = {
         "@type": "AggregateRating",
         ratingValue: Number(rating.average.toFixed(2)),
+        ratingCount: rating.count,
         reviewCount: rating.count,
         bestRating: 5,
         worstRating: 1,
