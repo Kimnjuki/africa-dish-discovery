@@ -305,7 +305,12 @@ function writeDishRecipeRedirectMap(pairs) {
     .map(([dishPath, recipePath]) => `    ${dishPath}    ${recipePath};`)
     .join("\n");
   const block = `${start}
-map $lq_canon_path $lq_dish_recipe_redirect {
+# Use decoded $uri (not $request_uri) so UTF-8 dish slugs match map keys.
+map $uri $lq_dish_path {
+    ~^(?<path>.+)/$  $path;
+    default          $uri;
+}
+map $lq_dish_path $lq_dish_recipe_redirect {
     default "";
 ${lines}
 }
