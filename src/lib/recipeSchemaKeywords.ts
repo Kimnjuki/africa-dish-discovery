@@ -1,0 +1,13 @@
+import { buildRecipeKeywords as buildRecipeKeywordsJs } from "./recipeSchemaKeywords.mjs";
+
+export function buildRecipeKeywords(recipe: {
+  name?: string | null;
+  country?: string | null;
+  ethnic_group?: string | null;
+  tags?: unknown;
+  dietary_tags?: unknown;
+  occasion_tags?: unknown;
+  local_names?: unknown;
+}): string {
+  return buildRecipeKeywordsJs(recipe);
+}

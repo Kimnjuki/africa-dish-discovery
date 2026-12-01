@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import type { IngredientValue, StepValue } from "@/types/content";
 import { recipeSchemaImageList, toAbsoluteImageUrl } from "@/lib/recipeSchemaImages";
+import { buildRecipeKeywords } from "@/lib/recipeSchemaKeywords";
 import { buildRecipeNutrition } from "@/lib/recipeSchemaNutrition";
 
 export interface RecipeSchemaRating {
@@ -74,21 +75,6 @@ function stepText(step: StepValue): string {
   return String(step.instruction || step.text || step.description || step.name || "");
 }
 
-function buildKeywords(recipe: RecipeSchemaProps["recipe"]): string {
-  const parts = [
-    ...(recipe.tags || []),
-    ...(recipe.dietary_tags || []),
-    ...(recipe.occasion_tags || []),
-    ...(recipe.local_names || []),
-    recipe.ethnic_group || "",
-    recipe.country ? `${recipe.country} cuisine` : "",
-    "african recipes",
-    recipe.name,
-  ].filter(Boolean);
-  const unique = [...new Set(parts.map((p) => String(p).trim().toLowerCase()).filter(Boolean))];
-  return unique.slice(0, 24).join(", ");
-}
-
 function suitableForDiet(tags?: string[] | null): string[] | undefined {
   if (!tags?.length) return undefined;
   const map: Record<string, string> = {
@@ -156,7 +142,7 @@ export const RecipeSchema = ({
         `Authentic ${recipe.country || "African"} recipe for ${recipe.name}`,
       recipeCuisine: recipe.cuisine_type || recipe.country || "African",
       recipeCategory: recipe.category || "Main Course",
-      keywords: buildKeywords(recipe),
+      keywords: buildRecipeKeywords(recipe),
       recipeYield: `${recipe.servings || 4} servings`,
       prepTime: toIsoDuration(prep),
       cookTime: toIsoDuration(cook),

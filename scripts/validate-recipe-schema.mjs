@@ -83,6 +83,12 @@ function validateRecipeSchema(label, schema) {
     "description is present (recommended)"
   );
 
+  // keywords (recommended enrichment)
+  assert(
+    typeof schema.keywords === "string" && schema.keywords.trim().length > 0,
+    "keywords is present (recommended)"
+  );
+
   // aggregateRating is optional — only validate shape when present (never invent ratings).
   if (schema.aggregateRating) {
     const ar = schema.aggregateRating;
@@ -121,6 +127,7 @@ validateRecipeSchema("Minimal — Organization author", {
     url: "https://www.ladhaquest.com",
   },
   description: "Classic West African Jollof Rice cooked with tomatoes and spices.",
+  keywords: "jollof rice, nigeria cuisine, african recipes",
   recipeYield: "4 servings",
   recipeIngredient: ["2 cups long-grain rice", "1 cup tomato purée", "1 onion"],
   recipeInstructions: [
@@ -142,6 +149,7 @@ validateRecipeSchema("Person author", {
     url: "https://www.ladhaquest.com/creators/amara-tesfaye",
   },
   description: "Traditional Ethiopian sourdough flatbread made from teff flour.",
+  keywords: "injera, ethiopia cuisine, african recipes",
   recipeYield: "8 pieces",
   recipeIngredient: ["2 cups teff flour", "2 cups water", "1/2 tsp salt"],
   recipeInstructions: [
@@ -158,6 +166,7 @@ validateRecipeSchema("With aggregateRating", {
   image: ["https://www.ladhaquest.com/images/egusi.jpg"],
   author: { "@type": "Organization", name: "LadhaQuest", url: "https://www.ladhaquest.com" },
   description: "West African melon-seed soup.",
+  keywords: "egusi soup, nigeria cuisine, african recipes",
   recipeYield: "6 servings",
   recipeIngredient: ["egusi", "palm oil", "spinach"],
   recipeInstructions: [{ "@type": "HowToStep", position: 1, text: "Fry egusi until it forms a paste.", image: "https://www.ladhaquest.com/images/egusi.jpg" }],
@@ -188,6 +197,7 @@ try {
     image: ["https://www.ladhaquest.com/images/egusi.jpg"],
     author: { "@type": "Organization", name: "LadhaQuest" },
     description: "Rich Nigerian soup.",
+    keywords: "egusi soup, african recipes",
     recipeYield: "6 servings",
     // recipeIngredient intentionally missing
     recipeInstructions: [{ "@type": "HowToStep", position: 1, text: "Fry egusi seeds.", image: "https://www.ladhaquest.com/images/egusi.jpg" }],

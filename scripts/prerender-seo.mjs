@@ -12,6 +12,7 @@ import { resolveRecipeSeo, toCanonicalUrl } from "../src/lib/recipeSeoOverrides.
 import { getRecipeSeoEnrichment } from "../src/lib/recipeSeoEnrichment.mjs";
 import { ATLAS_FAQS, ATLAS_SEO, ATLAS_WINNER_CLUSTERS } from "../src/lib/atlasSeo.mjs";
 import { recipeSchemaImageList, toAbsoluteImageUrl } from "../src/lib/recipeSchemaImages.mjs";
+import { buildRecipeKeywords } from "../src/lib/recipeSchemaKeywords.mjs";
 import { buildRecipeNutrition } from "../src/lib/recipeSchemaNutrition.mjs";
 import { getHubSeoContent } from "../src/lib/hubSeoContent.mjs";
 import { SEO_PILLARS } from "../src/lib/seoPillars.mjs";
@@ -168,7 +169,8 @@ async function fetchAfricanRecipes() {
   const rows = [];
   while (true) {
     const res = await fetch(
-      `${url}/rest/v1/recipes?select=id,slug,name,summary,brief_description,country,image_url,prep_time,cook_time,servings,ingredients,steps,cuisine_type,category,calories,protein,carbs,fats,updated_at,created_at,is_african,continent&or=(is_african.eq.true,continent.eq.Africa)&slug=not.is.null&order=slug.asc&offset=${from}&limit=${pageSize}`,
+      // local_names / ethnic_group live on dishes, not recipes — omit to avoid HTTP 400.
+      `${url}/rest/v1/recipes?select=id,slug,name,summary,brief_description,country,image_url,prep_time,cook_time,servings,ingredients,steps,cuisine_type,category,calories,protein,carbs,fats,tags,dietary_tags,occasion_tags,updated_at,created_at,is_african,continent&or=(is_african.eq.true,continent.eq.Africa)&slug=not.is.null&order=slug.asc&offset=${from}&limit=${pageSize}`,
       {
         headers: {
           apikey: key,
@@ -353,6 +355,7 @@ function injectMeta(html, recipe, rating = null) {
       // Google recommends image or video on HowToStep; use recipe hero when no step photo.
       image: image,
     })),
+    keywords: buildRecipeKeywords(recipe),
     author: { "@type": "Organization", name: "LadhaQuest", url: site },
     publisher: { "@type": "Organization", name: "LadhaQuest", url: site },
     url: canonical,
