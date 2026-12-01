@@ -350,6 +350,8 @@ function injectMeta(html, recipe, rating = null) {
       name: `Step ${i + 1}`,
       text,
       url: `${canonical}#step${i + 1}`,
+      // Google recommends image or video on HowToStep; use recipe hero when no step photo.
+      image: image,
     })),
     author: { "@type": "Organization", name: "LadhaQuest", url: site },
     publisher: { "@type": "Organization", name: "LadhaQuest", url: site },

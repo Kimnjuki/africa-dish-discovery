@@ -62,6 +62,18 @@ function validateRecipeSchema(label, schema) {
     Array.isArray(schema.recipeInstructions) && schema.recipeInstructions.length > 0;
   assert(hasInstructions, "recipeInstructions is a non-empty array");
 
+  // Google recommends image or video on each HowToStep (non-critical enrichment).
+  if (hasInstructions) {
+    for (const step of schema.recipeInstructions) {
+      const hasMedia =
+        (typeof step.image === "string" && step.image.trim().length > 0) ||
+        (Array.isArray(step.image) && step.image.length > 0) ||
+        (typeof step.video === "string" && step.video.trim().length > 0) ||
+        (step.video && typeof step.video === "object");
+      assert(hasMedia, "each HowToStep has image or video (recommended)");
+    }
+  }
+
   // recipeYield (recommended)
   assert(schema.recipeYield != null, "recipeYield is present (recommended)");
 
@@ -112,9 +124,9 @@ validateRecipeSchema("Minimal — Organization author", {
   recipeYield: "4 servings",
   recipeIngredient: ["2 cups long-grain rice", "1 cup tomato purée", "1 onion"],
   recipeInstructions: [
-    { "@type": "HowToStep", position: 1, text: "Fry onion until softened." },
-    { "@type": "HowToStep", position: 2, text: "Add tomato purée and simmer." },
-    { "@type": "HowToStep", position: 3, text: "Add rice and stock, cook covered." },
+    { "@type": "HowToStep", position: 1, text: "Fry onion until softened.", image: "https://www.ladhaquest.com/images/jollof.jpg" },
+    { "@type": "HowToStep", position: 2, text: "Add tomato purée and simmer.", image: "https://www.ladhaquest.com/images/jollof.jpg" },
+    { "@type": "HowToStep", position: 3, text: "Add rice and stock, cook covered.", image: "https://www.ladhaquest.com/images/jollof.jpg" },
   ],
 });
 
@@ -133,8 +145,8 @@ validateRecipeSchema("Person author", {
   recipeYield: "8 pieces",
   recipeIngredient: ["2 cups teff flour", "2 cups water", "1/2 tsp salt"],
   recipeInstructions: [
-    { "@type": "HowToStep", position: 1, text: "Mix teff flour with water and ferment for 2–3 days." },
-    { "@type": "HowToStep", position: 2, text: "Cook on a large flat pan." },
+    { "@type": "HowToStep", position: 1, text: "Mix teff flour with water and ferment for 2–3 days.", image: "https://www.ladhaquest.com/images/injera.jpg" },
+    { "@type": "HowToStep", position: 2, text: "Cook on a large flat pan.", image: "https://www.ladhaquest.com/images/injera.jpg" },
   ],
 });
 
@@ -148,7 +160,7 @@ validateRecipeSchema("With aggregateRating", {
   description: "West African melon-seed soup.",
   recipeYield: "6 servings",
   recipeIngredient: ["egusi", "palm oil", "spinach"],
-  recipeInstructions: [{ "@type": "HowToStep", position: 1, text: "Fry egusi until it forms a paste." }],
+  recipeInstructions: [{ "@type": "HowToStep", position: 1, text: "Fry egusi until it forms a paste.", image: "https://www.ladhaquest.com/images/egusi.jpg" }],
   aggregateRating: {
     "@type": "AggregateRating",
     ratingValue: 4.6,
@@ -178,7 +190,7 @@ try {
     description: "Rich Nigerian soup.",
     recipeYield: "6 servings",
     // recipeIngredient intentionally missing
-    recipeInstructions: [{ "@type": "HowToStep", position: 1, text: "Fry egusi seeds." }],
+    recipeInstructions: [{ "@type": "HowToStep", position: 1, text: "Fry egusi seeds.", image: "https://www.ladhaquest.com/images/egusi.jpg" }],
   };
 
   // Count how many fields would fail

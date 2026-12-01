@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 import type { IngredientValue, StepValue } from "@/types/content";
-import { recipeSchemaImageList } from "@/lib/recipeSchemaImages";
+import { recipeSchemaImageList, toAbsoluteImageUrl } from "@/lib/recipeSchemaImages";
 import { buildRecipeNutrition } from "@/lib/recipeSchemaNutrition";
 
 export interface RecipeSchemaRating {
@@ -165,13 +165,26 @@ export const RecipeSchema = ({
         ? recipe.ingredients.map(ingredientText).filter(Boolean)
         : [],
       recipeInstructions: Array.isArray(recipe.steps)
-        ? recipe.steps.map((step, index) => ({
-            "@type": "HowToStep",
-            position: index + 1,
-            name: `Step ${index + 1}`,
-            text: stepText(step),
-            url: slug ? `${siteOrigin}/recipe/${slug}#step${index + 1}` : undefined,
-          }))
+        ? recipe.steps.map((step, index) => {
+            const stepObj =
+              step && typeof step === "object"
+                ? (step as { image?: string; image_url?: string })
+                : null;
+            const stepImage = toAbsoluteImageUrl(
+              stepObj?.image || stepObj?.image_url || recipe.image_url,
+              siteOrigin
+            );
+            return {
+              "@type": "HowToStep",
+              position: index + 1,
+              name: `Step ${index + 1}`,
+              text: stepText(step),
+              url: slug ? `${siteOrigin}/recipe/${slug}#step${index + 1}` : undefined,
+              // Recommended by Google for richer HowTo; use step photo when present,
+              // otherwise the recipe hero already shown on the page.
+              image: stepImage,
+            };
+          })
         : [],
       nutrition: buildRecipeNutrition(recipe),
       suitableForDiet: suitableForDiet(recipe.dietary_tags),
