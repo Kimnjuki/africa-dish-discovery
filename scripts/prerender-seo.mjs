@@ -50,18 +50,31 @@ function stripHtml(s) {
   return String(s || "").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
 }
 
+/** Format a single ingredient/step object into crawlable plain text. */
+function listItemText(item) {
+  if (typeof item === "string") return item.trim();
+  if (!item || typeof item !== "object") return "";
+
+  // HowTo / step shapes
+  const stepish = String(
+    item.text || item.instruction || item.description || ""
+  ).trim();
+  if (stepish) return stepish;
+
+  // Ingredient shapes: { item|name|ingredient, quantity|amount, unit }
+  const qty = item.quantity ?? item.amount;
+  const unit = item.unit ? ` ${item.unit}` : "";
+  const name = String(item.name || item.ingredient || item.item || "").trim();
+  if (qty != null && String(qty).trim() && name) {
+    return `${String(qty).trim()}${unit} ${name}`.trim();
+  }
+  return name;
+}
+
 function asList(value) {
   if (!value) return [];
   if (Array.isArray(value)) {
-    return value
-      .map((item) => {
-        if (typeof item === "string") return item.trim();
-        if (item && typeof item === "object") {
-          return String(item.text || item.name || item.instruction || item.description || "").trim();
-        }
-        return "";
-      })
-      .filter(Boolean);
+    return value.map(listItemText).filter(Boolean);
   }
   if (typeof value === "string") {
     try {
