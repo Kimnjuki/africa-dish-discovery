@@ -196,18 +196,42 @@ export const RecipeSchema = ({
     );
 
     const scriptId = `recipe-schema-${slug || recipe.name}`;
+
+    // Remove prerendered / duplicate Recipe JSON-LD first. Stale shells without
+    // nutrition|aggregateRating otherwise stay in the DOM and fail GSC validation
+    // even after this richer client schema is injected.
+    for (const el of Array.from(
+      document.querySelectorAll('script[type="application/ld+json"]')
+    )) {
+      if (el.id === scriptId) {
+        el.remove();
+        continue;
+      }
+      try {
+        const data = JSON.parse(el.textContent || "");
+        const nodes = Array.isArray(data) ? data : [data];
+        const isRecipe = nodes.some(
+          (n) =>
+            n &&
+            (n["@type"] === "Recipe" ||
+              (Array.isArray(n["@type"]) && n["@type"].includes("Recipe")))
+        );
+        if (isRecipe) el.remove();
+      } catch {
+        /* ignore non-JSON */
+      }
+    }
+
     const scriptTag = document.createElement("script");
     scriptTag.type = "application/ld+json";
     scriptTag.text = JSON.stringify(cleaned);
     scriptTag.id = scriptId;
-
-    document.getElementById(scriptId)?.remove();
     document.head.appendChild(scriptTag);
 
     return () => {
       document.getElementById(scriptId)?.remove();
     };
-  }, [recipe, rating, siteOrigin]);
+  }, [recipe, authorName, authorUrl, rating, siteOrigin]);
 
   return null;
 };

@@ -482,7 +482,7 @@ function injectMeta(html, recipe, rating = null) {
   out = out.replace(/<h1>[^<]*<\/h1>/i, `<h1>${escapeHtml(recipe.name)}</h1>`);
   out = out.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/i, "");
   const schemaScripts = [
-    `<script type="application/ld+json">${JSON.stringify(schema)}</script>`,
+    `<script type="application/ld+json" id="recipe-schema-${escapeHtml(recipe.slug || "")}">${JSON.stringify(schema)}</script>`,
     faqSchema
       ? `<script type="application/ld+json">${JSON.stringify(faqSchema)}</script>`
       : "",
