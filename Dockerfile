@@ -18,7 +18,7 @@ RUN npm config set registry https://registry.npmjs.org \
 COPY . .
 
 # Bump to force a clean builder layer when SEO shells must refresh.
-ARG LQ_SEO_BUILD_ID=2026-12-01-nutrition
+ARG LQ_SEO_BUILD_ID=2026-12-01-nutrition-v3
 RUN echo "lq-seo-build=${LQ_SEO_BUILD_ID}"
 
 # Optional: pass these as Coolify build-time args to refresh sitemaps/prerender.
@@ -50,6 +50,9 @@ FROM nginx:alpine
 RUN rm /etc/nginx/conf.d/default.conf
 COPY nginx.conf /etc/nginx/conf.d/default.conf
 COPY --from=builder /app/dist /usr/share/nginx/html
+# Baked SEO shells outside html/ so a sticky html volume cannot hide nutrition JSON-LD.
+COPY --from=builder /app/public/recipe /usr/share/nginx/seo-root/recipe
+RUN printf '%s\n' "lq-seo-build=2026-12-01-nutrition-v3" > /usr/share/nginx/html/version.txt
 
 EXPOSE 80
 

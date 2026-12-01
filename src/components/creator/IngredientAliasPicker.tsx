@@ -25,7 +25,7 @@ type Props = {
 
 function parseLine(line: string): { quantity: string; unit: string; name: string } {
   const trimmed = line.trim();
-  const m = trimmed.match(/^(\d+[\/\d.]*)\s*([a-zA-Z]+)?\s+(.+)$/);
+  const m = trimmed.match(/^(\d+[/\d.]*)\s*([a-zA-Z]+)?\s+(.+)$/);
   if (m) {
     return { quantity: m[1], unit: m[2] || "", name: m[3].trim() };
   }

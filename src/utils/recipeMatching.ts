@@ -699,7 +699,7 @@ export const findMatchingRecipes = (
   const expanded = expandPantryIngredients(userIngredients);
   const pantrySize = expanded.length;
 
-  let results = allRecipes
+  const results = allRecipes
     .map((recipe) => {
       const match = calculateRecipeMatch(expanded, recipe);
       const { blocked, reasons } = recipeViolatesConstraints(recipe, opts.constraints);
