@@ -12,7 +12,9 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          # Node 22+ supports --experimental-strip-types used by npm test:* scripts.
+          # GitHub has been forcing Node 24 onto node-20 requests, which breaks those flags.
+          node-version: "22"
           cache: npm
       - run: npm ci
       - run: npm run lint
