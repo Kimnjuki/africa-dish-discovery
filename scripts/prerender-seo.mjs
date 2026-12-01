@@ -14,6 +14,7 @@ import { ATLAS_FAQS, ATLAS_SEO, ATLAS_WINNER_CLUSTERS } from "../src/lib/atlasSe
 import { recipeSchemaImageList, toAbsoluteImageUrl } from "../src/lib/recipeSchemaImages.mjs";
 import { buildRecipeKeywords } from "../src/lib/recipeSchemaKeywords.mjs";
 import { buildRecipeNutrition } from "../src/lib/recipeSchemaNutrition.mjs";
+import { resolveRecipeTimes, toIsoDuration } from "../src/lib/recipeSchemaTimes.mjs";
 import { getHubSeoContent } from "../src/lib/hubSeoContent.mjs";
 import { SEO_PILLARS } from "../src/lib/seoPillars.mjs";
 import { COMPARISON_GUIDES } from "../src/lib/comparisonGuides.mjs";
@@ -183,7 +184,7 @@ async function fetchAfricanRecipes() {
   while (true) {
     const res = await fetch(
       // local_names / ethnic_group live on dishes, not recipes — omit to avoid HTTP 400.
-      `${url}/rest/v1/recipes?select=id,slug,name,summary,brief_description,country,image_url,prep_time,cook_time,servings,ingredients,steps,cuisine_type,category,calories,protein,carbs,fats,tags,dietary_tags,occasion_tags,updated_at,created_at,is_african,continent&or=(is_african.eq.true,continent.eq.Africa)&slug=not.is.null&order=slug.asc&offset=${from}&limit=${pageSize}`,
+      `${url}/rest/v1/recipes?select=id,slug,name,summary,brief_description,country,image_url,prep_time,prep_time_minutes,cook_time,cook_time_minutes,servings,ingredients,steps,cuisine_type,category,calories,protein,carbs,fats,tags,dietary_tags,occasion_tags,updated_at,created_at,is_african,continent&or=(is_african.eq.true,continent.eq.Africa)&slug=not.is.null&order=slug.asc&offset=${from}&limit=${pageSize}`,
       {
         headers: {
           apikey: key,
@@ -342,9 +343,10 @@ function injectMeta(html, recipe, rating = null) {
   const image = images[0] || toAbsoluteImageUrl(null, site);
   const ingredients = asList(recipe.ingredients).slice(0, 40);
   const steps = asList(recipe.steps).slice(0, 30);
-  const prep = recipe.prep_time || 0;
-  const cook = recipe.cook_time || 0;
-  const total = prep || cook ? prep + cook : 0;
+  const times = resolveRecipeTimes(recipe);
+  const prepTime = toIsoDuration(times.prep);
+  const cookTime = toIsoDuration(times.cook, { allowZero: times.cookIsZero });
+  const totalTime = toIsoDuration(times.total);
 
   const schema = {
     "@context": "https://schema.org/",
@@ -355,9 +357,9 @@ function injectMeta(html, recipe, rating = null) {
     recipeCuisine: recipe.cuisine_type || recipe.country || "African",
     recipeCategory: recipe.category || "Main Course",
     recipeYield: `${recipe.servings || 4} servings`,
-    ...(prep ? { prepTime: `PT${prep}M` } : {}),
-    ...(cook ? { cookTime: `PT${cook}M` } : {}),
-    ...(total ? { totalTime: `PT${total}M` } : {}),
+    ...(prepTime ? { prepTime } : {}),
+    ...(cookTime ? { cookTime } : {}),
+    ...(totalTime ? { totalTime } : {}),
     recipeIngredient: ingredients,
     recipeInstructions: steps.map((text, i) => ({
       "@type": "HowToStep",

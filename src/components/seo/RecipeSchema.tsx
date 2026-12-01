@@ -3,6 +3,7 @@ import type { IngredientValue, StepValue } from "@/types/content";
 import { recipeSchemaImageList, toAbsoluteImageUrl } from "@/lib/recipeSchemaImages";
 import { buildRecipeKeywords } from "@/lib/recipeSchemaKeywords";
 import { buildRecipeNutrition } from "@/lib/recipeSchemaNutrition";
+import { resolveRecipeTimes, toIsoDuration } from "@/lib/recipeSchemaTimes";
 
 export interface RecipeSchemaRating {
   average: number;
@@ -26,7 +27,9 @@ interface RecipeSchemaProps {
     cuisine_type?: string | null;
     category?: string | null;
     prep_time?: number | null;
+    prep_time_minutes?: number | null;
     cook_time?: number | null;
+    cook_time_minutes?: number | null;
     servings?: number | null;
     difficulty?: string | null;
     ingredients?: IngredientValue[] | null;
@@ -54,11 +57,6 @@ interface RecipeSchemaProps {
   /** Only pass when real reviews exist — never invent ratings for SEO. */
   rating?: RecipeSchemaRating | null;
   siteOrigin?: string;
-}
-
-function toIsoDuration(minutes?: number | null): string | undefined {
-  if (!minutes || minutes <= 0) return undefined;
-  return `PT${Math.round(minutes)}M`;
 }
 
 function ingredientText(ing: IngredientValue): string {
@@ -102,10 +100,7 @@ export const RecipeSchema = ({
 }: RecipeSchemaProps) => {
   useEffect(() => {
     const slug = recipe.slug || "";
-    const prep = recipe.prep_time ?? undefined;
-    const cook = recipe.cook_time ?? undefined;
-    const total =
-      prep != null || cook != null ? (prep || 0) + (cook || 0) : undefined;
+    const times = resolveRecipeTimes(recipe);
 
     // Absolute multi-size URLs for Google Recipe Gallery CTR (never placeholder.svg).
     const images = recipeSchemaImageList(recipe.image_url, siteOrigin);
@@ -144,9 +139,9 @@ export const RecipeSchema = ({
       recipeCategory: recipe.category || "Main Course",
       keywords: buildRecipeKeywords(recipe),
       recipeYield: `${recipe.servings || 4} servings`,
-      prepTime: toIsoDuration(prep),
-      cookTime: toIsoDuration(cook),
-      totalTime: toIsoDuration(total),
+      prepTime: toIsoDuration(times.prep),
+      cookTime: toIsoDuration(times.cook, { allowZero: times.cookIsZero }),
+      totalTime: toIsoDuration(times.total),
       recipeIngredient: Array.isArray(recipe.ingredients)
         ? recipe.ingredients.map(ingredientText).filter(Boolean)
         : [],
