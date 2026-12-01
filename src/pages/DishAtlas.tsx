@@ -21,7 +21,7 @@ import RecipeImagePlaceholder from "@/components/RecipeImagePlaceholder";
 import { getCountryFlag } from "@/utils/countryFlags";
 import { ATLAS_FAQS, ATLAS_SEO, ATLAS_WINNER_CLUSTERS } from "@/lib/atlasSeo";
 import { toCanonicalUrl } from "@/lib/recipeSeoOverrides";
-import { Star, Trophy, Soup, Globe2, Map, HelpCircle, Sparkles } from "lucide-react";
+import { Star, Trophy, Soup, Globe2, Map as MapIcon, HelpCircle, Sparkles } from "lucide-react";
 
 interface AtlasRecipe {
   id: string;
@@ -395,7 +395,7 @@ const DishAtlas = () => {
           <div className="mt-12 flex flex-wrap items-center justify-center gap-3">
             <Button asChild variant="default">
               <Link to="/cuisine-map">
-                <Map className="mr-2 h-4 w-4" />
+                <MapIcon className="mr-2 h-4 w-4" />
                 Open the cuisine map
               </Link>
             </Button>
