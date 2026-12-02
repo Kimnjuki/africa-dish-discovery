@@ -398,7 +398,7 @@ const RecipeDetail = () => {
             name: recipe.name,
             image_url: recipe.image_url,
             video_url: recipe.video_url,
-            summary: recipe.summary;
+            summary: recipe.summary,
             brief_description: recipe.brief_description,
             country: recipe.country,
             cuisine_type: recipe.cuisine_type,
