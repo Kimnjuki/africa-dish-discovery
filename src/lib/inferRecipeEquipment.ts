@@ -43,6 +43,15 @@ export function inferRecipeEquipment(input: InferInput): InferredEquipment[] {
     out.push({ name, why, required });
   };
 
+  // Chile / chili oil
+  if (/\b(chile oil|chili oil|aleppo pepper)\b/.test(blob) && /\boil\b/.test(blob)) {
+    add("Heatproof glass jar", "Holds the pepper and garlic while hot oil is poured over.");
+    add("Small saucepan", "For heating the oil to shimmering.");
+    add("Instant-read thermometer", "Aim for about 350°F / 177°C.", false);
+    add("Long spoon", "Stir safely after pouring the hot oil.");
+    return out;
+  }
+
   // Yogurt / labne draining
   if (/\b(labne|labneh|strained yogurt|drain(?:ing)? the whey|cheesecloth)\b/.test(blob)) {
     add("Fine-mesh strainer or colander", "Holds the yogurt while whey drains.");
@@ -122,4 +131,42 @@ export function isStubMethodText(text: string | null | undefined): boolean {
   const t = text.trim().toLowerCase();
   if (t.length < 24) return true;
   return /follow recipe method as written|see (the )?cookbook|refer to (the )?book|as written in/.test(t);
+}
+
+const COOK_ACTION_RE =
+  /\b(add|heat|pour|stir|mix|cook|simmer|boil|fry|roast|bake|grill|drain|line|spoon|transfer|season|pat|fold|bring|blend|whisk|serve|remove|refrigerate|cover|warm|chop|dice|slice|mince|put|place|combine|toast|infuse)\b/i;
+
+/**
+ * Cookbook back-matter (acknowledgments, bios, publisher promos) sometimes
+ * got parsed as recipe steps. Drop those so cook mode stays kitchen-only.
+ */
+export function isNonCookingStepText(text: string | null | undefined): boolean {
+  if (!text) return true;
+  const raw = text.trim();
+  if (!raw) return true;
+  const t = raw.toLowerCase();
+
+  if (
+    /\b(thank you|thanks to|special thanks|big thanks|i would like to thank|acknowledg|this book would never|writing this book|mina group|photo shoot|liaising the project|words alone|born in cairo|james beard|television personality|culinary and business vision|who.?s who of food|opened egypt up to me|support and expertise of the|discover your next great read|sneak peeks|book recommendations|favorite authors|little,? brown|agenting the book|copyediting|proofreading|food styling|prop styling|based writer who has collaborated)\b/i.test(
+      raw
+    )
+  ) {
+    return true;
+  }
+
+  // Short promo / title-like lines with no cook action
+  if (raw.length < 80 && !COOK_ACTION_RE.test(raw) && /\b(read|author|book|discover|newsletter|follow)\b/i.test(t)) {
+    return true;
+  }
+
+  // Long credit/bio paragraphs with no cook actions
+  if (
+    raw.length > 160 &&
+    !COOK_ACTION_RE.test(raw) &&
+    /\b(chef|restaurant|colleague|mentor|cookbook|team|award|parents|wife|sons)\b/i.test(t)
+  ) {
+    return true;
+  }
+
+  return false;
 }

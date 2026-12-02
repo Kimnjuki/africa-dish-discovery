@@ -1,5 +1,5 @@
 import type { StepValue } from "@/types/content";
-import { isStubMethodText } from "@/lib/inferRecipeEquipment";
+import { isNonCookingStepText, isStubMethodText } from "@/lib/inferRecipeEquipment";
 
 type SynthInput = {
   name?: string | null;
@@ -112,6 +112,42 @@ function techniqueTemplate(blob: string): StepValue[] | null {
     ];
   }
 
+  if (/\bchile oil\b|\bchili oil\b|\baleppo pepper\b/i.test(blob) && /\boil\b/i.test(blob)) {
+    return [
+      {
+        step: 1,
+        title: "Load the jar",
+        phase_label: "Prep",
+        instruction:
+          "Put the Aleppo pepper (or red pepper flakes), minced garlic, and salt in a heatproof glass pint jar.",
+      },
+      {
+        step: 2,
+        title: "Heat the oil",
+        phase_label: "Cook",
+        instruction:
+          "In a small saucepan over medium heat, warm the oil until it shimmers — about 350°F / 177°C on an instant-read thermometer.",
+        heat: "medium",
+        sensory_cue: "The oil surface shimmers; don’t let it smoke.",
+      },
+      {
+        step: 3,
+        title: "Pour & infuse",
+        phase_label: "Cook",
+        instruction:
+          "Pour the hot oil slowly into the jar (it will bubble vigorously). Stir to combine the pepper, garlic, and salt.",
+        common_mistake: "Pouring too fast can make the jar overflow as it foams.",
+      },
+      {
+        step: 4,
+        title: "Cool & store",
+        phase_label: "Finish",
+        instruction:
+          "Let cool at room temperature, then refrigerate for up to a month. Spoon over rice, potatoes, grilled fish, meat, or koshari.",
+      },
+    ];
+  }
+
   return null;
 }
 
@@ -124,19 +160,32 @@ export function synthesizeStubMethod(
   currentSteps: { instruction?: string }[] | string[] | null | undefined
 ): StepValue[] | null {
   const stepsArr = Array.isArray(currentSteps) ? currentSteps : [];
+  const asText = (s: (typeof stepsArr)[number]) =>
+    typeof s === "string" ? s : String(s?.instruction || "");
+  const cookingOnly = stepsArr.filter((s) => !isNonCookingStepText(asText(s)));
+  const creditsLeaked = cookingOnly.length < stepsArr.length;
   const stub =
     stepsArr.length === 0 ||
-    stepsArr.every((s) =>
-      isStubMethodText(typeof s === "string" ? s : String(s?.instruction || ""))
-    );
-  if (!stub) return null;
+    stepsArr.every((s) => isStubMethodText(asText(s)));
 
   const blob = [input.name, input.summary, input.brief, input.ingredientsText]
     .filter(Boolean)
     .join(" ");
 
-  const fromTechnique = techniqueTemplate(blob);
-  if (fromTechnique) return fromTechnique;
+  // Full stub, or cookbook back-matter leaked into steps (e.g. Chile Oil + acknowledgments).
+  if (stub || creditsLeaked) {
+    const fromTechnique = techniqueTemplate(blob);
+    if (fromTechnique) return fromTechnique;
+  }
+
+  if (!stub && !creditsLeaked) return null;
+  if (!stub && creditsLeaked) {
+    // Keep real kitchen steps only; cookStepModel also filters as a safety net.
+    return cookingOnly.map((s, i) => ({
+      step: i + 1,
+      instruction: asText(s).trim(),
+    }));
+  }
 
   const source = `${input.summary || ""} ${input.brief || ""}`.trim();
   if (!source) return null;

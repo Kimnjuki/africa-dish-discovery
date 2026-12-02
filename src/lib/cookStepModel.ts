@@ -2,6 +2,7 @@ import type { IngredientValue, StepValue } from "@/types/content";
 import { isLooseItem } from "@/types/content";
 import { ingredientToText, prepareIngredientLine, stepToText } from "@/lib/recipeUnits";
 import { matchIngredientIndexes, parseDurationSeconds } from "@/lib/cookModeHelpers";
+import { isNonCookingStepText } from "@/lib/inferRecipeEquipment";
 
 export type CookStep = {
   stepNumber: number;
@@ -87,7 +88,7 @@ export function buildCookSteps(opts: {
   return list
     .map((step, i) => {
       const instruction = stepToText(step).trim();
-      if (!instruction) return null;
+      if (!instruction || isNonCookingStepText(instruction)) return null;
 
       const loose = isLooseItem(step) ? step : null;
       const explicitTimer = (() => {
