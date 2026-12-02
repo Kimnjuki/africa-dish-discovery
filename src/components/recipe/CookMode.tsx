@@ -41,7 +41,7 @@ import { supabase } from "@/integrations/supabase/client";
 import type { InferredEquipment } from "@/lib/inferRecipeEquipment";
 import { useToast } from "@/components/ui/use-toast";
 
-type Phase = "mise" | "cook" | "done";
+type Phase = "mise" | "transition" | "cook" | "done";
 
 type PinnedTimer = {
   id: string;
@@ -56,6 +56,7 @@ interface CookModeProps {
   steps: StepValue[] | null;
   ingredients?: IngredientValue[] | null;
   equipment?: InferredEquipment[] | null;
+  prepTasks?: string[] | null;
   multiplier?: number;
   baseServings?: number;
   startIndex?: number;
@@ -77,6 +78,7 @@ export const CookMode = ({
   steps,
   ingredients,
   equipment,
+  prepTasks,
   multiplier: multiplierProp = 1,
   baseServings = 4,
   startIndex = 0,
@@ -94,8 +96,10 @@ export const CookMode = ({
   const [doneSteps, setDoneSteps] = useState<Set<number>>(() => new Set());
   const [gathered, setGathered] = useState<Set<number>>(() => new Set());
   const [equipmentReady, setEquipmentReady] = useState<Set<number>>(() => new Set());
+  const [prepReady, setPrepReady] = useState<Set<number>>(() => new Set());
   const [showMissingOnly, setShowMissingOnly] = useState(false);
   const [cartBusy, setCartBusy] = useState(false);
+  const [transitionProgress, setTransitionProgress] = useState(0);
   const [panelOpen, setPanelOpen] = useState(false);
   const [localMult, setLocalMult] = useState(multiplierProp);
   const [appliedSwaps, setAppliedSwaps] = useState<Record<number, string>>({});
@@ -113,6 +117,10 @@ export const CookMode = ({
   const stepEnteredAt = useRef<number>(Date.now());
   const marketId = marketProp || resolveMarketId(country);
   const equipmentList = useMemo(() => (Array.isArray(equipment) ? equipment : []), [equipment]);
+  const prepTaskList = useMemo(
+    () => (Array.isArray(prepTasks) ? prepTasks.filter(Boolean) : []),
+    [prepTasks]
+  );
 
   const cookSteps = useMemo(
     () =>
@@ -333,24 +341,70 @@ export const CookMode = ({
     else if (stamp.reason === "auth") setStampMsg("Sign in next time to collect passport stamps.");
   };
 
-  const prepTotal = ingredientMeta.length + equipmentList.length;
-  const prepDone = gathered.size + equipmentReady.size;
-  const prepProgress = prepTotal > 0 ? (prepDone / prepTotal) * 100 : 0;
+  const requiredEquipmentIndexes = equipmentList
+    .map((item, i) => ({ item, i }))
+    .filter(({ item }) => item.required !== false)
+    .map(({ i }) => i);
+  const prepTotal =
+    ingredientMeta.length + requiredEquipmentIndexes.length + prepTaskList.length;
+  const prepDone =
+    gathered.size +
+    requiredEquipmentIndexes.filter((i) => equipmentReady.has(i)).length +
+    prepReady.size;
+  const prepProgress = prepTotal > 0 ? (prepDone / prepTotal) * 100 : 100;
+  const ingredientsComplete =
+    ingredientMeta.length === 0 || gathered.size >= ingredientMeta.length;
+  const equipmentComplete =
+    requiredEquipmentIndexes.length === 0 ||
+    requiredEquipmentIndexes.every((i) => equipmentReady.has(i));
+  const tasksComplete =
+    prepTaskList.length === 0 || prepReady.size >= prepTaskList.length;
+  const checklistComplete = ingredientsComplete && equipmentComplete && tasksComplete;
   const progress =
     phase === "mise"
-      ? Math.max(4, prepProgress)
-      : phase === "done"
-        ? 100
-        : cookSteps.length
-          ? ((index + 1) / cookSteps.length) * 100
-          : 0;
+      ? Math.max(4, Math.min(92, prepProgress))
+      : phase === "transition"
+        ? 94 + transitionProgress * 0.04
+        : phase === "done"
+          ? 100
+          : cookSteps.length
+            ? ((index + 1) / cookSteps.length) * 100
+            : 0;
   const atEnd = cookSteps.length === 0 || index >= cookSteps.length - 1;
   const gatheredCount = gathered.size;
-  const allGathered = ingredientMeta.length === 0 || gatheredCount >= ingredientMeta.length;
+  const allGathered = ingredientsComplete;
   const missingIngredientIndexes = ingredientMeta
     .map((_, i) => i)
     .filter((i) => !gathered.has(i));
   const missingCount = missingIngredientIndexes.length;
+
+  const beginCooking = useCallback(() => {
+    setPhase("transition");
+    setTransitionProgress(0);
+    track(EVENTS.COOK_MODE_STARTED, {
+      recipeName,
+      from: "prep_transition",
+      prep_complete: checklistComplete,
+    });
+  }, [recipeName, checklistComplete]);
+
+  useEffect(() => {
+    if (phase !== "transition") return;
+    setTransitionProgress(0);
+    const started = Date.now();
+    const id = window.setInterval(() => {
+      const pct = Math.min(100, ((Date.now() - started) / 1400) * 100);
+      setTransitionProgress(pct);
+      if (pct >= 100) {
+        window.clearInterval(id);
+        setPhase("cook");
+        setIndex(0);
+        setTimerLeft(cookSteps[0]?.timerSeconds ?? null);
+        if (voiceOn) speakStep(0);
+      }
+    }, 40);
+    return () => window.clearInterval(id);
+  }, [phase, cookSteps, voiceOn, speakStep]);
 
   const addMissingToCart = async () => {
     if (missingCount === 0) return;
@@ -513,6 +567,7 @@ export const CookMode = ({
         <div className="min-w-0 flex-1">
           <p className="text-[11px] font-medium uppercase tracking-[0.14em] text-white/45">
             {phase === "mise" && "Preparation Checklist"}
+            {phase === "transition" && "Ready · Starting cook mode"}
             {phase === "cook" && `Step ${index + 1} of ${cookSteps.length || 1}`}
             {phase === "done" && "Dish complete"}
           </p>
@@ -822,18 +877,105 @@ export const CookMode = ({
                   </section>
                 )}
 
-                {allGathered &&
-                  (equipmentList.length === 0 || equipmentReady.size >= equipmentList.length) && (
-                    <div className="flex items-start gap-3 rounded-2xl border border-emerald-400/25 bg-emerald-500/10 p-4">
-                      <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-emerald-300" />
-                      <div>
-                        <p className="font-semibold text-emerald-50">Ready to cook</p>
-                        <p className="mt-1 text-sm text-emerald-100/80">
-                          Ingredients and equipment are checked. Start the guided steps when you’re set.
-                        </p>
-                      </div>
+                {prepTaskList.length > 0 && (
+                  <section className="rounded-2xl border border-white/10 bg-white/5 p-4">
+                    <h4 className="mb-3 flex items-center gap-2 text-base font-semibold">
+                      <Lightbulb className="h-5 w-5 text-[hsl(18_85%_60%)]" />
+                      Prep tasks ({prepReady.size}/{prepTaskList.length})
+                    </h4>
+                    <ul className="space-y-2">
+                      {prepTaskList.map((task, i) => {
+                        const checked = prepReady.has(i);
+                        return (
+                          <li
+                            key={`prep-${i}`}
+                            className={`rounded-xl border px-3 py-3 ${
+                              checked
+                                ? "border-white/10 bg-white/5 opacity-70"
+                                : "border-white/15 bg-white/5"
+                            }`}
+                          >
+                            <div className="flex items-start gap-3">
+                              <Checkbox
+                                checked={checked}
+                                onCheckedChange={() =>
+                                  setPrepReady((prev) => {
+                                    const next = new Set(prev);
+                                    if (next.has(i)) next.delete(i);
+                                    else next.add(i);
+                                    return next;
+                                  })
+                                }
+                                className="mt-1 h-5 w-5 border-white/40 data-[state=checked]:bg-[hsl(18_85%_55%)]"
+                              />
+                              <p
+                                className={`flex-1 text-base sm:text-lg ${
+                                  checked ? "line-through text-white/45" : ""
+                                }`}
+                              >
+                                {task}
+                              </p>
+                              {checked ? (
+                                <CheckCircle2 className="mt-1 h-4 w-4 shrink-0 text-emerald-400" />
+                              ) : null}
+                            </div>
+                          </li>
+                        );
+                      })}
+                    </ul>
+                  </section>
+                )}
+
+                {checklistComplete ? (
+                  <div className="flex items-start gap-3 rounded-2xl border border-emerald-400/25 bg-emerald-500/10 p-4">
+                    <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-emerald-300" />
+                    <div>
+                      <p className="font-semibold text-emerald-50">Ready to cook</p>
+                      <p className="mt-1 text-sm text-emerald-100/80">
+                        Prep is complete. Tap below to transition into guided cooking steps.
+                      </p>
                     </div>
-                  )}
+                  </div>
+                ) : (
+                  <div className="rounded-2xl border border-white/10 bg-white/5 p-4 text-sm text-white/55">
+                    Check ingredients, equipment, and prep tasks — then we’ll transition you into cooking.
+                  </div>
+                )}
+              </div>
+            )}
+
+            {phase === "transition" && (
+              <div className="flex min-h-[55vh] flex-col items-center justify-center px-4 text-center">
+                <div className="mb-6 flex h-20 w-20 items-center justify-center rounded-full border border-[hsl(18_85%_55%)]/40 bg-[hsl(18_85%_55%)]/15">
+                  <ChefHat className="h-10 w-10 text-[hsl(18_85%_60%)]" />
+                </div>
+                <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[hsl(18_85%_60%)]">
+                  Transition
+                </p>
+                <h3 className="mt-2 text-3xl font-semibold tracking-tight">Kitchen ready</h3>
+                <p className="mt-3 max-w-md text-white/65">
+                  Ingredients checked. Moving into step-by-step cooking for {recipeName}.
+                </p>
+                <div className="mt-8 w-full max-w-sm">
+                  <Progress
+                    value={transitionProgress}
+                    className="h-2 bg-white/10 [&>div]:bg-[hsl(18_85%_55%)]"
+                  />
+                  <p className="mt-2 text-xs text-white/45">Starting cook mode…</p>
+                </div>
+                <Button
+                  type="button"
+                  variant="outline"
+                  className="mt-6 h-11 border-white/15 bg-white/5 text-inherit"
+                  onClick={() => {
+                    setPhase("cook");
+                    setIndex(0);
+                    setTimerLeft(cookSteps[0]?.timerSeconds ?? null);
+                  }}
+                >
+                  Skip wait · start now
+                  <ArrowRight className="ml-2 h-4 w-4" />
+                </Button>
               </div>
             )}
 
@@ -1075,25 +1217,54 @@ export const CookMode = ({
 
       <footer className="border-t border-white/10 px-3 py-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] sm:px-4">
         {phase === "mise" && (
-          <div className="mx-auto grid max-w-3xl grid-cols-[32%_1fr] gap-3">
+          <div className="mx-auto flex max-w-3xl flex-col gap-2">
+            <div className="grid grid-cols-[32%_1fr] gap-3">
+              <Button
+                variant="outline"
+                className="h-[52px] border-white/15 bg-transparent text-inherit"
+                onClick={() => onClose(0)}
+              >
+                Exit
+              </Button>
+              <Button
+                className="h-[52px] bg-[hsl(18_85%_55%)] text-white hover:bg-[hsl(18_85%_48%)] disabled:opacity-40"
+                disabled={cookSteps.length === 0 || !checklistComplete}
+                onClick={() => beginCooking()}
+              >
+                {cookSteps.length === 0
+                  ? "No steps yet"
+                  : checklistComplete
+                    ? "Start cooking"
+                    : "Finish checklist first"}
+                {cookSteps.length > 0 && checklistComplete && (
+                  <ArrowRight className="ml-2 h-5 w-5" />
+                )}
+              </Button>
+            </div>
+            {!checklistComplete && cookSteps.length > 0 && (
+              <Button
+                type="button"
+                variant="ghost"
+                className="h-10 text-white/55 hover:text-white"
+                onClick={() => beginCooking()}
+              >
+                Skip prep · go to cooking
+              </Button>
+            )}
+          </div>
+        )}
+        {phase === "transition" && (
+          <div className="mx-auto max-w-3xl">
             <Button
-              variant="outline"
-              className="h-[52px] border-white/15 bg-transparent text-inherit"
-              onClick={() => onClose(0)}
-            >
-              Exit
-            </Button>
-            <Button
-              className="h-[52px] bg-[hsl(18_85%_55%)] text-white hover:bg-[hsl(18_85%_48%)]"
-              disabled={cookSteps.length === 0}
+              className="h-[52px] w-full bg-[hsl(18_85%_55%)] text-white"
               onClick={() => {
                 setPhase("cook");
                 setIndex(0);
                 setTimerLeft(cookSteps[0]?.timerSeconds ?? null);
               }}
             >
-              {cookSteps.length === 0 ? "No steps yet" : "Start cooking steps"}
-              {cookSteps.length > 0 && <ArrowRight className="ml-2 h-5 w-5" />}
+              Enter cooking steps
+              <ArrowRight className="ml-2 h-5 w-5" />
             </Button>
           </div>
         )}

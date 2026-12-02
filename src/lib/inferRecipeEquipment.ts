@@ -14,6 +14,9 @@ type InferInput = {
   prepMinutes?: number | null;
 };
 
+const HEAT_RE =
+  /\b(simmer|boil|fry|roast|bake|grill|sauté|saute|sear|blister|skillet|pan[- ]?fry|stir[- ]?fry|braise|steam|toast|char|oven|heat the|hot pan|medium[- ]high|over (?:medium|high|low) heat)\b/i;
+
 /**
  * Infer kitchen equipment from recipe signals so prep checklists
  * are dish-aware instead of always "Dutch oven + wooden spoon".
@@ -31,7 +34,8 @@ export function inferRecipeEquipment(input: InferInput): InferredEquipment[] {
     .toLowerCase();
 
   const cookMin = input.cookMinutes ?? 0;
-  const noCook = cookMin === 0 && !/\b(simmer|boil|fry|roast|bake|grill|sauté|saute|sear)\b/i.test(blob);
+  const hasHeatSignal = HEAT_RE.test(blob);
+  const noCook = cookMin === 0 && !hasHeatSignal;
 
   const out: InferredEquipment[] = [];
   const add = (name: string, why?: string, required = true) => {
@@ -46,6 +50,13 @@ export function inferRecipeEquipment(input: InferInput): InferredEquipment[] {
     add("Deep bowl", "Catches the whey under the strainer.");
     add("Refrigerator space", "Labne thickens as it drains cold, usually overnight.");
     return out;
+  }
+
+  // Quick blister / hot skillet condiments
+  if (/\b(blister|skillet|hot pan|cherry tomato)\b/.test(blob) && hasHeatSignal) {
+    add("Wide skillet or sauté pan", "Needs surface area so food blisters, not steams.");
+    add("Spatula or tongs");
+    add("Kitchen towel or paper towels", "Pat produce dry before it hits hot oil.", false);
   }
 
   // Baking
@@ -71,37 +82,37 @@ export function inferRecipeEquipment(input: InferInput): InferredEquipment[] {
   }
 
   // Frying
-  if (/\b(deep[- ]?fry|fritter|akara|puff puff)\b/.test(blob)) {
+  if (/\b(deep[- ]?fry|fritter|akara|puff puff|oil for frying)\b/.test(blob)) {
     add("Deep pot or Dutch oven", "For safe oil depth when frying.");
     add("Slotted spoon or spider");
     add("Thermometer or wooden-chopstick heat test", undefined, false);
   }
 
-  // Steaming / rice
-  if (/\b(steam|couscous|fufu|ugali|rice|pilau|jollof)\b/.test(blob)) {
+  // Steaming / rice / staples
+  if (/\b(steam|couscous|fufu|ugali|rice|pilau|jollof|biryani)\b/.test(blob)) {
     add("Heavy pot with a tight-fitting lid");
     add("Wooden spoon or rice paddle");
   }
 
   // Cutting / general prep
-  if (/\b(chop|dice|slice|mince|onion|garlic|ginger|herb)\b/.test(blob) || !noCook) {
+  if (/\b(chop|dice|slice|mince|onion|garlic|ginger|herb|tomato)\b/.test(blob) || !noCook) {
     add("Sharp knife");
     add("Cutting board");
   }
 
   // Default cookware when heat is involved
   if (!noCook) {
-    add("Cooking pot or pan with lid");
+    if (!out.some((e) => /skillet|pot|pan|dutch|grill|oven|baking/i.test(e.name))) {
+      add("Cooking pot or pan with lid");
+    }
     add("Stirring spoon");
     add("Measuring cups and spoons", "Keep ratios consistent when scaling.", false);
   } else {
-    // Cold prep / assembly
     add("Mixing bowl");
     add("Whisk or spoon");
     add("Measuring cups and spoons", undefined, false);
   }
 
-  // Cap list length for mobile checklists
   return out.slice(0, 8);
 }
 

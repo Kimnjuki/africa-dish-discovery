@@ -9,7 +9,8 @@ import { toast } from "sonner";
 import { NutritionBadge } from "@/components/NutritionBadge";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
-import { EnhancedRecipePreparation } from "@/components/enhanced/EnhancedRecipePreparation";
+import { CookMode } from "@/components/recipe/CookMode";
+import { resolveCookSession } from "@/lib/resolveCookSession";
 import { PageMeta } from "@/components/seo/PageMeta";
 import { AdvancedSearch } from "@/components/search/AdvancedSearch";
 import RecipeImagePlaceholder from "@/components/RecipeImagePlaceholder";
@@ -174,10 +175,23 @@ const Recipes = () => {
   };
 
   if (selectedRecipe) {
+    const session = resolveCookSession(selectedRecipe);
+    if (!session) {
+      return null;
+    }
     return (
-      <EnhancedRecipePreparation 
-        recipe={selectedRecipe} 
-        onBack={() => setSelectedRecipe(null)} 
+      <CookMode
+        recipeName={session.recipeName}
+        steps={session.steps}
+        ingredients={session.ingredients}
+        equipment={session.equipment}
+        prepTasks={session.prepTasks}
+        baseServings={session.baseServings}
+        country={session.country}
+        recipeId={session.recipeId}
+        dishId={session.dishId}
+        regionId={session.regionId}
+        onClose={() => setSelectedRecipe(null)}
       />
     );
   }

@@ -4,7 +4,9 @@ import { isLooseItem } from "@/types/content";
 import { ingredientToText, prepareIngredientLine, stepToText } from "@/lib/recipeUnits";
 import { parseDurationSeconds } from "@/lib/cookModeHelpers";
 import { buildCookSteps } from "@/lib/cookStepModel";
-import { inferRecipeEquipment, isStubMethodText } from "@/lib/inferRecipeEquipment";
+import { inferRecipeEquipment } from "@/lib/inferRecipeEquipment";
+import { buildPrepTasks, synthesizeStubMethod } from "@/lib/synthesizeStubMethod";
+import { getDishCookingPage } from "@/content/dishCooking";
 
 /**
  * Synthesize a full dish-cooking page payload from any recipe row.
@@ -34,47 +36,21 @@ export function buildDishCookingPageFromRecipe(
   const ingredients = Array.isArray(recipe.ingredients) ? recipe.ingredients : [];
   let stepsRaw = Array.isArray(recipe.steps) ? recipe.steps : [];
   const ingredientsText = ingredients.map((ing) => ingredientToText(ing)).join(" ");
-  const stepsText = stepsRaw.map((s) => stepToText(s)).join(" ");
   const summaryBlob = `${recipe.name || ""} ${recipe.summary || ""} ${recipe.brief_description || ""}`;
   const isLabneFamily = /\b(labne|labneh)\b/i.test(summaryBlob);
-  const stubMethod = stepsRaw.length === 0 || stepsRaw.every((s) => isStubMethodText(stepToText(s)));
+  const cookMinutes = recipe.cook_time_minutes ?? recipe.cook_time ?? 0;
 
-  // Cookbook stubs often store "follow the book" — rebuild a usable method for known techniques.
-  if (stubMethod && isLabneFamily) {
-    stepsRaw = [
-      {
-        step: 1,
-        title: "Set up the strainer",
-        phase_label: "Prep",
-        instruction:
-          "Line a fine-mesh strainer or colander with a double layer of cheesecloth (or a clean kitchen towel) and set it over a deep bowl.",
-      },
-      {
-        step: 2,
-        title: "Add the yogurt",
-        phase_label: "Prep",
-        instruction:
-          "Spoon the plain whole-milk yogurt into the lined strainer. Fold the cloth over the top so it is covered.",
-      },
-      {
-        step: 3,
-        title: "Drain until thick",
-        phase_label: "Rest",
-        instruction:
-          "Refrigerate and let the whey drain until the yogurt is thick, creamy labne — typically 8–24 hours. Longer draining makes a firmer spread.",
-        timer_seconds: 8 * 60 * 60,
-        timer_label: "Drain (overnight)",
-      },
-      {
-        step: 4,
-        title: "Finish & store",
-        phase_label: "Finish",
-        instruction:
-          "Transfer the labne to a clean container. Season with salt if you like, drizzle with olive oil to serve, and keep refrigerated.",
-        sensory_cue: "It should mound on a spoon and taste tangier than the yogurt you started with.",
-      },
-    ];
-  }
+  // Cookbook stubs ("follow as written…") → rebuild guided steps for every dish that needs it.
+  const synthesized = synthesizeStubMethod(
+    {
+      name: recipe.name,
+      summary: recipe.summary,
+      brief: recipe.brief_description,
+      ingredientsText,
+    },
+    stepsRaw.map((s) => ({ instruction: stepToText(s) }))
+  );
+  if (synthesized?.length) stepsRaw = synthesized;
 
   const cookSteps = buildCookSteps({
     steps: stepsRaw,
@@ -138,30 +114,20 @@ export function buildDishCookingPageFromRecipe(
     brief: recipe.brief_description,
     ingredientsText,
     stepsText: steps.map((s) => s.instruction).join(" "),
-    cookMinutes: recipe.cook_time_minutes ?? recipe.cook_time ?? 0,
+    cookMinutes,
     prepMinutes: recipe.prep_time_minutes ?? recipe.prep_time ?? 0,
   });
 
-  // Mise checklist — dish-aware when we know the technique.
-  const mise: string[] = [];
-  if (isLabneFamily) {
-    mise.push("Chill the yogurt if it has been sitting out");
-    mise.push("Line the strainer with cheesecloth over a deep bowl");
-    mise.push("Clear fridge space for overnight draining");
-  } else {
-    for (const item of ingredientItems.slice(0, 12)) {
-      mise.push(`Prep: ${item.display_text || item.name}`);
-    }
-    if (steps.length) {
-      const needsHeat = (recipe.cook_time_minutes ?? recipe.cook_time ?? 0) > 0;
-      mise.push(
-        needsHeat
-          ? "Read the first two steps before you turn on the heat"
-          : "Read through the method once before you start"
-      );
-      mise.push("Set out measuring tools and a clean tasting spoon");
-    }
-  }
+  const mise = buildPrepTasks({
+    name: recipe.name,
+    summary: recipe.summary,
+    brief: recipe.brief_description,
+    ingredientLabels: ingredientItems.map((i) => i.display_text || i.name),
+    equipmentNames: equipment.map((e) => e.name),
+    needsHeat: cookMinutes > 0 || /\b(heat|fry|simmer|boil|roast|bake|grill|blister|skillet)\b/i.test(
+      `${summaryBlob} ${steps.map((s) => s.instruction).join(" ")}`
+    ),
+  });
 
   const tips: string[] = [];
   if (recipe.cuisine_type) tips.push(`Serve as part of a ${recipe.cuisine_type} meal.`);
@@ -224,7 +190,7 @@ export function buildDishCookingPageFromRecipe(
     },
     equipment,
     mise_en_place: {
-      title: isLabneFamily ? "Preparation checklist" : "Get ready before you start",
+      title: "Preparation checklist",
       checklist:
         mise.length > 0
           ? mise
@@ -302,7 +268,9 @@ export function resolveDishCookingPage(
   },
   curated?: DishCookingPage | null
 ): DishCookingPage | null {
-  if (curated) return curated;
+  const fromRegistry =
+    curated || getDishCookingPage(slug) || getDishCookingPage(recipe?.slug);
+  if (fromRegistry) return fromRegistry;
   if (!recipe?.name) return null;
   return buildDishCookingPageFromRecipe(recipe, extras);
 }

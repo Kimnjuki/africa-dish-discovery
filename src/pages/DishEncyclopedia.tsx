@@ -21,8 +21,7 @@ import { withParsedRecipeFields, type CookableRecipe, type VenueRecord } from "@
 import { countryPath } from "@/lib/countryCanonical";
 import { resolveDishSeo, toCanonicalUrl } from "@/lib/recipeSeoOverrides";
 import { dishToRecipePath, getRecipeSeoEnrichment } from "@/lib/recipeSeoEnrichment";
-import { resolveDishCookingPage } from "@/lib/dishCookingFromRecipe";
-import { dishCookingIngredients, dishCookingSteps } from "@/lib/dishCookingAdapter";
+import { resolveCookSession } from "@/lib/resolveCookSession";
 
 const toSlug = (s: string) =>
   s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
@@ -177,16 +176,20 @@ const DishEncyclopedia = () => {
   }
 
   if (cooking && recipe) {
-    const cookPage = resolveDishCookingPage(recipe.slug, recipe);
+    const session = resolveCookSession(recipe);
+    if (!session) return null;
     return (
       <CookMode
-        recipeName={cookPage?.hero.name || recipe.name}
-        steps={cookPage ? dishCookingSteps(cookPage) : recipe.steps}
-        ingredients={cookPage ? dishCookingIngredients(cookPage) : recipe.ingredients}
-        equipment={cookPage?.equipment || null}
-        baseServings={cookPage?.quick_facts?.servings || recipe.servings || 4}
-        country={cookPage?.hero.country || recipe.country}
-        recipeId={recipe.id}
+        recipeName={session.recipeName}
+        steps={session.steps}
+        ingredients={session.ingredients}
+        equipment={session.equipment}
+        prepTasks={session.prepTasks}
+        baseServings={session.baseServings}
+        country={session.country}
+        recipeId={session.recipeId}
+        dishId={session.dishId}
+        regionId={session.regionId}
         onClose={() => setCooking(false)}
       />
     );

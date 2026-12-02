@@ -10,7 +10,6 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
 import { supabase } from "@/integrations/supabase/client";
-import { EnhancedRecipePreparation } from "@/components/enhanced/EnhancedRecipePreparation";
 import RecipeImagePlaceholder from "@/components/RecipeImagePlaceholder";
 import { RecipeShopLinks } from "@/components/recipe/RecipeShopLinks";
 import { NutritionBadge } from "@/components/NutritionBadge";
@@ -308,6 +307,7 @@ const RecipeDetail = () => {
         steps={cookSteps || recipe.steps}
         ingredients={cookIngredients || recipe.ingredients}
         equipment={dishCooking?.equipment || null}
+        prepTasks={dishCooking?.mise_en_place?.checklist || null}
         multiplier={mult}
         baseServings={dishCooking?.quick_facts?.servings || recipe.servings || 4}
         country={dishCooking?.hero.country || recipe.country}
@@ -329,7 +329,26 @@ const RecipeDetail = () => {
     );
   }
 
-  if (cooking && recipe) return <EnhancedRecipePreparation recipe={recipe} onBack={() => setCooking(false)} />;
+  // Full guide uses the same Preparation Checklist → cook transition as Start cooking.
+  if (cooking && recipe) {
+    return (
+      <CookMode
+        recipeName={dishCooking?.hero.name || recipe.name}
+        steps={cookSteps || recipe.steps}
+        ingredients={cookIngredients || recipe.ingredients}
+        equipment={dishCooking?.equipment || null}
+        prepTasks={dishCooking?.mise_en_place?.checklist || null}
+        multiplier={mult}
+        baseServings={dishCooking?.quick_facts?.servings || recipe.servings || 4}
+        country={dishCooking?.hero.country || recipe.country}
+        recipeId={recipe.id}
+        dishId={recipe.dish_id}
+        regionId={recipe.region_id}
+        stepMedia={stepMedia}
+        onClose={() => setCooking(false)}
+      />
+    );
+  }
 
   const title = dishCooking?.hero.name || recipe?.name || "Recipe";
   const country = dishCooking?.hero.country || recipe?.country || "";

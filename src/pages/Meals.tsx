@@ -11,7 +11,8 @@ import { Utensils, Coffee, Salad, Soup, ChefHat, Wine, Cookie, Sun, Heart, Beef,
 import { supabase } from "@/integrations/supabase/client";
 import { toast } from "sonner";
 import mealsHero from "@/assets/meals-hero.jpg";
-import { EnhancedRecipePreparation } from "@/components/enhanced/EnhancedRecipePreparation";
+import { CookMode } from "@/components/recipe/CookMode";
+import { resolveCookSession } from "@/lib/resolveCookSession";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { SmartRecommendations } from "@/components/SmartRecommendations";
 import { NutritionBadge } from "@/components/NutritionBadge";
@@ -200,10 +201,21 @@ const Meals = () => {
   };
 
   if (selectedRecipe) {
+    const session = resolveCookSession(selectedRecipe);
+    if (!session) return null;
     return (
-      <EnhancedRecipePreparation 
-        recipe={selectedRecipe} 
-        onBack={() => setSelectedRecipe(null)} 
+      <CookMode
+        recipeName={session.recipeName}
+        steps={session.steps}
+        ingredients={session.ingredients}
+        equipment={session.equipment}
+        prepTasks={session.prepTasks}
+        baseServings={session.baseServings}
+        country={session.country}
+        recipeId={session.recipeId}
+        dishId={session.dishId}
+        regionId={session.regionId}
+        onClose={() => setSelectedRecipe(null)}
       />
     );
   }

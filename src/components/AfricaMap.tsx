@@ -340,18 +340,7 @@ const AfricaMap = () => {
                                     <Button 
                                       variant="outline" 
                                       size="sm"
-                                      onClick={() => {
-                                        startCooking({
-                                          name: recipe.name,
-                                          ingredients: [],
-                                          steps: [],
-                                          prep_time: recipe.time,
-                                          cook_time: 0,
-                                          servings: recipe.servings,
-                                          difficulty: recipe.difficulty,
-                                          tags: [region.name]
-                                        });
-                                      }}
+                                      onClick={() => handleStartCooking(recipe.name, region.name)}
                                     >
                                       <PlayCircle className="w-3 h-3 mr-1" />
                                       Start Cooking
