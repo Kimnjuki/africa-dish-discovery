@@ -1778,6 +1778,7 @@ export type Database = {
             | Database["public"]["Enums"]["recipe_variant_type"]
             | null
           verification_status: string | null
+          video_url: string | null
           world_equivalent_dish: string | null
         }
         Insert: {
@@ -1830,6 +1831,7 @@ export type Database = {
             | Database["public"]["Enums"]["recipe_variant_type"]
             | null
           verification_status?: string | null
+          video_url?: string | null
           world_equivalent_dish?: string | null
         }
         Update: {
@@ -1882,6 +1884,7 @@ export type Database = {
             | Database["public"]["Enums"]["recipe_variant_type"]
             | null
           verification_status?: string | null
+          video_url?: string | null
           world_equivalent_dish?: string | null
         }
         Relationships: [

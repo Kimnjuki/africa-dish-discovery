@@ -161,9 +161,14 @@ export default function AdminDataQuality() {
               Curate Wikidata proposals and monitor the African ingredient graph.
             </p>
           </div>
-          <Button asChild variant="outline" size="sm">
-            <Link to="/editorial-review">Recipe editorial</Link>
-          </Button>
+          <div className="flex flex-wrap gap-2">
+            <Button asChild variant="outline" size="sm">
+              <Link to="/admin/first-ratings">First ratings push</Link>
+            </Button>
+            <Button asChild variant="outline" size="sm">
+              <Link to="/editorial-review">Recipe editorial</Link>
+            </Button>
+          </div>
         </div>
 
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4 mb-8">

@@ -10,6 +10,7 @@ import { Avatar, AvatarFallback } from "@/components/ui/avatar";
 import type { User } from "@supabase/supabase-js";
 import { readErrorMessage } from "@/lib/errors";
 import { markCooked } from "@/lib/recipeBox";
+import { OPEN_REVIEW_FORM_KEY } from "@/lib/firstRatingsPriority";
 
 interface Review {
   id: string;
@@ -181,6 +182,34 @@ export const RecipeReviews = ({
       cancelled = true;
     };
   }, [recipeId, loadReviews, loadRatingSummary]);
+
+  // Open the rating form when a first-ratings nudge scrolls users here.
+  useEffect(() => {
+    const openIfRequested = (id?: string) => {
+      if (id && id !== recipeId) return;
+      try {
+        const stored = sessionStorage.getItem(OPEN_REVIEW_FORM_KEY);
+        if (stored && stored !== recipeId) return;
+        if (stored === recipeId) sessionStorage.removeItem(OPEN_REVIEW_FORM_KEY);
+      } catch {
+        /* ignore */
+      }
+      setShowForm(true);
+    };
+
+    try {
+      if (sessionStorage.getItem(OPEN_REVIEW_FORM_KEY) === recipeId) openIfRequested(recipeId);
+    } catch {
+      /* ignore */
+    }
+
+    const onOpen = (e: Event) => {
+      const detail = (e as CustomEvent<{ recipeId?: string }>).detail;
+      openIfRequested(detail?.recipeId);
+    };
+    window.addEventListener("ladhaquest:open-review-form", onOpen);
+    return () => window.removeEventListener("ladhaquest:open-review-form", onOpen);
+  }, [recipeId]);
 
   const uploadCookedPhoto = async (uid: string): Promise<string | null> => {
     if (!photoFile) return photoPreview && photoPreview.startsWith("http") ? photoPreview : null;
@@ -355,12 +384,22 @@ export const RecipeReviews = ({
               </div>
             </div>
           ) : (
-            <div className="mb-6 rounded-md border border-dashed p-5 text-center">
-              <ChefHat className="mx-auto mb-2 h-8 w-8 text-muted-foreground/50" />
-              <p className="font-medium">No ratings yet</p>
+            <div className="mb-6 rounded-md border border-dashed border-primary/30 bg-primary/5 p-5 text-center">
+              <ChefHat className="mx-auto mb-2 h-8 w-8 text-primary/70" />
+              <p className="font-medium">No ratings yet — be the first cook</p>
               <p className="mt-1 text-sm text-muted-foreground">
-                Be the first cook to rate {dishLabel}. We only show real reviews — nothing invented.
+                Rate {dishLabel} only if you made it. Real “I made this” stars help the next cook and unlock
+                recipe results in Google. We never invent scores.
               </p>
+              {user ? (
+                <Button variant="hero" className="mt-4" onClick={() => setShowForm(true)}>
+                  I made this — leave the first rating
+                </Button>
+              ) : (
+                <Button asChild variant="hero" className="mt-4">
+                  <Link to="/auth">Sign in to leave the first rating</Link>
+                </Button>
+              )}
             </div>
           )}
 

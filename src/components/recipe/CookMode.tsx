@@ -1,7 +1,9 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Progress } from "@/components/ui/progress";
 import { Badge } from "@/components/ui/badge";
+import { Checkbox } from "@/components/ui/checkbox";
 import {
   X,
   ChevronLeft,
@@ -12,85 +14,132 @@ import {
   Timer,
   Pause,
   Play,
+  RotateCcw,
+  ChefHat,
+  Sparkles,
+  Minus,
+  Plus,
+  ArrowRight,
+  Volume2,
+  VolumeX,
+  Eye,
+  Lightbulb,
+  Star,
 } from "lucide-react";
-import { stepToText, prepareIngredientLine, ingredientToText } from "@/lib/recipeUnits";
+import { prepareIngredientLine, ingredientToText } from "@/lib/recipeUnits";
 import type { IngredientValue, StepValue } from "@/types/content";
 import { bestCookSubstitutionPrompt } from "@/lib/substitutionGraph";
 import { resolveMarketId, type MarketId } from "@/lib/localMarket";
 import { track, EVENTS } from "@/lib/analytics";
-import { isLooseItem } from "@/types/content";
+import { formatCookTimer } from "@/lib/cookModeHelpers";
+import { buildCookSteps, type StepMediaMap } from "@/lib/cookStepModel";
+import { awardPassportStamp, submitQuickCookRating } from "@/lib/cookCompletion";
+
+type Phase = "mise" | "cook" | "done";
+
+type PinnedTimer = {
+  id: string;
+  label: string;
+  left: number;
+  running: boolean;
+  stepNumber: number;
+};
 
 interface CookModeProps {
   recipeName: string;
   steps: StepValue[] | null;
   ingredients?: IngredientValue[] | null;
   multiplier?: number;
+  baseServings?: number;
   startIndex?: number;
   country?: string;
   marketId?: MarketId;
+  recipeId?: string | null;
+  dishId?: string | null;
+  regionId?: string | null;
+  stepMedia?: StepMediaMap;
   onClose: (lastIndex: number) => void;
 }
 
 /**
- * Full-screen cooking stepper for a phone on the counter.
- * Large type, thumb-sized controls, swipe between steps, local substitution
- * prompts, and the screen stays awake where the Wake Lock API is available.
+ * Phase-2 guided cook mode — distraction-free card deck
+ * (SideChef / NYT Cooking / LadhaQuest mobile-cooking-page-v1).
  */
 export const CookMode = ({
   recipeName,
   steps,
   ingredients,
-  multiplier = 1,
+  multiplier: multiplierProp = 1,
+  baseServings = 4,
   startIndex = 0,
   country,
   marketId: marketProp,
+  recipeId,
+  dishId,
+  regionId,
+  stepMedia,
   onClose,
 }: CookModeProps) => {
-  const list: string[] = Array.isArray(steps) ? steps.map(stepToText).filter(Boolean) : [];
-  const stepTimers = useMemo(() => {
-    if (!Array.isArray(steps)) return [] as (number | null)[];
-    return steps.map((s) => {
-      if (!isLooseItem(s)) return null;
-      const raw = s.duration ?? s.time ?? (s as { timer_seconds?: number }).timer_seconds;
-      const n = typeof raw === "number" ? raw : Number(raw);
-      return Number.isFinite(n) && n > 0 ? Math.round(n) : null;
-    });
-  }, [steps]);
-  const [index, setIndex] = useState(Math.min(startIndex, Math.max(0, list.length - 1)));
-  const [done, setDone] = useState<number[]>([]);
-  const [showIngredients, setShowIngredients] = useState(false);
+  const [phase, setPhase] = useState<Phase>(startIndex > 0 ? "cook" : "mise");
+  const [index, setIndex] = useState(0);
+  const [doneSteps, setDoneSteps] = useState<Set<number>>(() => new Set());
+  const [gathered, setGathered] = useState<Set<number>>(() => new Set());
+  const [panelOpen, setPanelOpen] = useState(false);
+  const [localMult, setLocalMult] = useState(multiplierProp);
   const [appliedSwaps, setAppliedSwaps] = useState<Record<number, string>>({});
   const [timerLeft, setTimerLeft] = useState<number | null>(null);
   const [timerRunning, setTimerRunning] = useState(false);
+  const [pinnedTimers, setPinnedTimers] = useState<PinnedTimer[]>([]);
+  const [voiceOn, setVoiceOn] = useState(false);
+  const [quickRating, setQuickRating] = useState(0);
+  const [ratingBusy, setRatingBusy] = useState(false);
+  const [ratingMsg, setRatingMsg] = useState<string | null>(null);
+  const [stampMsg, setStampMsg] = useState<string | null>(null);
+  const [tipOpen, setTipOpen] = useState(false);
   const wakeLock = useRef<WakeLockSentinel | null>(null);
-  const touch = useRef<{ x: number; y: number } | null>(null);
+  const touch = useRef<{ x: number; y: number; y0: number } | null>(null);
+  const stepEnteredAt = useRef<number>(Date.now());
   const marketId = marketProp || resolveMarketId(country);
 
+  const cookSteps = useMemo(
+    () =>
+      buildCookSteps({
+        steps,
+        ingredients,
+        multiplier: localMult,
+        stepMedia,
+      }),
+    [steps, ingredients, localMult, stepMedia]
+  );
+
+  useEffect(() => {
+    setIndex(Math.min(startIndex, Math.max(0, cookSteps.length - 1)));
+  }, [startIndex, cookSteps.length]);
+
+  const current = cookSteps[index];
+  const servingsNow = Math.max(1, Math.round(baseServings * localMult));
+
   const ingredientMeta = useMemo(() => {
-    if (!Array.isArray(ingredients)) return [] as {
-      display: string;
-      raw: string;
-      prompt: string | null;
-      substitute: string | null;
-    }[];
+    if (!Array.isArray(ingredients) || !ingredients.length) return [];
     return ingredients.map((ing) => {
       const raw = ingredientToText(ing);
-      const hit = bestCookSubstitutionPrompt(raw, {
-        regionHint: country,
-        marketId,
-      });
+      const hit = bestCookSubstitutionPrompt(raw, { regionHint: country, marketId });
       return {
-        display: prepareIngredientLine(ing, multiplier, "original"),
+        display: prepareIngredientLine(ing, localMult, "original"),
         raw,
         prompt: hit?.cookAdjustment?.prompt || hit?.cookHint || null,
         substitute: hit?.name || null,
       };
     });
-  }, [ingredients, multiplier, country, marketId]);
+  }, [ingredients, localMult, country, marketId]);
 
   useEffect(() => {
-    // Track cook mode start once on mount.
-    track(EVENTS.COOK_MODE_STARTED, { recipeName, stepCount: list.length });
+    track(EVENTS.COOK_MODE_STARTED, {
+      recipeName,
+      stepCount: cookSteps.length,
+      ingredientCount: ingredientMeta.length,
+      servings_selected: servingsNow,
+    });
 
     const request = async () => {
       try {
@@ -98,12 +147,12 @@ export const CookMode = ({
           wakeLock.current = await navigator.wakeLock.request("screen");
         }
       } catch {
-        /* wake lock unavailable — cook mode still works */
+        /* older iOS — cook mode still works */
       }
     };
-    request();
+    void request();
     const onVisible = () => {
-      if (document.visibilityState === "visible") request();
+      if (document.visibilityState === "visible") void request();
     };
     document.addEventListener("visibilitychange", onVisible);
     const previousOverflow = document.body.style.overflow;
@@ -116,22 +165,95 @@ export const CookMode = ({
       } catch {
         /* noop */
       }
+      try {
+        window.speechSynthesis?.cancel();
+      } catch {
+        /* noop */
+      }
     };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  const go = (next: number) => {
-    setIndex(Math.max(0, Math.min(next, Math.max(0, list.length - 1))));
-    setShowIngredients(false);
-    setTimerRunning(false);
-    setTimerLeft(null);
-  };
+  const speakStep = useCallback(
+    (stepIndex: number) => {
+      const step = cookSteps[stepIndex];
+      if (!step || typeof window === "undefined" || !window.speechSynthesis) return;
+      window.speechSynthesis.cancel();
+      const text = [step.title, step.instruction, step.sensoryCue ? `Look and smell for: ${step.sensoryCue}` : ""]
+        .filter(Boolean)
+        .join(". ");
+      const u = new SpeechSynthesisUtterance(text);
+      u.rate = 0.95;
+      window.speechSynthesis.speak(u);
+    },
+    [cookSteps]
+  );
 
+  const go = useCallback(
+    (next: number) => {
+      // Pin running step timer when leaving the step
+      if (timerRunning && timerLeft !== null && timerLeft > 0 && current) {
+        setPinnedTimers((prev) => {
+          const without = prev.filter((t) => t.stepNumber !== current.stepNumber);
+          return [
+            ...without,
+            {
+              id: `step-${current.stepNumber}-${Date.now()}`,
+              label: current.timerLabel || `Step ${current.stepNumber}`,
+              left: timerLeft,
+              running: true,
+              stepNumber: current.stepNumber,
+            },
+          ];
+        });
+      }
+
+      const durationSec = Math.round((Date.now() - stepEnteredAt.current) / 1000);
+      track(EVENTS.COOK_MODE_STEP_COMPLETED, {
+        step_number: index + 1,
+        duration_seconds: durationSec,
+        completion_percentage: cookSteps.length
+          ? Math.round(((doneSteps.size + (doneSteps.has(index) ? 0 : 1)) / cookSteps.length) * 100)
+          : 0,
+      });
+
+      const clamped = Math.max(0, Math.min(next, Math.max(0, cookSteps.length - 1)));
+      setIndex(clamped);
+      setPanelOpen(false);
+      setTipOpen(false);
+      setTimerRunning(false);
+      setTimerLeft(cookSteps[clamped]?.timerSeconds ?? null);
+      stepEnteredAt.current = Date.now();
+      if (voiceOn) speakStep(clamped);
+    },
+    [
+      timerRunning,
+      timerLeft,
+      current,
+      index,
+      cookSteps,
+      doneSteps,
+      voiceOn,
+      speakStep,
+    ]
+  );
+
+  useEffect(() => {
+    if (phase !== "cook") return;
+    setTimerLeft(cookSteps[index]?.timerSeconds ?? null);
+    setTimerRunning(false);
+    stepEnteredAt.current = Date.now();
+    if (voiceOn) speakStep(index);
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- enter/index change only
+  }, [phase, index]);
+
+  // Active step timer tick
   useEffect(() => {
     if (!timerRunning || timerLeft === null) return;
     if (timerLeft <= 0) {
       setTimerRunning(false);
       try {
-        if ("vibrate" in navigator) navigator.vibrate?.(200);
+        if ("vibrate" in navigator) navigator.vibrate?.([300, 150, 300]);
       } catch {
         /* noop */
       }
@@ -141,98 +263,228 @@ export const CookMode = ({
     return () => window.clearTimeout(id);
   }, [timerRunning, timerLeft]);
 
-  const formatTimer = (sec: number) => {
-    const m = Math.floor(sec / 60);
-    const s = sec % 60;
-    return `${m}:${String(s).padStart(2, "0")}`;
-  };
-
-  const finishCook = () => {
-    track(EVENTS.COOK_MODE_COMPLETED, {
-      recipeName,
-      stepCount: list.length,
-      completedSteps: done.length,
-    });
-    onClose(index);
-  };
+  // Pinned background timers
+  useEffect(() => {
+    if (!pinnedTimers.some((t) => t.running && t.left > 0)) return;
+    const id = window.setTimeout(() => {
+      setPinnedTimers((prev) =>
+        prev.map((t) => {
+          if (!t.running || t.left <= 0) return t;
+          const left = t.left - 1;
+          if (left <= 0) {
+            try {
+              if ("vibrate" in navigator) navigator.vibrate?.([300, 150, 300]);
+            } catch {
+              /* noop */
+            }
+            return { ...t, left: 0, running: false };
+          }
+          return { ...t, left };
+        })
+      );
+    }, 1000);
+    return () => window.clearTimeout(id);
+  }, [pinnedTimers]);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") onClose(index);
+      if (phase !== "cook") return;
       if (e.key === "ArrowRight") go(index + 1);
       if (e.key === "ArrowLeft") go(index - 1);
-      if (e.key === "Escape") onClose(index);
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [index, list.length, onClose]);
+  }, [phase, index, onClose, go]);
 
-  const progress = list.length ? ((index + 1) / list.length) * 100 : 0;
-  const atEnd = list.length === 0 || index >= list.length - 1;
+  const markStepDone = (i: number) => {
+    setDoneSteps((prev) => {
+      const next = new Set(prev);
+      if (next.has(i)) next.delete(i);
+      else next.add(i);
+      return next;
+    });
+  };
 
-  const renderIngredient = (
+  const finishCook = async () => {
+    if (current && !doneSteps.has(index)) markStepDone(index);
+    track(EVENTS.COOK_MODE_COMPLETED, {
+      recipeName,
+      stepCount: cookSteps.length,
+      completedSteps: doneSteps.size + (doneSteps.has(index) ? 0 : 1),
+    });
+    track(EVENTS.COMPLETE_DISH, { recipeName, recipeId, dishId });
+    setPhase("done");
+    const stamp = await awardPassportStamp({ dishId, regionId });
+    if (stamp.ok) setStampMsg("Passport stamp earned for this dish.");
+    else if (stamp.reason === "auth") setStampMsg("Sign in next time to collect passport stamps.");
+  };
+
+  const progress =
+    phase === "mise" ? 4 : phase === "done" ? 100 : cookSteps.length ? ((index + 1) / cookSteps.length) * 100 : 0;
+  const atEnd = cookSteps.length === 0 || index >= cookSteps.length - 1;
+  const gatheredCount = gathered.size;
+  const allGathered = ingredientMeta.length === 0 || gatheredCount >= ingredientMeta.length;
+
+  const onEdgeNav = (clientX: number, width: number) => {
+    if (phase !== "cook") return;
+    if (clientX < width * 0.18) go(index - 1);
+    else if (clientX > width * 0.82) go(index + 1);
+  };
+
+  const renderIngredientRow = (
     meta: (typeof ingredientMeta)[number],
     i: number,
-    compact = false
+    opts?: { checkable?: boolean; emphasize?: boolean }
   ) => {
     const swapped = appliedSwaps[i];
+    const checked = gathered.has(i);
     return (
       <li
         key={i}
-        className={compact ? "border-b border-border/60 pb-3 text-foreground" : "text-muted-foreground"}
+        className={`rounded-xl border px-3 py-3 ${
+          opts?.emphasize
+            ? "border-primary/40 bg-primary/10"
+            : checked
+              ? "border-white/10 bg-white/5 opacity-70"
+              : "border-white/15 bg-white/5"
+        }`}
       >
-        <div className="flex items-start justify-between gap-2">
-          <span className={compact ? "text-base" : "text-base"}>
-            {swapped ? (
-              <>
-                <span className="font-medium text-foreground">{swapped}</span>
-                <span className="ml-1 text-xs line-through opacity-60">{meta.display}</span>
-              </>
-            ) : (
-              meta.display
+        <div className="flex items-start gap-3">
+          {opts?.checkable && (
+            <Checkbox
+              checked={checked}
+              onCheckedChange={() =>
+                setGathered((prev) => {
+                  const next = new Set(prev);
+                  if (next.has(i)) next.delete(i);
+                  else next.add(i);
+                  return next;
+                })
+              }
+              className="mt-1 h-5 w-5 border-white/40 data-[state=checked]:bg-[hsl(18_85%_55%)]"
+            />
+          )}
+          <div className="min-w-0 flex-1">
+            <p className={`text-base sm:text-lg ${checked ? "line-through text-white/45" : ""}`}>
+              {swapped ? (
+                <>
+                  <span className="font-medium">{swapped}</span>
+                  <span className="ml-2 text-sm line-through opacity-50">{meta.display}</span>
+                </>
+              ) : (
+                meta.display
+              )}
+            </p>
+            {meta.prompt && !swapped && (
+              <p className="mt-1 text-xs text-amber-200/90">{meta.prompt}</p>
             )}
-          </span>
+          </div>
           {meta.substitute && !swapped && (
             <Button
               type="button"
               size="sm"
               variant="outline"
-              className="h-8 shrink-0"
-              onClick={() =>
-                setAppliedSwaps((prev) => ({ ...prev, [i]: meta.substitute as string }))
-              }
+              className="h-10 shrink-0 border-white/20 bg-transparent"
+              onClick={() => setAppliedSwaps((p) => ({ ...p, [i]: meta.substitute as string }))}
             >
               <Repeat className="mr-1 h-3.5 w-3.5" />
               Swap
             </Button>
           )}
         </div>
-        {meta.prompt && !swapped && (
-          <p className="mt-1 text-xs text-amber-800 dark:text-amber-300">
-            {meta.prompt}
-          </p>
-        )}
-        {swapped && meta.prompt && (
-          <Badge variant="secondary" className="mt-1 text-[10px]">
-            Using local substitute
-          </Badge>
-        )}
       </li>
     );
   };
 
+  const ingredientsPanel = (
+    <div className="flex h-full flex-col">
+      <div className="mb-3 flex items-center justify-between gap-2">
+        <h3 className="flex items-center gap-2 text-sm font-semibold uppercase tracking-wide text-white/50">
+          <ListChecks className="h-4 w-4" /> Ingredients
+        </h3>
+        <div className="flex items-center gap-1 rounded-full border border-white/15 px-1">
+          <Button
+            type="button"
+            size="icon"
+            variant="ghost"
+            className="h-9 w-9 text-inherit"
+            onClick={() => setLocalMult((m) => Math.max(0.25, Math.round((m - 0.25) * 100) / 100))}
+          >
+            <Minus className="h-3.5 w-3.5" />
+          </Button>
+          <span className="min-w-[3.5rem] text-center text-xs tabular-nums">{servingsNow} srv</span>
+          <Button
+            type="button"
+            size="icon"
+            variant="ghost"
+            className="h-9 w-9 text-inherit"
+            onClick={() => setLocalMult((m) => Math.min(6, Math.round((m + 0.25) * 100) / 100))}
+          >
+            <Plus className="h-3.5 w-3.5" />
+          </Button>
+        </div>
+      </div>
+      {ingredientMeta.length === 0 ? (
+        <p className="rounded-xl border border-dashed border-white/20 p-4 text-sm text-white/55">
+          No ingredient list yet — follow the method carefully.
+        </p>
+      ) : (
+        <ul className="space-y-2 overflow-y-auto pb-4">
+          {ingredientMeta.map((meta, i) =>
+            renderIngredientRow(meta, i, {
+              checkable: true,
+              emphasize:
+                phase === "cook" &&
+                Boolean(current?.stepIngredientLabels.some((l) => l === meta.display)),
+            })
+          )}
+        </ul>
+      )}
+    </div>
+  );
+
   return (
-    <div className="fixed inset-0 z-[60] flex h-dvh flex-col bg-background">
-      <header className="flex items-center gap-3 border-b px-4 pb-3 pt-[max(0.75rem,env(safe-area-inset-top))]">
+    <div className="fixed inset-0 z-[60] flex h-dvh flex-col bg-[hsl(25_22%_7%)] text-[hsl(35_30%_96%)]">
+      <header className="flex items-center gap-2 border-b border-white/10 px-3 pb-3 pt-[max(0.75rem,env(safe-area-inset-top))] sm:gap-3 sm:px-4">
         <div className="min-w-0 flex-1">
-          <p className="text-xs uppercase tracking-wide text-muted-foreground">
-            Step {index + 1} of {list.length || 1}
+          <p className="text-[11px] font-medium uppercase tracking-[0.14em] text-white/45">
+            {phase === "mise" && "Phase 1 · Mise en place"}
+            {phase === "cook" && `Step ${index + 1} of ${cookSteps.length || 1}`}
+            {phase === "done" && "Dish complete"}
           </p>
           <h2 className="truncate text-base font-semibold sm:text-lg">{recipeName}</h2>
         </div>
+        {phase === "cook" && (
+          <>
+            <Button
+              variant="outline"
+              size="icon"
+              className="h-12 w-12 border-white/15 bg-white/5 text-inherit"
+              aria-label={voiceOn ? "Mute voice guidance" : "Read step aloud"}
+              onClick={() => {
+                const next = !voiceOn;
+                setVoiceOn(next);
+                if (next) speakStep(index);
+                else window.speechSynthesis?.cancel();
+              }}
+            >
+              {voiceOn ? <Volume2 className="h-5 w-5" /> : <VolumeX className="h-5 w-5" />}
+            </Button>
+            <Button
+              variant="outline"
+              className="h-12 border-white/15 bg-white/5 px-3 text-inherit"
+              onClick={() => setPanelOpen(true)}
+            >
+              <ListChecks className="h-5 w-5 sm:mr-2" />
+              <span className="hidden sm:inline">Ingredients</span>
+            </Button>
+          </>
+        )}
         <Button
           variant="outline"
           size="icon"
-          className="h-12 w-12 shrink-0"
+          className="h-12 w-12 border-white/15 bg-white/5 text-inherit"
           aria-label="Exit cook mode"
           onClick={() => onClose(index)}
         >
@@ -240,140 +492,418 @@ export const CookMode = ({
         </Button>
       </header>
 
-      <Progress value={progress} className="h-1.5 rounded-none" />
+      <Progress value={progress} className="h-1 rounded-none bg-white/10 [&>div]:bg-[hsl(18_85%_55%)]" />
+
+      {pinnedTimers.length > 0 && phase === "cook" && (
+        <div className="flex gap-2 overflow-x-auto border-b border-white/10 px-3 py-2">
+          {pinnedTimers.map((t) => (
+            <div
+              key={t.id}
+              className={`flex shrink-0 items-center gap-2 rounded-full border px-3 py-1.5 text-sm ${
+                t.left <= 0 ? "border-emerald-400/40 bg-emerald-500/15" : "border-white/15 bg-white/5"
+              }`}
+            >
+              <Timer className="h-3.5 w-3.5" />
+              <span className="max-w-[7rem] truncate">{t.label}</span>
+              <span className="tabular-nums font-semibold">{formatCookTimer(t.left)}</span>
+              <button
+                type="button"
+                className="text-xs text-white/50"
+                onClick={() => setPinnedTimers((p) => p.filter((x) => x.id !== t.id))}
+              >
+                ✕
+              </button>
+            </div>
+          ))}
+        </div>
+      )}
+
+      {phase === "cook" && cookSteps.length > 1 && (
+        <div className="flex gap-1 px-3 py-2.5">
+          {cookSteps.map((s, i) => (
+            <button
+              key={s.stepNumber}
+              type="button"
+              aria-label={`Jump to step ${i + 1}`}
+              onClick={() => go(i)}
+              className={`h-3 min-h-[12px] flex-1 rounded-full transition-colors ${
+                i === index
+                  ? "bg-[hsl(18_85%_55%)]"
+                  : doneSteps.has(i)
+                    ? "bg-emerald-500/70"
+                    : "bg-white/15"
+              }`}
+            />
+          ))}
+        </div>
+      )}
 
       <div
-        className="flex-1 overflow-y-auto overscroll-contain px-4 py-6"
+        className="relative flex min-h-0 flex-1"
         onTouchStart={(e) => {
           const t = e.changedTouches[0];
-          touch.current = { x: t.clientX, y: t.clientY };
+          touch.current = { x: t.clientX, y: t.clientY, y0: t.clientY };
         }}
         onTouchEnd={(e) => {
           if (!touch.current) return;
           const t = e.changedTouches[0];
           const dx = t.clientX - touch.current.x;
-          const dy = t.clientY - touch.current.y;
+          const dy = t.clientY - touch.current.y0;
+          const start = touch.current;
           touch.current = null;
-          if (Math.abs(dx) < 60 || Math.abs(dx) < Math.abs(dy)) return;
+          // Pull down to exit
+          if (dy > 110 && Math.abs(dx) < 60 && start.y0 < 96) {
+            onClose(index);
+            return;
+          }
+          if (phase !== "cook") return;
+          if (Math.abs(dx) < 70 || Math.abs(dx) < Math.abs(dy)) return;
           if (dx < 0) go(index + 1);
           else go(index - 1);
         }}
+        onClick={(e) => {
+          if (phase !== "cook") return;
+          const target = e.target as HTMLElement;
+          if (target.closest("button, a, input, [role='checkbox'], label")) return;
+          onEdgeNav(e.clientX, window.innerWidth);
+        }}
       >
-        <div className="mx-auto grid max-w-4xl gap-8 lg:grid-cols-3">
-          <div className="lg:col-span-2">
-            <p className="text-[1.65rem] font-medium leading-snug sm:text-3xl sm:leading-relaxed">
-              {list[index] || "No steps available for this recipe yet."}
-            </p>
-
-            {(stepTimers[index] || timerLeft !== null) && (
-              <div className="mt-6 flex flex-wrap items-center gap-3 rounded-lg border p-3">
-                <Timer className="h-5 w-5 text-muted-foreground" />
-                <span className="text-2xl font-semibold tabular-nums">
-                  {formatTimer(timerLeft ?? stepTimers[index] ?? 0)}
-                </span>
-                <Button
-                  type="button"
-                  size="sm"
-                  variant="secondary"
-                  onClick={() => {
-                    if (timerRunning) {
-                      setTimerRunning(false);
-                    } else {
-                      if (timerLeft === null) setTimerLeft(stepTimers[index] || 0);
-                      setTimerRunning(true);
-                    }
-                  }}
-                >
-                  {timerRunning ? (
-                    <>
-                      <Pause className="mr-1 h-4 w-4" /> Pause
-                    </>
-                  ) : (
-                    <>
-                      <Play className="mr-1 h-4 w-4" /> Start timer
-                    </>
+        <main className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-4 py-4 sm:px-8">
+          <div className="mx-auto max-w-3xl">
+            {phase === "mise" && (
+              <div className="space-y-5">
+                <div className="rounded-2xl border border-white/10 bg-white/5 p-5">
+                  <div className="mb-2 flex items-center gap-2 text-[hsl(18_85%_60%)]">
+                    <ChefHat className="h-5 w-5" />
+                    <span className="text-sm font-semibold uppercase tracking-wide">Before the heat</span>
+                  </div>
+                  <h3 className="text-2xl font-semibold tracking-tight sm:text-3xl">Gather & check ingredients</h3>
+                  <p className="mt-2 text-white/65">
+                    Mise en place first — then hands-free guided steps with the screen kept awake.
+                  </p>
+                  {ingredientMeta.length > 0 && (
+                    <p className="mt-3 text-sm text-white/45">
+                      {gatheredCount}/{ingredientMeta.length} ready{allGathered ? " · you’re set" : ""}
+                    </p>
                   )}
-                </Button>
-                <Button
-                  type="button"
-                  size="sm"
-                  variant="ghost"
-                  onClick={() => {
-                    setTimerRunning(false);
-                    setTimerLeft(stepTimers[index] || 0);
-                  }}
-                >
-                  Reset
-                </Button>
+                </div>
+                <ul className="space-y-2">
+                  {ingredientMeta.length === 0 ? (
+                    <li className="rounded-xl border border-dashed border-white/20 p-5 text-white/55">
+                      No ingredients listed — you can still run the method steps.
+                    </li>
+                  ) : (
+                    ingredientMeta.map((meta, i) => renderIngredientRow(meta, i, { checkable: true }))
+                  )}
+                </ul>
               </div>
             )}
 
-            <Button
-              className="mt-6 h-12 hover:scale-100"
-              size="lg"
-              variant={done.includes(index) ? "default" : "outline"}
-              onClick={() =>
-                setDone((d) => (d.includes(index) ? d.filter((i) => i !== index) : [...d, index]))
-              }
-            >
-              <CheckCircle2 className="mr-2 h-5 w-5" />
-              {done.includes(index) ? "Step done" : "Mark step done"}
-            </Button>
+            {phase === "cook" && current && (
+              <article className="space-y-4">
+                {current.mediaUrl ? (
+                  <div className="overflow-hidden rounded-2xl border border-white/10 bg-black/30">
+                    <div className="aspect-video max-h-[34vh]">
+                      <img
+                        src={current.mediaUrl}
+                        alt=""
+                        className="h-full w-full object-cover"
+                        loading="lazy"
+                      />
+                    </div>
+                  </div>
+                ) : null}
 
-            {ingredientMeta.length > 0 && (
-              <div className="mt-8 lg:hidden">
-                <Button
-                  variant="secondary"
-                  className="h-12 w-full hover:scale-100"
-                  onClick={() => setShowIngredients((v) => !v)}
-                >
-                  <ListChecks className="mr-2 h-5 w-5" />
-                  {showIngredients
-                    ? "Hide ingredients"
-                    : `Ingredients (${ingredientMeta.length})`}
-                </Button>
-                {showIngredients && (
-                  <ul className="mt-4 space-y-3 text-base">
-                    {ingredientMeta.map((meta, i) => renderIngredient(meta, i, true))}
-                  </ul>
+                {current.phaseLabel && (
+                  <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[hsl(18_85%_60%)]">
+                    {current.phaseLabel}
+                  </p>
                 )}
+                <h3 className="text-xl font-semibold tracking-tight sm:text-2xl">{current.title}</h3>
+                <p
+                  className={`leading-relaxed text-white/95 ${
+                    current.mediaUrl ? "text-[1.15rem] sm:text-xl" : "text-[1.35rem] sm:text-[1.65rem]"
+                  }`}
+                  style={{ lineHeight: 1.5 }}
+                >
+                  {current.instruction}
+                </p>
+
+                {current.stepIngredientLabels.length > 0 && (
+                  <div className="flex gap-2 overflow-x-auto pb-1">
+                    {current.stepIngredientLabels.map((label) => (
+                      <span
+                        key={label}
+                        className="shrink-0 rounded-full border border-[hsl(18_85%_55%)]/35 bg-[hsl(18_85%_55%)]/15 px-3 py-2 text-sm"
+                      >
+                        {label}
+                      </span>
+                    ))}
+                  </div>
+                )}
+
+                {current.heat && (
+                  <p className="text-sm text-white/55">
+                    <span className="font-medium text-white/80">Heat: </span>
+                    {current.heat}
+                  </p>
+                )}
+
+                {current.sensoryCue && (
+                  <div className="flex gap-3 rounded-2xl border border-sky-400/25 bg-sky-500/10 p-4">
+                    <Eye className="mt-0.5 h-5 w-5 shrink-0 text-sky-300" />
+                    <div>
+                      <p className="text-xs font-semibold uppercase tracking-wide text-sky-200/80">
+                        Look & smell for
+                      </p>
+                      <p className="mt-1 text-sm sm:text-base text-sky-50/95">{current.sensoryCue}</p>
+                    </div>
+                  </div>
+                )}
+
+                {current.checkpoint && (
+                  <div className="rounded-2xl border border-emerald-400/25 bg-emerald-500/10 p-4 text-sm">
+                    <p className="text-xs font-semibold uppercase tracking-wide text-emerald-200/80">
+                      Checkpoint
+                    </p>
+                    <p className="mt-1 text-emerald-50/95">{current.checkpoint}</p>
+                  </div>
+                )}
+
+                {current.commonMistake && (
+                  <div className="rounded-2xl border border-amber-400/25 bg-amber-500/10 p-4 text-sm">
+                    <p className="text-xs font-semibold uppercase tracking-wide text-amber-200/80">
+                      Common mistake
+                    </p>
+                    <p className="mt-1 text-amber-50/95">{current.commonMistake}</p>
+                  </div>
+                )}
+
+                {current.proTip && (
+                  <div className="rounded-2xl border border-white/10 bg-white/5">
+                    <button
+                      type="button"
+                      className="flex w-full items-center gap-2 px-4 py-3 text-left text-sm font-medium"
+                      onClick={() => setTipOpen((v) => !v)}
+                    >
+                      <Lightbulb className="h-4 w-4 text-amber-300" />
+                      Chef / cultural tip
+                      <span className="ml-auto text-white/40">{tipOpen ? "Hide" : "Show"}</span>
+                    </button>
+                    {tipOpen && (
+                      <p className="border-t border-white/10 px-4 py-3 text-sm text-white/75">
+                        {current.proTip}
+                      </p>
+                    )}
+                  </div>
+                )}
+
+                {(current.timerSeconds || timerLeft !== null) && (
+                  <div className="flex flex-wrap items-center gap-3 rounded-2xl border border-white/10 bg-white/5 p-4">
+                    <Timer className="h-6 w-6 text-[hsl(18_85%_60%)]" />
+                    <div>
+                      <p className="text-xs uppercase tracking-wide text-white/45">
+                        {current.timerLabel || "Timer"}
+                      </p>
+                      <p className="text-3xl font-semibold tabular-nums">
+                        {formatCookTimer(timerLeft ?? current.timerSeconds ?? 0)}
+                      </p>
+                    </div>
+                    <Button
+                      className="h-12 bg-[hsl(18_85%_55%)] text-white hover:bg-[hsl(18_85%_48%)]"
+                      onClick={() => {
+                        if (timerRunning) setTimerRunning(false);
+                        else {
+                          if (timerLeft === null) setTimerLeft(current.timerSeconds || 0);
+                          setTimerRunning(true);
+                        }
+                      }}
+                    >
+                      {timerRunning ? (
+                        <>
+                          <Pause className="mr-1.5 h-4 w-4" /> Pause
+                        </>
+                      ) : (
+                        <>
+                          <Play className="mr-1.5 h-4 w-4" /> Start timer
+                        </>
+                      )}
+                    </Button>
+                    <Button
+                      variant="outline"
+                      className="h-12 border-white/15 bg-transparent"
+                      onClick={() => {
+                        setTimerRunning(false);
+                        setTimerLeft(current.timerSeconds || 0);
+                      }}
+                    >
+                      <RotateCcw className="mr-1.5 h-4 w-4" /> Reset
+                    </Button>
+                  </div>
+                )}
+
+                <Button
+                  className={`h-12 ${
+                    doneSteps.has(index)
+                      ? "bg-emerald-600 text-white hover:bg-emerald-600"
+                      : "border-white/20 bg-white/10 text-inherit"
+                  }`}
+                  variant={doneSteps.has(index) ? "default" : "outline"}
+                  onClick={() => markStepDone(index)}
+                >
+                  <CheckCircle2 className="mr-2 h-5 w-5" />
+                  {doneSteps.has(index) ? "Step marked done" : "Mark step done"}
+                </Button>
+              </article>
+            )}
+
+            {phase === "done" && (
+              <div className="flex min-h-[55vh] flex-col items-center justify-center text-center">
+                <div className="mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-emerald-500/20 text-emerald-300">
+                  <Sparkles className="h-8 w-8" />
+                </div>
+                <h3 className="text-3xl font-semibold tracking-tight">You finished the dish</h3>
+                <p className="mt-2 max-w-md text-lg text-white/65">{recipeName} is ready to plate.</p>
+                {stampMsg && <p className="mt-3 text-sm text-emerald-200/90">{stampMsg}</p>}
+
+                <div className="mt-8 w-full max-w-sm rounded-2xl border border-white/10 bg-white/5 p-5">
+                  <p className="mb-3 text-sm font-medium">Quick rating — I made this</p>
+                  <div className="mb-3 flex justify-center gap-2">
+                    {[1, 2, 3, 4, 5].map((n) => (
+                      <button
+                        key={n}
+                        type="button"
+                        aria-label={`${n} stars`}
+                        className="h-12 w-12"
+                        onClick={() => setQuickRating(n)}
+                      >
+                        <Star
+                          className={`mx-auto h-8 w-8 ${
+                            n <= quickRating ? "fill-yellow-400 text-yellow-400" : "text-white/30"
+                          }`}
+                        />
+                      </button>
+                    ))}
+                  </div>
+                  {ratingMsg && <p className="mb-2 text-xs text-white/60">{ratingMsg}</p>}
+                  <Button
+                    className="h-12 w-full bg-[hsl(18_85%_55%)] text-white"
+                    disabled={!quickRating || ratingBusy || !recipeId}
+                    onClick={async () => {
+                      if (!recipeId) return;
+                      setRatingBusy(true);
+                      const res = await submitQuickCookRating({ recipeId, rating: quickRating });
+                      setRatingBusy(false);
+                      if (res.ok) setRatingMsg("Thanks — your rating is live.");
+                      else if (res.reason === "auth")
+                        setRatingMsg("Sign in to save your rating.");
+                      else setRatingMsg("Couldn’t save rating — try the reviews section.");
+                    }}
+                  >
+                    Submit rating
+                  </Button>
+                  {!recipeId && (
+                    <p className="mt-2 text-xs text-white/45">Rating unavailable for this recipe record.</p>
+                  )}
+                  {ratingMsg?.includes("Sign in") && (
+                    <Button asChild variant="link" className="mt-1 text-[hsl(18_85%_60%)]">
+                      <Link to="/auth">Sign in</Link>
+                    </Button>
+                  )}
+                </div>
               </div>
             )}
           </div>
+        </main>
 
-          {ingredientMeta.length > 0 && (
-            <aside className="hidden lg:block">
-              <h3 className="mb-3 flex items-center gap-2 text-sm font-semibold uppercase tracking-wide text-muted-foreground">
-                <ListChecks className="h-4 w-4" /> Ingredients
-              </h3>
-              <ul className="space-y-3 text-base">
-                {ingredientMeta.map((meta, i) => renderIngredient(meta, i))}
-              </ul>
-            </aside>
-          )}
-        </div>
+        {phase !== "done" && (
+          <aside className="hidden w-[22rem] shrink-0 border-l border-white/10 bg-black/30 p-4 lg:block">
+            {ingredientsPanel}
+          </aside>
+        )}
+
+        {panelOpen && phase === "cook" && (
+          <div className="absolute inset-0 z-10 flex flex-col justify-end bg-black/60 lg:hidden">
+            <button type="button" className="flex-1" aria-label="Close" onClick={() => setPanelOpen(false)} />
+            <div className="max-h-[70vh] overflow-hidden rounded-t-2xl border border-white/10 bg-[hsl(25_18%_10%)] p-4 pb-[max(1rem,env(safe-area-inset-bottom))]">
+              <div className="mb-2 flex justify-center">
+                <div className="h-1 w-10 rounded-full bg-white/25" />
+              </div>
+              {ingredientsPanel}
+            </div>
+          </div>
+        )}
       </div>
 
-      <footer className="grid grid-cols-2 gap-3 border-t px-4 py-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]">
-        <Button
-          variant="outline"
-          size="lg"
-          className="h-14 hover:scale-100"
-          disabled={index === 0}
-          onClick={() => go(index - 1)}
-        >
-          <ChevronLeft className="mr-1 h-5 w-5" />
-          Previous
-        </Button>
-        <Button
-          variant="hero"
-          size="lg"
-          className="h-14 hover:scale-100"
-          onClick={() => (atEnd ? finishCook() : go(index + 1))}
-        >
-          {atEnd ? "Finish" : "Next"}
-          {!atEnd && <ChevronRight className="ml-1 h-5 w-5" />}
-        </Button>
+      <footer className="border-t border-white/10 px-3 py-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] sm:px-4">
+        {phase === "mise" && (
+          <div className="mx-auto grid max-w-3xl grid-cols-[32%_1fr] gap-3">
+            <Button
+              variant="outline"
+              className="h-[52px] border-white/15 bg-transparent text-inherit"
+              onClick={() => onClose(0)}
+            >
+              Exit
+            </Button>
+            <Button
+              className="h-[52px] bg-[hsl(18_85%_55%)] text-white hover:bg-[hsl(18_85%_48%)]"
+              disabled={cookSteps.length === 0}
+              onClick={() => {
+                setPhase("cook");
+                setIndex(0);
+                setTimerLeft(cookSteps[0]?.timerSeconds ?? null);
+              }}
+            >
+              {cookSteps.length === 0 ? "No steps yet" : "Start cooking steps"}
+              {cookSteps.length > 0 && <ArrowRight className="ml-2 h-5 w-5" />}
+            </Button>
+          </div>
+        )}
+        {phase === "cook" && (
+          <div className="mx-auto grid max-w-3xl grid-cols-[32%_1fr] gap-3">
+            <Button
+              variant="outline"
+              className="h-[52px] border-white/15 bg-transparent text-inherit"
+              disabled={index === 0}
+              onClick={() => go(index - 1)}
+            >
+              <ChevronLeft className="mr-1 h-5 w-5" />
+              Previous
+            </Button>
+            <Button
+              className="h-[52px] bg-[hsl(18_85%_55%)] text-base text-white hover:bg-[hsl(18_85%_48%)]"
+              onClick={() => {
+                if (!doneSteps.has(index)) markStepDone(index);
+                if (atEnd) void finishCook();
+                else go(index + 1);
+              }}
+            >
+              {atEnd ? "Finish dish" : "Next step"}
+              {!atEnd && <ChevronRight className="ml-1 h-5 w-5" />}
+              {atEnd && <span className="ml-1">🎉</span>}
+            </Button>
+          </div>
+        )}
+        {phase === "done" && (
+          <div className="mx-auto grid max-w-3xl gap-3 sm:grid-cols-2">
+            <Button
+              variant="outline"
+              className="h-[52px] border-white/15 bg-transparent text-inherit"
+              onClick={() => {
+                setPhase("cook");
+                go(Math.max(0, cookSteps.length - 1));
+              }}
+            >
+              Back to last step
+            </Button>
+            <Button
+              className="h-[52px] bg-[hsl(18_85%_55%)] text-white"
+              onClick={() => onClose(Math.max(0, cookSteps.length - 1))}
+            >
+              Done — leave cook mode
+            </Button>
+          </div>
+        )}
       </footer>
     </div>
   );

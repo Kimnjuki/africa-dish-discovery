@@ -258,9 +258,14 @@ export default function EditorialReview() {
       <main className="flex-1 container mx-auto px-4 py-8 max-w-5xl">
         <div className="mb-2 flex flex-wrap items-end justify-between gap-3">
           <h1 className="text-4xl font-bold">Editorial Review</h1>
-          <Button asChild variant="outline" size="sm">
-            <Link to="/admin/data-quality">Ingredient data quality</Link>
-          </Button>
+          <div className="flex flex-wrap gap-2">
+            <Button asChild variant="outline" size="sm">
+              <Link to="/admin/first-ratings">First ratings push</Link>
+            </Button>
+            <Button asChild variant="outline" size="sm">
+              <Link to="/admin/data-quality">Ingredient data quality</Link>
+            </Button>
+          </div>
         </div>
         <p className="text-muted-foreground mb-6">
           Regional review → revise loop → publish. Community cooks never write directly to the recipe catalog.

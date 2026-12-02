@@ -15,6 +15,7 @@ import { recipeSchemaImageList, toAbsoluteImageUrl } from "../src/lib/recipeSche
 import { buildRecipeKeywords } from "../src/lib/recipeSchemaKeywords.mjs";
 import { buildRecipeNutrition } from "../src/lib/recipeSchemaNutrition.mjs";
 import { resolveRecipeTimes, toIsoDuration } from "../src/lib/recipeSchemaTimes.mjs";
+import { buildRecipeVideoObject } from "../src/lib/recipeSchemaVideo.mjs";
 import { getHubSeoContent } from "../src/lib/hubSeoContent.mjs";
 import { SEO_PILLARS } from "../src/lib/seoPillars.mjs";
 import { COMPARISON_GUIDES } from "../src/lib/comparisonGuides.mjs";
@@ -399,6 +400,16 @@ function injectMeta(html, recipe, rating = null) {
       worstRating: 1,
     };
   }
+
+  // Only emit Recipe.video from a real video_url — never invent embeds for SEO.
+  const video = buildRecipeVideoObject({
+    videoUrl: recipe.video_url,
+    recipeName: recipe.name,
+    description,
+    uploadDate: recipe.created_at,
+    thumbnailFallback: image,
+  });
+  if (video) schema.video = video;
 
   const enrichment = getRecipeSeoEnrichment(recipe.slug);
   const faqBlock =

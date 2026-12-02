@@ -12,11 +12,13 @@ import { Skeleton } from "@/components/ui/skeleton";
 import { supabase } from "@/integrations/supabase/client";
 import { EnhancedRecipePreparation } from "@/components/enhanced/EnhancedRecipePreparation";
 import RecipeImagePlaceholder from "@/components/RecipeImagePlaceholder";
-import { IngredientChecklist } from "@/components/recipe/IngredientChecklist";
 import { RecipeShopLinks } from "@/components/recipe/RecipeShopLinks";
 import { NutritionBadge } from "@/components/NutritionBadge";
 import { PrintRecipeButton } from "@/components/PrintRecipeButton";
 import { CookMode } from "@/components/recipe/CookMode";
+import { MobileCookCtaBar } from "@/components/recipe/MobileCookCtaBar";
+import { RecipeMobilePrepTabs } from "@/components/recipe/RecipeMobilePrepTabs";
+import { FirstRatingNudge } from "@/components/recipe/FirstRatingNudge";
 import { RecipeTrustNotice } from "@/components/recipe/RecipeTrustNotice";
 import { RecipeRecordStatus } from "@/components/recipe/RecipeRecordStatus";
 import { LocalNameToggle, usePreferLocalNames } from "@/components/recipe/LocalNameToggle";
@@ -25,6 +27,14 @@ import { SourceCitations } from "@/components/cultural/SourceCitations";
 import { RecipeReviews } from "@/components/RecipeReviews";
 import { SaveButton } from "@/components/SaveButton";
 import { RecipeBoxSave } from "@/components/recipe/RecipeBoxSave";
+import type { StepMediaMap } from "@/lib/cookStepModel";
+import { getDishCookingPage } from "@/content/dishCooking";
+import {
+  dishCookingIngredients,
+  dishCookingSteps,
+} from "@/lib/dishCookingAdapter";
+import { resolveDishCookingPage, resolveCookSteps } from "@/lib/dishCookingFromRecipe";
+import { DishCookingGuideSections } from "@/components/recipe/DishCookingGuideSections";
 import { getCountryFlag } from "@/utils/countryFlags";
 import { itemText, toList, toSlug } from "@/lib/recipeText";
 import { countryPath } from "@/lib/countryCanonical";
@@ -82,6 +92,8 @@ const RecipeDetail = () => {
   const [servings, setServings] = useState(4);
   const [cooking, setCooking] = useState(false);
   const [cookMode, setCookMode] = useState(false);
+  const [rateAfterCook, setRateAfterCook] = useState(false);
+  const [stepMedia, setStepMedia] = useState<StepMediaMap>({});
   const { preferLocal, toggle: toggleLocalNames } = usePreferLocalNames();
   const [ratingSummary, setRatingSummary] = useState<{ average: number; count: number } | null>(
     null
@@ -91,6 +103,8 @@ const RecipeDetail = () => {
   const onSummaryChange = useCallback((summary: { average: number; count: number } | null) => {
     setRatingSummary(summary);
   }, []);
+
+  const onRateAfterCookHandled = useCallback(() => setRateAfterCook(false), []);
 
   useEffect(() => {
     if (!slug) return;
@@ -208,6 +222,22 @@ const RecipeDetail = () => {
 
       const relatedRows = relatedRes.data || [];
       setRelated(dataSaver ? relatedRows.map((r) => ({ ...r, image_url: null })) : relatedRows);
+
+      // Optional per-step media for cook mode (graceful if table empty / RLS blocks).
+      const { data: mediaRows } = await supabase
+        .from("media_assets")
+        .select("file_path,step_number,is_primary_thumbnail")
+        .eq("recipe_id", parsed.id)
+        .not("step_number", "is", null);
+      if (!cancelled && mediaRows?.length) {
+        const map: StepMediaMap = {};
+        for (const row of mediaRows) {
+          if (row.step_number != null && row.file_path) map[row.step_number] = row.file_path;
+        }
+        setStepMedia(map);
+      } else if (!cancelled) {
+        setStepMedia({});
+      }
     })();
 
     return () => {
@@ -215,7 +245,25 @@ const RecipeDetail = () => {
     };
   }, [slug, dataSaver]);
 
-  const base = recipe?.servings || 4;
+  const curatedCooking = getDishCookingPage(slug) || getDishCookingPage(recipe?.slug);
+  const dish = firstJoin(recipe?.dishes);
+  const regionJoin = firstJoin(recipe?.regions);
+  const regionNameEarly = regionJoin?.name || dish?.region || null;
+  const dishCooking = useMemo(
+    () =>
+      resolveDishCookingPage(
+        slug || recipe?.slug,
+        recipe,
+        {
+          regionName: regionNameEarly,
+          nativeName: dish?.original_name_native,
+          phonetic: dish?.phonetic_spelling,
+        },
+        curatedCooking
+      ),
+    [slug, recipe, regionNameEarly, dish?.original_name_native, dish?.phonetic_spelling, curatedCooking]
+  );
+  const base = dishCooking?.quick_facts?.servings || recipe?.servings || 4;
   const mult = servings / base;
   const steps = useMemo(() => toList(recipe?.steps).map(itemText).filter(Boolean), [recipe]);
   const tips = useMemo(() => {
@@ -229,43 +277,82 @@ const RecipeDetail = () => {
     return t;
   }, [recipe]);
 
-  const dish = firstJoin(recipe?.dishes);
-  const regionJoin = firstJoin(recipe?.regions);
-  const regionName = regionJoin?.name || dish?.region || null;
+  const cookIngredients = dishCooking
+    ? dishCookingIngredients(dishCooking)
+    : recipe?.ingredients;
+  const cookSteps = dishCooking
+    ? dishCookingSteps(dishCooking)
+    : resolveCookSteps(null, recipe?.steps, recipe?.ingredients);
+
+  const regionName = dishCooking?.hero.region || regionNameEarly;
   const localNames = useMemo(() => {
     const fromRecipe = recipe?.local_names?.filter(Boolean) || [];
     const fromDish = dish?.original_name_native ? [dish.original_name_native] : [];
     return [...new Set([...fromRecipe, ...fromDish])];
   }, [recipe?.local_names, dish?.original_name_native]);
-  const ethnicGroup = recipe?.ethnic_group || dish?.primary_tribe_ethnicity || null;
+  const localNamesEnriched = useMemo(() => {
+    const native = dishCooking?.story_and_culture?.original_name_native;
+    if (native && !localNames.includes(native)) return [native, ...localNames];
+    return localNames;
+  }, [localNames, dishCooking?.story_and_culture?.original_name_native]);
+  const ethnicGroup =
+    dishCooking?.story_and_culture?.primary_tribe_ethnicity ||
+    recipe?.ethnic_group ||
+    dish?.primary_tribe_ethnicity ||
+    null;
 
   if (cookMode && recipe) {
     return (
       <CookMode
-        recipeName={recipe.name}
-        steps={recipe.steps}
-        ingredients={recipe.ingredients}
+        recipeName={dishCooking?.hero.name || recipe.name}
+        steps={cookSteps || recipe.steps}
+        ingredients={cookIngredients || recipe.ingredients}
         multiplier={mult}
-        country={recipe.country}
-        onClose={() => setCookMode(false)}
+        baseServings={dishCooking?.quick_facts?.servings || recipe.servings || 4}
+        country={dishCooking?.hero.country || recipe.country}
+        recipeId={recipe.id}
+        dishId={recipe.dish_id}
+        regionId={recipe.region_id}
+        stepMedia={stepMedia}
+        onClose={(lastIndex) => {
+          setCookMode(false);
+          const stepCount = Array.isArray(cookSteps || recipe.steps)
+            ? (cookSteps || recipe.steps || []).length
+            : 0;
+          // Prompt for a first rating when the cook finishes (last step) and none exist yet.
+          if (stepCount > 0 && lastIndex >= stepCount - 1 && !(ratingSummary && ratingSummary.count > 0)) {
+            setRateAfterCook(true);
+          }
+        }}
       />
     );
   }
 
   if (cooking && recipe) return <EnhancedRecipePreparation recipe={recipe} onBack={() => setCooking(false)} />;
 
-  const title = recipe?.name || "Recipe";
-  const country = recipe?.country || "";
-  const localHeading = preferLocal && localNames[0] ? localNames[0] : title;
+  const title = dishCooking?.hero.name || recipe?.name || "Recipe";
+  const country = dishCooking?.hero.country || recipe?.country || "";
+  const localHeading = preferLocal && localNamesEnriched[0] ? localNamesEnriched[0] : title;
   const nameGloss =
-    preferLocal && localNames[0] ? title : localNames.length > 0 ? localNames.join(" · ") : "";
-  const seo = resolveRecipeSeo({
+    preferLocal && localNamesEnriched[0]
+      ? title
+      : localNamesEnriched.length > 0
+        ? localNamesEnriched.join(" · ")
+        : "";
+  const seoBase = resolveRecipeSeo({
     slug,
     name: title,
     country,
-    summary: recipe?.summary,
+    summary: dishCooking?.hero.summary || recipe?.summary,
     briefDescription: recipe?.brief_description,
   });
+  const seo = dishCooking?.seo
+    ? {
+        ...seoBase,
+        title: dishCooking.seo.title || seoBase.title,
+        description: dishCooking.seo.meta_description || seoBase.description,
+      }
+    : seoBase;
   const enrichment = getRecipeSeoEnrichment(slug);
   const encyclopediaSlug = enrichment?.dishSlug || slug;
   // Keep Global recipes reachable in-app, but demote them from organic search
@@ -310,7 +397,8 @@ const RecipeDetail = () => {
           recipe={{
             name: recipe.name,
             image_url: recipe.image_url,
-            summary: recipe.summary,
+            video_url: recipe.video_url,
+            summary: recipe.summary;
             brief_description: recipe.brief_description,
             country: recipe.country,
             cuisine_type: recipe.cuisine_type,
@@ -398,11 +486,46 @@ const RecipeDetail = () => {
                     briefDescription={recipe.brief_description}
                     category={recipe.category}
                   />
-                  <div className="mb-5 grid grid-cols-3 gap-2 text-xs sm:gap-3 sm:text-sm">
+                  <div className="mb-5 grid grid-cols-2 gap-2 text-xs sm:grid-cols-4 sm:gap-3 sm:text-sm">
                     <div className="rounded-md border p-2 sm:p-3"><Clock className="mb-1 h-4 w-4 text-primary" />Prep {recipe.prep_time || recipe.prep_time_minutes || "—"} min</div>
                     <div className="rounded-md border p-2 sm:p-3"><Clock className="mb-1 h-4 w-4 text-primary" />Cook {recipe.cook_time || recipe.cook_time_minutes || "—"} min</div>
                     <div className="rounded-md border p-2 sm:p-3"><ChefHat className="mb-1 h-4 w-4 text-primary" />{recipe.difficulty || "—"}</div>
+                    <div className="rounded-md border p-2 sm:p-3">
+                      <span className="mb-1 block text-[10px] uppercase tracking-wide text-muted-foreground">Heat</span>
+                      {recipe.heat_level != null ? `${recipe.heat_level}/5` : "—"}
+                    </div>
                   </div>
+                  <RecipeMobilePrepTabs
+                    ingredients={cookIngredients || recipe.ingredients}
+                    steps={cookSteps || recipe.steps}
+                    baseServings={base}
+                    multiplier={mult}
+                    onMultiplierChange={(m) => setServings(Math.max(1, Math.round(base * m)))}
+                    history={
+                      dishCooking?.story_and_culture?.history_short || recipe.history
+                    }
+                    ethnicGroup={ethnicGroup}
+                    worldEquivalent={
+                      dishCooking?.story_and_culture?.world_equivalent_dish ||
+                      recipe.world_equivalent_dish
+                    }
+                    calories={
+                      dishCooking?.nutrition?.per_serving?.calories ?? recipe.calories
+                    }
+                    protein={
+                      dishCooking?.nutrition?.per_serving?.protein_g ?? recipe.protein
+                    }
+                    carbs={dishCooking?.nutrition?.per_serving?.carbs_g ?? recipe.carbs}
+                    fats={dishCooking?.nutrition?.per_serving?.fats_g ?? recipe.fats}
+                    safetyNotes={
+                      dishCooking?.dietary_and_allergen_badges?.safety_notes ||
+                      recipe.safety_notes
+                    }
+                    allergenTags={
+                      dishCooking?.dietary_and_allergen_badges?.allergen_tags ||
+                      recipe.allergen_tags
+                    }
+                  />
                   <div className="flex flex-wrap gap-2">
                     <Button variant="hero" className="h-12 hover:scale-100" onClick={() => setCookMode(true)}><Utensils className="mr-2 h-4 w-4" />Start cooking</Button>
                     <Button variant="outline" className="hidden h-12 sm:inline-flex" onClick={() => setCooking(true)}>Full guide</Button>
@@ -459,18 +582,26 @@ const RecipeDetail = () => {
                       </div>
                     </CardContent>
                   </Card>
-                  <IngredientChecklist ingredients={recipe.ingredients} multiplier={mult} country={country} dishName={title} />
-                  <RecipeSubstitutionsSummary ingredients={recipe.ingredients} country={country} />
                   <RecipeShopLinks recipeId={recipe.id} recipeSlug={recipe.slug || slug} country={country} />
+                  {!curatedCooking && (
+                    <RecipeSubstitutionsSummary
+                      ingredients={cookIngredients || recipe.ingredients}
+                      country={country}
+                    />
+                  )}
                   <RecipeProvenance
-                    recipeName={recipe.name}
+                    recipeName={title}
                     recipeSlug={recipe.slug || slug}
                     country={country}
                     region={regionName}
-                    localNames={localNames}
+                    localNames={localNamesEnriched}
                     ethnicGroup={ethnicGroup}
-                    occasionTags={recipe.occasion_tags}
-                    history={recipe.history}
+                    occasionTags={
+                      dishCooking?.dietary_and_allergen_badges?.occasion_tags || recipe.occasion_tags
+                    }
+                    history={
+                      dishCooking?.story_and_culture?.history_short || recipe.history
+                    }
                     historySources={recipe.history_sources}
                   />
                 </div>
@@ -484,35 +615,52 @@ const RecipeDetail = () => {
                           videoUrl={recipe.video_url}
                           recipeName={title}
                           recipeUrl={`https://www.ladhaquest.com/recipe/${slug}`}
+                          uploadDate={recipe.created_at}
+                          description={dishCooking?.hero.summary || recipe.summary || recipe.brief_description}
+                          thumbnailUrl={recipe.image_url}
                         />
                       </CardContent>
                     </Card>
                   )}
 
-                  <Card>
-                    <CardHeader><CardTitle>Method</CardTitle></CardHeader>
-                    <CardContent>
-                      {steps.length ? (
-                        <ol className="space-y-4">
-                          {steps.map((s, i) => (
-                            <li key={i} className="flex gap-4" id={`step${i + 1}`}>
-                              <span className="shrink-0 w-8 h-8 rounded-full bg-primary text-primary-foreground flex items-center justify-center text-sm font-bold">{i + 1}</span>
-                              <p className="pt-1">{s}</p>
-                            </li>
-                          ))}
-                        </ol>
-                      ) : <p className="text-muted-foreground">Method is being verified for this dish.</p>}
-                    </CardContent>
-                  </Card>
-
-                  <Card>
-                    <CardHeader><CardTitle className="flex items-center gap-2"><Lightbulb className="w-5 h-5 text-primary" />Tips & storage</CardTitle></CardHeader>
-                    <CardContent>
-                      <ul className="list-disc pl-5 space-y-2 text-muted-foreground">
-                        {tips.map((t, i) => <li key={i}>{t}</li>)}
-                      </ul>
-                    </CardContent>
-                  </Card>
+                  {dishCooking ? (
+                    <DishCookingGuideSections page={dishCooking} />
+                  ) : (
+                    <>
+                      <Card>
+                        <CardHeader><CardTitle>Method</CardTitle></CardHeader>
+                        <CardContent>
+                          {steps.length ? (
+                            <ol className="space-y-4">
+                              {steps.map((s, i) => (
+                                <li key={i} className="flex gap-4" id={`step${i + 1}`}>
+                                  <span className="shrink-0 w-8 h-8 rounded-full bg-primary text-primary-foreground flex items-center justify-center text-sm font-bold">{i + 1}</span>
+                                  <p className="pt-1">{s}</p>
+                                </li>
+                              ))}
+                            </ol>
+                          ) : (
+                            <p className="text-muted-foreground">Method is being verified for this dish.</p>
+                          )}
+                        </CardContent>
+                      </Card>
+                      <Card>
+                        <CardHeader>
+                          <CardTitle className="flex items-center gap-2">
+                            <Lightbulb className="w-5 h-5 text-primary" />
+                            Tips & storage
+                          </CardTitle>
+                        </CardHeader>
+                        <CardContent>
+                          <ul className="list-disc space-y-2 pl-5 text-muted-foreground">
+                            {tips.map((t, i) => (
+                              <li key={i}>{t}</li>
+                            ))}
+                          </ul>
+                        </CardContent>
+                      </Card>
+                    </>
+                  )}
 
                   {enrichment && slug && (
                     <RecipeSeoEnrichmentBlock slug={slug} enrichment={enrichment} />
@@ -602,13 +750,23 @@ const RecipeDetail = () => {
                   )}
 
                   {recipe.id && (
-                    <RecipeReviews
-                      recipeId={recipe.id}
-                      recipeName={recipe.name}
-                      recipeSlug={recipe.slug}
-                      recipeCountry={recipe.country}
-                      onSummaryChange={onSummaryChange}
-                    />
+                    <>
+                      <FirstRatingNudge
+                        recipeId={recipe.id}
+                        recipeName={recipe.name}
+                        recipeSlug={recipe.slug || slug}
+                        hasRatings={Boolean(ratingSummary && ratingSummary.count > 0)}
+                        openAfterCook={rateAfterCook}
+                        onOpenAfterCookHandled={onRateAfterCookHandled}
+                      />
+                      <RecipeReviews
+                        recipeId={recipe.id}
+                        recipeName={recipe.name}
+                        recipeSlug={recipe.slug}
+                        recipeCountry={recipe.country}
+                        onSummaryChange={onSummaryChange}
+                      />
+                    </>
                   )}
 
                   {related.length > 0 && (
@@ -633,12 +791,7 @@ const RecipeDetail = () => {
         </div>
       </main>
       {recipe && !loading && (
-        <div className="fixed inset-x-0 bottom-0 z-40 border-t bg-background/95 px-4 py-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] backdrop-blur md:hidden">
-          <Button variant="hero" className="h-12 w-full hover:scale-100" onClick={() => setCookMode(true)}>
-            <Utensils className="mr-2 h-4 w-4" />
-            Start cooking
-          </Button>
-        </div>
+        <MobileCookCtaBar onStart={() => setCookMode(true)} />
       )}
       <Footer />
     </div>

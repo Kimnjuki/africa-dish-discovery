@@ -18,6 +18,20 @@ export interface LooseItem {
   time?: number | string;
   temperature?: string;
   tips?: string[];
+  phase_label?: string;
+  phaseLabel?: string;
+  sensory_cue?: string;
+  sensoryCue?: string;
+  pro_tip?: string;
+  timer_seconds?: number;
+  timer_label?: string;
+  step_ingredients?: unknown;
+  image?: string;
+  image_url?: string;
+  common_mistake?: string;
+  commonMistake?: string;
+  checkpoint?: string;
+  heat?: string;
 }
 
 export type IngredientValue = string | LooseItem;

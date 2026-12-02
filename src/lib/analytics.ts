@@ -26,7 +26,9 @@ export const EVENTS = {
   SUBSTITUTION_REJECT: "substitution_reject",
   SUBSTITUTION_FEEDBACK: "substitution_feedback",
   COOK_MODE_STARTED: "cook_mode_started",
+  COOK_MODE_STEP_COMPLETED: "step_completed",
   COOK_MODE_COMPLETED: "cook_mode_completed",
+  COMPLETE_DISH: "complete_dish",
   PLAN_CREATED: "plan_created",
   SHOPPING_LIST_EXPORTED: "shopping_list_exported",
   CREATOR_SUBMISSION_STARTED: "creator_submission_started",
@@ -38,6 +40,9 @@ export const EVENTS = {
   PANTRY_FALSE_READY_REPORT: "pantry_false_ready_report",
   PANTRY_SAFETY_REPORT: "pantry_safety_report",
   ALIAS_REVIEWED: "alias_reviewed",
+  FIRST_RATING_PROMPT_SHOWN: "first_rating_prompt_shown",
+  FIRST_RATING_PROMPT_CLICKED: "first_rating_prompt_clicked",
+  FIRST_RATING_CHECKLIST_TOGGLED: "first_rating_checklist_toggled",
 } as const;
 
 export type EventName = (typeof EVENTS)[keyof typeof EVENTS];

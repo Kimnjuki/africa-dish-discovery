@@ -113,6 +113,22 @@ function validateRecipeSchema(label, schema) {
       "nutrition has at least one macro field"
     );
   }
+
+  // video is optional — validate shape when present (never invent embeds).
+  if (schema.video) {
+    const v = schema.video;
+    assert(v["@type"] === "VideoObject", 'video.@type is "VideoObject"');
+    assert(typeof v.name === "string" && v.name.trim().length > 0, "video.name is present");
+    assert(
+      typeof v.contentUrl === "string" || typeof v.embedUrl === "string",
+      "video has contentUrl or embedUrl"
+    );
+    assert(
+      typeof v.thumbnailUrl === "string" ||
+        (Array.isArray(v.thumbnailUrl) && v.thumbnailUrl.length > 0),
+      "video.thumbnailUrl is present"
+    );
+  }
 }
 
 // ── Fixture 1: Minimal valid recipe (Organization author) ──────────────────
@@ -177,6 +193,15 @@ validateRecipeSchema("With aggregateRating", {
     reviewCount: 12,
     bestRating: 5,
     worstRating: 1,
+  },
+  video: {
+    "@type": "VideoObject",
+    name: "Egusi Soup — how to cook",
+    description: "Watch how to cook Egusi Soup on LadhaQuest.",
+    contentUrl: "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    embedUrl: "https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ",
+    thumbnailUrl: "https://i.ytimg.com/vi/dQw4w9WgXcQ/hqdefault.jpg",
+    uploadDate: "2026-01-15",
   },
   nutrition: {
     "@type": "NutritionInformation",

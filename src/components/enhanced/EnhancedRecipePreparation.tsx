@@ -475,8 +475,10 @@ export const EnhancedRecipePreparation = ({ recipe, onBack }: RecipePreparationP
         steps={recipe.steps}
         ingredients={recipe.ingredients}
         multiplier={servingMultiplier}
+        baseServings={recipe.servings || 4}
         startIndex={currentStep}
         country={recipe.country}
+        recipeId={recipe.id}
         onClose={(lastIndex) => {
           setCurrentStep(lastIndex);
           setCookModeOpen(false);

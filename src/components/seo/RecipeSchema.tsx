@@ -4,6 +4,7 @@ import { recipeSchemaImageList, toAbsoluteImageUrl } from "@/lib/recipeSchemaIma
 import { buildRecipeKeywords } from "@/lib/recipeSchemaKeywords";
 import { buildRecipeNutrition } from "@/lib/recipeSchemaNutrition";
 import { resolveRecipeTimes, toIsoDuration } from "@/lib/recipeSchemaTimes";
+import { buildRecipeVideoObject } from "@/lib/recipeSchemaVideo";
 
 export interface RecipeSchemaRating {
   average: number;
@@ -21,6 +22,8 @@ interface RecipeSchemaProps {
   recipe: {
     name: string;
     image_url?: string | null;
+    /** Real cook video URL only — never invent for SEO. */
+    video_url?: string | null;
     summary?: string | null;
     brief_description?: string | null;
     country?: string | null;
@@ -183,6 +186,15 @@ export const RecipeSchema = ({
         worstRating: 1,
       };
     }
+
+    const video = buildRecipeVideoObject({
+      videoUrl: recipe.video_url,
+      recipeName: recipe.name,
+      description: recipe.summary || recipe.brief_description,
+      uploadDate: recipe.created_at,
+      thumbnailFallback: images[0],
+    });
+    if (video) schema.video = video;
 
     // Drop undefined keys so JSON-LD stays clean for crawlers
     const cleaned = JSON.parse(
