@@ -142,23 +142,24 @@ export function buildCookSteps(opts: {
         (loose as { checkpoint?: string } | null)?.checkpoint || undefined;
       const heat = (loose as { heat?: string } | null)?.heat || undefined;
 
-      return {
+      const cookStep: CookStep = {
         stepNumber: i + 1,
         phaseLabel,
         title,
         instruction,
-        sensoryCue,
-        proTip,
-        commonMistake,
-        checkpoint,
-        heat,
-        timerSeconds,
-        timerLabel,
+        sensoryCue: sensoryCue || undefined,
+        proTip: proTip || undefined,
+        commonMistake: commonMistake || undefined,
+        checkpoint: checkpoint || undefined,
+        heat: heat || undefined,
+        timerSeconds: timerSeconds || undefined,
+        timerLabel: timerLabel || undefined,
         stepIngredientLabels: readStepIngredients(step, allLabels, instruction),
-        mediaUrl,
-      } satisfies CookStep;
+        mediaUrl: mediaUrl || undefined,
+      };
+      return cookStep;
     })
-    .filter((s): s is CookStep => Boolean(s));
+    .filter((s): s is CookStep => s != null);
 }
 
 export function scaledIngredientLabels(
