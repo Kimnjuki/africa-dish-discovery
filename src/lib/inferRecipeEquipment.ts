@@ -147,7 +147,7 @@ export function isNonCookingStepText(text: string | null | undefined): boolean {
   const t = raw.toLowerCase();
 
   if (
-    /\b(thank you|thanks to|special thanks|big thanks|i would like to thank|acknowledg|this book would never|writing this book|mina group|photo shoot|liaising the project|words alone|born in cairo|james beard|television personality|culinary and business vision|who.?s who of food|opened egypt up to me|support and expertise of the|discover your next great read|sneak peeks|book recommendations|favorite authors|little,? brown|agenting the book|copyediting|proofreading|food styling|prop styling|based writer who has collaborated)\b/i.test(
+    /\b(thank you|thanks to|special thanks|big thanks|i would like to thank|acknowledg|this book would never|writing this book|life of a chef|mina group|photo shoot|liaising the project|words alone|born in cairo|james beard|television personality|culinary and business vision|who.?s who of food|opened egypt up to me|support and expertise of the|discover your next great read|sneak peeks|book recommendations|favorite authors|little,? brown|agenting the book|copyediting|proofreading|food styling|prop styling|based writer who has collaborated)\b/i.test(
       raw
     )
   ) {

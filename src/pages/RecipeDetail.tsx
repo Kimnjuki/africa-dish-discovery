@@ -304,7 +304,7 @@ const RecipeDetail = () => {
     return (
       <CookMode
         recipeName={dishCooking?.hero.name || recipe.name}
-        steps={cookSteps || recipe.steps}
+        steps={cookSteps && cookSteps.length ? cookSteps : []}
         ingredients={cookIngredients || recipe.ingredients}
         equipment={dishCooking?.equipment || null}
         prepTasks={dishCooking?.mise_en_place?.checklist || null}
@@ -317,9 +317,7 @@ const RecipeDetail = () => {
         stepMedia={stepMedia}
         onClose={(lastIndex) => {
           setCookMode(false);
-          const stepCount = Array.isArray(cookSteps || recipe.steps)
-            ? (cookSteps || recipe.steps || []).length
-            : 0;
+          const stepCount = Array.isArray(cookSteps) ? cookSteps.length : 0;
           // Prompt for a first rating when the cook finishes (last step) and none exist yet.
           if (stepCount > 0 && lastIndex >= stepCount - 1 && !(ratingSummary && ratingSummary.count > 0)) {
             setRateAfterCook(true);
@@ -334,7 +332,7 @@ const RecipeDetail = () => {
     return (
       <CookMode
         recipeName={dishCooking?.hero.name || recipe.name}
-        steps={cookSteps || recipe.steps}
+        steps={cookSteps && cookSteps.length ? cookSteps : []}
         ingredients={cookIngredients || recipe.ingredients}
         equipment={dishCooking?.equipment || null}
         prepTasks={dishCooking?.mise_en_place?.checklist || null}

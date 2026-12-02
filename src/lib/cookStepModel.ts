@@ -85,10 +85,14 @@ export function buildCookSteps(opts: {
     ? opts.ingredients.map((ing) => prepareIngredientLine(ing, mult, "original")).filter(Boolean)
     : [];
 
-  return list
+  const filtered = list.filter((step) => {
+    const instruction = stepToText(step).trim();
+    return Boolean(instruction) && !isNonCookingStepText(instruction);
+  });
+
+  return filtered
     .map((step, i) => {
       const instruction = stepToText(step).trim();
-      if (!instruction || isNonCookingStepText(instruction)) return null;
 
       const loose = isLooseItem(step) ? step : null;
       const explicitTimer = (() => {
@@ -115,7 +119,7 @@ export function buildCookSteps(opts: {
       const phaseLabel =
         (loose as { phase_label?: string } | null)?.phase_label ||
         (loose as { phaseLabel?: string } | null)?.phaseLabel ||
-        inferPhaseLabel(instruction, i, list.length);
+        inferPhaseLabel(instruction, i, filtered.length);
       const title =
         (typeof loose?.title === "string" && loose.title) ||
         (typeof (loose as { name?: string } | null)?.name === "string"

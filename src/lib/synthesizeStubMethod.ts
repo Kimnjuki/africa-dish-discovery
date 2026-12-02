@@ -172,15 +172,18 @@ export function synthesizeStubMethod(
     .filter(Boolean)
     .join(" ");
 
-  // Full stub, or cookbook back-matter leaked into steps (e.g. Chile Oil + acknowledgments).
-  if (stub || creditsLeaked) {
+  // Full stub, credits leaked, empty method, or a single dense technique paragraph.
+  const singleDense =
+    cookingOnly.length === 1 && asText(cookingOnly[0]).length > 160;
+  if (stub || creditsLeaked || cookingOnly.length === 0 || singleDense) {
     const fromTechnique = techniqueTemplate(blob);
     if (fromTechnique) return fromTechnique;
   }
 
-  if (!stub && !creditsLeaked) return null;
-  if (!stub && creditsLeaked) {
+  if (!stub && !creditsLeaked && cookingOnly.length > 0) return null;
+  if (!stub && (creditsLeaked || cookingOnly.length === 0)) {
     // Keep real kitchen steps only; cookStepModel also filters as a safety net.
+    if (!cookingOnly.length) return null;
     return cookingOnly.map((s, i) => ({
       step: i + 1,
       instruction: asText(s).trim(),
