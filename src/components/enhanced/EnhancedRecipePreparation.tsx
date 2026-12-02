@@ -28,6 +28,8 @@ import { RecipeTrustNotice } from "@/components/recipe/RecipeTrustNotice";
 import RecipeImagePlaceholder from "@/components/RecipeImagePlaceholder";
 import { itemText } from "@/lib/recipeText";
 import type { IngredientValue, StepValue } from "@/types/content";
+import { resolveDishCookingPage } from "@/lib/dishCookingFromRecipe";
+import { dishCookingIngredients, dishCookingSteps } from "@/lib/dishCookingAdapter";
 
 
 interface Recipe {
@@ -469,15 +471,17 @@ export const EnhancedRecipePreparation = ({ recipe, onBack }: RecipePreparationP
   };
 
   if (cookModeOpen) {
+    const cookPage = resolveDishCookingPage(recipe.slug, recipe);
     return (
       <CookMode
-        recipeName={recipe.name}
-        steps={recipe.steps}
-        ingredients={recipe.ingredients}
+        recipeName={cookPage?.hero.name || recipe.name}
+        steps={cookPage ? dishCookingSteps(cookPage) : recipe.steps}
+        ingredients={cookPage ? dishCookingIngredients(cookPage) : recipe.ingredients}
+        equipment={cookPage?.equipment || null}
         multiplier={servingMultiplier}
-        baseServings={recipe.servings || 4}
+        baseServings={cookPage?.quick_facts?.servings || recipe.servings || 4}
         startIndex={currentStep}
-        country={recipe.country}
+        country={cookPage?.hero.country || recipe.country}
         recipeId={recipe.id}
         onClose={(lastIndex) => {
           setCurrentStep(lastIndex);

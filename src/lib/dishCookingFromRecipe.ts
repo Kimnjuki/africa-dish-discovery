@@ -4,6 +4,7 @@ import { isLooseItem } from "@/types/content";
 import { ingredientToText, prepareIngredientLine, stepToText } from "@/lib/recipeUnits";
 import { parseDurationSeconds } from "@/lib/cookModeHelpers";
 import { buildCookSteps } from "@/lib/cookStepModel";
+import { inferRecipeEquipment, isStubMethodText } from "@/lib/inferRecipeEquipment";
 
 /**
  * Synthesize a full dish-cooking page payload from any recipe row.
@@ -31,7 +32,50 @@ export function buildDishCookingPageFromRecipe(
 ): DishCookingPage {
   const servings = recipe.servings || 4;
   const ingredients = Array.isArray(recipe.ingredients) ? recipe.ingredients : [];
-  const stepsRaw = Array.isArray(recipe.steps) ? recipe.steps : [];
+  let stepsRaw = Array.isArray(recipe.steps) ? recipe.steps : [];
+  const ingredientsText = ingredients.map((ing) => ingredientToText(ing)).join(" ");
+  const stepsText = stepsRaw.map((s) => stepToText(s)).join(" ");
+  const summaryBlob = `${recipe.name || ""} ${recipe.summary || ""} ${recipe.brief_description || ""}`;
+  const isLabneFamily = /\b(labne|labneh)\b/i.test(summaryBlob);
+  const stubMethod = stepsRaw.length === 0 || stepsRaw.every((s) => isStubMethodText(stepToText(s)));
+
+  // Cookbook stubs often store "follow the book" — rebuild a usable method for known techniques.
+  if (stubMethod && isLabneFamily) {
+    stepsRaw = [
+      {
+        step: 1,
+        title: "Set up the strainer",
+        phase_label: "Prep",
+        instruction:
+          "Line a fine-mesh strainer or colander with a double layer of cheesecloth (or a clean kitchen towel) and set it over a deep bowl.",
+      },
+      {
+        step: 2,
+        title: "Add the yogurt",
+        phase_label: "Prep",
+        instruction:
+          "Spoon the plain whole-milk yogurt into the lined strainer. Fold the cloth over the top so it is covered.",
+      },
+      {
+        step: 3,
+        title: "Drain until thick",
+        phase_label: "Rest",
+        instruction:
+          "Refrigerate and let the whey drain until the yogurt is thick, creamy labne — typically 8–24 hours. Longer draining makes a firmer spread.",
+        timer_seconds: 8 * 60 * 60,
+        timer_label: "Drain (overnight)",
+      },
+      {
+        step: 4,
+        title: "Finish & store",
+        phase_label: "Finish",
+        instruction:
+          "Transfer the labne to a clean container. Season with salt if you like, drizzle with olive oil to serve, and keep refrigerated.",
+        sensory_cue: "It should mound on a spoon and taste tangier than the yogurt you started with.",
+      },
+    ];
+  }
+
   const cookSteps = buildCookSteps({
     steps: stepsRaw,
     ingredients,
@@ -88,14 +132,35 @@ export function buildDishCookingPageFromRecipe(
     };
   });
 
-  // Generic mise checklist derived from ingredients (kitchen-ready for every dish).
-  const mise = ingredientItems.slice(0, 12).map((item) => {
-    const label = item.display_text || item.name;
-    return `Prep: ${label}`;
+  const equipment = inferRecipeEquipment({
+    name: recipe.name,
+    summary: recipe.summary,
+    brief: recipe.brief_description,
+    ingredientsText,
+    stepsText: steps.map((s) => s.instruction).join(" "),
+    cookMinutes: recipe.cook_time_minutes ?? recipe.cook_time ?? 0,
+    prepMinutes: recipe.prep_time_minutes ?? recipe.prep_time ?? 0,
   });
-  if (steps.length) {
-    mise.push("Read the first two steps before you turn on the heat");
-    mise.push("Set out measuring tools and a clean tasting spoon");
+
+  // Mise checklist — dish-aware when we know the technique.
+  const mise: string[] = [];
+  if (isLabneFamily) {
+    mise.push("Chill the yogurt if it has been sitting out");
+    mise.push("Line the strainer with cheesecloth over a deep bowl");
+    mise.push("Clear fridge space for overnight draining");
+  } else {
+    for (const item of ingredientItems.slice(0, 12)) {
+      mise.push(`Prep: ${item.display_text || item.name}`);
+    }
+    if (steps.length) {
+      const needsHeat = (recipe.cook_time_minutes ?? recipe.cook_time ?? 0) > 0;
+      mise.push(
+        needsHeat
+          ? "Read the first two steps before you turn on the heat"
+          : "Read through the method once before you start"
+      );
+      mise.push("Set out measuring tools and a clean tasting spoon");
+    }
   }
 
   const tips: string[] = [];
@@ -157,37 +222,50 @@ export function buildDishCookingPageFromRecipe(
         },
       ],
     },
-    equipment: [
-      { name: "Cooking pot or pan with lid", required: true },
-      { name: "Knife and chopping board", required: true },
-      { name: "Stirring spoon", required: true },
-      { name: "Measuring tools", why: "Keep ratios consistent when scaling.", required: false },
-    ],
+    equipment,
     mise_en_place: {
-      title: "Get ready before you start",
+      title: isLabneFamily ? "Preparation checklist" : "Get ready before you start",
       checklist:
         mise.length > 0
           ? mise
           : ["Gather all ingredients", "Read the method once before cooking"],
     },
     steps: { items: steps },
-    troubleshooting: [
-      {
-        problem: "Dish tastes flat",
-        cause: "Under-seasoned or spices not bloomed",
-        fix: "Salt in stages and cook aromatics until fragrant before adding liquids.",
-      },
-      {
-        problem: "Texture is off (too wet or dry)",
-        cause: "Liquid ratio or lid timing",
-        fix: "Add a splash of hot water if dry; simmer uncovered briefly if too wet.",
-      },
-      {
-        problem: "Burning on the bottom",
-        cause: "Heat too high or thin cookware",
-        fix: "Lower the heat, stir the base, and use a heavier pot next time.",
-      },
-    ],
+    troubleshooting: isLabneFamily
+      ? [
+          {
+            problem: "Labne is still runny",
+            cause: "Not enough drain time or cloth too thick to let whey through",
+            fix: "Keep draining in the fridge; loosely cover and give it several more hours.",
+          },
+          {
+            problem: "Labne tastes bland",
+            cause: "Yogurt was mild or under-salted after draining",
+            fix: "Stir in a pinch of salt and finish with olive oil, herbs, or cucumber.",
+          },
+          {
+            problem: "Whey overflowed the bowl",
+            cause: "Catch bowl was too shallow",
+            fix: "Use a deeper bowl and empty whey halfway through long drains.",
+          },
+        ]
+      : [
+          {
+            problem: "Dish tastes flat",
+            cause: "Under-seasoned or spices not bloomed",
+            fix: "Salt in stages and cook aromatics until fragrant before adding liquids.",
+          },
+          {
+            problem: "Texture is off (too wet or dry)",
+            cause: "Liquid ratio or lid timing",
+            fix: "Add a splash of hot water if dry; simmer uncovered briefly if too wet.",
+          },
+          {
+            problem: "Burning on the bottom",
+            cause: "Heat too high or thin cookware",
+            fix: "Lower the heat, stir the base, and use a heavier pot next time.",
+          },
+        ],
     variations: [],
     serving_and_storage: {
       serving_suggestions: tips.slice(0, 2),

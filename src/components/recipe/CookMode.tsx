@@ -25,6 +25,9 @@ import {
   Eye,
   Lightbulb,
   Star,
+  ShoppingCart,
+  AlertTriangle,
+  Thermometer,
 } from "lucide-react";
 import { prepareIngredientLine, ingredientToText } from "@/lib/recipeUnits";
 import type { IngredientValue, StepValue } from "@/types/content";
@@ -34,6 +37,9 @@ import { track, EVENTS } from "@/lib/analytics";
 import { formatCookTimer } from "@/lib/cookModeHelpers";
 import { buildCookSteps, type StepMediaMap } from "@/lib/cookStepModel";
 import { awardPassportStamp, submitQuickCookRating } from "@/lib/cookCompletion";
+import { supabase } from "@/integrations/supabase/client";
+import type { InferredEquipment } from "@/lib/inferRecipeEquipment";
+import { useToast } from "@/components/ui/use-toast";
 
 type Phase = "mise" | "cook" | "done";
 
@@ -49,6 +55,7 @@ interface CookModeProps {
   recipeName: string;
   steps: StepValue[] | null;
   ingredients?: IngredientValue[] | null;
+  equipment?: InferredEquipment[] | null;
   multiplier?: number;
   baseServings?: number;
   startIndex?: number;
@@ -69,6 +76,7 @@ export const CookMode = ({
   recipeName,
   steps,
   ingredients,
+  equipment,
   multiplier: multiplierProp = 1,
   baseServings = 4,
   startIndex = 0,
@@ -80,10 +88,14 @@ export const CookMode = ({
   stepMedia,
   onClose,
 }: CookModeProps) => {
+  const { toast } = useToast();
   const [phase, setPhase] = useState<Phase>(startIndex > 0 ? "cook" : "mise");
   const [index, setIndex] = useState(0);
   const [doneSteps, setDoneSteps] = useState<Set<number>>(() => new Set());
   const [gathered, setGathered] = useState<Set<number>>(() => new Set());
+  const [equipmentReady, setEquipmentReady] = useState<Set<number>>(() => new Set());
+  const [showMissingOnly, setShowMissingOnly] = useState(false);
+  const [cartBusy, setCartBusy] = useState(false);
   const [panelOpen, setPanelOpen] = useState(false);
   const [localMult, setLocalMult] = useState(multiplierProp);
   const [appliedSwaps, setAppliedSwaps] = useState<Record<number, string>>({});
@@ -100,6 +112,7 @@ export const CookMode = ({
   const touch = useRef<{ x: number; y: number; y0: number } | null>(null);
   const stepEnteredAt = useRef<number>(Date.now());
   const marketId = marketProp || resolveMarketId(country);
+  const equipmentList = useMemo(() => (Array.isArray(equipment) ? equipment : []), [equipment]);
 
   const cookSteps = useMemo(
     () =>
@@ -320,11 +333,61 @@ export const CookMode = ({
     else if (stamp.reason === "auth") setStampMsg("Sign in next time to collect passport stamps.");
   };
 
+  const prepTotal = ingredientMeta.length + equipmentList.length;
+  const prepDone = gathered.size + equipmentReady.size;
+  const prepProgress = prepTotal > 0 ? (prepDone / prepTotal) * 100 : 0;
   const progress =
-    phase === "mise" ? 4 : phase === "done" ? 100 : cookSteps.length ? ((index + 1) / cookSteps.length) * 100 : 0;
+    phase === "mise"
+      ? Math.max(4, prepProgress)
+      : phase === "done"
+        ? 100
+        : cookSteps.length
+          ? ((index + 1) / cookSteps.length) * 100
+          : 0;
   const atEnd = cookSteps.length === 0 || index >= cookSteps.length - 1;
   const gatheredCount = gathered.size;
   const allGathered = ingredientMeta.length === 0 || gatheredCount >= ingredientMeta.length;
+  const missingIngredientIndexes = ingredientMeta
+    .map((_, i) => i)
+    .filter((i) => !gathered.has(i));
+  const missingCount = missingIngredientIndexes.length;
+
+  const addMissingToCart = async () => {
+    if (missingCount === 0) return;
+    setCartBusy(true);
+    try {
+      const { data: sessionData } = await supabase.auth.getSession();
+      const user = sessionData.session?.user;
+      if (!user) {
+        toast({
+          title: "Sign in required",
+          description: "Sign in to add missing ingredients to your shopping list.",
+          variant: "destructive",
+        });
+        return;
+      }
+      const rows = missingIngredientIndexes.map((i) => ({
+        ingredient_name: ingredientMeta[i]?.display || `Ingredient ${i + 1}`,
+        user_id: user.id,
+        recipe_id: recipeId || null,
+      }));
+      const { error } = await supabase.from("shopping_list_items").insert(rows);
+      if (error) throw error;
+      toast({
+        title: "Added to cart",
+        description: `${rows.length} missing ingredient${rows.length === 1 ? "" : "s"} added to your shopping list.`,
+      });
+    } catch (err) {
+      console.error(err);
+      toast({
+        title: "Couldn’t add to cart",
+        description: "Try again in a moment.",
+        variant: "destructive",
+      });
+    } finally {
+      setCartBusy(false);
+    }
+  };
 
   const onEdgeNav = (clientX: number, width: number) => {
     if (phase !== "cook") return;
@@ -449,37 +512,37 @@ export const CookMode = ({
       <header className="flex items-center gap-2 border-b border-white/10 px-3 pb-3 pt-[max(0.75rem,env(safe-area-inset-top))] sm:gap-3 sm:px-4">
         <div className="min-w-0 flex-1">
           <p className="text-[11px] font-medium uppercase tracking-[0.14em] text-white/45">
-            {phase === "mise" && "Phase 1 · Mise en place"}
+            {phase === "mise" && "Preparation Checklist"}
             {phase === "cook" && `Step ${index + 1} of ${cookSteps.length || 1}`}
             {phase === "done" && "Dish complete"}
           </p>
           <h2 className="truncate text-base font-semibold sm:text-lg">{recipeName}</h2>
         </div>
+        {(phase === "cook" || phase === "mise") && (
+          <Button
+            variant="outline"
+            size="icon"
+            className="h-12 w-12 border-white/15 bg-white/5 text-inherit"
+            aria-label={voiceOn ? "Mute voice guidance" : "Enable voice"}
+            onClick={() => {
+              const next = !voiceOn;
+              setVoiceOn(next);
+              if (phase === "cook" && next) speakStep(index);
+              else if (!next) window.speechSynthesis?.cancel();
+            }}
+          >
+            {voiceOn ? <Volume2 className="h-5 w-5" /> : <VolumeX className="h-5 w-5" />}
+          </Button>
+        )}
         {phase === "cook" && (
-          <>
-            <Button
-              variant="outline"
-              size="icon"
-              className="h-12 w-12 border-white/15 bg-white/5 text-inherit"
-              aria-label={voiceOn ? "Mute voice guidance" : "Read step aloud"}
-              onClick={() => {
-                const next = !voiceOn;
-                setVoiceOn(next);
-                if (next) speakStep(index);
-                else window.speechSynthesis?.cancel();
-              }}
-            >
-              {voiceOn ? <Volume2 className="h-5 w-5" /> : <VolumeX className="h-5 w-5" />}
-            </Button>
-            <Button
-              variant="outline"
-              className="h-12 border-white/15 bg-white/5 px-3 text-inherit"
-              onClick={() => setPanelOpen(true)}
-            >
-              <ListChecks className="h-5 w-5 sm:mr-2" />
-              <span className="hidden sm:inline">Ingredients</span>
-            </Button>
-          </>
+          <Button
+            variant="outline"
+            className="h-12 border-white/15 bg-white/5 px-3 text-inherit"
+            onClick={() => setPanelOpen(true)}
+          >
+            <ListChecks className="h-5 w-5 sm:mr-2" />
+            <span className="hidden sm:inline">Ingredients</span>
+          </Button>
         )}
         <Button
           variant="outline"
@@ -575,27 +638,202 @@ export const CookMode = ({
                 <div className="rounded-2xl border border-white/10 bg-white/5 p-5">
                   <div className="mb-2 flex items-center gap-2 text-[hsl(18_85%_60%)]">
                     <ChefHat className="h-5 w-5" />
-                    <span className="text-sm font-semibold uppercase tracking-wide">Before the heat</span>
+                    <span className="text-sm font-semibold uppercase tracking-wide">
+                      Preparation Checklist
+                    </span>
                   </div>
-                  <h3 className="text-2xl font-semibold tracking-tight sm:text-3xl">Gather & check ingredients</h3>
-                  <p className="mt-2 text-white/65">
-                    Mise en place first — then hands-free guided steps with the screen kept awake.
-                  </p>
-                  {ingredientMeta.length > 0 && (
-                    <p className="mt-3 text-sm text-white/45">
-                      {gatheredCount}/{ingredientMeta.length} ready{allGathered ? " · you’re set" : ""}
-                    </p>
+                  <h3 className="text-2xl font-semibold tracking-tight sm:text-3xl">
+                    Preparation Progress
+                  </h3>
+                  <div className="mt-3 flex items-center justify-between gap-3">
+                    <Badge
+                      variant="secondary"
+                      className="border-white/10 bg-white/10 text-white/90"
+                    >
+                      {Math.round(prepProgress)}% Complete
+                    </Badge>
+                    <span className="text-sm text-white/45">
+                      {prepDone}/{prepTotal || 0} checked
+                    </span>
+                  </div>
+                  <Progress
+                    value={prepProgress}
+                    className="mt-3 h-2 bg-white/10 [&>div]:bg-[hsl(18_85%_55%)]"
+                  />
+                </div>
+
+                <div className="flex flex-wrap items-center gap-2">
+                  <Button
+                    type="button"
+                    variant="outline"
+                    size="sm"
+                    className="h-10 border-white/15 bg-white/5 text-inherit"
+                    onClick={() => {
+                      const next = !voiceOn;
+                      setVoiceOn(next);
+                      if (!next) window.speechSynthesis?.cancel();
+                    }}
+                  >
+                    {voiceOn ? <Volume2 className="mr-2 h-4 w-4" /> : <VolumeX className="mr-2 h-4 w-4" />}
+                    {voiceOn ? "Voice On" : "Voice Off"}
+                  </Button>
+                  <div className="flex items-center gap-1 rounded-full border border-white/15 px-1">
+                    <Button
+                      type="button"
+                      size="icon"
+                      variant="ghost"
+                      className="h-9 w-9 text-inherit"
+                      aria-label="Fewer servings"
+                      onClick={() =>
+                        setLocalMult((m) => Math.max(0.25, Math.round((m - 0.25) * 100) / 100))
+                      }
+                    >
+                      <Minus className="h-3.5 w-3.5" />
+                    </Button>
+                    <span className="min-w-[4.5rem] text-center text-sm tabular-nums">
+                      {servingsNow} servings
+                    </span>
+                    <Button
+                      type="button"
+                      size="icon"
+                      variant="ghost"
+                      className="h-9 w-9 text-inherit"
+                      aria-label="More servings"
+                      onClick={() =>
+                        setLocalMult((m) => Math.min(6, Math.round((m + 0.25) * 100) / 100))
+                      }
+                    >
+                      <Plus className="h-3.5 w-3.5" />
+                    </Button>
+                  </div>
+                  <Button
+                    type="button"
+                    variant="outline"
+                    size="sm"
+                    className="h-10 border-white/15 bg-white/5 text-inherit"
+                    onClick={() => setShowMissingOnly((v) => !v)}
+                  >
+                    {showMissingOnly ? "Show All" : "Show Missing Only"}
+                  </Button>
+                  {missingCount > 0 && (
+                    <Button
+                      type="button"
+                      variant="outline"
+                      size="sm"
+                      className="h-10 border-white/15 bg-white/5 text-inherit"
+                      disabled={cartBusy}
+                      onClick={() => void addMissingToCart()}
+                    >
+                      <ShoppingCart className="mr-2 h-4 w-4" />
+                      Add Missing to Cart
+                    </Button>
                   )}
                 </div>
-                <ul className="space-y-2">
-                  {ingredientMeta.length === 0 ? (
-                    <li className="rounded-xl border border-dashed border-white/20 p-5 text-white/55">
-                      No ingredients listed — you can still run the method steps.
-                    </li>
-                  ) : (
-                    ingredientMeta.map((meta, i) => renderIngredientRow(meta, i, { checkable: true }))
+
+                <section className="rounded-2xl border border-white/10 bg-white/5 p-4">
+                  <div className="mb-3 flex items-center justify-between gap-2">
+                    <h4 className="flex items-center gap-2 text-base font-semibold">
+                      <ListChecks className="h-5 w-5 text-[hsl(18_85%_60%)]" />
+                      Ingredients ({gatheredCount}/{ingredientMeta.length})
+                    </h4>
+                    {ingredientMeta.length > 0 && (
+                      <Badge
+                        className={
+                          missingCount === 0
+                            ? "bg-emerald-500/20 text-emerald-100"
+                            : "bg-amber-500/20 text-amber-100"
+                        }
+                      >
+                        {missingCount === 0 ? "All ready" : `${missingCount} Missing`}
+                      </Badge>
+                    )}
+                  </div>
+                  <ul className="space-y-2">
+                    {ingredientMeta.length === 0 ? (
+                      <li className="rounded-xl border border-dashed border-white/20 p-5 text-white/55">
+                        No ingredients listed — you can still run the method steps.
+                      </li>
+                    ) : (
+                      ingredientMeta
+                        .map((meta, i) => ({ meta, i }))
+                        .filter(({ i }) => !showMissingOnly || !gathered.has(i))
+                        .map(({ meta, i }) => renderIngredientRow(meta, i, { checkable: true }))
+                    )}
+                  </ul>
+                </section>
+
+                {equipmentList.length > 0 && (
+                  <section className="rounded-2xl border border-white/10 bg-white/5 p-4">
+                    <h4 className="mb-3 flex items-center gap-2 text-base font-semibold">
+                      <Thermometer className="h-5 w-5 text-[hsl(18_85%_60%)]" />
+                      Equipment ({equipmentReady.size}/{equipmentList.length})
+                    </h4>
+                    <ul className="space-y-2">
+                      {equipmentList.map((item, i) => {
+                        const checked = equipmentReady.has(i);
+                        return (
+                          <li
+                            key={`${item.name}-${i}`}
+                            className={`rounded-xl border px-3 py-3 ${
+                              checked
+                                ? "border-white/10 bg-white/5 opacity-70"
+                                : "border-white/15 bg-white/5"
+                            }`}
+                          >
+                            <div className="flex items-start gap-3">
+                              <Checkbox
+                                checked={checked}
+                                onCheckedChange={() =>
+                                  setEquipmentReady((prev) => {
+                                    const next = new Set(prev);
+                                    if (next.has(i)) next.delete(i);
+                                    else next.add(i);
+                                    return next;
+                                  })
+                                }
+                                className="mt-1 h-5 w-5 border-white/40 data-[state=checked]:bg-[hsl(18_85%_55%)]"
+                              />
+                              <div className="min-w-0 flex-1">
+                                <p
+                                  className={`text-base sm:text-lg ${
+                                    checked ? "line-through text-white/45" : ""
+                                  }`}
+                                >
+                                  {item.name}
+                                  {item.required === false && (
+                                    <span className="ml-2 text-xs text-white/40">optional</span>
+                                  )}
+                                </p>
+                                {item.why && (
+                                  <p className="mt-1 text-xs text-white/45">{item.why}</p>
+                                )}
+                              </div>
+                              {!checked && (
+                                <AlertTriangle className="mt-1 h-4 w-4 shrink-0 text-amber-300/80" />
+                              )}
+                              {checked && (
+                                <CheckCircle2 className="mt-1 h-4 w-4 shrink-0 text-emerald-400" />
+                              )}
+                            </div>
+                          </li>
+                        );
+                      })}
+                    </ul>
+                  </section>
+                )}
+
+                {allGathered &&
+                  (equipmentList.length === 0 || equipmentReady.size >= equipmentList.length) && (
+                    <div className="flex items-start gap-3 rounded-2xl border border-emerald-400/25 bg-emerald-500/10 p-4">
+                      <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-emerald-300" />
+                      <div>
+                        <p className="font-semibold text-emerald-50">Ready to cook</p>
+                        <p className="mt-1 text-sm text-emerald-100/80">
+                          Ingredients and equipment are checked. Start the guided steps when you’re set.
+                        </p>
+                      </div>
+                    </div>
                   )}
-                </ul>
               </div>
             )}
 
@@ -816,7 +1054,7 @@ export const CookMode = ({
           </div>
         </main>
 
-        {phase !== "done" && (
+        {phase === "cook" && (
           <aside className="hidden w-[22rem] shrink-0 border-l border-white/10 bg-black/30 p-4 lg:block">
             {ingredientsPanel}
           </aside>

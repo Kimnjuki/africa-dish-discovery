@@ -307,6 +307,7 @@ const RecipeDetail = () => {
         recipeName={dishCooking?.hero.name || recipe.name}
         steps={cookSteps || recipe.steps}
         ingredients={cookIngredients || recipe.ingredients}
+        equipment={dishCooking?.equipment || null}
         multiplier={mult}
         baseServings={dishCooking?.quick_facts?.servings || recipe.servings || 4}
         country={dishCooking?.hero.country || recipe.country}
