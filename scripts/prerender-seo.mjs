@@ -464,27 +464,57 @@ function injectMeta(html, recipe, rating = null) {
     </ul>`
     : "";
 
-  const noscript = `<noscript>
-  <article>
+  // Visible recipe body for crawlers. Putting this only in <noscript> left the
+  // homepage hub copy under <main>, which Google treats as a soft-404 / refuses to index.
+  const articleBody = `
+    <h1>${escapeHtml(recipe.name)}</h1>
     <p>${escapeHtml(description)}</p>
-    <p><strong>Country:</strong> ${escapeHtml(recipe.country || "Africa")}</p>
+    <p><strong>Country:</strong> ${escapeHtml(recipe.country || "Africa")}${
+      recipe.category ? ` · <strong>Category:</strong> ${escapeHtml(recipe.category)}` : ""
+    }</p>
+    ${
+      times.prep || times.cook
+        ? `<p><strong>Time:</strong> ${
+            times.prep ? `${times.prep} min prep` : ""
+          }${times.prep && times.cook ? " · " : ""}${
+            times.cook != null ? `${times.cook} min cook` : ""
+          }${recipe.servings ? ` · ${escapeHtml(String(recipe.servings))} servings` : ""}</p>`
+        : ""
+    }
     ${nutritionBlock}
     <h2>Ingredients</h2>
-    <ul>${ingredients.map((i) => `<li>${escapeHtml(i)}</li>`).join("")}</ul>
+    <ul>${
+      ingredients.length
+        ? ingredients.map((i) => `<li>${escapeHtml(i)}</li>`).join("")
+        : "<li>See the full recipe on LadhaQuest for the ingredient list.</li>"
+    }</ul>
     <h2>Method</h2>
-    <ol>${steps.map((s) => `<li>${escapeHtml(s)}</li>`).join("")}</ol>
+    <ol>${
+      steps.length
+        ? steps.map((s, i) => `<li id="step${i + 1}">${escapeHtml(s)}</li>`).join("")
+        : "<li>Open the full recipe for step-by-step instructions.</li>"
+    }</ol>
     ${faqBlock}
     ${linkBlock}
     ${dishLink}
-    <p><a href="${canonical}">View full recipe on LadhaQuest</a></p>
-  </article>
-</noscript>`;
+    <p><a href="${canonical}">View full interactive recipe on LadhaQuest</a></p>
+  `;
+
+  const recipeMain = `<main>
+          <article itemscope itemtype="https://schema.org/Recipe">
+            ${articleBody}
+          </article>
+        </main>`;
 
   let out = html;
   out = out.replace(/<title>[^<]*<\/title>/i, `<title>${escapeHtml(title)}</title>`);
   out = out.replace(
     /<meta\s+name="description"\s+content="[^"]*"\s*\/?>/i,
     `<meta name="description" content="${escapeHtml(description)}" />`
+  );
+  out = out.replace(
+    /<meta\s+name="robots"\s+content="[^"]*"\s*\/?>/i,
+    `<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />`
   );
   out = out.replace(
     /<link\s+rel="canonical"\s+href="[^"]*"\s*\/?>/i,
@@ -499,12 +529,28 @@ function injectMeta(html, recipe, rating = null) {
     `<meta property="og:description" content="${escapeHtml(description)}" />`
   );
   out = out.replace(
+    /<meta\s+property="og:type"\s+content="[^"]*"\s*\/?>/i,
+    `<meta property="og:type" content="article" />`
+  );
+  out = out.replace(
     /<meta\s+property="og:url"\s+content="[^"]*"\s*\/?>/i,
     `<meta property="og:url" content="${canonical}" />`
   );
   out = out.replace(
     /<meta\s+property="og:image"\s+content="[^"]*"\s*\/?>/i,
     `<meta property="og:image" content="${escapeHtml(image)}" />`
+  );
+  out = out.replace(
+    /<meta\s+property="og:site_name"\s+content="[^"]*"\s*\/?>/i,
+    `<meta property="og:site_name" content="LadhaQuest" />`
+  );
+  out = out.replace(
+    /<meta\s+name="author"\s+content="[^"]*"\s*\/?>/i,
+    `<meta name="author" content="LadhaQuest" />`
+  );
+  out = out.replace(
+    /<meta\s+name="apple-mobile-web-app-title"\s+content="[^"]*"\s*\/?>/i,
+    `<meta name="apple-mobile-web-app-title" content="LadhaQuest" />`
   );
   out = out.replace(
     /<meta\s+name="twitter:title"\s+content="[^"]*"\s*\/?>/i,
@@ -519,8 +565,6 @@ function injectMeta(html, recipe, rating = null) {
     `<meta name="twitter:image" content="${escapeHtml(image)}" />`
   );
 
-  // One visible H1 in the crawl shell. Recipe copy stays in noscript for non-JS crawlers.
-  out = out.replace(/<h1>[^<]*<\/h1>/i, `<h1>${escapeHtml(recipe.name)}</h1>`);
   out = out.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/i, "");
   const schemaScripts = [
     `<script type="application/ld+json" id="recipe-schema-${escapeHtml(recipe.slug || "")}">${JSON.stringify(schema)}</script>`,
@@ -531,15 +575,9 @@ function injectMeta(html, recipe, rating = null) {
     .filter(Boolean)
     .join("\n");
   out = out.replace("</head>", `${schemaScripts}\n</head>`);
-  if (/<div id="seo-shell">/i.test(out)) {
-    out = out.replace('<div id="seo-shell">', `<div id="seo-shell">\n${noscript}`);
-  } else {
-    const recipeMain = `<main>
-          <h1>${escapeHtml(recipe.name)}</h1>
-          ${noscript}
-        </main>`;
-    out = injectSeoMain(out, recipeMain);
-  }
+
+  // Always replace homepage hub <main> with the recipe article (visible to Googlebot).
+  out = injectSeoMain(out, recipeMain);
 
   return out;
 }
