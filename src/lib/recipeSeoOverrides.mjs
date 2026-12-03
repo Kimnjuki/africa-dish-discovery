@@ -11,24 +11,49 @@
 /** @type {Record<string, SeoOverride>} */
 export const RECIPE_SEO_OVERRIDES = {
   "egyptian-tarb": {
-    title: "Egyptian Tarb (طرب) Meat Recipe | LadhaQuest",
+    title: "Tarb Recipe — Egyptian Meat in Caul Fat",
     description:
-      "How to make Egyptian tarb — spiced minced meat roasted in caul fat. Ingredients, steps, and tips for this Cairo classic.",
+      "How to make Egyptian tarb (طرب): spiced minced meat roasted in caul fat. Ingredients, oven method, and Cairo serving tips.",
   },
   "feseekh-egypt": {
-    title: "Feseekh (فسيخ) Egyptian Fish Recipe | LadhaQuest",
+    title: "Feseekh Recipe — Egyptian Fermented Fish",
     description:
-      "Traditional Egyptian feseekh: salted fermented mullet for Sham El-Nessim. Method, safety notes, and serving ideas.",
+      "Traditional Egyptian feseekh (فسيخ): salted fermented mullet for Sham El-Nessim. Method, safety notes, and how to serve it.",
   },
   injera: {
-    title: "Injera Recipe — Ethiopian Flatbread | LadhaQuest",
+    title: "Injera Recipe — How to Make Ethiopian Bread",
     description:
-      "How to make injera at home: teff batter, fermentation, and cooking soft spongy Ethiopian flatbread step by step.",
+      "How to make injera at home: teff batter, fermentation time, and cooking soft spongy Ethiopian flatbread step by step.",
   },
   "jollof-rice-liberian": {
-    title: "Liberian Jollof Rice Recipe | LadhaQuest",
+    title: "Liberian Jollof Rice Recipe (Easy)",
     description:
-      "Authentic Liberian jollof rice — tomato-rich, one-pot West African rice distinct from Nigerian or Ghanaian styles.",
+      "Authentic Liberian jollof rice recipe — tomato-rich, one-pot West African rice distinct from Nigerian or Ghanaian styles.",
+  },
+  "isijingi-south-africa": {
+    title: "Isijingi Recipe — Zulu Pumpkin Porridge",
+    description:
+      "How to make South African isijingi: pumpkin or butternut cooked with maize meal. Sweet-savory Zulu porridge, step by step.",
+  },
+  pilau: {
+    title: "Pilau Recipe — East African Spiced Rice",
+    description:
+      "How to cook Tanzanian pilau: fragrant spiced rice with meat, pilau masala, and Swahili coastal seasoning. Step-by-step method.",
+  },
+  "pilau-kenya": {
+    title: "Kenyan Pilau Recipe — Spiced Rice",
+    description:
+      "Authentic Kenyan pilau: aromatic rice with beef or chicken and pilau masala. Coast-style method, ingredients, and tips.",
+  },
+  "pilau-tanzania": {
+    title: "Tanzanian Pilau Recipe — Festive Rice",
+    description:
+      "Tanzanian beef pilau recipe: rich pilau masala, tender meat, and fragrant rice for Friday lunch or celebrations.",
+  },
+  "alicha-eritrea": {
+    title: "Alicha Recipe — Eritrean Mild Stew",
+    description:
+      "How to make Eritrean alicha: mild turmeric stew with meat or vegetables. Ingredients, simmer method, and injera pairing.",
   },
   "aseeda-sudan": {
     title: "Sudanese Aseeda (Asida) Recipe | LadhaQuest",
@@ -244,13 +269,16 @@ export function resolveRecipeSeo(input) {
   const name = input?.name || "Recipe";
   const country = input?.country || "";
   const countryBit = country ? ` — ${country}` : "";
+  // Lead with dish + "Recipe" for query intent; keep ≤60 chars for SERP CTR.
   let title = `${name} Recipe${countryBit} | LadhaQuest`;
+  if (title.length > 60) title = `How to Make ${name}${countryBit}`;
+  if (title.length > 60) title = `${name} Recipe${countryBit}`;
   if (title.length > 60) title = `${name}${countryBit} | LadhaQuest`;
   if (title.length > 60) title = `${String(name).slice(0, 40).trim()} | LadhaQuest`;
   const description =
     input?.summary ||
     input?.briefDescription ||
-    `How to cook ${name}: ingredients, step-by-step method, tips and cultural history.`;
+    `How to make ${name}${country ? ` from ${country}` : ""}: ingredients, step-by-step method, timings, and serving tips.`;
   return { title, description, overridden: false };
 }
 

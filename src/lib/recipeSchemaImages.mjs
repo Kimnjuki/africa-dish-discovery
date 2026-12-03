@@ -25,30 +25,55 @@ export function toAbsoluteImageUrl(url, siteOrigin = SITE) {
 }
 
 /**
- * Build a Gallery-friendly image list: absolute URLs, multi-size for Unsplash.
+ * Build a Gallery-friendly image list: absolute URLs + multi-aspect variants.
+ * Google Recipe Gallery prefers 1x1 / 4x3 / 16x9 candidates for richer CTR.
  * @param {string|null|undefined} url
  * @param {string} [siteOrigin]
  * @returns {string[]}
  */
 export function recipeSchemaImageList(url, siteOrigin = SITE) {
   const absolute = toAbsoluteImageUrl(url, siteOrigin);
-  if (!absolute.includes("unsplash.com")) {
-    return [absolute];
-  }
   try {
-    const widths = [1200, 800, 400];
-    return widths.map((w) => {
-      const u = new URL(absolute);
-      const clean = new URL(`${u.origin}${u.pathname}`);
-      clean.searchParams.set("w", String(w));
-      clean.searchParams.set("q", "75");
-      clean.searchParams.set("auto", "format");
-      clean.searchParams.set("fit", "crop");
-      return clean.toString();
-    });
+    const u = new URL(absolute);
+    if (u.hostname.includes("unsplash.com")) {
+      const widths = [1200, 800, 400];
+      return widths.map((w) => {
+        const clean = new URL(`${u.origin}${u.pathname}`);
+        clean.searchParams.set("w", String(w));
+        clean.searchParams.set("q", "75");
+        clean.searchParams.set("auto", "format");
+        clean.searchParams.set("fit", "crop");
+        return clean.toString();
+      });
+    }
+    // Supabase Storage image transformation → multi-aspect crops for Gallery.
+    if (
+      u.pathname.includes("/storage/v1/object/public/") ||
+      u.pathname.includes("/storage/v1/render/image/public/")
+    ) {
+      const publicPath = u.pathname.replace(
+        "/storage/v1/object/public/",
+        "/storage/v1/render/image/public/"
+      );
+      const base = `${u.origin}${publicPath}`;
+      const crops = [
+        { width: 1200, height: 1200 }, // 1:1
+        { width: 1200, height: 900 }, // 4:3
+        { width: 1200, height: 675 }, // 16:9
+      ];
+      return crops.map(({ width, height }) => {
+        const out = new URL(base);
+        out.searchParams.set("width", String(width));
+        out.searchParams.set("height", String(height));
+        out.searchParams.set("resize", "cover");
+        out.searchParams.set("quality", "75");
+        return out.toString();
+      });
+    }
   } catch {
-    return [absolute];
+    /* fall through */
   }
+  return [absolute];
 }
 
 export { SITE as RECIPE_SCHEMA_SITE, FALLBACK as RECIPE_IMAGE_FALLBACK };

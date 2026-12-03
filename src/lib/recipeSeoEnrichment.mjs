@@ -4,6 +4,7 @@
  *
  * FAQPage JSON-LD must only emit when these FAQs are visible on the page.
  */
+import { canonicalRecipeSlug } from "./recipeSlugAliases.mjs";
 
 /**
  * @typedef {{ q: string, a: string }} FaqItem
@@ -73,7 +74,132 @@ export const RECIPE_SEO_ENRICHMENT = {
       { href: "/country/egypt", label: "Egyptian recipes" },
       { href: "/recipe/egyptian-tarb", label: "Egyptian tarb" },
       { href: "/recipe/classic-beef-hawawshi", label: "Hawawshi" },
-      { href: "/recipe/baladi-bread-egypt-mina", label: "Baladi bread" },
+      { href: "/recipe/baladi-bread", label: "Baladi bread" },
+    ],
+  },
+  "egyptian-tarb": {
+    dishSlug: "egyptian-tarb",
+    keyPhrases: ["tarb", "tarb egyptian food", "Egyptian tarb recipe", "طرب"],
+    faqs: [
+      {
+        q: "What is Egyptian tarb?",
+        a: "Tarb (طرب) is Egyptian spiced minced meat wrapped or roasted in caul fat until crisp outside and juicy inside—a Cairo grill and home classic.",
+      },
+      {
+        q: "What meat is used for tarb?",
+        a: "Beef or lamb mince is common, seasoned with onion, spices, and herbs. Caul fat (omentum) holds the meat together as it cooks.",
+      },
+      {
+        q: "How do you serve tarb?",
+        a: "Serve hot with baladi bread, tahina, salads, and pickles. It works as a meze plate or a full meal with rice.",
+      },
+      {
+        q: "Can I make tarb without caul fat?",
+        a: "Caul fat is traditional for texture and moisture. Without it, shape tightly as kofta-style logs and roast carefully so they do not dry out.",
+      },
+    ],
+    internalLinks: [
+      { href: "/country/egypt", label: "Egyptian recipes" },
+      { href: "/recipe/feseekh-egypt", label: "Feseekh" },
+      { href: "/recipe/classic-beef-hawawshi", label: "Hawawshi" },
+      { href: "/recipe/baladi-bread", label: "Baladi bread" },
+      { href: "/atlas", label: "African food atlas" },
+    ],
+  },
+  "isijingi-south-africa": {
+    dishSlug: "isijingi-south-africa",
+    keyPhrases: ["isijingi", "Zulu pumpkin porridge", "South African pumpkin maize"],
+    faqs: [
+      {
+        q: "What is isijingi?",
+        a: "Isijingi is a Zulu comfort porridge of pumpkin or butternut cooked with maize meal—soft, mildly sweet, and often finished with a little sugar or butter.",
+      },
+      {
+        q: "Is isijingi a breakfast or side dish?",
+        a: "Both. Families serve it as a warm breakfast porridge or alongside savory meals depending on how sweet it is finished.",
+      },
+      {
+        q: "What pumpkin works best for isijingi?",
+        a: "Butternut or a dry cooking pumpkin that mashes smoothly. Avoid watery squash or the porridge becomes thin.",
+      },
+    ],
+    internalLinks: [
+      { href: "/country/south-africa", label: "South African recipes" },
+      { href: "/recipe/dombolo-steamed-south-africa", label: "Dombolo" },
+      { href: "/recipe/potbrood-namibia", label: "Potbrood" },
+      { href: "/atlas", label: "African food atlas" },
+    ],
+  },
+  pilau: {
+    dishSlug: "pilau",
+    keyPhrases: ["pilau", "Tanzanian pilau", "East African pilau recipe"],
+    faqs: [
+      {
+        q: "What is pilau?",
+        a: "Pilau is fragrant spiced rice cooked with meat and pilau masala along the Swahili coast of East Africa—especially Tanzania and Kenya.",
+      },
+      {
+        q: "How is pilau different from biryani?",
+        a: "Pilau usually cooks rice and spices together in one pot. Biryani often layers partially cooked rice over a separate gravy and finishes by steaming.",
+      },
+      {
+        q: "What spices go in pilau masala?",
+        a: "Typical blends include cumin, cardamom, cinnamon, cloves, and black pepper. Fresh stock and browned onions build the base flavor.",
+      },
+    ],
+    internalLinks: [
+      { href: "/country/tanzania", label: "Tanzanian recipes" },
+      { href: "/recipe/pilau-kenya", label: "Kenyan pilau" },
+      { href: "/recipe/pilau-tanzania", label: "Tanzanian beef pilau" },
+      { href: "/atlas", label: "African food atlas" },
+    ],
+  },
+  "alicha-eritrea": {
+    dishSlug: "alicha-eritrea",
+    keyPhrases: ["alicha", "Eritrean alicha", "mild Ethiopian stew"],
+    faqs: [
+      {
+        q: "What is alicha?",
+        a: "Alicha is a mild turmeric-colored stew from Eritrea and Ethiopia—gentler than berbere-heavy wot, made with meat or vegetables and aromatics.",
+      },
+      {
+        q: "Is alicha spicy?",
+        a: "It is usually mild and aromatic rather than hot. Heat comes from optional chili on the side, not from a heavy berbere base.",
+      },
+      {
+        q: "What do you eat with alicha?",
+        a: "Injera is the classic pairing. Rice or flatbread also works when injera is unavailable.",
+      },
+    ],
+    internalLinks: [
+      { href: "/country/eritrea", label: "Eritrean recipes" },
+      { href: "/recipe/injera", label: "Injera" },
+      { href: "/recipe/doro-wat-ethiopia", label: "Doro wat" },
+      { href: "/ethiopian-recipes", label: "Ethiopian recipe hub" },
+    ],
+  },
+  "jollof-rice-liberian": {
+    dishSlug: "jollof-rice-liberian",
+    keyPhrases: ["liberian jollof rice recipe", "Liberian jollof", "West African jollof"],
+    faqs: [
+      {
+        q: "How is Liberian jollof different from Nigerian jollof?",
+        a: "Liberian jollof is often tomato-forward and cooked as a hearty one-pot rice with a distinct local seasoning profile—less smoky-party-jollof than many Nigerian versions.",
+      },
+      {
+        q: "Can I make Liberian jollof with long-grain rice?",
+        a: "Yes. Rinse well, bloom the tomato base thoroughly, then steam gently so grains stay separate but coated in sauce.",
+      },
+      {
+        q: "What protein goes with Liberian jollof?",
+        a: "Chicken, fish, or stewed meat are common. Serve with fried plantain or a simple salad.",
+      },
+    ],
+    internalLinks: [
+      { href: "/country/liberia", label: "Liberian recipes" },
+      { href: "/west-african-recipes", label: "West African recipes" },
+      { href: "/blog/authentic-jollof-rice-recipe", label: "Jollof rice guide" },
+      { href: "/nigerian-recipes", label: "Nigerian recipes" },
     ],
   },
   "gurasa-sudan": {
@@ -593,7 +719,13 @@ export const RECIPE_SEO_ENRICHMENT = {
  */
 export function getRecipeSeoEnrichment(slug) {
   if (!slug) return null;
-  return RECIPE_SEO_ENRICHMENT[String(slug)] || null;
+  const key = String(slug);
+  if (RECIPE_SEO_ENRICHMENT[key]) return RECIPE_SEO_ENRICHMENT[key];
+  const canonical = canonicalRecipeSlug(key);
+  if (canonical !== key && RECIPE_SEO_ENRICHMENT[canonical]) {
+    return RECIPE_SEO_ENRICHMENT[canonical];
+  }
+  return null;
 }
 
 /**

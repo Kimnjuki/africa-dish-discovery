@@ -966,8 +966,8 @@ if (!url || !key) {
       const name = info.name;
       const guide = getCountryGuide(name);
       const title =
-        `${name} Food Guide | LadhaQuest`.length <= 60
-          ? `${name} Food Guide | LadhaQuest`
+        `${name} Food & Recipes | LadhaQuest`.length <= 60
+          ? `${name} Food & Recipes | LadhaQuest`
           : `${name} Recipes | LadhaQuest`;
       const description = clipMeta(
         guide.intro ||

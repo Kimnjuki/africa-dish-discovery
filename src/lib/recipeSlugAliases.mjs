@@ -39,11 +39,23 @@ export const EGYPT_MINA_ALIAS_PAIRS = [
   ["tzatziki-egypt-mina", "tzatziki"],
 ];
 
+/**
+ * Extra near-duplicates that split impressions (GSC).
+ * Keep injera → one URL: /recipe/injera owns enrichment + top query demand.
+ * @type {Array<[string, string]>}
+ */
+export const EXTRA_RECIPE_ALIAS_PAIRS = [
+  ["ethiopian-injera", "injera"],
+];
+
+/** @type {Array<[string, string]>} */
+export const RECIPE_ALIAS_PAIRS = [...EGYPT_MINA_ALIAS_PAIRS, ...EXTRA_RECIPE_ALIAS_PAIRS];
+
 /** @type {Map<string, string>} */
-const loserToWinner = new Map(EGYPT_MINA_ALIAS_PAIRS);
+const loserToWinner = new Map(RECIPE_ALIAS_PAIRS);
 
 /** Slugs that must not appear in sitemaps (losers). */
-export const RECIPE_SITEMAP_EXCLUDES = new Set(EGYPT_MINA_ALIAS_PAIRS.map(([loser]) => loser));
+export const RECIPE_SITEMAP_EXCLUDES = new Set(RECIPE_ALIAS_PAIRS.map(([loser]) => loser));
 
 /**
  * @param {string} slug
@@ -67,7 +79,7 @@ export function recipeAliasRedirectTarget(slug) {
 
 /** Nginx map lines: /recipe/loser → /recipe/winner */
 export function listRecipeAliasRedirectPaths() {
-  return EGYPT_MINA_ALIAS_PAIRS.map(([loser, winner]) => [
+  return RECIPE_ALIAS_PAIRS.map(([loser, winner]) => [
     `/recipe/${loser}`,
     `/recipe/${winner}`,
   ]);

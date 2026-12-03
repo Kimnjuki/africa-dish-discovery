@@ -5,7 +5,7 @@ export const EBOOK_RECIPES = [
   { name: "Egusi Soup", path: "/recipe/egusi-soup-nigeria" },
   { name: "Kenyan Beef Stew with Ugali", path: "/recipe/beef-stew-ugali-kenya" },
   { name: "Ethiopian Doro Wat", path: "/recipe/doro-wat-ethiopia" },
-  { name: "Injera", path: "/recipe/ethiopian-injera" },
+  { name: "Injera", path: "/recipe/injera" },
   { name: "Ghanaian Banku & Tilapia", path: "/recipe/banku-and-tilapia-ghana" },
   { name: "Senegalese Chicken Yassa", path: "/recipe/chicken-yassa-senegal" },
   { name: "South African Bobotie", path: "/recipe/bobotie-south-africa" },

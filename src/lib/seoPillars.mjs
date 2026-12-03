@@ -201,7 +201,7 @@ export const SEO_PILLARS = [
         a: "Yes. Orthodox fasting traditions created many lentil, split pea, cabbage, and greens dishes that are naturally vegan when cooked with oil instead of niter kibbeh.",
       },
     ],
-    featuredSlugs: ["doro-wat-ethiopia", "ethiopian-injera", "shiro", "misir-wot"],
+    featuredSlugs: ["doro-wat-ethiopia", "injera", "shiro", "misir-wot"],
     countrySlug: "ethiopia",
     relatedPillars: [
       { href: "/vegetarian-african-recipes", label: "Vegetarian African recipes" },
@@ -332,7 +332,7 @@ export const SEO_PILLARS = [
     ],
     featuredSlugs: [
       "beef-stew-ugali-kenya",
-      "ethiopian-injera",
+      "injera",
       "jollof-rice-nigeria",
       "banku-and-tilapia-ghana",
     ],
@@ -379,7 +379,7 @@ export const SEO_PILLARS = [
         a: "Yes. Peanut soups, bean stews, egusi with mushrooms, and tomato-pepper sauces work with vegetables and legumes when recipes are adapted carefully.",
       },
     ],
-    featuredSlugs: ["ethiopian-injera", "sukuma-wiki", "shiro", "misir-wot"],
+    featuredSlugs: ["injera", "sukuma-wiki", "shiro", "misir-wot"],
     dietTag: "vegetarian",
     relatedPillars: [
       { href: "/ethiopian-recipes", label: "Ethiopian recipes" },
