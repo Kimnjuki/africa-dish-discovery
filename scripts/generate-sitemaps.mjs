@@ -23,6 +23,10 @@ import {
 import { listSeoPillarPaths } from "../src/lib/seoPillars.mjs";
 import { listComparisonGuidePaths } from "../src/lib/comparisonGuides.mjs";
 import { RECIPE_SITEMAP_EXCLUDES } from "../src/lib/recipeSlugAliases.mjs";
+import {
+  buildDishRecipeIndexes,
+  resolveDishRecipeSlug,
+} from "../src/lib/dishRecipeRedirect.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = resolve(__dirname, "..");
@@ -288,11 +292,11 @@ try {
   [recipes, dishes, recipeCountries, dbBlog] = await Promise.all([
     // Africa-first crawl graph: only African recipes enter sitemap-recipes.xml
     // (Global cookbook imports stay in the app but are demoted from search).
-    fetchAll("recipes", "slug,name,summary,country,image_url,updated_at,created_at,is_african,continent", {
+    fetchAll("recipes", "id,slug,name,dish_id,summary,country,image_url,updated_at,created_at,is_african,continent", {
       filter: "slug=not.is.null&or=(is_african.eq.true,continent.eq.Africa)",
       order: "slug.asc",
     }),
-    fetchAll("dishes", "slug,updated_at,created_at,cultural_significance,continent,country", {
+    fetchAll("dishes", "id,slug,name,summary,updated_at,created_at,cultural_significance,continent,country", {
       filter: "slug=not.is.null",
       order: "slug.asc",
     }),
@@ -340,10 +344,22 @@ for (const row of recipeCountries) {
   }
 }
 
+const dishRecipeIndexes = buildDishRecipeIndexes(
+  [...uniqueRecipes.values()].map((r) => ({
+    id: r.id,
+    slug: r.slug,
+    name: r.name,
+    country: r.country,
+    dish_id: r.dish_id,
+  }))
+);
+
 const uniqueDishes = new Map();
 for (const d of dishes) {
   if (!d.slug || String(d.slug).length < 3) continue;
-  // Prefer recipe URL when the same slug exists (canonical consolidation).
+  // Prefer recipe URL when the dish resolves to a cookable recipe.
+  const resolved = resolveDishRecipeSlug(d, dishRecipeIndexes);
+  if (resolved && uniqueRecipes.has(resolved)) continue;
   if (uniqueRecipes.has(d.slug)) continue;
   const continent = String(d.continent || "").toLowerCase();
   const country = String(d.country || "").trim().toLowerCase();

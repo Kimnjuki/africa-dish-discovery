@@ -92,6 +92,58 @@ export const COUNTRY_GUIDES: Record<string, CountryGuide> = {
       "Heritage Day (National Braai Day), Christmas and weddings feature whole-lamb spit braais, umngqusho, denningvleis and koeksisters or malva pudding to close.",
     flavours: ["braai spice", "Cape Malay curry", "apricot jam", "chakalaka", "rooibos"],
   },
+  Algeria: {
+    intro:
+      "Algerian cooking sits between Maghreb couscous kitchens and Saharan spice routes: slow-simmered stews with ras el hanout, chickpeas and dried fruit, charcoal-grilled meats, and breads that stand in for utensils. Coastal tables lean on seafood and olive oil; inland homes keep couscous, chorba and stuffed vegetables at the centre of the week.",
+    mealStructure: [
+      "Breakfast: kesra or bread with olive oil, dates and coffee or tea",
+      "Lunch: the main meal — couscous, chorba, or a vegetable-and-meat stew",
+      "Dinner: lighter soups, leftovers, or grilled skewers with salad",
+      "Street and café food: mhadjeb, bourek, and sweet mint tea",
+    ],
+    festive:
+      "Ramadan iftars open with chorba and dates; Eid and weddings bring whole couscous trays, mechoui-style roast lamb, and trays of makroud and baklava-style sweets shared across the family.",
+    flavours: ["ras el hanout", "cumin", "preserved lemon", "harissa", "olive oil"],
+  },
+  Tunisia: {
+    intro:
+      "Tunisian food is Maghreb cooking with a hotter hand: harissa on nearly every table, couscous and lablabi, seafood along the coast, and brick pastry stuffed with egg and tuna. Olive oil, tomato and caraway define the everyday pantry.",
+    mealStructure: [
+      "Breakfast: bread with olive oil, or lablabi in winter",
+      "Lunch: couscous, grilled fish, or ojja with eggs",
+      "Dinner: lighter stews, salads and leftover couscous",
+      "Street food: fricassé, bambalouni, and brick",
+    ],
+    festive:
+      "Ramadan and Eid tables centre on couscous with meat, sweet pastries and shared pots; coastal celebrations add grilled fish and seasonal fruit.",
+    flavours: ["harissa", "caraway", "tomato", "olive oil", "citrus"],
+  },
+  Uganda: {
+    intro:
+      "Ugandan cooking is grounded in matooke (steamed green banana), groundnut sauces, millet bread and freshwater fish from the lakes. Rolex wraps, luwombo steamed in banana leaves and muchomo grilled meat mark everyday and celebratory tables alike.",
+    mealStructure: [
+      "Breakfast: porridge, tea with mandazi, or leftover matooke",
+      "Lunch: matooke or posho with groundnut sauce or stew",
+      "Dinner: luwombo, fish, or lighter leftovers",
+      "Street food: Rolex, muchomo, roasted maize",
+    ],
+    festive:
+      "Weddings and Christmas bring luwombo, whole goat and shared banana-leaf parcels; Independence gatherings lean on grilled meats and matooke mountains.",
+    flavours: ["groundnut", "banana leaf", "chili", "curry spice", "smoked fish"],
+  },
+  Tanzania: {
+    intro:
+      "Tanzanian food spans highland ugali kitchens and Swahili coastal pilau: coconut milk, cloves and cinnamon on the coast, beans and greens inland, and nyama choma shared at weekend gatherings.",
+    mealStructure: [
+      "Breakfast: uji or chai with chapati or mandazi",
+      "Lunch: ugali with beans, greens, or fish stew",
+      "Dinner: pilau, rice, or leftover stew",
+      "Coastal snacks: mishkaki, Zanzibar pizza, fresh coconut",
+    ],
+    festive:
+      "Eid and weddings on the coast bring biryani and pilau; inland celebrations feature goat, ugali and shared banana beer or soda.",
+    flavours: ["coconut milk", "clove", "cardamom", "pilau masala", "chili"],
+  },
   Egypt: {
     intro:
       "Egyptian food is ancient and grain-first: ful medames simmered overnight, koshari layering rice, lentils and pasta, and molokhia cooked to a green velvet. Baladi bread accompanies nearly everything.",

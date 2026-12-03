@@ -19,6 +19,11 @@ import { buildRecipeVideoObject } from "../src/lib/recipeSchemaVideo.mjs";
 import { getHubSeoContent } from "../src/lib/hubSeoContent.mjs";
 import { SEO_PILLARS } from "../src/lib/seoPillars.mjs";
 import { COMPARISON_GUIDES } from "../src/lib/comparisonGuides.mjs";
+import {
+  buildDishRecipeIndexes,
+  resolveDishRecipeSlug,
+} from "../src/lib/dishRecipeRedirect.mjs";
+import { getCountryGuide } from "../src/data/countryGuides.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = resolve(__dirname, "..");
@@ -185,7 +190,7 @@ async function fetchAfricanRecipes() {
   while (true) {
     const res = await fetch(
       // local_names / ethnic_group live on dishes, not recipes — omit to avoid HTTP 400.
-      `${url}/rest/v1/recipes?select=id,slug,name,summary,brief_description,country,image_url,prep_time,prep_time_minutes,cook_time,cook_time_minutes,servings,ingredients,steps,cuisine_type,category,calories,protein,carbs,fats,tags,dietary_tags,occasion_tags,updated_at,created_at,is_african,continent&or=(is_african.eq.true,continent.eq.Africa)&slug=not.is.null&order=slug.asc&offset=${from}&limit=${pageSize}`,
+      `${url}/rest/v1/recipes?select=id,slug,name,dish_id,summary,brief_description,country,image_url,prep_time,prep_time_minutes,cook_time,cook_time_minutes,servings,ingredients,steps,cuisine_type,category,calories,protein,carbs,fats,tags,dietary_tags,occasion_tags,updated_at,created_at,is_african,continent&or=(is_african.eq.true,continent.eq.Africa)&slug=not.is.null&order=slug.asc&offset=${from}&limit=${pageSize}`,
       {
         headers: {
           apikey: key,
@@ -245,7 +250,7 @@ async function fetchDishes() {
   const rows = [];
   while (true) {
     const res = await fetch(
-      `${url}/rest/v1/dishes?select=slug,name,summary,country,continent,cultural_significance,original_name_native,region,updated_at,created_at&slug=not.is.null&order=slug.asc&offset=${from}&limit=${pageSize}`,
+      `${url}/rest/v1/dishes?select=id,slug,name,summary,country,continent,cultural_significance,original_name_native,region,updated_at,created_at&slug=not.is.null&order=slug.asc&offset=${from}&limit=${pageSize}`,
       {
         headers: {
           apikey: key,
@@ -271,20 +276,20 @@ function wordCount(text) {
     .filter(Boolean).length;
 }
 
-function dishRedirectHtml(slug) {
-  const target = `${site}/recipe/${slug}`;
+function dishRedirectHtml(recipeSlug) {
+  const target = `${site}/recipe/${recipeSlug}`;
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="robots" content="noindex, follow" />
   <link rel="canonical" href="${target}" />
-  <meta http-equiv="refresh" content="0;url=/recipe/${escapeHtml(slug)}" />
+  <meta http-equiv="refresh" content="0;url=/recipe/${escapeHtml(recipeSlug)}" />
   <title>Redirecting to recipe…</title>
-  <script>location.replace("/recipe/${escapeHtml(slug)}");</script>
+  <script>location.replace("/recipe/${escapeHtml(recipeSlug)}");</script>
 </head>
 <body>
-  <p>This dish is published as a recipe. <a href="/recipe/${escapeHtml(slug)}">Continue to the recipe</a>.</p>
+  <p>This dish is published as a recipe. <a href="/recipe/${escapeHtml(recipeSlug)}">Continue to the recipe</a>.</p>
 </body>
 </html>`;
 }
@@ -937,6 +942,7 @@ if (!url || !key) {
       fetchRatingsByRecipeId(),
     ]);
     const recipeSlugSet = new Set(recipes.map((r) => r.slug).filter(Boolean));
+    const dishRecipeIndexes = buildDishRecipeIndexes(recipes);
     /** @type {Map<string, { name: string, recipes: { slug: string, name: string }[] }>} */
     const countries = new Map();
     for (const recipe of recipes) {
@@ -958,12 +964,14 @@ if (!url || !key) {
     }
     for (const [slug, info] of countries) {
       const name = info.name;
+      const guide = getCountryGuide(name);
       const title =
         `${name} Food Guide | LadhaQuest`.length <= 60
           ? `${name} Food Guide | LadhaQuest`
           : `${name} Recipes | LadhaQuest`;
       const description = clipMeta(
-        `Explore authentic ${name} recipes on LadhaQuest — local dishes, ingredients, cultural context, and step-by-step methods from African kitchens.`
+        guide.intro ||
+          `Explore authentic ${name} recipes on LadhaQuest — local dishes, ingredients, cultural context, and step-by-step methods from African kitchens.`
       );
       const canonical = `${site}/country/${slug}`;
       const h1 = `${name} recipes`;
@@ -973,6 +981,13 @@ if (!url || !key) {
             `<li><a href="/recipe/${escapeHtml(r.slug)}">${escapeHtml(r.name)}</a></li>`
         )
         .join("");
+      const mealList = (guide.mealStructure || [])
+        .map((item) => `<li>${escapeHtml(item)}</li>`)
+        .join("");
+      const flavourLine =
+        Array.isArray(guide.flavours) && guide.flavours.length
+          ? `<p><strong>Signature flavours:</strong> ${escapeHtml(guide.flavours.join(", "))}.</p>`
+          : "";
       const jsonLd = {
         "@context": "https://schema.org",
         "@type": "CollectionPage",
@@ -1005,14 +1020,18 @@ if (!url || !key) {
         out,
         `<main>
           <h1>${escapeHtml(h1)}</h1>
-          <p>${escapeHtml(description)}</p>
-          <p>
-            This ${escapeHtml(name)} food guide collects authentic dishes you can cook at home —
-            with local names, pantry-friendly substitutions, and cultural context. Open any recipe
-            for ingredients, timings, and step-by-step instructions.
-          </p>
+          <p>${escapeHtml(guide.intro)}</p>
+          ${flavourLine}
+          <h2>How meals are structured in ${escapeHtml(name)}</h2>
+          <ul>${mealList}</ul>
+          <h2>Festive and ceremonial cooking</h2>
+          <p>${escapeHtml(guide.festive)}</p>
           <h2>Popular ${escapeHtml(name)} dishes</h2>
           <ul>${recipeLinks || `<li><a href="/recipe-index?country=${encodeURIComponent(name)}">Browse all ${escapeHtml(name)} recipes</a></li>`}</ul>
+          <p>
+            Open any recipe for local names, pantry-friendly substitutions, timings, and
+            step-by-step instructions from ${escapeHtml(name)} kitchens.
+          </p>
           <h2>More ways to explore ${escapeHtml(name)} cooking</h2>
           <ul>
             <li><a href="/recipe-index?country=${encodeURIComponent(name)}">Full ${escapeHtml(name)} recipe index</a></li>
@@ -1038,13 +1057,14 @@ if (!url || !key) {
       if (!dish?.slug || String(dish.slug).length < 3) continue;
       const continent = String(dish.continent || "").toLowerCase();
       const isAfrica = continent === "africa";
-      // Same slug as a recipe → hard redirect target (nginx map + HTML fallback).
-      if (recipeSlugSet.has(dish.slug)) {
-        dishRedirectPairs.push([`/dish/${dish.slug}`, `/recipe/${dish.slug}`]);
+      // Exact slug, dish_id, name, or unique stem → hard redirect (nginx map + HTML).
+      const recipeSlug = resolveDishRecipeSlug(dish, dishRecipeIndexes);
+      if (recipeSlug && recipeSlugSet.has(recipeSlug)) {
+        dishRedirectPairs.push([`/dish/${dish.slug}`, `/recipe/${recipeSlug}`]);
         for (const rootDir of [distDir, publicDir]) {
           const dir = resolve(rootDir, `dish/${dish.slug}`);
           mkdirSync(dir, { recursive: true });
-          writeFileSync(resolve(dir, "index.html"), dishRedirectHtml(dish.slug));
+          writeFileSync(resolve(dir, "index.html"), dishRedirectHtml(recipeSlug));
         }
         dishRedirectCount++;
         continue;
@@ -1078,6 +1098,7 @@ if (!url || !key) {
       let out = shellPage(baseHtml, {
         title: title.length <= 60 ? title : `${String(dish.name).slice(0, 40)} | LadhaQuest`,
         description,
+        // Remaining self-canonical African dishes without a recipe stay noindex until enriched.
         canonical: thin ? `${site}/atlas` : `${site}/dish/${dish.slug}`,
         h1: dish.name || dish.slug,
         path: `/dish/${dish.slug}`,

@@ -83,6 +83,15 @@ const DishEncyclopedia = () => {
         .maybeSingle();
       dishRow = (dishBySlug as DishRow) || null;
 
+      if (!rec && dishRow?.id) {
+        const { data: byDishId } = await supabase
+          .from("recipes")
+          .select("*")
+          .eq("dish_id", dishRow.id)
+          .limit(1);
+        rec = byDishId?.[0] ? withParsedRecipeFields(byDishId[0]) : null;
+      }
+
       if (!rec && dishRow) {
         const { data } = await supabase
           .from("recipes")
@@ -90,6 +99,24 @@ const DishEncyclopedia = () => {
           .eq("name", dishRow.name)
           .limit(1);
         rec = data?.[0] ? withParsedRecipeFields(data[0]) : null;
+      }
+
+      // Stem fallback when dish slug is a geo/variant of the recipe slug.
+      if (!rec && dishSlug) {
+        const stem = dishSlug
+          .replace(
+            /-(nigeria|ng|ghana|gh|kenya|ke|ethiopia|et|south-africa|za|egypt-mina|egypt|cameroon|senegal|uganda|tanzania|niger|liberia|ivory-coast|c-te-d-ivoire|west-africa|snack|greens)$/i,
+            ""
+          )
+          .replace(/-+$/g, "");
+        if (stem && stem !== dishSlug && stem.length >= 4) {
+          const { data: stemHit } = await supabase
+            .from("recipes")
+            .select("*")
+            .eq("slug", stem)
+            .maybeSingle();
+          if (stemHit) rec = withParsedRecipeFields(stemHit);
+        }
       }
 
       if (!dishRow && rec) {
@@ -138,15 +165,15 @@ const DishEncyclopedia = () => {
   const enrichment = getRecipeSeoEnrichment(recipe?.slug || dishSlug);
   const recipePath = dishToRecipePath({
     recipeSlug: recipe?.slug || enrichment?.dishSlug,
-    dishSlug,
+    dishSlug: recipe?.slug ? undefined : dishSlug,
   });
   const missing = !loading && !dish && !recipe;
-  // Same-slug recipe owns the indexable URL — hard client redirect (nginx 301s too).
-  const sameSlugRecipe = Boolean(recipe?.slug && dishSlug && recipe.slug === dishSlug);
+  // Any resolved recipe owns the indexable URL — hard client redirect (nginx 301s too).
+  const redirectToRecipe = Boolean(recipe?.slug && recipePath);
   const cultureText = `${dish?.summary || ""} ${dish?.cultural_significance || ""}`.trim();
   const thinContent =
     !missing &&
-    !sameSlugRecipe &&
+    !redirectToRecipe &&
     cultureText.split(/\s+/).filter(Boolean).length < 40 &&
     !recipe;
   const nonAfrican =
@@ -159,7 +186,7 @@ const DishEncyclopedia = () => {
     !isAfricanRecipe(recipe);
 
   const jsonLd = useMemo(() => {
-    if (!title || missing || sameSlugRecipe || thinContent || nonAfrican) return null;
+    if (!title || missing || redirectToRecipe || thinContent || nonAfrican) return null;
     return {
       "@context": "https://schema.org",
       "@type": "Article",
@@ -169,9 +196,9 @@ const DishEncyclopedia = () => {
       description:
         dish?.summary || recipe?.summary || `Encyclopedia entry for ${title} from ${country}.`,
     };
-  }, [title, country, dish, recipe, missing, sameSlugRecipe, thinContent, nonAfrican]);
+  }, [title, country, dish, recipe, missing, redirectToRecipe, thinContent, nonAfrican]);
 
-  if (!loading && sameSlugRecipe && recipePath) {
+  if (!loading && redirectToRecipe && recipePath) {
     return <Navigate to={recipePath} replace />;
   }
 
@@ -207,11 +234,11 @@ const DishEncyclopedia = () => {
         canonical={toCanonicalUrl(
           missing || thinContent || nonAfrican
             ? "/atlas"
-            : sameSlugRecipe && recipePath
+            : redirectToRecipe && recipePath
               ? recipePath
               : `/dish/${dishSlug}`
         )}
-        noIndex={missing || sameSlugRecipe || thinContent || nonAfrican}
+        noIndex={missing || redirectToRecipe || thinContent || nonAfrican}
       />
       {jsonLd && <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>}
       <Navigation />
