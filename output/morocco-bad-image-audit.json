@@ -1,0 +1,96 @@
+{
+  "at": "2026-12-03T20:37:38.784Z",
+  "count": 15,
+  "suspects": [
+    {
+      "slug": "bastila-bahriya",
+      "name": "Bastila Bahriya",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Courdas_of_Morocco.jpg/1280px-Courdas_of_Morocco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "reason": "wikimedia-nonfoodish-name"
+    },
+    {
+      "slug": "beghrir",
+      "name": "Beghrir",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Baghrir.jpg/1280px-Baghrir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "reason": "wikimedia-nonfoodish-name"
+    },
+    {
+      "slug": "halwa-b-law",
+      "name": "Halwa B'Law",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Karan_Patel_and_Ankita_Karan_Patel_at_Ganesha_puja_event.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "reason": "wikimedia-nonfoodish-name"
+    },
+    {
+      "slug": "hssoua",
+      "name": "Hssoua",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Courdas_from_Morocco.jpg/1280px-Courdas_from_Morocco.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "reason": "wikimedia-nonfoodish-name"
+    },
+    {
+      "slug": "kunafah",
+      "name": "Kunāfah",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Moroccan_Kourdas.jpg/1280px-Moroccan_Kourdas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "reason": "wikimedia-nonfoodish-name"
+    },
+    {
+      "slug": "lham-lahlou",
+      "name": "Lham Lahlou",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Travels_in_the_Atlas_and_Southern_Morocco%2C_a_narrative_of_exploration_%281889%29_%2814774376954%29.jpg/1280px-Travels_in_the_Atlas_and_Southern_Morocco%2C_a_narrative_of_exploration_%281889%29_%2814774376954%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "reason": "wikimedia-nonfoodish-name"
+    },
+    {
+      "slug": "loubia",
+      "name": "Loubia",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Cattle_and_sheep_feet_from_Souk_Jmiaa_in_Casablanca_15.jpg/1280px-Cattle_and_sheep_feet_from_Souk_Jmiaa_in_Casablanca_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "reason": "wikimedia-nonfoodish-name"
+    },
+    {
+      "slug": "maamoul-morocco",
+      "name": "Maamoul",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Maamoul_%28241884747%29.jpg",
+      "reason": "wikimedia-nonfoodish-name"
+    },
+    {
+      "slug": "mofletta",
+      "name": "Mofletta",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/PikiWiki_Israel_49806_mimouna_celebrations.jpg/1280px-PikiWiki_Israel_49806_mimouna_celebrations.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "reason": "wikimedia-nonfoodish-name"
+    },
+    {
+      "slug": "moroccan-spiced-lamb-and-chickpea-stew",
+      "name": "Moroccan Spiced Lamb & Chickpea Stew",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Moroccan_Courdas.jpg/1280px-Moroccan_Courdas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "reason": "wikimedia-nonfoodish-name"
+    },
+    {
+      "slug": "preserved-lemons",
+      "name": "Preserved Lemons",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Image_of_Rajgangpur_shoot_by_Karan_Singh_-_original.jpg/1280px-Image_of_Rajgangpur_shoot_by_Karan_Singh_-_original.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "reason": "wikimedia-nonfoodish-name"
+    },
+    {
+      "slug": "seffa",
+      "name": "Seffa",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Moroccan_omlet_with_tomatoes_%26_onion.jpg/1280px-Moroccan_omlet_with_tomatoes_%26_onion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "reason": "wikimedia-nonfoodish-name"
+    },
+    {
+      "slug": "sellou",
+      "name": "Sellou",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Sellou_Diallo_%28r%C3%A9alisateur%29_03.jpg/1280px-Sellou_Diallo_%28r%C3%A9alisateur%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "reason": "wikimedia-nonfoodish-name"
+    },
+    {
+      "slug": "smen",
+      "name": "Smen",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Mareca_penelope_s3.jpg/1280px-Mareca_penelope_s3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "reason": "wikimedia-nonfoodish-name"
+    },
+    {
+      "slug": "tanjia",
+      "name": "Tanjia",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Tanjia-959.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "reason": "wikimedia-nonfoodish-name"
+    }
+  ]
+}
