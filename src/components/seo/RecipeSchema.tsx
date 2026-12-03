@@ -122,6 +122,18 @@ export const RecipeSchema = ({
           url: siteOrigin,
         };
 
+    // Local / native names help diaspora + orthographic search (GSC).
+    const primaryName = String(recipe.name || "")
+      .trim()
+      .toLowerCase();
+    const alternateName = [
+      ...new Set(
+        (Array.isArray(recipe.local_names) ? recipe.local_names : [])
+          .map((n) => String(n || "").trim())
+          .filter((n) => n && n.toLowerCase() !== primaryName)
+      ),
+    ];
+
     const schema: Record<string, unknown> = {
       "@context": "https://schema.org/",
       "@type": "Recipe",
@@ -141,20 +153,7 @@ export const RecipeSchema = ({
       recipeCuisine: recipe.cuisine_type || recipe.country || "African",
       recipeCategory: recipe.category || "Main Course",
       keywords: buildRecipeKeywords(recipe),
-      // Local / native names help diaspora + orthographic search (GSC).
-      ...(() => {
-        const primary = String(recipe.name || "")
-          .trim()
-          .toLowerCase();
-        const names = [
-          ...new Set(
-            (Array.isArray(recipe.local_names) ? recipe.local_names : [])
-              .map((n) => String(n || "").trim())
-              .filter((n) => n && n.toLowerCase() !== primary)
-          ),
-        ];
-        return names.length ? { alternateName: names } : {};
-      })()
+      ...(alternateName.length ? { alternateName } : {}),
       recipeYield: `${recipe.servings || 4} servings`,
       prepTime: toIsoDuration(times.prep),
       cookTime: toIsoDuration(times.cook, { allowZero: times.cookIsZero }),
