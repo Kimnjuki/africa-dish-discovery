@@ -75,6 +75,19 @@ export const AdvancedSearch = ({ onSearchResults, onLoading }: AdvancedSearchPro
   const [isSearching, setIsSearching] = useState(false);
 
   const handleSearch = async () => {
+    const trimmed = query.trim();
+    const hasFilters =
+      Boolean(filters.country) ||
+      Boolean(filters.difficulty) ||
+      maxTime[0] < 120 ||
+      selectedDietary.length > 0 ||
+      ingredients.length > 0;
+
+    if (!trimmed && !hasFilters) {
+      toast.message("Enter a dish, ingredient, or cuisine to search");
+      return;
+    }
+
     setIsSearching(true);
     onLoading(true);
 
@@ -87,13 +100,13 @@ export const AdvancedSearch = ({ onSearchResults, onLoading }: AdvancedSearchPro
       };
 
       // Expand African dish aliases / light typos for edge fallback + local re-rank
-      const expansion = expandSearchQuery(query);
-      let searchQuery = query;
-      if (ingredients.length > 0 && !query.toLowerCase().includes("ingredient")) {
-        searchQuery = `${query} with ingredients: ${ingredients.join(", ")}`.trim();
+      const expansion = expandSearchQuery(trimmed);
+      let searchQuery = trimmed;
+      if (ingredients.length > 0 && !trimmed.toLowerCase().includes("ingredient")) {
+        searchQuery = `${trimmed} with ingredients: ${ingredients.join(", ")}`.trim();
       }
 
-      const { data, error } = await supabase.functions.invoke("ai-search", {
+      const invokePromise = supabase.functions.invoke("ai-search", {
         body: {
           query: searchQuery || null,
           filters: searchFilters,
@@ -102,17 +115,26 @@ export const AdvancedSearch = ({ onSearchResults, onLoading }: AdvancedSearchPro
         },
       });
 
+      const timeoutPromise = new Promise<never>((_, reject) => {
+        window.setTimeout(
+          () => reject(new Error("Search timed out — try a shorter query")),
+          15000,
+        );
+      });
+
+      const { data, error } = await Promise.race([invokePromise, timeoutPromise]);
+
       if (error) throw error;
 
-      let recipes = (data.recipes || []) as CookableRecipe[];
+      let recipes = (data?.recipes || []) as CookableRecipe[];
       // When AI is off, re-rank with local synonym-aware scoring
-      if (!data.ai_enhanced && query.trim()) {
-        recipes = searchRecipes(recipes, query);
+      if (!data?.ai_enhanced && trimmed) {
+        recipes = searchRecipes(recipes, trimmed);
       }
 
-      onSearchResults(recipes, data.ai_enhanced || false);
+      onSearchResults(recipes, Boolean(data?.ai_enhanced));
 
-      if (data.ai_enhanced) {
+      if (data?.ai_enhanced) {
         toast.success("AI-powered search complete", {
           description: data.query_interpretation,
         });
@@ -120,13 +142,21 @@ export const AdvancedSearch = ({ onSearchResults, onLoading }: AdvancedSearchPro
         toast.message(`Including matches for “${expansion.suggestion}”`, {
           description: "Typo-tolerant search with African dish aliases",
         });
+      } else if (!data?.ai_enhanced && recipes.length > 0) {
+        toast.message(`Found ${recipes.length} recipes`, {
+          description: "Showing best matches",
+        });
+      } else if (recipes.length === 0) {
+        toast.message("No matching recipes", {
+          description: "Try fewer filters or a broader dish name",
+        });
       }
     } catch (error: unknown) {
       console.error("Search error:", error);
       toast.error("Search failed", {
         description: readErrorMessage(error) || "Please try again",
       });
-      onSearchResults([], false);
+      // Keep previous results visible — do not wipe the grid to empty.
     } finally {
       setIsSearching(false);
       onLoading(false);
@@ -236,14 +266,19 @@ export const AdvancedSearch = ({ onSearchResults, onLoading }: AdvancedSearchPro
                 <div className="space-y-2">
                   <Label>Country/Region</Label>
                   <Select 
-                    value={filters.country || ""} 
-                    onValueChange={(v) => setFilters({...filters, country: v || undefined})}
+                    value={filters.country || "all"} 
+                    onValueChange={(v) =>
+                      setFilters({
+                        ...filters,
+                        country: !v || v === "all" ? undefined : v,
+                      })
+                    }
                   >
                     <SelectTrigger>
                       <SelectValue placeholder="All Countries" />
                     </SelectTrigger>
                     <SelectContent>
-                      <SelectItem value="">All Countries</SelectItem>
+                      <SelectItem value="all">All Countries</SelectItem>
                       {countries.map(c => (
                         <SelectItem key={c} value={c}>{c}</SelectItem>
                       ))}
@@ -254,14 +289,19 @@ export const AdvancedSearch = ({ onSearchResults, onLoading }: AdvancedSearchPro
                 <div className="space-y-2">
                   <Label>Difficulty</Label>
                   <Select 
-                    value={filters.difficulty || ""} 
-                    onValueChange={(v) => setFilters({...filters, difficulty: v || undefined})}
+                    value={filters.difficulty || "all"} 
+                    onValueChange={(v) =>
+                      setFilters({
+                        ...filters,
+                        difficulty: !v || v === "all" ? undefined : v,
+                      })
+                    }
                   >
                     <SelectTrigger>
                       <SelectValue placeholder="Any Difficulty" />
                     </SelectTrigger>
                     <SelectContent>
-                      <SelectItem value="">Any Difficulty</SelectItem>
+                      <SelectItem value="all">Any Difficulty</SelectItem>
                       {difficulties.map(d => (
                         <SelectItem key={d} value={d}>{d}</SelectItem>
                       ))}

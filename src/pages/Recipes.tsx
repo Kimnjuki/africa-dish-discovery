@@ -48,6 +48,7 @@ const Recipes = () => {
   const [recipes, setRecipes] = useState<Recipe[]>([]);
   const [filteredRecipes, setFilteredRecipes] = useState<Recipe[]>([]);
   const [loading, setLoading] = useState(true);
+  const [searching, setSearching] = useState(false);
   const [selectedRecipe, setSelectedRecipe] = useState<Recipe | null>(null);
   const [aiEnhanced, setAiEnhanced] = useState(false);
   const { user, requireAuth } = useRequireAuth();
@@ -253,11 +254,11 @@ const Recipes = () => {
             </p>
           </div>
 
-          {/* AI-Powered Search */}
+          {/* AI-Powered Search — keep mounted while searching (do not reuse page loading). */}
           <div className="max-w-4xl mx-auto">
             <AdvancedSearch 
               onSearchResults={handleSearchResults}
-              onLoading={setLoading}
+              onLoading={setSearching}
             />
           </div>
         </div>
@@ -273,8 +274,20 @@ const Recipes = () => {
             </Badge>
           </div>
         )}
-        <div className="container mx-auto px-6">
-          {filteredRecipes.length === 0 ? (
+        <div className="container mx-auto px-6 relative">
+          {searching && (
+            <div
+              className="absolute inset-0 z-10 flex items-start justify-center bg-background/50 pt-16"
+              aria-live="polite"
+              aria-busy="true"
+            >
+              <div className="rounded-lg border bg-background px-4 py-3 text-sm shadow-sm flex items-center gap-2">
+                <Sparkles className="w-4 h-4 animate-pulse text-primary" />
+                Searching recipes…
+              </div>
+            </div>
+          )}
+          {filteredRecipes.length === 0 && !searching ? (
             <div className="text-center py-12">
               <ChefHat className="w-16 h-16 text-muted-foreground mx-auto mb-4" />
               <h3 className="text-xl font-semibold mb-2">No recipes found</h3>

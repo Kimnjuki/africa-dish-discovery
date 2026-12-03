@@ -2,9 +2,16 @@ import { serve } from "https://deno.land/std@0.168.0/http/server.ts";
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
 
 const corsHeaders = {
-  'Access-Control-Allow-Origin': '*',
-  'Access-Control-Allow-Headers': 'authorization, x-client-info, apikey, content-type',
+  "Access-Control-Allow-Origin": "*",
+  "Access-Control-Allow-Headers":
+    "authorization, x-client-info, apikey, content-type",
 };
+
+const LIST_SELECT =
+  "id,name,slug,country,summary,brief_description,category,prep_time,cook_time,servings,difficulty,tags,dietary_tags,image_url,calories,protein,carbs,fats,ingredients,steps,created_at,is_african,continent";
+const DB_LIMIT = 250;
+const AI_CANDIDATE_LIMIT = 40;
+const AI_TIMEOUT_MS = 8000;
 
 function normalize(value: string): string {
   return String(value || "")
@@ -45,8 +52,20 @@ function recipeHaystack(recipe: Record<string, unknown>): string {
       .join(" ");
   }
   const tags = Array.isArray(recipe.tags) ? (recipe.tags as string[]).join(" ") : "";
+  const dietary = Array.isArray(recipe.dietary_tags)
+    ? (recipe.dietary_tags as string[]).join(" ")
+    : "";
   return normalize(
-    [recipe.name, recipe.country, recipe.summary, recipe.category, tags, ingText]
+    [
+      recipe.name,
+      recipe.country,
+      recipe.summary,
+      recipe.brief_description,
+      recipe.category,
+      tags,
+      dietary,
+      ingText,
+    ]
       .filter(Boolean)
       .join(" ")
   );
@@ -57,159 +76,255 @@ function matchesAnyTerm(recipe: Record<string, unknown>, terms: string[]): boole
   return terms.some((term) => haystackContainsTerm(haystack, normalize(term)));
 }
 
+function scoreRecipe(recipe: Record<string, unknown>, terms: string[]): number {
+  const haystack = recipeHaystack(recipe);
+  let score = 0;
+  for (const raw of terms) {
+    const term = normalize(raw);
+    if (!term) continue;
+    const name = normalize(String(recipe.name || ""));
+    if (name === term) score += 12;
+    else if (name.includes(term)) score += 8;
+    if (haystackContainsTerm(haystack, term)) score += 3;
+  }
+  return score;
+}
+
+async function rankWithAi(
+  query: string,
+  recipes: Record<string, unknown>[],
+  lovableApiKey: string,
+  aliasHint: string,
+): Promise<string[] | null> {
+  const recipesSummary = recipes.slice(0, AI_CANDIDATE_LIMIT).map((r) => ({
+    id: r.id,
+    name: r.name,
+    country: r.country,
+    summary: r.summary || r.brief_description,
+    tags: r.tags,
+    ingredients: Array.isArray(r.ingredients)
+      ? r.ingredients
+          .map((i) =>
+            typeof i === "string"
+              ? i
+              : (i && typeof i === "object"
+                  ? String(
+                      (i as Record<string, unknown>).name ||
+                        (i as Record<string, unknown>).item ||
+                        "",
+                    )
+                  : "")
+          )
+          .filter(Boolean)
+          .slice(0, 12)
+          .join(", ")
+      : "",
+    prep_time: r.prep_time,
+    cook_time: r.cook_time,
+    difficulty: r.difficulty,
+  }));
+
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), AI_TIMEOUT_MS);
+  try {
+    const aiResponse = await fetch(
+      "https://ai.gateway.lovable.dev/v1/chat/completions",
+      {
+        method: "POST",
+        signal: controller.signal,
+        headers: {
+          Authorization: `Bearer ${lovableApiKey}`,
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({
+          model: "google/gemini-2.5-flash",
+          messages: [
+            {
+              role: "system",
+              content: `You are a recipe search assistant for African cooking. Given a user's natural language query and a list of recipes, return ONLY the IDs of relevant recipes in relevance order as a JSON array. Prefer African dishes matching ingredients, cuisine, diet, time, and local names.${aliasHint}
+
+Return ONLY a JSON array of recipe IDs. Example: ["id1","id2"]`,
+            },
+            {
+              role: "user",
+              content: `Query: "${query}"
+
+Available recipes:
+${JSON.stringify(recipesSummary)}
+
+Return the most relevant recipe IDs as a JSON array (max 24).`,
+            },
+          ],
+          max_completion_tokens: 400,
+        }),
+      },
+    );
+
+    if (!aiResponse.ok) {
+      console.error("AI gateway status:", aiResponse.status);
+      return null;
+    }
+
+    const aiData = await aiResponse.json();
+    const content = aiData.choices?.[0]?.message?.content || "[]";
+    const relevantIds = JSON.parse(
+      content.replace(/```json\n?|\n?```/g, "").trim(),
+    );
+    if (!Array.isArray(relevantIds) || relevantIds.length === 0) return null;
+    return relevantIds.map((id: unknown) => String(id));
+  } catch (err) {
+    console.error("AI ranking failed/timed out:", err);
+    return null;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
 serve(async (req) => {
-  if (req.method === 'OPTIONS') {
+  if (req.method === "OPTIONS") {
     return new Response(null, { headers: corsHeaders });
   }
 
   try {
     const { query, filters, search_terms, suggestion } = await req.json();
-    
-    const supabaseUrl = Deno.env.get('SUPABASE_URL')!;
-    const supabaseKey = Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!;
-    const lovableApiKey = Deno.env.get('LOVABLE_API_KEY');
-    
+
+    const supabaseUrl = Deno.env.get("SUPABASE_URL")!;
+    const supabaseKey = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!;
+    const lovableApiKey = Deno.env.get("LOVABLE_API_KEY");
+
     const supabase = createClient(supabaseUrl, supabaseKey);
 
-    // Build base query
-    let dbQuery = supabase.from('recipes').select('*');
+    let dbQuery = supabase
+      .from("recipes")
+      .select(LIST_SELECT)
+      .or("is_african.eq.true,continent.eq.Africa");
 
-    // Apply filters
     if (filters?.country) {
-      dbQuery = dbQuery.eq('country', filters.country);
+      dbQuery = dbQuery.eq("country", filters.country);
     }
     if (filters?.difficulty) {
-      dbQuery = dbQuery.eq('difficulty', filters.difficulty);
+      dbQuery = dbQuery.eq("difficulty", filters.difficulty);
     }
     if (filters?.maxTime) {
-      dbQuery = dbQuery.lte('cook_time', filters.maxTime);
+      // Total time proxy: cook_time alone was too strict / incomplete.
+      dbQuery = dbQuery.lte("cook_time", filters.maxTime);
     }
     if (filters?.dietary && filters.dietary.length > 0) {
-      dbQuery = dbQuery.overlaps('tags', filters.dietary);
+      dbQuery = dbQuery.overlaps("tags", filters.dietary);
     }
 
-    const { data: recipes, error: dbError } = await dbQuery.order('created_at', { ascending: false });
+    const { data: recipes, error: dbError } = await dbQuery
+      .order("created_at", { ascending: false })
+      .limit(DB_LIMIT);
 
     if (dbError) {
-      console.error('Database error:', dbError);
+      console.error("Database error:", dbError);
       throw dbError;
+    }
+
+    const pool = recipes || [];
+    const terms: string[] =
+      Array.isArray(search_terms) && search_terms.length > 0
+        ? search_terms.map((t: string) => normalize(String(t))).filter(Boolean)
+        : [normalize(String(query || ""))].filter(Boolean);
+
+    const hasQuery = Boolean(query) || terms.length > 0;
+    let candidates = pool;
+
+    if (hasQuery) {
+      const matched = pool
+        .map((recipe) => ({
+          recipe,
+          score: scoreRecipe(recipe as Record<string, unknown>, terms),
+        }))
+        .filter(
+          (row) =>
+            row.score > 0 ||
+            matchesAnyTerm(row.recipe as Record<string, unknown>, terms),
+        )
+        .sort((a, b) => b.score - a.score)
+        .map((row) => row.recipe);
+
+      // Prefer text matches for AI ranking; if none, still allow AI over recent pool.
+      candidates = matched.length > 0 ? matched : pool.slice(0, AI_CANDIDATE_LIMIT);
+    }
+
+    // Ingredient chips from the client — soft filter when present.
+    if (Array.isArray(filters?.ingredients) && filters.ingredients.length > 0) {
+      const ingTerms = filters.ingredients.map((t: string) => normalize(t)).filter(Boolean);
+      const withIngredients = candidates.filter((recipe) =>
+        matchesAnyTerm(recipe as Record<string, unknown>, ingTerms),
+      );
+      if (withIngredients.length > 0) candidates = withIngredients;
     }
 
     const aliasHint =
       Array.isArray(search_terms) && search_terms.length > 0
-        ? ` Also treat these African dish aliases / spellings as equivalent: ${search_terms.slice(0, 12).join(", ")}.`
+        ? ` Also treat these African dish aliases / spellings as equivalent: ${search_terms
+            .slice(0, 12)
+            .join(", ")}.`
         : "";
 
-    // If there's a natural language query, use AI to rank and filter results
-    if (query && lovableApiKey && recipes && recipes.length > 0) {
-      const recipesSummary = recipes.slice(0, 50).map(r => ({
-        id: r.id,
-        name: r.name,
-        country: r.country,
-        summary: r.summary,
-        tags: r.tags,
-        ingredients: Array.isArray(r.ingredients) 
-          ? r.ingredients.map((i) => typeof i === 'string' ? i : i.name || i.item || '').join(', ')
-          : '',
-        prep_time: r.prep_time,
-        cook_time: r.cook_time,
-        difficulty: r.difficulty,
-        calories: r.calories
-      }));
+    if (query && lovableApiKey && candidates.length > 0) {
+      const relevantIds = await rankWithAi(
+        String(query),
+        candidates as Record<string, unknown>[],
+        lovableApiKey,
+        aliasHint,
+      );
 
-      const aiResponse = await fetch('https://ai.gateway.lovable.dev/v1/chat/completions', {
-        method: 'POST',
-        headers: {
-          'Authorization': `Bearer ${lovableApiKey}`,
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify({
-          model: 'google/gemini-2.5-flash',
-          messages: [
-            {
-              role: 'system',
-              content: `You are a recipe search assistant. Given a user's natural language query and a list of recipes, return the IDs of the most relevant recipes in order of relevance. Consider:
-- Ingredient mentions in the query
-- Cuisine preferences
-- Dietary requirements (vegetarian, vegan, gluten-free, etc.)
-- Time constraints
-- Cooking skill level
-- Flavor preferences
-- Common African dish spelling variants and local names (e.g. jolof→jollof, ugali≈nsima/sadza/pap)${aliasHint}
+      if (relevantIds?.length) {
+        const byId = new Map(candidates.map((r) => [String(r.id), r]));
+        const rankedRecipes = relevantIds
+          .map((id) => byId.get(String(id)))
+          .filter(Boolean);
 
-Return ONLY a JSON array of recipe IDs, nothing else. Example: ["id1", "id2", "id3"]`
-            },
-            {
-              role: 'user',
-              content: `Query: "${query}"
-
-Available recipes:
-${JSON.stringify(recipesSummary, null, 2)}
-
-Return the most relevant recipe IDs as a JSON array.`
-            }
-          ],
-          max_completion_tokens: 500
-        }),
-      });
-
-      if (aiResponse.ok) {
-        const aiData = await aiResponse.json();
-        const content = aiData.choices?.[0]?.message?.content || '[]';
-        
-        try {
-          const relevantIds = JSON.parse(content.replace(/```json\n?|\n?```/g, '').trim());
-          
-          if (Array.isArray(relevantIds) && relevantIds.length > 0) {
-            // Reorder recipes based on AI ranking
-            const rankedRecipes = relevantIds
-              .map((id: string) => recipes.find(r => r.id === id))
-              .filter(Boolean);
-            
-            // Add remaining recipes not in the AI list
-            const remainingRecipes = recipes.filter(r => !relevantIds.includes(r.id));
-            
-            return new Response(JSON.stringify({
-              recipes: [...rankedRecipes, ...remainingRecipes],
+        if (rankedRecipes.length > 0) {
+          return new Response(
+            JSON.stringify({
+              recipes: rankedRecipes,
               ai_enhanced: true,
               query_interpretation: suggestion
                 ? `Searched for: ${query} (including “${suggestion}”)`
                 : `Searched for: ${query}`,
               suggestion: suggestion || null,
-            }), {
-              headers: { ...corsHeaders, 'Content-Type': 'application/json' },
-            });
-          }
-        } catch (parseError) {
-          console.error('Failed to parse AI response:', parseError);
+            }),
+            {
+              headers: { ...corsHeaders, "Content-Type": "application/json" },
+            },
+          );
         }
       }
     }
 
-    // Fallback: synonym/typo-aware text matching (search_terms from client expansion)
-    let filteredRecipes = recipes || [];
-    
-    if (query || (Array.isArray(search_terms) && search_terms.length > 0)) {
-      const terms: string[] =
-        Array.isArray(search_terms) && search_terms.length > 0
-          ? search_terms.map((t: string) => normalize(String(t))).filter(Boolean)
-          : [normalize(String(query || ""))].filter(Boolean);
-
-      filteredRecipes = filteredRecipes.filter((recipe) => matchesAnyTerm(recipe, terms));
+    // Fast synonym/typo fallback — already scored candidates, or full pool.
+    let filteredRecipes = hasQuery ? candidates : pool;
+    if (hasQuery && filteredRecipes === pool) {
+      filteredRecipes = pool.filter((recipe) =>
+        matchesAnyTerm(recipe as Record<string, unknown>, terms),
+      );
     }
 
-    return new Response(JSON.stringify({
-      recipes: filteredRecipes,
-      ai_enhanced: false,
-      suggestion: suggestion || null,
-    }), {
-      headers: { ...corsHeaders, 'Content-Type': 'application/json' },
-    });
+    return new Response(
+      JSON.stringify({
+        recipes: filteredRecipes,
+        ai_enhanced: false,
+        suggestion: suggestion || null,
+      }),
+      {
+        headers: { ...corsHeaders, "Content-Type": "application/json" },
+      },
+    );
   } catch (error) {
-    console.error('Search error:', error);
-    return new Response(JSON.stringify({ error: error.message }), {
-      status: 500,
-      headers: { ...corsHeaders, 'Content-Type': 'application/json' },
-    });
+    console.error("Search error:", error);
+    return new Response(
+      JSON.stringify({
+        error: error instanceof Error ? error.message : String(error),
+      }),
+      {
+        status: 500,
+        headers: { ...corsHeaders, "Content-Type": "application/json" },
+      },
+    );
   }
 });
