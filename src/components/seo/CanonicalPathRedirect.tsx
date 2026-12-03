@@ -16,7 +16,14 @@ export function CanonicalPathRedirect() {
     if (pathname.length <= 1 || !pathname.endsWith("/")) return;
     const clean = stripTrailingSlash(pathname);
     if (clean === pathname) return;
-    navigate(`${clean}${search}${hash}`, { replace: true });
+    const next = `${clean}${search}${hash}`;
+    // Hard replace so even if nginx missed a ^~ shell path, the address bar
+    // (and subsequent crawls from shared links) land on the slash-free URL.
+    if (typeof window !== "undefined" && window.location.pathname.endsWith("/")) {
+      window.location.replace(next);
+      return;
+    }
+    navigate(next, { replace: true });
   }, [location, navigate]);
 
   return null;
