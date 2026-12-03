@@ -39,6 +39,7 @@ const FACET_KEYS = [
  * Facets whose single-facet URL is indexable.
  * `country` is intentionally excluded — `/country/{slug}` owns that hub
  * (GSC was clustering ?country= facets against country pages).
+ * `continent` only indexes Africa (Africa-first); Europe/Asia/etc. noindex.
  */
 const INDEXABLE_SINGLE_FACETS = new Set<string>([
   "continent",
@@ -46,6 +47,8 @@ const INDEXABLE_SINGLE_FACETS = new Set<string>([
   "diet",
   "ingredient",
 ]);
+
+const INDEXABLE_CONTINENTS = new Set(["africa"]);
 
 /**
  * Returns true when the facet URL combination is in the allow-list for indexing.
@@ -61,6 +64,11 @@ export function shouldIndexFacetUrl(params: URLSearchParams): boolean {
 
   // No active facets — bare index is always indexable.
   if (active.length === 0) return true;
+
+  if (active.length === 1 && active[0] === "continent") {
+    const continent = params.get("continent")?.trim().toLowerCase() || "";
+    return INDEXABLE_CONTINENTS.has(continent);
+  }
 
   // Exactly one active facet in the allow-list → indexable.
   if (active.length === 1 && INDEXABLE_SINGLE_FACETS.has(active[0])) return true;
@@ -100,6 +108,14 @@ export function canonicalForFacetUrl(params: URLSearchParams): string {
     const canon = canonicalCountrySlug(slug);
     if (canon) return `${SITE_ORIGIN}/country/${canon}`;
     return `${SITE_ORIGIN}/countries`;
+  }
+
+  // Non-Africa continent facets → bare index (Africa-first).
+  if (active.length === 1 && active[0] === "continent") {
+    const continent = normalized.get("continent")?.trim().toLowerCase() || "";
+    if (!INDEXABLE_CONTINENTS.has(continent)) {
+      return `${SITE_ORIGIN}${INDEX_PATH}`;
+    }
   }
 
   if (!shouldIndexFacetUrl(normalized)) {
