@@ -256,8 +256,18 @@ export const DISH_SEO_OVERRIDES = {
   },
 };
 
+import { titleWithLocalName } from "./localDishNames.mjs";
+
 /**
- * @param {{ slug?: string|null, name?: string|null, country?: string|null, summary?: string|null, briefDescription?: string|null }} input
+ * @param {{
+ *   slug?: string|null,
+ *   name?: string|null,
+ *   country?: string|null,
+ *   summary?: string|null,
+ *   briefDescription?: string|null,
+ *   localName?: string|null,
+ *   localNames?: string[]|null,
+ * }} input
  * @returns {{ title: string, description: string, overridden: boolean }}
  */
 export function resolveRecipeSeo(input) {
@@ -268,17 +278,16 @@ export function resolveRecipeSeo(input) {
   }
   const name = input?.name || "Recipe";
   const country = input?.country || "";
-  const countryBit = country ? ` — ${country}` : "";
-  // Lead with dish + "Recipe" for query intent; keep ≤60 chars for SERP CTR.
-  let title = `${name} Recipe${countryBit} | LadhaQuest`;
-  if (title.length > 60) title = `How to Make ${name}${countryBit}`;
-  if (title.length > 60) title = `${name} Recipe${countryBit}`;
-  if (title.length > 60) title = `${name}${countryBit} | LadhaQuest`;
-  if (title.length > 60) title = `${String(name).slice(0, 40).trim()} | LadhaQuest`;
+  const localName =
+    String(input?.localName || "").trim() ||
+    (Array.isArray(input?.localNames) ? String(input.localNames[0] || "").trim() : "");
+  const title = titleWithLocalName({ name, country, localName });
   const description =
     input?.summary ||
     input?.briefDescription ||
-    `How to make ${name}${country ? ` from ${country}` : ""}: ingredients, step-by-step method, timings, and serving tips.`;
+    `How to make ${name}${localName && localName !== name ? ` (${localName})` : ""}${
+      country ? ` from ${country}` : ""
+    }: local names, ingredients, step-by-step method, and diaspora-friendly tips.`;
   return { title, description, overridden: false };
 }
 

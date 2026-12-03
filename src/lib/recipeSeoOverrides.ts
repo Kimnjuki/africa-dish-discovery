@@ -21,6 +21,8 @@ export function resolveRecipeSeo(input: {
   country?: string | null;
   summary?: string | null;
   briefDescription?: string | null;
+  localName?: string | null;
+  localNames?: string[] | null;
 }): { title: string; description: string; overridden: boolean } {
   return resolveRecipeSeoJs(input);
 }

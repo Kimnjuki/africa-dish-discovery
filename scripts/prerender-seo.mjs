@@ -24,6 +24,7 @@ import {
   resolveDishRecipeSlug,
 } from "../src/lib/dishRecipeRedirect.mjs";
 import { getCountryGuide } from "../src/data/countryGuides.mjs";
+import { collectAlternateNames } from "../src/lib/localDishNames.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = resolve(__dirname, "..");
@@ -189,8 +190,8 @@ async function fetchAfricanRecipes() {
   const rows = [];
   while (true) {
     const res = await fetch(
-      // local_names / ethnic_group live on dishes, not recipes — omit to avoid HTTP 400.
-      `${url}/rest/v1/recipes?select=id,slug,name,dish_id,summary,brief_description,country,image_url,prep_time,prep_time_minutes,cook_time,cook_time_minutes,servings,ingredients,steps,cuisine_type,category,calories,protein,carbs,fats,tags,dietary_tags,occasion_tags,updated_at,created_at,is_african,continent&or=(is_african.eq.true,continent.eq.Africa)&slug=not.is.null&order=slug.asc&offset=${from}&limit=${pageSize}`,
+      // Native/local names live on dishes — embed so prerender titles + schema get alternateName.
+      `${url}/rest/v1/recipes?select=id,slug,name,dish_id,summary,brief_description,country,image_url,prep_time,prep_time_minutes,cook_time,cook_time_minutes,servings,ingredients,steps,cuisine_type,category,calories,protein,carbs,fats,tags,dietary_tags,occasion_tags,updated_at,created_at,is_african,continent,dishes(original_name_native,phonetic_spelling,primary_tribe_ethnicity)&or=(is_african.eq.true,continent.eq.Africa)&slug=not.is.null&order=slug.asc&offset=${from}&limit=${pageSize}`,
       {
         headers: {
           apikey: key,
@@ -333,13 +334,38 @@ function clipMeta(text, max = 155) {
   return `${(cut > 60 ? sliced.slice(0, cut) : sliced).trim()}…`;
 }
 
-function injectMeta(html, recipe, rating = null) {
+function dishJoin(recipe) {
+  const d = recipe?.dishes;
+  if (!d) return null;
+  return Array.isArray(d) ? d[0] || null : d;
+}
+
+function withLocalNames(recipe) {
+  const dish = dishJoin(recipe);
+  const alternates = collectAlternateNames({
+    name: recipe?.name,
+    local_names: recipe?.local_names,
+    original_name_native: dish?.original_name_native,
+  });
+  return {
+    ...recipe,
+    local_names: alternates.length ? alternates : recipe?.local_names || null,
+    original_name_native: dish?.original_name_native || null,
+    ethnic_group: dish?.primary_tribe_ethnicity || recipe?.ethnic_group || null,
+  };
+}
+
+function injectMeta(html, recipeRaw, rating = null) {
+  const recipe = withLocalNames(recipeRaw);
+  const localName = Array.isArray(recipe.local_names) ? recipe.local_names[0] : "";
   const seo = resolveRecipeSeo({
     slug: recipe.slug,
     name: recipe.name,
     country: recipe.country,
     summary: recipe.summary,
     briefDescription: recipe.brief_description,
+    localName,
+    localNames: recipe.local_names,
   });
   const title = clipMeta(seo.title, 60);
   const description = clipMeta(
@@ -347,7 +373,9 @@ function injectMeta(html, recipe, rating = null) {
       ? seo.description
       : recipe.summary ||
           recipe.brief_description ||
-          `Authentic ${recipe.country || "African"} recipe for ${recipe.name}. Ingredients, steps, and cultural context on LadhaQuest.`
+          `Authentic ${recipe.country || "African"} recipe for ${recipe.name}${
+            localName ? ` (${localName})` : ""
+          }. Ingredients, steps, and cultural context on LadhaQuest.`
   );
   const canonical = toCanonicalUrl(`/recipe/${recipe.slug}`);
   const images = recipeSchemaImageList(recipe.image_url, site);
@@ -358,6 +386,7 @@ function injectMeta(html, recipe, rating = null) {
   const prepTime = toIsoDuration(times.prep);
   const cookTime = toIsoDuration(times.cook, { allowZero: times.cookIsZero });
   const totalTime = toIsoDuration(times.total);
+  const alternateName = collectAlternateNames(recipe);
 
   const schema = {
     "@context": "https://schema.org/",
@@ -371,6 +400,7 @@ function injectMeta(html, recipe, rating = null) {
     ...(prepTime ? { prepTime } : {}),
     ...(cookTime ? { cookTime } : {}),
     ...(totalTime ? { totalTime } : {}),
+    ...(alternateName.length ? { alternateName } : {}),
     recipeIngredient: ingredients,
     recipeInstructions: steps.map((text, i) => ({
       "@type": "HowToStep",

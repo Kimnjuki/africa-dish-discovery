@@ -438,39 +438,67 @@ export const SEO_PILLARS = [
   },
   {
     path: "/african-diaspora-recipes",
-    title: "African Recipes Abroad | Easy Ingredients & Beginner Guides",
+    title: "African Diaspora Recipes | Cook Authentic Food Abroad",
     description:
-      "African recipes for beginners cooking abroad — easy-to-find ingredients, meal prep ideas, grocery tips, and authentic methods adapted for the US, UK, and beyond.",
+      "African recipes for the diaspora — local dish names, supermarket swaps, US/UK/EU grocery tips, meal prep, and authentic methods you can cook tonight.",
     h1: "African Diaspora Recipes: Cook Authentic Food Abroad",
     keywords:
-      "African food abroad, African recipes for beginners, African recipes with easy to find ingredients, how to cook African food in the US, African meal prep ideas",
+      "African diaspora recipes, African food abroad, African recipes for beginners, African recipes with easy to find ingredients, how to cook African food in the US, African meal prep ideas, African grocery store recipes, cook African food in UK",
     intro:
-      "Cooking African food outside the continent should feel possible on a weeknight. This hub focuses on beginner-friendly African recipes, grocery strategies, and substitutions that keep flavor honest.",
+      "Cooking African food outside the continent should feel possible on a weeknight. This hub is built for diaspora kitchens: local names you grew up with, supermarket-first ingredients, and substitutions that keep flavor honest in the US, UK, Canada, EU, and Gulf.",
     directAnswer:
-      "To cook African food abroad, start with dishes that use supermarket staples — tomato-pepper rice, bean stews, greens, grilled marinades — then add one specialty spice or seed at a time. LadhaQuest recipes list swaps for hard-to-find items.",
+      "To cook African food abroad, start with dishes that use supermarket staples — tomato-pepper rice, bean stews, greens, grilled marinades — then add one specialty spice or seed at a time. Search by the name you know at home (nsima, mafé, thieb, moi moi); LadhaQuest maps local names and lists swaps for hard-to-find items.",
     sections: [
+      {
+        heading: "Search by the name you know",
+        paragraphs: [
+          "Diaspora cooks often search under village, market, or colonial-era spellings. On LadhaQuest, recipes surface local and native names alongside English titles — nsima/nshima, ceebu jen/thieboudienne, mafé/peanut stew, moi moi/moin moin — so you land on the dish your family actually cooks.",
+          "Use AI search or the recipe index and type the local name first. Country hubs (Kenya, Nigeria, Senegal, Ethiopia, South Africa) deepen context when you want regional technique, not just a generic “African stew.”",
+        ],
+      },
       {
         heading: "A practical diaspora pantry",
         paragraphs: [
-          "Stock maize flour or polenta alternatives for ugali-style swallows, good paprika and cayenne, peanut butter for groundnut soups, canned tomatoes, onions, garlic, ginger, and frozen greens. Add egusi, berbere, or suya spice when you find them.",
-          "Meal prep works well with stews and sauces: cook once, refrigerate, and rotate rice, chapati, or store-bought flatbreads through the week.",
+          "Stock maize flour or fine cornmeal for ugali-style swallows, good paprika and cayenne, natural peanut butter for groundnut soups, canned tomatoes, onions, garlic, ginger, and frozen greens. Add egusi, berbere, suya spice, dried crayfish, or palm oil when you find an African or Caribbean market.",
+          "Meal prep works well with stews and sauces: cook once, refrigerate, and rotate rice, chapati, or store-bought flatbreads through the week. Freeze pepper bases and peanut soups in portions.",
+        ],
+      },
+      {
+        heading: "Grocery strategy by city type",
+        paragraphs: [
+          "In large metros (London, NYC, Toronto, Paris, Houston), start at African, Caribbean, or Middle Eastern grocers for egusi, dried fish, cassava leaves, and spice blends — then fill gaps at mainstream chains.",
+          "In smaller towns, prioritize recipes with listed substitutions: spinach for ugwu or cassava leaves, pumpkin seeds for egusi, chili flakes plus smoked paprika for suya heat, and polenta for ugali when white maize flour is scarce. The ingredients pillar maps each swap with notes.",
         ],
       },
       {
         heading: "Beginner African cooking path",
         paragraphs: [
-          "Week 1: jollof or a simple stew. Week 2: ugali with greens. Week 3: a peanut soup or bean dish. Week 4: an Ethiopian lentil wot. Use country hubs for cultural context and the ingredients pillar for substitutions.",
+          "Week 1: jollof or a simple tomato stew. Week 2: ugali (or nsima/sadza) with greens. Week 3: peanut soup (mafé) or beans. Week 4: an Ethiopian lentil wot with store-bought injera if needed. Use country hubs for cultural context and cook mode for hands-free steps.",
+        ],
+      },
+      {
+        heading: "Keep taste memory without gatekeeping",
+        paragraphs: [
+          "Authenticity here means recognizable technique and seasoning — not punishing cooks who lack a full Lagos or Nairobi market. Each recipe page pairs local names, ethnic or regional notes when known, and diaspora-friendly swaps so the dish stays itself while still getting onto the table.",
         ],
       },
     ],
     faqs: [
       {
         q: "How do I cook African food in the US with local groceries?",
-        a: "Choose recipes with listed substitutions, shop international aisles for spices, and use frozen greens or spinach when cassava leaves or ugwu are unavailable.",
+        a: "Choose recipes with listed substitutions, shop international aisles for spices, and use frozen greens or spinach when cassava leaves or ugwu are unavailable. Start with jollof, stews, beans, and grilled marinades before specialty swallows.",
       },
       {
         q: "What African meal prep ideas work for busy weeks?",
-        a: "Batch tomato-pepper bases, peanut soups, and bean stews. Pair with rice, store-bought chapati, or quick ugali during the week.",
+        a: "Batch tomato-pepper bases, peanut soups, and bean stews. Pair with rice, store-bought chapati, or quick ugali during the week. Freeze sauce portions for 2–3 months.",
+      },
+      {
+        q: "Why do African dishes have so many different names?",
+        a: "The same staple often travels under local, colonial, and diaspora spellings — nsima vs nshima, thieb vs ceebu jen, moi moi vs moin moin. LadhaQuest indexes those aliases so search finds the right recipe without forcing one English label.",
+      },
+      {
+        q: "Where should I shop for African ingredients abroad?",
+        a: "African and Caribbean grocers first for seeds, dried fish, and spice blends; then mainstream stores for produce, rice, peanut butter, and frozen greens. See the African ingredients guide for item-by-item substitutes.",
       },
     ],
     featuredSlugs: [
@@ -478,12 +506,15 @@ export const SEO_PILLARS = [
       "beef-stew-ugali-kenya",
       "chicken-yassa-senegal",
       "bobotie-south-africa",
+      "egusi-soup-nigeria",
+      "doro-wat-ethiopia",
     ],
     relatedPillars: [
       { href: "/african-ingredients", label: "Ingredients & swaps" },
       { href: "/kenyan-recipes", label: "Kenyan recipes" },
       { href: "/west-african-recipes", label: "West African recipes" },
       { href: "/vegetarian-african-recipes", label: "Vegetarian options" },
+      { href: "/academy", label: "Cooking Academy" },
     ],
   },
 ];

@@ -8,6 +8,7 @@ export function buildRecipeKeywords(recipe: {
   dietary_tags?: unknown;
   occasion_tags?: unknown;
   local_names?: unknown;
+  original_name_native?: string | null;
 }): string {
   return buildRecipeKeywordsJs(recipe);
 }

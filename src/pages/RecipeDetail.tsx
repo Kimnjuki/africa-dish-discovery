@@ -365,6 +365,8 @@ const RecipeDetail = () => {
     country,
     summary: dishCooking?.hero.summary || recipe?.summary,
     briefDescription: recipe?.brief_description,
+    localName: localNamesEnriched[0] || null,
+    localNames: localNamesEnriched,
   });
   const seo = dishCooking?.seo
     ? {
@@ -403,10 +405,13 @@ const RecipeDetail = () => {
             ? undefined
             : [
                 title,
+                ...localNamesEnriched,
+                ...localNamesEnriched.map((n) => `${n} recipe`),
                 country && `${country} recipe`,
                 country && `${country} food`,
                 ...(enrichment?.keyPhrases || []),
                 "african recipes",
+                "african diaspora recipes",
               ]
                 .filter(Boolean)
                 .join(", ")
