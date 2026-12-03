@@ -1,0 +1,348 @@
+{
+  "generatedAt": "2026-12-03T20:16:50.202Z",
+  "count": 38,
+  "dishes": [
+    {
+      "slug": {
+        "slug": "adas-lentil-stew-morocco",
+        "name": "Adas (Moroccan Lentil Stew)",
+        "category": "Main",
+        "item_type": "dish"
+      },
+      "error": "not found"
+    },
+    {
+      "slug": {
+        "slug": "amlou-morocco",
+        "name": "Amlou (Almond, Argan Oil and Honey Spread)",
+        "category": "Breakfast",
+        "item_type": "dish"
+      },
+      "error": "not found"
+    },
+    {
+      "slug": {
+        "slug": "bakoula-morocco",
+        "name": "Bakoula (Mallow Leaf Dish)",
+        "category": "Appetizer",
+        "item_type": "dish"
+      },
+      "error": "not found"
+    },
+    {
+      "slug": {
+        "slug": "bissara-morocco",
+        "name": "Bissara (Fava Bean Soup)",
+        "category": "Soup",
+        "item_type": "dish"
+      },
+      "error": "not found"
+    },
+    {
+      "slug": {
+        "slug": "briouat-aux-amandes-morocco",
+        "name": "Briouat aux Amandes (Almond-Filled Honey Pastries)",
+        "category": "Dessert",
+        "item_type": "dish"
+      },
+      "error": "not found"
+    },
+    {
+      "slug": {
+        "slug": "brochettes-morocco",
+        "name": "Moroccan Brochettes (Grilled Meat Skewers)",
+        "category": "Main",
+        "item_type": "dish"
+      },
+      "error": "not found"
+    },
+    {
+      "slug": {
+        "slug": "chicken-preserved-lemon-olives-tagine-morocco",
+        "name": "Chicken Tagine with Preserved Lemon and Olives (Djej Mqualli)",
+        "category": "Main",
+        "item_type": "dish"
+      },
+      "error": "not found"
+    },
+    {
+      "slug": {
+        "slug": "chicken-turkey-almonds-onions-morocco",
+        "name": "Chicken or Turkey with Caramelized Onions and Almonds",
+        "category": "Main",
+        "item_type": "dish"
+      },
+      "error": "not found"
+    },
+    {
+      "slug": {
+        "slug": "chorba-morocco",
+        "name": "Moroccan Chorba (Vegetable and Vermicelli Soup)",
+        "category": "Soup",
+        "item_type": "dish"
+      },
+      "error": "not found"
+    },
+    {
+      "slug": {
+        "slug": "fish-chermoula-morocco",
+        "name": "Fish with Chermoula (Hout bi Chermoula)",
+        "category": "Main",
+        "item_type": "dish"
+      },
+      "error": "not found"
+    },
+    {
+      "slug": {
+        "slug": "ghriba-morocco",
+        "name": "Ghriba (Moroccan Shortbread Cookies)",
+        "category": "Dessert",
+        "item_type": "dish"
+      },
+      "error": "not found"
+    },
+    {
+      "slug": {
+        "slug": "kaab-el-ghzal-morocco",
+        "name": "Kaab el Ghzal (Gazelle Ankle Almond Pastries)",
+        "category": "Dessert",
+        "item_type": "dish"
+      },
+      "error": "not found"
+    },
+    {
+      "slug": {
+        "slug": "kefta-mkaouara-morocco",
+        "name": "Kefta Mkaouara (Meatballs in Tomato Sauce with Eggs)",
+        "category": "Main",
+        "item_type": "dish"
+      },
+      "error": "not found"
+    },
+    {
+      "slug": {
+        "slug": "lamb-prunes-almonds-tagine-morocco",
+        "name": "Lamb Tagine with Prunes and Almonds",
+        "category": "Main",
+        "item_type": "dish"
+      },
+      "error": "not found"
+    },
+    {
+      "slug": {
+        "slug": "lben-morocco",
+        "name": "Lben (Moroccan Buttermilk)",
+        "category": "Drinks",
+        "item_type": "drink"
+      },
+      "error": "not found"
+    },
+    {
+      "slug": {
+        "slug": "makrout-morocco",
+        "name": "Makrout (Date-Filled Semolina Diamonds)",
+        "category": "Dessert",
+        "item_type": "dish"
+      },
+      "error": "not found"
+    },
+    {
+      "slug": {
+        "slug": "marinated-olives-morocco",
+        "name": "Moroccan Marinated Olives",
+        "category": "Appetizer",
+        "item_type": "dish"
+      },
+      "error": "not found"
+    },
+    {
+      "slug": {
+        "slug": "merguez-morocco",
+        "name": "Merguez (Spiced Lamb Sausage)",
+        "category": "Main",
+        "item_type": "dish"
+      },
+      "error": "not found"
+    },
+    {
+      "slug": {
+        "slug": "mhancha-morocco",
+        "name": "M'hancha (Almond Snake Pastry)",
+        "category": "Dessert",
+        "item_type": "dish"
+      },
+      "error": "not found"
+    },
+    {
+      "slug": {
+        "slug": "mlaoui-morocco",
+        "name": "Mlaoui (Flaky Rolled Flatbread)",
+        "category": "Breakfast",
+        "item_type": "dish"
+      },
+      "error": "not found"
+    },
+    {
+      "slug": {
+        "slug": "moroccan-almond-milk-morocco",
+        "name": "Moroccan Almond Milk (Halib l'Louz)",
+        "category": "Drinks",
+        "item_type": "drink"
+      },
+      "error": "not found"
+    },
+    {
+      "slug": {
+        "slug": "moroccan-avocado-juice-morocco",
+        "name": "Moroccan Avocado Juice (Avocado Almond Shake)",
+        "category": "Drinks",
+        "item_type": "drink"
+      },
+      "error": "not found"
+    },
+    {
+      "slug": {
+        "slug": "moroccan-bocadillo-sandwiches-morocco",
+        "name": "Moroccan Bocadillo (Kefta, Merguez or Chicken Sandwich)",
+        "category": "Main",
+        "item_type": "dish"
+      },
+      "error": "not found"
+    },
+    {
+      "slug": {
+        "slug": "moroccan-cooked-vegetable-salads-morocco",
+        "name": "Moroccan Cooked Salads (Carrot, Beet and Fennel)",
+        "category": "Appetizer",
+        "item_type": "dish"
+      },
+      "error": "not found"
+    },
+    {
+      "slug": {
+        "slug": "moroccan-fresh-orange-juice-morocco",
+        "name": "Fresh Orange Juice",
+        "category": "Drinks",
+        "item_type": "drink"
+      },
+      "error": "not found"
+    },
+    {
+      "slug": {
+        "slug": "moroccan-herbal-infusions-morocco",
+        "name": "Moroccan Herbal Infusions (Louiza, Chiba and Sage)",
+        "category": "Drinks",
+        "item_type": "drink"
+      },
+      "error": "not found"
+    },
+    {
+      "slug": {
+        "slug": "moroccan-pickled-vegetables-morocco",
+        "name": "Moroccan Pickled Vegetables (Mkhallal)",
+        "category": "Appetizer",
+        "item_type": "dish"
+      },
+      "error": "not found"
+    },
+    {
+      "slug": {
+        "slug": "msemen-sandwiches-morocco",
+        "name": "Msemen Sandwiches (Savory Filled Msemen)",
+        "category": "Breakfast",
+        "item_type": "dish"
+      },
+      "error": "not found"
+    },
+    {
+      "slug": {
+        "slug": "nous-nous-morocco",
+        "name": "Nous-Nous (Half-and-Half Coffee)",
+        "category": "Drinks",
+        "item_type": "drink"
+      },
+      "error": "not found"
+    },
+    {
+      "slug": {
+        "slug": "raib-morocco",
+        "name": "Raib (Moroccan Cultured Milk)",
+        "category": "Drinks",
+        "item_type": "drink"
+      },
+      "error": "not found"
+    },
+    {
+      "slug": {
+        "slug": "rfissa-morocco",
+        "name": "Rfissa (Chicken with Lentils and Fenugreek over Msemen)",
+        "category": "Main",
+        "item_type": "dish"
+      },
+      "error": "not found"
+    },
+    {
+      "slug": {
+        "slug": "rghaif-morocco",
+        "name": "Rghaif (Folded Layered Flatbread)",
+        "category": "Breakfast",
+        "item_type": "dish"
+      },
+      "error": "not found"
+    },
+    {
+      "slug": {
+        "slug": "sfenj-morocco",
+        "name": "Sfenj (Moroccan Doughnuts)",
+        "category": "Breakfast",
+        "item_type": "dish"
+      },
+      "error": "not found"
+    },
+    {
+      "slug": {
+        "slug": "stuffed-sardines-morocco",
+        "name": "Stuffed Sardines with Chermoula (Sardines Mchermla)",
+        "category": "Main",
+        "item_type": "dish"
+      },
+      "error": "not found"
+    },
+    {
+      "slug": {
+        "slug": "taktouka-morocco",
+        "name": "Taktouka (Roasted Pepper and Tomato Salad)",
+        "category": "Appetizer",
+        "item_type": "dish"
+      },
+      "error": "not found"
+    },
+    {
+      "slug": {
+        "slug": "tchoutchouka-morocco",
+        "name": "Tchoutchouka (Pepper and Tomato Stew)",
+        "category": "Appetizer",
+        "item_type": "dish"
+      },
+      "error": "not found"
+    },
+    {
+      "slug": {
+        "slug": "vegetable-tagine-morocco",
+        "name": "Moroccan Vegetable Tagine",
+        "category": "Main",
+        "item_type": "dish"
+      },
+      "error": "not found"
+    },
+    {
+      "slug": {
+        "slug": "zaalouk-morocco",
+        "name": "Zaalouk (Eggplant and Tomato Salad)",
+        "category": "Appetizer",
+        "item_type": "dish"
+      },
+      "error": "not found"
+    }
+  ]
+}

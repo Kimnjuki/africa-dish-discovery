@@ -1,0 +1,488 @@
+{
+  "total": 96,
+  "withImage": 96,
+  "nullImage": 0,
+  "withImageSlugs": [
+    {
+      "slug": "adas-lentil-stew-morocco",
+      "name": "Adas (Moroccan Lentil Stew)",
+      "host": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "amlou-morocco",
+      "name": "Amlou (Almond, Argan Oil and Honey Spread)",
+      "host": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "baghrir",
+      "name": "Baghrir",
+      "host": "images.unsplash.com"
+    },
+    {
+      "slug": "bakoula-morocco",
+      "name": "Bakoula (Mallow Leaf Dish)",
+      "host": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "bastila-bahriya",
+      "name": "Bastila Bahriya",
+      "host": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "batbout",
+      "name": "Batbout",
+      "host": "images.unsplash.com"
+    },
+    {
+      "slug": "beghrir",
+      "name": "Beghrir",
+      "host": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "berkoukes",
+      "name": "Berkoukes",
+      "host": "live.staticflickr.com"
+    },
+    {
+      "slug": "bissara-fava-bean-soup-morocco",
+      "name": "Bissara (Fava Bean Soup)",
+      "host": "live.staticflickr.com"
+    },
+    {
+      "slug": "bissara-morocco",
+      "name": "Bissara (Fava Bean Soup)",
+      "host": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "briouat-aux-amandes-morocco",
+      "name": "Briouat aux Amandes (Almond-Filled Honey Pastries)",
+      "host": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "briouat-morocco",
+      "name": "Briouat",
+      "host": "images.unsplash.com"
+    },
+    {
+      "slug": "brochettes-morocco",
+      "name": "Moroccan Brochettes (Grilled Meat Skewers)",
+      "host": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "chebakia",
+      "name": "Chebakia",
+      "host": "www.thespruceeats.com"
+    },
+    {
+      "slug": "chermoula-morocco",
+      "name": "Chermoula",
+      "host": "images.unsplash.com"
+    },
+    {
+      "slug": "chicken-preserved-lemon-olives-tagine-morocco",
+      "name": "Chicken Tagine with Preserved Lemon and Olives (Djej Mqualli)",
+      "host": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "chicken-turkey-almonds-onions-morocco",
+      "name": "Chicken or Turkey with Caramelized Onions and Almonds",
+      "host": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "chorba-morocco",
+      "name": "Moroccan Chorba (Vegetable and Vermicelli Soup)",
+      "host": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "couscous-morocco",
+      "name": "Couscous",
+      "host": "images.unsplash.com"
+    },
+    {
+      "slug": "couscous-royale",
+      "name": "Couscous Royale",
+      "host": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "djaj-mqualli",
+      "name": "Djaj Mqualli",
+      "host": "upload.wikimedia.org"
+    },
+    {
+      "slug": "djej-besla",
+      "name": "Djej Besla",
+      "host": "live.staticflickr.com"
+    },
+    {
+      "slug": "fish-chermoula-morocco",
+      "name": "Fish with Chermoula (Hout bi Chermoula)",
+      "host": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "gazelle-horns",
+      "name": "Gazelle Horns",
+      "host": "upload.wikimedia.org"
+    },
+    {
+      "slug": "ghriba-morocco",
+      "name": "Ghriba (Moroccan Shortbread Cookies)",
+      "host": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "halwa-b-law",
+      "name": "Halwa B'Law",
+      "host": "upload.wikimedia.org"
+    },
+    {
+      "slug": "harcha",
+      "name": "Harcha",
+      "host": "inaturalist-open-data.s3.amazonaws.com"
+    },
+    {
+      "slug": "harira",
+      "name": "Harira",
+      "host": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "harira-soup",
+      "name": "Harira Soup",
+      "host": "live.staticflickr.com"
+    },
+    {
+      "slug": "hssoua",
+      "name": "Hssoua",
+      "host": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "kaab-el-ghzal-morocco",
+      "name": "Kaab el Ghzal (Gazelle Ankle Almond Pastries)",
+      "host": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "kefta-mkaouara-morocco",
+      "name": "Kefta Mkaouara (Meatballs in Tomato Sauce with Eggs)",
+      "host": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "kefta-tagine",
+      "name": "Kefta Tagine",
+      "host": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "khobz",
+      "name": "Khobz",
+      "host": "live.staticflickr.com"
+    },
+    {
+      "slug": "ktefa",
+      "name": "Ktefa",
+      "host": "live.staticflickr.com"
+    },
+    {
+      "slug": "kunafah",
+      "name": "Kunāfah",
+      "host": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "lamb-prunes-almonds-tagine-morocco",
+      "name": "Lamb Tagine with Prunes and Almonds",
+      "host": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "lben-morocco",
+      "name": "Lben (Moroccan Buttermilk)",
+      "host": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "lham-lahlou",
+      "name": "Lham Lahlou",
+      "host": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "loubia",
+      "name": "Loubia",
+      "host": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "maamoul-morocco",
+      "name": "Maamoul",
+      "host": "upload.wikimedia.org"
+    },
+    {
+      "slug": "makrout-morocco",
+      "name": "Makrout (Date-Filled Semolina Diamonds)",
+      "host": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "marinated-olives-morocco",
+      "name": "Moroccan Marinated Olives",
+      "host": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "mbesses",
+      "name": "Mbesses",
+      "host": "cdn.tasteatlas.com"
+    },
+    {
+      "slug": "mechoui",
+      "name": "Mechoui",
+      "host": "live.staticflickr.com"
+    },
+    {
+      "slug": "melwi",
+      "name": "Melwi",
+      "host": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "merguez-morocco",
+      "name": "Merguez (Spiced Lamb Sausage)",
+      "host": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "mhamer",
+      "name": "Mhamer",
+      "host": "live.staticflickr.com"
+    },
+    {
+      "slug": "mhancha-morocco",
+      "name": "M'hancha (Almond Snake Pastry)",
+      "host": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "mlaoui-morocco",
+      "name": "Mlaoui (Flaky Rolled Flatbread)",
+      "host": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "mofletta",
+      "name": "Mofletta",
+      "host": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "moroccan-almond-milk-morocco",
+      "name": "Moroccan Almond Milk (Halib l'Louz)",
+      "host": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "moroccan-avocado-juice-morocco",
+      "name": "Moroccan Avocado Juice (Avocado Almond Shake)",
+      "host": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "moroccan-bocadillo-sandwiches-morocco",
+      "name": "Moroccan Bocadillo (Kefta, Merguez or Chicken Sandwich)",
+      "host": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "moroccan-carrot-ma",
+      "name": "Moroccan Carrot Salad",
+      "host": "live.staticflickr.com"
+    },
+    {
+      "slug": "moroccan-cooked-vegetable-salads-morocco",
+      "name": "Moroccan Cooked Salads (Carrot, Beet and Fennel)",
+      "host": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "moroccan-couscous",
+      "name": "Moroccan Couscous",
+      "host": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "moroccan-fresh-orange-juice-morocco",
+      "name": "Fresh Orange Juice",
+      "host": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "moroccan-harira-soup",
+      "name": "Moroccan Harira Soup",
+      "host": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "moroccan-herbal-infusions-morocco",
+      "name": "Moroccan Herbal Infusions (Louiza, Chiba and Sage)",
+      "host": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "moroccan-mint-tea",
+      "name": "Moroccan Mint Tea",
+      "host": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "moroccan-pickled-vegetables-morocco",
+      "name": "Moroccan Pickled Vegetables (Mkhallal)",
+      "host": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "moroccan-roasted-chickpea-and-eggplant-salad",
+      "name": "Moroccan Roasted Chickpea & Eggplant Salad",
+      "host": "live.staticflickr.com"
+    },
+    {
+      "slug": "moroccan-spiced-ground-beef-tagine",
+      "name": "Moroccan Spiced Ground Beef Tagine",
+      "host": "live.staticflickr.com"
+    },
+    {
+      "slug": "moroccan-spiced-lamb-and-chickpea-stew",
+      "name": "Moroccan Spiced Lamb & Chickpea Stew",
+      "host": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "moroccan-spiced-lamb-koftas",
+      "name": "Moroccan Spiced Lamb Koftas",
+      "host": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "moroccan-tagine",
+      "name": "Moroccan Tagine",
+      "host": "images.unsplash.com"
+    },
+    {
+      "slug": "mrouzia",
+      "name": "Mrouzia",
+      "host": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "msemen-morocco",
+      "name": "Msemen",
+      "host": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "msemen-sandwiches-morocco",
+      "name": "Msemen Sandwiches (Savory Filled Msemen)",
+      "host": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "nous-nous-morocco",
+      "name": "Nous-Nous (Half-and-Half Coffee)",
+      "host": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "pastilla-fassia-moroccan",
+      "name": "Pastilla Fassia",
+      "host": "upload.wikimedia.org"
+    },
+    {
+      "slug": "pastilla-morocco",
+      "name": "Pastilla",
+      "host": "live.staticflickr.com"
+    },
+    {
+      "slug": "preserved-lemons",
+      "name": "Preserved Lemons",
+      "host": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "raib-morocco",
+      "name": "Raib (Moroccan Cultured Milk)",
+      "host": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "ras-el-hanout",
+      "name": "Ras El Hanout",
+      "host": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "rfalfouza-almond-orange-cake-morocco",
+      "name": "Rfalfouza (Almond-Orange Semolina Cake)",
+      "host": "live.staticflickr.com"
+    },
+    {
+      "slug": "rfalfouza-morocco",
+      "name": "Rfalfouza",
+      "host": "encrypted-tbn0.gstatic.com"
+    },
+    {
+      "slug": "rfissa-marocaine-lentil",
+      "name": "Rfissa Marocaine",
+      "host": "live.staticflickr.com"
+    },
+    {
+      "slug": "rfissa-morocco",
+      "name": "Rfissa (Chicken with Lentils and Fenugreek over Msemen)",
+      "host": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "rfissa-trid-chicken-morocco",
+      "name": "Rfissa (Trid with Chicken)",
+      "host": "pd.w.org"
+    },
+    {
+      "slug": "rghaif-morocco",
+      "name": "Rghaif (Folded Layered Flatbread)",
+      "host": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "samak-chermoula",
+      "name": "Samak Chermoula",
+      "host": "live.staticflickr.com"
+    },
+    {
+      "slug": "seffa",
+      "name": "Seffa",
+      "host": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "sellou",
+      "name": "Sellou",
+      "host": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "sfenj-morocco",
+      "name": "Sfenj (Moroccan Doughnuts)",
+      "host": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "smen",
+      "name": "Smen",
+      "host": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "stuffed-sardines-morocco",
+      "name": "Stuffed Sardines with Chermoula (Sardines Mchermla)",
+      "host": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "tagine",
+      "name": "Tagine",
+      "host": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "taktouka-morocco",
+      "name": "Taktouka (Roasted Pepper and Tomato Salad)",
+      "host": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "tanjia",
+      "name": "Tanjia",
+      "host": "upload.wikimedia.org"
+    },
+    {
+      "slug": "tchoutchouka-morocco",
+      "name": "Tchoutchouka (Pepper and Tomato Stew)",
+      "host": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "trid",
+      "name": "Trid",
+      "host": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "vegetable-tagine-morocco",
+      "name": "Moroccan Vegetable Tagine",
+      "host": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "zaalouk-morocco",
+      "name": "Zaalouk (Eggplant and Tomato Salad)",
+      "host": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "zlabia",
+      "name": "Zlabia",
+      "host": "thumb.wikimedia.org"
+    }
+  ],
+  "nullSlugs": []
+}
