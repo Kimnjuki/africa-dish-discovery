@@ -9,9 +9,16 @@ const corsHeaders = {
 
 const LIST_SELECT =
   "id,name,slug,country,summary,brief_description,category,prep_time,cook_time,servings,difficulty,tags,dietary_tags,image_url,calories,protein,carbs,fats,ingredients,steps,created_at,is_african,continent";
-const DB_LIMIT = 250;
+/** Recent browse pool only (no query) — never the sole source for name search. */
+const BROWSE_LIMIT = 80;
+/** Cap rows returned from name/slug/summary ilike across the full Africa set. */
+const NAME_MATCH_LIMIT = 120;
 const AI_CANDIDATE_LIMIT = 40;
 const AI_TIMEOUT_MS = 8000;
+
+type RecipeRow = Record<string, unknown>;
+// deno-lint-ignore no-explicit-any
+type Sb = any;
 
 function normalize(value: string): string {
   return String(value || "")
@@ -22,6 +29,36 @@ function normalize(value: string): string {
     .replace(/[^\w\s-]/g, " ")
     .replace(/\s+/g, " ")
     .trim();
+}
+
+/** Safe fragment for PostgREST `ilike.%…%` (strip wildcards / or-separators). */
+function sanitizeIlikeTerm(term: string): string {
+  return normalize(term).replace(/[%_,.()]/g, " ").replace(/\s+/g, " ").trim();
+}
+
+function expandDbTerms(query: string, searchTerms: unknown): string[] {
+  const raw: string[] = [];
+  if (Array.isArray(searchTerms)) {
+    for (const t of searchTerms) raw.push(String(t || ""));
+  }
+  if (query) raw.push(query);
+
+  const out: string[] = [];
+  const seen = new Set<string>();
+  for (const r of raw) {
+    const n = sanitizeIlikeTerm(r);
+    if (!n) continue;
+    const add = (t: string) => {
+      if (t.length < 2 || seen.has(t)) return;
+      seen.add(t);
+      out.push(t);
+    };
+    add(n);
+    for (const tok of n.split(/\s+/)) {
+      if (tok.length >= 3) add(tok);
+    }
+  }
+  return out.slice(0, 14);
 }
 
 function haystackContainsTerm(haystack: string, term: string): boolean {
@@ -36,7 +73,7 @@ function haystackContainsTerm(haystack: string, term: string): boolean {
   return false;
 }
 
-function recipeHaystack(recipe: Record<string, unknown>): string {
+function recipeHaystack(recipe: RecipeRow): string {
   const ingredients = recipe.ingredients;
   let ingText = "";
   if (Array.isArray(ingredients)) {
@@ -44,7 +81,7 @@ function recipeHaystack(recipe: Record<string, unknown>): string {
       .map((ing) => {
         if (typeof ing === "string") return ing;
         if (ing && typeof ing === "object") {
-          const o = ing as Record<string, unknown>;
+          const o = ing as RecipeRow;
           return String(o.name || o.ingredient || o.item || o.text || "");
         }
         return "";
@@ -58,6 +95,7 @@ function recipeHaystack(recipe: Record<string, unknown>): string {
   return normalize(
     [
       recipe.name,
+      recipe.slug,
       recipe.country,
       recipe.summary,
       recipe.brief_description,
@@ -67,32 +105,103 @@ function recipeHaystack(recipe: Record<string, unknown>): string {
       ingText,
     ]
       .filter(Boolean)
-      .join(" ")
+      .join(" "),
   );
 }
 
-function matchesAnyTerm(recipe: Record<string, unknown>, terms: string[]): boolean {
+function matchesAnyTerm(recipe: RecipeRow, terms: string[]): boolean {
   const haystack = recipeHaystack(recipe);
   return terms.some((term) => haystackContainsTerm(haystack, normalize(term)));
 }
 
-function scoreRecipe(recipe: Record<string, unknown>, terms: string[]): number {
+function scoreRecipe(recipe: RecipeRow, terms: string[]): number {
   const haystack = recipeHaystack(recipe);
+  const name = normalize(String(recipe.name || ""));
+  const slug = normalize(String(recipe.slug || "").replace(/-/g, " "));
   let score = 0;
   for (const raw of terms) {
     const term = normalize(raw);
     if (!term) continue;
-    const name = normalize(String(recipe.name || ""));
-    if (name === term) score += 12;
-    else if (name.includes(term)) score += 8;
+    if (name === term || slug === term) score += 14;
+    else if (name.includes(term)) score += 10;
+    else if (slug.includes(term)) score += 8;
     if (haystackContainsTerm(haystack, term)) score += 3;
   }
   return score;
 }
 
+function mergeById(rows: RecipeRow[]): RecipeRow[] {
+  const map = new Map<string, RecipeRow>();
+  for (const row of rows) {
+    const id = String(row.id || "");
+    if (!id || map.has(id)) continue;
+    map.set(id, row);
+  }
+  return [...map.values()];
+}
+
+function applyFilters(dbQuery: Sb, filters: Record<string, unknown> | undefined): Sb {
+  let q = dbQuery;
+  if (filters?.country) q = q.eq("country", filters.country);
+  if (filters?.difficulty) q = q.eq("difficulty", filters.difficulty);
+  if (filters?.maxTime) q = q.lte("cook_time", filters.maxTime);
+  if (Array.isArray(filters?.dietary) && filters.dietary.length > 0) {
+    q = q.overlaps("tags", filters.dietary);
+  }
+  return q;
+}
+
+async function fetchNameMatches(
+  supabase: Sb,
+  terms: string[],
+  filters: Record<string, unknown> | undefined,
+): Promise<RecipeRow[]> {
+  const parts: string[] = [];
+  for (const term of terms) {
+    // Prefer name/slug; summary catches “peanut stew” style paraphrases.
+    parts.push(`name.ilike.%${term}%`);
+    parts.push(`slug.ilike.%${term}%`);
+    if (term.length >= 4) parts.push(`summary.ilike.%${term}%`);
+  }
+  if (!parts.length) return [];
+
+  let q = supabase
+    .from("recipes")
+    .select(LIST_SELECT)
+    .or("is_african.eq.true,continent.eq.Africa")
+    .or(parts.join(","));
+  q = applyFilters(q, filters);
+
+  const { data, error } = await q.limit(NAME_MATCH_LIMIT);
+  if (error) {
+    console.error("Name-match fetch error:", error);
+    throw error;
+  }
+  return (data || []) as RecipeRow[];
+}
+
+async function fetchBrowsePool(
+  supabase: Sb,
+  filters: Record<string, unknown> | undefined,
+): Promise<RecipeRow[]> {
+  let q = supabase
+    .from("recipes")
+    .select(LIST_SELECT)
+    .or("is_african.eq.true,continent.eq.Africa");
+  q = applyFilters(q, filters);
+  const { data, error } = await q
+    .order("created_at", { ascending: false })
+    .limit(BROWSE_LIMIT);
+  if (error) {
+    console.error("Browse pool fetch error:", error);
+    throw error;
+  }
+  return (data || []) as RecipeRow[];
+}
+
 async function rankWithAi(
   query: string,
-  recipes: Record<string, unknown>[],
+  recipes: RecipeRow[],
   lovableApiKey: string,
   aliasHint: string,
 ): Promise<string[] | null> {
@@ -107,13 +216,13 @@ async function rankWithAi(
           .map((i) =>
             typeof i === "string"
               ? i
-              : (i && typeof i === "object"
-                  ? String(
-                      (i as Record<string, unknown>).name ||
-                        (i as Record<string, unknown>).item ||
-                        "",
-                    )
-                  : "")
+              : i && typeof i === "object"
+                ? String(
+                    (i as RecipeRow).name ||
+                      (i as RecipeRow).item ||
+                      "",
+                  )
+                : "",
           )
           .filter(Boolean)
           .slice(0, 12)
@@ -194,69 +303,55 @@ serve(async (req) => {
 
     const supabase = createClient(supabaseUrl, supabaseKey);
 
-    let dbQuery = supabase
-      .from("recipes")
-      .select(LIST_SELECT)
-      .or("is_african.eq.true,continent.eq.Africa");
-
-    if (filters?.country) {
-      dbQuery = dbQuery.eq("country", filters.country);
-    }
-    if (filters?.difficulty) {
-      dbQuery = dbQuery.eq("difficulty", filters.difficulty);
-    }
-    if (filters?.maxTime) {
-      // Total time proxy: cook_time alone was too strict / incomplete.
-      dbQuery = dbQuery.lte("cook_time", filters.maxTime);
-    }
-    if (filters?.dietary && filters.dietary.length > 0) {
-      dbQuery = dbQuery.overlaps("tags", filters.dietary);
-    }
-
-    const { data: recipes, error: dbError } = await dbQuery
-      .order("created_at", { ascending: false })
-      .limit(DB_LIMIT);
-
-    if (dbError) {
-      console.error("Database error:", dbError);
-      throw dbError;
-    }
-
-    const pool = recipes || [];
     const terms: string[] =
       Array.isArray(search_terms) && search_terms.length > 0
         ? search_terms.map((t: string) => normalize(String(t))).filter(Boolean)
         : [normalize(String(query || ""))].filter(Boolean);
 
+    const dbTerms = expandDbTerms(String(query || ""), search_terms);
     const hasQuery = Boolean(query) || terms.length > 0;
-    let candidates = pool;
+
+    let candidates: RecipeRow[] = [];
 
     if (hasQuery) {
-      const matched = pool
+      // Full-table Africa name/alias match — not limited to newest N rows.
+      const nameHits = await fetchNameMatches(supabase, dbTerms, filters);
+      candidates = nameHits
         .map((recipe) => ({
           recipe,
-          score: scoreRecipe(recipe as Record<string, unknown>, terms),
+          score: scoreRecipe(recipe, terms.length ? terms : dbTerms),
         }))
         .filter(
           (row) =>
             row.score > 0 ||
-            matchesAnyTerm(row.recipe as Record<string, unknown>, terms),
+            matchesAnyTerm(row.recipe, terms.length ? terms : dbTerms),
         )
         .sort((a, b) => b.score - a.score)
         .map((row) => row.recipe);
 
-      // Prefer text matches for AI ranking; if none, still allow AI over recent pool.
-      candidates = matched.length > 0 ? matched : pool.slice(0, AI_CANDIDATE_LIMIT);
+      // If ilike returned rows but client-side score filtered all out, keep DB hits scored loosely.
+      if (!candidates.length && nameHits.length) {
+        candidates = nameHits
+          .map((recipe) => ({ recipe, score: scoreRecipe(recipe, dbTerms) }))
+          .sort((a, b) => b.score - a.score)
+          .map((row) => row.recipe);
+      }
+    } else {
+      candidates = await fetchBrowsePool(supabase, filters);
     }
 
-    // Ingredient chips from the client — soft filter when present.
+    // Ingredient chips — soft filter when present.
     if (Array.isArray(filters?.ingredients) && filters.ingredients.length > 0) {
-      const ingTerms = filters.ingredients.map((t: string) => normalize(t)).filter(Boolean);
+      const ingTerms = filters.ingredients
+        .map((t: string) => normalize(t))
+        .filter(Boolean);
       const withIngredients = candidates.filter((recipe) =>
-        matchesAnyTerm(recipe as Record<string, unknown>, ingTerms),
+        matchesAnyTerm(recipe, ingTerms),
       );
       if (withIngredients.length > 0) candidates = withIngredients;
     }
+
+    candidates = mergeById(candidates);
 
     const aliasHint =
       Array.isArray(search_terms) && search_terms.length > 0
@@ -268,7 +363,7 @@ serve(async (req) => {
     if (query && lovableApiKey && candidates.length > 0) {
       const relevantIds = await rankWithAi(
         String(query),
-        candidates as Record<string, unknown>[],
+        candidates,
         lovableApiKey,
         aliasHint,
       );
@@ -297,17 +392,10 @@ serve(async (req) => {
       }
     }
 
-    // Fast synonym/typo fallback — already scored candidates, or full pool.
-    let filteredRecipes = hasQuery ? candidates : pool;
-    if (hasQuery && filteredRecipes === pool) {
-      filteredRecipes = pool.filter((recipe) =>
-        matchesAnyTerm(recipe as Record<string, unknown>, terms),
-      );
-    }
-
+    // Text fallback: scored name matches only — never dump unrelated recent recipes.
     return new Response(
       JSON.stringify({
-        recipes: filteredRecipes,
+        recipes: candidates,
         ai_enhanced: false,
         suggestion: suggestion || null,
       }),
