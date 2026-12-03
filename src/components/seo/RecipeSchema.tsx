@@ -158,12 +158,18 @@ export const RecipeSchema = ({
               stepObj?.image || stepObj?.image_url || recipe.image_url,
               siteOrigin
             );
+            // Always emit url — GSC flags missing HowToStep.url as an enrichment issue.
+            const stepPath = slug
+              ? `/recipe/${slug}`
+              : typeof window !== "undefined"
+                ? window.location.pathname.replace(/\/+$/, "") || "/recipe"
+                : "/recipe";
             return {
               "@type": "HowToStep",
               position: index + 1,
               name: `Step ${index + 1}`,
               text: stepText(step),
-              url: slug ? `${siteOrigin}/recipe/${slug}#step${index + 1}` : undefined,
+              url: `${siteOrigin}${stepPath}#step${index + 1}`,
               // Recommended by Google for richer HowTo; use step photo when present,
               // otherwise the recipe hero already shown on the page.
               image: stepImage,
