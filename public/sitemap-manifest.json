@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T12:11:30.211Z",
+  "generatedAt": "2026-12-01T21:15:35.712Z",
   "site": "https://www.ladhaquest.com",
   "submitInBing": "https://www.ladhaquest.com/sitemap.xml",
   "submitInGsc": "https://www.ladhaquest.com/sitemap.xml",
@@ -17,10 +17,10 @@
     "recipes": 1480,
     "recipeImages": 1480,
     "dishes": 67,
-    "countries": 55,
+    "countries": 54,
     "blog": 12,
     "stories": 0,
     "facetCountryUrls": 54,
-    "totalUrls": 1711
+    "totalUrls": 1710
   }
 }
