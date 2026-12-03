@@ -18,7 +18,7 @@ RUN npm config set registry https://registry.npmjs.org \
 COPY . .
 
 # Bump to force a clean builder layer when SEO shells must refresh.
-ARG LQ_SEO_BUILD_ID=2026-12-03-canonical-v11
+ARG LQ_SEO_BUILD_ID=2026-12-03-select-fix-v12
 RUN echo "lq-seo-build=${LQ_SEO_BUILD_ID}"
 
 # Optional: pass these as Coolify build-time args to refresh sitemaps/prerender.

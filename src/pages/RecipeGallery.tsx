@@ -75,7 +75,8 @@ const RecipeGallery = () => {
   const countries = useMemo(() => {
     const countrySet = new Set<string>();
     recipes.forEach(r => {
-      if (r.country) countrySet.add(r.country);
+      const country = String(r.country || "").trim();
+      if (country) countrySet.add(country);
     });
     return Array.from(countrySet).sort();
   }, [recipes]);
