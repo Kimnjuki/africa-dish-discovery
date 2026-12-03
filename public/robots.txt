@@ -202,6 +202,8 @@ Disallow: /contact?*
 Disallow: /recipes?*
 Disallow: /cuisine-map?*
 Disallow: /recipe-index?*q=
+# Country hubs live on /country/{slug} — stop facet crawl/index competition
+Disallow: /recipe-index?*country=
 
 # Service workers (assets stay crawlable for rendering)
 Disallow: /registerSW.js

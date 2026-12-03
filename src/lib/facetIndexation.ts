@@ -14,7 +14,11 @@
  * Stable param order follows FACET_KEYS: q, country, continent, category, diet, difficulty, time, ingredient.
  */
 
-import { facetCountryLabel } from "./countryCanonical.mjs";
+import {
+  canonicalCountrySlug,
+  facetCountryLabel,
+  toCountrySlug,
+} from "./countryCanonical.mjs";
 
 const SITE_ORIGIN = "https://www.ladhaquest.com";
 const INDEX_PATH = "/recipe-index";
@@ -31,9 +35,12 @@ const FACET_KEYS = [
   "ingredient",
 ] as const;
 
-/** Facets whose single-facet URL is indexable. */
+/**
+ * Facets whose single-facet URL is indexable.
+ * `country` is intentionally excluded — `/country/{slug}` owns that hub
+ * (GSC was clustering ?country= facets against country pages).
+ */
 const INDEXABLE_SINGLE_FACETS = new Set<string>([
-  "country",
   "continent",
   "category",
   "diet",
@@ -58,15 +65,16 @@ export function shouldIndexFacetUrl(params: URLSearchParams): boolean {
   // Exactly one active facet in the allow-list → indexable.
   if (active.length === 1 && INDEXABLE_SINGLE_FACETS.has(active[0])) return true;
 
-  // Everything else (multi-facet, q alone, difficulty/time alone, etc.) → noindex.
+  // Everything else (country facet, multi-facet, q alone, etc.) → noindex.
   return false;
 }
 
 /**
  * Returns the canonical URL for a /recipe-index facet combination.
  *
- * - Multi-facet or noindex combos → bare index URL.
- * - Allow-listed single-facet → self-canonical with stable param order.
+ * - Country-only facet → `/country/{slug}` (or `/countries` if non-indexable)
+ * - Multi-facet or noindex combos → bare index URL
+ * - Allow-listed single-facet → self-canonical with stable param order
  *
  * @param params - URLSearchParams from the current /recipe-index URL.
  */
@@ -80,15 +88,25 @@ export function canonicalForFacetUrl(params: URLSearchParams): string {
     if (label) normalized.set("country", label);
   }
 
+  const active = FACET_KEYS.filter((k) => {
+    const v = normalized.get(k);
+    return v !== null && v.trim() !== "";
+  });
+
+  // Country listing lives on /country/{slug}, not the facet URL.
+  if (active.length === 1 && active[0] === "country") {
+    const label = normalized.get("country")?.trim() || "";
+    const slug = toCountrySlug(label);
+    const canon = canonicalCountrySlug(slug);
+    if (canon) return `${SITE_ORIGIN}/country/${canon}`;
+    return `${SITE_ORIGIN}/countries`;
+  }
+
   if (!shouldIndexFacetUrl(normalized)) {
     return `${SITE_ORIGIN}${INDEX_PATH}`;
   }
 
   // Bare index → canonical without query string.
-  const active = FACET_KEYS.filter((k) => {
-    const v = normalized.get(k);
-    return v !== null && v.trim() !== "";
-  });
   if (active.length === 0) {
     return `${SITE_ORIGIN}${INDEX_PATH}`;
   }

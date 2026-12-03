@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState, useCallback } from "react";
-import { Link, useParams } from "react-router-dom";
+import { Link, Navigate, useParams } from "react-router-dom";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { PageMeta } from "@/components/seo/PageMeta";
@@ -40,6 +40,7 @@ import { countryPath } from "@/lib/countryCanonical";
 import { resolveRecipeSeo, toCanonicalUrl } from "@/lib/recipeSeoOverrides";
 import { getRecipeSeoEnrichment } from "@/lib/recipeSeoEnrichment";
 import { isAfricanRecipe } from "@/lib/africaFilter";
+import { recipeAliasRedirectTarget } from "@/lib/recipeSlugAliases.mjs";
 import { RecipeSeoEnrichmentBlock } from "@/components/seo/RecipeSeoEnrichment";
 import { RecipeDirectAnswer } from "@/components/recipe/RecipeDirectAnswer";
 import { RecipeSubstitutionsSummary } from "@/components/recipe/RecipeSubstitutionsSummary";
@@ -85,6 +86,7 @@ function firstJoin<T>(value: T | T[] | null | undefined): T | null {
 
 const RecipeDetail = () => {
   const { slug } = useParams();
+  const aliasTarget = slug ? recipeAliasRedirectTarget(slug) : null;
   const [loading, setLoading] = useState(true);
   const [recipe, setRecipe] = useState<RecipeRow | null>(null);
   const [related, setRelated] = useState<CookableRecipe[]>([]);
@@ -382,6 +384,10 @@ const RecipeDetail = () => {
     Boolean(recipe) &&
     (!Array.isArray(recipe?.steps) || recipe.steps.length === 0) &&
     (!Array.isArray(recipe?.ingredients) || recipe.ingredients.length === 0);
+
+  if (aliasTarget) {
+    return <Navigate to={`/recipe/${aliasTarget}`} replace />;
+  }
 
   return (
     <div className="min-h-screen">

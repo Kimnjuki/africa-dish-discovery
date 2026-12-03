@@ -22,6 +22,7 @@ import {
 } from "../src/lib/countryCanonical.mjs";
 import { listSeoPillarPaths } from "../src/lib/seoPillars.mjs";
 import { listComparisonGuidePaths } from "../src/lib/comparisonGuides.mjs";
+import { RECIPE_SITEMAP_EXCLUDES } from "../src/lib/recipeSlugAliases.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = resolve(__dirname, "..");
@@ -282,9 +283,9 @@ const staticPages = [
 
 console.log("Fetching content from Supabase…");
 
-let recipes, dishes, recipeCountries, africanCountryRows, dbBlog;
+let recipes, dishes, recipeCountries, dbBlog;
 try {
-  [recipes, dishes, recipeCountries, africanCountryRows, dbBlog] = await Promise.all([
+  [recipes, dishes, recipeCountries, dbBlog] = await Promise.all([
     // Africa-first crawl graph: only African recipes enter sitemap-recipes.xml
     // (Global cookbook imports stay in the app but are demoted from search).
     fetchAll("recipes", "slug,name,summary,country,image_url,updated_at,created_at,is_african,continent", {
@@ -300,11 +301,6 @@ try {
       filter: "country=not.is.null&or=(is_african.eq.true,continent.eq.Africa)",
       order: "country.asc",
     }),
-    // Fetch African country names for facet sitemap entries.
-    fetchAll("recipes", "country,updated_at", {
-      filter: "continent=eq.Africa&country=not.is.null",
-      order: "country.asc",
-    }).catch(() => []),
     fetchAll("blog_posts", "slug,title,excerpt,image_url,published_at,updated_at,is_published", {
       filter: "is_published=eq.true&slug=not.is.null",
       order: "slug.asc",
@@ -321,6 +317,8 @@ try {
 const uniqueRecipes = new Map();
 for (const r of recipes) {
   if (!r.slug) continue;
+  // Drop near-duplicate losers (e.g. *-egypt-mina when base slug exists).
+  if (RECIPE_SITEMAP_EXCLUDES.has(r.slug)) continue;
   uniqueRecipes.set(r.slug, r);
 }
 
@@ -464,37 +462,10 @@ const storiesFile = writeUrlset(
   )
 );
 
-// ── Facet sitemap: high-demand African country filter URLs ─────────────────
-// Allow-listed single-facet URLs (country) are indexable per S1-07.
-// Stable param order: ?country=<name> (single facet, so only one param).
-// Cap at 54 entries (number of African sovereign states).
-const africanCountryMap = new Map();
-for (const row of africanCountryRows) {
-  const name = row.country?.trim();
-  if (!name) continue;
-  const prev = africanCountryMap.get(name);
-  const last = formatLastmod(row.updated_at);
-  if (!prev || last > prev.lastmod) {
-    africanCountryMap.set(name, { name, lastmod: last });
-  }
-}
-
-const africanFacetEntries = [...africanCountryMap.values()]
-  .sort((a, b) => a.name.localeCompare(b.name))
-  .slice(0, 54) // cap at ~54 African countries
-  .map(({ name, lastmod }) =>
-    urlEntry({
-      loc: `/recipe-index?country=${encodeURIComponent(name)}`,
-      lastmod,
-      changefreq: "weekly",
-      priority: "0.65",
-    })
-  );
-
-const facetsFile =
-  africanFacetEntries.length > 0
-    ? writeUrlset("sitemap-facets.xml", africanFacetEntries)
-    : null;
+// Facet sitemap emptied: /country/{slug} owns country hubs. Keeping
+// /recipe-index?country= in the sitemap caused GSC "chose different canonical".
+const africanFacetEntries = [];
+const facetsFile = writeUrlset("sitemap-facets.xml", africanFacetEntries);
 
 const children = [
   pagesFile,
