@@ -308,12 +308,23 @@ function writeDishRecipeRedirectMap(pairs) {
     console.warn("prerender-seo: dish→recipe redirect markers missing in nginx.conf");
     return;
   }
-  const lines = pairs
+  // Mirror dish→recipe as story→recipe so /story/* one-hops via the server map.
+  const expanded = [];
+  const seen = new Set();
+  for (const [dishPath, recipePath] of pairs) {
+    for (const from of [dishPath, dishPath.replace(/^\/dish\//, "/story/")]) {
+      if (seen.has(from)) continue;
+      seen.add(from);
+      expanded.push([from, recipePath]);
+    }
+  }
+  const lines = expanded
     .sort((a, b) => a[0].localeCompare(b[0]))
-    .map(([dishPath, recipePath]) => `    ${dishPath}    ${recipePath};`)
+    .map(([fromPath, recipePath]) => `    ${fromPath}    ${recipePath};`)
     .join("\n");
   const block = `${start}
-# Use decoded $uri (not $request_uri) so UTF-8 dish slugs match map keys.
+# Use decoded $uri (not $request_uri) so UTF-8 dish/story slugs match map keys.
+# /story/{slug} mirrors /dish/{slug} → one-hop 301 to /recipe/*.
 map $uri $lq_dish_path {
     ~^(?<path>.+)/$  $path;
     default          $uri;

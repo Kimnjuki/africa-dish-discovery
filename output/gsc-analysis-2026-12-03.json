@@ -1,0 +1,1475 @@
+{
+  "period": "Last 7 days (Web)",
+  "chart": [
+    {
+      "date": "2026-11-25",
+      "clicks": 2,
+      "impressions": 566,
+      "ctr": 0.35,
+      "position": 16
+    },
+    {
+      "date": "2026-11-26",
+      "clicks": 1,
+      "impressions": 639,
+      "ctr": 0.16,
+      "position": 17.7
+    },
+    {
+      "date": "2026-11-27",
+      "clicks": 2,
+      "impressions": 548,
+      "ctr": 0.36,
+      "position": 16.4
+    },
+    {
+      "date": "2026-11-28",
+      "clicks": 3,
+      "impressions": 639,
+      "ctr": 0.47,
+      "position": 19.6
+    },
+    {
+      "date": "2026-11-29",
+      "clicks": 2,
+      "impressions": 733,
+      "ctr": 0.27,
+      "position": 19.1
+    },
+    {
+      "date": "2026-11-30",
+      "clicks": 0,
+      "impressions": 729,
+      "ctr": 0,
+      "position": 21.3
+    },
+    {
+      "date": "2026-12-01",
+      "clicks": 2,
+      "impressions": 756,
+      "ctr": 0.26,
+      "position": 21.8
+    }
+  ],
+  "chartTotals": {
+    "clicks": 12,
+    "impressions": 4610,
+    "avgPos": 19.0643600867679
+  },
+  "pageTotals": {
+    "pages": 362,
+    "clicks": 12,
+    "impressions": 4739
+  },
+  "byType": [
+    {
+      "type": "recipe",
+      "pages": 241,
+      "clicks": 11,
+      "impressions": 3675,
+      "ctr": 0.29931972789115646
+    },
+    {
+      "type": "dish",
+      "pages": 70,
+      "clicks": 1,
+      "impressions": 449,
+      "ctr": 0.22271714922049
+    },
+    {
+      "type": "country",
+      "pages": 22,
+      "clicks": 0,
+      "impressions": 319,
+      "ctr": 0
+    },
+    {
+      "type": "other",
+      "pages": 23,
+      "clicks": 0,
+      "impressions": 206,
+      "ctr": 0
+    },
+    {
+      "type": "atlas",
+      "pages": 1,
+      "clicks": 0,
+      "impressions": 44,
+      "ctr": 0
+    },
+    {
+      "type": "story",
+      "pages": 3,
+      "clicks": 0,
+      "impressions": 36,
+      "ctr": 0
+    },
+    {
+      "type": "blog",
+      "pages": 1,
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0
+    },
+    {
+      "type": "home",
+      "pages": 1,
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0
+    }
+  ],
+  "devices": [
+    {
+      "device": "Mobile",
+      "clicks": 10,
+      "impressions": 3305,
+      "ctr": 0.3,
+      "position": 15.43
+    },
+    {
+      "device": "Desktop",
+      "clicks": 2,
+      "impressions": 1272,
+      "ctr": 0.16,
+      "position": 28.81
+    },
+    {
+      "device": "Tablet",
+      "clicks": 0,
+      "impressions": 33,
+      "ctr": 0,
+      "position": 7.79
+    }
+  ],
+  "appearance": [
+    {
+      "type": "Recipe rich results",
+      "clicks": 8,
+      "impressions": 1934,
+      "ctr": 0.41,
+      "position": 17.55
+    },
+    {
+      "type": "Recipe Gallery",
+      "clicks": 0,
+      "impressions": 665,
+      "ctr": 0,
+      "position": 7.58
+    }
+  ],
+  "topCountries": [
+    {
+      "country": "United States",
+      "clicks": 1,
+      "impressions": 804,
+      "ctr": 0.12,
+      "position": 16.36
+    },
+    {
+      "country": "United Kingdom",
+      "clicks": 0,
+      "impressions": 358,
+      "ctr": 0,
+      "position": 18.05
+    },
+    {
+      "country": "South Africa",
+      "clicks": 1,
+      "impressions": 298,
+      "ctr": 0.34,
+      "position": 20.13
+    },
+    {
+      "country": "Canada",
+      "clicks": 0,
+      "impressions": 266,
+      "ctr": 0,
+      "position": 30.21
+    },
+    {
+      "country": "Egypt",
+      "clicks": 0,
+      "impressions": 151,
+      "ctr": 0,
+      "position": 7.68
+    },
+    {
+      "country": "Brazil",
+      "clicks": 0,
+      "impressions": 145,
+      "ctr": 0,
+      "position": 42.43
+    },
+    {
+      "country": "Zambia",
+      "clicks": 0,
+      "impressions": 137,
+      "ctr": 0,
+      "position": 8.43
+    },
+    {
+      "country": "United Arab Emirates",
+      "clicks": 0,
+      "impressions": 137,
+      "ctr": 0,
+      "position": 17.86
+    },
+    {
+      "country": "Nigeria",
+      "clicks": 2,
+      "impressions": 133,
+      "ctr": 1.5,
+      "position": 11.5
+    },
+    {
+      "country": "Australia",
+      "clicks": 0,
+      "impressions": 124,
+      "ctr": 0,
+      "position": 18.25
+    },
+    {
+      "country": "India",
+      "clicks": 0,
+      "impressions": 88,
+      "ctr": 0,
+      "position": 19.33
+    },
+    {
+      "country": "Pakistan",
+      "clicks": 0,
+      "impressions": 79,
+      "ctr": 0,
+      "position": 25.52
+    },
+    {
+      "country": "Germany",
+      "clicks": 0,
+      "impressions": 68,
+      "ctr": 0,
+      "position": 16.93
+    },
+    {
+      "country": "Kenya",
+      "clicks": 0,
+      "impressions": 63,
+      "ctr": 0,
+      "position": 22.6
+    },
+    {
+      "country": "Netherlands",
+      "clicks": 1,
+      "impressions": 61,
+      "ctr": 1.64,
+      "position": 13.92
+    }
+  ],
+  "winningPages": [
+    {
+      "url": "https://www.ladhaquest.com/recipe/samak-singari-egypt-mina",
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 100,
+      "position": 6
+    },
+    {
+      "url": "https://www.ladhaquest.com/recipe/lengangale-botswana",
+      "clicks": 1,
+      "impressions": 5,
+      "ctr": 20,
+      "position": 6.2
+    },
+    {
+      "url": "https://www.ladhaquest.com/recipe/scandinavian-baked-salmon-with-dill-and-skyr-sauce",
+      "clicks": 1,
+      "impressions": 8,
+      "ctr": 12.5,
+      "position": 23.12
+    },
+    {
+      "url": "https://www.ladhaquest.com/recipe/zumita-libya",
+      "clicks": 1,
+      "impressions": 16,
+      "ctr": 6.25,
+      "position": 3.56
+    },
+    {
+      "url": "https://www.ladhaquest.com/recipe/potbrood-namibia",
+      "clicks": 1,
+      "impressions": 17,
+      "ctr": 5.88,
+      "position": 43.29
+    },
+    {
+      "url": "https://www.ladhaquest.com/recipe/djouka-mali",
+      "clicks": 1,
+      "impressions": 21,
+      "ctr": 4.76,
+      "position": 10.1
+    },
+    {
+      "url": "https://www.ladhaquest.com/recipe/koba-akondro-madagascar",
+      "clicks": 1,
+      "impressions": 25,
+      "ctr": 4,
+      "position": 10.88
+    },
+    {
+      "url": "https://www.ladhaquest.com/recipe/sauce-feuille-guinée-guinea",
+      "clicks": 1,
+      "impressions": 25,
+      "ctr": 4,
+      "position": 11.32
+    },
+    {
+      "url": "https://www.ladhaquest.com/recipe/pãozinho-mozambique",
+      "clicks": 1,
+      "impressions": 27,
+      "ctr": 3.7,
+      "position": 8.56
+    },
+    {
+      "url": "https://www.ladhaquest.com/dish/abala-nigeria",
+      "clicks": 1,
+      "impressions": 33,
+      "ctr": 3.03,
+      "position": 7.79
+    },
+    {
+      "url": "https://www.ladhaquest.com/recipe/katapa-zambia",
+      "clicks": 1,
+      "impressions": 155,
+      "ctr": 0.65,
+      "position": 7.79
+    },
+    {
+      "url": "https://www.ladhaquest.com/recipe/feseekh-egypt",
+      "clicks": 1,
+      "impressions": 262,
+      "ctr": 0.38,
+      "position": 10.04
+    }
+  ],
+  "topImpLowCtrPages": [
+    {
+      "url": "https://www.ladhaquest.com/recipe/egyptian-tarb",
+      "clicks": 0,
+      "impressions": 341,
+      "ctr": 0,
+      "position": 8.45
+    },
+    {
+      "url": "https://www.ladhaquest.com/recipe/feseekh-egypt",
+      "clicks": 1,
+      "impressions": 262,
+      "ctr": 0.38,
+      "position": 10.04
+    },
+    {
+      "url": "https://www.ladhaquest.com/recipe/katapa-zambia",
+      "clicks": 1,
+      "impressions": 155,
+      "ctr": 0.65,
+      "position": 7.79
+    },
+    {
+      "url": "https://www.ladhaquest.com/recipe/gurasa-sudan",
+      "clicks": 0,
+      "impressions": 136,
+      "ctr": 0,
+      "position": 12.37
+    },
+    {
+      "url": "https://www.ladhaquest.com/recipe/injera/",
+      "clicks": 0,
+      "impressions": 131,
+      "ctr": 0,
+      "position": 15.12
+    },
+    {
+      "url": "https://www.ladhaquest.com/country/nigeria",
+      "clicks": 0,
+      "impressions": 108,
+      "ctr": 0,
+      "position": 54.06
+    },
+    {
+      "url": "https://www.ladhaquest.com/recipe/injera",
+      "clicks": 0,
+      "impressions": 101,
+      "ctr": 0,
+      "position": 46.49
+    },
+    {
+      "url": "https://www.ladhaquest.com/dish/isijingi-south-africa",
+      "clicks": 0,
+      "impressions": 95,
+      "ctr": 0,
+      "position": 7.08
+    },
+    {
+      "url": "https://www.ladhaquest.com/country/ghana",
+      "clicks": 0,
+      "impressions": 87,
+      "ctr": 0,
+      "position": 48.86
+    },
+    {
+      "url": "https://www.ladhaquest.com/recipe/burukutu-nigeria",
+      "clicks": 0,
+      "impressions": 78,
+      "ctr": 0,
+      "position": 11.28
+    },
+    {
+      "url": "https://www.ladhaquest.com/recipe/aseeda-sudan",
+      "clicks": 0,
+      "impressions": 78,
+      "ctr": 0,
+      "position": 11.91
+    },
+    {
+      "url": "https://www.ladhaquest.com/recipe/jollof-rice-liberian",
+      "clicks": 0,
+      "impressions": 76,
+      "ctr": 0,
+      "position": 6.63
+    },
+    {
+      "url": "https://www.ladhaquest.com/recipe/matangara-namibia",
+      "clicks": 0,
+      "impressions": 67,
+      "ctr": 0,
+      "position": 5.64
+    },
+    {
+      "url": "https://www.ladhaquest.com/recipe/dombolo-steamed-south-africa",
+      "clicks": 0,
+      "impressions": 66,
+      "ctr": 0,
+      "position": 34.77
+    },
+    {
+      "url": "https://www.ladhaquest.com/dish/lumanda-zambia",
+      "clicks": 0,
+      "impressions": 65,
+      "ctr": 0,
+      "position": 9.37
+    },
+    {
+      "url": "https://www.ladhaquest.com/recipe/tente-zambia",
+      "clicks": 0,
+      "impressions": 64,
+      "ctr": 0,
+      "position": 7.45
+    },
+    {
+      "url": "https://www.ladhaquest.com/recipe/derere-zimbabwe",
+      "clicks": 0,
+      "impressions": 60,
+      "ctr": 0,
+      "position": 10.93
+    },
+    {
+      "url": "https://www.ladhaquest.com/recipe/fruta-pão-assada-sao-tome-and-principe",
+      "clicks": 0,
+      "impressions": 55,
+      "ctr": 0,
+      "position": 6.75
+    },
+    {
+      "url": "https://www.ladhaquest.com/recipe/bonbon-coco-madagascar",
+      "clicks": 0,
+      "impressions": 51,
+      "ctr": 0,
+      "position": 10.65
+    },
+    {
+      "url": "https://www.ladhaquest.com/blog",
+      "clicks": 0,
+      "impressions": 50,
+      "ctr": 0,
+      "position": 52.92
+    },
+    {
+      "url": "https://www.ladhaquest.com/recipe/classic-beef-hawawshi",
+      "clicks": 0,
+      "impressions": 49,
+      "ctr": 0,
+      "position": 45.39
+    },
+    {
+      "url": "https://www.ladhaquest.com/recipe/mosutlhane-botswana",
+      "clicks": 0,
+      "impressions": 44,
+      "ctr": 0,
+      "position": 8.82
+    },
+    {
+      "url": "https://www.ladhaquest.com/atlas",
+      "clicks": 0,
+      "impressions": 44,
+      "ctr": 0,
+      "position": 12.09
+    },
+    {
+      "url": "https://www.ladhaquest.com/recipe/pilau-tanzania",
+      "clicks": 0,
+      "impressions": 42,
+      "ctr": 0,
+      "position": 27.26
+    },
+    {
+      "url": "https://www.ladhaquest.com/recipe/urojo-tanzania",
+      "clicks": 0,
+      "impressions": 39,
+      "ctr": 0,
+      "position": 8.72
+    }
+  ],
+  "bestCtrPages": [
+    {
+      "url": "https://www.ladhaquest.com/recipe/zumita-libya",
+      "clicks": 1,
+      "impressions": 16,
+      "ctr": 6.25,
+      "position": 3.56
+    },
+    {
+      "url": "https://www.ladhaquest.com/recipe/potbrood-namibia",
+      "clicks": 1,
+      "impressions": 17,
+      "ctr": 5.88,
+      "position": 43.29
+    },
+    {
+      "url": "https://www.ladhaquest.com/recipe/djouka-mali",
+      "clicks": 1,
+      "impressions": 21,
+      "ctr": 4.76,
+      "position": 10.1
+    },
+    {
+      "url": "https://www.ladhaquest.com/recipe/koba-akondro-madagascar",
+      "clicks": 1,
+      "impressions": 25,
+      "ctr": 4,
+      "position": 10.88
+    },
+    {
+      "url": "https://www.ladhaquest.com/recipe/sauce-feuille-guinée-guinea",
+      "clicks": 1,
+      "impressions": 25,
+      "ctr": 4,
+      "position": 11.32
+    },
+    {
+      "url": "https://www.ladhaquest.com/recipe/pãozinho-mozambique",
+      "clicks": 1,
+      "impressions": 27,
+      "ctr": 3.7,
+      "position": 8.56
+    },
+    {
+      "url": "https://www.ladhaquest.com/dish/abala-nigeria",
+      "clicks": 1,
+      "impressions": 33,
+      "ctr": 3.03,
+      "position": 7.79
+    },
+    {
+      "url": "https://www.ladhaquest.com/recipe/katapa-zambia",
+      "clicks": 1,
+      "impressions": 155,
+      "ctr": 0.65,
+      "position": 7.79
+    },
+    {
+      "url": "https://www.ladhaquest.com/recipe/feseekh-egypt",
+      "clicks": 1,
+      "impressions": 262,
+      "ctr": 0.38,
+      "position": 10.04
+    },
+    {
+      "url": "https://www.ladhaquest.com/recipe/egyptian-tarb",
+      "clicks": 0,
+      "impressions": 341,
+      "ctr": 0,
+      "position": 8.45
+    },
+    {
+      "url": "https://www.ladhaquest.com/recipe/gurasa-sudan",
+      "clicks": 0,
+      "impressions": 136,
+      "ctr": 0,
+      "position": 12.37
+    },
+    {
+      "url": "https://www.ladhaquest.com/recipe/injera/",
+      "clicks": 0,
+      "impressions": 131,
+      "ctr": 0,
+      "position": 15.12
+    },
+    {
+      "url": "https://www.ladhaquest.com/country/nigeria",
+      "clicks": 0,
+      "impressions": 108,
+      "ctr": 0,
+      "position": 54.06
+    },
+    {
+      "url": "https://www.ladhaquest.com/recipe/injera",
+      "clicks": 0,
+      "impressions": 101,
+      "ctr": 0,
+      "position": 46.49
+    },
+    {
+      "url": "https://www.ladhaquest.com/dish/isijingi-south-africa",
+      "clicks": 0,
+      "impressions": 95,
+      "ctr": 0,
+      "position": 7.08
+    },
+    {
+      "url": "https://www.ladhaquest.com/country/ghana",
+      "clicks": 0,
+      "impressions": 87,
+      "ctr": 0,
+      "position": 48.86
+    },
+    {
+      "url": "https://www.ladhaquest.com/recipe/burukutu-nigeria",
+      "clicks": 0,
+      "impressions": 78,
+      "ctr": 0,
+      "position": 11.28
+    },
+    {
+      "url": "https://www.ladhaquest.com/recipe/aseeda-sudan",
+      "clicks": 0,
+      "impressions": 78,
+      "ctr": 0,
+      "position": 11.91
+    },
+    {
+      "url": "https://www.ladhaquest.com/recipe/jollof-rice-liberian",
+      "clicks": 0,
+      "impressions": 76,
+      "ctr": 0,
+      "position": 6.63
+    },
+    {
+      "url": "https://www.ladhaquest.com/recipe/matangara-namibia",
+      "clicks": 0,
+      "impressions": 67,
+      "ctr": 0,
+      "position": 5.64
+    }
+  ],
+  "strikingDistance": [
+    {
+      "query": "tarb",
+      "clicks": 0,
+      "impressions": 169,
+      "ctr": 0,
+      "position": 8.69
+    },
+    {
+      "query": "katapa",
+      "clicks": 1,
+      "impressions": 119,
+      "ctr": 0.84,
+      "position": 7.61
+    },
+    {
+      "query": "feseekh",
+      "clicks": 0,
+      "impressions": 100,
+      "ctr": 0,
+      "position": 8.95
+    },
+    {
+      "query": "gurasa",
+      "clicks": 0,
+      "impressions": 73,
+      "ctr": 0,
+      "position": 10.95
+    },
+    {
+      "query": "isijingi",
+      "clicks": 0,
+      "impressions": 68,
+      "ctr": 0,
+      "position": 6.76
+    },
+    {
+      "query": "tarb egyptian food",
+      "clicks": 0,
+      "impressions": 45,
+      "ctr": 0,
+      "position": 8.18
+    },
+    {
+      "query": "burukutu",
+      "clicks": 0,
+      "impressions": 41,
+      "ctr": 0,
+      "position": 10.76
+    },
+    {
+      "query": "liberian jollof rice recipe",
+      "clicks": 0,
+      "impressions": 29,
+      "ctr": 0,
+      "position": 6.66
+    },
+    {
+      "query": "pilau",
+      "clicks": 0,
+      "impressions": 27,
+      "ctr": 0,
+      "position": 14.7
+    },
+    {
+      "query": "derere",
+      "clicks": 0,
+      "impressions": 26,
+      "ctr": 0,
+      "position": 8.81
+    },
+    {
+      "query": "fruta pão",
+      "clicks": 0,
+      "impressions": 25,
+      "ctr": 0,
+      "position": 6.4
+    },
+    {
+      "query": "lumanda",
+      "clicks": 0,
+      "impressions": 24,
+      "ctr": 0,
+      "position": 6.04
+    },
+    {
+      "query": "aseeda sudan",
+      "clicks": 0,
+      "impressions": 23,
+      "ctr": 0,
+      "position": 7.61
+    },
+    {
+      "query": "alicha",
+      "clicks": 0,
+      "impressions": 23,
+      "ctr": 0,
+      "position": 7.96
+    },
+    {
+      "query": "natural tent recipe",
+      "clicks": 0,
+      "impressions": 22,
+      "ctr": 0,
+      "position": 6.73
+    },
+    {
+      "query": "lumanda in english",
+      "clicks": 0,
+      "impressions": 21,
+      "ctr": 0,
+      "position": 9.76
+    },
+    {
+      "query": "matangara",
+      "clicks": 0,
+      "impressions": 17,
+      "ctr": 0,
+      "position": 5.12
+    },
+    {
+      "query": "pepe soup",
+      "clicks": 0,
+      "impressions": 17,
+      "ctr": 0,
+      "position": 14.12
+    },
+    {
+      "query": "bonongwe",
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 7.33
+    },
+    {
+      "query": "nhedzi mushroom",
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": 0,
+      "position": 4.93
+    },
+    {
+      "query": "ugali vs fufu",
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "query": "quick tent recipe",
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 6.85
+    },
+    {
+      "query": "banku and tilapia",
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 12.23
+    },
+    {
+      "query": "mosutlhane",
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "query": "ifinkubala",
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 9.42
+    },
+    {
+      "query": "brukutu drink",
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 10.25
+    },
+    {
+      "query": "how to cook liberian jollof rice",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 6.27
+    },
+    {
+      "query": "likahare",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 7.91
+    },
+    {
+      "query": "bonbon coco",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "query": "mofo anana",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 8.64
+    },
+    {
+      "query": "vinkubala",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 8.91
+    },
+    {
+      "query": "aseeda food",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 8.9
+    },
+    {
+      "query": "vinkubala zambia",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 12.5
+    }
+  ],
+  "zeroClickHighImp": [
+    {
+      "query": "tarb",
+      "clicks": 0,
+      "impressions": 169,
+      "ctr": 0,
+      "position": 8.69
+    },
+    {
+      "query": "injera",
+      "clicks": 0,
+      "impressions": 155,
+      "ctr": 0,
+      "position": 18.49
+    },
+    {
+      "query": "feseekh",
+      "clicks": 0,
+      "impressions": 100,
+      "ctr": 0,
+      "position": 8.95
+    },
+    {
+      "query": "gurasa",
+      "clicks": 0,
+      "impressions": 73,
+      "ctr": 0,
+      "position": 10.95
+    },
+    {
+      "query": "isijingi",
+      "clicks": 0,
+      "impressions": 68,
+      "ctr": 0,
+      "position": 6.76
+    },
+    {
+      "query": "tarb egyptian food",
+      "clicks": 0,
+      "impressions": 45,
+      "ctr": 0,
+      "position": 8.18
+    },
+    {
+      "query": "burukutu",
+      "clicks": 0,
+      "impressions": 41,
+      "ctr": 0,
+      "position": 10.76
+    },
+    {
+      "query": "liberian jollof rice recipe",
+      "clicks": 0,
+      "impressions": 29,
+      "ctr": 0,
+      "position": 6.66
+    },
+    {
+      "query": "pilau",
+      "clicks": 0,
+      "impressions": 27,
+      "ctr": 0,
+      "position": 14.7
+    },
+    {
+      "query": "derere",
+      "clicks": 0,
+      "impressions": 26,
+      "ctr": 0,
+      "position": 8.81
+    },
+    {
+      "query": "fruta pão",
+      "clicks": 0,
+      "impressions": 25,
+      "ctr": 0,
+      "position": 6.4
+    },
+    {
+      "query": "lumanda",
+      "clicks": 0,
+      "impressions": 24,
+      "ctr": 0,
+      "position": 6.04
+    },
+    {
+      "query": "aseeda sudan",
+      "clicks": 0,
+      "impressions": 23,
+      "ctr": 0,
+      "position": 7.61
+    },
+    {
+      "query": "alicha",
+      "clicks": 0,
+      "impressions": 23,
+      "ctr": 0,
+      "position": 7.96
+    },
+    {
+      "query": "natural tent recipe",
+      "clicks": 0,
+      "impressions": 22,
+      "ctr": 0,
+      "position": 6.73
+    },
+    {
+      "query": "lumanda in english",
+      "clicks": 0,
+      "impressions": 21,
+      "ctr": 0,
+      "position": 9.76
+    }
+  ],
+  "byTheme": [
+    {
+      "theme": "other-dish",
+      "queries": 457,
+      "clicks": 0,
+      "impressions": 1331
+    },
+    {
+      "theme": "egyptian",
+      "queries": 52,
+      "clicks": 0,
+      "impressions": 433
+    },
+    {
+      "theme": "ethiopian",
+      "queries": 22,
+      "clicks": 0,
+      "impressions": 196
+    },
+    {
+      "theme": "intent-recipe",
+      "queries": 67,
+      "clicks": 0,
+      "impressions": 147
+    },
+    {
+      "theme": "nigerian",
+      "queries": 36,
+      "clicks": 0,
+      "impressions": 145
+    },
+    {
+      "theme": "zambian",
+      "queries": 6,
+      "clicks": 1,
+      "impressions": 143
+    },
+    {
+      "theme": "jollof",
+      "queries": 4,
+      "clicks": 0,
+      "impressions": 46
+    },
+    {
+      "theme": "south-african",
+      "queries": 13,
+      "clicks": 0,
+      "impressions": 29
+    },
+    {
+      "theme": "intent-info",
+      "queries": 15,
+      "clicks": 0,
+      "impressions": 23
+    }
+  ],
+  "dishPages": {
+    "count": 70,
+    "clicks": 1,
+    "impressions": 449,
+    "top": [
+      {
+        "url": "https://www.ladhaquest.com/dish/isijingi-south-africa",
+        "clicks": 0,
+        "impressions": 95,
+        "ctr": 0,
+        "position": 7.08
+      },
+      {
+        "url": "https://www.ladhaquest.com/dish/lumanda-zambia",
+        "clicks": 0,
+        "impressions": 65,
+        "ctr": 0,
+        "position": 9.37
+      },
+      {
+        "url": "https://www.ladhaquest.com/dish/abala-nigeria",
+        "clicks": 1,
+        "impressions": 33,
+        "ctr": 3.03,
+        "position": 7.79
+      },
+      {
+        "url": "https://www.ladhaquest.com/dish/bonongwe-malawi",
+        "clicks": 0,
+        "impressions": 19,
+        "ctr": 0,
+        "position": 7.05
+      },
+      {
+        "url": "https://www.ladhaquest.com/dish/cacana-com-amendoim-mozambique",
+        "clicks": 0,
+        "impressions": 14,
+        "ctr": 0,
+        "position": 7
+      },
+      {
+        "url": "https://www.ladhaquest.com/dish/suwa-eritrea",
+        "clicks": 0,
+        "impressions": 13,
+        "ctr": 0,
+        "position": 15.77
+      },
+      {
+        "url": "https://www.ladhaquest.com/dish/injera-pizza-ethiopian",
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 7.82
+      },
+      {
+        "url": "https://www.ladhaquest.com/dish/alouda-mauritius",
+        "clicks": 0,
+        "impressions": 11,
+        "ctr": 0,
+        "position": 28.27
+      },
+      {
+        "url": "https://www.ladhaquest.com/dish/ugali-kenya",
+        "clicks": 0,
+        "impressions": 10,
+        "ctr": 0,
+        "position": 35.1
+      },
+      {
+        "url": "https://www.ladhaquest.com/dish/satini-reken-seychelles",
+        "clicks": 0,
+        "impressions": 9,
+        "ctr": 0,
+        "position": 6.78
+      },
+      {
+        "url": "https://www.ladhaquest.com/dish/baked-feta-pasta",
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 6.62
+      },
+      {
+        "url": "https://www.ladhaquest.com/dish/abacha-african-salad-nigeria",
+        "clicks": 0,
+        "impressions": 8,
+        "ctr": 0,
+        "position": 38.62
+      },
+      {
+        "url": "https://www.ladhaquest.com/dish/isidudu-south-africa",
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 16.57
+      },
+      {
+        "url": "https://www.ladhaquest.com/dish/ayib-ethiopia",
+        "clicks": 0,
+        "impressions": 7,
+        "ctr": 0,
+        "position": 30
+      },
+      {
+        "url": "https://www.ladhaquest.com/dish/garri-nigeria",
+        "clicks": 0,
+        "impressions": 6,
+        "ctr": 0,
+        "position": 3.33
+      }
+    ]
+  },
+  "recipePages": {
+    "count": 241,
+    "clicks": 11,
+    "impressions": 3675
+  },
+  "topQueries": [
+    {
+      "query": "tarb",
+      "clicks": 0,
+      "impressions": 169,
+      "ctr": 0,
+      "position": 8.69
+    },
+    {
+      "query": "injera",
+      "clicks": 0,
+      "impressions": 155,
+      "ctr": 0,
+      "position": 18.49
+    },
+    {
+      "query": "katapa",
+      "clicks": 1,
+      "impressions": 119,
+      "ctr": 0.84,
+      "position": 7.61
+    },
+    {
+      "query": "feseekh",
+      "clicks": 0,
+      "impressions": 100,
+      "ctr": 0,
+      "position": 8.95
+    },
+    {
+      "query": "gurasa",
+      "clicks": 0,
+      "impressions": 73,
+      "ctr": 0,
+      "position": 10.95
+    },
+    {
+      "query": "isijingi",
+      "clicks": 0,
+      "impressions": 68,
+      "ctr": 0,
+      "position": 6.76
+    },
+    {
+      "query": "tarb egyptian food",
+      "clicks": 0,
+      "impressions": 45,
+      "ctr": 0,
+      "position": 8.18
+    },
+    {
+      "query": "burukutu",
+      "clicks": 0,
+      "impressions": 41,
+      "ctr": 0,
+      "position": 10.76
+    },
+    {
+      "query": "liberian jollof rice recipe",
+      "clicks": 0,
+      "impressions": 29,
+      "ctr": 0,
+      "position": 6.66
+    },
+    {
+      "query": "pilau",
+      "clicks": 0,
+      "impressions": 27,
+      "ctr": 0,
+      "position": 14.7
+    },
+    {
+      "query": "derere",
+      "clicks": 0,
+      "impressions": 26,
+      "ctr": 0,
+      "position": 8.81
+    },
+    {
+      "query": "fruta pão",
+      "clicks": 0,
+      "impressions": 25,
+      "ctr": 0,
+      "position": 6.4
+    },
+    {
+      "query": "lumanda",
+      "clicks": 0,
+      "impressions": 24,
+      "ctr": 0,
+      "position": 6.04
+    },
+    {
+      "query": "aseeda sudan",
+      "clicks": 0,
+      "impressions": 23,
+      "ctr": 0,
+      "position": 7.61
+    },
+    {
+      "query": "alicha",
+      "clicks": 0,
+      "impressions": 23,
+      "ctr": 0,
+      "position": 7.96
+    },
+    {
+      "query": "natural tent recipe",
+      "clicks": 0,
+      "impressions": 22,
+      "ctr": 0,
+      "position": 6.73
+    },
+    {
+      "query": "lumanda in english",
+      "clicks": 0,
+      "impressions": 21,
+      "ctr": 0,
+      "position": 9.76
+    },
+    {
+      "query": "matangara",
+      "clicks": 0,
+      "impressions": 17,
+      "ctr": 0,
+      "position": 5.12
+    },
+    {
+      "query": "pepe soup",
+      "clicks": 0,
+      "impressions": 17,
+      "ctr": 0,
+      "position": 14.12
+    },
+    {
+      "query": "bonongwe",
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 7.33
+    },
+    {
+      "query": "nhedzi mushroom",
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": 0,
+      "position": 4.93
+    },
+    {
+      "query": "ugali vs fufu",
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "query": "quick tent recipe",
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 6.85
+    },
+    {
+      "query": "banku and tilapia",
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 12.23
+    },
+    {
+      "query": "mosutlhane",
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "query": "ifinkubala",
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 9.42
+    },
+    {
+      "query": "brukutu drink",
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 10.25
+    },
+    {
+      "query": "how to cook liberian jollof rice",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 6.27
+    },
+    {
+      "query": "likahare",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 7.91
+    },
+    {
+      "query": "bonbon coco",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "query": "mofo anana",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 8.64
+    },
+    {
+      "query": "vinkubala",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 8.91
+    },
+    {
+      "query": "aseeda food",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 8.9
+    },
+    {
+      "query": "vinkubala zambia",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 12.5
+    },
+    {
+      "query": "cacana mozambique",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 7.11
+    },
+    {
+      "query": "legwinya",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 8.11
+    },
+    {
+      "query": "tarab food",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "query": "south african dumplings",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 54
+    },
+    {
+      "query": "hawawshi",
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 66.33
+    },
+    {
+      "query": "kanda ti nyma",
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 3.5
+    }
+  ]
+}

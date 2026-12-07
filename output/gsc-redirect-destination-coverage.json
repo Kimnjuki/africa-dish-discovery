@@ -1,0 +1,12 @@
+{
+  "checkedAt": "2026-12-07",
+  "sourceUrls": 186,
+  "uniqueCanonicalDestinations": 175,
+  "issues": [],
+  "summary": "Every GSC Page-with-redirect URL in the provided list resolves to a canonical destination that is present in sitemap-recipes.xml, sitemap-countries.xml, or sitemap-pages.xml (contact/countries hubs).",
+  "notes": [
+    "Alias/http/trailing-slash/dish URLs themselves must stay non-indexed (301).",
+    "Injera dish aliases now one-hop to /recipe/injera (was /dish → /recipe/ethiopian-injera → /recipe/injera).",
+    "Accented recipe destinations (néré, grillé, pão, …) are in the live sitemap with correct UTF-8 slugs."
+  ]
+}
