@@ -7,8 +7,8 @@ import { Skeleton } from "@/components/ui/skeleton";
 import { Button } from "@/components/ui/button";
 
 /**
- * Soft-404 fix: /story/* consolidates to /dish/* (nginx also 301s).
- * Keeps old story links working without serving thin duplicate 200 pages.
+ * Soft-404 fix: /story/* consolidates to /recipe/* when the slug exists.
+ * nginx also 301s mapped stories; unmapped stories hard-404 at the edge.
  */
 const CulturalStory = () => {
   const { dishSlug } = useParams<{ dishSlug: string }>();
@@ -25,16 +25,32 @@ const CulturalStory = () => {
     }
     (async () => {
       setLoading(true);
-      const { data } = await supabase
+      const { data: recipe } = await supabase
+        .from("recipes")
+        .select("slug")
+        .eq("slug", dishSlug)
+        .maybeSingle();
+      if (recipe?.slug) {
+        setResolvedSlug(recipe.slug);
+        setLoading(false);
+        return;
+      }
+      const { data: dish } = await supabase
         .from("dishes")
         .select("slug")
         .eq("slug", dishSlug)
         .maybeSingle();
-      if (data?.slug) {
-        setResolvedSlug(data.slug);
+      if (dish?.slug) {
+        // Prefer recipe URL when a same-slug recipe exists; else encyclopedia.
+        const { data: byDish } = await supabase
+          .from("recipes")
+          .select("slug")
+          .eq("slug", dish.slug)
+          .maybeSingle();
+        setResolvedSlug(byDish?.slug || dish.slug);
+        setMissing(false);
       } else {
-        // Still send users to /dish/{slug} so encyclopedia can resolve or 404.
-        setResolvedSlug(dishSlug);
+        setMissing(true);
       }
       setLoading(false);
     })();
@@ -45,7 +61,7 @@ const CulturalStory = () => {
       <div className="min-h-screen">
         <PageMeta
           title="Cultural story | LadhaQuest"
-          description="Redirecting to the dish encyclopedia."
+          description="Redirecting to the recipe."
           noIndex
         />
         <Navigation />
@@ -77,7 +93,8 @@ const CulturalStory = () => {
     );
   }
 
-  return <Navigate to={`/dish/${resolvedSlug}`} replace />;
+  // Prefer /recipe/* (indexable). Fall back only if we resolved a dish-only slug.
+  return <Navigate to={`/recipe/${resolvedSlug}`} replace />;
 };
 
 export default CulturalStory;
