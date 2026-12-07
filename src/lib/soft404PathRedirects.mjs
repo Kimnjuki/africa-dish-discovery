@@ -63,6 +63,10 @@ export const SOFT404_PATH_REDIRECTS = [
   ["/story/bol-renvers", "/recipe/bol-renversé-mauritius"],
   ["/dish/yassa-b", "/recipe/yassa-poulet-senegal"],
   ["/story/yassa-b", "/recipe/yassa-poulet-senegal"],
+
+  ["/dish/zobo-nigeria", "/recipe/zobo-drink-nigeria"],
+  ["/story/zobo-nigeria", "/recipe/zobo-drink-nigeria"],
+  ["/recipe/zobo-nigeria", "/recipe/zobo-drink-nigeria"],
 ];
 
 /**

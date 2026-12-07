@@ -55,6 +55,7 @@ export const EXTRA_RECIPE_ALIAS_PAIRS = [
   // Morocco / chickpea near-duplicates (GSC Excluded by noindex on losers).
   ["rfissa-morocco", "rfissa-marocaine-lentil"],
   ["roasted-chickpeas", "crispy-chickpeas"],
+  ["zobo-nigeria", "zobo-drink-nigeria"],
 ];
 
 /** @type {Array<[string, string]>} */
