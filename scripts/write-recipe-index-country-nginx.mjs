@@ -54,31 +54,31 @@ if (!existsSync(nginxPath)) {
 /** @type {Map<string, string>} */
 const destByLabel = new Map();
 
+/**
+ * nginx map exact keys are case-insensitive (hashed lowercased). Emitting both
+ * "Algeria" and "algeria" → emerg: conflicting parameter "algeria".
+ * One lowercase key is enough; lookup matches any casing of $arg_country.
+ */
+function addKey(key, dest) {
+  const k = String(key || "").trim();
+  if (!k) return;
+  destByLabel.set(k.toLowerCase(), dest);
+}
+
 function addLabel(label) {
   const raw = String(label || "").trim();
   if (!raw) return;
   const dest = countryPath(raw); // /country/x or /countries
-  // Exact + common encodings Google may use
-  for (const key of [raw, raw.replace(/ /g, "+"), raw.replace(/ /g, "%20")]) {
-    destByLabel.set(key, dest);
-  }
-  // Lowercase ascii variants
-  const lower = raw.toLowerCase();
-  if (lower !== raw) {
-    for (const key of [lower, lower.replace(/ /g, "+"), lower.replace(/ /g, "%20")]) {
-      destByLabel.set(key, dest);
-    }
-  }
+  addKey(raw, dest);
+  addKey(raw.replace(/ /g, "+"), dest);
+  addKey(raw.replace(/ /g, "%20"), dest);
 }
 
 for (const name of AFRICAN_NAMES) addLabel(name);
 for (const [iso, name] of Object.entries(ISO_TO_NAME)) {
   const dest = countryPath(name);
-  for (const key of [iso, iso.toLowerCase(), name, name.toLowerCase()]) {
-    destByLabel.set(key, dest);
-    destByLabel.set(key.replace(/ /g, "+"), dest);
-    destByLabel.set(key.replace(/ /g, "%20"), dest);
-  }
+  addKey(iso, dest);
+  addLabel(name);
 }
 for (const c of COUNTRIES) {
   addLabel(c.name);
@@ -92,7 +92,7 @@ for (const slug of INDEXABLE_AFRICAN_COUNTRY_SLUGS) {
 
 const lines = [...destByLabel.entries()]
   .sort((a, b) => a[0].localeCompare(b[0]))
-  .map(([from, to]) => `    "${from}"    ${to};`)
+  .map(([from, to]) => `    "${from}"    "${to}";`)
   .join("\n");
 
 const start = "# BEGIN_AUTO_RECIPE_INDEX_COUNTRY_REDIRECTS";
@@ -128,5 +128,5 @@ if (i >= 0 && j > i) {
 
 writeFileSync(nginxPath, conf);
 console.log(`Wrote ${destByLabel.size} recipe-index country redirect labels`);
-console.log("sample Burundi →", destByLabel.get("Burundi"));
-console.log("sample Italy →", destByLabel.get("Italy"));
+console.log("sample burundi →", destByLabel.get("burundi"));
+console.log("sample italy →", destByLabel.get("italy"));
