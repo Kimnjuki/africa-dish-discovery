@@ -131,15 +131,6 @@ export function RecipeProvenance({
           </div>
         )}
 
-        {recipeSlug && (
-          <Button asChild variant="link" className="h-auto px-0">
-            <Link to={`/dish/${recipeSlug}`}>
-              <BookOpen className="mr-1 h-4 w-4" />
-              Full encyclopedia entry
-            </Link>
-          </Button>
-        )}
-
         <div className="border-t pt-3">
           <Button asChild variant="outline" size="sm" className="h-9">
             <Link to={correctionHref} rel="nofollow">

@@ -714,18 +714,56 @@ export const RECIPE_SEO_ENRICHMENT = {
 };
 
 /**
+ * Dish encyclopedia URLs 301 to /recipe/* when a cookable recipe exists.
+ * Never emit /dish/ internal links from recipe pages — they feed GSC
+ * "Page with redirect" and burn crawl budget on intentional aliases.
+ * @param {InternalLink[]} links
+ * @param {string} recipeSlug
+ */
+function canonicalizeInternalLinks(links, recipeSlug) {
+  const selfPaths = new Set([
+    `/recipe/${recipeSlug}`,
+    `/dish/${recipeSlug}`,
+  ]);
+  const out = [];
+  const seen = new Set();
+  for (const link of links || []) {
+    if (!link?.href) continue;
+    let href = String(link.href);
+    if (href.startsWith("/dish/")) {
+      href = `/recipe/${href.slice("/dish/".length)}`;
+    }
+    if (selfPaths.has(href) || seen.has(href)) continue;
+    seen.add(href);
+    const label = String(link.label || "")
+      .replace(/\s+encyclopedia entry$/i, "")
+      .replace(/\s+encyclopedia$/i, "")
+      .replace(/\s+culture & history$/i, " — culture & history")
+      .trim();
+    out.push({ href, label: label || href });
+  }
+  return out;
+}
+
+/**
  * @param {string|null|undefined} slug
  * @returns {RecipeEnrichment | null}
  */
 export function getRecipeSeoEnrichment(slug) {
   if (!slug) return null;
   const key = String(slug);
-  if (RECIPE_SEO_ENRICHMENT[key]) return RECIPE_SEO_ENRICHMENT[key];
-  const canonical = canonicalRecipeSlug(key);
-  if (canonical !== key && RECIPE_SEO_ENRICHMENT[canonical]) {
-    return RECIPE_SEO_ENRICHMENT[canonical];
+  /** @type {RecipeEnrichment | undefined} */
+  let raw = RECIPE_SEO_ENRICHMENT[key];
+  if (!raw) {
+    const canonical = canonicalRecipeSlug(key);
+    if (canonical !== key) raw = RECIPE_SEO_ENRICHMENT[canonical];
   }
-  return null;
+  if (!raw) return null;
+  const recipeSlug = canonicalRecipeSlug(key) || key;
+  return {
+    ...raw,
+    internalLinks: canonicalizeInternalLinks(raw.internalLinks, recipeSlug),
+  };
 }
 
 /**
@@ -736,6 +774,6 @@ export function getRecipeSeoEnrichment(slug) {
 export function dishToRecipePath(input) {
   const recipeSlug = String(input?.recipeSlug || "").trim();
   const dishSlug = String(input?.dishSlug || "").trim();
-  const slug = recipeSlug || dishSlug;
+  const slug = canonicalRecipeSlug(recipeSlug || dishSlug);
   return slug ? `/recipe/${slug}` : null;
 }

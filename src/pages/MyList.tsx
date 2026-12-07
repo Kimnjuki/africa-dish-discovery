@@ -20,7 +20,8 @@ import { getRecentlyViewed, type RecentRecipe } from "@/lib/recentlyViewed";
 import { toast } from "sonner";
 
 const TABS: { id: SavedItemType; label: string; path: (s: string) => string }[] = [
-  { id: "dish", label: "Dishes", path: (s) => `/dish/${s}` },
+  // Saved dish slugs resolve via nginx 301 to /recipe/* when a recipe exists.
+  { id: "dish", label: "Dishes", path: (s) => `/recipe/${s}` },
   { id: "recipe", label: "Recipes", path: (s) => `/recipe/${s}` },
   { id: "country", label: "Countries", path: (s) => `/country/${s}` },
 ];

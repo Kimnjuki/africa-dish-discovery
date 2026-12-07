@@ -23,6 +23,7 @@ import {
   buildDishRecipeIndexes,
   resolveDishRecipeSlug,
 } from "../src/lib/dishRecipeRedirect.mjs";
+import { canonicalRecipeSlug } from "../src/lib/recipeSlugAliases.mjs";
 import { getCountryGuide } from "../src/data/countryGuides.mjs";
 import { collectAlternateNames } from "../src/lib/localDishNames.mjs";
 
@@ -467,9 +468,9 @@ function injectMeta(html, recipeRaw, rating = null) {
       )
       .join("")}</ul>`
       : "";
-  const dishLink = enrichment?.dishSlug
-    ? `<p><a href="${site}/dish/${escapeHtml(enrichment.dishSlug)}">Dish encyclopedia entry</a></p>`
-    : "";
+  // Do not link /dish/{slug} from recipe shells — nginx 301s those to /recipe/*
+  // and GSC lists them under "Page with redirect".
+  const dishLink = "";
 
   const faqSchema =
     enrichment?.faqs?.length > 0
@@ -1126,7 +1127,10 @@ if (!url || !key) {
       const continent = String(dish.continent || "").toLowerCase();
       const isAfrica = continent === "africa";
       // Exact slug, dish_id, name, or unique stem → hard redirect (nginx map + HTML).
-      const recipeSlug = resolveDishRecipeSlug(dish, dishRecipeIndexes);
+      const resolvedSlug = resolveDishRecipeSlug(dish, dishRecipeIndexes);
+      // Collapse through recipe aliases so nginx does one hop
+      // (/dish/ethiopian-injera-ethiopia → /recipe/injera, not via ethiopian-injera).
+      const recipeSlug = resolvedSlug ? canonicalRecipeSlug(resolvedSlug) : null;
       if (recipeSlug && recipeSlugSet.has(recipeSlug)) {
         dishRedirectPairs.push([`/dish/${dish.slug}`, `/recipe/${recipeSlug}`]);
         for (const rootDir of [distDir, publicDir]) {
@@ -1197,17 +1201,20 @@ if (!url || !key) {
       if (!recipe?.slug) continue;
       const dishPath = `/dish/${recipe.slug}`;
       if (redirected.has(dishPath)) continue;
-      dishRedirectPairs.push([dishPath, `/recipe/${recipe.slug}`]);
+      const recipeSlug = canonicalRecipeSlug(recipe.slug);
+      dishRedirectPairs.push([dishPath, `/recipe/${recipeSlug}`]);
       for (const rootDir of [distDir, publicDir]) {
         const dir = resolve(rootDir, `dish/${recipe.slug}`);
         mkdirSync(dir, { recursive: true });
-        writeFileSync(resolve(dir, "index.html"), dishRedirectHtml(recipe.slug));
+        writeFileSync(resolve(dir, "index.html"), dishRedirectHtml(recipeSlug));
       }
       dishRedirectCount++;
       redirected.add(dishPath);
     }
 
-    writeDishRecipeRedirectMap(dishRedirectPairs);
+    // Dedupe dish paths; prefer canonical recipe targets already resolved above.
+    const byDish = new Map(dishRedirectPairs);
+    writeDishRecipeRedirectMap([...byDish.entries()]);
   } catch (err) {
     console.warn("prerender-seo: Supabase fetch failed — shipping vite dist without recipe shells");
     console.warn(err?.cause?.message || err?.message || err);

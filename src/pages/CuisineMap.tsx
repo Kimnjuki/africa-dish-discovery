@@ -151,8 +151,7 @@ const CuisineMap = () => {
                     return (
                       <div key={d.id} className="rounded-md border p-3">
                         <div className="flex items-start justify-between gap-2">
-                          <Link to={`/dish/${s}`} className="font-medium hover:text-primary flex items-center gap-1"><MapPin className="w-3 h-3 text-primary" />{d.name}</Link>
-                          <Link to={`/recipe/${s}`} className="text-xs text-primary shrink-0">Recipe →</Link>
+                          <Link to={`/recipe/${s}`} className="font-medium hover:text-primary flex items-center gap-1"><MapPin className="w-3 h-3 text-primary" />{d.name}</Link>
                         </div>
                         {d.original_name_native && <p className="text-xs text-muted-foreground">{d.original_name_native}</p>}
                         {d.region && <p className="text-xs text-muted-foreground">{d.region}</p>}

@@ -53,7 +53,7 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
-import { Clock, Users, ChefHat, Utensils, Lightbulb, Globe2, Minus, Plus, BookOpen, HelpCircle } from "lucide-react";
+import { Clock, Users, ChefHat, Utensils, Lightbulb, Globe2, Minus, Plus, HelpCircle } from "lucide-react";
 import { withParsedRecipeFields, type CookableRecipe } from "@/types/content";
 import { cacheRecipe, getCachedRecipes, isBrowserOffline } from "@/lib/offlineStore";
 import { trackRecipeView } from "@/lib/recentlyViewed";
@@ -376,7 +376,6 @@ const RecipeDetail = () => {
       }
     : seoBase;
   const enrichment = getRecipeSeoEnrichment(slug);
-  const encyclopediaSlug = enrichment?.dishSlug || slug;
   // Keep Global recipes reachable in-app, but demote them from organic search
   // so African topical authority compounds (GSC off-brand dilution fix).
   const african = isAfricanRecipe(recipe);
@@ -578,14 +577,6 @@ const RecipeDetail = () => {
                         />
                       )}
                       <PrintRecipeButton recipe={recipe} servingMultiplier={mult} />
-                      {encyclopediaSlug && (
-                        <Button asChild variant="outline" className="h-12">
-                          <Link to={`/dish/${encyclopediaSlug}`}>
-                            <BookOpen className="mr-2 h-4 w-4" />
-                            Dish guide
-                          </Link>
-                        </Button>
-                      )}
                     </div>
                   </div>
                   <RecipeTrustNotice verificationStatus={recipe.verification_status} safetyNotes={recipe.safety_notes} itemType={recipe.item_type} className="mt-4" />
@@ -755,25 +746,12 @@ const RecipeDetail = () => {
                     </>
                   )}
 
-                  {(recipe.history || encyclopediaSlug) && (
+                  {recipe.history && (
                     <Card>
                       <CardHeader><CardTitle className="flex items-center gap-2"><Globe2 className="w-5 h-5 text-primary" />Cultural history</CardTitle></CardHeader>
                       <CardContent className="text-muted-foreground space-y-3">
-                        {recipe.history ? (
-                          <>
-                            <p className="whitespace-pre-line">{recipe.history}</p>
-                            <SourceCitations sources={recipe.history_sources} />
-                          </>
-                        ) : (
-                          <p>
-                            Learn the names, region, and cultural context for {title} in the dish encyclopedia.
-                          </p>
-                        )}
-                        {encyclopediaSlug && (
-                          <Button asChild variant="link" className="px-0">
-                            <Link to={`/dish/${encyclopediaSlug}`}><BookOpen className="w-4 h-4 mr-1" />Read the encyclopedia entry</Link>
-                          </Button>
-                        )}
+                        <p className="whitespace-pre-line">{recipe.history}</p>
+                        <SourceCitations sources={recipe.history_sources} />
                       </CardContent>
                     </Card>
                   )}
