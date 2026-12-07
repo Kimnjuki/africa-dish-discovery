@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
-import { Link, useSearchParams } from "react-router-dom";
+import { Link, Navigate, useSearchParams } from "react-router-dom";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { PageMeta } from "@/components/seo/PageMeta";
@@ -25,7 +25,7 @@ import {
 import { loadRecipeGraphIngredientText } from "@/lib/graphIngredientIndex";
 import { LocalNameToggle, usePreferLocalNames } from "@/components/recipe/LocalNameToggle";
 import { shouldIndexFacetUrl, canonicalForFacetUrl } from "@/lib/facetIndexation";
-import { facetCountryLabel, sameCountry } from "@/lib/countryCanonical";
+import { countryPath, facetCountryLabel, sameCountry } from "@/lib/countryCanonical";
 import { track, EVENTS } from "@/lib/analytics";
 
 /** Index-list recipe — steps intentionally omitted to reduce payload. */
@@ -309,9 +309,19 @@ const RecipeIndex = () => {
 
   const activeFacets = FACET_KEYS.filter((k) => get(k));
 
+  // Country-only facet URLs belong on /country/{slug} (nginx also 301s).
+  const countryOnlyDest =
+    activeFacets.length === 1 && activeFacets[0] === "country"
+      ? countryPath(get("country") || "")
+      : null;
+
   // Compute SEO meta from current params
   const shouldIndex = shouldIndexFacetUrl(params);
   const canonicalUrl = canonicalForFacetUrl(params);
+
+  if (countryOnlyDest) {
+    return <Navigate to={countryOnlyDest} replace />;
+  }
 
   const FacetGroup = ({
     label,

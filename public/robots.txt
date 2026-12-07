@@ -194,14 +194,13 @@ Disallow: /image-verification
 Disallow: /image-scraper
 Disallow: /recipe-gallery
 
-# Do NOT Disallow /story/*, /recipes?*, /cuisine-map?*, or /contact?* —
-# nginx already 301s (or noindexes) those to canonicals. Blocking them in
-# robots.txt made GSC report "Blocked by robots.txt" and stopped Google from
-# following the redirects / transferring any link equity.
+# Do NOT Disallow redirect sources (/story/*, /recipes?*, /cuisine-map?*,
+# /contact?*, /recipe-index?country=). nginx 301s them to canonicals; blocking
+# in robots.txt caused GSC "Blocked by robots.txt" and failed validations.
+# App-only paths above stay Disallow.
 
-# Facet/search noise on recipe-index (country hubs are /country/{slug})
-Disallow: /recipe-index?*q=
-Disallow: /recipe-index?*country=
+# Literal SearchAction placeholder (also 301'd in nginx)
+Disallow: /recipe-index?*q={search_term_string}
 
 # Service workers (assets stay crawlable for rendering)
 Disallow: /registerSW.js
