@@ -194,15 +194,13 @@ Disallow: /image-verification
 Disallow: /image-scraper
 Disallow: /recipe-gallery
 
-# Stories consolidate to /dish/ (nginx 301) — save crawl budget
-Disallow: /story/
+# Do NOT Disallow /story/*, /recipes?*, /cuisine-map?*, or /contact?* —
+# nginx already 301s (or noindexes) those to canonicals. Blocking them in
+# robots.txt made GSC report "Blocked by robots.txt" and stopped Google from
+# following the redirects / transferring any link equity.
 
-# Query/prefill URLs — not index targets
-Disallow: /contact?*
-Disallow: /recipes?*
-Disallow: /cuisine-map?*
+# Facet/search noise on recipe-index (country hubs are /country/{slug})
 Disallow: /recipe-index?*q=
-# Country hubs live on /country/{slug} — stop facet crawl/index competition
 Disallow: /recipe-index?*country=
 
 # Service workers (assets stay crawlable for rendering)
