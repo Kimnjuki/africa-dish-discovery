@@ -1160,6 +1160,9 @@ if (!url || !key) {
       const culture = String(dish.cultural_significance || "").trim();
       const summary = String(dish.summary || "").trim();
       const thin = wordCount(`${summary} ${culture}`) < 40;
+      // Thin African dishes without a recipe: do not publish a noindex 200 shell
+      // (GSC "Excluded by noindex" bloat). nginx /dish/* =404 instead.
+      if (thin) continue;
       const title = `${dish.name} — Dish Guide | LadhaQuest`;
       const description = clipMeta(
         summary ||
@@ -1169,8 +1172,7 @@ if (!url || !key) {
       let out = shellPage(baseHtml, {
         title: title.length <= 60 ? title : `${String(dish.name).slice(0, 40)} | LadhaQuest`,
         description,
-        // Remaining self-canonical African dishes without a recipe stay noindex until enriched.
-        canonical: thin ? `${site}/atlas` : `${site}/dish/${dish.slug}`,
+        canonical: `${site}/dish/${dish.slug}`,
         h1: dish.name || dish.slug,
         path: `/dish/${dish.slug}`,
       });
@@ -1184,12 +1186,6 @@ if (!url || !key) {
           <p><a href="/atlas">African food atlas</a> · <a href="/countries">Recipes by country</a></p>
         </main>`;
       out = out.replace(/<main>[\s\S]*?<\/main>/i, bodyHtml);
-      if (thin) {
-        out = out.replace(
-          /content="index, follow[^"]*"/i,
-          'content="noindex, follow"'
-        );
-      }
       publishHtml(`dish/${dish.slug}`, out);
       dishCount++;
     }

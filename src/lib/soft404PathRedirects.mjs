@@ -41,6 +41,28 @@ export const SOFT404_PATH_REDIRECTS = [
   ["/story/cachupa-cape-verdean-national", "/recipe/cachupa"],
   ["/dish/cachupa-cape-verdean-cape-verde", "/recipe/cachupa"],
   ["/story/cachupa-cape-verdean-cape-verde", "/recipe/cachupa"],
+
+  // Morocco pack / GSC noindex leftovers → canonical recipes or country hub
+  ["/dish/rfissa-morocco", "/recipe/rfissa-marocaine-lentil"],
+  ["/story/rfissa-morocco", "/recipe/rfissa-marocaine-lentil"],
+  ["/recipe/rfissa-morocco", "/recipe/rfissa-marocaine-lentil"],
+  ["/dish/roasted-chickpeas", "/recipe/crispy-chickpeas"],
+  ["/story/roasted-chickpeas", "/recipe/crispy-chickpeas"],
+  ["/recipe/roasted-chickpeas", "/recipe/crispy-chickpeas"],
+  ["/dish/amlou-morocco", "/country/morocco"],
+  ["/story/amlou-morocco", "/country/morocco"],
+  ["/recipe/amlou-morocco", "/country/morocco"],
+  ["/dish/stuffed-sardines-morocco", "/country/morocco"],
+  ["/story/stuffed-sardines-morocco", "/country/morocco"],
+  ["/recipe/stuffed-sardines-morocco", "/country/morocco"],
+
+  // Truncations from noindex / crawled-not-indexed reports
+  ["/dish/arroz-com-feij", "/recipe/arroz-com-feijão-de-oleo-de-palma-angola"],
+  ["/story/arroz-com-feij", "/recipe/arroz-com-feijão-de-oleo-de-palma-angola"],
+  ["/dish/bol-renvers", "/recipe/bol-renversé-mauritius"],
+  ["/story/bol-renvers", "/recipe/bol-renversé-mauritius"],
+  ["/dish/yassa-b", "/recipe/yassa-poulet-senegal"],
+  ["/story/yassa-b", "/recipe/yassa-poulet-senegal"],
 ];
 
 /**

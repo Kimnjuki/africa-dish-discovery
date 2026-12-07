@@ -52,6 +52,9 @@ export const EXTRA_RECIPE_ALIAS_PAIRS = [
   ["cachupa-cape-verde", "cachupa"],
   ["cachupa-cape-verdean-cape-verde", "cachupa"],
   ["cachupa-cape-verdean-national", "cachupa"],
+  // Morocco / chickpea near-duplicates (GSC Excluded by noindex on losers).
+  ["rfissa-morocco", "rfissa-marocaine-lentil"],
+  ["roasted-chickpeas", "crispy-chickpeas"],
 ];
 
 /** @type {Array<[string, string]>} */

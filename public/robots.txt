@@ -180,6 +180,7 @@ Allow: /
 # App-only surfaces (auth / personalization)
 Disallow: /auth
 Disallow: /my-list
+Disallow: /download-my-data
 Disallow: /household
 Disallow: /pantry
 Disallow: /meal-planner
