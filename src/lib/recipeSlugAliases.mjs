@@ -48,6 +48,10 @@ export const EXTRA_RECIPE_ALIAS_PAIRS = [
   ["ethiopian-injera", "injera"],
   // Country-suffixed duplicate of the indexable lemonade recipe (GSC alternate/canonical).
   ["algerian-lemonade-algeria", "algerian-lemonade"],
+  // Near-duplicate Cape Verdean stews splitting crawl/index (GSC crawled-not-indexed).
+  ["cachupa-cape-verde", "cachupa"],
+  ["cachupa-cape-verdean-cape-verde", "cachupa"],
+  ["cachupa-cape-verdean-national", "cachupa"],
 ];
 
 /** @type {Array<[string, string]>} */

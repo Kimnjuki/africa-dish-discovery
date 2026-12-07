@@ -1153,20 +1153,8 @@ if (!url || !key) {
         continue;
       }
       if (!isAfrica) {
-        // Non-African dish: noindex shell → atlas (avoid Soft 404 + off-brand indexation).
-        let out = shellPage(baseHtml, {
-          title: `${dish.name || dish.slug} | LadhaQuest`,
-          description: clipMeta(dish.summary || `Dish entry for ${dish.name || dish.slug}.`),
-          canonical: `${site}/atlas`,
-          h1: dish.name || dish.slug,
-          path: `/dish/${dish.slug}`,
-        });
-        out = out.replace(
-          /content="index, follow[^"]*"/i,
-          'content="noindex, follow"'
-        );
-        publishHtml(`dish/${dish.slug}`, out);
-        dishCount++;
+        // Non-African dish: do not publish a 200 shell (GSC crawled-not-indexed /
+        // soft-404). nginx /dish/* try_files =404 handles unknown paths.
         continue;
       }
       const culture = String(dish.cultural_significance || "").trim();

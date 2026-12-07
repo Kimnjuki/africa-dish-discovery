@@ -5,10 +5,10 @@
  *   sitemap.xml              — sitemap index (submit this URL)
  *   sitemap-pages.xml        — public marketing / browse hubs
  *   sitemap-recipes.xml      — /recipe/:slug (+ image title/caption when present)
- *   sitemap-dishes.xml       — /dish/:slug
+ *   sitemap-dishes.xml       — empty (dish URLs 301 → /recipe/*)
  *   sitemap-countries.xml    — /country/:slug
  *   sitemap-blog.xml         — /blog/:slug (+ image when present)
- *   sitemap-stories.xml      — /story/:slug (dishes with cultural content)
+ *   sitemap-stories.xml      — empty (story URLs 301 → /recipe/*)
  *
  * Run: npm run sitemap
  */
@@ -23,10 +23,6 @@ import {
 import { listSeoPillarPaths } from "../src/lib/seoPillars.mjs";
 import { listComparisonGuidePaths } from "../src/lib/comparisonGuides.mjs";
 import { RECIPE_SITEMAP_EXCLUDES } from "../src/lib/recipeSlugAliases.mjs";
-import {
-  buildDishRecipeIndexes,
-  resolveDishRecipeSlug,
-} from "../src/lib/dishRecipeRedirect.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = resolve(__dirname, "..");
@@ -344,34 +340,11 @@ for (const row of recipeCountries) {
   }
 }
 
-const dishRecipeIndexes = buildDishRecipeIndexes(
-  [...uniqueRecipes.values()].map((r) => ({
-    id: r.id,
-    slug: r.slug,
-    name: r.name,
-    country: r.country,
-    dish_id: r.dish_id,
-  }))
-);
-
+// /dish/* mostly 301s to /recipe/* (nginx). Submitting dish URLs caused GSC
+// "Crawled – currently not indexed" bloat on redirect sources. Keep the file
+// empty so Google stops rediscovering /dish/ from the sitemap index.
 const uniqueDishes = new Map();
-for (const d of dishes) {
-  if (!d.slug || String(d.slug).length < 3) continue;
-  // Prefer recipe URL when the dish resolves to a cookable recipe.
-  const resolved = resolveDishRecipeSlug(d, dishRecipeIndexes);
-  if (resolved && uniqueRecipes.has(resolved)) continue;
-  if (uniqueRecipes.has(d.slug)) continue;
-  const continent = String(d.continent || "").toLowerCase();
-  const country = String(d.country || "").trim().toLowerCase();
-  const isAfrica =
-    continent === "africa" || (country && africanCountryNames.has(country));
-  if (!isAfrica) continue;
-  // Soft-404 guard: only sitemap dishes with real crawlable copy.
-  const copy = `${d.summary || ""} ${d.cultural_significance || ""}`.trim();
-  const words = copy.split(/\s+/).filter(Boolean).length;
-  if (words < 40) continue;
-  uniqueDishes.set(d.slug, d);
-}
+void dishes;
 
 const staticBlog = readStaticBlogSlugs();
 const blogMap = new Map();
