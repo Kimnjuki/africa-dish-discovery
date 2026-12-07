@@ -46,6 +46,8 @@ export const EGYPT_MINA_ALIAS_PAIRS = [
  */
 export const EXTRA_RECIPE_ALIAS_PAIRS = [
   ["ethiopian-injera", "injera"],
+  // Country-suffixed duplicate of the indexable lemonade recipe (GSC alternate/canonical).
+  ["algerian-lemonade-algeria", "algerian-lemonade"],
 ];
 
 /** @type {Array<[string, string]>} */

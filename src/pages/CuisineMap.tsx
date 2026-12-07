@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
-import { Link, useSearchParams } from "react-router-dom";
+import { Link, Navigate, useSearchParams } from "react-router-dom";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { PageMeta } from "@/components/seo/PageMeta";
@@ -41,9 +41,13 @@ interface Row { id: string; name: string; slug: string | null; country: string; 
 const LOW = 10;
 
 const CuisineMap = () => {
-  const [params, setParams] = useSearchParams();
-  const region = params.get("region");
-  const country = params.get("country");
+  // Keep selection in React state — NOT in ?country= / ?region= query strings.
+  // Those query URLs were soft-canonical duplicates (GSC: Alternate page with proper canonical).
+  const [params] = useSearchParams();
+  const legacyCountry = params.get("country");
+  const legacyRegion = params.get("region");
+  const [region, setRegion] = useState<string | null>(null);
+  const [country, setCountry] = useState<string | null>(null);
   const [dishes, setDishes] = useState<Row[]>([]);
 
   useEffect(() => {
@@ -70,14 +74,18 @@ const CuisineMap = () => {
   }, [dishes]);
 
   const set = (r: string | null, c: string | null) => {
-    const p = new URLSearchParams();
-    if (r) p.set("region", r);
-    if (c) p.set("country", c);
-    setParams(p);
+    setRegion(r);
+    setCountry(c);
   };
 
   const visibleCountries = Object.keys(byCountry).filter((c) => !region || REGION_OF[c] === region);
   const selected = country ? byCountry[country] || [] : [];
+
+  // Legacy ?country= / ?region= links: nginx 301s query variants to /cuisine-map.
+  // Client fallback for local/dev without that rule.
+  if (legacyCountry || legacyRegion) {
+    return <Navigate to="/cuisine-map" replace />;
+  }
 
   return (
     <div className="min-h-screen">
@@ -85,7 +93,6 @@ const CuisineMap = () => {
         title="Cuisine Map of Africa | LadhaQuest"
         description="Explore African dishes by region and country on an interactive map, with native names and cultural context."
         canonical="https://www.ladhaquest.com/cuisine-map"
-        noIndex={Boolean(country || region)}
       />
       <Navigation />
       <main className="pt-24 pb-16 container mx-auto px-6">
