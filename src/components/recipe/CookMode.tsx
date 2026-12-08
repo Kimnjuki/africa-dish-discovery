@@ -29,7 +29,12 @@ import {
   AlertTriangle,
   Thermometer,
 } from "lucide-react";
-import { prepareIngredientLine, ingredientToText } from "@/lib/recipeUnits";
+import {
+  prepareIngredientLine,
+  ingredientToText,
+  type UnitSystem,
+} from "@/lib/recipeUnits";
+import { ToggleGroup, ToggleGroupItem } from "@/components/ui/toggle-group";
 import type { IngredientValue, StepValue } from "@/types/content";
 import { bestCookSubstitutionPrompt } from "@/lib/substitutionGraph";
 import { resolveMarketId, type MarketId } from "@/lib/localMarket";
@@ -94,6 +99,7 @@ export const CookMode = ({
   const [phase, setPhase] = useState<Phase>(startIndex > 0 ? "cook" : "mise");
   const [index, setIndex] = useState(0);
   const [doneSteps, setDoneSteps] = useState<Set<number>>(() => new Set());
+  const checklistKey = recipeId ? `lq-cook-checklist:${recipeId}` : null;
   const [gathered, setGathered] = useState<Set<number>>(() => new Set());
   const [equipmentReady, setEquipmentReady] = useState<Set<number>>(() => new Set());
   const [prepReady, setPrepReady] = useState<Set<number>>(() => new Set());
@@ -101,7 +107,10 @@ export const CookMode = ({
   const [cartBusy, setCartBusy] = useState(false);
   const [transitionProgress, setTransitionProgress] = useState(0);
   const [panelOpen, setPanelOpen] = useState(false);
-  const [localMult, setLocalMult] = useState(multiplierProp);
+  const [localMult, setLocalMult] = useState(() =>
+    Math.min(4, Math.max(0.5, multiplierProp || 1))
+  );
+  const [unitSystem, setUnitSystem] = useState<UnitSystem>("original");
   const [appliedSwaps, setAppliedSwaps] = useState<Record<number, string>>({});
   const [timerLeft, setTimerLeft] = useState<number | null>(null);
   const [timerRunning, setTimerRunning] = useState(false);
@@ -146,13 +155,50 @@ export const CookMode = ({
       const raw = ingredientToText(ing);
       const hit = bestCookSubstitutionPrompt(raw, { regionHint: country, marketId });
       return {
-        display: prepareIngredientLine(ing, localMult, "original"),
+        display: prepareIngredientLine(ing, localMult, unitSystem),
         raw,
         prompt: hit?.cookAdjustment?.prompt || hit?.cookHint || null,
         substitute: hit?.name || null,
       };
     });
-  }, [ingredients, localMult, country, marketId]);
+  }, [ingredients, localMult, unitSystem, country, marketId]);
+
+  useEffect(() => {
+    if (!checklistKey || typeof window === "undefined") return;
+    try {
+      const raw = localStorage.getItem(checklistKey);
+      if (!raw) return;
+      const parsed = JSON.parse(raw) as {
+        gathered?: number[];
+        equipmentReady?: number[];
+        prepReady?: number[];
+        unitSystem?: UnitSystem;
+      };
+      if (Array.isArray(parsed.gathered)) setGathered(new Set(parsed.gathered));
+      if (Array.isArray(parsed.equipmentReady)) setEquipmentReady(new Set(parsed.equipmentReady));
+      if (Array.isArray(parsed.prepReady)) setPrepReady(new Set(parsed.prepReady));
+      if (parsed.unitSystem) setUnitSystem(parsed.unitSystem);
+    } catch {
+      /* ignore corrupt checklist */
+    }
+  }, [checklistKey]);
+
+  useEffect(() => {
+    if (!checklistKey || typeof window === "undefined") return;
+    try {
+      localStorage.setItem(
+        checklistKey,
+        JSON.stringify({
+          gathered: [...gathered],
+          equipmentReady: [...equipmentReady],
+          prepReady: [...prepReady],
+          unitSystem,
+        })
+      );
+    } catch {
+      /* quota / private mode */
+    }
+  }, [checklistKey, gathered, equipmentReady, prepReady, unitSystem]);
 
   useEffect(() => {
     track(EVENTS.COOK_MODE_STARTED, {
@@ -740,7 +786,7 @@ export const CookMode = ({
                       className="h-9 w-9 text-inherit"
                       aria-label="Fewer servings"
                       onClick={() =>
-                        setLocalMult((m) => Math.max(0.25, Math.round((m - 0.25) * 100) / 100))
+                        setLocalMult((m) => Math.max(0.5, Math.round((m - 0.25) * 100) / 100))
                       }
                     >
                       <Minus className="h-3.5 w-3.5" />
@@ -755,7 +801,7 @@ export const CookMode = ({
                       className="h-9 w-9 text-inherit"
                       aria-label="More servings"
                       onClick={() =>
-                        setLocalMult((m) => Math.min(6, Math.round((m + 0.25) * 100) / 100))
+                        setLocalMult((m) => Math.min(4, Math.round((m + 0.25) * 100) / 100))
                       }
                     >
                       <Plus className="h-3.5 w-3.5" />
@@ -786,22 +832,51 @@ export const CookMode = ({
                 </div>
 
                 <section className="rounded-2xl border border-white/10 bg-white/5 p-4">
-                  <div className="mb-3 flex items-center justify-between gap-2">
+                  <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
                     <h4 className="flex items-center gap-2 text-base font-semibold">
                       <ListChecks className="h-5 w-5 text-[hsl(18_85%_60%)]" />
                       Ingredients ({gatheredCount}/{ingredientMeta.length})
                     </h4>
-                    {ingredientMeta.length > 0 && (
-                      <Badge
-                        className={
-                          missingCount === 0
-                            ? "bg-emerald-500/20 text-emerald-100"
-                            : "bg-amber-500/20 text-amber-100"
-                        }
+                    <div className="flex flex-wrap items-center gap-2">
+                      <ToggleGroup
+                        type="single"
+                        size="sm"
+                        value={unitSystem}
+                        onValueChange={(v) => v && setUnitSystem(v as UnitSystem)}
+                        aria-label="Unit system"
+                        className="justify-start"
                       >
-                        {missingCount === 0 ? "All ready" : `${missingCount} Missing`}
-                      </Badge>
-                    )}
+                        <ToggleGroupItem
+                          value="original"
+                          className="h-8 border border-white/15 bg-white/5 text-xs text-inherit data-[state=on]:bg-white/20"
+                        >
+                          Original
+                        </ToggleGroupItem>
+                        <ToggleGroupItem
+                          value="metric"
+                          className="h-8 border border-white/15 bg-white/5 text-xs text-inherit data-[state=on]:bg-white/20"
+                        >
+                          Metric
+                        </ToggleGroupItem>
+                        <ToggleGroupItem
+                          value="us"
+                          className="h-8 border border-white/15 bg-white/5 text-xs text-inherit data-[state=on]:bg-white/20"
+                        >
+                          US
+                        </ToggleGroupItem>
+                      </ToggleGroup>
+                      {ingredientMeta.length > 0 && (
+                        <Badge
+                          className={
+                            missingCount === 0
+                              ? "bg-emerald-500/20 text-emerald-100"
+                              : "bg-amber-500/20 text-amber-100"
+                          }
+                        >
+                          {missingCount === 0 ? "All ready" : `${missingCount} Missing`}
+                        </Badge>
+                      )}
+                    </div>
                   </div>
                   <ul className="space-y-2">
                     {ingredientMeta.length === 0 ? (

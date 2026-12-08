@@ -161,18 +161,47 @@ const CountryRecipes = () => {
     <div className="min-h-screen">
       <PageMeta
         title={
-          canonicalSlug === "nigeria"
-            ? "Nigerian Food Guide: Recipes, Staples & Flavours"
-            : canonicalSlug === "ghana"
-              ? "Ghanaian Food Guide: Recipes, Staples & Flavours"
-              : `Authentic ${country} Recipes & Food Guide | LadhaQuest`
+          (
+            {
+              nigeria: "Nigerian Food Guide: Recipes, Staples & Flavours",
+              ghana: "Ghanaian Food Guide: Recipes, Staples & Flavours",
+              kenya: "Kenyan Food Guide: Ugali, Pilau & Nyama Choma",
+              ethiopia: "Ethiopian Food Guide: Injera, Doro Wat & Wot",
+              "south-africa": "South African Food Guide: Braai, Bobotie & More",
+              egypt: "Egyptian Food Guide: Koshari, Ful & Hawawshi",
+              senegal: "Senegalese Food Guide: Thieboudienne & Yassa",
+              tanzania: "Tanzanian Food Guide: Pilau, Urojo & Coast Food",
+              morocco: "Moroccan Food Guide: Tagine, Couscous & Harira",
+              zambia: "Zambian Food Guide: Nshima, Katapa & Relishes",
+            } as Record<string, string>
+          )[canonicalSlug || ""] || `Authentic ${country} Recipes & Food Guide | LadhaQuest`
         }
         description={
-          canonicalSlug === "nigeria"
-            ? "Nigerian food guide: jollof, egusi, suya, pepper soup, pantry staples, meal structure, and step-by-step recipes for home and diaspora cooks."
-            : canonicalSlug === "ghana"
-              ? "Ghanaian food guide: waakye, banku, groundnut soup, pantry staples, meal structure, and step-by-step recipes for home cooks."
-              : `Cook authentic ${country} dishes: local names, pantry staples, meal structure, festive food and ${recipes.length}+ step-by-step African recipes on LadhaQuest.`
+          (
+            {
+              nigeria:
+                "Nigerian food guide: jollof, egusi, suya, pepper soup, pantry staples, meal structure, and step-by-step recipes for home and diaspora cooks.",
+              ghana:
+                "Ghanaian food guide: waakye, banku, groundnut soup, pantry staples, meal structure, and step-by-step recipes for home cooks.",
+              kenya:
+                "Kenyan food guide: ugali, sukuma wiki, nyama choma, pilau, pantry staples, and step-by-step recipes for home and diaspora cooks.",
+              ethiopia:
+                "Ethiopian food guide: injera, doro wat, shiro, berbere pantry notes, and step-by-step recipes for fasting and feast days.",
+              "south-africa":
+                "South African food guide: bobotie, bunny chow, dombolo, braai sides, pantry staples, and home-cook recipes.",
+              egypt:
+                "Egyptian food guide: koshari, ful medames, hawawshi, pantry staples, and step-by-step recipes for home cooks.",
+              senegal:
+                "Senegalese food guide: thieboudienne, chicken yassa, pantry staples, and step-by-step West African rice recipes.",
+              tanzania:
+                "Tanzanian food guide: pilau, urojo, coastal spices, pantry staples, and step-by-step recipes for home cooks.",
+              morocco:
+                "Moroccan food guide: tagine, couscous, harira, ras el hanout pantry notes, and step-by-step recipes.",
+              zambia:
+                "Zambian food guide: nshima, katapa, lumanda greens, pantry staples, and step-by-step relish recipes.",
+            } as Record<string, string>
+          )[canonicalSlug || ""] ||
+          `Cook authentic ${country} dishes: local names, pantry staples, meal structure, festive food and ${recipes.length}+ step-by-step African recipes on LadhaQuest.`
         }
         canonical={`https://www.ladhaquest.com/country/${canonicalSlug}`}
         noIndex={!loading && recipes.length === 0}

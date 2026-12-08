@@ -28,10 +28,10 @@
 export const SEO_PILLARS = [
   {
     path: "/kenyan-recipes",
-    title: "Kenyan Recipes | Traditional Food & Dinner Ideas",
+    title: "Kenyan Food & Recipes: Ugali, Pilau, Nyama Choma",
     description:
-      "Cook authentic Kenyan recipes at home — ugali, nyama choma, chapati, sukuma wiki, and mahamri with steps, tips, and diaspora-friendly swaps.",
-    h1: "Kenyan Recipes: Traditional Food, Street Snacks & Dinner Ideas",
+      "Kenyan food guide with authentic recipes — ugali, nyama choma, chapati, sukuma wiki, and mahamri with steps, tips, and diaspora-friendly swaps.",
+    h1: "Kenyan Food & Recipes: Ugali, Street Snacks & Dinner Ideas",
     keywords:
       "Kenyan recipes, traditional Kenyan food, easy Kenyan recipes, Kenyan dinner ideas, Kenyan street food, ugali recipe Kenya, nyama choma, mahamri, sukuma wiki",
     intro:
@@ -70,10 +70,10 @@ export const SEO_PILLARS = [
     ],
     featuredSlugs: [
       "beef-stew-ugali-kenya",
-      "ugali",
-      "sukuma-wiki",
+      "ugali-kenya",
+      "sukuma-wiki-kenya",
       "kenyan-chapati",
-      "mahamri",
+      "mahamri-kenya",
       "nyama-choma",
     ],
     countrySlug: "kenya",
@@ -172,10 +172,10 @@ export const SEO_PILLARS = [
   },
   {
     path: "/ethiopian-recipes",
-    title: "Ethiopian Recipes | Injera, Doro Wat & Fasting Dishes",
+    title: "Ethiopian Food & Recipes: Injera, Doro Wat",
     description:
-      "Authentic Ethiopian recipes including injera, doro wat, shiro, and vegetarian fasting platters with berbere guidance and substitutions.",
-    h1: "Ethiopian Recipes: Injera, Doro Wat & Vegetarian Wot",
+      "Ethiopian food guide with authentic recipes: injera, doro wat, shiro, and vegetarian fasting platters with berbere guidance and substitutions.",
+    h1: "Ethiopian Food & Recipes: Injera, Doro Wat & Vegetarian Wot",
     keywords:
       "Ethiopian recipes, injera recipe Ethiopian, doro wat, vegan Ethiopian recipes, berbere",
     intro:
@@ -211,10 +211,10 @@ export const SEO_PILLARS = [
   },
   {
     path: "/south-african-recipes",
-    title: "South African Recipes | Braai, Bobotie & Cape Malay",
+    title: "South African Food & Recipes: Braai, Bobotie",
     description:
-      "South African recipes from braai sides and bobotie to bunny chow and Cape Malay curries, with home-cook friendly methods.",
-    h1: "South African Recipes: Braai Classics, Bobotie & Bunny Chow",
+      "South African food guide: braai sides, bobotie, bunny chow and Cape Malay curries, with home-cook friendly methods.",
+    h1: "South African Food & Recipes: Braai Classics, Bobotie & Bunny Chow",
     keywords:
       "South African recipes, bobotie, bunny chow, Cape Malay, braai recipes",
     intro:

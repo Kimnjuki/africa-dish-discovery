@@ -56,7 +56,7 @@ export const RECIPE_SEO_OVERRIDES = {
       "How to make Eritrean alicha: mild turmeric stew with meat or vegetables. Ingredients, simmer method, and injera pairing.",
   },
   "aseeda-sudan": {
-    title: "Sudanese Aseeda (Asida) Recipe | LadhaQuest",
+    title: "Aseeda Recipe — Sudanese Sorghum Porridge",
     description:
       "How to cook Sudanese aseeda (asida): smooth sorghum or wheat porridge with mullah stew, spices, and serving tips.",
   },
@@ -123,9 +123,9 @@ export const RECIPE_SEO_OVERRIDES = {
   },
   // Week 2 page-2 push targets.
   "gurasa-sudan": {
-    title: "Gurasa Recipe — Sudanese Flatbread | LadhaQuest",
+    title: "Gurasa Recipe — Soft Sudanese Flatbread",
     description:
-      "How to make Sudanese gurasa bread: soft wheat flatbread for stews and mullah, with ingredients and pan method.",
+      "How to make Sudanese gurasa: soft wheat flatbread for stews and mullah. Ingredients, pan method, and serving tips.",
   },
   "burukutu-nigeria": {
     title: "Burukutu (Brukutu) Drink Recipe | LadhaQuest",

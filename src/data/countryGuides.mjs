@@ -27,7 +27,7 @@ export const COUNTRY_GUIDES = {
   },
   Ethiopia: {
     intro:
-      "Ethiopian food centres on injera, a sour teff flatbread that doubles as plate and utensil, topped with wot (stews) seasoned with berbere and nitir kibbeh, the spiced clarified butter. Fasting days in the Orthodox calendar produced one of the world's richest vegan repertoires — lentils, split peas, cabbage, collards and beetroot served side by side.",
+      "Ethiopian food centres on injera, a sour teff flatbread that doubles as plate and utensil, topped with wot (stews) seasoned with berbere and nitir kibbeh, the spiced clarified butter. Fasting days in the Orthodox calendar produced one of the world's richest vegan repertoires — lentils, split peas, cabbage, collards and beetroot served side by side. New cooks usually start with injera and one mild stew, then add doro wat when ready for berbere heat.",
     mealStructure: [
       "Breakfast: firfir or chechebsa with tea",
       "Lunch and dinner: a shared injera platter with several wot",
@@ -37,10 +37,17 @@ export const COUNTRY_GUIDES = {
     festive:
       "Meskel, Timkat and Easter (Fasika) are marked with doro wot simmered for hours with hard-boiled eggs, kitfo for honoured guests, and tej, the honey wine, poured from berele flasks.",
     flavours: ["berbere", "nitir kibbeh", "teff", "korerima", "mitmita"],
+    startHere: [
+      { name: "Injera", slug: "injera" },
+      { name: "Doro wat", slug: "doro-wat-ethiopia" },
+      { name: "Shiro wot", slug: "shiro-wot-ethiopia" },
+    ],
+    shopAbroad:
+      "Look for teff flour (or a teff blend), berbere, niter kibbeh or clarified butter, and dried chickpea flour for shiro. Mitmita and korerima are worth seeking for authentic heat.",
   },
   Morocco: {
     intro:
-      "Moroccan cuisine sits where Amazigh, Andalusian, Arab and Saharan cooking meet: slow tagines balancing salt and sweet, couscous steamed three times, and preserved lemon, saffron and ras el hanout carrying the aroma. Bread (khobz) is the utensil at almost every table.",
+      "Moroccan cuisine sits where Amazigh, Andalusian, Arab and Saharan cooking meet: slow tagines balancing salt and sweet, couscous steamed three times, and preserved lemon, saffron and ras el hanout carrying the aroma. Bread (khobz) is the utensil at almost every table. Start with a weeknight tagine or harira, then graduate to Friday couscous.",
     mealStructure: [
       "Breakfast: msemen, baghrir or harcha with amlou, honey and mint tea",
       "Lunch: the main meal — tagine or couscous, always with bread",
@@ -50,6 +57,13 @@ export const COUNTRY_GUIDES = {
     festive:
       "Ramadan evenings open with harira, chebakia and dates. Eid al-Adha brings mechoui and offal tagines; weddings serve pastilla, mrouzia and a whole lamb.",
     flavours: ["ras el hanout", "preserved lemon", "saffron", "argan oil", "cumin"],
+    startHere: [
+      { name: "Couscous", slug: "couscous-morocco" },
+      { name: "Harira", slug: "harira" },
+      { name: "Tagine", slug: "tagine" },
+    ],
+    shopAbroad:
+      "Stock ras el hanout, preserved lemons, couscous (medium), saffron or turmeric, and cumin. A heavy pot with a tight lid stands in for a clay tagine at home.",
   },
   Ghana: {
     intro:
@@ -74,7 +88,7 @@ export const COUNTRY_GUIDES = {
   },
   Kenya: {
     intro:
-      "Kenyan food ranges from ugali and sukuma wiki on the highlands to Swahili coastal cooking built on coconut milk, tamarind and pilau spice. Nyama choma — slow-grilled goat with kachumbari — is the national social meal.",
+      "Kenyan food ranges from ugali and sukuma wiki on the highlands to Swahili coastal cooking built on coconut milk, tamarind and pilau spice. Nyama choma — slow-grilled goat with kachumbari — is the national social meal. Beginners should cook ugali with sukuma wiki first, then add pilau or nyama choma for weekends.",
     mealStructure: [
       "Breakfast: uji or chai with mandazi",
       "Lunch: ugali with sukuma wiki, githeri, or pilau at the coast",
@@ -84,10 +98,18 @@ export const COUNTRY_GUIDES = {
     festive:
       "Christmas and weddings bring pilau, biryani and whole roast goat; coastal Eid tables serve mahamri, mbaazi and viazi karai.",
     flavours: ["coconut milk", "tamarind", "pilau masala", "coriander", "royco-style stews"],
+    startHere: [
+      { name: "Ugali", slug: "ugali-kenya" },
+      { name: "Sukuma wiki", slug: "sukuma-wiki-kenya" },
+      { name: "Nyama choma", slug: "nyama-choma" },
+      { name: "Pilau", slug: "pilau-kenya" },
+    ],
+    shopAbroad:
+      "Maize meal (fine white), collard greens or kale for sukuma, pilau masala or garam masala, and coconut milk cover most weeknight Kenyan cooking. Goat can be swapped for beef or chicken for nyama choma practice.",
   },
   "South Africa": {
     intro:
-      "South African cooking layers Khoisan, Nguni, Cape Malay, Indian and Afrikaner traditions: braai over coals, potjiekos in cast iron, samp and beans, bunny chow in Durban and bobotie with its custard top at the Cape.",
+      "South African cooking layers Khoisan, Nguni, Cape Malay, Indian and Afrikaner traditions: braai over coals, potjiekos in cast iron, samp and beans, bunny chow in Durban and bobotie with its custard top at the Cape. Start with bobotie or bunny chow, then explore pap sides and braai accompaniments.",
     mealStructure: [
       "Breakfast: mealie pap with milk and sugar, or a full fry-up",
       "Lunch: bunny chow, gatsby, boerewors roll",
@@ -97,6 +119,34 @@ export const COUNTRY_GUIDES = {
     festive:
       "Heritage Day (National Braai Day), Christmas and weddings feature whole-lamb spit braais, umngqusho, denningvleis and koeksisters or malva pudding to close.",
     flavours: ["braai spice", "Cape Malay curry", "apricot jam", "chakalaka", "rooibos"],
+    startHere: [
+      { name: "Bobotie", slug: "bobotie" },
+      { name: "Bunny chow", slug: "bunny-chow" },
+      { name: "Dombolo", slug: "dombolo-steamed-south-africa" },
+      { name: "Isijingi", slug: "isijingi-south-africa" },
+    ],
+    shopAbroad:
+      "Curry powder or Cape Malay spice, apricot jam, vinegar, and maize meal cover bobotie and pap. Loaves for bunny chow are ordinary bakery bread; chakalaka loves canned beans and chili.",
+  },
+  Zambia: {
+    intro:
+      "Zambian cooking is nshima-centred: a firm maize swallow eaten with relish (ndiwo) of greens, beans, fish or groundnut stews. Katapa (cassava leaves) and wild mushrooms such as tente mark seasonal kitchens from the Copperbelt to the Luangwa.",
+    mealStructure: [
+      "Breakfast: leftover nshima or tea with bread",
+      "Lunch: nshima with greens, beans, or kapenta",
+      "Dinner: lighter stews or the same pot stretched further",
+      "Weekend: grilled fish or chicken with nshima",
+    ],
+    festive:
+      "Independence gatherings and weddings pile nshima high with chicken, goat and several relishes; fishing communities celebrate with fresh bream.",
+    flavours: ["maize meal", "groundnut", "dried fish", "tomato-onion base", "wild greens"],
+    startHere: [
+      { name: "Nshima", slug: "nshima-zambia" },
+      { name: "Katapa", slug: "katapa-zambia" },
+      { name: "Lumanda", slug: "lumanda-zambia" },
+    ],
+    shopAbroad:
+      "Fine white maize meal for nshima, peanut butter or groundnuts for relish, dried fish or smoked paprika as a stand-in, and cassava leaves (or spinach) for katapa-style greens.",
   },
   Algeria: {
     intro:
@@ -139,7 +189,7 @@ export const COUNTRY_GUIDES = {
   },
   Tanzania: {
     intro:
-      "Tanzanian food spans highland ugali kitchens and Swahili coastal pilau: coconut milk, cloves and cinnamon on the coast, beans and greens inland, and nyama choma shared at weekend gatherings.",
+      "Tanzanian food spans highland ugali kitchens and Swahili coastal pilau: coconut milk, cloves and cinnamon on the coast, beans and greens inland, and nyama choma shared at weekend gatherings. Coast cooks should start with pilau or urojo; inland kitchens begin with ugali and a simple stew.",
     mealStructure: [
       "Breakfast: uji or chai with chapati or mandazi",
       "Lunch: ugali with beans, greens, or fish stew",
@@ -149,10 +199,17 @@ export const COUNTRY_GUIDES = {
     festive:
       "Eid and weddings on the coast bring biryani and pilau; inland celebrations feature goat, ugali and shared banana beer or soda.",
     flavours: ["coconut milk", "clove", "cardamom", "pilau masala", "chili"],
+    startHere: [
+      { name: "Pilau", slug: "pilau-tanzania" },
+      { name: "Urojo (Zanzibar mix)", slug: "urojo-tanzania" },
+      { name: "Nyama choma", slug: "nyama-choma" },
+    ],
+    shopAbroad:
+      "Pilau masala or whole spices (cumin, cardamom, cinnamon, cloves), coconut milk, and maize meal cover most Tanzanian home cooking. For urojo, potatoes, chickpea flour, and tamarind paste are the diaspora shortcuts.",
   },
   Egypt: {
     intro:
-      "Egyptian food is ancient and grain-first: ful medames simmered overnight, koshari layering rice, lentils and pasta, and molokhia cooked to a green velvet. Baladi bread accompanies nearly everything.",
+      "Egyptian food is ancient and grain-first: ful medames simmered overnight, koshari layering rice, lentils and pasta, and molokhia cooked to a green velvet. Baladi bread accompanies nearly everything. Begin with ful or koshari, then try hawawshi for a street-food night.",
     mealStructure: [
       "Breakfast: ful medames and taameya with baladi bread",
       "Lunch: the main meal — molokhia, mahshi or koshari",
@@ -162,10 +219,17 @@ export const COUNTRY_GUIDES = {
     festive:
       "Ramadan iftar begins with dates and qamar al-din; Eid brings fattah with lamb and kahk biscuits. Sham El-Nessim is celebrated with fesikh and spring onions.",
     flavours: ["cumin", "coriander", "garlic and dried mint", "tahina", "dukkah"],
+    startHere: [
+      { name: "Koshari", slug: "koshari" },
+      { name: "Ful medames", slug: "ful-medames" },
+      { name: "Hawawshi", slug: "classic-beef-hawawshi" },
+    ],
+    shopAbroad:
+      "Dried fava beans, short pasta, brown lentils, rice, and cumin build koshari and ful. Pita or baladi-style flatbread and a hot tomato-garlic sauce finish most Egyptian plates.",
   },
   Senegal: {
     intro:
-      "Senegalese cooking gave West Africa its rice canon: thieboudienne, the national dish of broken rice, fish and tamarind-stuffed vegetables, plus yassa's onion-and-lime lift and mafe's groundnut richness.",
+      "Senegalese cooking gave West Africa its rice canon: thieboudienne, the national dish of broken rice, fish and tamarind-stuffed vegetables, plus yassa's onion-and-lime lift and mafe's groundnut richness. Start with chicken yassa, then attempt thieboudienne when you have a wide pot.",
     mealStructure: [
       "Breakfast: fondé or bouye porridge, bread with chocolate spread",
       "Lunch: one communal bowl — thieboudienne, yassa or mafe",
@@ -175,6 +239,12 @@ export const COUNTRY_GUIDES = {
     festive:
       "Tabaski (Eid al-Adha) means grilled ram and onion yassa; Korité brings lakh, and weddings serve thiakry for dessert.",
     flavours: ["yet and guedj (fermented seafood)", "tamarind", "groundnut", "lime", "nététou"],
+    startHere: [
+      { name: "Thieboudienne", slug: "thieboudienne" },
+      { name: "Chicken yassa", slug: "chicken-yassa-senegal" },
+    ],
+    shopAbroad:
+      "Broken rice or jasmine rice, tamarind paste, mustard and lime for yassa, groundnut paste for mafe, and dried hibiscus for bissap. Smoked fish or anchovy paste can stand in for fermented seafood depth.",
   },
   Madagascar: {
     intro:

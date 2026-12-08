@@ -14,7 +14,9 @@
     "schema: url_redirects + dish_aliases + recipes.slug unique (when clean)",
     "T-A2 non-ASCII recipe URLs 301 to ASCII canonicals (46 pairs); sitemap + nginx updated",
     "T-C1 Nigeria/Ghana/West Africa hub title+start-here+shop-abroad pass",
-    "R0-1 GTM-WJT5WCDB + GA4 G-82JR8W491W defaults behind consent"
+    "R0-1 GTM-WJT5WCDB + GA4 G-82JR8W491W defaults behind consent",
+    "T-C1 remaining priority hubs: Kenya, Ethiopia, SA, Egypt, Senegal, Tanzania, Morocco, Zambia",
+    "U-2 Cook Mode metric/US toggle + checklist persistence + 0.5x–4x servings"
   ],
   "requires_ops": [
     "GTM-WJT5WCDB and GA4 G-82JR8W491W load after analytics consent; set VITE_GTM_ID or VITE_GA_MEASUREMENT_ID only to override",
