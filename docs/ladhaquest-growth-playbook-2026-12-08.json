@@ -9,6 +9,8 @@
     "T-A2 exclude all *-egypt-mina from sitemaps; noIndex orphan mina recipes",
     "T-B1 additional striking-distance title/meta overrides + ugali-vs-fufu rewrite",
     "T-B4 / R1-6 comparison guides: ugali table + jollof-by-country, injera-vs-canjeero-vs-lahoh, mandazi-vs-puff-puff-vs-magwinya",
+    "T-B2 recipeCuisine includes African; aggregateRating only at 5+ real reviews; dateModified",
+    "U-1 Jump to recipe + B-2 plain-language verification badge",
     "schema: url_redirects + dish_aliases + recipes.slug unique (when clean)"
   ],
   "requires_ops": [

@@ -72,10 +72,12 @@ export interface CookableRecipe {
   carbs?: number | null;
   fats?: number | null;
   verification_status?: string | null;
+  is_verified_authentic?: boolean | null;
   safety_notes?: string | null;
   item_type?: string | null;
   heat_level?: number | null;
   created_at?: string | null;
+  updated_at?: string | null;
   cultural_significance?: string | null;
   cultural_sources?: unknown;
   history_sources?: unknown;

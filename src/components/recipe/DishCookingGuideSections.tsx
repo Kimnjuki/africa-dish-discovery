@@ -186,7 +186,7 @@ export function DishCookingGuideSections({ page }: { page: DishCookingPage }) {
         </Card>
       )}
 
-      <Card>
+      <Card id="method">
         <CardHeader>
           <CardTitle>Method preview</CardTitle>
         </CardHeader>

@@ -53,7 +53,8 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
-import { Clock, Users, ChefHat, Utensils, Lightbulb, Globe2, Minus, Plus, HelpCircle } from "lucide-react";
+import { Clock, Users, ChefHat, Utensils, Lightbulb, Globe2, Minus, Plus, HelpCircle, ShieldCheck } from "lucide-react";
+import { verificationLabel } from "@/lib/verificationLabel";
 import { withParsedRecipeFields, type CookableRecipe } from "@/types/content";
 import { cacheRecipe, getCachedRecipes, isBrowserOffline } from "@/lib/offlineStore";
 import { trackRecipeView } from "@/lib/recentlyViewed";
@@ -449,6 +450,7 @@ const RecipeDetail = () => {
             local_names: localNames,
             ethnic_group: ethnicGroup,
             created_at: recipe.created_at,
+            updated_at: recipe.updated_at,
             slug: recipe.slug || slug,
             calories: recipe.calories,
             protein: recipe.protein,
@@ -506,6 +508,19 @@ const RecipeDetail = () => {
                     {regionName && <Badge variant="outline">{regionName}</Badge>}
                     {recipe.continent && <Badge variant="outline">{recipe.continent}</Badge>}
                     {recipe.category && <Badge variant="outline">{recipe.category}</Badge>}
+                    {(() => {
+                      const verification = verificationLabel(
+                        recipe.verification_status,
+                        recipe.is_verified_authentic
+                      );
+                      if (!verification) return null;
+                      return (
+                        <Badge variant="outline" className="gap-1" title={verification.detail}>
+                          <ShieldCheck className="h-3 w-3" />
+                          {verification.label}
+                        </Badge>
+                      );
+                    })()}
                     {ratingSummary && ratingSummary.count > 0 && (
                       <Badge variant="outline">
                         ★ {ratingSummary.average.toFixed(1)} ({ratingSummary.count})
@@ -562,6 +577,19 @@ const RecipeDetail = () => {
                   />
                   <div className="flex flex-wrap gap-2">
                     <Button variant="hero" className="h-12 hover:scale-100" onClick={() => setCookMode(true)}><Utensils className="mr-2 h-4 w-4" />Start cooking</Button>
+                    <Button variant="outline" className="h-12" asChild>
+                      <a
+                        href="#method"
+                        onClick={() =>
+                          track(EVENTS.JUMP_TO_RECIPE, {
+                            recipe_id: recipe.id,
+                            device: window.innerWidth < 768 ? "mobile" : "desktop",
+                          })
+                        }
+                      >
+                        Jump to recipe
+                      </a>
+                    </Button>
                     <Button variant="outline" className="hidden h-12 sm:inline-flex" onClick={() => setCooking(true)}>Full guide</Button>
                     <Button asChild variant="outline" className="h-12">
                       <a href="#reviews">I made this</a>
@@ -585,7 +613,7 @@ const RecipeDetail = () => {
                       <PrintRecipeButton recipe={recipe} servingMultiplier={mult} />
                     </div>
                   </div>
-                  <RecipeTrustNotice verificationStatus={recipe.verification_status} safetyNotes={recipe.safety_notes} itemType={recipe.item_type} className="mt-4" />
+                  <RecipeTrustNotice verificationStatus={recipe.verification_status} isVerifiedAuthentic={recipe.is_verified_authentic} safetyNotes={recipe.safety_notes} itemType={recipe.item_type} className="mt-4" />
                   <RecipeRecordStatus
                     hasPhoto={Boolean(recipe.image_url)}
                     localNameCount={localNames.length}
@@ -653,7 +681,7 @@ const RecipeDetail = () => {
                     <DishCookingGuideSections page={dishCooking} />
                   ) : (
                     <>
-                      <Card>
+                      <Card id="method">
                         <CardHeader><CardTitle>Method</CardTitle></CardHeader>
                         <CardContent>
                           {steps.length ? (

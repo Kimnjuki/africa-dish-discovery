@@ -26,6 +26,7 @@ import {
 import { canonicalRecipeSlug } from "../src/lib/recipeSlugAliases.mjs";
 import { getCountryGuide } from "../src/data/countryGuides.mjs";
 import { collectAlternateNames } from "../src/lib/localDishNames.mjs";
+import { recipeCuisineValues, schemaAggregateRating } from "../src/lib/recipeSchemaPolicy.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = resolve(__dirname, "..");
@@ -406,7 +407,7 @@ function injectMeta(html, recipeRaw, rating = null) {
     name: recipe.name,
     description,
     image: images,
-    recipeCuisine: recipe.cuisine_type || recipe.country || "African",
+    recipeCuisine: recipeCuisineValues(recipe),
     recipeCategory: recipe.category || "Main Course",
     recipeYield: `${recipe.servings || 4} servings`,
     ...(prepTime ? { prepTime } : {}),
@@ -436,17 +437,9 @@ function injectMeta(html, recipeRaw, rating = null) {
   const nutrition = buildRecipeNutrition(recipe);
   if (nutrition) schema.nutrition = nutrition;
 
-  // Only emit aggregateRating from real community reviews — never invent scores.
-  if (rating && rating.count > 0 && rating.average > 0) {
-    schema.aggregateRating = {
-      "@type": "AggregateRating",
-      ratingValue: Number(rating.average.toFixed(2)),
-      ratingCount: rating.count,
-      reviewCount: rating.count,
-      bestRating: 5,
-      worstRating: 1,
-    };
-  }
+  // Real reviews only, and only once there are enough to be a rating (not one vote).
+  const aggregateRating = schemaAggregateRating(rating);
+  if (aggregateRating) schema.aggregateRating = aggregateRating;
 
   // Only emit Recipe.video from a real video_url — never invent embeds for SEO.
   const video = buildRecipeVideoObject({

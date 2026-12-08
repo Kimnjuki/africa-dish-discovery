@@ -5,6 +5,7 @@ import { buildRecipeKeywords } from "@/lib/recipeSchemaKeywords";
 import { buildRecipeNutrition } from "@/lib/recipeSchemaNutrition";
 import { resolveRecipeTimes, toIsoDuration } from "@/lib/recipeSchemaTimes";
 import { buildRecipeVideoObject } from "@/lib/recipeSchemaVideo";
+import { recipeCuisineValues, schemaAggregateRating } from "@/lib/recipeSchemaPolicy.mjs";
 
 export interface RecipeSchemaRating {
   average: number;
@@ -43,6 +44,7 @@ interface RecipeSchemaProps {
     local_names?: string[] | null;
     ethnic_group?: string | null;
     created_at?: string | null;
+    updated_at?: string | null;
     slug?: string | null;
     calories?: number | null;
     protein?: number | null;
@@ -146,11 +148,12 @@ export const RecipeSchema = ({
         url: siteOrigin,
       },
       datePublished: recipe.created_at || undefined,
+      dateModified: recipe.updated_at || recipe.created_at || undefined,
       description:
         recipe.summary ||
         recipe.brief_description ||
         `Authentic ${recipe.country || "African"} recipe for ${recipe.name}`,
-      recipeCuisine: recipe.cuisine_type || recipe.country || "African",
+      recipeCuisine: recipeCuisineValues(recipe),
       recipeCategory: recipe.category || "Main Course",
       keywords: buildRecipeKeywords(recipe),
       ...(alternateName.length ? { alternateName } : {}),
@@ -195,16 +198,8 @@ export const RecipeSchema = ({
       mainEntityOfPage: slug ? `${siteOrigin}/recipe/${slug}` : undefined,
     };
 
-    if (rating && rating.count > 0 && rating.average > 0) {
-      schema.aggregateRating = {
-        "@type": "AggregateRating",
-        ratingValue: Number(rating.average.toFixed(2)),
-        ratingCount: rating.count,
-        reviewCount: rating.count,
-        bestRating: 5,
-        worstRating: 1,
-      };
-    }
+    const aggregateRating = schemaAggregateRating(rating);
+    if (aggregateRating) schema.aggregateRating = aggregateRating;
 
     const video = buildRecipeVideoObject({
       videoUrl: recipe.video_url,
