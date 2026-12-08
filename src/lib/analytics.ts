@@ -58,6 +58,9 @@ export type EventName = (typeof EVENTS)[keyof typeof EVENTS];
 
 const COOKIE_PREFERENCES_KEY = "ladhaquest_cookie_preferences";
 
+/** Public container. Override with VITE_GTM_ID if the container changes. */
+const DEFAULT_GTM_ID = "GTM-WJT5WCDB";
+
 type AnalyticsEnv = {
   VITE_GTM_ID?: string;
   VITE_GA_MEASUREMENT_ID?: string;
@@ -103,14 +106,24 @@ export function ensureAnalyticsTags(): void {
     if (tagsInjected) return;
 
     const { VITE_GTM_ID, VITE_GA_MEASUREMENT_ID, VITE_PLAUSIBLE_DOMAIN } = env();
-    const gtmId = String(VITE_GTM_ID || "").trim();
+    const gtmId = String(VITE_GTM_ID || "").trim() || DEFAULT_GTM_ID;
     const gaId = String(VITE_GA_MEASUREMENT_ID || "").trim();
     const plausibleDomain = String(VITE_PLAUSIBLE_DOMAIN || "").trim();
 
-    ensureDataLayer();
+    const dataLayer = ensureDataLayer();
+    const w = window as unknown as {
+      gtag?: (...args: unknown[]) => void;
+      dataLayer?: unknown[];
+    };
+    w.gtag =
+      w.gtag ||
+      function gtag(...args: unknown[]) {
+        w.dataLayer?.push(args);
+      };
 
     if (gtmId && !document.getElementById("lq-gtm")) {
-      ensureDataLayer().push({ "gtm.start": Date.now(), event: "gtm.js" });
+      dataLayer.push({ "gtm.start": Date.now(), event: "gtm.js" });
+      w.gtag("js", new Date());
       const s = document.createElement("script");
       s.id = "lq-gtm";
       s.async = true;
@@ -124,17 +137,8 @@ export function ensureAnalyticsTags(): void {
       s.async = true;
       s.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(gaId)}`;
       document.head.appendChild(s);
-      ensureDataLayer().push(["js", new Date()]);
-      ensureDataLayer().push(["config", gaId, { anonymize_ip: true }]);
-      const w = window as unknown as {
-        gtag?: (...args: unknown[]) => void;
-        dataLayer?: unknown[];
-      };
-      w.gtag =
-        w.gtag ||
-        function gtag(...args: unknown[]) {
-          w.dataLayer?.push(args);
-        };
+      w.gtag("js", new Date());
+      w.gtag("config", gaId, { anonymize_ip: true });
     }
 
     if (plausibleDomain && !document.getElementById("lq-plausible")) {
