@@ -554,3 +554,25 @@ const summary = {
 
 writeFileSync(resolve(publicDir, "sitemap-manifest.json"), JSON.stringify(summary, null, 2));
 console.log(JSON.stringify(summary, null, 2));
+
+// Guard: never ship redirect losers or empty redirect-class sitemaps.
+const shippedRecipes = readFileSync(resolve(publicDir, "sitemap-recipes.xml"), "utf8");
+const leaked = [...RECIPE_EXCLUDE_SLUGS].filter((slug) =>
+  shippedRecipes.includes(`/recipe/${slug}<`)
+);
+if (leaked.length) {
+  throw new Error(
+    `generate-sitemaps: sitemap-recipes.xml still contains excluded slugs: ${leaked.join(", ")}`
+  );
+}
+for (const name of ["sitemap-dishes.xml", "sitemap-stories.xml", "sitemap-facets.xml"]) {
+  if (existsSync(resolve(publicDir, name))) {
+    throw new Error(`generate-sitemaps: unexpected empty redirect-class file still present: ${name}`);
+  }
+}
+const shippedIndex = readFileSync(resolve(publicDir, "sitemap.xml"), "utf8");
+for (const name of ["sitemap-dishes.xml", "sitemap-stories.xml", "sitemap-facets.xml"]) {
+  if (shippedIndex.includes(name)) {
+    throw new Error(`generate-sitemaps: sitemap index still advertises ${name}`);
+  }
+}
