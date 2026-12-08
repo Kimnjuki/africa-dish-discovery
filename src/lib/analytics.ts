@@ -1,5 +1,5 @@
 /**
- * LadhaQuest analytics helper (S1-13).
+ * LadhaQuest analytics helper.
  *
  * Respects cookie consent: reads `ladhaquest_cookie_preferences` from
  * localStorage. Only fires when `analytics === true`.
@@ -10,16 +10,21 @@
  *  - window.dataLayer  (GTM / GA4)
  *  - window.plausible  (Plausible Analytics)
  *
+ * Tags are injected only after consent via ensureAnalyticsTags().
  * Never throws — analytics must not break the user experience.
  */
 
-/** Blueprint event name constants. */
+/** Blueprint + growth-playbook event name constants. */
 export const EVENTS = {
   SEARCH_PERFORMED: "search_performed",
   SEARCH_ZERO_RESULT: "search_zero_result",
   FILTER_APPLIED: "filter_applied",
   RECIPE_VIEWED: "recipe_viewed",
   RECIPE_SAVED: "recipe_saved",
+  JUMP_TO_RECIPE: "jump_to_recipe",
+  SCALE_SERVINGS: "scale_servings",
+  TOGGLE_UNITS: "toggle_units",
+  PLAY_PRONUNCIATION: "play_pronunciation",
   SUBSTITUTION_REQUESTED: "substitution_requested",
   SUBSTITUTION_VIEWED: "substitution_viewed",
   SUBSTITUTION_ACCEPT: "substitution_accept",
@@ -30,7 +35,11 @@ export const EVENTS = {
   COOK_MODE_COMPLETED: "cook_mode_completed",
   COMPLETE_DISH: "complete_dish",
   PLAN_CREATED: "plan_created",
+  ADD_TO_SHOPPING_LIST: "add_to_shopping_list",
   SHOPPING_LIST_EXPORTED: "shopping_list_exported",
+  NEWSLETTER_SIGNUP: "newsletter_signup",
+  SHARE: "share",
+  EARN_STAMP: "earn_stamp",
   CREATOR_SUBMISSION_STARTED: "creator_submission_started",
   CREATOR_SUBMISSION_PUBLISHED: "creator_submission_published",
   AFFILIATE_CLICK: "affiliate_click",
@@ -49,6 +58,21 @@ export type EventName = (typeof EVENTS)[keyof typeof EVENTS];
 
 const COOKIE_PREFERENCES_KEY = "ladhaquest_cookie_preferences";
 
+type AnalyticsEnv = {
+  VITE_GTM_ID?: string;
+  VITE_GA_MEASUREMENT_ID?: string;
+  VITE_PLAUSIBLE_DOMAIN?: string;
+  DEV?: boolean;
+};
+
+function env(): AnalyticsEnv {
+  try {
+    return ((import.meta as { env?: AnalyticsEnv }).env || {}) as AnalyticsEnv;
+  } catch {
+    return {};
+  }
+}
+
 function isAnalyticsConsented(): boolean {
   try {
     const raw = localStorage.getItem(COOKIE_PREFERENCES_KEY);
@@ -60,6 +84,94 @@ function isAnalyticsConsented(): boolean {
   }
 }
 
+function ensureDataLayer(): unknown[] {
+  const w = window as unknown as { dataLayer?: unknown[] };
+  if (!Array.isArray(w.dataLayer)) w.dataLayer = [];
+  return w.dataLayer;
+}
+
+let tagsInjected = false;
+
+/**
+ * Inject GTM / gtag / Plausible only after analytics consent.
+ * Safe to call repeatedly; no-ops when IDs are unset or already loaded.
+ */
+export function ensureAnalyticsTags(): void {
+  try {
+    if (typeof window === "undefined" || typeof document === "undefined") return;
+    if (!isAnalyticsConsented()) return;
+    if (tagsInjected) return;
+
+    const { VITE_GTM_ID, VITE_GA_MEASUREMENT_ID, VITE_PLAUSIBLE_DOMAIN } = env();
+    const gtmId = String(VITE_GTM_ID || "").trim();
+    const gaId = String(VITE_GA_MEASUREMENT_ID || "").trim();
+    const plausibleDomain = String(VITE_PLAUSIBLE_DOMAIN || "").trim();
+
+    ensureDataLayer();
+
+    if (gtmId && !document.getElementById("lq-gtm")) {
+      ensureDataLayer().push({ "gtm.start": Date.now(), event: "gtm.js" });
+      const s = document.createElement("script");
+      s.id = "lq-gtm";
+      s.async = true;
+      s.src = `https://www.googletagmanager.com/gtm.js?id=${encodeURIComponent(gtmId)}`;
+      document.head.appendChild(s);
+    }
+
+    if (gaId && !document.getElementById("lq-gtag")) {
+      const s = document.createElement("script");
+      s.id = "lq-gtag";
+      s.async = true;
+      s.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(gaId)}`;
+      document.head.appendChild(s);
+      ensureDataLayer().push(["js", new Date()]);
+      ensureDataLayer().push(["config", gaId, { anonymize_ip: true }]);
+      const w = window as unknown as {
+        gtag?: (...args: unknown[]) => void;
+        dataLayer?: unknown[];
+      };
+      w.gtag =
+        w.gtag ||
+        function gtag(...args: unknown[]) {
+          w.dataLayer?.push(args);
+        };
+    }
+
+    if (plausibleDomain && !document.getElementById("lq-plausible")) {
+      const s = document.createElement("script");
+      s.id = "lq-plausible";
+      s.defer = true;
+      s.dataset.domain = plausibleDomain;
+      s.src = "https://plausible.io/js/script.js";
+      document.head.appendChild(s);
+    }
+
+    tagsInjected = Boolean(gtmId || gaId || plausibleDomain);
+  } catch {
+    // Never throw.
+  }
+}
+
+/** Remove injected tags when consent is withdrawn (best-effort). */
+export function teardownAnalyticsTags(): void {
+  try {
+    ["lq-gtm", "lq-gtag", "lq-plausible"].forEach((id) => {
+      document.getElementById(id)?.remove();
+    });
+    tagsInjected = false;
+  } catch {
+    // ignore
+  }
+}
+
+/**
+ * Apply consent change: load tags when analytics is on, tear down when off.
+ */
+export function syncAnalyticsConsent(analyticsEnabled: boolean): void {
+  if (analyticsEnabled) ensureAnalyticsTags();
+  else teardownAnalyticsTags();
+}
+
 /**
  * Track an analytics event.
  *
@@ -68,31 +180,34 @@ function isAnalyticsConsented(): boolean {
  */
 export function track(event: string, props?: Record<string, unknown>): void {
   try {
-    const isDev =
-      typeof import.meta !== "undefined" && (import.meta as { env?: { DEV?: boolean } }).env?.DEV;
+    const isDev = Boolean(env().DEV);
 
     if (isDev) {
-      // Always log in dev for debugging visibility.
       console.debug("[analytics]", event, props);
     }
 
     if (!isAnalyticsConsented()) return;
 
+    ensureAnalyticsTags();
+
     const payload = { event, ...props };
 
-    // Google Tag Manager / GA4
     type WithDataLayer = { dataLayer?: unknown[] };
     if (typeof window !== "undefined" && Array.isArray((window as unknown as WithDataLayer).dataLayer)) {
       ((window as unknown as WithDataLayer).dataLayer as unknown[]).push(payload);
     }
 
-    // Plausible Analytics
     type WithPlausible = { plausible?: (e: string, o?: { props?: Record<string, unknown> }) => void };
     if (
       typeof window !== "undefined" &&
       typeof (window as unknown as WithPlausible).plausible === "function"
     ) {
       (window as unknown as WithPlausible).plausible!(event, props ? { props } : undefined);
+    }
+
+    type WithGtag = { gtag?: (...args: unknown[]) => void };
+    if (typeof window !== "undefined" && typeof (window as unknown as WithGtag).gtag === "function") {
+      (window as unknown as WithGtag).gtag!("event", event, props || {});
     }
   } catch {
     // Never throw — analytics must not break the app.

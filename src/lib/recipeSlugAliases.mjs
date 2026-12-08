@@ -67,6 +67,14 @@ const loserToWinner = new Map(RECIPE_ALIAS_PAIRS);
 /** Slugs that must not appear in sitemaps (losers). */
 export const RECIPE_SITEMAP_EXCLUDES = new Set(RECIPE_ALIAS_PAIRS.map(([loser]) => loser));
 
+/** True when slug is a cookbook import artefact that should not be indexable. */
+export function isEgyptMinaSlug(slug) {
+  return String(slug || "")
+    .trim()
+    .toLowerCase()
+    .endsWith("-egypt-mina");
+}
+
 /**
  * @param {string} slug
  * @returns {string} canonical recipe slug

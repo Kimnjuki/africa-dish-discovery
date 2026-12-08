@@ -82,6 +82,8 @@ const Install = () => {
         title="Install LadhaQuest App | Offline African Recipes"
         description="Install LadhaQuest on your device for offline access to authentic African recipes. Works without internet connection."
         keywords="install app, pwa, offline recipes, african cooking app"
+        canonical="https://www.ladhaquest.com/install"
+        noIndex
       />
       
       <Navigation />

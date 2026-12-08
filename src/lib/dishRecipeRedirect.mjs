@@ -1,7 +1,11 @@
 /**
  * Resolve a dish encyclopedia slug/row to the canonical recipe slug.
  * Exact slug first, then dish_id, name (+ country), then unique slug-stem match.
+ * Results are passed through recipe alias canonicalisation so dish shells never
+ * land on *-egypt-mina losers when a cleaner slug exists.
  */
+
+import { canonicalRecipeSlug } from "./recipeSlugAliases.mjs";
 
 const GEO_SUFFIXES = [
   "-s-o-tom-and-pr-ncipe",
@@ -176,23 +180,27 @@ export function resolveDishRecipeSlug(dish, indexes) {
   if (!dish?.slug || !indexes) return null;
   const { bySlug, byName, byDishId, byStem } = indexes;
 
-  if (bySlug.has(dish.slug)) return bySlug.get(dish.slug);
+  let resolved = null;
 
-  if (dish.id && byDishId.has(String(dish.id))) {
-    return byDishId.get(String(dish.id));
+  if (bySlug.has(dish.slug)) resolved = bySlug.get(dish.slug);
+  else if (dish.id && byDishId.has(String(dish.id))) {
+    resolved = byDishId.get(String(dish.id));
+  } else {
+    const n = normalizeDishName(dish.name);
+    if (n && byName.has(n)) {
+      resolved = pickByCountry(byName.get(n), dish.country);
+    }
+    if (!resolved) {
+      const stem = stemDishSlug(dish.slug);
+      if (stem && byStem.has(stem)) {
+        resolved = pickByCountry(byStem.get(stem), dish.country);
+      }
+    }
   }
 
-  const n = normalizeDishName(dish.name);
-  if (n && byName.has(n)) {
-    const picked = pickByCountry(byName.get(n), dish.country);
-    if (picked) return picked;
-  }
-
-  const stem = stemDishSlug(dish.slug);
-  if (stem && byStem.has(stem)) {
-    const picked = pickByCountry(byStem.get(stem), dish.country);
-    if (picked) return picked;
-  }
-
-  return null;
+  if (!resolved) return null;
+  const canon = canonicalRecipeSlug(resolved);
+  // Only swap to alias winner when that slug exists in the recipe catalog.
+  if (canon !== resolved && bySlug.has(canon)) return canon;
+  return resolved;
 }

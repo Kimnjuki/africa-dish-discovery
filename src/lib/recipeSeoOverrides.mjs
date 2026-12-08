@@ -179,6 +179,47 @@ export const RECIPE_SEO_OVERRIDES = {
     description:
       "Seychellois bourgeois grillé: grilled red snapper (bourgeois) with Creole seasoning. Island fish recipe step by step.",
   },
+  // Striking-distance CTR wave (GSC pos 4–12 / page-two).
+  "mhandire-zimbabwe": {
+    title: "Mhandire Recipe — Zimbabwe | LadhaQuest",
+    description:
+      "What is mhandire? Zimbabwean dish with ingredients, cooking method, and how it is served with sadza.",
+  },
+  "kaiings-south-africa": {
+    title: "Kaiings Recipe — South African Crackling | LadhaQuest",
+    description:
+      "South African kaiings (pork crackling): how to render and crisp kaiings, seasoning tips, and serving ideas.",
+  },
+  "banku-okro-stew-ghana": {
+    title: "Banku with Okro Stew — Ghana Recipe | LadhaQuest",
+    description:
+      "Ghanaian banku and okro stew: fermented corn dough with okra soup. Ingredients, method, and pepper tips.",
+  },
+  "pepe-soup-nigeria": {
+    title: "Pepe Soup Recipe — Nigerian Pepper Soup | LadhaQuest",
+    description:
+      "Nigerian pepe (pepper) soup: spicy aromatic broth with meat or fish. Ingredients, spice mix, and method.",
+  },
+  "prego-no-pão-mozambique": {
+    title: "Prego no Pão Recipe — Mozambique | LadhaQuest",
+    description:
+      "Mozambican prego no pão: garlicky steak sandwich. Marinade, roll assembly, and Portuguese-African tips.",
+  },
+  "koba-akondro-madagascar": {
+    title: "Koba Akondro Recipe — Madagascar | LadhaQuest",
+    description:
+      "Malagasy koba akondro: banana peanut steamed cake. Ingredients, wrapping method, and snack serving tips.",
+  },
+  "classic-beef-hawawshi": {
+    title: "Hawawshi Recipe — Egyptian Meat Pie | LadhaQuest",
+    description:
+      "Egyptian hawawshi: spiced beef in baladi bread. Filling, bake or grill method, and Cairo street-food tips.",
+  },
+  "bonongwe-malawi": {
+    title: "Bonongwe Recipe — Malawian Greens | LadhaQuest",
+    description:
+      "How to cook Malawian bonongwe (amaranth greens): ingredients, method, and what bonongwe is in English.",
+  },
 };
 
 /** Dish encyclopedia pages — keep definitional so they don't steal recipe CTR. */
@@ -253,6 +294,21 @@ export const DISH_SEO_OVERRIDES = {
     title: "What Is Liberian Jollof? West African Rice",
     description:
       "Liberian jollof explained: how it differs from Nigerian and Ghanaian styles, and where to cook it on LadhaQuest.",
+  },
+  "kwanga-dr-congo": {
+    title: "What Is Kwanga? Congolese Cassava Bread",
+    description:
+      "Kwanga explained: fermented cassava bread of DR Congo, how it is eaten, and where to find the recipe.",
+  },
+  "garri-nigeria": {
+    title: "What Is Garri? Nigerian Cassava Staple",
+    description:
+      "Garri explained: Nigerian cassava flakes for eba and snacks, how it is made, and cooking links on LadhaQuest.",
+  },
+  "bonongwe-malawi": {
+    title: "What Is Bonongwe? Malawian Amaranth Greens",
+    description:
+      "Bonongwe explained: Malawian leafy greens (amaranth), how they are cooked, and the full recipe link.",
   },
 };
 

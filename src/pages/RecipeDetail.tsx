@@ -40,7 +40,7 @@ import { countryPath } from "@/lib/countryCanonical";
 import { resolveRecipeSeo, toCanonicalUrl } from "@/lib/recipeSeoOverrides";
 import { getRecipeSeoEnrichment } from "@/lib/recipeSeoEnrichment";
 import { isAfricanRecipe } from "@/lib/africaFilter";
-import { recipeAliasRedirectTarget } from "@/lib/recipeSlugAliases.mjs";
+import { isEgyptMinaSlug, recipeAliasRedirectTarget } from "@/lib/recipeSlugAliases.mjs";
 import { RecipeSeoEnrichmentBlock } from "@/components/seo/RecipeSeoEnrichment";
 import { RecipeDirectAnswer } from "@/components/recipe/RecipeDirectAnswer";
 import { RecipeSubstitutionsSummary } from "@/components/recipe/RecipeSubstitutionsSummary";
@@ -418,7 +418,13 @@ const RecipeDetail = () => {
         canonical={toCanonicalUrl(missing ? "/recipe-index" : `/recipe/${slug}`)}
         ogImage={recipe?.image_url || undefined}
         type="article"
-        noIndex={missing || emptyMethod || (Boolean(recipe) && !african)}
+        noIndex={
+          missing ||
+          emptyMethod ||
+          (Boolean(recipe) && !african) ||
+          // Import artefacts stay reachable but out of the index until renamed.
+          isEgyptMinaSlug(slug)
+        }
       />
       {recipe && (
         <RecipeSchema

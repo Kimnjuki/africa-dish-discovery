@@ -10,6 +10,7 @@ import {
 } from "@/components/ui/dialog";
 import { Switch } from "@/components/ui/switch";
 import { Label } from "@/components/ui/label";
+import { syncAnalyticsConsent } from "@/lib/analytics";
 
 interface CookiePreferences {
   necessary: boolean;
@@ -39,10 +40,12 @@ export const CookieConsent = () => {
       const timer = setTimeout(() => setShowBanner(true), 1000);
       return () => clearTimeout(timer);
     } else {
-      // Load saved preferences
+      // Load saved preferences and hydrate analytics tags if consented
       const savedPreferences = localStorage.getItem(COOKIE_PREFERENCES_KEY);
       if (savedPreferences) {
-        setPreferences(JSON.parse(savedPreferences));
+        const prefs = JSON.parse(savedPreferences) as CookiePreferences;
+        setPreferences(prefs);
+        syncAnalyticsConsent(prefs.analytics === true);
       }
     }
   }, []);
@@ -50,6 +53,7 @@ export const CookieConsent = () => {
   const saveConsent = (accepted: boolean, prefs: CookiePreferences) => {
     localStorage.setItem(COOKIE_CONSENT_KEY, accepted ? "accepted" : "rejected");
     localStorage.setItem(COOKIE_PREFERENCES_KEY, JSON.stringify(prefs));
+    syncAnalyticsConsent(prefs.analytics === true);
     setShowBanner(false);
     setShowSettings(false);
   };

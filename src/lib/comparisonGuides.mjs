@@ -22,10 +22,10 @@
 export const COMPARISON_GUIDES = [
   {
     path: "/guides/ugali-vs-fufu",
-    title: "Ugali vs Fufu | Differences, Texture & How to Serve",
+    title: "Ugali vs Fufu: Taste, Texture & How to Cook Each",
     description:
-      "Ugali vs fufu explained: ingredients, texture, regions, and what to serve with each African staple.",
-    h1: "Ugali vs Fufu: What’s the Difference?",
+      "Ugali vs fufu: maize porridge vs cassava swallow — taste, texture, regions, and how to cook each African staple.",
+    h1: "Ugali vs Fufu: Differences in Taste, Texture and How to Cook Each",
     keywords: "ugali vs fufu, what is ugali made of, fufu recipe West Africa, African staple foods",
     directAnswer:
       "Ugali is a firm East and Southern African maize porridge; fufu is a smoother West and Central African swallow often made from cassava, plantain, or yam. Both scoop stews, but they differ in grain, stretch, and regional pairings.",

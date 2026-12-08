@@ -17,6 +17,7 @@ import { CheckCircle, XCircle, Loader2, ShieldAlert, RotateCcw } from "lucide-re
 import { asIngredientList, asStepList } from "@/types/content";
 import type { Json } from "@/integrations/supabase/types";
 import { readErrorMessage } from "@/lib/errors";
+import { evaluateIndexGate, sanitizeRecipeSlug } from "@/lib/indexGate";
 
 interface SubmittedRecipe {
   name?: string;
@@ -115,12 +116,42 @@ export default function EditorialReview() {
         .filter(Boolean)
         .join("\n\n");
 
+      const baseSlug = sanitizeRecipeSlug(
+        r.slug || r.name?.toLowerCase().replace(/[^a-z0-9]+/g, "-") || "recipe"
+      );
+      // Prefer stable slug; only suffix if collision.
+      let slug = baseSlug;
+      const { data: slugHit } = await supabase.from("recipes").select("slug").eq("slug", slug).limit(1);
+      if (slugHit?.length) {
+        slug = `${baseSlug}-${Date.now().toString(36)}`;
+      }
+      const { data: dishHit } = await supabase.from("dishes").select("slug").eq("slug", baseSlug).limit(1);
+      if (dishHit?.length && slug === baseSlug) {
+        // Do not mint a parallel /recipe twin of an existing /dish shell.
+        throw new Error(
+          `Dish slug "${baseSlug}" already exists — link dish_id / merge instead of publishing a duplicate`
+        );
+      }
+
+      const gate = evaluateIndexGate({
+        slug,
+        name: r.name,
+        summary: r.summary,
+        is_african: true,
+        image_url: r.image_url,
+        ingredients,
+        steps,
+      });
+      if (!gate.ok) {
+        throw new Error(gate.errors.join("; "));
+      }
+
       const { data: inserted, error: insErr } = await supabase
         .from("recipes")
         .insert({
           name: r.name || "Untitled",
           country: r.country || "Unknown",
-          slug: `${r.slug || r.name?.toLowerCase().replace(/[^a-z0-9]+/g, "-")}-${Date.now().toString(36)}`,
+          slug,
           summary: r.summary,
           ingredients: ingredients as Json,
           steps: steps as Json,
@@ -133,6 +164,8 @@ export default function EditorialReview() {
           dietary_tags: r.diet_tags || null,
           allergen_tags: r.allergens || null,
           created_by: u.user_id,
+          is_african: true,
+          verification_status: gate.indexable ? "reviewed" : "draft",
         })
         .select("id")
         .single();

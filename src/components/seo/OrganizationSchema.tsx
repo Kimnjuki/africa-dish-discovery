@@ -1,32 +1,35 @@
 import { useEffect } from "react";
+import { BRAND, brandSameAs } from "@/lib/brandProfiles";
 
-const SITE = "https://www.ladhaquest.com";
+const SITE = BRAND.url;
 
 /** Sitewide Organization + WebSite JSON-LD for brand entity SEO. */
 export function OrganizationSchema() {
   useEffect(() => {
     const scriptId = "organization-schema";
+    const sameAs = brandSameAs();
     const schema = {
       "@context": "https://schema.org",
       "@graph": [
         {
           "@type": "Organization",
           "@id": `${SITE}/#organization`,
-          name: "LadhaQuest",
+          name: BRAND.name,
+          alternateName: BRAND.alternateName,
           url: SITE,
           logo: {
             "@type": "ImageObject",
             url: `${SITE}/og-image.jpg`,
           },
-          sameAs: [],
-          description:
-            "Africa-first recipes with local ingredient names, cultural context, and diaspora-friendly cooking guidance.",
+          sameAs,
+          description: BRAND.description,
+          email: BRAND.email,
         },
         {
           "@type": "WebSite",
           "@id": `${SITE}/#website`,
           url: SITE,
-          name: "LadhaQuest",
+          name: BRAND.name,
           publisher: { "@id": `${SITE}/#organization` },
           potentialAction: {
             "@type": "SearchAction",

@@ -135,20 +135,28 @@ function scrubCommittedSitemaps() {
       );
       xml = xml.replace(re, "");
     }
-    // Also drop *-egypt-mina when a sibling base URL exists in the same file.
+    // Drop every *-egypt-mina import artefact (even without a sibling base URL).
     const locs = [...xml.matchAll(/<loc>https:\/\/www\.ladhaquest\.com\/recipe\/([^<]+)<\/loc>/g)].map(
       (m) => m[1]
     );
-    const present = new Set(locs);
     for (const slug of locs) {
       if (!slug.endsWith("-egypt-mina")) continue;
-      const base = slug.slice(0, -"-egypt-mina".length);
-      if (!base || !present.has(base)) continue;
       const re = new RegExp(
         `\\s*<url>\\s*<loc>${site.replace(/\./g, "\\.")}/recipe/${slug.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}</loc>[\\s\\S]*?</url>`,
         "g"
       );
       xml = xml.replace(re, "");
+    }
+    // Drop /install utility URL if still present in pages sitemap.
+    const pagesPath = resolve(publicDir, "sitemap-pages.xml");
+    if (existsSync(pagesPath)) {
+      let pagesXml = readFileSync(pagesPath, "utf8");
+      const beforePages = pagesXml.length;
+      pagesXml = pagesXml.replace(
+        /\s*<url>\s*<loc>https:\/\/www\.ladhaquest\.com\/install<\/loc>[\s\S]*?<\/url>/g,
+        ""
+      );
+      if (pagesXml.length !== beforePages) writeFileSync(pagesPath, pagesXml);
     }
     if (xml.length !== before) writeFileSync(recipesPath, xml);
   }
@@ -320,7 +328,7 @@ const staticPages = [
   { path: "/blog", priority: "0.8", changefreq: "weekly" },
   { path: "/about", priority: "0.5", changefreq: "monthly" },
   { path: "/contact", priority: "0.5", changefreq: "monthly" },
-  { path: "/install", priority: "0.6", changefreq: "monthly" },
+  // /install is a PWA utility surface — noindex, keep out of sitemaps
   { path: "/privacy-policy", priority: "0.3", changefreq: "yearly" },
   { path: "/terms-of-service", priority: "0.3", changefreq: "yearly" },
   { path: "/academy", priority: "0.75", changefreq: "monthly" },
@@ -387,10 +395,6 @@ try {
   process.exit(0);
 }
 
-const recipeSlugSet = new Set(
-  recipes.map((r) => String(r?.slug || "").trim()).filter(Boolean)
-);
-
 const uniqueRecipes = new Map();
 let excludedAlias = 0;
 let excludedEgyptMinaDup = 0;
@@ -401,13 +405,10 @@ for (const r of recipes) {
     excludedAlias += 1;
     continue;
   }
-  // Drop *-egypt-mina when the shorter base slug also exists in the catalog.
+  // Never advertise *-egypt-mina import artefacts (even without a sibling).
   if (r.slug.endsWith("-egypt-mina")) {
-    const base = r.slug.slice(0, -"-egypt-mina".length);
-    if (base && recipeSlugSet.has(base)) {
-      excludedEgyptMinaDup += 1;
-      continue;
-    }
+    excludedEgyptMinaDup += 1;
+    continue;
   }
   uniqueRecipes.set(r.slug, r);
 }

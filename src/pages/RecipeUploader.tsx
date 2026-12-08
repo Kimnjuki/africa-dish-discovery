@@ -7,6 +7,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { Upload, Download, CheckCircle, XCircle, Loader2 } from "lucide-react";
 import { displayName } from "@/types/content";
+import { evaluateIndexGate, sanitizeRecipeSlug } from "@/lib/indexGate";
 
 interface RecipeUpload {
   name: string;
@@ -22,6 +23,7 @@ interface RecipeUpload {
   slug: string;
   is_african?: boolean;
   image_url?: string;
+  verification_status?: string;
 }
 
 export default function RecipeUploader() {
@@ -63,6 +65,54 @@ export default function RecipeUploader() {
           continue;
         }
 
+        const slug = sanitizeRecipeSlug(recipe.slug);
+        const gate = evaluateIndexGate({
+          slug,
+          name: recipe.name,
+          summary: recipe.summary,
+          is_african: recipe.is_african,
+          image_url: recipe.image_url,
+          ingredients: recipe.ingredients,
+          steps: recipe.steps,
+          verification_status: recipe.verification_status,
+        });
+        if (!gate.ok) {
+          uploadResults.push({
+            name: recipe.name,
+            success: false,
+            error: gate.errors.join("; "),
+          });
+          continue;
+        }
+
+        // Freeze duplicate minting: skip if slug already exists (recipe or dish shell).
+        const { data: existingRecipe } = await supabase
+          .from("recipes")
+          .select("slug")
+          .eq("slug", slug)
+          .limit(1);
+        if (existingRecipe?.length) {
+          uploadResults.push({
+            name: recipe.name,
+            success: false,
+            error: `slug already exists on recipes: ${slug}`,
+          });
+          continue;
+        }
+        const { data: existingDish } = await supabase
+          .from("dishes")
+          .select("slug")
+          .eq("slug", slug)
+          .limit(1);
+        if (existingDish?.length) {
+          uploadResults.push({
+            name: recipe.name,
+            success: false,
+            error: `slug already exists on dishes (link dish_id instead of minting a twin): ${slug}`,
+          });
+          continue;
+        }
+
         const { error } = await supabase.from("recipes").insert({
           name: recipe.name,
           country: recipe.country,
@@ -74,9 +124,10 @@ export default function RecipeUploader() {
           servings: recipe.servings,
           difficulty: recipe.difficulty,
           tags: recipe.tags,
-          slug: recipe.slug,
-          is_african: recipe.is_african || false,
+          slug,
+          is_african: recipe.is_african === true,
           image_url: recipe.image_url,
+          verification_status: recipe.verification_status || (gate.indexable ? "reviewed" : "draft"),
         });
 
         uploadResults.push({
@@ -84,6 +135,9 @@ export default function RecipeUploader() {
           success: !error,
           error: error?.message,
         });
+        if (!error && gate.warnings.length) {
+          console.warn(`[RecipeUploader] ${slug}:`, gate.warnings.join("; "));
+        }
       }
 
       setResults(uploadResults);

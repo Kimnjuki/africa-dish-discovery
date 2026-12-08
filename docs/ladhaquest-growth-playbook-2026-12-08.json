@@ -1,0 +1,20 @@
+{
+  "note": "Full playbook JSON was provided in chat 2026-12-08. This stub points operators at Sprint 0 execution status.",
+  "site": "https://www.ladhaquest.com",
+  "executed_in_repo": [
+    "R0-1 analytics tag injection behind consent (VITE_GTM_ID / VITE_GA_MEASUREMENT_ID / VITE_PLAUSIBLE_DOMAIN)",
+    "R0-4 /install noindex + sitemap removal + nginx @spa_noindex",
+    "R0-5 Organization sameAs (owned pages + VITE_BRAND_SAME_AS)",
+    "R0-3 create freeze in RecipeUploader/EditorialReview + indexGate helper",
+    "T-A2 exclude all *-egypt-mina from sitemaps; noIndex orphan mina recipes",
+    "T-B1 additional striking-distance title/meta overrides + ugali-vs-fufu rewrite",
+    "schema: url_redirects + dish_aliases + recipes.slug unique (when clean)"
+  ],
+  "requires_ops": [
+    "Set VITE_GTM_ID or VITE_GA_MEASUREMENT_ID in production",
+    "Set VITE_BRAND_SAME_AS once social profiles are claimed",
+    "Apply supabase migration 20261208120000_growth_url_redirects_and_slug_unique.sql",
+    "Rename remaining orphan *-egypt-mina recipe slugs in DB to stripped bases, then expand alias redirects",
+    "Re-submit sitemaps in GSC after deploy"
+  ]
+}
