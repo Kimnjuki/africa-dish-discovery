@@ -666,7 +666,30 @@ function exploreListHtml(canonical) {
           </ul>`;
 }
 
-function richGuideMain({ h1, intro, directAnswer, sections, faqs, links, canonical }) {
+function comparisonTableHtml(table) {
+  if (!table?.columns?.length || !table?.rows?.length) return "";
+  const head = table.columns
+    .map((column) => `<th scope="col">${escapeHtml(column)}</th>`)
+    .join("");
+  const body = table.rows
+    .map(
+      (row) =>
+        `<tr>${row
+          .map((cell, index) =>
+            index === 0
+              ? `<th scope="row">${escapeHtml(cell)}</th>`
+              : `<td>${escapeHtml(cell)}</td>`
+          )
+          .join("")}</tr>`
+    )
+    .join("");
+  const caption = table.caption
+    ? `<caption>${escapeHtml(table.caption)}</caption>`
+    : "";
+  return `<table>${caption}<thead><tr>${head}</tr></thead><tbody>${body}</tbody></table>`;
+}
+
+function richGuideMain({ h1, intro, directAnswer, sections, faqs, links, canonical, table }) {
   const sectionHtml = (sections || [])
     .map((section) => {
       const h2 = section.heading ? `<h2>${escapeHtml(section.heading)}</h2>` : "";
@@ -674,6 +697,7 @@ function richGuideMain({ h1, intro, directAnswer, sections, faqs, links, canonic
       return `${h2}\n${paras}`;
     })
     .join("\n");
+  const tableHtml = comparisonTableHtml(table);
   const faqHtml =
     faqs && faqs.length
       ? `<h2>Frequently asked questions</h2>
@@ -693,6 +717,7 @@ function richGuideMain({ h1, intro, directAnswer, sections, faqs, links, canonic
   return `<main>
           <h1>${escapeHtml(h1)}</h1>
           ${directAnswer ? `<p><strong>${escapeHtml(directAnswer)}</strong></p>` : ""}
+          ${tableHtml || ""}
           ${intro ? `<p>${escapeHtml(intro)}</p>` : ""}
           ${sectionHtml}
           ${faqHtml}
@@ -728,6 +753,7 @@ function hubMainHtml(path, { h1, description, canonical }) {
       sections: comparison.sections,
       faqs: comparison.faqs,
       links: [...comparison.recipeLinks, ...comparison.related],
+      table: comparison.table,
       canonical,
     });
   }

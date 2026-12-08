@@ -38,6 +38,41 @@ const ComparisonGuide = () => {
             <p className="mb-4 rounded-md border border-primary/20 bg-primary/5 p-4 text-base leading-relaxed sm:text-lg">
               {guide.directAnswer}
             </p>
+            {guide.table && (
+              <div className="mb-6 overflow-x-auto">
+                <table className="w-full min-w-[36rem] border-collapse text-left text-sm">
+                  <caption className="mb-2 text-left text-base font-medium text-foreground">
+                    {guide.table.caption}
+                  </caption>
+                  <thead>
+                    <tr className="border-b">
+                      {guide.table.columns.map((column) => (
+                        <th key={column || "label"} scope="col" className="px-3 py-2 font-semibold">
+                          {column}
+                        </th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {guide.table.rows.map((row) => (
+                      <tr key={row.join("|")} className="border-b border-border/70">
+                        {row.map((cell, index) =>
+                          index === 0 ? (
+                            <th key={`${cell}-0`} scope="row" className="px-3 py-2 text-left align-top font-medium">
+                              {cell}
+                            </th>
+                          ) : (
+                            <td key={`${cell}-${index}`} className="px-3 py-2 align-top text-muted-foreground">
+                              {cell}
+                            </td>
+                          )
+                        )}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            )}
             <p className="text-muted-foreground leading-relaxed">{guide.intro}</p>
           </header>
 

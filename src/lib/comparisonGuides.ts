@@ -16,6 +16,7 @@ export type ComparisonGuide = {
   faqs: { q: string; a: string }[];
   recipeLinks: { href: string; label: string }[];
   related: { href: string; label: string }[];
+  table?: { caption: string; columns: string[]; rows: string[][] };
 };
 
 export const COMPARISON_GUIDES = COMPARISON_GUIDES_JS as ComparisonGuide[];

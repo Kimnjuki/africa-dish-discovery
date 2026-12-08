@@ -282,6 +282,7 @@ export const SEO_PILLARS = [
     ],
     continent: "Africa",
     relatedPillars: [
+      { href: "/guides/jollof-by-country", label: "Jollof by country" },
       { href: "/nigerian-recipes", label: "Nigerian recipes" },
       { href: "/ghanaian-recipes", label: "Ghanaian recipes" },
       { href: "/african-staple-foods", label: "Staple foods" },
@@ -338,6 +339,8 @@ export const SEO_PILLARS = [
     ],
     relatedPillars: [
       { href: "/guides/ugali-vs-fufu", label: "Ugali vs fufu" },
+      { href: "/guides/jollof-by-country", label: "Jollof by country" },
+      { href: "/guides/injera-vs-canjeero-vs-lahoh", label: "Injera vs canjeero vs lahoh" },
       { href: "/kenyan-recipes", label: "Kenyan recipes" },
       { href: "/west-african-recipes", label: "West African recipes" },
     ],

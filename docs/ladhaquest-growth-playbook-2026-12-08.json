@@ -8,6 +8,7 @@
     "R0-3 create freeze in RecipeUploader/EditorialReview + indexGate helper",
     "T-A2 exclude all *-egypt-mina from sitemaps; noIndex orphan mina recipes",
     "T-B1 additional striking-distance title/meta overrides + ugali-vs-fufu rewrite",
+    "T-B4 / R1-6 comparison guides: ugali table + jollof-by-country, injera-vs-canjeero-vs-lahoh, mandazi-vs-puff-puff-vs-magwinya",
     "schema: url_redirects + dish_aliases + recipes.slug unique (when clean)"
   ],
   "requires_ops": [

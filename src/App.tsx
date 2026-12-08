@@ -158,9 +158,7 @@ const App = () => (
               <Route path="/vegetarian-african-recipes" element={<SeoPillar />} />
               <Route path="/african-ingredients" element={<SeoPillar />} />
               <Route path="/african-diaspora-recipes" element={<SeoPillar />} />
-              <Route path="/guides/ugali-vs-fufu" element={<ComparisonGuide />} />
-              <Route path="/guides/jollof-vs-fried-rice" element={<ComparisonGuide />} />
-              <Route path="/guides/nyama-choma-vs-suya" element={<ComparisonGuide />} />
+              <Route path="/guides/:slug" element={<ComparisonGuide />} />
               <Route path="/academy" element={<Academy />} />
               <Route path="/academy/:slug" element={<AcademyLesson />} />
               <Route path="/collections" element={<SeasonalCollections />} />
