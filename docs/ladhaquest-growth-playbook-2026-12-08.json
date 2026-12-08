@@ -14,7 +14,7 @@
     "schema: url_redirects + dish_aliases + recipes.slug unique (when clean)"
   ],
   "requires_ops": [
-    "GTM-WJT5WCDB loads after analytics consent; set VITE_GTM_ID only to override that container",
+    "GTM-WJT5WCDB and GA4 G-82JR8W491W load after analytics consent; set VITE_GTM_ID or VITE_GA_MEASUREMENT_ID only to override",
     "Set VITE_BRAND_SAME_AS once social profiles are claimed",
     "Apply supabase migration 20261208120000_growth_url_redirects_and_slug_unique.sql",
     "Rename remaining orphan *-egypt-mina recipe slugs in DB to stripped bases, then expand alias redirects",

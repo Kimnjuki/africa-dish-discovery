@@ -60,6 +60,8 @@ const COOKIE_PREFERENCES_KEY = "ladhaquest_cookie_preferences";
 
 /** Public container. Override with VITE_GTM_ID if the container changes. */
 const DEFAULT_GTM_ID = "GTM-WJT5WCDB";
+/** Public GA4 stream. Override with VITE_GA_MEASUREMENT_ID if the property changes. */
+const DEFAULT_GA_MEASUREMENT_ID = "G-82JR8W491W";
 
 type AnalyticsEnv = {
   VITE_GTM_ID?: string;
@@ -107,7 +109,7 @@ export function ensureAnalyticsTags(): void {
 
     const { VITE_GTM_ID, VITE_GA_MEASUREMENT_ID, VITE_PLAUSIBLE_DOMAIN } = env();
     const gtmId = String(VITE_GTM_ID || "").trim() || DEFAULT_GTM_ID;
-    const gaId = String(VITE_GA_MEASUREMENT_ID || "").trim();
+    const gaId = String(VITE_GA_MEASUREMENT_ID || "").trim() || DEFAULT_GA_MEASUREMENT_ID;
     const plausibleDomain = String(VITE_PLAUSIBLE_DOMAIN || "").trim();
 
     const dataLayer = ensureDataLayer();
