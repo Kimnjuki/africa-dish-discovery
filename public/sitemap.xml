@@ -2,30 +2,18 @@
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <sitemap>
     <loc>https://www.ladhaquest.com/sitemap-pages.xml</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </sitemap>
   <sitemap>
     <loc>https://www.ladhaquest.com/sitemap-recipes.xml</loc>
-    <lastmod>2026-12-03</lastmod>
-  </sitemap>
-  <sitemap>
-    <loc>https://www.ladhaquest.com/sitemap-dishes.xml</loc>
     <lastmod>2026-12-08</lastmod>
   </sitemap>
   <sitemap>
     <loc>https://www.ladhaquest.com/sitemap-countries.xml</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </sitemap>
   <sitemap>
     <loc>https://www.ladhaquest.com/sitemap-blog.xml</loc>
-    <lastmod>2026-12-03</lastmod>
-  </sitemap>
-  <sitemap>
-    <loc>https://www.ladhaquest.com/sitemap-stories.xml</loc>
-    <lastmod>2026-12-03</lastmod>
-  </sitemap>
-  <sitemap>
-    <loc>https://www.ladhaquest.com/sitemap-facets.xml</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-08</lastmod>
   </sitemap>
 </sitemapindex>

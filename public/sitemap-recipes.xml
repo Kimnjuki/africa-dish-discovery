@@ -188,6 +188,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/adas-lentil-stew-morocco</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/adas-lentil-stew-morocco.jpg</image:loc>
+      <image:title>Adas (Moroccan Lentil Stew)</image:title>
+      <image:caption>Adas (Moroccan Lentil Stew) — Morocco — Brown lentils simmered with onion, tomato, cumin, paprika and turmeric into a thick, warming stew.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/afang-soup-nigeria</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
@@ -937,13 +948,13 @@
   </url>
   <url>
     <loc>https://www.ladhaquest.com/recipe/baghrir</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?w=800</image:loc>
       <image:title>Baghrir</image:title>
-      <image:caption>Baghrir — Algeria — Known as the &apos;thousand-hole pancake&apos;, baghrir is a staple of Algerian and Moroccan morning tables. Its spongy, crater-pocked surface is achieved by fermentation, not baking powder…</image:caption>
+      <image:caption>Baghrir — Morocco — Spongy semolina pancakes cooked on one side only, leaving a surface of tiny holes, served with honey and butter.</image:caption>
     </image:image>
   </url>
   <url>
@@ -988,6 +999,17 @@
       <image:loc>https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Algerian_Food_%281%29_%D8%A8%D9%8A%D8%AA%D8%B2%D8%A7.jpg/1280px-Algerian_Food_%281%29_%D8%A8%D9%8A%D8%AA%D8%B2%D8%A7.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</image:loc>
       <image:title>Baklawa</image:title>
       <image:caption>Baklawa — Algeria — Algeria&apos;s version of baklava is markedly different from its Turkish or Lebanese cousins — thicker, less sweet, more aromatic with orange blossom and anise. Introduced during the O…</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/bakoula-morocco</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/bakoula-morocco.jpg</image:loc>
+      <image:title>Bakoula (Mallow Leaf Dish)</image:title>
+      <image:caption>Bakoula (Mallow Leaf Dish) — Morocco — Wild mallow leaves (khoubiza) finely chopped and slow-cooked with garlic, paprika, preserved lemon and olives.</image:caption>
     </image:image>
   </url>
   <url>
@@ -1300,13 +1322,13 @@
   </url>
   <url>
     <loc>https://www.ladhaquest.com/recipe/batbout</loc>
-    <lastmod>2026-07-23</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://images.unsplash.com/photo-1568471173242-461f0a730452?w=800</image:loc>
       <image:title>Batbout</image:title>
-      <image:caption>Batbout — Morocco — Small round pocket breads cooked in a dry pan — Morocco&apos;s version of the English muffin, but older by centuries. Batbout puff up with steam during cooking, creating an internal po…</image:caption>
+      <image:caption>Batbout — Morocco — Soft pocket bread cooked on a dry skillet and used for sandwiches or for scooping stews.</image:caption>
     </image:image>
   </url>
   <url>
@@ -1648,6 +1670,17 @@
       <image:loc>https://live.staticflickr.com/65535/53525310759_5fde5cd246_b.jpg</image:loc>
       <image:title>Bissara (Fava Bean Soup)</image:title>
       <image:caption>Bissara (Fava Bean Soup) — Morocco — High-protein vegan breakfast.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/bissara-morocco</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/bissara-morocco.jpg</image:loc>
+      <image:title>Bissara (Fava Bean Soup)</image:title>
+      <image:caption>Bissara (Fava Bean Soup) — Morocco — Thick dried-fava or split-pea soup with garlic, cumin, paprika and olive oil, eaten with bread.</image:caption>
     </image:image>
   </url>
   <url>
@@ -2223,14 +2256,25 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/briouat-aux-amandes-morocco</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/briouat-aux-amandes-morocco.jpg</image:loc>
+      <image:title>Briouat aux Amandes (Almond-Filled Honey Pastries)</image:title>
+      <image:caption>Briouat aux Amandes (Almond-Filled Honey Pastries) — Morocco — Warqa triangles filled with spiced almond paste, fried or baked and dipped in honey.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/briouat-morocco</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://images.unsplash.com/photo-1606471191009-63994c53433b?w=800&amp;q=80</image:loc>
       <image:title>Briouat</image:title>
-      <image:caption>Briouat — Morocco — Moroccan triangular almond-honey pastries scented with orange-blossom water.</image:caption>
+      <image:caption>Briouat — Morocco — Small triangular parcels of warqa pastry filled with spiced meat, cheese or vegetables and fried or baked.</image:caption>
     </image:image>
   </url>
   <url>
@@ -2264,6 +2308,17 @@
       <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/brochettes-de-poisson.jpg</image:loc>
       <image:title>Brochettes de Poisson</image:title>
       <image:caption>Brochettes de Poisson — Rwanda — Grilled fish skewers from Lake Kivu and Tanganyika — a Great Lakes lakeside institution.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/brochettes-morocco</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/brochettes-morocco.jpg</image:loc>
+      <image:title>Moroccan Brochettes (Grilled Meat Skewers)</image:title>
+      <image:caption>Moroccan Brochettes (Grilled Meat Skewers) — Morocco — Skewered lamb, beef, chicken or kefta marinated in paprika, cumin and parsley and charcoal-grilled.</image:caption>
     </image:image>
   </url>
   <url>
@@ -2407,28 +2462,6 @@
       <image:loc>https://upload.wikimedia.org/wikipedia/commons/f/f2/LG%26CD_-_CaboVerde_Milho.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled</image:loc>
       <image:title>Cachupa</image:title>
       <image:caption>Cachupa — Cape Verde — Slow-cooked corn and bean stew with vegetables and meat. Cape Verdean national dish.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/cachupa-cape-verde</loc>
-    <lastmod>2026-07-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?w=1200&amp;q=85&amp;auto=format&amp;fit=crop&amp;dish=cachupa-cape-verde</image:loc>
-      <image:title>Cachupa</image:title>
-      <image:caption>Cachupa — Cape Verde — Cape Verde&apos;s slow-cooked national stew of hominy corn, beans, and pork — the islands&apos; soulful emblem.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/cachupa-cape-verdean-national</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://upload.wikimedia.org/wikipedia/commons/4/42/Cuscus%2C_mel_i_quejo_di_terra.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled</image:loc>
-      <image:title>Cachupa Cape Verdean</image:title>
-      <image:caption>Cachupa Cape Verdean — Cape Verde — Cape Verde&apos;s soul — rich hominy, beans, and meat stew.</image:caption>
     </image:image>
   </url>
   <url>
@@ -3038,13 +3071,13 @@
   </url>
   <url>
     <loc>https://www.ladhaquest.com/recipe/chebakia</loc>
-    <lastmod>2026-09-07</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://www.thespruceeats.com/thmb/Q7gAHcR7rTeCCGy_9t1Kgm3GmgI=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/moroccan-sesame-cookies-with-honey-2394409-hero-01-0ca60d689076402ab991c37bc3b89754.jpg</image:loc>
       <image:title>Chebakia</image:title>
-      <image:caption>Chebakia — Morocco — Elaborately folded sesame-honey cookies fried and coated in honey — the essential Moroccan Ramadan sweet. Chebakia requires considerable skill to fold into their characteristic r…</image:caption>
+      <image:caption>Chebakia — Morocco — Folded, flower-shaped dough fried and soaked in honey, then rolled in toasted sesame, the iconic Ramadan sweet.</image:caption>
     </image:image>
   </url>
   <url>
@@ -3125,6 +3158,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/chicken-preserved-lemon-olives-tagine-morocco</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/chicken-preserved-lemon-olives-tagine-morocco.jpg</image:loc>
+      <image:title>Chicken Tagine with Preserved Lemon and Olives (Djej Mqualli)</image:title>
+      <image:caption>Chicken Tagine with Preserved Lemon and Olives (Djej Mqualli) — Morocco — Chicken simmered in saffron-ginger sauce with preserved lemon rind and green olives, one of Morocco&apos;s most recognizable tagin…</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/chicken-stock-egypt-mina</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -3133,6 +3177,17 @@
       <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P183c.jpeg</image:loc>
       <image:title>Chicken Stock</image:title>
       <image:caption>Chicken Stock — Egypt — This chicken stock has a clean, light flavor profile, making it versatile enough to use in a range of recipes. There are two reasons for the clean flavor: First, you boil the…</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/chicken-turkey-almonds-onions-morocco</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/chicken-turkey-almonds-onions-morocco.jpg</image:loc>
+      <image:title>Chicken or Turkey with Caramelized Onions and Almonds</image:title>
+      <image:caption>Chicken or Turkey with Caramelized Onions and Almonds — Morocco — Poultry braised with saffron and ginger, finished with sweet caramelized onions and toasted almonds, often served over couscous.</image:caption>
     </image:image>
   </url>
   <url>
@@ -3345,6 +3400,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/chorba-morocco</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/chorba-morocco.jpg</image:loc>
+      <image:title>Moroccan Chorba (Vegetable and Vermicelli Soup)</image:title>
+      <image:caption>Moroccan Chorba (Vegetable and Vermicelli Soup) — Morocco — Light broth soup with vegetables, herbs and vermicelli, sometimes with a little meat.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/chura-gerte-gambia</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
@@ -3500,13 +3566,13 @@
   </url>
   <url>
     <loc>https://www.ladhaquest.com/recipe/couscous-morocco</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://images.unsplash.com/photo-1541518763669-27fef04b14ea?w=800</image:loc>
       <image:title>Couscous</image:title>
-      <image:caption>Couscous — Morocco — Fluffy steamed semolina granules served with vegetables, meat, and aromatic broth - a North African staple.</image:caption>
+      <image:caption>Couscous — Morocco — Hand-rolled semolina steamed in a couscoussier over a meat and vegetable stew, traditionally the Friday family meal after midday prayer.</image:caption>
     </image:image>
   </url>
   <url>
@@ -3841,11 +3907,11 @@
   </url>
   <url>
     <loc>https://www.ladhaquest.com/recipe/djaj-mqualli</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://upload.wikimedia.org/wikipedia/commons/3/3b/Karan_Dejan.png?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled</image:loc>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/djaj-mqualli.jpg</image:loc>
       <image:title>Djaj Mqualli</image:title>
       <image:caption>Djaj Mqualli — Morocco — The most internationally recognisable Moroccan dish — chicken with preserved lemons and olives is the signature of Fès&apos;s refined urban cuisine. The preserved lemon is irrepla…</image:caption>
     </image:image>
@@ -4885,6 +4951,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/fish-chermoula-morocco</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/fish-chermoula-morocco.jpg</image:loc>
+      <image:title>Fish with Chermoula (Hout bi Chermoula)</image:title>
+      <image:caption>Fish with Chermoula (Hout bi Chermoula) — Morocco — Fish marinated in a coriander, garlic, cumin, paprika and lemon chermoula, then baked, grilled or fried.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/fish-curry-east-africa</loc>
     <lastmod>2026-07-25</lastmod>
     <changefreq>weekly</changefreq>
@@ -5644,6 +5721,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/ghriba-morocco</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/ghriba-morocco.jpg</image:loc>
+      <image:title>Ghriba (Moroccan Shortbread Cookies)</image:title>
+      <image:caption>Ghriba (Moroccan Shortbread Cookies) — Morocco — Crumbly, cracked-top cookies made with almonds, coconut, sesame or semolina.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/ghribia</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -6019,11 +6107,11 @@
   </url>
   <url>
     <loc>https://www.ladhaquest.com/recipe/halwa-b-law</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://upload.wikimedia.org/wikipedia/commons/b/b7/Karan_Patel_and_Ankita_Karan_Patel_at_Ganesha_puja_event.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled</image:loc>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/halwa-b-law.jpg</image:loc>
       <image:title>Halwa B&apos;Law</image:title>
       <image:caption>Halwa B&apos;Law — Morocco — Almond nougat and praline confections of Moroccan pâtisserie — the word b&apos;law refers to the almonds that form their core. These sweets represent the Spanish-Moorish almond con…</image:caption>
     </image:image>
@@ -6041,13 +6129,13 @@
   </url>
   <url>
     <loc>https://www.ladhaquest.com/recipe/harcha</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://inaturalist-open-data.s3.amazonaws.com/photos/276625949/original.jpg</image:loc>
       <image:title>Harcha</image:title>
-      <image:caption>Harcha — Morocco — A rustic semolina griddle cake, harcha is the everyday bread of rural Morocco — quick, filling, and requiring no oven. Its slightly gritty texture from coarse semolina is its charm…</image:caption>
+      <image:caption>Harcha — Morocco — Crisp-crusted semolina cakes cooked on a griddle, split and served with butter, honey, jam or cheese.</image:caption>
     </image:image>
   </url>
   <url>
@@ -6239,13 +6327,13 @@
   </url>
   <url>
     <loc>https://www.ladhaquest.com/recipe/hssoua</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Courdas_from_Morocco.jpg/1280px-Courdas_from_Morocco.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</image:loc>
       <image:title>Hssoua</image:title>
-      <image:caption>Hssoua — Morocco — A comforting semolina porridge-soup that bridges the line between breakfast and a light meal. Served to convalescents, children, and elders, hssoua is Morocco&apos;s food of care. Its s…</image:caption>
+      <image:caption>Hssoua — Morocco — Warm porridge of fine semolina or barley flour cooked in milk and finished with butter, honey or dates.</image:caption>
     </image:image>
   </url>
   <url>
@@ -6664,6 +6752,17 @@
       <image:loc>https://images.unsplash.com/photo-1551782450-17144efb9c50?w=1200&amp;q=85&amp;auto=format&amp;fit=crop&amp;dish=jollof-rice-sierra-leone-sierra-leone</image:loc>
       <image:title>Jollof Rice (Sierra Leone)</image:title>
       <image:caption>Jollof Rice (Sierra Leone) — Sierra Leone — Sierra Leone&apos;s tomato rice with smoked fish and country pepper — rich and deeply savory.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/kaab-el-ghzal-morocco</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/kaab-el-ghzal-morocco.jpg</image:loc>
+      <image:title>Kaab el Ghzal (Gazelle Ankle Almond Pastries)</image:title>
+      <image:caption>Kaab el Ghzal (Gazelle Ankle Almond Pastries) — Morocco — Thin crescent pastries filled with orange-blossom almond paste, a celebration sweet.</image:caption>
     </image:image>
   </url>
   <url>
@@ -7140,6 +7239,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/kefta-mkaouara-morocco</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/kefta-mkaouara-morocco.jpg</image:loc>
+      <image:title>Kefta Mkaouara (Meatballs in Tomato Sauce with Eggs)</image:title>
+      <image:caption>Kefta Mkaouara (Meatballs in Tomato Sauce with Eggs) — Morocco — Spiced beef or lamb meatballs simmered in a cumin and paprika tomato sauce, often finished with eggs poached on top.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/kefta-tagine</loc>
     <lastmod>2026-11-07</lastmod>
     <changefreq>weekly</changefreq>
@@ -7240,13 +7350,13 @@
   </url>
   <url>
     <loc>https://www.ladhaquest.com/recipe/khobz</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://live.staticflickr.com/65535/53446628476_38a4d1babc_m.jpg</image:loc>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/khobz-v4.jpg</image:loc>
       <image:title>Khobz</image:title>
-      <image:caption>Khobz — Morocco — The round, communal bread of Morocco — no meal begins without khobz. Traditionally taken to the neighbourhood ferran (communal oven) to bake, each family&apos;s loaf was stamped with a c…</image:caption>
+      <image:caption>Khobz — Morocco — Round, dense yeasted bread used as the everyday utensil for scooping tagines and dips.</image:caption>
     </image:image>
   </url>
   <url>
@@ -8053,6 +8163,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/lamb-prunes-almonds-tagine-morocco</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/lamb-prunes-almonds-tagine-morocco.png</image:loc>
+      <image:title>Lamb Tagine with Prunes and Almonds</image:title>
+      <image:caption>Lamb Tagine with Prunes and Almonds — Morocco — Lamb braised with onion, ginger, saffron and cinnamon, finished with honey-glazed prunes and toasted almonds.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/lamb-shank-fatteh</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -8116,6 +8237,17 @@
       <image:loc>https://upload.wikimedia.org/wikipedia/commons/8/85/Canjeer_wwikipedia.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled</image:loc>
       <image:title>Laxoox</image:title>
       <image:caption>Laxoox — Djibouti — Djiboutian spongy fermented pancake served with honey and butter - the breakfast of the Horn of Africa.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/lben-morocco</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/lben-morocco.jpg</image:loc>
+      <image:title>Lben (Moroccan Buttermilk)</image:title>
+      <image:caption>Lben (Moroccan Buttermilk) — Morocco — Tangy buttermilk-like liquid left after churning cultured milk, drunk with couscous or bread.</image:caption>
     </image:image>
   </url>
   <url>
@@ -8384,13 +8516,13 @@
   </url>
   <url>
     <loc>https://www.ladhaquest.com/recipe/loubia</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Cattle_and_sheep_feet_from_Souk_Jmiaa_in_Casablanca_15.jpg/1280px-Cattle_and_sheep_feet_from_Souk_Jmiaa_in_Casablanca_15.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</image:loc>
       <image:title>Loubia</image:title>
-      <image:caption>Loubia — Algeria — White bean stew with lamb — North Africa&apos;s answer to the French cassoulet. Beans have been cultivated in the Maghreb since Phoenician traders introduced them centuries BCE. Algeria…</image:caption>
+      <image:caption>Loubia — Morocco — White beans stewed with tomato, garlic, cumin and paprika, a daily staple eaten with bread.</image:caption>
     </image:image>
   </url>
   <url>
@@ -8834,6 +8966,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/makrout-morocco</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/makrout-morocco.jpg</image:loc>
+      <image:title>Makrout (Date-Filled Semolina Diamonds)</image:title>
+      <image:caption>Makrout (Date-Filled Semolina Diamonds) — Morocco — Semolina dough filled with date paste, cut into diamonds, fried or baked and dipped in honey.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/malakwang-uganda</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -8996,6 +9139,17 @@
       <image:loc>https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Soorcornmeal3.jpg/960px-Soorcornmeal3.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</image:loc>
       <image:title>Maraq Fahfah</image:title>
       <image:caption>Maraq Fahfah — Somalia — Clear, restorative soup.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/marinated-olives-morocco</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/marinated-olives-morocco.jpg</image:loc>
+      <image:title>Moroccan Marinated Olives</image:title>
+      <image:caption>Moroccan Marinated Olives — Morocco — Green or purple olives tossed with garlic, preserved lemon, cumin, paprika and herbs.</image:caption>
     </image:image>
   </url>
   <url>
@@ -9297,13 +9451,13 @@
   </url>
   <url>
     <loc>https://www.ladhaquest.com/recipe/mechoui</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://live.staticflickr.com/65535/53468109848_e72d20288b_b.jpg</image:loc>
       <image:title>Mechoui</image:title>
-      <image:caption>Mechoui — Morocco — Whole spit-roasted lamb is the centrepiece of Moroccan royal and tribal celebrations. The word mechoui comes from the Arabic for &apos;grilled over fire&apos;. Amazigh nomadic tribes perfec…</image:caption>
+      <image:caption>Mechoui — Morocco — Lamb, traditionally whole, slow-roasted until tender and served pulled apart with cumin and salt.</image:caption>
     </image:image>
   </url>
   <url>
@@ -9362,6 +9516,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/merguez-morocco</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/merguez-morocco.jpg</image:loc>
+      <image:title>Merguez (Spiced Lamb Sausage)</image:title>
+      <image:caption>Merguez (Spiced Lamb Sausage) — Morocco — Spicy, deep-red sausage of lamb or beef seasoned with harissa, cumin, fennel and garlic.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/mesh-al-areesh</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -9403,6 +9568,17 @@
       <image:loc>https://live.staticflickr.com/65535/53524976286_453824968a_b.jpg</image:loc>
       <image:title>Mhamer</image:title>
       <image:caption>Mhamer — Morocco — A Moroccan braised-then-roasted lamb dish where the meat is first slow-cooked in spiced butter until tender, then crisped in a hot oven. The double cooking creates extraordinary co…</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/mhancha-morocco</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/mhancha-morocco.jpg</image:loc>
+      <image:title>M&apos;hancha (Almond Snake Pastry)</image:title>
+      <image:caption>M&apos;hancha (Almond Snake Pastry) — Morocco — Warqa pastry rolled around almond paste and coiled into a spiral resembling a snake.</image:caption>
     </image:image>
   </url>
   <url>
@@ -9681,6 +9857,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/mlaoui-morocco</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/mlaoui-morocco.jpg</image:loc>
+      <image:title>Mlaoui (Flaky Rolled Flatbread)</image:title>
+      <image:caption>Mlaoui (Flaky Rolled Flatbread) — Morocco — Flaky flatbread made by spreading dough with oil, rolling it into a coil and flattening before griddling.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/mloukhia</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -9890,6 +10077,39 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/moroccan-almond-milk-morocco</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/moroccan-almond-milk-morocco.jpg</image:loc>
+      <image:title>Moroccan Almond Milk (Halib l&apos;Louz)</image:title>
+      <image:caption>Moroccan Almond Milk (Halib l&apos;Louz) — Morocco — Sweet milky drink pressed from soaked almonds and flavored with orange blossom water.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/moroccan-avocado-juice-morocco</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/moroccan-avocado-juice-morocco.jpg</image:loc>
+      <image:title>Moroccan Avocado Juice (Avocado Almond Shake)</image:title>
+      <image:caption>Moroccan Avocado Juice (Avocado Almond Shake) — Morocco — Thick shake of ripe avocado blended with milk and sugar, often finished with almonds.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/moroccan-bocadillo-sandwiches-morocco</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/moroccan-bocadillo-sandwiches-morocco.jpg</image:loc>
+      <image:title>Moroccan Bocadillo (Kefta, Merguez or Chicken Sandwich)</image:title>
+      <image:caption>Moroccan Bocadillo (Kefta, Merguez or Chicken Sandwich) — Morocco — Baguette or khobz stuffed with grilled kefta, merguez, chicken or fish plus fries, olives and sauces.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/moroccan-carrot-ma</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -9898,6 +10118,17 @@
       <image:loc>https://live.staticflickr.com/65535/53524169802_7a81b9c5b7_b.jpg</image:loc>
       <image:title>Moroccan Carrot Salad</image:title>
       <image:caption>Moroccan Carrot Salad — Morocco — Warm spiced carrots with cumin, orange, and parsley.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/moroccan-cooked-vegetable-salads-morocco</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/moroccan-cooked-vegetable-salads-morocco.jpg</image:loc>
+      <image:title>Moroccan Cooked Salads (Carrot, Beet and Fennel)</image:title>
+      <image:caption>Moroccan Cooked Salads (Carrot, Beet and Fennel) — Morocco — A trio of warm-spiced cooked vegetable salads served as a starter spread with tagines and couscous.</image:caption>
     </image:image>
   </url>
   <url>
@@ -9912,25 +10143,58 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/moroccan-fresh-orange-juice-morocco</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/moroccan-fresh-orange-juice-morocco.jpg</image:loc>
+      <image:title>Fresh Orange Juice</image:title>
+      <image:caption>Fresh Orange Juice — Morocco — Freshly squeezed orange juice sold from carts in Moroccan cities, famously in Marrakech&apos;s Jemaa el-Fnaa square.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/moroccan-harira-soup</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Liat_Portal_for_Foodie_Disorder_-_Harira_soup_prepared_at_home.jpg/1280px-Liat_Portal_for_Foodie_Disorder_-_Harira_soup_prepared_at_home.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</image:loc>
       <image:title>Moroccan Harira Soup</image:title>
-      <image:caption>Moroccan Harira Soup — Morocco — Warming Moroccan lentil soup with chickpeas, tomatoes, and fragrant spices, traditionally served during Ramadan.</image:caption>
+      <image:caption>Moroccan Harira Soup — Morocco — Tomato-based soup with lentils, chickpeas, herbs and a flour-and-water thickener, the signature Ramadan iftar soup.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/moroccan-herbal-infusions-morocco</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/moroccan-herbal-infusions-morocco.jpg</image:loc>
+      <image:title>Moroccan Herbal Infusions (Louiza, Chiba and Sage)</image:title>
+      <image:caption>Moroccan Herbal Infusions (Louiza, Chiba and Sage) — Morocco — Herbal teas steeped from lemon verbena (louiza), wormwood (chiba), sage, mint and other local herbs.</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://www.ladhaquest.com/recipe/moroccan-mint-tea</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Moroccan_Mint_Tea.jpg/1280px-Moroccan_Mint_Tea.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</image:loc>
       <image:title>Moroccan Mint Tea</image:title>
-      <image:caption>Moroccan Mint Tea — Morocco — Morocco&apos;s iconic gunpowder green tea with fresh mint and sugar - poured from a height for a frothy finish.</image:caption>
+      <image:caption>Moroccan Mint Tea — Morocco — Chinese gunpowder green tea brewed with fresh spearmint and plenty of sugar, poured from a height into small glasses.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/moroccan-pickled-vegetables-morocco</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/moroccan-pickled-vegetables-morocco.jpg</image:loc>
+      <image:title>Moroccan Pickled Vegetables (Mkhallal)</image:title>
+      <image:caption>Moroccan Pickled Vegetables (Mkhallal) — Morocco — Quick brined turnips, carrots and other vegetables, often tinted pink with beet, served as a palate-cleansing side.</image:caption>
     </image:image>
   </url>
   <url>
@@ -10078,13 +10342,24 @@
   </url>
   <url>
     <loc>https://www.ladhaquest.com/recipe/msemen-morocco</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Moroccan_tagine.jpg/1280px-Moroccan_tagine.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</image:loc>
       <image:title>Msemen</image:title>
-      <image:caption>Msemen — Morocco — Flaky Moroccan square-shaped layered flatbread, crispy outside and soft inside - served with honey and butter for breakfast.</image:caption>
+      <image:caption>Msemen — Morocco — Square, folded and griddled flatbread with many buttery layers, eaten plain or with honey, cheese or amlou.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/msemen-sandwiches-morocco</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/msemen-sandwiches-morocco.jpg</image:loc>
+      <image:title>Msemen Sandwiches (Savory Filled Msemen)</image:title>
+      <image:caption>Msemen Sandwiches (Savory Filled Msemen) — Morocco — Warm msemen folded around fillings like tuna, cheese, egg, olives or spiced meat.</image:caption>
     </image:image>
   </url>
   <url>
@@ -10624,6 +10899,17 @@
       <image:loc>https://images.unsplash.com/photo-1574484284002-952d92456975?w=800&amp;q=80</image:loc>
       <image:title>Nkwobi</image:title>
       <image:caption>Nkwobi — Nigeria — Spicy Igbo cow foot in palm-oil sauce served in a traditional wooden bowl.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/nous-nous-morocco</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/nous-nous-morocco.jpg</image:loc>
+      <image:title>Nous-Nous (Half-and-Half Coffee)</image:title>
+      <image:caption>Nous-Nous (Half-and-Half Coffee) — Morocco — Half espresso, half steamed milk, served in small glasses in Moroccan cafes.</image:caption>
     </image:image>
   </url>
   <url>
@@ -11453,13 +11739,13 @@
   </url>
   <url>
     <loc>https://www.ladhaquest.com/recipe/pastilla-morocco</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://live.staticflickr.com/65535/52280042337_4509183df2_b.jpg</image:loc>
       <image:title>Pastilla</image:title>
-      <image:caption>Pastilla — Morocco — Moroccan savory-sweet pie with shredded chicken, almonds, eggs, and cinnamon wrapped in warqa pastry.</image:caption>
+      <image:caption>Pastilla — Morocco — Layers of paper-thin warqa pastry filled with spiced shredded poultry, eggs and almonds, finished with cinnamon and powdered sugar.</image:caption>
     </image:image>
   </url>
   <url>
@@ -12113,13 +12399,13 @@
   </url>
   <url>
     <loc>https://www.ladhaquest.com/recipe/preserved-lemons</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Image_of_Rajgangpur_shoot_by_Karan_Singh_-_original.jpg/1280px-Image_of_Rajgangpur_shoot_by_Karan_Singh_-_original.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</image:loc>
       <image:title>Preserved Lemons</image:title>
-      <image:caption>Preserved Lemons — Morocco — Not a dish but an essential ingredient without which Moroccan, Algerian, and Tunisian cooking would be unimaginable. Lemons packed in salt cure for a month until the rind…</image:caption>
+      <image:caption>Preserved Lemons — Morocco — Lemons cured in salt and their own juice for about four weeks, then used to season tagines, salads and olives.</image:caption>
     </image:image>
   </url>
   <url>
@@ -12288,6 +12574,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/raib-morocco</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/raib-morocco.jpg</image:loc>
+      <image:title>Raib (Moroccan Cultured Milk)</image:title>
+      <image:caption>Raib (Moroccan Cultured Milk) — Morocco — Thick fermented milk, close to drinkable yogurt, served chilled alone or with dates and bread.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/ranonpango-madagascar</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -12439,6 +12736,17 @@
       <image:loc>https://pd.w.org/2022/01/14961f00541d9cf82.60300196-1536x2048.jpg</image:loc>
       <image:title>Rfissa (Trid with Chicken)</image:title>
       <image:caption>Rfissa (Trid with Chicken) — Morocco — Festive dish; fenugreek gives signature aroma.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/rghaif-morocco</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/rghaif-morocco.jpg</image:loc>
+      <image:title>Rghaif (Folded Layered Flatbread)</image:title>
+      <image:caption>Rghaif (Folded Layered Flatbread) — Morocco — Thinner, folded layered flatbread, plain or filled with meat, vegetables or sweet ingredients.</image:caption>
     </image:image>
   </url>
   <url>
@@ -13136,24 +13444,24 @@
   </url>
   <url>
     <loc>https://www.ladhaquest.com/recipe/seffa</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Moroccan_omlet_with_tomatoes_%26_onion.jpg/1280px-Moroccan_omlet_with_tomatoes_%26_onion.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</image:loc>
       <image:title>Seffa</image:title>
-      <image:caption>Seffa — Morocco — A dish that sits at the intersection of savoury and sweet — steamed vermicelli or couscous perfumed with cinnamon and orange blossom water, mounded over slow-cooked chicken. The pow…</image:caption>
+      <image:caption>Seffa — Morocco — Steamed fine vermicelli or couscous mounded high, topped with chicken and dusted with cinnamon, sugar and almonds.</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://www.ladhaquest.com/recipe/sellou</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Sellou_Diallo_%28r%C3%A9alisateur%29_03.jpg/1280px-Sellou_Diallo_%28r%C3%A9alisateur%29_03.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</image:loc>
       <image:title>Sellou</image:title>
-      <image:caption>Sellou — Morocco — A dense, energising confection eaten during Ramadan and given to new mothers as a restorative. Sellou — also called sfouf — is a dry paste of fried semolina, ground nuts, and honey…</image:caption>
+      <image:caption>Sellou — Morocco — A crumbly energy-rich mixture of toasted flour, almonds, sesame, honey and butter, shaped into mounds.</image:caption>
     </image:image>
   </url>
   <url>
@@ -13220,6 +13528,17 @@
       <image:loc>https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Pots_cooking_traditional_food_at_Domboshaba_cultural_festival_2017_using_Bonfire_%2C%28Botswana%29_3.jpg/1280px-Pots_cooking_traditional_food_at_Domboshaba_cultural_festival_2017_using_Bonfire_%2C%28Botswana%29_3.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</image:loc>
       <image:title>Seswaa</image:title>
       <image:caption>Seswaa — Botswana — Minimalist, deeply savory.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/sfenj-morocco</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/sfenj-morocco.jpg</image:loc>
+      <image:title>Sfenj (Moroccan Doughnuts)</image:title>
+      <image:caption>Sfenj (Moroccan Doughnuts) — Morocco — Airy, ring-shaped fried yeast doughnuts, eaten warm with tea and sugar or honey.</image:caption>
     </image:image>
   </url>
   <url>
@@ -14236,13 +14555,13 @@
   </url>
   <url>
     <loc>https://www.ladhaquest.com/recipe/tagine</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/tagine.jpg</image:loc>
       <image:title>Tagine</image:title>
-      <image:caption>Tagine — Morocco — Slow-cooked Moroccan stew named after the conical clay pot, featuring tender meat with dried fruits and aromatic spices.</image:caption>
+      <image:caption>Tagine — Morocco — Meat or poultry slow-braised with onion, saffron, ginger and herbs in a conical clay tagine pot, the master method behind most Moroccan stews.</image:caption>
     </image:image>
   </url>
   <url>
@@ -14312,6 +14631,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/taktouka-morocco</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/taktouka-morocco.jpg</image:loc>
+      <image:title>Taktouka (Roasted Pepper and Tomato Salad)</image:title>
+      <image:caption>Taktouka (Roasted Pepper and Tomato Salad) — Morocco — Charred green peppers cooked down with tomato, garlic and spices into a smoky salad.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/tamatiesmoor-south-africa</loc>
     <lastmod>2026-07-23</lastmod>
     <changefreq>weekly</changefreq>
@@ -14346,13 +14676,13 @@
   </url>
   <url>
     <loc>https://www.ladhaquest.com/recipe/tanjia</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://upload.wikimedia.org/wikipedia/commons/f/f4/Tanjia-959.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=api&amp;utm_content=thumbnail_unscaled</image:loc>
       <image:title>Tanjia</image:title>
-      <image:caption>Tanjia — Morocco — Marrakech&apos;s most extraordinary dish — lamb slow-cooked in a clay amphora (the tanjia) buried in the cooling embers of the hammam furnace overnight. The word &apos;tanjia&apos; names both the…</image:caption>
+      <image:caption>Tanjia — Morocco — Meat sealed with garlic, cumin, preserved lemon and smen in a clay urn and cooked slowly until it falls apart.</image:caption>
     </image:image>
   </url>
   <url>
@@ -14386,6 +14716,17 @@
       <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/tchiep-togo-version-togo.jpg</image:loc>
       <image:title>Tchiep (Togo version)</image:title>
       <image:caption>Tchiep (Togo version) — Togo — Togolese one-pot fish rice — coastal Togo&apos;s adaptation of the thiéboudienne tradition.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/tchoutchouka-morocco</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/tchoutchouka-morocco.jpg</image:loc>
+      <image:title>Tchoutchouka (Pepper and Tomato Stew)</image:title>
+      <image:caption>Tchoutchouka (Pepper and Tomato Stew) — Morocco — Peppers, tomatoes and garlic stewed with cumin and paprika, optionally with eggs poached on top.</image:caption>
     </image:image>
   </url>
   <url>
@@ -14841,13 +15182,13 @@
   </url>
   <url>
     <loc>https://www.ladhaquest.com/recipe/trid</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Tajine_Moroccan.jpg/1280px-Tajine_Moroccan.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</image:loc>
       <image:title>Trid</image:title>
-      <image:caption>Trid — Morocco — Reportedly the favourite dish of the Prophet Muhammad, according to Hadith texts — trid has extraordinary religious significance in Moroccan culture. Tissue-thin pancake layers are t…</image:caption>
+      <image:caption>Trid — Morocco — Layers of rghaif or msemen soaked in a fragrant chicken and lentil broth, topped with chicken.</image:caption>
     </image:image>
   </url>
   <url>
@@ -15313,6 +15654,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/vegetable-tagine-morocco</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/vegetable-tagine-morocco.jpg</image:loc>
+      <image:title>Moroccan Vegetable Tagine</image:title>
+      <image:caption>Moroccan Vegetable Tagine — Morocco — Seasonal vegetables slow-cooked with olive oil, ginger, saffron and preserved lemon, often with chickpeas.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/vetkoek-mince-south-africa</loc>
     <lastmod>2026-11-07</lastmod>
     <changefreq>weekly</changefreq>
@@ -15728,6 +16080,17 @@
       <image:loc>https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Poulet_yassa.jpg/1280px-Poulet_yassa.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</image:loc>
       <image:title>Yassa Poulet</image:title>
       <image:caption>Yassa Poulet — Senegal — Grilled chicken smothered in a caramelized lemon and onion sauce - Senegal&apos;s most celebrated dinner dish.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/zaalouk-morocco</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/zaalouk-morocco.jpg</image:loc>
+      <image:title>Zaalouk (Eggplant and Tomato Salad)</image:title>
+      <image:caption>Zaalouk (Eggplant and Tomato Salad) — Morocco — Cooked eggplant mashed with tomato, garlic, cumin and paprika into a warm or cold dip.</image:caption>
     </image:image>
   </url>
   <url>

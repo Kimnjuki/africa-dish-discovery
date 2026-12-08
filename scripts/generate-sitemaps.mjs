@@ -5,10 +5,11 @@
  *   sitemap.xml              — sitemap index (submit this URL)
  *   sitemap-pages.xml        — public marketing / browse hubs
  *   sitemap-recipes.xml      — /recipe/:slug (+ image title/caption when present)
- *   sitemap-dishes.xml       — empty (dish URLs 301 → /recipe/*)
  *   sitemap-countries.xml    — /country/:slug
  *   sitemap-blog.xml         — /blog/:slug (+ image when present)
- *   sitemap-stories.xml      — empty (story URLs 301 → /recipe/*)
+ *
+ * Dish / story / facet URL classes 301 or canonicalize away — they are NOT
+ * listed in the sitemap index (empty files are removed if present).
  *
  * Run: npm run sitemap
  */
@@ -23,6 +24,10 @@ import {
 import { listSeoPillarPaths } from "../src/lib/seoPillars.mjs";
 import { listComparisonGuidePaths } from "../src/lib/comparisonGuides.mjs";
 import { RECIPE_SITEMAP_EXCLUDES } from "../src/lib/recipeSlugAliases.mjs";
+import {
+  SOFT404_HARD_NOT_FOUND,
+  SOFT404_PATH_REDIRECTS,
+} from "../src/lib/soft404PathRedirects.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = resolve(__dirname, "..");
@@ -34,6 +39,19 @@ const today = new Date().toISOString().slice(0, 10);
 const REDIRECT_FROM = new Set(
   listCanonicalRedirects().map((r) => r.from.replace(/\/+$/, "") || "/")
 );
+
+/** /recipe/* losers that 301 via soft404 maps — never advertise in sitemaps. */
+const SOFT404_RECIPE_EXCLUDES = new Set(
+  [...SOFT404_PATH_REDIRECTS, ...SOFT404_HARD_NOT_FOUND.map((p) => [p, null])]
+    .map(([from]) => from)
+    .filter((p) => typeof p === "string" && p.startsWith("/recipe/"))
+    .map((p) => p.slice("/recipe/".length))
+);
+
+const RECIPE_EXCLUDE_SLUGS = new Set([
+  ...RECIPE_SITEMAP_EXCLUDES,
+  ...SOFT404_RECIPE_EXCLUDES,
+]);
 
 function loadEnv() {
   const envPath = resolve(root, ".env");
@@ -94,11 +112,65 @@ const key =
   keyCandidates.map((v) => String(v || "").trim()).find((v) => v && !isHttpUrl(v) && v.length > 20) ||
   "";
 
-if (!url || !key) {
-  // Do not fail Coolify/Docker builds — committed public/sitemap*.xml still ship.
+function scrubCommittedSitemaps() {
+  // Always drop empty redirect-class sitemaps from disk + index.
+  for (const name of [
+    "sitemap-dishes.xml",
+    "sitemap-stories.xml",
+    "sitemap-facets.xml",
+    "sitemap-recipes-2.xml",
+  ]) {
+    const p = resolve(publicDir, name);
+    if (existsSync(p)) unlinkSync(p);
+  }
+
+  const recipesPath = resolve(publicDir, "sitemap-recipes.xml");
+  if (existsSync(recipesPath)) {
+    let xml = readFileSync(recipesPath, "utf8");
+    const before = xml.length;
+    for (const slug of RECIPE_EXCLUDE_SLUGS) {
+      const re = new RegExp(
+        `\\s*<url>\\s*<loc>${site.replace(/\./g, "\\.")}/recipe/${slug.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}</loc>[\\s\\S]*?</url>`,
+        "g"
+      );
+      xml = xml.replace(re, "");
+    }
+    // Also drop *-egypt-mina when a sibling base URL exists in the same file.
+    const locs = [...xml.matchAll(/<loc>https:\/\/www\.ladhaquest\.com\/recipe\/([^<]+)<\/loc>/g)].map(
+      (m) => m[1]
+    );
+    const present = new Set(locs);
+    for (const slug of locs) {
+      if (!slug.endsWith("-egypt-mina")) continue;
+      const base = slug.slice(0, -"-egypt-mina".length);
+      if (!base || !present.has(base)) continue;
+      const re = new RegExp(
+        `\\s*<url>\\s*<loc>${site.replace(/\./g, "\\.")}/recipe/${slug.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}</loc>[\\s\\S]*?</url>`,
+        "g"
+      );
+      xml = xml.replace(re, "");
+    }
+    if (xml.length !== before) writeFileSync(recipesPath, xml);
+  }
+
+  const indexChildren = [
+    "sitemap-pages.xml",
+    "sitemap-recipes.xml",
+    "sitemap-countries.xml",
+    "sitemap-blog.xml",
+  ].filter((name) => existsSync(resolve(publicDir, name)));
+  writeIndex(indexChildren);
   console.warn(
-    "generate-sitemaps: missing/invalid SUPABASE_URL or API key — keeping existing public/sitemap*.xml"
+    `generate-sitemaps: scrubbed committed sitemaps (index children: ${indexChildren.join(", ")})`
   );
+}
+
+if (!url || !key) {
+  // Do not fail Coolify/Docker builds — scrub + keep committed public/sitemap*.xml.
+  console.warn(
+    "generate-sitemaps: missing/invalid SUPABASE_URL or API key — scrubbing existing public/sitemap*.xml"
+  );
+  scrubCommittedSitemaps();
   process.exit(0);
 }
 
@@ -308,17 +380,35 @@ try {
   ]);
 } catch (err) {
   console.warn(
-    "generate-sitemaps: Supabase fetch failed — keeping existing public/sitemap*.xml"
+    "generate-sitemaps: Supabase fetch failed — scrubbing existing public/sitemap*.xml"
   );
   console.warn(err?.cause?.message || err?.message || err);
+  scrubCommittedSitemaps();
   process.exit(0);
 }
 
+const recipeSlugSet = new Set(
+  recipes.map((r) => String(r?.slug || "").trim()).filter(Boolean)
+);
+
 const uniqueRecipes = new Map();
+let excludedAlias = 0;
+let excludedEgyptMinaDup = 0;
 for (const r of recipes) {
   if (!r.slug) continue;
-  // Drop near-duplicate losers (e.g. *-egypt-mina when base slug exists).
-  if (RECIPE_SITEMAP_EXCLUDES.has(r.slug)) continue;
+  // Drop near-duplicate losers (alias pairs + soft404 recipe redirects).
+  if (RECIPE_EXCLUDE_SLUGS.has(r.slug)) {
+    excludedAlias += 1;
+    continue;
+  }
+  // Drop *-egypt-mina when the shorter base slug also exists in the catalog.
+  if (r.slug.endsWith("-egypt-mina")) {
+    const base = r.slug.slice(0, -"-egypt-mina".length);
+    if (base && recipeSlugSet.has(base)) {
+      excludedEgyptMinaDup += 1;
+      continue;
+    }
+  }
   uniqueRecipes.set(r.slug, r);
 }
 
@@ -340,10 +430,7 @@ for (const row of recipeCountries) {
   }
 }
 
-// /dish/* mostly 301s to /recipe/* (nginx). Submitting dish URLs caused GSC
-// "Crawled – currently not indexed" bloat on redirect sources. Keep the file
-// empty so Google stops rediscovering /dish/ from the sitemap index.
-const uniqueDishes = new Map();
+// /dish/* and /story/* 301 → /recipe/* (nginx). Do not advertise them.
 void dishes;
 
 const staticBlog = readStaticBlogSlugs();
@@ -353,11 +440,13 @@ for (const p of dbBlog) {
   if (p.slug) blogMap.set(p.slug, p);
 }
 
-// Stories now noindex + canonicalize to /dish/ — keep sitemap empty to stop discovery bloat.
-const storyDishes = [];
-
-// Remove legacy flat sitemap if regenerating index layout
-const legacyExtra = ["sitemap-recipes-2.xml"];
+// Remove empty / legacy sitemaps that used to bloat the crawl graph.
+const legacyExtra = [
+  "sitemap-recipes-2.xml",
+  "sitemap-dishes.xml",
+  "sitemap-stories.xml",
+  "sitemap-facets.xml",
+];
 for (const name of legacyExtra) {
   const p = resolve(publicDir, name);
   if (existsSync(p)) unlinkSync(p);
@@ -390,18 +479,6 @@ const recipesFile = writeUrlset(
             caption: [r.name, r.country, r.summary].filter(Boolean).join(" — "),
           }
         : null,
-    })
-  )
-);
-
-const dishesFile = writeUrlset(
-  "sitemap-dishes.xml",
-  [...uniqueDishes.values()].map((d) =>
-    urlEntry({
-      loc: `/dish/${d.slug}`,
-      lastmod: d.updated_at || d.created_at,
-      changefreq: "weekly",
-      priority: "0.7",
     })
   )
 );
@@ -439,32 +516,7 @@ const blogFile = writeUrlset(
   )
 );
 
-const storiesFile = writeUrlset(
-  "sitemap-stories.xml",
-  storyDishes.map((d) =>
-    urlEntry({
-      loc: `/story/${d.slug}`,
-      lastmod: d.updated_at || d.created_at,
-      changefreq: "monthly",
-      priority: "0.55",
-    })
-  )
-);
-
-// Facet sitemap emptied: /country/{slug} owns country hubs. Keeping
-// /recipe-index?country= in the sitemap caused GSC "chose different canonical".
-const africanFacetEntries = [];
-const facetsFile = writeUrlset("sitemap-facets.xml", africanFacetEntries);
-
-const children = [
-  pagesFile,
-  recipesFile,
-  dishesFile,
-  countriesFile,
-  blogFile,
-  storiesFile,
-  ...(facetsFile ? [facetsFile] : []),
-];
+const children = [pagesFile, recipesFile, countriesFile, blogFile];
 writeIndex(children);
 
 // Point robots.txt at the index only
@@ -482,23 +534,21 @@ const summary = {
   submitInBing: `${site}/sitemap.xml`,
   submitInGsc: `${site}/sitemap.xml`,
   files: children,
+  excluded: {
+    aliasOrSoft404: excludedAlias,
+    egyptMinaWhenBaseExists: excludedEgyptMinaDup,
+  },
   counts: {
     pages: staticPages.length,
     recipes: uniqueRecipes.size,
     recipeImages: imageCount,
-    dishes: uniqueDishes.size,
     countries: countryMap.size,
     blog: blogMap.size,
-    stories: storyDishes.length,
-    facetCountryUrls: africanFacetEntries.length,
     totalUrls:
       staticPages.length +
       uniqueRecipes.size +
-      uniqueDishes.size +
       countryMap.size +
-      blogMap.size +
-      storyDishes.length +
-      africanFacetEntries.length,
+      blogMap.size,
   },
 };
 
