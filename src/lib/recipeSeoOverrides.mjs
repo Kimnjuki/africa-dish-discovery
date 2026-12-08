@@ -76,7 +76,12 @@ export const RECIPE_SEO_OVERRIDES = {
       "Zimbabwean derere (okra) stew recipe: how to cook soft derere with traditional seasonings, sadza pairing tips included.",
   },
   "fruta-pão-assada-sao-tome-and-principe": {
-    title: "Fruta Pão Assada (Breadfruit) Recipe | LadhaQuest",
+    title: "Fruta Pão Assada (Breadfruit) Recipe",
+    description:
+      "São Tomé fruta pão assada — roasted breadfruit the Santomean way. Ingredients, oven method, and how to serve it.",
+  },
+  "fruta-pao-assada-sao-tome-and-principe": {
+    title: "Fruta Pão Assada (Breadfruit) Recipe",
     description:
       "São Tomé fruta pão assada — roasted breadfruit the Santomean way. Ingredients, oven method, and how to serve it.",
   },
@@ -170,12 +175,22 @@ export const RECIPE_SEO_OVERRIDES = {
       "How to make Cape Verdean cachupa: slow-cooked corn, beans, and meat or fish. The national comfort stew of Cabo Verde.",
   },
   "frango-à-cabidela-santomense-sao-tome-and-principe": {
-    title: "Frango à Cabidela — São Tomé Recipe | LadhaQuest",
+    title: "Frango à Cabidela — São Tomé Recipe",
+    description:
+      "Santomean frango à cabidela: chicken cooked in a rich blood-sauce tradition. Ingredients, method, and serving tips.",
+  },
+  "frango-a-cabidela-santomense-sao-tome-and-principe": {
+    title: "Frango à Cabidela — São Tomé Recipe",
     description:
       "Santomean frango à cabidela: chicken cooked in a rich blood-sauce tradition. Ingredients, method, and serving tips.",
   },
   "bourgeois-grillé-seychelles": {
-    title: "Bourgeois Grillé — Seychelles Fish | LadhaQuest",
+    title: "Bourgeois Grillé — Seychelles Fish Recipe",
+    description:
+      "Seychellois bourgeois grillé: grilled red snapper (bourgeois) with Creole seasoning. Island fish recipe step by step.",
+  },
+  "bourgeois-grille-seychelles": {
+    title: "Bourgeois Grillé — Seychelles Fish Recipe",
     description:
       "Seychellois bourgeois grillé: grilled red snapper (bourgeois) with Creole seasoning. Island fish recipe step by step.",
   },
@@ -201,7 +216,12 @@ export const RECIPE_SEO_OVERRIDES = {
       "Nigerian pepe (pepper) soup: spicy aromatic broth with meat or fish. Ingredients, spice mix, and method.",
   },
   "prego-no-pão-mozambique": {
-    title: "Prego no Pão Recipe — Mozambique | LadhaQuest",
+    title: "Prego no Pão Recipe — Mozambique Steak Roll",
+    description:
+      "Mozambican prego no pão: garlicky steak sandwich. Marinade, roll assembly, and Portuguese-African tips.",
+  },
+  "prego-no-pao-mozambique": {
+    title: "Prego no Pão Recipe — Mozambique Steak Roll",
     description:
       "Mozambican prego no pão: garlicky steak sandwich. Marinade, roll assembly, and Portuguese-African tips.",
   },
@@ -313,6 +333,16 @@ export const DISH_SEO_OVERRIDES = {
 };
 
 import { titleWithLocalName } from "./localDishNames.mjs";
+import { canonicalRecipeSlug, recipeStorageSlug } from "./recipeSlugAliases.mjs";
+
+/**
+ * @param {string} slug
+ * @param {Record<string, SeoOverride>} table
+ */
+function lookupOverride(slug, table) {
+  if (!slug) return null;
+  return table[slug] || table[canonicalRecipeSlug(slug)] || table[recipeStorageSlug(slug)] || null;
+}
 
 /**
  * @param {{
@@ -328,7 +358,7 @@ import { titleWithLocalName } from "./localDishNames.mjs";
  */
 export function resolveRecipeSeo(input) {
   const slug = String(input?.slug || "");
-  const override = RECIPE_SEO_OVERRIDES[slug];
+  const override = lookupOverride(slug, RECIPE_SEO_OVERRIDES);
   if (override) {
     return { title: override.title, description: override.description, overridden: true };
   }
@@ -353,7 +383,7 @@ export function resolveRecipeSeo(input) {
  */
 export function resolveDishSeo(input) {
   const slug = String(input?.slug || "");
-  const override = DISH_SEO_OVERRIDES[slug];
+  const override = lookupOverride(slug, DISH_SEO_OVERRIDES);
   if (override) {
     return { title: override.title, description: override.description, overridden: true };
   }

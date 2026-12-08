@@ -4,7 +4,7 @@
  *
  * FAQPage JSON-LD must only emit when these FAQs are visible on the page.
  */
-import { canonicalRecipeSlug } from "./recipeSlugAliases.mjs";
+import { canonicalRecipeSlug, recipeStorageSlug } from "./recipeSlugAliases.mjs";
 
 /**
  * @typedef {{ q: string, a: string }} FaqItem
@@ -753,11 +753,10 @@ export function getRecipeSeoEnrichment(slug) {
   if (!slug) return null;
   const key = String(slug);
   /** @type {RecipeEnrichment | undefined} */
-  let raw = RECIPE_SEO_ENRICHMENT[key];
-  if (!raw) {
-    const canonical = canonicalRecipeSlug(key);
-    if (canonical !== key) raw = RECIPE_SEO_ENRICHMENT[canonical];
-  }
+  let raw =
+    RECIPE_SEO_ENRICHMENT[key] ||
+    RECIPE_SEO_ENRICHMENT[recipeStorageSlug(key)] ||
+    RECIPE_SEO_ENRICHMENT[canonicalRecipeSlug(key)];
   if (!raw) return null;
   const recipeSlug = canonicalRecipeSlug(key) || key;
   return {

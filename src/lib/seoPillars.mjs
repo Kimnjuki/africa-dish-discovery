@@ -90,10 +90,10 @@ export const SEO_PILLARS = [
   },
   {
     path: "/nigerian-recipes",
-    title: "Nigerian Recipes | Jollof, Egusi & Home Cooking",
+    title: "Nigerian Food & Recipes: Jollof, Egusi, Suya",
     description:
-      "Authentic Nigerian recipes including jollof rice, egusi soup, pepper soup, suya, and party classics with local names and practical substitutions.",
-    h1: "Nigerian Recipes: Jollof, Egusi, Pepper Soup & More",
+      "Nigerian food guide with authentic recipes: jollof rice, egusi soup, pepper soup, suya, and party classics — local names and diaspora substitutions.",
+    h1: "Nigerian Food & Recipes: Jollof, Egusi, Pepper Soup & More",
     keywords:
       "Nigerian recipes, Nigerian food, easy Nigerian jollof rice recipe, egusi soup, Nigerian pepper soup, suya",
     intro:
@@ -123,7 +123,7 @@ export const SEO_PILLARS = [
       "jollof-rice-nigeria",
       "egusi-soup-nigeria",
       "suya-nigeria",
-      "pepper-soup",
+      "pepper-soup-nigeria",
     ],
     countrySlug: "nigeria",
     relatedPillars: [
@@ -138,10 +138,10 @@ export const SEO_PILLARS = [
   },
   {
     path: "/ghanaian-recipes",
-    title: "Ghanaian Recipes | Waakye, Banku & Home Classics",
+    title: "Ghanaian Food & Recipes: Waakye, Banku, Stews",
     description:
-      "Cook Ghanaian recipes such as waakye, banku and tilapia, groundnut soup, and jollof with authentic steps and ingredient swaps.",
-    h1: "Ghanaian Recipes: Waakye, Banku, Groundnut Soup & More",
+      "Ghanaian food guide with authentic recipes: waakye, banku and tilapia, groundnut soup, and jollof — steps and ingredient swaps for home cooks.",
+    h1: "Ghanaian Food & Recipes: Waakye, Banku, Groundnut Soup & More",
     keywords:
       "Ghanaian recipes, Ghanaian food, Ghanaian waakye recipe, banku and tilapia, Ghanaian groundnut soup",
     intro:
@@ -162,7 +162,7 @@ export const SEO_PILLARS = [
         a: "Waakye is a Ghanaian rice and beans dish cooked with sorghum leaves for color, typically served with shito, eggs, pasta, and protein.",
       },
     ],
-    featuredSlugs: ["banku-and-tilapia-ghana", "waakye", "groundnut-soup"],
+    featuredSlugs: ["banku-and-tilapia-ghana", "waakye-ghana", "groundnut-soup-ghana"],
     countrySlug: "ghana",
     relatedPillars: [
       { href: "/west-african-recipes", label: "West African recipes" },
@@ -245,10 +245,10 @@ export const SEO_PILLARS = [
   },
   {
     path: "/west-african-recipes",
-    title: "West African Recipes | Jollof, Fufu, Stews & More",
+    title: "West African Food: Jollof, Fufu & Stews",
     description:
-      "Explore West African recipes from Nigeria, Ghana, Senegal, and beyond — jollof rice, fufu, thieboudienne, peanut soups, and pepper stews.",
-    h1: "West African Recipes: Jollof, Fufu, Peanut Soups & Coastal Classics",
+      "West African food from Nigeria, Ghana, Senegal and beyond — jollof rice, fufu, thieboudienne, peanut soups, and pepper stews with local names.",
+    h1: "West African Food & Recipes: Jollof, Fufu, Peanut Soups & Coastal Classics",
     keywords:
       "West African recipes, Nigerian food, Ghanaian food, Senegalese recipes, jollof rice recipe, fufu recipe West Africa",
     intro:

@@ -23,7 +23,10 @@ import {
 } from "../src/lib/countryCanonical.mjs";
 import { listSeoPillarPaths } from "../src/lib/seoPillars.mjs";
 import { listComparisonGuidePaths } from "../src/lib/comparisonGuides.mjs";
-import { RECIPE_SITEMAP_EXCLUDES } from "../src/lib/recipeSlugAliases.mjs";
+import {
+  RECIPE_SITEMAP_EXCLUDES,
+  canonicalRecipeSlug,
+} from "../src/lib/recipeSlugAliases.mjs";
 import {
   SOFT404_HARD_NOT_FOUND,
   SOFT404_PATH_REDIRECTS,
@@ -410,7 +413,9 @@ for (const r of recipes) {
     excludedEgyptMinaDup += 1;
     continue;
   }
-  uniqueRecipes.set(r.slug, r);
+  // Public URL is ASCII-canonical; accented DB slugs are alias losers (T-A2).
+  const publicSlug = canonicalRecipeSlug(r.slug);
+  uniqueRecipes.set(publicSlug, { ...r, slug: publicSlug });
 }
 
 const countryMap = new Map();

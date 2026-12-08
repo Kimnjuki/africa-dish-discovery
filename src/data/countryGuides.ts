@@ -7,6 +7,10 @@ export interface CountryGuide {
   festive: string;
   /** Signature flavour notes used in the guide header. */
   flavours: string[];
+  /** Curated first recipes for hub visitors (T-C1). */
+  startHere?: { name: string; slug: string }[];
+  /** Diaspora shopping notes for cooking abroad. */
+  shopAbroad?: string;
 }
 
 /**
@@ -16,7 +20,7 @@ export interface CountryGuide {
 export const COUNTRY_GUIDES: Record<string, CountryGuide> = {
   Nigeria: {
     intro:
-      "Nigerian cooking is built on bold, layered heat: blended scotch bonnet and red bell pepper bases, palm oil, locust bean and smoked fish or crayfish for depth. Regional styles differ sharply — Yoruba kitchens in the south-west lean on stews and steamed bean puddings, Igbo cooking in the south-east on yam, cocoyam thickeners and bitter greens, and northern Hausa food on grains, groundnut and grilled meat.",
+      "Nigerian cooking is built on bold, layered heat: blended scotch bonnet and red bell pepper bases, palm oil, locust bean and smoked fish or crayfish for depth. Regional styles differ sharply — Yoruba kitchens in the south-west lean on stews and steamed bean puddings, Igbo cooking in the south-east on yam, cocoyam thickeners and bitter greens, and northern Hausa food on grains, groundnut and grilled meat. If you are searching for Nigerian food abroad, start with jollof rice or pepper soup, then learn one swallow-and-soup pairing such as egusi with eba.",
     mealStructure: [
       "Breakfast: akara or moi moi with pap (ogi), or bread and tea",
       "Lunch: a swallow (pounded yam, eba, amala) with soup, or jollof and protein",
@@ -26,6 +30,14 @@ export const COUNTRY_GUIDES: Record<string, CountryGuide> = {
     festive:
       "Weddings, naming ceremonies and Christmas call for party jollof cooked over firewood, fried rice, moi moi, small chops and pepper soup. In the north, Eid brings tuwo and miyan taushe; ram is slaughtered and shared with neighbours.",
     flavours: ["scotch bonnet", "palm oil", "locust bean (iru)", "crayfish", "smoked fish"],
+    startHere: [
+      { name: "Jollof rice", slug: "jollof-rice-nigeria" },
+      { name: "Egusi soup", slug: "egusi-soup-nigeria" },
+      { name: "Suya", slug: "suya-nigeria" },
+      { name: "Pepper soup", slug: "pepper-soup-nigeria" },
+    ],
+    shopAbroad:
+      "Look for scotch bonnet (or habanero), palm oil, crayfish powder, iru/dawadawa, and egusi (or hulled pumpkin seeds) in African grocery stores. Diaspora cooks can blend red bell pepper with chili when fresh peppers are scarce.",
   },
   Ethiopia: {
     intro:
@@ -55,7 +67,7 @@ export const COUNTRY_GUIDES: Record<string, CountryGuide> = {
   },
   Ghana: {
     intro:
-      "Ghanaian cooking is anchored by fermented maize and cassava — kenkey, banku, akple — eaten with intensely peppery soups and shito. Palm nut, groundnut and light tomato soups define the three great soup families, and fufu pounded to order remains the Sunday standard.",
+      "Ghanaian cooking is anchored by fermented maize and cassava — kenkey, banku, akple — eaten with intensely peppery soups and shito. Palm nut, groundnut and light tomato soups define the three great soup families, and fufu pounded to order remains the Sunday standard. New cooks looking for Ghanaian food usually start with waakye or banku and tilapia, then add groundnut soup as a weeknight stew.",
     mealStructure: [
       "Breakfast: koko (millet porridge) with koose, or waakye",
       "Lunch: waakye, jollof, or banku with tilapia",
@@ -65,6 +77,14 @@ export const COUNTRY_GUIDES: Record<string, CountryGuide> = {
     festive:
       "Homowo, Odwira and Christmas centre on kpokpoi, oto (mashed yam with palm oil and eggs) and goat light soup shared across compounds.",
     flavours: ["palm nut", "groundnut", "shito", "dried fish", "kpakpo shito chilli"],
+    startHere: [
+      { name: "Banku and tilapia", slug: "banku-and-tilapia-ghana" },
+      { name: "Waakye", slug: "waakye-ghana" },
+      { name: "Groundnut soup", slug: "groundnut-soup-ghana" },
+      { name: "Banku with okro stew", slug: "banku-okro-stew-ghana" },
+    ],
+    shopAbroad:
+      "Seek fermented corn dough or kenkey mix, shito, smoked fish, palm cream, and groundnut paste. Fresh tilapia can be swapped for other firm white fish when grilling for banku.",
   },
   Kenya: {
     intro:

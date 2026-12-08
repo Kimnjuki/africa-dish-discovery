@@ -42,6 +42,33 @@ export const CountryGuideSection = ({
             </div>
           )}
 
+          {guide.startHere && guide.startHere.length > 0 && (
+            <>
+              <h3 className="flex items-center gap-2 font-semibold mt-6 mb-2">
+                <UtensilsCrossed className="h-4 w-4 text-primary" /> Start here
+              </h3>
+              <ul className="grid gap-2 sm:grid-cols-2 text-sm">
+                {guide.startHere.map((dish) => (
+                  <li key={dish.slug}>
+                    <Link
+                      to={`/recipe/${dish.slug}`}
+                      className="text-primary font-medium hover:underline"
+                    >
+                      {dish.name}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </>
+          )}
+
+          {guide.shopAbroad && (
+            <>
+              <h3 className="font-semibold mt-6 mb-2">Shopping for ingredients abroad</h3>
+              <p className="text-sm text-muted-foreground leading-relaxed">{guide.shopAbroad}</p>
+            </>
+          )}
+
           <h3 className="flex items-center gap-2 font-semibold mt-6 mb-2">
             <UtensilsCrossed className="h-4 w-4 text-primary" /> How meals are structured
           </h3>

@@ -11,13 +11,17 @@
     "T-B4 / R1-6 comparison guides: ugali table + jollof-by-country, injera-vs-canjeero-vs-lahoh, mandazi-vs-puff-puff-vs-magwinya",
     "T-B2 recipeCuisine includes African; aggregateRating only at 5+ real reviews; dateModified",
     "U-1 Jump to recipe + B-2 plain-language verification badge",
-    "schema: url_redirects + dish_aliases + recipes.slug unique (when clean)"
+    "schema: url_redirects + dish_aliases + recipes.slug unique (when clean)",
+    "T-A2 non-ASCII recipe URLs 301 to ASCII canonicals (46 pairs); sitemap + nginx updated",
+    "T-C1 Nigeria/Ghana/West Africa hub title+start-here+shop-abroad pass",
+    "R0-1 GTM-WJT5WCDB + GA4 G-82JR8W491W defaults behind consent"
   ],
   "requires_ops": [
     "GTM-WJT5WCDB and GA4 G-82JR8W491W load after analytics consent; set VITE_GTM_ID or VITE_GA_MEASUREMENT_ID only to override",
     "Set VITE_BRAND_SAME_AS once social profiles are claimed",
     "Apply supabase migration 20261208120000_growth_url_redirects_and_slug_unique.sql",
     "Rename remaining orphan *-egypt-mina recipe slugs in DB to stripped bases, then expand alias redirects",
+    "Optionally rename non-ASCII recipe.slug rows in DB to ASCII winners (URLs already 301)",
     "Re-submit sitemaps in GSC after deploy"
   ]
 }

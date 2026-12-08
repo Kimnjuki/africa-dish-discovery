@@ -44,6 +44,194 @@ export const EGYPT_MINA_ALIAS_PAIRS = [
  * Keep injera → one URL: /recipe/injera owns enrichment + top query demand.
  * @type {Array<[string, string]>}
  */
+/** Accented import slugs → ASCII canonical URLs (T-A2). DB still stores the accented slug. */
+export const NON_ASCII_ALIAS_PAIRS = [
+  [
+    "achard-de-légumes-madagascar",
+    "achard-de-legumes-madagascar"
+  ],
+  [
+    "achard-légumes-mauricien-mauritius",
+    "achard-legumes-mauricien-mauritius"
+  ],
+  [
+    "aloko-béninois-benin",
+    "aloko-beninois-benin"
+  ],
+  [
+    "amêijoas-à-moçambicana-mozambique",
+    "ameijoas-a-mocambicana-mozambique"
+  ],
+  [
+    "angú-de-banana-sao-tome-and-principe",
+    "angu-de-banana-sao-tome-and-principe"
+  ],
+  [
+    "arroz-com-feijão-de-oleo-de-palma-angola",
+    "arroz-com-feijao-de-oleo-de-palma-angola"
+  ],
+  [
+    "bangui-grillé-central-african-republic",
+    "bangui-grille-central-african-republic"
+  ],
+  [
+    "bilá-equatorial-guinea",
+    "bila-equatorial-guinea"
+  ],
+  [
+    "bissap-burkinabé-burkina-faso",
+    "bissap-burkinabe-burkina-faso"
+  ],
+  [
+    "blablá-sao-tome-and-principe",
+    "blabla-sao-tome-and-principe"
+  ],
+  [
+    "bôbô-de-camarão-sao-tome-and-principe",
+    "bobo-de-camarao-sao-tome-and-principe"
+  ],
+  [
+    "bol-renversé-mauritius",
+    "bol-renverse-mauritius"
+  ],
+  [
+    "bolinhos-de-feijão-guinea-bissau",
+    "bolinhos-de-feijao-guinea-bissau"
+  ],
+  [
+    "bouillie-de-mais-guinée-guinea",
+    "bouillie-de-mais-guinee-guinea"
+  ],
+  [
+    "bouillon-brèdes-mauritius",
+    "bouillon-bredes-mauritius"
+  ],
+  [
+    "boulettes-de-poisson-séché-chad",
+    "boulettes-de-poisson-seche-chad"
+  ],
+  [
+    "bourgeois-grillé-seychelles",
+    "bourgeois-grille-seychelles"
+  ],
+  [
+    "camarão-com-alho-mozambique",
+    "camarao-com-alho-mozambique"
+  ],
+  [
+    "chabéu-guinea-bissau",
+    "chabeu-guinea-bissau"
+  ],
+  [
+    "deutsch-südwest-kaffee-namibia",
+    "deutsch-sudwest-kaffee-namibia"
+  ],
+  [
+    "djenkoumé-togo-togo",
+    "djenkoume-togo-togo"
+  ],
+  [
+    "feijão-com-oleo-de-palma-angola",
+    "feijao-com-oleo-de-palma-angola"
+  ],
+  [
+    "feijoada-de-bijagós-guinea-bissau",
+    "feijoada-de-bijagos-guinea-bissau"
+  ],
+  [
+    "frango-à-cabidela-santomense-sao-tome-and-principe",
+    "frango-a-cabidela-santomense-sao-tome-and-principe"
+  ],
+  [
+    "fritter-de-néré-benin",
+    "fritter-de-nere-benin"
+  ],
+  [
+    "fruta-pão-assada-sao-tome-and-principe",
+    "fruta-pao-assada-sao-tome-and-principe"
+  ],
+  [
+    "grüner-spargel-namibia",
+    "gruner-spargel-namibia"
+  ],
+  [
+    "kokonté-togo",
+    "kokonte-togo"
+  ],
+  [
+    "kuli-kuli-béninois-benin",
+    "kuli-kuli-beninois-benin"
+  ],
+  [
+    "lüderitz-oysters-namibia",
+    "luderitz-oysters-namibia"
+  ],
+  [
+    "pãozinho-mozambique",
+    "paozinho-mozambique"
+  ],
+  [
+    "poisson-à-la-sauce-coco-comoros",
+    "poisson-a-la-sauce-coco-comoros"
+  ],
+  [
+    "poisson-braisé-conakry-guinea",
+    "poisson-braise-conakry-guinea"
+  ],
+  [
+    "poisson-salé-aux-bananes-gabon",
+    "poisson-sale-aux-bananes-gabon"
+  ],
+  [
+    "poulet-à-la-moambé-centrafricain-central-african-republic",
+    "poulet-a-la-moambe-centrafricain-central-african-republic"
+  ],
+  [
+    "poulet-à-la-nyembwe-congo-republic-of-the-congo",
+    "poulet-a-la-nyembwe-congo-republic-of-the-congo"
+  ],
+  [
+    "poulet-à-la-vanille-comorien-comoros",
+    "poulet-a-la-vanille-comorien-comoros"
+  ],
+  [
+    "poulet-à-larachide-tchadien-chad",
+    "poulet-a-larachide-tchadien-chad"
+  ],
+  [
+    "poulet-kedjenou-guinée-guinea",
+    "poulet-kedjenou-guinee-guinea"
+  ],
+  [
+    "prego-no-pão-mozambique",
+    "prego-no-pao-mozambique"
+  ],
+  [
+    "puré-de-plátano-verde-equatorial-guinea",
+    "pure-de-platano-verde-equatorial-guinea"
+  ],
+  [
+    "sauce-feuille-guinée-guinea",
+    "sauce-feuille-guinee-guinea"
+  ],
+  [
+    "sigá-guinea-bissau",
+    "siga-guinea-bissau"
+  ],
+  [
+    "thieré-mauritanien-mauritania",
+    "thiere-mauritanien-mauritania"
+  ],
+  [
+    "tilapia-à-la-vanille-madagascar",
+    "tilapia-a-la-vanille-madagascar"
+  ],
+  [
+    "yassa-béninois-benin",
+    "yassa-beninois-benin"
+  ]
+];
+
 export const EXTRA_RECIPE_ALIAS_PAIRS = [
   ["ethiopian-injera", "injera"],
   // Country-suffixed duplicate of the indexable lemonade recipe (GSC alternate/canonical).
@@ -59,7 +247,7 @@ export const EXTRA_RECIPE_ALIAS_PAIRS = [
 ];
 
 /** @type {Array<[string, string]>} */
-export const RECIPE_ALIAS_PAIRS = [...EGYPT_MINA_ALIAS_PAIRS, ...EXTRA_RECIPE_ALIAS_PAIRS];
+export const RECIPE_ALIAS_PAIRS = [...EGYPT_MINA_ALIAS_PAIRS, ...EXTRA_RECIPE_ALIAS_PAIRS, ...NON_ASCII_ALIAS_PAIRS];
 
 /** @type {Map<string, string>} */
 const loserToWinner = new Map(RECIPE_ALIAS_PAIRS);
@@ -79,6 +267,30 @@ export function isEgyptMinaSlug(slug) {
  * @param {string} slug
  * @returns {string} canonical recipe slug
  */
+
+/** Map public/canonical ASCII slug back to the DB-stored (possibly accented) slug. */
+const winnerToStorage = new Map(
+  NON_ASCII_ALIAS_PAIRS.map(([storage, winner]) => [winner, storage])
+);
+
+/**
+ * @param {string} slug
+ * @returns {string} slug to query in Supabase / caches
+ */
+export function recipeStorageSlug(slug) {
+  const s = String(slug || "").trim();
+  if (!s) return s;
+  return winnerToStorage.get(s) || s;
+}
+
+/** ASCII-fold a slug (NFKD, strip combining marks). */
+export function asciiFoldSlug(slug) {
+  return String(slug || "")
+    .normalize("NFKD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase();
+}
+
 export function canonicalRecipeSlug(slug) {
   const s = String(slug || "").trim();
   if (!s) return s;

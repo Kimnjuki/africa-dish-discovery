@@ -40,7 +40,12 @@ import { countryPath } from "@/lib/countryCanonical";
 import { resolveRecipeSeo, toCanonicalUrl } from "@/lib/recipeSeoOverrides";
 import { getRecipeSeoEnrichment } from "@/lib/recipeSeoEnrichment";
 import { isAfricanRecipe } from "@/lib/africaFilter";
-import { isEgyptMinaSlug, recipeAliasRedirectTarget } from "@/lib/recipeSlugAliases.mjs";
+import {
+  canonicalRecipeSlug,
+  isEgyptMinaSlug,
+  recipeAliasRedirectTarget,
+  recipeStorageSlug,
+} from "@/lib/recipeSlugAliases.mjs";
 import { RecipeSeoEnrichmentBlock } from "@/components/seo/RecipeSeoEnrichment";
 import { RecipeDirectAnswer } from "@/components/recipe/RecipeDirectAnswer";
 import { RecipeSubstitutionsSummary } from "@/components/recipe/RecipeSubstitutionsSummary";
@@ -88,6 +93,8 @@ function firstJoin<T>(value: T | T[] | null | undefined): T | null {
 const RecipeDetail = () => {
   const { slug } = useParams();
   const aliasTarget = slug ? recipeAliasRedirectTarget(slug) : null;
+  const storageSlug = slug ? recipeStorageSlug(slug) : "";
+  const publicSlug = slug ? canonicalRecipeSlug(slug) : "";
   const [loading, setLoading] = useState(true);
   const [recipe, setRecipe] = useState<RecipeRow | null>(null);
   const [related, setRelated] = useState<CookableRecipe[]>([]);
@@ -115,7 +122,9 @@ const RecipeDetail = () => {
       setLoading(true);
 
       if (isBrowserOffline()) {
-        const cached = getCachedRecipes().find((r) => r.slug === slug);
+        const cached = getCachedRecipes().find(
+          (r) => r.slug === slug || r.slug === storageSlug || r.slug === publicSlug
+        );
         if (cached) {
           if (cancelled) return;
           setRecipe(
@@ -139,11 +148,25 @@ const RecipeDetail = () => {
 
       let rec: RecipeRow | null = null;
       {
+        const lookupSlug = storageSlug || slug;
+        const { data } = await supabase
+          .from("recipes")
+          .select(selectCols)
+          .eq("slug", lookupSlug)
+          .maybeSingle();
+        rec = (data as unknown as RecipeRow | null) ?? null;
+      }
+      if (!rec && storageSlug && storageSlug !== slug) {
         const { data } = await supabase.from("recipes").select(selectCols).eq("slug", slug).maybeSingle();
         rec = (data as unknown as RecipeRow | null) ?? null;
       }
       if (!rec) {
-        const { data: d } = await supabase.from("dishes").select("id,name").eq("slug", slug).maybeSingle();
+        const dishLookup = storageSlug || slug;
+        const { data: d } = await supabase
+          .from("dishes")
+          .select("id,name")
+          .eq("slug", dishLookup)
+          .maybeSingle();
         if (d) {
           const { data } = await supabase
             .from("recipes")
@@ -361,7 +384,7 @@ const RecipeDetail = () => {
         ? localNamesEnriched.join(" · ")
         : "";
   const seoBase = resolveRecipeSeo({
-    slug,
+    slug: publicSlug || slug,
     name: title,
     country,
     summary: dishCooking?.hero.summary || recipe?.summary,
@@ -376,7 +399,7 @@ const RecipeDetail = () => {
         description: dishCooking.seo.meta_description || seoBase.description,
       }
     : seoBase;
-  const enrichment = getRecipeSeoEnrichment(slug);
+  const enrichment = getRecipeSeoEnrichment(storageSlug || slug);
   // Keep Global recipes reachable in-app, but demote them from organic search
   // so African topical authority compounds (GSC off-brand dilution fix).
   const african = isAfricanRecipe(recipe);
@@ -416,7 +439,9 @@ const RecipeDetail = () => {
                 .filter(Boolean)
                 .join(", ")
         }
-        canonical={toCanonicalUrl(missing ? "/recipe-index" : `/recipe/${slug}`)}
+        canonical={toCanonicalUrl(
+          missing ? "/recipe-index" : `/recipe/${publicSlug || slug}`
+        )}
         ogImage={recipe?.image_url || undefined}
         type="article"
         noIndex={

@@ -160,8 +160,20 @@ const CountryRecipes = () => {
   return (
     <div className="min-h-screen">
       <PageMeta
-        title={`Authentic ${country} Recipes & Food Guide | LadhaQuest`}
-        description={`Cook authentic ${country} dishes: local names, pantry staples, meal structure, festive food and ${recipes.length}+ step-by-step African recipes on LadhaQuest.`}
+        title={
+          canonicalSlug === "nigeria"
+            ? "Nigerian Food Guide: Recipes, Staples & Flavours"
+            : canonicalSlug === "ghana"
+              ? "Ghanaian Food Guide: Recipes, Staples & Flavours"
+              : `Authentic ${country} Recipes & Food Guide | LadhaQuest`
+        }
+        description={
+          canonicalSlug === "nigeria"
+            ? "Nigerian food guide: jollof, egusi, suya, pepper soup, pantry staples, meal structure, and step-by-step recipes for home and diaspora cooks."
+            : canonicalSlug === "ghana"
+              ? "Ghanaian food guide: waakye, banku, groundnut soup, pantry staples, meal structure, and step-by-step recipes for home cooks."
+              : `Cook authentic ${country} dishes: local names, pantry staples, meal structure, festive food and ${recipes.length}+ step-by-step African recipes on LadhaQuest.`
+        }
         canonical={`https://www.ladhaquest.com/country/${canonicalSlug}`}
         noIndex={!loading && recipes.length === 0}
       />
