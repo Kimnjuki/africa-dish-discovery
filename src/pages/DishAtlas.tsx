@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from "react";
+import { useDeferredValue, useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
@@ -8,6 +8,7 @@ import { FaqSchema } from "@/components/seo/FaqSchema";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
 import { Skeleton } from "@/components/ui/skeleton";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import {
@@ -21,7 +22,7 @@ import RecipeImagePlaceholder from "@/components/RecipeImagePlaceholder";
 import { getCountryFlag } from "@/utils/countryFlags";
 import { ATLAS_FAQS, ATLAS_SEO, ATLAS_WINNER_CLUSTERS } from "@/lib/atlasSeo";
 import { toCanonicalUrl } from "@/lib/recipeSeoOverrides";
-import { Star, Trophy, Soup, Globe2, Map as MapIcon, HelpCircle, Sparkles } from "lucide-react";
+import { Star, Trophy, Soup, Globe2, Map as MapIcon, HelpCircle, Sparkles, Search, X } from "lucide-react";
 
 interface AtlasRecipe {
   id: string;
@@ -139,6 +140,8 @@ const LISTS: AtlasList[] = [
 const DishAtlas = () => {
   const [recipes, setRecipes] = useState<AtlasRecipe[]>([]);
   const [loading, setLoading] = useState(true);
+  const [query, setQuery] = useState("");
+  const deferredQuery = useDeferredValue(query.trim().toLowerCase());
 
   useEffect(() => {
     (async () => {
@@ -180,6 +183,29 @@ const DishAtlas = () => {
     })();
   }, []);
 
+  const searchResults = useMemo(() => {
+    if (!deferredQuery) return [];
+    const tokens = deferredQuery.split(/\s+/).filter(Boolean);
+    return recipes
+      .filter((r) => {
+        const hay = [
+          r.name,
+          r.country,
+          r.category || "",
+          r.summary || "",
+          ...(r.tags || []),
+        ]
+          .join(" ")
+          .toLowerCase();
+        return tokens.every((t) => hay.includes(t));
+      })
+      .sort(
+        (a, b) =>
+          (b.score || 0) - (a.score || 0) || a.name.localeCompare(b.name)
+      )
+      .slice(0, 80);
+  }, [recipes, deferredQuery]);
+
   const ranked = useMemo(() => {
     const out: Record<string, AtlasRecipe[]> = {};
     for (const list of LISTS) {
@@ -206,6 +232,49 @@ const DishAtlas = () => {
     }
     return out;
   }, [recipes]);
+
+  const renderDishCard = (r: AtlasRecipe, rank?: number) => (
+    <Link key={r.id} to={`/recipe/${r.slug || toSlug(r.name)}`}>
+      <Card className="h-full group overflow-hidden hover:shadow-warm transition-all">
+        <div className="flex">
+          <div className="w-24 shrink-0 relative">
+            <RecipeImagePlaceholder
+              name={r.name}
+              country={r.country}
+              imageUrl={r.image_url}
+              className="w-full h-full"
+            />
+            {typeof rank === "number" ? (
+              <span className="absolute top-1 left-1 text-xs font-bold bg-background/90 rounded px-1.5">
+                #{rank}
+              </span>
+            ) : null}
+          </div>
+          <CardContent className="p-3 flex-1 min-w-0">
+            <h2 className="font-semibold text-sm leading-tight truncate group-hover:text-primary transition-colors">
+              {r.name}
+            </h2>
+            <p className="text-xs text-muted-foreground mb-2">
+              {getCountryFlag(r.country)} {r.country}
+            </p>
+            <div className="flex items-center gap-2 flex-wrap">
+              {r.reviews ? (
+                <span className="text-xs flex items-center gap-1">
+                  <Star className="w-3 h-3 text-primary fill-primary" />
+                  {r.rating?.toFixed(1)} ({r.reviews})
+                </span>
+              ) : null}
+              {r.summary && r.summary.length > 120 && (
+                <Badge variant="secondary" className="text-[10px]">
+                  Full entry
+                </Badge>
+              )}
+            </div>
+          </CardContent>
+        </div>
+      </Card>
+    </Link>
+  );
 
   const itemListJsonLd = useMemo(() => {
     const top = ranked["top50"] || [];
@@ -249,6 +318,71 @@ const DishAtlas = () => {
             </p>
           </header>
 
+          <section className="mb-10" aria-label="Search African dishes">
+            <label htmlFor="atlas-dish-search" className="sr-only">
+              Search dishes across the continent
+            </label>
+            <div className="relative max-w-2xl">
+              <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted-foreground" />
+              <Input
+                id="atlas-dish-search"
+                type="search"
+                value={query}
+                onChange={(e) => setQuery(e.target.value)}
+                placeholder="Search all African dishes — name, country, or ingredient…"
+                className="h-12 pl-10 pr-10 text-base"
+                autoComplete="off"
+              />
+              {query ? (
+                <button
+                  type="button"
+                  aria-label="Clear search"
+                  className="absolute right-2 top-1/2 -translate-y-1/2 rounded-md p-1.5 text-muted-foreground hover:bg-muted hover:text-foreground"
+                  onClick={() => setQuery("")}
+                >
+                  <X className="h-4 w-4" />
+                </button>
+              ) : null}
+            </div>
+            {!loading && deferredQuery ? (
+              <p className="mt-2 text-sm text-muted-foreground">
+                {searchResults.length === 0
+                  ? `No dishes match “${query.trim()}”.`
+                  : `${searchResults.length}${searchResults.length >= 80 ? "+" : ""} dish${searchResults.length === 1 ? "" : "es"} across the continent`}
+              </p>
+            ) : (
+              <p className="mt-2 text-sm text-muted-foreground">
+                {loading
+                  ? "Loading the continent’s dishes…"
+                  : `Search ${recipes.length.toLocaleString()} African dishes by name, country, or tag.`}
+              </p>
+            )}
+          </section>
+
+          {deferredQuery ? (
+            <section className="mb-12" aria-live="polite">
+              {loading ? (
+                <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                  {Array.from({ length: 6 }).map((_, i) => (
+                    <Skeleton key={i} className="h-40 w-full" />
+                  ))}
+                </div>
+              ) : searchResults.length > 0 ? (
+                <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                  {searchResults.map((r) => renderDishCard(r))}
+                </div>
+              ) : (
+                <Card className="border-dashed">
+                  <CardContent className="py-10 text-center text-muted-foreground">
+                    Try another spelling, a country (e.g. Ethiopia), or a staple like injera or jollof.
+                  </CardContent>
+                </Card>
+              )}
+            </section>
+          ) : null}
+
+          {!deferredQuery ? (
+          <>
           <section className="mb-10" aria-labelledby="winner-clusters-heading">
             <div className="mb-4 flex items-center gap-2">
               <Sparkles className="h-5 w-5 text-primary" />
@@ -320,52 +454,15 @@ const DishAtlas = () => {
                   <p className="text-sm text-muted-foreground mb-6 max-w-3xl">{l.blurb}</p>
                   <ol className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
                     {(ranked[l.id] || []).map((r, i) => (
-                      <li key={r.id}>
-                        <Link to={`/recipe/${r.slug || toSlug(r.name)}`}>
-                          <Card className="h-full group overflow-hidden hover:shadow-warm transition-all">
-                            <div className="flex">
-                              <div className="w-24 shrink-0 relative">
-                                <RecipeImagePlaceholder
-                                  name={r.name}
-                                  country={r.country}
-                                  imageUrl={r.image_url}
-                                  className="w-full h-full"
-                                />
-                                <span className="absolute top-1 left-1 text-xs font-bold bg-background/90 rounded px-1.5">
-                                  #{i + 1}
-                                </span>
-                              </div>
-                              <CardContent className="p-3 flex-1 min-w-0">
-                                <h2 className="font-semibold text-sm leading-tight truncate group-hover:text-primary transition-colors">
-                                  {r.name}
-                                </h2>
-                                <p className="text-xs text-muted-foreground mb-2">
-                                  {getCountryFlag(r.country)} {r.country}
-                                </p>
-                                <div className="flex items-center gap-2 flex-wrap">
-                                  {r.reviews ? (
-                                    <span className="text-xs flex items-center gap-1">
-                                      <Star className="w-3 h-3 text-primary fill-primary" />
-                                      {r.rating?.toFixed(1)} ({r.reviews})
-                                    </span>
-                                  ) : null}
-                                  {r.summary && r.summary.length > 120 && (
-                                    <Badge variant="secondary" className="text-[10px]">
-                                      Full entry
-                                    </Badge>
-                                  )}
-                                </div>
-                              </CardContent>
-                            </div>
-                          </Card>
-                        </Link>
-                      </li>
+                      <li key={r.id}>{renderDishCard(r, i + 1)}</li>
                     ))}
                   </ol>
                 </TabsContent>
               ))}
             </Tabs>
           )}
+          </>
+          ) : null}
 
           <section className="mt-12" aria-labelledby="atlas-faq-heading">
             <Card>

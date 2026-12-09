@@ -7,9 +7,7 @@ import {
   Search,
   User,
   LogOut,
-  Package,
   Calendar,
-  LayoutGrid,
   Heart,
   Home,
   WifiOff,
@@ -82,7 +80,6 @@ const Navigation = () => {
   /** Destinations grouped under Explore — keep this short. */
   const exploreItems = [
     { label: "Countries", href: "/countries" },
-    { label: "Dish atlas", href: "/atlas" },
     { label: "Meals", href: "/meals" },
     { label: "Collections", href: "/collections" },
     { label: "Ingredients & swaps", href: "/african-ingredients" },
@@ -98,7 +95,6 @@ const Navigation = () => {
   ];
 
   const kitchenItems = [
-    { label: t("nav.pantry"), href: "/pantry", icon: Package, feature: "Pantry" },
     { label: "Meal planner", href: "/meal-planner", icon: Calendar, feature: "Meal Planner" },
     { label: "Offline mode", href: "/offline-recipes", icon: WifiOff, feature: null },
   ];
@@ -114,7 +110,7 @@ const Navigation = () => {
             <span className="font-bold text-gradient text-lg leading-none">LadhaQuest</span>
           </Link>
 
-          {/* Desktop — few top-level items + grouped menus */}
+          {/* Desktop — core pages + grouped menus */}
           <div className="hidden items-center gap-1 lg:flex">
             <Link
               to="/recipes"
@@ -122,6 +118,21 @@ const Navigation = () => {
             >
               {t("nav.recipes")}
             </Link>
+
+            <Link
+              to="/atlas"
+              className="rounded-md px-3 py-2 text-sm font-medium text-muted-foreground transition-colors hover:bg-primary/5 hover:text-primary"
+            >
+              Atlas
+            </Link>
+
+            <button
+              type="button"
+              className="rounded-md px-3 py-2 text-sm font-medium text-muted-foreground transition-colors hover:bg-primary/5 hover:text-primary"
+              onClick={() => goProtected("/pantry", "Pantry")}
+            >
+              {t("nav.pantry")}
+            </button>
 
             <DropdownMenu>
               <DropdownMenuTrigger asChild>
@@ -287,6 +298,20 @@ const Navigation = () => {
               >
                 {t("nav.recipes")}
               </Link>
+              <Link
+                to="/atlas"
+                className="flex min-h-12 items-center rounded-md px-2 text-base font-medium hover:bg-primary/5 hover:text-primary"
+                onClick={closeMobile}
+              >
+                Atlas
+              </Link>
+              <button
+                type="button"
+                className="flex min-h-12 items-center rounded-md px-2 text-left text-base font-medium hover:bg-primary/5 hover:text-primary"
+                onClick={() => goProtected("/pantry", "Pantry")}
+              >
+                {t("nav.pantry")}
+              </button>
 
               <p className="mt-3 px-1 pb-1 text-xs font-semibold uppercase tracking-wide text-muted-foreground">
                 Explore
