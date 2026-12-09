@@ -57,6 +57,12 @@ export const EVENTS = {
   AI_CITATION_CLICK: "ai_citation_click",
   OPEN_DATA_DOWNLOAD: "open_data_download",
   FOR_YOU_MODULE_VIEW: "for_you_module_view",
+  ONBOARDING_SHOWN: "onboarding_shown",
+  ONBOARDING_COMPLETED: "onboarding_completed",
+  ONBOARDING_SKIPPED: "onboarding_skipped",
+  ACTIVATION_FIRST_COOK: "activation_first_cook",
+  CHALLENGE_LIST_VIEW: "challenge_list_view",
+  CHALLENGE_RECIPE_CLICK: "challenge_recipe_click",
 } as const;
 
 export type EventName = (typeof EVENTS)[keyof typeof EVENTS];

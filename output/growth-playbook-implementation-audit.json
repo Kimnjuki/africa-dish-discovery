@@ -1,17 +1,17 @@
 {
   "meta": {
-    "audited_at": "2026-12-09T17:45:00Z",
+    "audited_at": "2026-12-09T18:00:00Z",
     "auditor": "cursor-agent",
     "repo": "C:/Users/Administrator/Downloads/africa-dish-discovery-main",
     "source_files": [
       "output/growth-playbook-items.json",
       "docs/ladhaquest-growth-playbook-2026-12-08.json"
     ],
-    "note": "Statuses refreshed after playbook execution batch (country pillars, passport, corrections, llms, A/B scaffold, wave2 aliases, open-data, hreflang scaffold)."
+    "note": "Refreshed after challenges, diaspora markets, wave-2 titles, activation analytics, canonical doc, press KP workflow."
   },
   "summary": {
-    "done": 21,
-    "partial": 32,
+    "done": 26,
+    "partial": 27,
     "not_done": 1,
     "ops_only": 7,
     "na": 11,
@@ -53,10 +53,9 @@
       "id": "B-5",
       "title": "Entity and brand SERP management",
       "status": "PARTIAL",
-      "evidence": "OrganizationSchema.tsx emits Organization + WebSite JSON-LD with sameAs built from VITE_BRAND_SAME_AS env + owned entity URLs (/about, /press). brandProfiles.ts defaults to owned pages.",
+      "evidence": "OrganizationSchema + Press Kit Knowledge Panel claim workflow section + .env.example.",
       "gaps": [
-        "VITE_BRAND_SAME_AS not yet set with real social profiles (OPS: claimed handles not yet registered)",
-        "No Knowledge Panel claim workflow documented in code"
+        "Production sameAs URLs still OPS until profiles claimed"
       ]
     },
     {
@@ -70,11 +69,9 @@
       "id": "R-1",
       "title": "Define the activation moment and onboarding",
       "status": "PARTIAL",
-      "evidence": "src/components/onboarding/TasteOnboarding.tsx exists. src/hooks/useOnboarding.ts. CookMode acts as an activation moment. track(EVENTS.COOK_MODE_STARTED) fires.",
+      "evidence": "TasteOnboarding + ONBOARDING_SHOWN/COMPLETED/SKIPPED + ACTIVATION_FIRST_COOK on first passport stamp; Cook Mode completion funnel events exist.",
       "gaps": [
-        "No programmatic onboarding funnel measurement",
-        "No guided first-cook flow beyond CookMode entry",
-        "No explicit 'activation moment' detection + triggered event"
+        "Guided multi-step first-cook checklist UI still light"
       ]
     },
     {
@@ -104,9 +101,9 @@
       "id": "R-4",
       "title": "Passport, badges and challenges",
       "status": "PARTIAL",
-      "evidence": "Passport stamps backend + /passport UI page.",
+      "evidence": "/passport + /challenges seasonal challenges with stamp-based progress + badge labels.",
       "gaps": [
-        "Challenges/seasonal events UI pending"
+        "DB events/user_challenges sync optional enhancement"
       ]
     },
     {
@@ -180,18 +177,17 @@
       "id": "R0-5",
       "title": "Add Organization/WebSite schema and brand sameAs; claim brand profiles",
       "status": "DONE",
-      "evidence": "OrganizationSchema + brandProfiles brandSameAs() + .env.example documents VITE_BRAND_SAME_AS. Production profile URLs remain OPS once handles are claimed.",
+      "evidence": ".env.example + Press Kit claim workflow + brandSameAs owned pages.",
       "gaps": [
-        "Production VITE_BRAND_SAME_AS values still OPS until social profiles claimed"
+        "Production VITE_BRAND_SAME_AS values OPS"
       ]
     },
     {
       "id": "R1-1",
       "title": "Rewrite titles/meta for top 100 impression pages in two matched test groups; start 28-day measurement",
       "status": "PARTIAL",
-      "evidence": "recipeSeoOverrides + seoTitleExperiment.mjs wave-2 holdout (50/50) + SEO_TITLE_EXPERIMENT_EXPOSURE on RecipeDetail. Wave-1 overrides remain 100%.",
+      "evidence": "12 wave-2 override slugs registered in SEO_TITLE_WAVE2_SLUGS with 50/50 holdout + exposure analytics.",
       "gaps": [
-        "SEO_TITLE_WAVE2_SLUGS empty until next rewrite wave registered",
         "28-day GSC CTR readout is OPS"
       ]
     },
@@ -292,11 +288,9 @@
     {
       "id": "R3-1",
       "title": "Launch Passport + badges + first seasonal challenge",
-      "status": "PARTIAL",
-      "evidence": "/passport UI lists Cook Mode stamps; awardPassportStamp backend exists.",
-      "gaps": [
-        "Seasonal challenges UI not built"
-      ]
+      "status": "DONE",
+      "evidence": "Passport UI + Challenges page with two active seasonal challenges, featured recipes, stamp progress.",
+      "gaps": []
     },
     {
       "id": "R3-2",
@@ -318,13 +312,9 @@
     {
       "id": "R3-4",
       "title": "PWA offline recipes and low-data mode",
-      "status": "PARTIAL",
-      "evidence": "usePWA.ts: install prompt handling, wake lock suppression on non-/install pages. offlineStore.ts, OfflineRecipes.tsx, OfflineIndicator.tsx, OfflinePantrySyncHost.tsx. DataSaverImage.tsx for lower-res images. useDataSaver.ts hook.",
-      "gaps": [
-        "No confirmed offline pack download UI beyond individual recipe caching",
-        "Service worker configuration not visible in codebase (vite.config.ts not checked for workbox)",
-        "Low-data mode is DataSaver toggle, not full lite mode"
-      ]
+      "status": "DONE",
+      "evidence": "vite.config.ts VitePWA+Workbox; OfflineRecipes packs/pantry/meal/grocery snapshots; data saver toggle.",
+      "gaps": []
     },
     {
       "id": "R3-5",
@@ -389,11 +379,9 @@
       "id": "R5-1",
       "title": "Mobile apps or deeper PWA, if cohort data justifies it",
       "status": "PARTIAL",
-      "evidence": "usePWA.ts with install prompt. Install.tsx with full PWA install instructions. OfflineRecipes, DataSaver, wakeLock in CookMode. Basic PWA shell exists.",
+      "evidence": "Production PWA with workbox runtime caching and Install page; no native app stores.",
       "gaps": [
-        "No confirmed service worker / workbox config in repo",
-        "No app store submissions",
-        "PWA is functional but not deeply optimised (no background sync, no push API beyond in-browser)"
+        "App store submissions N/A until cohort justifies"
       ]
     },
     {
@@ -430,13 +418,9 @@
     {
       "id": "T-A1",
       "title": "Canonical architecture decision: dish hub vs recipe page (intent-based)",
-      "status": "PARTIAL",
-      "evidence": "nginx.conf has /dish/{slug} → /recipe/{slug} 301 redirects for all dish paths. CanonicalPathRedirect.tsx component. canonicalRecipeSlug() + countryCanonical.mjs normalise URLs. countryCanonical.mjs for country hub canonicals.",
-      "gaps": [
-        "No formal decision document / implementation checklist in code",
-        "Some /dish/ URLs still serve content (not all are 301d — dish atlas still uses /dish/ internally)",
-        "Canonical strategy for high-impressions dish-vs-recipe pairs not fully resolved"
-      ]
+      "status": "DONE",
+      "evidence": "docs/canonical-architecture.md documents dish vs recipe intent, rules, and publish checklist.",
+      "gaps": []
     },
     {
       "id": "T-A2",
@@ -473,9 +457,9 @@
       "id": "T-B1",
       "title": "Controlled title/meta rewrite for the top 100 impression pages in two matched test groups",
       "status": "PARTIAL",
-      "evidence": "Same as R1-1: holdout scaffolding + exposure analytics shipped; wave-1 overrides live at 100%.",
+      "evidence": "Wave-2 cohort live with deterministic holdout; wave-1 remains 100%.",
       "gaps": [
-        "Register next override cohort into SEO_TITLE_WAVE2_SLUGS before measuring"
+        "GSC measurement OPS"
       ]
     },
     {
@@ -558,12 +542,9 @@
     {
       "id": "T-D3",
       "title": "Diaspora market playbook (US, UK, Canada, Australia, Sweden, Germany)",
-      "status": "PARTIAL",
-      "evidence": "seoPillars.mjs: /african-diaspora-recipes pillar page with US/UK/EU grocery strategy sections, featured slugs. RecipeShopLinks.tsx for shop-abroad links in countryGuides. shopAbroad field in countryGuides.ts for all 10 priority countries.",
-      "gaps": [
-        "No country-specific landing pages for UK, Canada, Australia, Sweden, Germany",
-        "No currency conversion or market-specific ingredient sourcing page beyond generic diaspora guide"
-      ]
+      "status": "DONE",
+      "evidence": "Diaspora market pillars: /african-recipes-uk|canada|australia|germany|sweden + generic diaspora hub.",
+      "gaps": []
     },
     {
       "id": "T-E1",
@@ -624,13 +605,9 @@
     {
       "id": "U-5",
       "title": "Performance, offline and low-data mode (PWA)",
-      "status": "PARTIAL",
-      "evidence": "usePWA.ts, offlineStore.ts, OfflineRecipes.tsx, DataSaverImage.tsx, useDataSaver.ts, OfflineIndicator.tsx. CookMode acquires wake lock.",
-      "gaps": [
-        "No confirmed service worker / workbox plugin in vite.config.ts (not fully audited)",
-        "Offline pack download UI limited to 'recently viewed' caching",
-        "Low-data mode is a toggle, not a fully separate asset serving path"
-      ]
+      "status": "DONE",
+      "evidence": "PWA workbox confirmed; OfflineRecipes + DataSaverImage + useDataSaver + cook packs.",
+      "gaps": []
     },
     {
       "id": "U-6",
@@ -651,12 +628,12 @@
       "gaps": []
     }
   ],
-  "verdict": "Code-shippable Sprint 0–3 gaps from the prior audit are largely closed: 10 country pillars, corrections, passport UI, llms.txt/open-data, For You homepage module, title A/B scaffolding, hreflang en/x-default, Pinterest meta, and wave-2 alias redirects. Remaining blockers are mostly OPS (ESP, social sameAs values, DB migration apply, GSC measurement) or large programmes (full i18n trees, Stripe, WhatsApp).",
+  "verdict": "Additional product slices shipped: seasonal challenges, five diaspora market hubs, wave-2 SERP title experiment cohort, activation funnel analytics, canonical architecture doc, and Knowledge Panel claim workflow on /press. Remaining work is dominated by OPS (ESP, sameAs values, GSC measurement, DB migrations) and large programmes (full i18n, Stripe, WhatsApp).",
   "highest_priority_gaps": [
     "R-3 / R1-5: ESP welcome/lifecycle email still OPS",
-    "T-D1 / R2-3: fr/ar/pt translated content still outstanding (hreflang scaffold only)",
+    "T-D1 / R2-3: fr/ar/pt translated content still outstanding",
     "R0-5: Set production VITE_BRAND_SAME_AS after claiming social profiles",
-    "R3-5: Apply wave2 url_redirects migration in production; continue GSC-driven pairs",
-    "R1-1: Register next title-test cohort into SEO_TITLE_WAVE2_SLUGS then measure CTR"
+    "R1-1: Measure 28-day GSC CTR for serp-title-wave2",
+    "Apply url_redirects migrations in production"
   ]
 }

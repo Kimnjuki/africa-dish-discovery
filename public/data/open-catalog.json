@@ -44,6 +44,18 @@
         "https://www.ladhaquest.com/african-ingredients",
         "https://www.ladhaquest.com/african-staple-foods"
       ]
+    },
+    {
+      "id": "diaspora-markets",
+      "title": "Diaspora market hubs",
+      "urls": [
+        "https://www.ladhaquest.com/african-diaspora-recipes",
+        "https://www.ladhaquest.com/african-recipes-uk",
+        "https://www.ladhaquest.com/african-recipes-canada",
+        "https://www.ladhaquest.com/african-recipes-australia",
+        "https://www.ladhaquest.com/african-recipes-germany",
+        "https://www.ladhaquest.com/african-recipes-sweden"
+      ]
     }
   ]
 }

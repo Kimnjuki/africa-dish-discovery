@@ -1,0 +1,553 @@
+{
+  "executed_claimed": [
+    "R0-1 analytics tag injection behind consent (VITE_GTM_ID / VITE_GA_MEASUREMENT_ID / VITE_PLAUSIBLE_DOMAIN)",
+    "R0-4 /install noindex + sitemap removal + nginx @spa_noindex",
+    "R0-5 Organization sameAs (owned pages + VITE_BRAND_SAME_AS)",
+    "R0-3 create freeze in RecipeUploader/EditorialReview + indexGate helper",
+    "T-A2 exclude all *-egypt-mina from sitemaps; noIndex orphan mina recipes",
+    "T-B1 additional striking-distance title/meta overrides + ugali-vs-fufu rewrite",
+    "T-B4 / R1-6 comparison guides: ugali table + jollof-by-country, injera-vs-canjeero-vs-lahoh, mandazi-vs-puff-puff-vs-magwinya",
+    "T-B2 recipeCuisine includes African; aggregateRating only at 5+ real reviews; dateModified",
+    "U-1 Jump to recipe + B-2 plain-language verification badge",
+    "schema: url_redirects + dish_aliases + recipes.slug unique (when clean)",
+    "T-A2 non-ASCII recipe URLs 301 to ASCII canonicals (46 pairs); sitemap + nginx updated",
+    "T-C1 Nigeria/Ghana/West Africa hub title+start-here+shop-abroad pass",
+    "R0-1 GTM-WJT5WCDB + GA4 G-82JR8W491W defaults behind consent",
+    "T-C1 remaining priority hubs: Kenya, Ethiopia, SA, Egypt, Senegal, Tanzania, Morocco, Zambia",
+    "U-2 Cook Mode metric/US toggle + checklist persistence + 0.5x–4x servings"
+  ],
+  "requires_ops": [
+    "GTM-WJT5WCDB and GA4 G-82JR8W491W load after analytics consent; set VITE_GTM_ID or VITE_GA_MEASUREMENT_ID only to override",
+    "Set VITE_BRAND_SAME_AS once social profiles are claimed",
+    "Apply supabase migration 20261208120000_growth_url_redirects_and_slug_unique.sql",
+    "Rename remaining orphan *-egypt-mina recipe slugs in DB to stripped bases, then expand alias redirects",
+    "Optionally rename non-ASCII recipe.slug rows in DB to ASCII winners (URLs already 301)",
+    "Re-submit sitemaps in GSC after deploy"
+  ],
+  "items": [
+    {
+      "id": "B-1",
+      "source": "pillar:pillar_3_brand_uniqueness_and_visibility",
+      "title": "Positioning and messaging architecture"
+    },
+    {
+      "id": "B-2",
+      "source": "pillar:pillar_3_brand_uniqueness_and_visibility",
+      "title": "Visible Verification System"
+    },
+    {
+      "id": "B-3",
+      "source": "pillar:pillar_3_brand_uniqueness_and_visibility",
+      "title": "Signature proprietary assets"
+    },
+    {
+      "id": "B-4",
+      "source": "pillar:pillar_3_brand_uniqueness_and_visibility",
+      "title": "Content pillars that only LadhaQuest can publish"
+    },
+    {
+      "id": "B-5",
+      "source": "pillar:pillar_3_brand_uniqueness_and_visibility",
+      "title": "Entity and brand SERP management"
+    },
+    {
+      "id": "B-6",
+      "source": "pillar:pillar_3_brand_uniqueness_and_visibility",
+      "title": "Ethical sourcing and community partnership"
+    },
+    {
+      "id": "R-1",
+      "source": "pillar:pillar_4_user_retention",
+      "title": "Define the activation moment and onboarding"
+    },
+    {
+      "id": "R-2",
+      "source": "pillar:pillar_4_user_retention",
+      "title": "Save, collections and shopping/meal-plan loops"
+    },
+    {
+      "id": "R-3",
+      "source": "pillar:pillar_4_user_retention",
+      "title": "Lifecycle email, push and WhatsApp program"
+    },
+    {
+      "id": "R-4",
+      "source": "pillar:pillar_4_user_retention",
+      "title": "Passport, badges and challenges (responsible gamification)"
+    },
+    {
+      "id": "R-5",
+      "source": "pillar:pillar_4_user_retention",
+      "title": "Community, UGC and creators"
+    },
+    {
+      "id": "R-6",
+      "source": "pillar:pillar_4_user_retention",
+      "title": "Personalisation and recommendations"
+    },
+    {
+      "id": "R-7",
+      "source": "pillar:pillar_4_user_retention",
+      "title": "Monetisation that supports retention (not hurts it)"
+    },
+    {
+      "id": "R-8",
+      "source": "pillar:pillar_4_user_retention",
+      "title": "Cohort retention analytics and churn learning"
+    },
+    {
+      "id": "R0-1",
+      "source": "roadmap:undefined",
+      "title": "Install GA4 + event taxonomy; connect GSC; set up BigQuery bulk export; add Bing Webmaster Tools.",
+      "links": [
+        "measurement_framework"
+      ],
+      "owner": "Analytics/dev",
+      "phase": "Sprint 0: Days 0-7 - Measure and stabilise"
+    },
+    {
+      "id": "R0-2",
+      "source": "roadmap:undefined",
+      "title": "Full crawl and PageSpeed baseline; export indexing report; list canonical conflicts.",
+      "links": [
+        "T-A1",
+        "T-A5"
+      ],
+      "owner": "SEO",
+      "phase": "Sprint 0: Days 0-7 - Measure and stabilise"
+    },
+    {
+      "id": "R0-3",
+      "source": "roadmap:undefined",
+      "title": "Freeze creation of new /dish/ + /recipe/ duplicates and non-African imports; add the index gate checklist.",
+      "links": [
+        "T-A3",
+        "T-A4"
+      ],
+      "owner": "Content lead",
+      "phase": "Sprint 0: Days 0-7 - Measure and stabilise"
+    },
+    {
+      "id": "R0-4",
+      "source": "roadmap:undefined",
+      "title": "noindex utility URLs (/sitemap-pages.xml, /install, parameter pages); fix robots/sitemap.",
+      "links": [
+        "T-A2"
+      ],
+      "owner": "Dev",
+      "phase": "Sprint 0: Days 0-7 - Measure and stabilise"
+    },
+    {
+      "id": "R0-5",
+      "source": "roadmap:undefined",
+      "title": "Add Organization/WebSite schema and brand sameAs; claim brand profiles.",
+      "links": [
+        "B-5"
+      ],
+      "owner": "SEO",
+      "phase": "Sprint 0: Days 0-7 - Measure and stabilise"
+    },
+    {
+      "id": "R1-1",
+      "source": "roadmap:undefined",
+      "title": "Rewrite titles/meta for the top 100 impression pages in two matched test groups; start 28-day measurement.",
+      "links": [
+        "T-B1"
+      ],
+      "owner": "SEO + editor",
+      "phase": "Days 8-30 - Quick wins"
+    },
+    {
+      "id": "R1-2",
+      "source": "roadmap:undefined",
+      "title": "Validate and complete Recipe schema; fix thumbnails for the top 50 recipes; set max-image-preview:large.",
+      "links": [
+        "T-B2",
+        "T-B3"
+      ],
+      "owner": "Dev + designer",
+      "phase": "Days 8-30 - Quick wins"
+    },
+    {
+      "id": "R1-3",
+      "source": "roadmap:undefined",
+      "title": "Execute duplicate consolidation wave 1 (top 50 pairs by impressions) and trailing-slash/slug normalisation.",
+      "links": [
+        "T-A1",
+        "T-A2"
+      ],
+      "owner": "Dev + SEO",
+      "phase": "Days 8-30 - Quick wins"
+    },
+    {
+      "id": "R1-4",
+      "source": "roadmap:undefined",
+      "title": "Ship answer-first recipe template + Jump to Recipe + quick-facts card (A/B).",
+      "links": [
+        "U-1"
+      ],
+      "owner": "Product/design",
+      "phase": "Days 8-30 - Quick wins"
+    },
+    {
+      "id": "R1-5",
+      "source": "roadmap:undefined",
+      "title": "Launch welcome email series and exit-intent-free newsletter modules (inline after recipes).",
+      "links": [
+        "R-3"
+      ],
+      "owner": "Growth",
+      "phase": "Days 8-30 - Quick wins"
+    },
+    {
+      "id": "R1-6",
+      "source": "roadmap:undefined",
+      "title": "Publish 4 comparison guides (Ugali vs Fufu refresh + 3 new).",
+      "links": [
+        "T-B4"
+      ],
+      "owner": "Editorial",
+      "phase": "Days 8-30 - Quick wins"
+    },
+    {
+      "id": "R2-1",
+      "source": "roadmap:undefined",
+      "title": "Rebuild 10 priority country hubs (Nigeria, Ghana, Kenya, South Africa, Ethiopia, Egypt, Senegal, Zambia, Tanzania, Morocco) and consolidate hub routes.",
+      "links": [
+        "T-C1"
+      ],
+      "owner": "Editorial + dev",
+      "phase": "Days 31-60 - Authority and differentiation"
+    },
+    {
+      "id": "R2-2",
+      "source": "roadmap:undefined",
+      "title": "Release visible verification badges, reviewer bylines, sources and corrections page.",
+      "links": [
+        "B-2"
+      ],
+      "owner": "Editorial + dev",
+      "phase": "Days 31-60 - Authority and differentiation"
+    },
+    {
+      "id": "R2-3",
+      "source": "roadmap:undefined",
+      "title": "Launch fr/ar/pt for the top 50 pages each with hreflang.",
+      "links": [
+        "T-D1"
+      ],
+      "owner": "Localisation lead",
+      "phase": "Days 31-60 - Authority and differentiation"
+    },
+    {
+      "id": "R2-4",
+      "source": "roadmap:undefined",
+      "title": "Cook Mode, servings scaler and unit toggle live; substitution tooltips for top 200 ingredients.",
+      "links": [
+        "U-2",
+        "U-3"
+      ],
+      "owner": "Product/dev",
+      "phase": "Days 31-60 - Authority and differentiation"
+    },
+    {
+      "id": "R2-5",
+      "source": "roadmap:undefined",
+      "title": "Start digital PR with the first linkable asset (Atlas or Glossary); outreach to 100 targets.",
+      "links": [
+        "T-E1",
+        "B-3"
+      ],
+      "owner": "PR/Growth",
+      "phase": "Days 31-60 - Authority and differentiation"
+    },
+    {
+      "id": "R2-6",
+      "source": "roadmap:undefined",
+      "title": "Evaluate title test; roll out winners to the next 300 pages.",
+      "links": [
+        "T-B1"
+      ],
+      "owner": "SEO",
+      "phase": "Days 31-60 - Authority and differentiation"
+    },
+    {
+      "id": "R3-1",
+      "source": "roadmap:undefined",
+      "title": "Launch Passport + badges + first seasonal challenge (Africa Day-style or Heritage Month equivalent for the calendar).",
+      "links": [
+        "R-4"
+      ],
+      "owner": "Product",
+      "phase": "Days 61-90 - Retention and scale"
+    },
+    {
+      "id": "R3-2",
+      "source": "roadmap:undefined",
+      "title": "Meal plans with share tokens, shopping list and pantry reminders live.",
+      "links": [
+        "R-2"
+      ],
+      "owner": "Product",
+      "phase": "Days 61-90 - Retention and scale"
+    },
+    {
+      "id": "R3-3",
+      "source": "roadmap:undefined",
+      "title": "Recommendations v1 (content-based) and 'For you' module.",
+      "links": [
+        "R-6"
+      ],
+      "owner": "Data/dev",
+      "phase": "Days 61-90 - Retention and scale"
+    },
+    {
+      "id": "R3-4",
+      "source": "roadmap:undefined",
+      "title": "PWA offline recipes and low-data mode.",
+      "links": [
+        "U-5"
+      ],
+      "owner": "Dev",
+      "phase": "Days 61-90 - Retention and scale"
+    },
+    {
+      "id": "R3-5",
+      "source": "roadmap:undefined",
+      "title": "Complete duplicate consolidation waves 2-3; finalise redirects table; audit indexing.",
+      "links": [
+        "T-A1"
+      ],
+      "owner": "SEO + dev",
+      "phase": "Days 61-90 - Retention and scale"
+    },
+    {
+      "id": "R3-6",
+      "source": "roadmap:undefined",
+      "title": "YouTube Shorts/Pinterest cadence of 5+ assets/week; WhatsApp channel pilot.",
+      "links": [
+        "T-E3"
+      ],
+      "owner": "Social",
+      "phase": "Days 61-90 - Retention and scale"
+    },
+    {
+      "id": "R4-1",
+      "source": "roadmap:undefined",
+      "title": "Publish 25 staple definitive guides; build links to them.",
+      "links": [
+        "T-C2",
+        "T-E1"
+      ],
+      "phase": "Months 4-6 - Compound"
+    },
+    {
+      "id": "R4-2",
+      "source": "roadmap:undefined",
+      "title": "Expand verified coverage to >=20 dishes per priority country; scale programmatic pages behind quality gates.",
+      "links": [
+        "T-C3"
+      ],
+      "phase": "Months 4-6 - Compound"
+    },
+    {
+      "id": "R4-3",
+      "source": "roadmap:undefined",
+      "title": "Affiliate and premium experiments; sponsorship pilot.",
+      "links": [
+        "R-7"
+      ],
+      "phase": "Months 4-6 - Compound"
+    },
+    {
+      "id": "R4-4",
+      "source": "roadmap:undefined",
+      "title": "Quarterly usability tests; retention analysis and onboarding iteration.",
+      "links": [
+        "U-7",
+        "R-8"
+      ],
+      "phase": "Months 4-6 - Compound"
+    },
+    {
+      "id": "R4-5",
+      "source": "roadmap:undefined",
+      "title": "AI-citation tracking and llms.txt/data pages.",
+      "links": [
+        "T-E2"
+      ],
+      "phase": "Months 4-6 - Compound"
+    },
+    {
+      "id": "R5-1",
+      "source": "roadmap:undefined",
+      "title": "Mobile apps or deeper PWA, if cohort data justifies it.",
+      "links": [
+        "U-5"
+      ],
+      "phase": "Months 7-12 - Category leadership"
+    },
+    {
+      "id": "R5-2",
+      "source": "roadmap:undefined",
+      "title": "Public dataset/API for researchers and educators; academic and museum partnerships.",
+      "links": [
+        "B-3",
+        "T-E2"
+      ],
+      "phase": "Months 7-12 - Category leadership"
+    },
+    {
+      "id": "R5-3",
+      "source": "roadmap:undefined",
+      "title": "Regional creator programme with revenue share; annual 'State of African Food' report.",
+      "links": [
+        "R-5",
+        "T-E1"
+      ],
+      "phase": "Months 7-12 - Category leadership"
+    },
+    {
+      "id": "R5-4",
+      "source": "roadmap:undefined",
+      "title": "Expand languages (Swahili, Amharic, Yoruba, Hausa, Zulu) based on demand data.",
+      "links": [
+        "T-D1"
+      ],
+      "phase": "Months 7-12 - Category leadership"
+    },
+    {
+      "id": "T-A1",
+      "source": "workstream:pillar_1_traffic_growth.A_technical_foundation",
+      "title": "Canonical architecture decision: dish hub vs recipe page (intent-based, not blanket redirect)"
+    },
+    {
+      "id": "T-A2",
+      "source": "workstream:pillar_1_traffic_growth.A_technical_foundation",
+      "title": "URL normalisation: trailing slash, case, parameters, slugs"
+    },
+    {
+      "id": "T-A3",
+      "source": "workstream:pillar_1_traffic_growth.A_technical_foundation",
+      "title": "Sitemap, robots and indexation governance"
+    },
+    {
+      "id": "T-A4",
+      "source": "workstream:pillar_1_traffic_growth.A_technical_foundation",
+      "title": "Off-niche pruning and topical focus"
+    },
+    {
+      "id": "T-A5",
+      "source": "workstream:pillar_1_traffic_growth.A_technical_foundation",
+      "title": "Core Web Vitals and mobile rendering baseline"
+    },
+    {
+      "id": "T-B1",
+      "source": "workstream:pillar_1_traffic_growth.B_serp_ctr_engineering",
+      "title": "Controlled title/meta rewrite for the top 100 impression pages"
+    },
+    {
+      "id": "T-B2",
+      "source": "workstream:pillar_1_traffic_growth.B_serp_ctr_engineering",
+      "title": "Complete and truthful Recipe structured data"
+    },
+    {
+      "id": "T-B3",
+      "source": "workstream:pillar_1_traffic_growth.B_serp_ctr_engineering",
+      "title": "Image-first SERP optimisation (Recipe Gallery, Google Images, Discover, Pinterest)"
+    },
+    {
+      "id": "T-B4",
+      "source": "workstream:pillar_1_traffic_growth.B_serp_ctr_engineering",
+      "title": "Definition-intent and comparison content (win the snippet, keep the click)"
+    },
+    {
+      "id": "T-C1",
+      "source": "workstream:pillar_1_traffic_growth.C_content_architecture_and_authority",
+      "title": "Rebuild country and regional hubs as the primary ranking assets"
+    },
+    {
+      "id": "T-C2",
+      "source": "workstream:pillar_1_traffic_growth.C_content_architecture_and_authority",
+      "title": "Staple-dish 'definitive guide' program"
+    },
+    {
+      "id": "T-C3",
+      "source": "workstream:pillar_1_traffic_growth.C_content_architecture_and_authority",
+      "title": "Long-tail programmatic engine with quality gates"
+    },
+    {
+      "id": "T-C4",
+      "source": "workstream:pillar_1_traffic_growth.C_content_architecture_and_authority",
+      "title": "Query-to-content workflow (use GSC as the editorial calendar)"
+    },
+    {
+      "id": "T-D1",
+      "source": "workstream:pillar_1_traffic_growth.D_international_and_local",
+      "title": "Localised language versions with hreflang"
+    },
+    {
+      "id": "T-D2",
+      "source": "workstream:pillar_1_traffic_growth.D_international_and_local",
+      "title": "Africa-first localisation: ingredient names, units, prices and availability"
+    },
+    {
+      "id": "T-D3",
+      "source": "workstream:pillar_1_traffic_growth.D_international_and_local",
+      "title": "Diaspora market playbook (US, UK, Canada, Australia, Sweden, Germany)"
+    },
+    {
+      "id": "T-E1",
+      "source": "workstream:pillar_1_traffic_growth.E_authority_links_and_ai_search",
+      "title": "Linkable assets and digital PR"
+    },
+    {
+      "id": "T-E2",
+      "source": "workstream:pillar_1_traffic_growth.E_authority_links_and_ai_search",
+      "title": "AI-search readiness (GEO / answer engines)"
+    },
+    {
+      "id": "T-E3",
+      "source": "workstream:pillar_1_traffic_growth.E_authority_links_and_ai_search",
+      "title": "Distribution flywheel: YouTube Shorts, Pinterest, Instagram, TikTok, WhatsApp"
+    },
+    {
+      "id": "U-1",
+      "source": "pillar:pillar_2_user_experience",
+      "title": "Answer-first recipe page with a 'Jump to Recipe' and quick-facts card"
+    },
+    {
+      "id": "U-2",
+      "source": "pillar:pillar_2_user_experience",
+      "title": "Cook Mode and interactive recipe tools"
+    },
+    {
+      "id": "U-3",
+      "source": "pillar:pillar_2_user_experience",
+      "title": "Diaspora ingredient intelligence"
+    },
+    {
+      "id": "U-4",
+      "source": "pillar:pillar_2_user_experience",
+      "title": "Findability: search, filters and the atlas"
+    },
+    {
+      "id": "U-5",
+      "source": "pillar:pillar_2_user_experience",
+      "title": "Performance, offline and low-data mode (PWA)"
+    },
+    {
+      "id": "U-6",
+      "source": "pillar:pillar_2_user_experience",
+      "title": "Trust cues, accessibility and inclusive design"
+    },
+    {
+      "id": "U-7",
+      "source": "pillar:pillar_2_user_experience",
+      "title": "Feedback loops and UX research"
+    },
+    {
+      "source": "rice"
+    }
+  ]
+}

@@ -741,10 +741,189 @@ export const SEO_PILLARS = [
     ],
     relatedPillars: [
       { href: "/african-ingredients", label: "Ingredients & swaps" },
+      { href: "/african-recipes-uk", label: "UK diaspora kitchen" },
+      { href: "/african-recipes-canada", label: "Canada diaspora kitchen" },
+      { href: "/african-recipes-australia", label: "Australia diaspora kitchen" },
+      { href: "/african-recipes-germany", label: "Germany diaspora kitchen" },
+      { href: "/african-recipes-sweden", label: "Sweden diaspora kitchen" },
       { href: "/kenyan-recipes", label: "Kenyan recipes" },
       { href: "/west-african-recipes", label: "West African recipes" },
       { href: "/vegetarian-african-recipes", label: "Vegetarian options" },
       { href: "/academy", label: "Cooking Academy" },
+    ],
+  },
+  {
+    path: "/african-recipes-uk",
+    title: "African Recipes UK | Diaspora Cooking Guide",
+    description:
+      "Cook African food in the UK: Tesco/Asda swaps, African shops in London and Manchester, and recipes that work on a British weeknight.",
+    h1: "African Recipes for UK Kitchens",
+    keywords:
+      "African recipes UK, Nigerian food London, African grocery UK, cook jollof in UK, African ingredients Tesco",
+    intro:
+      "From Brixton to Birmingham, UK diaspora kitchens already know the shops — this hub maps supermarket-first African recipes and when to make the trip to an African or Caribbean grocer.",
+    directAnswer:
+      "In the UK, start with jollof, stews, beans, and ugali-style swallows using supermarket tomatoes, peppers, peanut butter, and frozen greens; add egusi, palm oil, or dried fish from African/Caribbean shops when you can.",
+    sections: [
+      {
+        heading: "Where to shop in the UK",
+        paragraphs: [
+          "Large cities: African and Caribbean grocers for egusi, stockfish, palm oil, and spice blends. Chains cover rice, tomatoes, scotch bonnets (or habaneros), spinach, and natural peanut butter.",
+          "Smaller towns: lean on recipes with listed substitutions — pumpkin seeds for egusi, smoked paprika plus chili for suya heat, and polenta when white maize flour is scarce.",
+        ],
+      },
+      {
+        heading: "Weeknight UK cooking path",
+        paragraphs: [
+          "Batch a tomato-pepper base on Sunday. Rotate Nigerian jollof, Ghanaian waakye-style rice and beans, Senegalese yassa, and a peanut stew through the week with store-bought chapati or quick rice.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Can I cook Nigerian food with Tesco ingredients?",
+        a: "Yes for many stews and rice dishes. Specialty items (egusi, dried crayfish, palm oil) are easier from African shops; LadhaQuest recipes list swaps when you cannot find them.",
+      },
+    ],
+    featuredSlugs: ["jollof-rice-nigeria", "egusi-soup-nigeria", "waakye-ghana", "chicken-yassa-senegal"],
+    relatedPillars: [
+      { href: "/african-diaspora-recipes", label: "All diaspora cooking" },
+      { href: "/african-ingredients", label: "Ingredients & swaps" },
+      { href: "/nigerian-recipes", label: "Nigerian recipes" },
+    ],
+  },
+  {
+    path: "/african-recipes-canada",
+    title: "African Recipes Canada | Diaspora Cooking Guide",
+    description:
+      "African recipes for Canadian kitchens — supermarket swaps, city grocer tips, and authentic methods for cold-weather meal prep.",
+    h1: "African Recipes for Canadian Kitchens",
+    keywords:
+      "African recipes Canada, Nigerian food Toronto, African grocery Canada, cook African food in Canada",
+    intro:
+      "Toronto, Calgary, Ottawa, and beyond: cook African food with a freezer-friendly meal-prep mindset and clear substitution lists for Canadian grocery aisles.",
+    directAnswer:
+      "Canadian cooks should batch stews and pepper bases for the freezer, use international aisles for spices, and visit African/Caribbean markets for egusi, dried fish, and cassava leaves when available.",
+    sections: [
+      {
+        heading: "Cold-climate meal prep",
+        paragraphs: [
+          "Peanut soups, bean stews, and tomato-pepper bases freeze well for 2–3 months. Pair with rice, store flatbreads, or quick ugali on weeknights.",
+        ],
+      },
+      {
+        heading: "City grocer strategy",
+        paragraphs: [
+          "In Toronto and Montreal, African and Caribbean markets cover specialty items. Elsewhere, prioritize recipes with diaspora swaps and mail-order spice blends when needed.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What African dishes work for Canadian meal prep?",
+        a: "Egusi and peanut soups, bean stews, jollof sauce bases, and Ethiopian lentil wots — freeze portions and reheat with fresh rice or injera.",
+      },
+    ],
+    featuredSlugs: ["egusi-soup-nigeria", "doro-wat-ethiopia", "bobotie-south-africa", "moi-moi-nigeria"],
+    relatedPillars: [
+      { href: "/african-diaspora-recipes", label: "All diaspora cooking" },
+      { href: "/african-ingredients", label: "Ingredients & swaps" },
+    ],
+  },
+  {
+    path: "/african-recipes-australia",
+    title: "African Recipes Australia | Diaspora Cooking Guide",
+    description:
+      "Cook African food in Australia: Coles/Woolworths swaps, African shops in Sydney and Melbourne, and weekend braai-friendly recipes.",
+    h1: "African Recipes for Australian Kitchens",
+    keywords:
+      "African recipes Australia, Nigerian food Sydney, African grocery Melbourne, cook jollof Australia",
+    intro:
+      "Australian diaspora cooks often juggle long distances to specialty shops — this hub prioritises supermarket-first recipes and weekend market runs for spice restocks.",
+    directAnswer:
+      "Use Coles/Woolworths for tomatoes, peppers, peanut butter, and greens; schedule African grocery trips for egusi, palm oil, and dried fish; cook jollof, stews, and braai-friendly marinades in between.",
+    sections: [
+      {
+        heading: "Supermarket-first dishes",
+        paragraphs: [
+          "Jollof, yassa, peanut stew, and South African-style mince dishes travel well with Australian produce. Save specialty swallows for weeks when you have cassava flour or plantain.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Where do I buy African ingredients in Australia?",
+        a: "Sydney and Melbourne African/Caribbean grocers first; otherwise use listed substitutions and international spice aisles.",
+      },
+    ],
+    featuredSlugs: ["jollof-rice-nigeria", "chicken-yassa-senegal", "bobotie-south-africa", "akara-nigeria"],
+    relatedPillars: [
+      { href: "/african-diaspora-recipes", label: "All diaspora cooking" },
+      { href: "/south-african-recipes", label: "South African recipes" },
+    ],
+  },
+  {
+    path: "/african-recipes-germany",
+    title: "African Recipes Germany | Diaspora Cooking Guide",
+    description:
+      "African recipes for Germany: supermarket swaps, Afro shops, and dishes that work with metric kitchens and busy Wochenpläne.",
+    h1: "African Recipes for German Kitchens",
+    keywords:
+      "African recipes Germany, Nigerian food Berlin, Afro Shop Zutaten, afrikanisch kochen Deutschland",
+    intro:
+      "Berlin, Hamburg, Frankfurt, and smaller cities: cook with metric measures, Afro-Shop runs for specialty items, and German supermarket staples for everyday stews and rice.",
+    directAnswer:
+      "Shop Rewe/Edeka for produce and peanut butter; use Afro shops for egusi, palm oil, and dried fish; cook tomato-pepper stews, jollof, and peanut soups that freeze well for the work week.",
+    sections: [
+      {
+        heading: "Metric cook mode",
+        paragraphs: [
+          "LadhaQuest Cook Mode toggles metric units — useful when German packaging is already in grams and millilitres. Scale servings for family or meal prep boxes.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Kann ich afrikanisch mit Supermarkt-Zutaten kochen?",
+        a: "Ja — viele Eintöpfe und Reisgerichte funktionieren mit Tomaten, Paprika, Erdnussbutter und Blattgemüse. Spezialitäten holst du im Afro Shop nach.",
+      },
+    ],
+    featuredSlugs: ["jollof-rice-nigeria", "egusi-soup-nigeria", "thieboudienne", "attieke-ci"],
+    relatedPillars: [
+      { href: "/african-diaspora-recipes", label: "All diaspora cooking" },
+      { href: "/west-african-recipes", label: "West African recipes" },
+    ],
+  },
+  {
+    path: "/african-recipes-sweden",
+    title: "African Recipes Sweden | Diaspora Cooking Guide",
+    description:
+      "African recipes for Sweden: ICA/Willys swaps, Stockholm Afro shops, and freezer-friendly stews for long winters.",
+    h1: "African Recipes for Swedish Kitchens",
+    keywords:
+      "African recipes Sweden, Nigerian food Stockholm, Afro shop Sverige, laga afrikansk mat",
+    intro:
+      "Swedish kitchens benefit from freezer culture — batch African stews once, then rotate rice and flatbreads through dark-season weeknights.",
+    directAnswer:
+      "Use ICA/Willys for tomatoes, peppers, peanut butter, and frozen greens; visit Afro shops in larger cities for egusi and spice blends; freeze soup and stew portions for the week.",
+    sections: [
+      {
+        heading: "Winter batch cooking",
+        paragraphs: [
+          "Peanut soups, bean puddings (moi moi) made ahead, and Ethiopian lentil wots suit Swedish meal-prep habits. Keep berbere and chili blends in the pantry.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Which African dishes freeze well in Sweden?",
+        a: "Peanut stews, tomato-pepper bases, bean stews, and most braised meats. Cool fully, portion, and freeze up to three months.",
+      },
+    ],
+    featuredSlugs: ["doro-wat-ethiopia", "egusi-soup-nigeria", "moi-moi-nigeria", "pilau-kenya"],
+    relatedPillars: [
+      { href: "/african-diaspora-recipes", label: "All diaspora cooking" },
+      { href: "/ethiopian-recipes", label: "Ethiopian recipes" },
     ],
   },
 ];

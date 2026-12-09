@@ -19,7 +19,13 @@ Catalog JSON: https://www.ladhaquest.com/data/open-catalog.json
 - African ingredients & substitutions: https://www.ladhaquest.com/african-ingredients
 - African staple foods: https://www.ladhaquest.com/african-staple-foods
 - Diaspora cooking: https://www.ladhaquest.com/african-diaspora-recipes
+- UK diaspora: https://www.ladhaquest.com/african-recipes-uk
+- Canada diaspora: https://www.ladhaquest.com/african-recipes-canada
+- Australia diaspora: https://www.ladhaquest.com/african-recipes-australia
+- Germany diaspora: https://www.ladhaquest.com/african-recipes-germany
+- Sweden diaspora: https://www.ladhaquest.com/african-recipes-sweden
 - West African recipes: https://www.ladhaquest.com/west-african-recipes
+- Seasonal challenges: https://www.ladhaquest.com/challenges
 - Comparison guides: https://www.ladhaquest.com/guides/ugali-vs-fufu
 
 ## Priority country recipe hubs

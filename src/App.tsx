@@ -68,6 +68,7 @@ const PressKit = lazy(() => import("./pages/PressKit"));
 const Corrections = lazy(() => import("./pages/Corrections"));
 const Passport = lazy(() => import("./pages/Passport"));
 const OpenData = lazy(() => import("./pages/OpenData"));
+const Challenges = lazy(() => import("./pages/Challenges"));
 const ImportRecipe = lazy(() => import("./pages/ImportRecipe"));
 const CreatorStudio = lazy(() => import("./pages/CreatorStudio"));
 const CreatorProfile = lazy(() => import("./pages/CreatorProfile"));
@@ -166,7 +167,13 @@ const App = () => (
               <Route path="/vegetarian-african-recipes" element={<SeoPillar />} />
               <Route path="/african-ingredients" element={<SeoPillar />} />
               <Route path="/african-diaspora-recipes" element={<SeoPillar />} />
+              <Route path="/african-recipes-uk" element={<SeoPillar />} />
+              <Route path="/african-recipes-canada" element={<SeoPillar />} />
+              <Route path="/african-recipes-australia" element={<SeoPillar />} />
+              <Route path="/african-recipes-germany" element={<SeoPillar />} />
+              <Route path="/african-recipes-sweden" element={<SeoPillar />} />
               <Route path="/guides/:slug" element={<ComparisonGuide />} />
+              <Route path="/challenges" element={<Challenges />} />
               <Route path="/academy" element={<Academy />} />
               <Route path="/academy/:slug" element={<AcademyLesson />} />
               <Route path="/collections" element={<SeasonalCollections />} />

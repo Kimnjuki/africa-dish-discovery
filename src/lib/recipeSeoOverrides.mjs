@@ -242,6 +242,67 @@ export const RECIPE_SEO_OVERRIDES = {
     description:
       "How to cook Malawian bonongwe (amaranth greens): ingredients, method, and what bonongwe is in English.",
   },
+  // Wave-2 SERP title cohort (50/50 holdout via seoTitleExperiment.mjs).
+  "egusi-soup-nigeria": {
+    title: "Egusi Soup Recipe — Nigerian Melon Seed Soup",
+    description:
+      "How to make Nigerian egusi soup: ground melon seeds, leafy greens, and stock. Ingredients, method, and swallow pairings.",
+  },
+  "jollof-rice-nigeria": {
+    title: "Nigerian Jollof Rice Recipe (Party Style)",
+    description:
+      "Authentic Nigerian jollof rice: smoky party rice with tomato-pepper base. Step-by-step method, tips, and serving ideas.",
+  },
+  "bobotie-south-africa": {
+    title: "Bobotie Recipe — South African Baked Mince",
+    description:
+      "Classic South African bobotie: spiced mince baked with egg custard. Ingredients, oven method, and chutney sides.",
+  },
+  "doro-wat-ethiopia": {
+    title: "Doro Wat Recipe — Ethiopian Chicken Stew",
+    description:
+      "How to cook Ethiopian doro wat: berbere chicken stew with eggs. Slow simmer method and injera serving tips.",
+  },
+  thieboudienne: {
+    title: "Thieboudienne Recipe — Senegalese Fish & Rice",
+    description:
+      "Senegalese thieboudienne (ceebu jen): broken rice with fish and vegetables. National dish method step by step.",
+  },
+  "waakye-ghana": {
+    title: "Waakye Recipe — Ghanaian Rice & Beans",
+    description:
+      "How to make Ghanaian waakye: rice and beans cooked with sorghum leaves. Street-food toppings and tips.",
+  },
+  "akara-nigeria": {
+    title: "Akara Recipe — Nigerian Bean Fritters",
+    description:
+      "Crispy Nigerian akara (bean cakes): peeled black-eyed peas, peppers, and deep-fry method. Breakfast classic.",
+  },
+  "banga-soup-nigeria": {
+    title: "Banga Soup Recipe — Nigerian Palm Nut Soup",
+    description:
+      "Nigerian banga (palm nut) soup: how to cook the Delta classic with spices, fish or meat, and starch sides.",
+  },
+  "pepper-soup-nigeria": {
+    title: "Nigerian Pepper Soup Recipe (Spicy Broth)",
+    description:
+      "How to make Nigerian pepper soup: aromatic spicy broth with meat or fish. Ingredients, spice blend, and tips.",
+  },
+  "fufu-drc": {
+    title: "Fufu Recipe — Congolese Cassava Swallow",
+    description:
+      "How to make Congolese fufu: pounded or dough-style cassava swallow for soups and stews. Method and texture tips.",
+  },
+  "attieke-ci": {
+    title: "Attiéké Recipe — Ivorian Cassava Couscous",
+    description:
+      "How to prepare Ivorian attiéké: fermented cassava couscous with grilled fish. Serving ideas and diaspora tips.",
+  },
+  "moi-moi-nigeria": {
+    title: "Moi Moi Recipe — Nigerian Steamed Bean Pudding",
+    description:
+      "Nigerian moi moi (moin moin): steamed bean pudding with peppers and spices. Wrap method and serving ideas.",
+  },
 };
 
 /** Dish encyclopedia pages — keep definitional so they don't steal recipe CTR. */

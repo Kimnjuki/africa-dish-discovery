@@ -86,7 +86,11 @@ const Passport = () => {
             <h1 className="text-3xl font-bold sm:text-4xl">Cooking passport</h1>
             <p className="mt-2 text-muted-foreground leading-relaxed">
               Finish a dish in Cook Mode to earn a stamp. Stamps celebrate dishes you actually cooked
-              — not empty checkboxes.
+              — not empty checkboxes. Join a{" "}
+              <Link to="/challenges" className="text-primary hover:underline">
+                seasonal challenge
+              </Link>{" "}
+              to unlock badges.
             </p>
           </div>
         </div>

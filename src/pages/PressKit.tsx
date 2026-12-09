@@ -77,6 +77,45 @@ const PressKit = () => {
           </ul>
         </section>
 
+        <section className="mb-8">
+          <h2 className="mb-3 text-xl font-semibold">Knowledge Panel &amp; entity claim</h2>
+          <p className="mb-3 text-sm text-muted-foreground leading-relaxed">
+            Organization JSON-LD on every page exposes LadhaQuest as a brand entity with{" "}
+            <code className="text-xs">sameAs</code> links. Owned entity pages (
+            <Link to="/about" className="text-primary hover:underline">
+              /about
+            </Link>
+            ,{" "}
+            <Link to="/press" className="text-primary hover:underline">
+              /press
+            </Link>
+            ) are always included. After social profiles are claimed, set{" "}
+            <code className="text-xs">VITE_BRAND_SAME_AS</code> (see{" "}
+            <code className="text-xs">.env.example</code>) to Instagram, YouTube, X, LinkedIn, or
+            Wikipedia URLs so Google can merge the Knowledge Panel.
+          </p>
+          <ul className="list-disc space-y-2 pl-5 text-sm text-muted-foreground">
+            <li>Keep NAP and boilerplate consistent across press, about, and social bios.</li>
+            <li>
+              Prefer citing{" "}
+              <Link to="/open-data" className="text-primary hover:underline">
+                /open-data
+              </Link>{" "}
+              and{" "}
+              <a href="/llms.txt" className="text-primary hover:underline">
+                llms.txt
+              </a>{" "}
+              for structured brand facts.
+            </li>
+            <li>Corrections policy:{" "}
+              <Link to="/corrections" className="text-primary hover:underline">
+                /corrections
+              </Link>
+              .
+            </li>
+          </ul>
+        </section>
+
         <section>
           <h2 className="mb-3 text-xl font-semibold">Press contact</h2>
           <p className="text-muted-foreground">

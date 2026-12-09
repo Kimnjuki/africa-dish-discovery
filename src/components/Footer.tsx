@@ -102,6 +102,9 @@ const Footer = () => {
               <Link to="/passport" className="block text-sm text-background/80 hover:text-primary transition-colors">
                 Cooking passport
               </Link>
+              <Link to="/challenges" className="block text-sm text-background/80 hover:text-primary transition-colors">
+                Challenges
+              </Link>
               <Link to="/download-my-data" className="block text-sm text-background/80 hover:text-primary transition-colors">
                 Download my data
               </Link>

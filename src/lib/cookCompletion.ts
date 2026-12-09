@@ -1,4 +1,7 @@
 import { supabase } from "@/integrations/supabase/client";
+import { track, EVENTS } from "@/lib/analytics";
+
+const FIRST_COOK_KEY = "lq_activation_first_cook";
 
 /** Best-effort passport stamp after finishing a dish in cook mode. */
 export async function awardPassportStamp(opts: {
@@ -26,6 +29,19 @@ export async function awardPassportStamp(opts: {
       region_id: opts.regionId || null,
     });
     if (error) return { ok: false, reason: error.message };
+
+    try {
+      if (!localStorage.getItem(FIRST_COOK_KEY)) {
+        localStorage.setItem(FIRST_COOK_KEY, new Date().toISOString());
+        track(EVENTS.ACTIVATION_FIRST_COOK, {
+          dish_id: opts.dishId,
+          region_id: opts.regionId || null,
+        });
+      }
+    } catch {
+      /* ignore storage */
+    }
+
     return { ok: true };
   } catch (e) {
     return { ok: false, reason: e instanceof Error ? e.message : "unknown" };

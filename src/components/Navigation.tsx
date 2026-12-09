@@ -141,6 +141,9 @@ const Navigation = () => {
                     <Heart className="w-4 h-4 mr-2" />
                     My List
                   </DropdownMenuItem>
+                  <DropdownMenuItem onClick={() => navigate('/challenges')}>
+                    Challenges
+                  </DropdownMenuItem>
                   <DropdownMenuItem onClick={() => navigate('/passport')}>
                     <MapPin className="w-4 h-4 mr-2" />
                     Passport

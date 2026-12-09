@@ -13,7 +13,18 @@ export const SEO_TITLE_EXPERIMENT_ID = "serp-title-wave2";
 
 /** @type {Set<string>} */
 export const SEO_TITLE_WAVE2_SLUGS = new Set([
-  // Add new override candidates here before enabling holdout for them.
+  "egusi-soup-nigeria",
+  "jollof-rice-nigeria",
+  "bobotie-south-africa",
+  "doro-wat-ethiopia",
+  "thieboudienne",
+  "waakye-ghana",
+  "akara-nigeria",
+  "banga-soup-nigeria",
+  "pepper-soup-nigeria",
+  "fufu-drc",
+  "attieke-ci",
+  "moi-moi-nigeria",
 ]);
 
 /**

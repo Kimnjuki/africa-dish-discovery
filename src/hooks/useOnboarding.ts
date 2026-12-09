@@ -1,10 +1,12 @@
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { supabase } from "@/integrations/supabase/client";
+import { track, EVENTS } from "@/lib/analytics";
 
 export function useOnboarding() {
   const [showOnboarding, setShowOnboarding] = useState(false);
   const [isLoading, setIsLoading] = useState(true);
   const [isAuthenticated, setIsAuthenticated] = useState(false);
+  const shownTracked = useRef(false);
 
   useEffect(() => {
     async function checkOnboardingStatus() {
@@ -32,6 +34,10 @@ export function useOnboarding() {
         // Show onboarding if no taste profile exists
         if (!tasteProfile) {
           setShowOnboarding(true);
+          if (!shownTracked.current) {
+            shownTracked.current = true;
+            track(EVENTS.ONBOARDING_SHOWN, { source: "taste_profile_missing" });
+          }
         } else {
           setShowOnboarding(false);
         }
@@ -60,6 +66,7 @@ export function useOnboarding() {
 
   const completeOnboarding = () => {
     setShowOnboarding(false);
+    track(EVENTS.ONBOARDING_COMPLETED, { source: "taste_onboarding" });
     // Surface personalized picks after taste/skill onboarding
     window.dispatchEvent(new CustomEvent("ladhaquest:recommendations-refresh"));
     requestAnimationFrame(() => {
@@ -75,6 +82,7 @@ export function useOnboarding() {
 
   const skipOnboarding = () => {
     setShowOnboarding(false);
+    track(EVENTS.ONBOARDING_SKIPPED, { source: "taste_onboarding" });
     // Store skip preference in localStorage to not show again this session
     localStorage.setItem("onboarding_skipped", "true");
   };
