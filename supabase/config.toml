@@ -18,6 +18,10 @@ verify_jwt = true
 [functions.pantry-expiry-email]
 verify_jwt = true
 
+# Public newsletter welcome drip (anon JWT ok; Resend key required in secrets).
+[functions.newsletter-welcome]
+verify_jwt = true
+
 [functions.suggest-substitutions]
 verify_jwt = true
 

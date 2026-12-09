@@ -8,7 +8,12 @@
 
 export const SITE_ORIGIN = "https://www.ladhaquest.com";
 
-/** Locales with live route trees. Expand when /fr /ar /pt content ships. */
+/**
+ * Locales with live *content* route trees for SEO hreflang.
+ * UI chrome also supports sw/yo/ha/zu/am via LanguageSwitcher (R5-4) but those
+ * are not separate crawlable URL trees yet — do not emit them as hreflang.
+ * Expand when /fr /ar /pt (and later African-language) content ships.
+ */
 export const LIVE_HREFLANG_LOCALES = ["en"] as const;
 
 export type HreflangLocale = (typeof LIVE_HREFLANG_LOCALES)[number] | "x-default";

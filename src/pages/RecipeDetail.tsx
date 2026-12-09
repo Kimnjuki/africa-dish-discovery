@@ -49,6 +49,8 @@ import {
 import { RecipeSeoEnrichmentBlock } from "@/components/seo/RecipeSeoEnrichment";
 import { RecipeDirectAnswer } from "@/components/recipe/RecipeDirectAnswer";
 import { RecipeSubstitutionsSummary } from "@/components/recipe/RecipeSubstitutionsSummary";
+import { IngredientChecklist } from "@/components/recipe/IngredientChecklist";
+import { useUiLocale } from "@/hooks/useUiLocale";
 import { RecipeVideoEmbed } from "@/components/recipe/RecipeVideoEmbed";
 import { FaqSchema } from "@/components/seo/FaqSchema";
 import { buildDefaultRecipeFaqs } from "@/lib/defaultRecipeFaqs";
@@ -108,6 +110,7 @@ const RecipeDetail = () => {
   const [rateAfterCook, setRateAfterCook] = useState(false);
   const [stepMedia, setStepMedia] = useState<StepMediaMap>({});
   const { preferLocal, toggle: toggleLocalNames } = usePreferLocalNames();
+  const { t } = useUiLocale();
   const [ratingSummary, setRatingSummary] = useState<{ average: number; count: number } | null>(
     null
   );
@@ -572,6 +575,7 @@ const RecipeDetail = () => {
                     summary={recipe.summary}
                     briefDescription={recipe.brief_description}
                     category={recipe.category}
+                    slug={recipe.slug || slug}
                   />
                   <div className="mb-5 grid grid-cols-2 gap-2 text-xs sm:grid-cols-4 sm:gap-3 sm:text-sm">
                     <div className="rounded-md border p-2 sm:p-3"><Clock className="mb-1 h-4 w-4 text-primary" />Prep {recipe.prep_time || recipe.prep_time_minutes || "—"} min</div>
@@ -612,12 +616,14 @@ const RecipeDetail = () => {
                       dishCooking?.dietary_and_allergen_badges?.allergen_tags ||
                       recipe.allergen_tags
                     }
+                    country={country}
+                    dishName={title}
                   />
                   <div className="flex flex-wrap gap-2">
-                    <Button variant="hero" className="h-12 hover:scale-100" onClick={() => setCookMode(true)}><Utensils className="mr-2 h-4 w-4" />Start cooking</Button>
+                    <Button variant="hero" className="h-12 hover:scale-100" onClick={() => setCookMode(true)}><Utensils className="mr-2 h-4 w-4" />{t("cta.startCooking")}</Button>
                     <Button variant="outline" className="h-12" asChild>
                       <a
-                        href="#method"
+                        href="#recipe-ingredients"
                         onClick={() =>
                           track(EVENTS.JUMP_TO_RECIPE, {
                             recipe_id: recipe.id,
@@ -625,7 +631,7 @@ const RecipeDetail = () => {
                           })
                         }
                       >
-                        Jump to recipe
+                        {t("cta.jumpToRecipe")}
                       </a>
                     </Button>
                     <Button variant="outline" className="hidden h-12 sm:inline-flex" onClick={() => setCooking(true)}>Full guide</Button>
@@ -674,6 +680,14 @@ const RecipeDetail = () => {
                       </div>
                     </CardContent>
                   </Card>
+                  <div className="hidden md:block">
+                    <IngredientChecklist
+                      ingredients={cookIngredients || recipe.ingredients}
+                      multiplier={mult}
+                      country={country || ""}
+                      dishName={title}
+                    />
+                  </div>
                   <RecipeShopLinks recipeId={recipe.id} recipeSlug={recipe.slug || slug} country={country} />
                   {!curatedCooking && (
                     <RecipeSubstitutionsSummary

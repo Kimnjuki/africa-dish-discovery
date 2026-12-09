@@ -63,6 +63,11 @@ export const EVENTS = {
   ACTIVATION_FIRST_COOK: "activation_first_cook",
   CHALLENGE_LIST_VIEW: "challenge_list_view",
   CHALLENGE_RECIPE_CLICK: "challenge_recipe_click",
+  UI_LOCALE_CHANGED: "ui_locale_changed",
+  FIRST_COOK_GUIDE_CLICK: "first_cook_guide_click",
+  NEWSLETTER_WELCOME_EMAIL_QUEUED: "newsletter_welcome_email_queued",
+  PREMIUM_WAITLIST_JOINED: "premium_waitlist_joined",
+  ANSWER_FIRST_EXPERIMENT_EXPOSURE: "answer_first_experiment_exposure",
 } as const;
 
 export type EventName = (typeof EVENTS)[keyof typeof EVENTS];

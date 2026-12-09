@@ -12,11 +12,14 @@ import {
   DropdownMenuSeparator,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
+import { LanguageSwitcher } from "@/components/LanguageSwitcher";
+import { useUiLocale } from "@/hooks/useUiLocale";
 
 const Navigation = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [user, setUser] = useState<AuthUser | null>(null);
   const navigate = useNavigate();
+  const { t } = useUiLocale();
 
   useEffect(() => {
     // Check initial session
@@ -57,7 +60,7 @@ const Navigation = () => {
   /** Primary browse links — kept short on mobile. */
   const primaryNavItems = [
     { label: "Home", href: "/" },
-    { label: "Recipes", href: "/recipes" },
+    { label: t("nav.recipes"), href: "/recipes" },
     { label: "Countries", href: "/countries" },
     { label: "Atlas", href: "/atlas" },
   ];
@@ -77,7 +80,7 @@ const Navigation = () => {
   const navItems = [...primaryNavItems, ...secondaryNavItems];
 
   const protectedNavItems = [
-    { label: "Pantry", href: "/pantry", icon: Package, featureName: "Pantry Intelligence" },
+    { label: t("nav.pantry"), href: "/pantry", icon: Package, featureName: "Pantry Intelligence" },
     { label: "Planner", href: "/meal-planner", icon: Calendar, featureName: "Meal Planner" },
     { label: "Compare", href: "/recipe-comparison", icon: LayoutGrid, featureName: "Recipe Comparison" },
   ];
@@ -124,6 +127,7 @@ const Navigation = () => {
 
           {/* Desktop Actions */}
           <div className="hidden xl:flex items-center gap-3">
+            <LanguageSwitcher compact />
             <Button variant="ghost" size="sm" onClick={() => navigate('/recipes')}>
               <Search className="w-4 h-4" />
             </Button>
@@ -142,11 +146,11 @@ const Navigation = () => {
                     My List
                   </DropdownMenuItem>
                   <DropdownMenuItem onClick={() => navigate('/challenges')}>
-                    Challenges
+                    {t("nav.challenges")}
                   </DropdownMenuItem>
                   <DropdownMenuItem onClick={() => navigate('/passport')}>
                     <MapPin className="w-4 h-4 mr-2" />
-                    Passport
+                    {t("nav.passport")}
                   </DropdownMenuItem>
                   <DropdownMenuItem onClick={() => navigate('/pantry')}>
                     <Package className="w-4 h-4 mr-2" />
@@ -284,6 +288,13 @@ const Navigation = () => {
                 Import recipe
               </Link>
               
+              <div className="border-t border-primary/10 px-2 pt-4">
+                <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-muted-foreground">
+                  {t("locale.hint")}
+                </p>
+                <LanguageSwitcher />
+              </div>
+
               <div className="flex items-center gap-3 border-t border-primary/10 pt-4">
                 <Button 
                   variant="ghost" 

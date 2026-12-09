@@ -6,6 +6,8 @@ import { Minus, Plus } from "lucide-react";
 import { prepareIngredientLine, stepToText } from "@/lib/recipeUnits";
 import type { IngredientValue, StepValue } from "@/types/content";
 import { NutritionBadge } from "@/components/NutritionBadge";
+import { IngredientSubstitutionPopover } from "@/components/IngredientSubstitutionPopover";
+import { ingredientToText } from "@/lib/recipeUnits";
 
 type TabId = "ingredients" | "steps" | "heritage";
 
@@ -28,6 +30,8 @@ export function RecipeMobilePrepTabs({
   fats,
   safetyNotes,
   allergenTags,
+  country,
+  dishName,
 }: {
   ingredients?: IngredientValue[] | null;
   steps?: StepValue[] | null;
@@ -43,15 +47,18 @@ export function RecipeMobilePrepTabs({
   fats?: number | null;
   safetyNotes?: string | null;
   allergenTags?: string[] | null;
+  country?: string | null;
+  dishName?: string | null;
 }) {
   const [tab, setTab] = useState<TabId>("ingredients");
   const [checked, setChecked] = useState<Set<number>>(() => new Set());
 
   const lines = useMemo(
     () =>
-      (Array.isArray(ingredients) ? ingredients : []).map((ing) =>
-        prepareIngredientLine(ing, multiplier, "original")
-      ),
+      (Array.isArray(ingredients) ? ingredients : []).map((ing) => ({
+        display: prepareIngredientLine(ing, multiplier, "original"),
+        raw: ingredientToText(ing),
+      })),
     [ingredients, multiplier]
   );
   const stepLines = useMemo(
@@ -135,7 +142,16 @@ export function RecipeMobilePrepTabs({
                     })
                   }
                 />
-                <span className={checked.has(i) ? "text-muted-foreground line-through" : ""}>{line}</span>
+                <span
+                  className={`flex-1 ${checked.has(i) ? "text-muted-foreground line-through" : ""}`}
+                >
+                  {line.display}
+                </span>
+                <IngredientSubstitutionPopover
+                  ingredient={line.raw}
+                  country={country || undefined}
+                  dishName={dishName || undefined}
+                />
               </li>
             ))}
             {lines.length === 0 && (

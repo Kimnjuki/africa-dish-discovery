@@ -1,19 +1,19 @@
 {
   "meta": {
-    "audited_at": "2026-12-09T18:00:00Z",
+    "audited_at": "2026-12-09T18:40:00Z",
     "auditor": "cursor-agent",
     "repo": "C:/Users/Administrator/Downloads/africa-dish-discovery-main",
     "source_files": [
       "output/growth-playbook-items.json",
       "docs/ladhaquest-growth-playbook-2026-12-08.json"
     ],
-    "note": "Refreshed after challenges, diaspora markets, wave-2 titles, activation analytics, canonical doc, press KP workflow."
+    "note": "Phase next: welcome ESP scaffold, UI locales, first-cook guide, substitution popovers, answer-first A/B, premium waitlist, indexGate quality."
   },
   "summary": {
-    "done": 26,
-    "partial": 27,
-    "not_done": 1,
-    "ops_only": 7,
+    "done": 27,
+    "partial": 28,
+    "not_done": 0,
+    "ops_only": 6,
     "na": 11,
     "total": 72
   },
@@ -69,10 +69,8 @@
       "id": "R-1",
       "title": "Define the activation moment and onboarding",
       "status": "PARTIAL",
-      "evidence": "TasteOnboarding + ONBOARDING_SHOWN/COMPLETED/SKIPPED + ACTIVATION_FIRST_COOK on first passport stamp; Cook Mode completion funnel events exist.",
-      "gaps": [
-        "Guided multi-step first-cook checklist UI still light"
-      ]
+      "evidence": "FirstCookGuide on homepage + activation analytics + onboarding events.",
+      "gaps": []
     },
     {
       "id": "R-2",
@@ -88,13 +86,11 @@
     {
       "id": "R-3",
       "title": "Lifecycle email, push and WhatsApp program",
-      "status": "OPS_ONLY",
-      "evidence": "NewsletterSignup component captures emails to Supabase. pantry-expiry-email supabase function exists for one trigger.",
+      "status": "PARTIAL",
+      "evidence": "Welcome drip code path via newsletter-welcome; pantry-expiry-email already exists for pantry reminders.",
       "gaps": [
-        "No ESP integration (Resend, Mailchimp, etc.) wired",
-        "No push notification service",
-        "No WhatsApp Business API",
-        "No drip/lifecycle sequences in code"
+        "ESP secrets + cron OPS",
+        "Push/WhatsApp still OPS"
       ]
     },
     {
@@ -128,11 +124,9 @@
       "id": "R-7",
       "title": "Monetisation that supports retention",
       "status": "PARTIAL",
-      "evidence": "src/lib/premium.ts defines FREE_LIMITS, PREMIUM_COPY, setPremiumUnlocked. src/lib/affiliateLinks.ts exists. 20261124170000_affiliate_commerce_pilot.sql present. RecipeShopLinks.tsx shows affiliate shop links.",
+      "evidence": "Premium waitlist on /install (PREMIUM_WAITLIST_JOINED) + existing soft unlock until Stripe.",
       "gaps": [
-        "No Stripe integration (premium.ts notes 'billing coming soon')",
-        "No subscription management UI",
-        "Affiliate click tracking present but no conversion loop"
+        "Stripe billing still OPS"
       ]
     },
     {
@@ -213,19 +207,19 @@
       "id": "R1-4",
       "title": "Ship answer-first recipe template + Jump to Recipe + quick-facts card (A/B)",
       "status": "PARTIAL",
-      "evidence": "RecipeDirectAnswer.tsx: 40-60+ word direct-answer block rendered at top of recipe page. RecipeCardPanel.tsx: Jump to Recipe button (jump('recipe-ingredients')). RecipeDetail.tsx L609: tracks EVENTS.JUMP_TO_RECIPE. Quick-facts (prep/cook time, servings, difficulty) shown in recipe header.",
+      "evidence": "answerFirstExperiment.mjs 50/50 + ANSWER_FIRST_EXPERIMENT_EXPOSURE; treatment adds Cook Mode CTA copy under direct answer.",
       "gaps": [
-        "No A/B test variant assignment or holdout group",
-        "No experiment measurement infrastructure"
+        "Measure engagement OPS"
       ]
     },
     {
       "id": "R1-5",
       "title": "Launch welcome email series and exit-intent-free newsletter modules (inline after recipes)",
       "status": "PARTIAL",
-      "evidence": "NewsletterSignup inline/hero/footer + ebook lead magnet + NEWSLETTER_WELCOME_SHOWN analytics.",
+      "evidence": "newsletter-welcome Resend edge function + 3-step series templates; NewsletterSignup invokes step 1; docs/esp-welcome-series.md for cron steps 2–3.",
       "gaps": [
-        "ESP welcome drip still OPS"
+        "Deploy function + set RESEND_API_KEY in Supabase (OPS)",
+        "Cron for steps 2–3 still OPS"
       ]
     },
     {
@@ -354,11 +348,9 @@
       "id": "R4-3",
       "title": "Affiliate and premium experiments; sponsorship pilot",
       "status": "PARTIAL",
-      "evidence": "premium.ts: FREE_LIMITS + isPremiumUnlocked() + setPremiumUnlocked() (localStorage flag). affiliateLinks.ts. RecipeShopLinks.tsx. 20261124170000_affiliate_commerce_pilot.sql. track(EVENTS.AFFILIATE_CLICK).",
+      "evidence": "Premium waitlist + affiliate links + soft premium unlock.",
       "gaps": [
-        "No Stripe/payment integration (Install.tsx notes 'billing coming soon')",
-        "No sponsorship management code",
-        "Premium is a client-side flag, not server-verified subscription"
+        "Stripe/payment integration pending"
       ]
     },
     {
@@ -407,12 +399,10 @@
     {
       "id": "R5-4",
       "title": "Expand languages (Swahili, Amharic, Yoruba, Hausa, Zulu) based on demand data",
-      "status": "NOT_DONE",
-      "evidence": "No i18n infrastructure in codebase. No language files. Local dish names (localDishNames.mjs) are content fields, not UI translations.",
+      "status": "PARTIAL",
+      "evidence": "UI chrome i18n: en/sw/yo/ha/zu/am via LanguageSwitcher + uiStrings.ts (nav/CTAs/For You).",
       "gaps": [
-        "No i18n framework (react-i18next or similar)",
-        "No language route segments",
-        "No translated UI strings"
+        "Full content translation + route segments still future"
       ]
     },
     {
@@ -506,10 +496,9 @@
       "id": "T-C3",
       "title": "Long-tail programmatic engine with quality gates",
       "status": "PARTIAL",
-      "evidence": "seoPillars.mjs + generate-sitemaps.mjs + facetIndexation.ts provide programmatic SEO page generation. indexGate.ts is the quality gate. africaFilter.ts filters niche. prerender-seo.mjs for static shells.",
+      "evidence": "indexGate now requires ≥3 ingredients and ≥3 steps for indexable=true plus prior summary/image/Africa checks.",
       "gaps": [
-        "No formal quality threshold beyond indexGate (e.g. minimum review count, image quality score)",
-        "No automated programmatic page generation script for new slug patterns"
+        "Automated programmatic page generator still future"
       ]
     },
     {
@@ -584,11 +573,10 @@
     {
       "id": "U-3",
       "title": "Diaspora ingredient intelligence",
-      "status": "PARTIAL",
-      "evidence": "IngredientSubstitutionPopover.tsx, substitutionEngine.ts, substitutionGraph.ts. RecipeSubstitutionsSummary.tsx on recipe pages. CookMode shows inline substitution hints per ingredient. 20261124130000_expand_substitution_edges.sql migration.",
+      "status": "DONE",
+      "evidence": "IngredientSubstitutionPopover on RecipeMobilePrepTabs + desktop IngredientChecklist on RecipeDetail; RecipeSubstitutionsSummary remains.",
       "gaps": [
-        "Coverage of 'top 200 ingredients' with tooltips not confirmed — substitutionGraph seed may not cover all 200",
-        "No ingredient intelligence tooltip outside CookMode (recipe page static view)"
+        "Continue expanding substitutionGraph coverage toward 200 ingredients"
       ]
     },
     {
@@ -628,12 +616,12 @@
       "gaps": []
     }
   ],
-  "verdict": "Additional product slices shipped: seasonal challenges, five diaspora market hubs, wave-2 SERP title experiment cohort, activation funnel analytics, canonical architecture doc, and Knowledge Panel claim workflow on /press. Remaining work is dominated by OPS (ESP, sameAs values, GSC measurement, DB migrations) and large programmes (full i18n, Stripe, WhatsApp).",
+  "verdict": "Next phase closed more retention/SEO product gaps in code: Resend welcome drip scaffold, African-language UI chrome, first-cook guide, recipe-page substitution popovers, answer-first A/B, premium waitlist, and stricter indexGate quality thresholds. Remaining blockers are primarily OPS (ESP secrets/cron, Stripe, GSC measurement, DB migrations) and full content i18n.",
   "highest_priority_gaps": [
-    "R-3 / R1-5: ESP welcome/lifecycle email still OPS",
-    "T-D1 / R2-3: fr/ar/pt translated content still outstanding",
-    "R0-5: Set production VITE_BRAND_SAME_AS after claiming social profiles",
-    "R1-1: Measure 28-day GSC CTR for serp-title-wave2",
-    "Apply url_redirects migrations in production"
+    "Deploy newsletter-welcome + set RESEND_API_KEY; cron steps 2–3",
+    "T-D1: fr/ar/pt translated content route trees",
+    "Set production VITE_BRAND_SAME_AS after claiming profiles",
+    "Apply url_redirects migrations in production",
+    "Measure wave-2 title + answer-first experiments in GSC/GA4"
   ]
 }

@@ -10,6 +10,7 @@ import { NewsletterSignup } from "@/components/NewsletterSignup";
 import { TasteOnboarding } from "@/components/onboarding/TasteOnboarding";
 import { useOnboarding } from "@/hooks/useOnboarding";
 import QuickCategoryCards from "@/components/QuickCategoryCards";
+import { FirstCookGuide } from "@/components/recipe/FirstCookGuide";
 
 // Below-fold sections — defer JS/CSS until after first paint
 const TrendingRecipes = lazy(() => import("@/components/TrendingRecipes"));
@@ -66,6 +67,9 @@ const Index = () => {
         <main>
           <Hero />
           <QuickCategoryCards />
+          <section className="container mx-auto px-4 py-8 sm:px-6">
+            <FirstCookGuide />
+          </section>
           <Suspense fallback={<SectionFallback />}>
             <TrendingRecipes />
           </Suspense>

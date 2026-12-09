@@ -106,6 +106,15 @@ export function evaluateIndexGate(input: IndexGateInput): IndexGateResult {
   if (!hasList(input.ingredients)) errors.push("ingredients required");
   if (!hasList(input.steps)) errors.push("steps required");
 
+  const ingredientCount = Array.isArray(input.ingredients) ? input.ingredients.length : 0;
+  const stepCount = Array.isArray(input.steps) ? input.steps.length : 0;
+  if (ingredientCount > 0 && ingredientCount < 3) {
+    warnings.push(`only ${ingredientCount} ingredients — aim for ≥3 for a cookable method`);
+  }
+  if (stepCount > 0 && stepCount < 3) {
+    warnings.push(`only ${stepCount} steps — aim for ≥3 for indexable how-to quality`);
+  }
+
   const status = String(input.verification_status || "")
     .trim()
     .toLowerCase();
@@ -118,8 +127,8 @@ export function evaluateIndexGate(input: IndexGateInput): IndexGateResult {
     african &&
     summaryWords >= 40 &&
     Boolean(input.image_url) &&
-    hasList(input.ingredients) &&
-    hasList(input.steps) &&
+    ingredientCount >= 3 &&
+    stepCount >= 3 &&
     status !== "draft";
 
   return {

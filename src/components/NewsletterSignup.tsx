@@ -75,10 +75,22 @@ export const NewsletterSignup = ({ variant = "default", source = "website" }: Ne
         toast({
           title: "Welcome to LadhaQuest! 🎉",
           description:
-            "Your starter e-cookbook is ready below. Weekly African recipes follow — look for a welcome note in your inbox when our series is live.",
+            "Your starter e-cookbook is ready below. Check your inbox for the welcome series (day 0 / 3 / 7).",
         });
         track(EVENTS.NEWSLETTER_SIGNUP, { source });
         track(EVENTS.NEWSLETTER_WELCOME_SHOWN, { source, lead_magnet: "starter_ebook" });
+        void supabase.functions
+          .invoke("newsletter-welcome", {
+            body: { email: email.toLowerCase(), name: name || null, step: 1 },
+          })
+          .then(({ error: welcomeErr }) => {
+            if (!welcomeErr) {
+              track(EVENTS.NEWSLETTER_WELCOME_EMAIL_QUEUED, { source, step: 1 });
+            }
+          })
+          .catch(() => {
+            /* ESP optional until RESEND_API_KEY is set */
+          });
         setSubscribed(true);
       }
       

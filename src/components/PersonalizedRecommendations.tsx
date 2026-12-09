@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { useRecommendations } from "@/hooks/useRecommendations";
 import { track, EVENTS } from "@/lib/analytics";
+import { useUiLocale } from "@/hooks/useUiLocale";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
@@ -58,6 +59,7 @@ export function PersonalizedRecommendations({
   } = useRecommendations("for_you", 8);
   const { toast } = useToast();
   const navigate = useNavigate();
+  const { t } = useUiLocale();
   const [feedbackGiven, setFeedbackGiven] = useState<Record<string, "up" | "down">>({});
 
   useEffect(() => {
@@ -123,7 +125,7 @@ export function PersonalizedRecommendations({
             )}
             <div>
               <h2 className="text-2xl font-bold text-foreground">
-                {personalized ? "Picked For You" : "Trending Recipes"}
+                {personalized ? t("home.forYou") : t("home.trending")}
               </h2>
               <p className="text-muted-foreground text-sm">
                 {personalized

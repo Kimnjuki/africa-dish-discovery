@@ -18,19 +18,48 @@ import {
   PREMIUM_COPY,
   setPremiumUnlocked,
 } from "@/lib/premium";
+import { track, EVENTS } from "@/lib/analytics";
+import { Input } from "@/components/ui/input";
 
 const Install = () => {
   const { isInstallable, isInstalled, isOffline, installApp } = usePWA();
   const { dataSaver, setDataSaver } = useDataSaver();
   const { toast } = useToast();
   const [premium, setPremium] = useState(false);
+  const [waitlistEmail, setWaitlistEmail] = useState("");
+  const [waitlisted, setWaitlisted] = useState(false);
 
   useEffect(() => {
     setPremium(isPremiumUnlocked());
+    try {
+      setWaitlisted(localStorage.getItem("lq_premium_waitlist") === "1");
+    } catch {
+      /* ignore */
+    }
     const onPremium = () => setPremium(isPremiumUnlocked());
     window.addEventListener("ladhaquest:premium", onPremium);
     return () => window.removeEventListener("ladhaquest:premium", onPremium);
   }, []);
+
+  const joinPremiumWaitlist = () => {
+    const email = waitlistEmail.trim().toLowerCase();
+    if (!email.includes("@")) {
+      toast({ title: "Enter a valid email", variant: "destructive" });
+      return;
+    }
+    try {
+      localStorage.setItem("lq_premium_waitlist", "1");
+      localStorage.setItem("lq_premium_waitlist_email", email);
+    } catch {
+      /* ignore */
+    }
+    setWaitlisted(true);
+    track(EVENTS.PREMIUM_WAITLIST_JOINED, { email_domain: email.split("@")[1] || "" });
+    toast({
+      title: "You're on the Premium waitlist",
+      description: "We'll email you when Stripe billing opens. Free cooking stays free.",
+    });
+  };
 
   const togglePremium = (enabled: boolean) => {
     setPremiumUnlocked(enabled);
@@ -191,6 +220,28 @@ const Install = () => {
                   onCheckedChange={togglePremium}
                   aria-label="Unlock Premium"
                 />
+              </div>
+              <div className="space-y-2 rounded-md border p-3">
+                <p className="text-sm font-medium">Stripe waitlist</p>
+                <p className="text-xs text-muted-foreground">
+                  Get notified when paid Premium launches. No charge today.
+                </p>
+                {waitlisted ? (
+                  <p className="text-sm text-green-600 dark:text-green-400">You're on the waitlist.</p>
+                ) : (
+                  <div className="flex flex-col gap-2 sm:flex-row">
+                    <Input
+                      type="email"
+                      placeholder="you@email.com"
+                      value={waitlistEmail}
+                      onChange={(e) => setWaitlistEmail(e.target.value)}
+                      aria-label="Premium waitlist email"
+                    />
+                    <Button type="button" onClick={joinPremiumWaitlist}>
+                      Join waitlist
+                    </Button>
+                  </div>
+                )}
               </div>
               <Button asChild variant="outline" size="sm">
                 <Link to="/import-recipe">Import a family recipe</Link>

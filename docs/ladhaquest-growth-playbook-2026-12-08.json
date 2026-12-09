@@ -27,7 +27,14 @@
     "T-D3 diaspora market hubs: UK, Canada, Australia, Germany, Sweden",
     "T-A1 docs/canonical-architecture.md dish-vs-recipe decision + publish checklist",
     "R5-2 /open-data Dataset page + public/data/open-catalog.json",
-    "R3-4 / U-5 / R5-1 vite-plugin-pwa Workbox already configured (confirmed in audit)"
+    "R3-4 / U-5 / R5-1 vite-plugin-pwa Workbox already configured (confirmed in audit)",
+    "R1-5 / R-3 newsletter-welcome Resend edge function (3-step series) + client step-1 invoke",
+    "R5-4 UI chrome locales en/sw/yo/ha/zu/am + LanguageSwitcher",
+    "R-1 FirstCookGuide homepage activation checklist",
+    "U-3 IngredientSubstitutionPopover on recipe detail (mobile tabs + desktop checklist)",
+    "R1-4 answerFirstExperiment 50/50 + exposure analytics",
+    "R-7 / R4-3 Premium Stripe waitlist on /install",
+    "T-C3 indexGate requires ≥3 ingredients and ≥3 steps for indexable"
   ],
   "requires_ops": [
     "GTM-WJT5WCDB and GA4 G-82JR8W491W load after analytics consent; set VITE_GTM_ID or VITE_GA_MEASUREMENT_ID only to override",
@@ -36,8 +43,8 @@
     "Rename remaining orphan *-egypt-mina recipe slugs in DB to stripped bases, then expand alias redirects",
     "Optionally rename non-ASCII recipe.slug rows in DB to ASCII winners (URLs already 301)",
     "Re-submit sitemaps in GSC after deploy",
-    "Wire ESP for welcome/lifecycle email series (R1-5 / R-3)",
-    "Measure 28-day GSC CTR for serp-title-wave2 holdout vs treatment",
+    "Deploy newsletter-welcome function; set RESEND_API_KEY (+ optional RESEND_FROM); cron steps 2–3 (see docs/esp-welcome-series.md)",
+    "Measure 28-day GSC CTR for serp-title-wave2 + answer-first-v1 experiments",
     "fr/ar/pt translated route trees when localisation budget opens (hreflang scaffold already emits en + x-default)",
     "Claim social profiles for Organization sameAs; submit Knowledge Panel / entity feedback in Search Console"
   ]
