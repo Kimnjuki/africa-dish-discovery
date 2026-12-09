@@ -1,0 +1,23 @@
+{
+  "at": "2026-12-09T12:28:13.511Z",
+  "report": [
+    {
+      "slug": "djagacida-cape-verde",
+      "status": "fixed",
+      "now": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/djagacida-cape-verde-auth-v1.jpg",
+      "source": "File:Rice and beans.jpg"
+    },
+    {
+      "slug": "dundu-da-yaji-niger",
+      "status": "fixed",
+      "now": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/dundu-da-yaji-niger-auth-v1.jpg",
+      "source": "File:Fried yam.jpg"
+    },
+    {
+      "slug": "hura-da-gurasa-niger",
+      "status": "fixed",
+      "now": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/hura-da-gurasa-niger-auth-v1.jpg",
+      "source": "File:Gurasa.jpg"
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "dry": false,
+  "at": "2026-12-09T12:24:45.072Z",
+  "report": [
+    {
+      "slug": "mchuzi-biringani-tanzania",
+      "name": "Mchuzi wa Biringani",
+      "status": "fixed",
+      "before": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/mchuzi-biringani-tanzania.jpg",
+      "now": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/mchuzi-biringani-tanzania-auth-v1.jpg",
+      "source": "File:Aubergine curry with chapati (1557720545).jpg",
+      "license": "CC BY 2.0",
+      "description": "Aubergine recipe here : &lt;a href=\"https://www.flickr.com/photos/rovingi/506336160/in/set-72157600037429773/\"&gt;www.flickr.com/photos/rovingi/506336160/in/set-7215760003...&lt;/a&gt;\nFor the chapati:\nMix warm water and salt with whole wheat flour and knead into a soft dough. Le"
+    },
+    {
+      "slug": "mchemsho-tanzania",
+      "name": "Mchemsho",
+      "status": "fixed",
+      "before": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/mchemsho-tanzania.jpg",
+      "now": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/mchemsho-tanzania-auth-v1.jpg",
+      "source": "File:Cooked bananas with meat and vegetables.JPG",
+      "license": "CC BY-SA 4.0",
+      "description": "This is an image of food from"
+    },
+    {
+      "slug": "dafu-tanzania",
+      "name": "Dafu",
+      "status": "fixed",
+      "before": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/dafu-tanzania.jpg",
+      "now": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/dafu-tanzania-auth-v1.jpg",
+      "source": "File:Young coconut.jpg",
+      "license": "CC0",
+      "description": "A young coconut palm"
+    },
+    {
+      "slug": "mchuzi-wa-samaki-tanzania",
+      "name": "Mchuzi wa Samaki",
+      "status": "fixed",
+      "before": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Traditional_deshelling_of_Bambara_groundnut%2C_Singida%2C_Tanzania.jpg/1280px-Traditional_deshelling_of_Bambara_groundnut%2C_Singida%2C_Tanzania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "now": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/mchuzi-wa-samaki-tanzania-auth-v1.jpg",
+      "source": "File:African Dish Ugali with Tilapia.jpg",
+      "license": "CC BY-SA 4.0",
+      "description": "This is an image of food from"
+    },
+    {
+      "slug": "pilau-tanzania",
+      "name": "Pilau",
+      "status": "fixed",
+      "before": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Tanzania_Pandemic_Disaster_Response_Exercise%2C_March_2011_%285514726864%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "now": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/pilau-tanzania-auth-v1.jpg",
+      "source": "File:Traditional Tanzanian food - pilau kuku, mishkaki, ndizi, &c..JPG",
+      "license": "CC BY-SA 4.0",
+      "description": "This is an image of food from"
+    },
+    {
+      "slug": "pweza-wa-nazi-tanzania",
+      "name": "Pweza wa Nazi",
+      "status": "fixed",
+      "before": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Traditional_cookware.jpg/1280px-Traditional_cookware.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "now": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/pweza-wa-nazi-tanzania-auth-v1.jpg",
+      "source": "File:Grilled octopus.jpg",
+      "license": "CC BY-SA 3.0",
+      "description": ""
+    },
+    {
+      "slug": "tangawizi-tanzania",
+      "name": "Tangawizi",
+      "status": "fixed",
+      "before": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Tanzania_Food_Ugali_and_Mlenda.jpg/1280px-Tanzania_Food_Ugali_and_Mlenda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "now": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/tangawizi-tanzania-auth-v1.jpg",
+      "source": "File:Ginger tea.jpg",
+      "license": "CC0",
+      "description": "Ginger tea"
+    },
+    {
+      "slug": "urojo-mix-zanzibar-stonetown",
+      "name": "Urojo Mix",
+      "status": "fixed",
+      "before": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Ark_is_docking_from_Bagamoyo_Tanzania.jpg/1280px-Ark_is_docking_from_Bagamoyo_Tanzania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "now": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/urojo-mix-zanzibar-stonetown-auth-v1.jpg",
+      "source": "File:Urojo Zanzibar 112018.jpg",
+      "license": "CC BY-SA 4.0",
+      "description": "A plate of urojo in a street of Stone Town, Zanzaibar, Tanzania, November 2018."
+    },
+    {
+      "slug": "urojo-zanzibar-mix-tanzania",
+      "name": "Urojo (Zanzibar Mix)",
+      "status": "fixed",
+      "before": "https://upload.wikimedia.org/wikipedia/commons/9/9f/The_Cast_Anchorman_%2811024286614%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "now": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/urojo-zanzibar-mix-tanzania-auth-v1.jpg",
+      "source": "File:Urojo Zanzibar 112018.jpg",
+      "license": "CC BY-SA 4.0",
+      "description": "A plate of urojo in a street of Stone Town, Zanzaibar, Tanzania, November 2018."
+    },
+    {
+      "slug": "vitumbua-tanzania",
+      "name": "Vitumbua",
+      "status": "fixed",
+      "before": "https://upload.wikimedia.org/wikipedia/commons/0/06/Mishkaki%2C_Chipsi_and_Traditional_Kachumbari_%28E-African_Salsa%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "now": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/vitumbua-tanzania-auth-v1.jpg",
+      "source": "File:Vitumbua.JPG",
+      "license": "CC BY-SA 4.0",
+      "description": "This is an image of food from"
+    }
+  ]
+}
