@@ -19,16 +19,28 @@ if (typeof caches !== 'undefined') {
 }
 
 // Auto-update: when a new service worker activates, reload once so clients
-// leave stale precached shells (old RecipeDetail select /render/image bugs).
+// leave stale precached shells (nav/search deploys were invisible behind SW).
 registerSW({
   immediate: true,
+  onNeedRefresh() {
+    // autoUpdate + skipWaiting: force a hard navigation so hashed assets refresh.
+    window.location.reload()
+  },
   onRegisteredSW(_swUrl, registration) {
     if (!registration) return
-    // Poll for updates — Cloudflare previously cached sw.js for hours.
-    const hour = 60 * 60 * 1000
+    // Poll often — Cloudflare + navigateFallback otherwise keep old index.html.
+    const fiveMin = 5 * 60 * 1000
     window.setInterval(() => {
       void registration.update()
-    }, hour)
+    }, fiveMin)
+    // Check once on focus / visibility so returning Google visitors pick up deploys.
+    const check = () => {
+      void registration.update()
+    }
+    window.addEventListener('focus', check)
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'visible') check()
+    })
   },
 })
 

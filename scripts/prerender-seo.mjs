@@ -905,12 +905,24 @@ function shellAtlasPage(html) {
     `<main>
           <h1>${escapeHtml(ATLAS_SEO.h1)}</h1>
           <p>${escapeHtml(ATLAS_SEO.description)}</p>
+          <section aria-label="Search African dishes">
+            <h2>Search dishes across the continent</h2>
+            <p>Search all African dishes by name, country, or ingredient. Open the interactive atlas to filter the full catalog.</p>
+            <form action="/recipes" method="get" role="search">
+              <label for="atlas-dish-search">Search African dishes</label>
+              <input id="atlas-dish-search" type="search" name="q" placeholder="Search all African dishes — name, country, or ingredient…" />
+              <button type="submit">Search dishes</button>
+            </form>
+            <p><a href="/pantry">Pantry</a> · <a href="/recipes">Browse recipes</a> · <a href="/countries">Recipes by country</a></p>
+          </section>
           <h2>Start with dishes that already convert</h2>
           ${clusterHtml}
           <h2>Food Atlas FAQ</h2>
           <dl>${faqHtml}</dl>
           <h2>Explore LadhaQuest</h2>
           <ul>
+            <li><a href="/atlas">African food atlas</a></li>
+            <li><a href="/pantry">Pantry</a></li>
             <li><a href="/cuisine-map">Cuisine map</a></li>
             <li><a href="/countries">Recipes by country</a></li>
             <li><a href="/recipe-index">Recipe index</a></li>
