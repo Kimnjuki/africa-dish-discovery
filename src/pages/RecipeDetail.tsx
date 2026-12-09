@@ -65,6 +65,10 @@ import { cacheRecipe, getCachedRecipes, isBrowserOffline } from "@/lib/offlineSt
 import { trackRecipeView } from "@/lib/recentlyViewed";
 import { useDataSaver } from "@/hooks/useDataSaver";
 import { track, EVENTS } from "@/lib/analytics";
+import {
+  SEO_TITLE_EXPERIMENT_ID,
+  seoTitleArm,
+} from "@/lib/seoTitleExperiment.mjs";
 
 type DishProvenance = {
   original_name_native: string | null;
@@ -216,6 +220,15 @@ const RecipeDetail = () => {
         name: parsed.name,
         country: parsed.country,
       });
+      const experimentSlug = String(parsed.slug || slug || "");
+      const titleArm = seoTitleArm(experimentSlug);
+      if (titleArm !== "not_in_experiment") {
+        track(EVENTS.SEO_TITLE_EXPERIMENT_EXPOSURE, {
+          experiment_id: SEO_TITLE_EXPERIMENT_ID,
+          slug: experimentSlug,
+          arm: titleArm,
+        });
+      }
 
       const [summaryRes, relatedRes] = await Promise.all([
         supabase

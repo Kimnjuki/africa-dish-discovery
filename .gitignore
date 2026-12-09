@@ -13,6 +13,7 @@ dist-ssr
 *.local
 .env
 .env.*
+!.env.example
 supabase/.temp/
 
 # Local Lighthouse lab dumps (large)

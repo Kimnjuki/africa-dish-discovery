@@ -246,8 +246,28 @@ export const EXTRA_RECIPE_ALIAS_PAIRS = [
   ["zobo-nigeria", "zobo-drink-nigeria"],
 ];
 
+/**
+ * Wave 2–3 near-duplicate consolidation (R3-5).
+ * Losers stay reachable via 301 (nginx auto-map + client alias redirect).
+ * @type {Array<[string, string]>}
+ */
+export const WAVE2_RECIPE_ALIAS_PAIRS = [
+  ["atti-k-c-te-d-ivoire", "attieke-ci"],
+  ["bissap-juice", "bissap-senegal"],
+  ["bissap-juice-senegal", "bissap-senegal"],
+  ["bissap-sn", "bissap-senegal"],
+  ["injera-et", "injera"],
+  ["kachumbari-ke", "kachumbari"],
+  ["mkatra-foutra-comorien-comoros", "mkatra-foutra-comoros"],
+];
+
 /** @type {Array<[string, string]>} */
-export const RECIPE_ALIAS_PAIRS = [...EGYPT_MINA_ALIAS_PAIRS, ...EXTRA_RECIPE_ALIAS_PAIRS, ...NON_ASCII_ALIAS_PAIRS];
+export const RECIPE_ALIAS_PAIRS = [
+  ...EGYPT_MINA_ALIAS_PAIRS,
+  ...EXTRA_RECIPE_ALIAS_PAIRS,
+  ...WAVE2_RECIPE_ALIAS_PAIRS,
+  ...NON_ASCII_ALIAS_PAIRS,
+];
 
 /** @type {Map<string, string>} */
 const loserToWinner = new Map(RECIPE_ALIAS_PAIRS);

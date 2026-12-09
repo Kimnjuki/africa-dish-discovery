@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 import { toCanonicalUrl } from '@/lib/recipeSeoOverrides';
+import { buildHreflangAlternates } from '@/lib/hreflang';
 
 interface PageMetaProps {
   title: string;
@@ -19,6 +20,18 @@ function clipText(text: string, max: number): string {
   const sliced = clean.slice(0, max - 1);
   const cut = Math.max(sliced.lastIndexOf(". "), sliced.lastIndexOf(" "));
   return `${(cut > Math.floor(max * 0.4) ? sliced.slice(0, cut) : sliced).trim()}…`;
+}
+
+function syncHreflangLinks(canonical?: string) {
+  document.querySelectorAll('link[data-lq-hreflang="1"]').forEach((el) => el.remove());
+  for (const alt of buildHreflangAlternates(canonical)) {
+    const link = document.createElement('link');
+    link.rel = 'alternate';
+    link.setAttribute('hreflang', alt.hreflang);
+    link.href = alt.href;
+    link.setAttribute('data-lq-hreflang', '1');
+    document.head.appendChild(link);
+  }
 }
 
 export const PageMeta = ({
@@ -72,12 +85,17 @@ export const PageMeta = ({
     updateMeta('og:image', absoluteOg, true);
     updateMeta('og:url', safeCanonical || toCanonicalUrl(window.location.href), true);
     updateMeta('og:site_name', 'LadhaQuest', true);
+    updateMeta('og:locale', 'en_US', true);
 
     // Twitter tags
     updateMeta('twitter:card', 'summary_large_image');
     updateMeta('twitter:title', safeTitle);
     updateMeta('twitter:description', safeDescription);
     updateMeta('twitter:image', absoluteOg);
+
+    // Pinterest Rich Pin / Discover-friendly hints (T-B3)
+    updateMeta('pinterest-rich-pin', 'true');
+    updateMeta('article:author', 'LadhaQuest', true);
 
     // Canonical URL (always slash-free on www)
     if (safeCanonical) {
@@ -88,6 +106,8 @@ export const PageMeta = ({
         document.head.appendChild(linkElement);
       }
       linkElement.href = safeCanonical;
+      if (!noIndex) syncHreflangLinks(safeCanonical);
+      else document.querySelectorAll('link[data-lq-hreflang="1"]').forEach((el) => el.remove());
     }
   }, [title, description, keywords, ogImage, canonical, type, noIndex]);
 

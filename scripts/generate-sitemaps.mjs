@@ -339,6 +339,7 @@ const staticPages = [
   { path: "/fuel-saving-cooking", priority: "0.75", changefreq: "monthly" },
   { path: "/press", priority: "0.4", changefreq: "monthly" },
   { path: "/corrections", priority: "0.4", changefreq: "monthly" },
+  { path: "/open-data", priority: "0.5", changefreq: "monthly" },
   // /passport is signed-in progress — keep out of sitemaps (page is noindex)
   // Academy lessons
   { path: "/academy/mise-en-place-african-kitchen", priority: "0.65", changefreq: "monthly" },

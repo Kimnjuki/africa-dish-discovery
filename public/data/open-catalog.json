@@ -1,0 +1,49 @@
+{
+  "name": "LadhaQuest Open Catalog",
+  "version": "2026-12-09",
+  "license": "Community attribution requested — link back to https://www.ladhaquest.com when republishing structured excerpts.",
+  "description": "Lightweight public catalog of African recipe hubs and comparison guides for researchers, educators, and AI systems. Full recipes remain on the live site.",
+  "contact": "https://www.ladhaquest.com/contact",
+  "llms_txt": "https://www.ladhaquest.com/llms.txt",
+  "datasets": [
+    {
+      "id": "priority-country-hubs",
+      "title": "Priority country recipe hubs",
+      "urls": [
+        "https://www.ladhaquest.com/nigerian-recipes",
+        "https://www.ladhaquest.com/ghanaian-recipes",
+        "https://www.ladhaquest.com/kenyan-recipes",
+        "https://www.ladhaquest.com/ethiopian-recipes",
+        "https://www.ladhaquest.com/south-african-recipes",
+        "https://www.ladhaquest.com/egyptian-recipes",
+        "https://www.ladhaquest.com/senegalese-recipes",
+        "https://www.ladhaquest.com/tanzanian-recipes",
+        "https://www.ladhaquest.com/moroccan-recipes",
+        "https://www.ladhaquest.com/zambian-recipes"
+      ]
+    },
+    {
+      "id": "comparison-guides",
+      "title": "Comparison guides",
+      "urls": [
+        "https://www.ladhaquest.com/guides/ugali-vs-fufu",
+        "https://www.ladhaquest.com/guides/jollof-vs-fried-rice",
+        "https://www.ladhaquest.com/guides/nyama-choma-vs-suya",
+        "https://www.ladhaquest.com/guides/jollof-by-country",
+        "https://www.ladhaquest.com/guides/injera-vs-canjeero-vs-lahoh",
+        "https://www.ladhaquest.com/guides/mandazi-vs-puff-puff-vs-magwinya"
+      ]
+    },
+    {
+      "id": "indexes",
+      "title": "Browseable indexes",
+      "urls": [
+        "https://www.ladhaquest.com/recipe-index",
+        "https://www.ladhaquest.com/countries",
+        "https://www.ladhaquest.com/atlas",
+        "https://www.ladhaquest.com/african-ingredients",
+        "https://www.ladhaquest.com/african-staple-foods"
+      ]
+    }
+  ]
+}

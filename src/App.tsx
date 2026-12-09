@@ -67,6 +67,7 @@ const DataExport = lazy(() => import("./pages/DataExport"));
 const PressKit = lazy(() => import("./pages/PressKit"));
 const Corrections = lazy(() => import("./pages/Corrections"));
 const Passport = lazy(() => import("./pages/Passport"));
+const OpenData = lazy(() => import("./pages/OpenData"));
 const ImportRecipe = lazy(() => import("./pages/ImportRecipe"));
 const CreatorStudio = lazy(() => import("./pages/CreatorStudio"));
 const CreatorProfile = lazy(() => import("./pages/CreatorProfile"));
@@ -175,6 +176,7 @@ const App = () => (
               <Route path="/press" element={<PressKit />} />
               <Route path="/corrections" element={<Corrections />} />
               <Route path="/passport" element={<Passport />} />
+              <Route path="/open-data" element={<OpenData />} />
               {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
               <Route path="*" element={<NotFound />} />
             </Routes>

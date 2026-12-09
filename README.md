@@ -14,6 +14,7 @@ Authentic African & world recipes with smart pantry matching.
 
 ```sh
 npm i
+cp .env.example .env.local
 npm run dev
 ```
 
@@ -22,6 +23,11 @@ Build for production:
 ```sh
 npm run build
 ```
+
+### Environment notes
+
+- `VITE_BRAND_SAME_AS` — optional comma-separated https profile URLs for Organization `sameAs` once social handles are claimed. Until set, schema falls back to `/about` and `/press`.
+- Analytics IDs are consent-gated; see `.env.example` for overrides.
 
 ## Deploy
 

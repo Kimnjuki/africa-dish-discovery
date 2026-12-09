@@ -105,6 +105,9 @@ const Footer = () => {
               <Link to="/download-my-data" className="block text-sm text-background/80 hover:text-primary transition-colors">
                 Download my data
               </Link>
+              <Link to="/open-data" className="block text-sm text-background/80 hover:text-primary transition-colors">
+                Open data
+              </Link>
               <Link to="/privacy-policy" className="block text-sm text-background/80 hover:text-primary transition-colors">
                 Privacy Policy
               </Link>

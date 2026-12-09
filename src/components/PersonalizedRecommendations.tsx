@@ -1,6 +1,7 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { useRecommendations } from "@/hooks/useRecommendations";
+import { track, EVENTS } from "@/lib/analytics";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
@@ -58,6 +59,15 @@ export function PersonalizedRecommendations({
   const { toast } = useToast();
   const navigate = useNavigate();
   const [feedbackGiven, setFeedbackGiven] = useState<Record<string, "up" | "down">>({});
+
+  useEffect(() => {
+    if (isLoading || error || recommendations.length === 0) return;
+    track(EVENTS.FOR_YOU_MODULE_VIEW, {
+      personalized,
+      count: recommendations.length,
+      placement: "home",
+    });
+  }, [isLoading, error, personalized, recommendations.length]);
 
   const openRecipe = async (recipe: RecommendationRecipe) => {
     void trackInteraction(recipe.id, "view");

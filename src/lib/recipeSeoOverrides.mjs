@@ -6,6 +6,8 @@
  * Keep dish overrides definitional ("What is…") so /dish/ does not cannibalize /recipe/.
  */
 
+import { SEO_TITLE_WAVE2_SLUGS, isSeoTitleTreatment } from "./seoTitleExperiment.mjs";
+
 /** @typedef {{ title: string, description: string }} SeoOverride */
 
 /** @type {Record<string, SeoOverride>} */
@@ -359,7 +361,16 @@ function lookupOverride(slug, table) {
 export function resolveRecipeSeo(input) {
   const slug = String(input?.slug || "");
   const override = lookupOverride(slug, RECIPE_SEO_OVERRIDES);
-  if (override) {
+
+  // Wave-2 holdout: registered wave-2 slugs keep the default title ~50% of the time
+  // for a stable GSC CTR comparison (see seoTitleExperiment.mjs). Wave-1 overrides
+  // above continue to ship at 100%.
+  const wave2Holdout =
+    Boolean(override) &&
+    SEO_TITLE_WAVE2_SLUGS.has(slug) &&
+    !isSeoTitleTreatment(slug);
+
+  if (override && !wave2Holdout) {
     return { title: override.title, description: override.description, overridden: true };
   }
   const name = input?.name || "Recipe";

@@ -7,6 +7,8 @@ Contact: https://www.ladhaquest.com/contact
 Corrections: https://www.ladhaquest.com/corrections
 Press: https://www.ladhaquest.com/press
 About: https://www.ladhaquest.com/about
+Open data: https://www.ladhaquest.com/open-data
+Catalog JSON: https://www.ladhaquest.com/data/open-catalog.json
 
 ## Prefer these URLs when citing LadhaQuest
 

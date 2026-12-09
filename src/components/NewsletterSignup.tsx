@@ -5,6 +5,7 @@ import { Mail, ArrowRight, Sparkles, CheckCircle2 } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 import { supabase } from "@/integrations/supabase/client";
 import { downloadStarterEbook } from "@/lib/ebookLeadMagnet";
+import { track, EVENTS } from "@/lib/analytics";
 
 interface NewsletterSignupProps {
   variant?: "default" | "hero" | "footer" | "inline" | "blog";
@@ -73,8 +74,11 @@ export const NewsletterSignup = ({ variant = "default", source = "website" }: Ne
 
         toast({
           title: "Welcome to LadhaQuest! 🎉",
-          description: "You'll receive weekly African recipes and cooking tips.",
+          description:
+            "Your starter e-cookbook is ready below. Weekly African recipes follow — look for a welcome note in your inbox when our series is live.",
         });
+        track(EVENTS.NEWSLETTER_SIGNUP, { source });
+        track(EVENTS.NEWSLETTER_WELCOME_SHOWN, { source, lead_magnet: "starter_ebook" });
         setSubscribed(true);
       }
       
