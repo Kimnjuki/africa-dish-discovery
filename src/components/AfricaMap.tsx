@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
+import { Link } from "react-router-dom";
 import { Card, CardContent } from "@/components/ui/card";
-import { Badge } from "@/components/ui/badge";
+import { badgeVariants } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { MapPin, Star, ChefHat, Clock, Users, PlayCircle } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
@@ -14,6 +15,8 @@ import southernAfricaCuisine from "@/assets/southern-africa-cuisine.jpg";
 import centralAfricaCuisine from "@/assets/central-africa-cuisine.jpg";
 import { asIngredientList, asStepList, withParsedRecipeFields, type CookableRecipe } from "@/types/content";
 import { readErrorMessage } from "@/lib/errors";
+import { countryPath } from "@/lib/countryCanonical";
+import { cn } from "@/lib/utils";
 
 const AfricaMap = () => {
   const [selectedRegion, setSelectedRegion] = useState<string | null>(null);
@@ -274,10 +277,17 @@ const AfricaMap = () => {
                             Countries ({region.countries.length})
                           </h4>
                           <div className="flex flex-wrap gap-2">
-                            {region.countries.map(country => (
-                              <Badge key={country} variant="secondary">
+                            {region.countries.map((country) => (
+                              <Link
+                                key={country}
+                                to={countryPath(country)}
+                                className={cn(
+                                  badgeVariants({ variant: "secondary" }),
+                                  "cursor-pointer hover:bg-primary/15 hover:text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                                )}
+                              >
                                 {country}
-                              </Badge>
+                              </Link>
                             ))}
                           </div>
                         </div>
