@@ -122,28 +122,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/achard-de-legumes-madagascar</loc>
-    <lastmod>2026-08-06</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&amp;fit=crop&amp;w=800&amp;q=80&amp;sig=168</image:loc>
-      <image:title>Achard de Légumes</image:title>
-      <image:caption>Achard de Légumes — Madagascar — Pickled vegetable relish flavoured with mustard and turmeric.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/achard-legumes-mauricien-mauritius</loc>
-    <lastmod>2026-08-06</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://images.unsplash.com/photo-1605007493699-af65834f8a00?auto=format&amp;fit=crop&amp;w=800&amp;q=80&amp;sig=184</image:loc>
-      <image:title>Achard Légumes Mauricien</image:title>
-      <image:caption>Achard Légumes Mauricien — Mauritius — Crunchy turmeric and mustard pickled vegetables.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/achu-soup-cameroon</loc>
     <lastmod>2026-09-03</lastmod>
     <changefreq>weekly</changefreq>
@@ -507,17 +485,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/aloko-beninois-benin</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/aloko-b-ninois-benin.jpg</image:loc>
-      <image:title>Aloko Béninois</image:title>
-      <image:caption>Aloko Béninois — Benin — Fried ripe plantains.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/aloko-poisson-c-te-d-ivoire</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -584,17 +551,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/ameijoas-a-mocambicana-mozambique</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/am-ijoas-mo-ambicana-mozambique.jpg</image:loc>
-      <image:title>Amêijoas à Moçambicana</image:title>
-      <image:caption>Amêijoas à Moçambicana — Mozambique — Clams cooked in a Mozambican style, often with white wine, garlic, onions, and a touch of chili.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/amiwo-benin</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -603,17 +559,6 @@
       <image:loc>https://images.unsplash.com/photo-1536304929831-ee1ca9d44906?w=800</image:loc>
       <image:title>Amiwo</image:title>
       <image:caption>Amiwo — Benin — A vibrant red cornmeal dish from Benin, cooked in a rich tomato and crab sauce, often called the &quot;Beninese polenta&quot; for its creamy texture.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/angu-de-banana-sao-tome-and-principe</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/ang-de-banana-sao-tome-and-principe.jpg</image:loc>
-      <image:title>Angú de Banana</image:title>
-      <image:caption>Angú de Banana — Sao Tome and Principe — Stiff green-banana mash served with sauces.</image:caption>
     </image:image>
   </url>
   <url>
@@ -636,17 +581,6 @@
       <image:loc>https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Egyptian_food_Pasta_with_Shrimp.jpg/1280px-Egyptian_food_Pasta_with_Shrimp.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</image:loc>
       <image:title>Areesh Cheese with Nigella (Gebna Areesh bil-Habbat al-Baraka)</image:title>
       <image:caption>Areesh Cheese with Nigella (Gebna Areesh bil-Habbat al-Baraka) — Egypt — Fresh Egyptian cottage cheese kneaded with black seeds (nigella), olive oil, and dried mint.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/arroz-com-feijao-de-oleo-de-palma-angola</loc>
-    <lastmod>2026-07-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&amp;fit=crop&amp;w=800&amp;q=80&amp;sig=83</image:loc>
-      <image:title>Arroz com Feijão de Oleo de Palma</image:title>
-      <image:caption>Arroz com Feijão de Oleo de Palma — Angola — A flavorful dish of rice and beans cooked together with red palm oil (dendê), onion, and garlic.</image:caption>
     </image:image>
   </url>
   <url>
@@ -1145,17 +1079,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/bangui-grille-central-african-republic</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/bangui-grill-central-african-republic.jpg</image:loc>
-      <image:title>Bangui Grillé</image:title>
-      <image:caption>Bangui Grillé — Central African Republic — Charcoal-grilled river fish.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/banku-and-tilapia-ghana</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -1475,17 +1398,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/bila-equatorial-guinea</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/bil-equatorial-guinea.jpg</image:loc>
-      <image:title>Bilá</image:title>
-      <image:caption>Bilá — Equatorial Guinea — Fang ceremonial peanut soup.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/biltong-soup-namibia</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -1531,24 +1443,13 @@
   </url>
   <url>
     <loc>https://www.ladhaquest.com/recipe/biryani-yapwani-tanzania</loc>
-    <lastmod>2026-08-06</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/biryani-yapwani-tanzania-auth-v1.jpg</image:loc>
       <image:title>Biryani ya Pwani</image:title>
       <image:caption>Biryani ya Pwani — Tanzania — Coastal biryani layered with spiced rice and meat or seafood.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/bissap-burkinabe-burkina-faso</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/bissap-burkinab-burkina-faso.jpg</image:loc>
-      <image:title>Bissap Burkinabé</image:title>
-      <image:caption>Bissap Burkinabé — Burkina Faso — Hibiscus-mint drink.</image:caption>
     </image:image>
   </url>
   <url>
@@ -1640,17 +1541,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/blabla-sao-tome-and-principe</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/blabl-sao-tome-and-principe.jpg</image:loc>
-      <image:title>Blablá</image:title>
-      <image:caption>Blablá — Sao Tome and Principe — Rustic fish soup thickened with breadfruit and palm oil.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/black-tahina</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -1659,17 +1549,6 @@
       <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P10.jpeg</image:loc>
       <image:title>Black Tahina</image:title>
       <image:caption>Black Tahina — Egypt — Deep, smoky sesame dip made from ground toasted black sesame seeds.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/bobo-de-camarao-sao-tome-and-principe</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&amp;fit=crop&amp;w=1200&amp;q=80</image:loc>
-      <image:title>Bôbô de Camarão</image:title>
-      <image:caption>Bôbô de Camarão — Sao Tome and Principe — Creamy cassava-prawn stew.</image:caption>
     </image:image>
   </url>
   <url>
@@ -1849,17 +1728,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/bol-renverse-mauritius</loc>
-    <lastmod>2026-09-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://images.unsplash.com/photo-1574894709920-11b28e7367e3?auto=format&amp;fit=crop&amp;w=800&amp;q=80&amp;sig=183</image:loc>
-      <image:title>Bol Renversé</image:title>
-      <image:caption>Bol Renversé — Mauritius — Stir-fry rice topped with egg, flipped from a bowl.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/boli-nigeria</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -1868,17 +1736,6 @@
       <image:loc>https://images.unsplash.com/photo-1567696911980-2eed69a46042?w=1200&amp;q=85&amp;auto=format&amp;fit=crop&amp;dish=boli-nigeria</image:loc>
       <image:title>Boli</image:title>
       <image:caption>Boli — Nigeria — Charcoal-grilled plantain served with roasted groundnuts — Lagos&apos;s definitive street food experience.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/bolinhos-de-feijao-guinea-bissau</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://images.unsplash.com/photo-1548940740-204726a19be3?auto=format&amp;fit=crop&amp;w=1200&amp;q=80</image:loc>
-      <image:title>Bolinhos de Feijão</image:title>
-      <image:caption>Bolinhos de Feijão — Guinea-Bissau — Bean fritters.</image:caption>
     </image:image>
   </url>
   <url>
@@ -1970,28 +1827,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/bouillie-de-mais-guinee-guinea</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/bouillie-de-mais-guin-e-guinea.jpg</image:loc>
-      <image:title>Bouillie de Mais Guinée</image:title>
-      <image:caption>Bouillie de Mais Guinée — Guinea — Corn breakfast porridge.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/bouillon-bredes-mauritius</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/bouillon-br-des-mauritius.jpg</image:loc>
-      <image:title>Bouillon Brèdes</image:title>
-      <image:caption>Bouillon Brèdes — Mauritius — Light broth with mixed local greens and ginger.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/bouillon-tec-tec-seychelles</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
@@ -2011,17 +1846,6 @@
       <image:loc>https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Pain_traditionnel_accompagn%C3%A9_d%27aubergine_%28Tchad%29.jpg/1280px-Pain_traditionnel_accompagn%C3%A9_d%27aubergine_%28Tchad%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</image:loc>
       <image:title>Boule et Sauce Gombo</image:title>
       <image:caption>Boule et Sauce Gombo — Chad — Chad&apos;s staple millet ball with slimy okra sauce — the everyday meal across the Sahel.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/boulettes-de-poisson-seche-chad</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/boulettes-de-poisson-s-ch-chad.jpg</image:loc>
-      <image:title>Boulettes de Poisson Séché</image:title>
-      <image:caption>Boulettes de Poisson Séché — Chad — Dried-fish balls.</image:caption>
     </image:image>
   </url>
   <url>
@@ -2066,17 +1890,6 @@
       <image:loc>https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Algerian_food_2.jpg/1280px-Algerian_food_2.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</image:loc>
       <image:title>Bourek</image:title>
       <image:caption>Bourek — Algeria — Algeria&apos;s most popular festive appetiser — crispy cigar-shaped or half-moon rolls of brick pastry filled with spiced meat, cheese, or both. The word derives from the Turkish börek,…</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/bourgeois-grille-seychelles</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/bourgeois-grill-seychelles.jpg</image:loc>
-      <image:title>Bourgeois Grillé</image:title>
-      <image:caption>Bourgeois Grillé — Seychelles — Grilled snapper with vanilla butter.</image:caption>
     </image:image>
   </url>
   <url>
@@ -2509,17 +2322,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/camarao-com-alho-mozambique</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&amp;fit=crop&amp;w=800&amp;q=80&amp;sig=70</image:loc>
-      <image:title>Camarão com alho</image:title>
-      <image:caption>Camarão com alho — Mozambique — Succulent prawns pan-fried with an abundance of garlic, olive oil, and lemon juice.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/camarao-grelhado-mozambique</loc>
     <lastmod>2026-07-25</lastmod>
     <changefreq>weekly</changefreq>
@@ -2759,17 +2561,6 @@
       <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/catchupa-refogada-cape-verde.jpg</image:loc>
       <image:title>Catchupa Refogada</image:title>
       <image:caption>Catchupa Refogada — Cape Verde — Fried leftover cachupa with eggs — Cape Verde&apos;s transformative breakfast from the night before.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/chabeu-guinea-bissau</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/chab-u-guinea-bissau.jpg</image:loc>
-      <image:title>Chabéu</image:title>
-      <image:caption>Chabéu — Guinea-Bissau — Palm-nut stew.</image:caption>
     </image:image>
   </url>
   <url>
@@ -3522,7 +3313,7 @@
   </url>
   <url>
     <loc>https://www.ladhaquest.com/recipe/dafu-tanzania</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -3664,17 +3455,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/deutsch-sudwest-kaffee-namibia</loc>
-    <lastmod>2026-08-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://images.unsplash.com/photo-1605007493699-af65834f8a00?auto=format&amp;fit=crop&amp;w=800&amp;q=80&amp;sig=102</image:loc>
-      <image:title>Deutsch-Südwest-Kaffee</image:title>
-      <image:caption>Deutsch-Südwest-Kaffee — Namibia — A traditional Namibian-German coffee, often brewed strong and served with a shot of local brandy or liqueur.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/dholl-puri-cari-gros-pois-mauritius</loc>
     <lastmod>2026-09-07</lastmod>
     <changefreq>weekly</changefreq>
@@ -3720,11 +3500,11 @@
   </url>
   <url>
     <loc>https://www.ladhaquest.com/recipe/djagacida-cape-verde</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/djagacida-cape-verde.jpg</image:loc>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/djagacida-cape-verde-auth-v1.jpg</image:loc>
       <image:title>Djagacida</image:title>
       <image:caption>Djagacida — Cape Verde — Chicken-rice one-pot.</image:caption>
     </image:image>
@@ -3760,17 +3540,6 @@
       <image:loc>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQt8BncJnBChbdhm2H4IyENVQXaxqU6TUDbZc2-nQ3Zfqu37nuLjpnNUgs&amp;s=10</image:loc>
       <image:title>Djenkoumé</image:title>
       <image:caption>Djenkoumé — Benin — Cornmeal cooked in a light tomato-palm oil sauce — Benin&apos;s everyday corn porridge.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/djenkoume-togo-togo</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/djenkoum-togo-togo.jpg</image:loc>
-      <image:title>Djenkoumé Togo</image:title>
-      <image:caption>Djenkoumé Togo — Togo — Tomato cornmeal loaf.</image:caption>
     </image:image>
   </url>
   <url>
@@ -4039,11 +3808,11 @@
   </url>
   <url>
     <loc>https://www.ladhaquest.com/recipe/dundu-da-yaji-niger</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/dundu-da-yaji-niger.jpg</image:loc>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/dundu-da-yaji-niger-auth-v1.jpg</image:loc>
       <image:title>Dundu da Yaji</image:title>
       <image:caption>Dundu da Yaji — Niger — Yam sticks with yaji spice.</image:caption>
     </image:image>
@@ -4665,28 +4434,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/feijao-com-oleo-de-palma-angola</loc>
-    <lastmod>2026-07-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&amp;fit=crop&amp;w=800&amp;q=80&amp;sig=89</image:loc>
-      <image:title>Feijão com Oleo de Palma</image:title>
-      <image:caption>Feijão com Oleo de Palma — Angola — A simple yet flavorful dish of beans stewed in red palm oil with onion and garlic, a foundational Angolan staple.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/feijoada-de-bijagos-guinea-bissau</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/feijoada-de-bijag-s-guinea-bissau.jpg</image:loc>
-      <image:title>Feijoada de Bijagós</image:title>
-      <image:caption>Feijoada de Bijagós — Guinea-Bissau — Bean stew with smoked fish.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/feijoada-tropical-sao-tome-and-principe</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -4863,17 +4610,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/frango-a-cabidela-santomense-sao-tome-and-principe</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://images.unsplash.com/photo-1518492104633-130d0cc84637?auto=format&amp;fit=crop&amp;w=1200&amp;q=80</image:loc>
-      <image:title>Frango à Cabidela Santomense</image:title>
-      <image:caption>Frango à Cabidela Santomense — Sao Tome and Principe — Chicken cooked with blood and vinegar.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/frango-a-cafreal-mozambique</loc>
     <lastmod>2026-07-23</lastmod>
     <changefreq>weekly</changefreq>
@@ -4992,28 +4728,6 @@
       <image:loc>https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&amp;fit=crop&amp;w=800&amp;q=80&amp;sig=24</image:loc>
       <image:title>Frikkadel</image:title>
       <image:caption>Frikkadel — South Africa — Traditional South African meatballs, often slightly flattened, seasoned with nutmeg and onion, and pan-fried or baked.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/fritter-de-nere-benin</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/fritter-de-n-r-benin.jpg</image:loc>
-      <image:title>Fritter de Néré</image:title>
-      <image:caption>Fritter de Néré — Benin — Locust-bean fritters.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/fruta-pao-assada-sao-tome-and-principe</loc>
-    <lastmod>2026-07-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://images.unsplash.com/photo-1470549638415-0a0755be0619?auto=format&amp;fit=crop&amp;w=1200&amp;q=80</image:loc>
-      <image:title>Fruta-Pão Assada</image:title>
-      <image:caption>Fruta-Pão Assada — Sao Tome and Principe — Ember-roasted breadfruit.</image:caption>
     </image:image>
   </url>
   <url>
@@ -5809,17 +5523,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/gruner-spargel-namibia</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/gr-ner-spargel-namibia.jpg</image:loc>
-      <image:title>Grüner Spargel</image:title>
-      <image:caption>Grüner Spargel — Namibia — Green asparagus, a famed seasonal export from Namibia, often eaten simply boiled with hollandaise sauce or butter.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/guinea-fowl-stew-guinea</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -6074,11 +5777,11 @@
   </url>
   <url>
     <loc>https://www.ladhaquest.com/recipe/hura-da-gurasa-niger</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/hura-da-gurasa-niger.jpg</image:loc>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/hura-da-gurasa-niger-auth-v1.jpg</image:loc>
       <image:title>Hura da Gurasa</image:title>
       <image:caption>Hura da Gurasa — Niger — Sour porridge with millet cakes.</image:caption>
     </image:image>
@@ -7360,17 +7063,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/kokonte-togo</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/kokont-togo.jpg</image:loc>
-      <image:title>Kokonté</image:title>
-      <image:caption>Kokonté — Togo — Dried-cassava staple.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/koliko-c-te-d-ivoire</loc>
     <lastmod>2026-08-06</lastmod>
     <changefreq>weekly</changefreq>
@@ -7599,17 +7291,6 @@
       <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/kuku-paka-tanzania.jpg</image:loc>
       <image:title>Kuku Paka</image:title>
       <image:caption>Kuku Paka — Tanzania — Chicken in coconut curry, especially famous along the Swahili coast.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/kuli-kuli-beninois-benin</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/kuli-kuli-b-ninois-benin.jpg</image:loc>
-      <image:title>Kuli-Kuli Béninois</image:title>
-      <image:caption>Kuli-Kuli Béninois — Benin — Peanut sticks.</image:caption>
     </image:image>
   </url>
   <url>
@@ -8138,17 +7819,6 @@
       <image:loc>https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Cattle_and_sheep_feet_from_Souk_Jmiaa_in_Casablanca_15.jpg/1280px-Cattle_and_sheep_feet_from_Souk_Jmiaa_in_Casablanca_15.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</image:loc>
       <image:title>Loubia</image:title>
       <image:caption>Loubia — Morocco — White beans stewed with tomato, garlic, cumin and paprika, a daily staple eaten with bread.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/luderitz-oysters-namibia</loc>
-    <lastmod>2026-07-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://images.unsplash.com/photo-1632789395770-20e6f63be806?auto=format&amp;fit=crop&amp;w=800&amp;q=80&amp;sig=104</image:loc>
-      <image:title>Lüderitz Oysters</image:title>
-      <image:caption>Lüderitz Oysters — Namibia — Plump and briny oysters cultivated in the cold, nutrient-rich Benguela current at Lüderitz.</image:caption>
     </image:image>
   </url>
   <url>
@@ -8967,7 +8637,7 @@
   </url>
   <url>
     <loc>https://www.ladhaquest.com/recipe/mchemsho-tanzania</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -8978,7 +8648,7 @@
   </url>
   <url>
     <loc>https://www.ladhaquest.com/recipe/mchuzi-biringani-tanzania</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -9000,7 +8670,7 @@
   </url>
   <url>
     <loc>https://www.ladhaquest.com/recipe/mchuzi-wa-samaki-tanzania</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -11199,17 +10869,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/paozinho-mozambique</loc>
-    <lastmod>2026-07-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&amp;fit=crop&amp;w=800&amp;q=80&amp;sig=68</image:loc>
-      <image:title>Pãozinho</image:title>
-      <image:caption>Pãozinho — Mozambique — Classic Portuguese-style white bread rolls with a crispy crust and soft interior, a legacy of colonial times.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/pap-south-africa</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -11431,7 +11090,7 @@
   </url>
   <url>
     <loc>https://www.ladhaquest.com/recipe/pilau-tanzania</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -11584,39 +11243,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/poisson-a-la-sauce-coco-comoros</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/poisson-la-sauce-coco-comoros.jpg</image:loc>
-      <image:title>Poisson à la Sauce Coco</image:title>
-      <image:caption>Poisson à la Sauce Coco — Comoros — Fish in coconut sauce.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/poisson-braise-conakry-guinea</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/poisson-brais-conakry-guinea.jpg</image:loc>
-      <image:title>Poisson Braisé Conakry</image:title>
-      <image:caption>Poisson Braisé Conakry — Guinea — Grilled stuffed fish.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/poisson-sale-aux-bananes-gabon</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/poisson-sal-aux-bananes-gabon.jpg</image:loc>
-      <image:title>Poisson Salé aux Bananes</image:title>
-      <image:caption>Poisson Salé aux Bananes — Gabon — Salted fish with plantains.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/pondu-drc</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -11683,50 +11309,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/poulet-a-la-moambe-centrafricain-central-african-republic</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/poulet-la-moamb-centrafricain-central-african-republic.jpg</image:loc>
-      <image:title>Poulet à la Moambé Centrafricain</image:title>
-      <image:caption>Poulet à la Moambé Centrafricain — Central African Republic — Palm-butter chicken.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/poulet-a-la-nyembwe-congo-republic-of-the-congo</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/poulet-la-nyembwe-congo-republic-of-the-congo.jpg</image:loc>
-      <image:title>Poulet à la Nyembwe Congo</image:title>
-      <image:caption>Poulet à la Nyembwe Congo — Republic of the Congo — Palm-butter chicken.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/poulet-a-la-vanille-comorien-comoros</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/poulet-la-vanille-comorien-comoros.jpg</image:loc>
-      <image:title>Poulet à la Vanille Comorien</image:title>
-      <image:caption>Poulet à la Vanille Comorien — Comoros — Vanilla-scented chicken.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/poulet-a-larachide-tchadien-chad</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/poulet-larachide-tchadien-chad.jpg</image:loc>
-      <image:title>Poulet à l&apos;Arachide Tchadien</image:title>
-      <image:caption>Poulet à l&apos;Arachide Tchadien — Chad — Chicken peanut stew.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/poulet-au-nyembwe-gabon-gabon</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
@@ -11779,17 +11361,6 @@
       <image:loc>https://images.unsplash.com/photo-1520072959219-c595dc870360?w=800&amp;q=80&amp;auto=format</image:loc>
       <image:title>Poulet DG</image:title>
       <image:caption>Poulet DG — Cameroon — Fried chicken with plantains, vegetables, and spices in a rich tomato sauce.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/poulet-kedjenou-guinee-guinea</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/poulet-kedjenou-guin-e-guinea.jpg</image:loc>
-      <image:title>Poulet Kedjenou Guinée</image:title>
-      <image:caption>Poulet Kedjenou Guinée — Guinea — Sealed-pot chicken.</image:caption>
     </image:image>
   </url>
   <url>
@@ -11881,17 +11452,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/prego-no-pao-mozambique</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://static.wixstatic.com/media/3c6599_d78c430659f545faa9626fca4c987d44~mv2.jpg/v1/fill/w_569,h_720,al_c,q_85/3c6599_d78c430659f545faa9626fca4c987d44~mv2.jpg</image:loc>
-      <image:title>Prego no Pão</image:title>
-      <image:caption>Prego no Pão — Mozambique — A steak roll, featuring a minute steak marinated in garlic and wine, served in a crusty pãozinho roll.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/preserved-lemons</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
@@ -11969,17 +11529,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/pure-de-platano-verde-equatorial-guinea</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/pur-de-pl-tano-verde-equatorial-guinea.jpg</image:loc>
-      <image:title>Puré de Plátano Verde</image:title>
-      <image:caption>Puré de Plátano Verde — Equatorial Guinea — Green-plantain mash.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/purr-south-sudan</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
@@ -12014,7 +11563,7 @@
   </url>
   <url>
     <loc>https://www.ladhaquest.com/recipe/pweza-wa-nazi-tanzania</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -12772,17 +12321,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/sauce-feuille-guinee-guinea</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/sauce-feuille-guin-e-guinea.jpg</image:loc>
-      <image:title>Sauce Feuille Guinée</image:title>
-      <image:caption>Sauce Feuille Guinée — Guinea — Sweet-potato-leaf stew.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/sauce-gombo-burkina-faso</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -13077,17 +12615,6 @@
       <image:loc>https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Swaziland-_la_cuisine_du_Shaman_Zoulou_%28_ZULU_SHAMAN.jpg/1280px-Swaziland-_la_cuisine_du_Shaman_Zoulou_%28_ZULU_SHAMAN.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</image:loc>
       <image:title>Sidvudvu</image:title>
       <image:caption>Sidvudvu — Eswatini — Comfort porridge.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/siga-guinea-bissau</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/sig-guinea-bissau.jpg</image:loc>
-      <image:title>Sigá</image:title>
-      <image:caption>Sigá — Guinea-Bissau — Rice with mangrove oysters.</image:caption>
     </image:image>
   </url>
   <url>
@@ -13994,7 +13521,7 @@
   </url>
   <url>
     <loc>https://www.ladhaquest.com/recipe/tangawizi-tanzania</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -14257,17 +13784,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/thiere-mauritanien-mauritania</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/thier-mauritanien-mauritania.jpg</image:loc>
-      <image:title>Thieré Mauritanien</image:title>
-      <image:caption>Thieré Mauritanien — Mauritania — Millet couscous with dried camel.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/thierry-senegal</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
@@ -14353,17 +13869,6 @@
       <image:loc>https://images.unsplash.com/photo-1574484284002-952d92456975?w=800&amp;q=80&amp;auto=format&amp;fit=crop</image:loc>
       <image:title>Tihlo</image:title>
       <image:caption>Tihlo — Eritrea — Barley dough balls served in a spiced meat sauce, eaten with a toothpick.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/tilapia-a-la-vanille-madagascar</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&amp;fit=crop&amp;w=800&amp;q=80&amp;sig=170</image:loc>
-      <image:title>Tilapia à la Vanille</image:title>
-      <image:caption>Tilapia à la Vanille — Madagascar — Tilapia in vanilla and white wine cream sauce.</image:caption>
     </image:image>
   </url>
   <url>
@@ -14885,7 +14390,7 @@
   </url>
   <url>
     <loc>https://www.ladhaquest.com/recipe/urojo-mix-zanzibar-stonetown</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -14907,7 +14412,7 @@
   </url>
   <url>
     <loc>https://www.ladhaquest.com/recipe/urojo-zanzibar-mix-tanzania</loc>
-    <lastmod>2026-11-07</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -15017,7 +14522,7 @@
   </url>
   <url>
     <loc>https://www.ladhaquest.com/recipe/vitumbua-tanzania</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -15321,17 +14826,6 @@
       <image:loc>https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Alapere_Community_Lagos_Nigeria-_%2851%29.jpg/1280px-Alapere_Community_Lagos_Nigeria-_%2851%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</image:loc>
       <image:title>Yam Pottage</image:title>
       <image:caption>Yam Pottage — Nigeria — Asaro - chunky yam pieces simmered in a rich pepper and palm oil sauce with smoked fish, a satisfying Nigerian lunch.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/yassa-beninois-benin</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/yassa-b-ninois-benin.jpg</image:loc>
-      <image:title>Yassa Béninois</image:title>
-      <image:caption>Yassa Béninois — Benin — Lemon-onion chicken.</image:caption>
     </image:image>
   </url>
   <url>

@@ -1,5 +1,5 @@
 {
-  "note": "Full playbook JSON was provided in chat 2026-12-08. This stub points operators at Sprint 0 execution status.",
+  "note": "Full playbook JSON was provided in chat 2026-12-08. This stub points operators at Sprint 0+ execution status.",
   "site": "https://www.ladhaquest.com",
   "executed_in_repo": [
     "R0-1 analytics tag injection behind consent (VITE_GTM_ID / VITE_GA_MEASUREMENT_ID / VITE_PLAUSIBLE_DOMAIN)",
@@ -15,8 +15,11 @@
     "T-A2 non-ASCII recipe URLs 301 to ASCII canonicals (46 pairs); sitemap + nginx updated",
     "T-C1 Nigeria/Ghana/West Africa hub title+start-here+shop-abroad pass",
     "R0-1 GTM-WJT5WCDB + GA4 G-82JR8W491W defaults behind consent",
-    "T-C1 remaining priority hubs: Kenya, Ethiopia, SA, Egypt, Senegal, Tanzania, Morocco, Zambia",
-    "U-2 Cook Mode metric/US toggle + checklist persistence + 0.5x–4x servings"
+    "T-C1 / R2-1 all 10 priority country seoPillar pages: NG, GH, KE, ET, ZA, EG, SN, TZ, MA, ZM",
+    "U-2 Cook Mode metric/US toggle + checklist persistence + 0.5x–4x servings",
+    "T-E2 / R4-5 public/llms.txt + robots note for AI citation preference",
+    "R2-2 /corrections policy page + provenance + footer links",
+    "R3-1 / R-4 /passport UI for Cook Mode stamps (noindex; account menu + footer)"
   ],
   "requires_ops": [
     "GTM-WJT5WCDB and GA4 G-82JR8W491W load after analytics consent; set VITE_GTM_ID or VITE_GA_MEASUREMENT_ID only to override",
@@ -24,6 +27,9 @@
     "Apply supabase migration 20261208120000_growth_url_redirects_and_slug_unique.sql",
     "Rename remaining orphan *-egypt-mina recipe slugs in DB to stripped bases, then expand alias redirects",
     "Optionally rename non-ASCII recipe.slug rows in DB to ASCII winners (URLs already 301)",
-    "Re-submit sitemaps in GSC after deploy"
+    "Re-submit sitemaps in GSC after deploy",
+    "Wire ESP for welcome/lifecycle email series (R1-5 / R-3)",
+    "A/B holdout instrumentation for title tests (R1-1 / T-B1)",
+    "fr/ar/pt + hreflang programme (R2-3 / T-D1) when localisation budget opens"
   ]
 }

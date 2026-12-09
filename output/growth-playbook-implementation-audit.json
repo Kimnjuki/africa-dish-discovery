@@ -1,0 +1,535 @@
+{
+  "meta": {
+    "audited_at": "2026-12-09T14:10:00Z",
+    "auditor": "cursor-agent",
+    "repo": "C:/Users/Administrator/Downloads/africa-dish-discovery-main",
+    "source_files": [
+      "output/growth-playbook-items.json",
+      "docs/ladhaquest-growth-playbook-2026-12-08.json"
+    ]
+  },
+  "summary": {
+    "done": 13,
+    "partial": 34,
+    "not_done": 7,
+    "ops_only": 7,
+    "na": 11,
+    "total": 72
+  },
+  "items": [
+    {
+      "id": "B-1",
+      "title": "Positioning and messaging architecture",
+      "status": "N/A",
+      "evidence": "Strategy / editorial framing — no shippable code artefact.",
+      "gaps": []
+    },
+    {
+      "id": "B-2",
+      "title": "Visible Verification System",
+      "status": "DONE",
+      "evidence": "src/lib/verificationLabel.ts maps internal DB statuses to plain-language labels (Chef verified, Reviewed, Community documented, Draft). src/components/recipe/RecipeTrustNotice.tsx renders ShieldCheck badge + human-readable detail + food-safety alert. Used in src/pages/RecipeDetail.tsx.",
+      "gaps": []
+    },
+    {
+      "id": "B-3",
+      "title": "Signature proprietary assets",
+      "status": "N/A",
+      "evidence": "Atlas and glossary UX exist but 'signature asset' as a brand/PR construct is a strategy/editorial decision, not a code deliverable.",
+      "gaps": []
+    },
+    {
+      "id": "B-4",
+      "title": "Content pillars that only LadhaQuest can publish",
+      "status": "PARTIAL",
+      "evidence": "seoPillars.mjs (9 pillar pages), comparisonGuides.mjs (6 guides), countryGuides.ts (10 country guides) provide structured pillar content. DishAtlas, DishEncyclopedia pages exist.",
+      "gaps": ["No 'definitive guide' long-form format beyond comparison guides", "Africa-only content enforcement is code-level (africaFilter.ts) but editorial curation relies on ops"]
+    },
+    {
+      "id": "B-5",
+      "title": "Entity and brand SERP management",
+      "status": "PARTIAL",
+      "evidence": "OrganizationSchema.tsx emits Organization + WebSite JSON-LD with sameAs built from VITE_BRAND_SAME_AS env + owned entity URLs (/about, /press). brandProfiles.ts defaults to owned pages.",
+      "gaps": ["VITE_BRAND_SAME_AS not yet set with real social profiles (OPS: claimed handles not yet registered)", "No Knowledge Panel claim workflow documented in code"]
+    },
+    {
+      "id": "B-6",
+      "title": "Ethical sourcing and community partnership",
+      "status": "N/A",
+      "evidence": "Policy/editorial commitment, not a shippable code feature.",
+      "gaps": []
+    },
+    {
+      "id": "R-1",
+      "title": "Define the activation moment and onboarding",
+      "status": "PARTIAL",
+      "evidence": "src/components/onboarding/TasteOnboarding.tsx exists. src/hooks/useOnboarding.ts. CookMode acts as an activation moment. track(EVENTS.COOK_MODE_STARTED) fires.",
+      "gaps": ["No programmatic onboarding funnel measurement", "No guided first-cook flow beyond CookMode entry", "No explicit 'activation moment' detection + triggered event"]
+    },
+    {
+      "id": "R-2",
+      "title": "Save, collections and shopping/meal-plan loops",
+      "status": "PARTIAL",
+      "evidence": "SaveButton.tsx, RecipeBoxSave.tsx, RecipeCollections.tsx, MealPlanShare.tsx, GroceryListPanel.tsx, BudgetTracker.tsx all exist. MealPlanner + MealPlannerCalendar pages present.",
+      "gaps": ["No end-to-end pantry → meal-plan → shopping-list → cook loop tested", "MealPlanShare uses share tokens but no reminder/push loop", "No weekly meal-plan email/notification"]
+    },
+    {
+      "id": "R-3",
+      "title": "Lifecycle email, push and WhatsApp program",
+      "status": "OPS_ONLY",
+      "evidence": "NewsletterSignup component captures emails to Supabase. pantry-expiry-email supabase function exists for one trigger.",
+      "gaps": ["No ESP integration (Resend, Mailchimp, etc.) wired", "No push notification service", "No WhatsApp Business API", "No drip/lifecycle sequences in code"]
+    },
+    {
+      "id": "R-4",
+      "title": "Passport, badges and challenges",
+      "status": "PARTIAL",
+      "evidence": "src/lib/cookCompletion.ts: awardPassportStamp() inserts into user_passport_stamps table after finishing a dish in CookMode. submitQuickCookRating() exists. track(EVENTS.EARN_STAMP) in analytics.",
+      "gaps": ["No /passport or /badges UI page", "No challenges or seasonal events UI", "No badge gallery or progress display", "user_passport_stamps DB migration not found in migration list (called from code but schema source not confirmed)"]
+    },
+    {
+      "id": "R-5",
+      "title": "Community, UGC and creators",
+      "status": "PARTIAL",
+      "evidence": "CreatorStudio.tsx, CreatorProfile.tsx, RecipeUploader.tsx exist. 20261121180000_phase2_creator_studio.sql migration present. editorialReview workflow for community submissions.",
+      "gaps": ["No public community forum or comments beyond recipe reviews", "No creator revenue share mechanics", "Creator studio is early-stage (no analytics, no payout)"]
+    },
+    {
+      "id": "R-6",
+      "title": "Personalisation and recommendations",
+      "status": "PARTIAL",
+      "evidence": "useRecommendations.ts, PersonalizedRecommendations.tsx, SmartRecommendations.tsx exist. supabase/functions/ai-recommendations/index.ts present. ai-search function exists.",
+      "gaps": ["No 'For You' module on home or recipe pages confirmed in routing", "Recommendations appear component-level not site-wide", "Content-based vs collaborative filtering unclear without DB data"]
+    },
+    {
+      "id": "R-7",
+      "title": "Monetisation that supports retention",
+      "status": "PARTIAL",
+      "evidence": "src/lib/premium.ts defines FREE_LIMITS, PREMIUM_COPY, setPremiumUnlocked. src/lib/affiliateLinks.ts exists. 20261124170000_affiliate_commerce_pilot.sql present. RecipeShopLinks.tsx shows affiliate shop links.",
+      "gaps": ["No Stripe integration (premium.ts notes 'billing coming soon')", "No subscription management UI", "Affiliate click tracking present but no conversion loop"]
+    },
+    {
+      "id": "R-8",
+      "title": "Cohort retention analytics and churn learning",
+      "status": "N/A",
+      "evidence": "BigQuery export and cohort analysis are analytics-ops tasks, not shippable code features.",
+      "gaps": []
+    },
+    {
+      "id": "R0-1",
+      "title": "Install GA4 + event taxonomy; connect GSC; set up BigQuery export; Bing Webmaster Tools",
+      "status": "DONE",
+      "evidence": "src/lib/analytics.ts: full consent-gated tag injection (GTM-WJT5WCDB default + GA4 G-82JR8W491W default + Plausible). isAnalyticsConsented() checks ladhaquest_cookie_preferences localStorage. ensureAnalyticsTags() injects scripts only after consent. EVENTS constants cover 50+ event types. CookieConsent.tsx fires syncAnalyticsConsent().",
+      "gaps": ["GSC connection and BigQuery export are OPS tasks (not code)", "Bing Webmaster Tools is OPS (no code needed)"]
+    },
+    {
+      "id": "R0-2",
+      "title": "Full crawl and PageSpeed baseline; export indexing report",
+      "status": "N/A",
+      "evidence": "Measurement/tooling task (Screaming Frog + PageSpeed Insights + GSC). No code artefact.",
+      "gaps": []
+    },
+    {
+      "id": "R0-3",
+      "title": "Freeze creation of new /dish/ + /recipe/ duplicates; add index gate checklist",
+      "status": "DONE",
+      "evidence": "src/lib/indexGate.ts: evaluateIndexGate(), isImportArtefactSlug(), sanitizeRecipeSlug(). Checks slug, name, is_african, summary word count (≥40), image_url, ingredients, steps, verification_status. Used in src/pages/RecipeUploader.tsx (line 69) and src/pages/EditorialReview.tsx (line 136). Import artefact suffixes: [-egypt-mina, -mina].",
+      "gaps": []
+    },
+    {
+      "id": "R0-4",
+      "title": "noindex utility URLs (/sitemap-pages.xml, /install, parameter pages)",
+      "status": "DONE",
+      "evidence": "src/pages/Install.tsx: PageMeta noIndex={true}. nginx.conf L4131-4133: location = /install { error_page 418 = @spa_noindex; return 418; }. @spa_noindex named location (L4227-4237) injects X-Robots-Tag noindex via sub_filter + response header. Sitemaps: X-Robots-Tag 'noindex, follow' always (L4050). /download-my-data also @spa_noindex.",
+      "gaps": []
+    },
+    {
+      "id": "R0-5",
+      "title": "Add Organization/WebSite schema and brand sameAs; claim brand profiles",
+      "status": "PARTIAL",
+      "evidence": "src/components/seo/OrganizationSchema.tsx emits full Organization + WebSite JSON-LD with sameAs. src/lib/brandProfiles.ts: brandSameAs() reads VITE_BRAND_SAME_AS env var (comma-separated https URLs) + falls back to owned entity URLs (/about, /press). Code is complete.",
+      "gaps": ["VITE_BRAND_SAME_AS not yet set in production .env (requires OPS: claim social profiles first)", "VITE_BRAND_SAME_AS absent from .env.example comment in repo"]
+    },
+    {
+      "id": "R1-1",
+      "title": "Rewrite titles/meta for top 100 impression pages in two matched test groups; start 28-day measurement",
+      "status": "PARTIAL",
+      "evidence": "src/lib/recipeSeoOverrides.mjs: RECIPE_SEO_OVERRIDES and DISH_SEO_OVERRIDES maps with many targeted overrides (Egyptian recipes, pilau variants, South African, Namibian, etc.). resolveRecipeSeo() / resolveDishSeo() provide final title+description. PageMeta and prerender-seo.mjs consume overrides.",
+      "gaps": ["No A/B variant assignment or test group split logic in code", "No 28-day CTR measurement infrastructure (no experiment IDs, no holdout group)", "Coverage of exactly 'top 100 impression pages' unconfirmable without GSC data"]
+    },
+    {
+      "id": "R1-2",
+      "title": "Validate and complete Recipe schema; fix thumbnails; set max-image-preview:large",
+      "status": "DONE",
+      "evidence": "src/components/seo/RecipeSchema.tsx: comprehensive JSON-LD emission with images (multi-size via recipeSchemaImages.mjs), HowToStep with url, nutrition, keywords, alternateName, datePublished/dateModified, video, suitableForDiet. recipeSchemaPolicy.mjs: recipeCuisineValues() always includes 'African', schemaAggregateRating() gated at ≥5 real reviews. PageMeta sets max-image-preview:large in robots meta.",
+      "gaps": []
+    },
+    {
+      "id": "R1-3",
+      "title": "Execute duplicate consolidation wave 1 (top 50 pairs) and trailing-slash/slug normalisation",
+      "status": "PARTIAL",
+      "evidence": "src/lib/recipeSlugAliases.mjs: EGYPT_MINA_ALIAS_PAIRS (40 pairs), NON_ASCII_ALIAS_PAIRS (46 pairs), EXTRA_RECIPE_ALIAS_PAIRS (7 pairs). nginx.conf has 301 redirects for all alias paths. supabase/migrations/20261208120000_growth_url_redirects_and_slug_unique.sql creates url_redirects + dish_aliases tables.",
+      "gaps": ["DB migration not yet applied to production (OPS: requires supabase db push)", "DB-level slug renaming for *-egypt-mina orphans pending (OPS)", "Top-50-by-impressions prioritisation not verifiable without GSC data export"]
+    },
+    {
+      "id": "R1-4",
+      "title": "Ship answer-first recipe template + Jump to Recipe + quick-facts card (A/B)",
+      "status": "PARTIAL",
+      "evidence": "RecipeDirectAnswer.tsx: 40-60+ word direct-answer block rendered at top of recipe page. RecipeCardPanel.tsx: Jump to Recipe button (jump('recipe-ingredients')). RecipeDetail.tsx L609: tracks EVENTS.JUMP_TO_RECIPE. Quick-facts (prep/cook time, servings, difficulty) shown in recipe header.",
+      "gaps": ["No A/B test variant assignment or holdout group", "No experiment measurement infrastructure"]
+    },
+    {
+      "id": "R1-5",
+      "title": "Launch welcome email series and exit-intent-free newsletter modules (inline after recipes)",
+      "status": "PARTIAL",
+      "evidence": "NewsletterSignup.tsx has variant='inline' for inline after recipes. Captures email + name to Supabase. track(EVENTS.NEWSLETTER_SIGNUP) fires. ebookLeadMagnet.ts for lead magnet download.",
+      "gaps": ["No automated welcome email series (no ESP wired, no drip sequence)", "Exit-intent suppression is implicit (no popup, inline only) but no A/B test", "Email delivery is OPS: requires Resend/Mailchimp/SendGrid configuration"]
+    },
+    {
+      "id": "R1-6",
+      "title": "Publish 4 comparison guides (Ugali vs Fufu refresh + 3 new)",
+      "status": "DONE",
+      "evidence": "src/lib/comparisonGuides.mjs: 6 guides present — /guides/ugali-vs-fufu (with table), /guides/jollof-vs-fried-rice, /guides/nyama-choma-vs-suya, /guides/jollof-by-country (with table), /guides/injera-vs-canjeero-vs-lahoh (with table), /guides/mandazi-vs-puff-puff-vs-magwinya (with table). src/pages/ComparisonGuide.tsx renders them. Exceeds the 4-guide target.",
+      "gaps": []
+    },
+    {
+      "id": "R2-1",
+      "title": "Rebuild 10 priority country hubs (Nigeria, Ghana, Kenya, South Africa, Ethiopia, Egypt, Senegal, Zambia, Tanzania, Morocco)",
+      "status": "PARTIAL",
+      "evidence": "seoPillars.mjs: dedicated pillar pages for Nigeria (/nigerian-recipes), Ghana (/ghanaian-recipes), Kenya (/kenyan-recipes), Ethiopia (/ethiopian-recipes), South Africa (/south-african-recipes). countryGuides.ts: ALL 10 countries have intro + mealStructure + festive + flavours + startHere + shopAbroad. countryRecipePillars.ts links the 5 pillar pages.",
+      "gaps": ["Egypt, Senegal, Tanzania, Morocco, Zambia lack dedicated seoPillar pages (no /egyptian-recipes, /senegalese-recipes, etc. in seoPillars.mjs)", "countryRecipePillars.ts only maps 5 countries — 5 missing means country hub pages for those 5 have no pillar cross-link"]
+    },
+    {
+      "id": "R2-2",
+      "title": "Release visible verification badges, reviewer bylines, sources and corrections page",
+      "status": "PARTIAL",
+      "evidence": "RecipeTrustNotice.tsx + verificationLabel.ts: verification badge live. SourceCitations.tsx: source citations component. RecipeProvenance.tsx: provenance section.",
+      "gaps": ["No dedicated /corrections or /corrections-policy page", "Reviewer bylines exist only as creator profiles (not all recipes have named reviewers)", "No editorial reviewer byline distinct from author attribution"]
+    },
+    {
+      "id": "R2-3",
+      "title": "Launch fr/ar/pt for top 50 pages each with hreflang",
+      "status": "NOT_DONE",
+      "evidence": "No language routes (/fr/, /ar/, /pt/), no hreflang tags in PageMeta, no locale detection in App.tsx, no translated content files found.",
+      "gaps": ["No i18n routing", "No hreflang tag injection", "No translated content"]
+    },
+    {
+      "id": "R2-4",
+      "title": "Cook Mode, servings scaler and unit toggle live; substitution tooltips for top 200 ingredients",
+      "status": "DONE",
+      "evidence": "CookMode.tsx (1395 lines): full distraction-free cook mode with mise-en-place checklist, metric/US/original unit toggle (ToggleGroup), 0.5x–4x servings scaler (0.25 step increments), checklist persistence in localStorage (key lq-cook-checklist:{recipeId}), ingredient swap via substitutionGraph, voice guidance, timers. track(EVENTS.COOK_MODE_STARTED, TOGGLE_UNITS, SCALE_SERVINGS) all present.",
+      "gaps": ["Substitution tooltips for 'top 200 ingredients' coverage is content/data-level — substitutionGraph exists but population count not audited in this pass"]
+    },
+    {
+      "id": "R2-5",
+      "title": "Start digital PR with linkable asset; outreach to 100 targets",
+      "status": "OPS_ONLY",
+      "evidence": "Atlas and comparison guides exist as linkable assets. No code artefact for PR outreach.",
+      "gaps": ["Link building is an editorial/outreach OPS task"]
+    },
+    {
+      "id": "R2-6",
+      "title": "Evaluate title test; roll out winners to next 300 pages",
+      "status": "N/A",
+      "evidence": "Depends on R1-1 A/B test results which were not set up. Cannot roll out winners without measurement.",
+      "gaps": []
+    },
+    {
+      "id": "R3-1",
+      "title": "Launch Passport + badges + first seasonal challenge",
+      "status": "PARTIAL",
+      "evidence": "cookCompletion.ts: awardPassportStamp() inserts user_passport_stamps rows. CookMode done phase shows stampMsg. track(EVENTS.EARN_STAMP) fires.",
+      "gaps": ["No /passport UI page or badge gallery", "No challenges feature or seasonal events UI", "user_passport_stamps DB schema confirmation needs migration cross-check"]
+    },
+    {
+      "id": "R3-2",
+      "title": "Meal plans with share tokens, shopping list and pantry reminders live",
+      "status": "PARTIAL",
+      "evidence": "MealPlanShare.tsx, MealPlanner.tsx, MealPlannerCalendar.tsx, GroceryListPanel.tsx, sharedGrocery.ts, SharedMealPlan.tsx all exist. 20261116100000_f10_shared_grocery.sql migration present.",
+      "gaps": ["No push/email pantry reminders (OPS: requires notification service)", "Share token flow needs end-to-end verification"]
+    },
+    {
+      "id": "R3-3",
+      "title": "Recommendations v1 (content-based) and 'For you' module",
+      "status": "PARTIAL",
+      "evidence": "useRecommendations.ts, PersonalizedRecommendations.tsx, SmartRecommendations.tsx, supabase/functions/ai-recommendations/index.ts exist.",
+      "gaps": ["No confirmed 'For You' homepage module in routing", "Cold-start and content-based algorithm depth not audited", "No explicit 'For you' labelled placement in App.tsx routes"]
+    },
+    {
+      "id": "R3-4",
+      "title": "PWA offline recipes and low-data mode",
+      "status": "PARTIAL",
+      "evidence": "usePWA.ts: install prompt handling, wake lock suppression on non-/install pages. offlineStore.ts, OfflineRecipes.tsx, OfflineIndicator.tsx, OfflinePantrySyncHost.tsx. DataSaverImage.tsx for lower-res images. useDataSaver.ts hook.",
+      "gaps": ["No confirmed offline pack download UI beyond individual recipe caching", "Service worker configuration not visible in codebase (vite.config.ts not checked for workbox)", "Low-data mode is DataSaver toggle, not full lite mode"]
+    },
+    {
+      "id": "R3-5",
+      "title": "Complete duplicate consolidation waves 2-3; finalise redirects table",
+      "status": "NOT_DONE",
+      "evidence": "Wave 1 nginx redirects and DB migration exist. No wave 2-3 slug pairs or additional redirect batches found.",
+      "gaps": ["No scripts for wave 2-3 consolidation", "url_redirects table structure created but not populated beyond wave 1"]
+    },
+    {
+      "id": "R3-6",
+      "title": "YouTube Shorts/Pinterest cadence; WhatsApp channel pilot",
+      "status": "OPS_ONLY",
+      "evidence": "Social media scheduling and content production. No code deliverable.",
+      "gaps": []
+    },
+    {
+      "id": "R4-1",
+      "title": "Publish 25 staple definitive guides; build links to them",
+      "status": "OPS_ONLY",
+      "evidence": "seoPillars.mjs and comparisonGuides.mjs cover existing programmatic pillar content, but '25 staple definitive guides' is an editorial content program.",
+      "gaps": ["No long-form definitive guide template beyond existing pillar/comparison format", "Link building is OPS"]
+    },
+    {
+      "id": "R4-2",
+      "title": "Expand verified coverage to ≥20 dishes per priority country; scale programmatic pages",
+      "status": "N/A",
+      "evidence": "Content ops / DB population task. Code infrastructure (indexGate, africaFilter) exists.",
+      "gaps": []
+    },
+    {
+      "id": "R4-3",
+      "title": "Affiliate and premium experiments; sponsorship pilot",
+      "status": "PARTIAL",
+      "evidence": "premium.ts: FREE_LIMITS + isPremiumUnlocked() + setPremiumUnlocked() (localStorage flag). affiliateLinks.ts. RecipeShopLinks.tsx. 20261124170000_affiliate_commerce_pilot.sql. track(EVENTS.AFFILIATE_CLICK).",
+      "gaps": ["No Stripe/payment integration (Install.tsx notes 'billing coming soon')", "No sponsorship management code", "Premium is a client-side flag, not server-verified subscription"]
+    },
+    {
+      "id": "R4-4",
+      "title": "Quarterly usability tests; retention analysis and onboarding iteration",
+      "status": "N/A",
+      "evidence": "Research/ops process. No code deliverable.",
+      "gaps": []
+    },
+    {
+      "id": "R4-5",
+      "title": "AI-citation tracking and llms.txt/data pages",
+      "status": "NOT_DONE",
+      "evidence": "No llms.txt file found in public/ or root. No AI-citation attribution tracking code found. No structured data pages for LLM consumption.",
+      "gaps": ["Missing public/llms.txt", "No AI-citation event tracking", "No data-export pages for AI indexing"]
+    },
+    {
+      "id": "R5-1",
+      "title": "Mobile apps or deeper PWA, if cohort data justifies it",
+      "status": "PARTIAL",
+      "evidence": "usePWA.ts with install prompt. Install.tsx with full PWA install instructions. OfflineRecipes, DataSaver, wakeLock in CookMode. Basic PWA shell exists.",
+      "gaps": ["No confirmed service worker / workbox config in repo", "No app store submissions", "PWA is functional but not deeply optimised (no background sync, no push API beyond in-browser)"]
+    },
+    {
+      "id": "R5-2",
+      "title": "Public dataset/API for researchers and educators",
+      "status": "NOT_DONE",
+      "evidence": "No public REST or GraphQL API endpoints. No dataset export page. supabase/functions/ai-search exists but is internal.",
+      "gaps": ["No /api/v1/ routes", "No public data download page", "No academic/museum partnership code"]
+    },
+    {
+      "id": "R5-3",
+      "title": "Regional creator programme with revenue share; annual 'State of African Food' report",
+      "status": "PARTIAL",
+      "evidence": "CreatorStudio.tsx, CreatorProfile.tsx, RecipeUploader.tsx with editorial review workflow. 20261121180000_phase2_creator_studio.sql.",
+      "gaps": ["No revenue share mechanics", "No annual report generation", "Creator studio is submission + review only — no analytics, payouts, or creator dashboard"]
+    },
+    {
+      "id": "R5-4",
+      "title": "Expand languages (Swahili, Amharic, Yoruba, Hausa, Zulu) based on demand data",
+      "status": "NOT_DONE",
+      "evidence": "No i18n infrastructure in codebase. No language files. Local dish names (localDishNames.mjs) are content fields, not UI translations.",
+      "gaps": ["No i18n framework (react-i18next or similar)", "No language route segments", "No translated UI strings"]
+    },
+    {
+      "id": "T-A1",
+      "title": "Canonical architecture decision: dish hub vs recipe page (intent-based)",
+      "status": "PARTIAL",
+      "evidence": "nginx.conf has /dish/{slug} → /recipe/{slug} 301 redirects for all dish paths. CanonicalPathRedirect.tsx component. canonicalRecipeSlug() + countryCanonical.mjs normalise URLs. countryCanonical.mjs for country hub canonicals.",
+      "gaps": ["No formal decision document / implementation checklist in code", "Some /dish/ URLs still serve content (not all are 301d — dish atlas still uses /dish/ internally)", "Canonical strategy for high-impressions dish-vs-recipe pairs not fully resolved"]
+    },
+    {
+      "id": "T-A2",
+      "title": "URL normalisation: trailing slash, case, parameters, slugs",
+      "status": "DONE",
+      "evidence": "recipeSlugAliases.mjs: EGYPT_MINA_ALIAS_PAIRS (40 pairs), NON_ASCII_ALIAS_PAIRS (46 pairs, ASCII folded canonical), EXTRA_RECIPE_ALIAS_PAIRS (7 pairs). RECIPE_SITEMAP_EXCLUDES Set. canonicalRecipeSlug(), recipeAliasRedirectTarget(). nginx.conf: 301 map for all loser→winner pairs. generate-sitemaps.mjs excludes egypt-mina slugs. indexGate.ts: isImportArtefactSlug() blocks new artefact creation.",
+      "gaps": []
+    },
+    {
+      "id": "T-A3",
+      "title": "Sitemap, robots and indexation governance",
+      "status": "DONE",
+      "evidence": "scripts/generate-sitemaps.mjs: imports RECIPE_SITEMAP_EXCLUDES, drops egypt-mina slugs (L141-146, L411-412). nginx.conf: X-Robots-Tag 'noindex, follow' on sitemap locations (L4050). PageMeta.tsx injects noindex robots meta when noIndex=true. indexGate.ts evaluateIndexGate() used in upload/review flows.",
+      "gaps": []
+    },
+    {
+      "id": "T-A4",
+      "title": "Off-niche pruning and topical focus",
+      "status": "PARTIAL",
+      "evidence": "src/lib/africaFilter.ts: isAfricanRecipe() filter. indexGate.ts warns when is_african=false. RecipeIndex and other listing pages filter by African continent.",
+      "gaps": ["Non-African imports already in DB still need DB-level noindex/pruning (OPS)", "No automated sweep to flag/remove existing off-niche recipes at scale"]
+    },
+    {
+      "id": "T-A5",
+      "title": "Core Web Vitals and mobile rendering baseline",
+      "status": "N/A",
+      "evidence": ".lighthouserc.cjs exists for CI Lighthouse checks. Performance measurement is ops/CI task, not a shippable code feature per se.",
+      "gaps": []
+    },
+    {
+      "id": "T-B1",
+      "title": "Controlled title/meta rewrite for the top 100 impression pages in two matched test groups",
+      "status": "PARTIAL",
+      "evidence": "recipeSeoOverrides.mjs: RECIPE_SEO_OVERRIDES map with ~40+ targeted overrides for specific recipe slugs (Egyptian, Kenyan, South African, Namibian, etc.). DISH_SEO_OVERRIDES map for dish pages. resolveRecipeSeo() / resolveDishSeo() used in RecipeDetail and CountryRecipes. ugali-vs-fufu guide rewritten in comparisonGuides.mjs.",
+      "gaps": ["No A/B variant split or test group assignment", "No holdout group for 28-day CTR measurement", "Override coverage of exactly 'top 100 impression pages' unverifiable without GSC data"]
+    },
+    {
+      "id": "T-B2",
+      "title": "Complete and truthful Recipe structured data",
+      "status": "DONE",
+      "evidence": "RecipeSchema.tsx: Recipe JSON-LD with images (multi-size), HowToStep (with url + image), nutrition, keywords, alternateName (local names), datePublished, dateModified, video, suitableForDiet, isAccessibleForFree. recipeSchemaPolicy.mjs: recipeCuisineValues() always appends 'African'. schemaAggregateRating() gated at MIN_SCHEMA_RATING_COUNT=5. recipeSchemaImages.mjs: 1:1, 4:3, 16:9 sizes for Gallery eligibility. recipeSchemaTimes.mjs: ISO 8601 durations.",
+      "gaps": []
+    },
+    {
+      "id": "T-B3",
+      "title": "Image-first SERP optimisation (Recipe Gallery, Google Images, Discover, Pinterest)",
+      "status": "PARTIAL",
+      "evidence": "recipeSchemaImages.mjs provides 3 image sizes for schema (1:1, 4:3, 16:9). PageMeta sets max-image-preview:large via robots meta. DataSaverImage.tsx for performance. og:image in PageMeta.",
+      "gaps": ["No Pinterest Rich Pin meta tags", "No explicit Google Discover optimisation (image size enforcement at upload level)", "No Pinterest board automation or article:image Open Graph variants"]
+    },
+    {
+      "id": "T-B4",
+      "title": "Definition-intent and comparison content (win the snippet, keep the click)",
+      "status": "DONE",
+      "evidence": "comparisonGuides.mjs: 6 fully structured guides with directAnswer, table (where applicable), intro, sections, FAQs, recipeLinks, related. ComparisonGuide.tsx page renders them. FaqSchema.tsx for FAQ JSON-LD. RecipeDirectAnswer.tsx for per-recipe direct-answer blocks. HubSeoContent provides 150+ word crawlable intro on hub pages.",
+      "gaps": []
+    },
+    {
+      "id": "T-C1",
+      "title": "Rebuild country and regional hubs as the primary ranking assets",
+      "status": "PARTIAL",
+      "evidence": "seoPillars.mjs: dedicated pillar pages for Kenya, Nigeria, Ghana, Ethiopia, South Africa with full title/h1/meta/sections/FAQs/featuredSlugs/relatedCountries. countryGuides.ts: ALL 10 priority countries (Nigeria, Ghana, Kenya, Ethiopia, South Africa, Zambia, Tanzania, Egypt, Senegal, Morocco) have intro + mealStructure + festive + startHere + shopAbroad. CountryRecipes.tsx uses CountryGuideSection.tsx to render guide content.",
+      "gaps": ["Egypt, Senegal, Tanzania, Morocco, Zambia have NO dedicated seoPillar pages (no /egyptian-recipes, /moroccan-recipes, etc.)", "countryRecipePillars.ts only maps 5 countries — the remaining 5 country hubs lack the keyword-targeted pillar page that is the 'primary ranking asset'"]
+    },
+    {
+      "id": "T-C2",
+      "title": "Staple-dish 'definitive guide' program",
+      "status": "OPS_ONLY",
+      "evidence": "Long-form definitive guide content is an editorial program. seoPillars.mjs and comparisonGuides.mjs are the nearest code structures but do not constitute a 25-guide program.",
+      "gaps": ["No definitive guide template beyond comparison format", "Content creation is OPS"]
+    },
+    {
+      "id": "T-C3",
+      "title": "Long-tail programmatic engine with quality gates",
+      "status": "PARTIAL",
+      "evidence": "seoPillars.mjs + generate-sitemaps.mjs + facetIndexation.ts provide programmatic SEO page generation. indexGate.ts is the quality gate. africaFilter.ts filters niche. prerender-seo.mjs for static shells.",
+      "gaps": ["No formal quality threshold beyond indexGate (e.g. minimum review count, image quality score)", "No automated programmatic page generation script for new slug patterns"]
+    },
+    {
+      "id": "T-C4",
+      "title": "Query-to-content workflow (use GSC as the editorial calendar)",
+      "status": "N/A",
+      "evidence": "Editorial process — no code deliverable. GSC data export and content planning are OPS.",
+      "gaps": []
+    },
+    {
+      "id": "T-D1",
+      "title": "Localised language versions with hreflang",
+      "status": "NOT_DONE",
+      "evidence": "No /fr/, /ar/, /pt/ route segments in App.tsx. No hreflang tag injection in PageMeta.tsx. No translated content files.",
+      "gaps": ["No i18n routing", "No hreflang <link> tags", "No content translation pipeline"]
+    },
+    {
+      "id": "T-D2",
+      "title": "Africa-first localisation: ingredient names, units, prices and availability",
+      "status": "PARTIAL",
+      "evidence": "localDishNames.mjs: local names map for many dishes. localMarket.ts: resolveMarketId() for region-aware substitutions in CookMode. recipeUnits.ts: metric/US/original toggle. RecipeShopLinks: regional shop links. CookMode shows substitution hints per market.",
+      "gaps": ["No prices or availability data in DB schema", "localMarket coverage is partial (not all 54 countries)", "No currency or market-price fields"]
+    },
+    {
+      "id": "T-D3",
+      "title": "Diaspora market playbook (US, UK, Canada, Australia, Sweden, Germany)",
+      "status": "PARTIAL",
+      "evidence": "seoPillars.mjs: /african-diaspora-recipes pillar page with US/UK/EU grocery strategy sections, featured slugs. RecipeShopLinks.tsx for shop-abroad links in countryGuides. shopAbroad field in countryGuides.ts for all 10 priority countries.",
+      "gaps": ["No country-specific landing pages for UK, Canada, Australia, Sweden, Germany", "No currency conversion or market-specific ingredient sourcing page beyond generic diaspora guide"]
+    },
+    {
+      "id": "T-E1",
+      "title": "Linkable assets and digital PR",
+      "status": "OPS_ONLY",
+      "evidence": "Atlas, comparison guides, and country hubs exist as linkable assets. Outreach to 100 targets is an editorial/PR task.",
+      "gaps": []
+    },
+    {
+      "id": "T-E2",
+      "title": "AI-search readiness (GEO / answer engines)",
+      "status": "NOT_DONE",
+      "evidence": "No llms.txt in public/. No structured data-only pages for AI consumption. No AI-citation attribution tracking. RecipeDirectAnswer.tsx provides snippet-optimised blocks but no GEO-specific markup.",
+      "gaps": ["Missing public/llms.txt", "No AI-citation tracking event or attribution page", "No data.json or structured dataset pages for LLM training signal"]
+    },
+    {
+      "id": "T-E3",
+      "title": "Distribution flywheel: YouTube Shorts, Pinterest, Instagram, TikTok, WhatsApp",
+      "status": "OPS_ONLY",
+      "evidence": "Social media production and scheduling is an ops/content task. No automation code found.",
+      "gaps": []
+    },
+    {
+      "id": "U-1",
+      "title": "Answer-first recipe page with 'Jump to Recipe' and quick-facts card",
+      "status": "DONE",
+      "evidence": "RecipeDirectAnswer.tsx: crawlable 40-60+ word direct answer block at top of recipe. RecipeCardPanel.tsx L56-58: 'Jump to Recipe' button (jump('recipe-ingredients')). RecipeDetail.tsx L609: tracks EVENTS.JUMP_TO_RECIPE. Recipe header in RecipeDetail shows prep time, cook time, servings, difficulty as quick-facts. RecipeSeoEnrichment.tsx adds enrichment blocks.",
+      "gaps": []
+    },
+    {
+      "id": "U-2",
+      "title": "Cook Mode and interactive recipe tools",
+      "status": "DONE",
+      "evidence": "CookMode.tsx: full distraction-free cook mode (1395 lines). Metric/US/original ToggleGroup (L843-867). Servings scaler 0.5x–4x (L780-808). Checklist persistence in localStorage (key lq-cook-checklist:{recipeId}, L167-200). Ingredient checklist with checkboxes. Equipment checklist. Per-step timers with background pinning. Voice guidance. Substitution swap. Sensory cues, checkpoints, common mistakes, pro tips.",
+      "gaps": []
+    },
+    {
+      "id": "U-3",
+      "title": "Diaspora ingredient intelligence",
+      "status": "PARTIAL",
+      "evidence": "IngredientSubstitutionPopover.tsx, substitutionEngine.ts, substitutionGraph.ts. RecipeSubstitutionsSummary.tsx on recipe pages. CookMode shows inline substitution hints per ingredient. 20261124130000_expand_substitution_edges.sql migration.",
+      "gaps": ["Coverage of 'top 200 ingredients' with tooltips not confirmed — substitutionGraph seed may not cover all 200", "No ingredient intelligence tooltip outside CookMode (recipe page static view)"]
+    },
+    {
+      "id": "U-4",
+      "title": "Findability: search, filters and the atlas",
+      "status": "PARTIAL",
+      "evidence": "AdvancedSearch.tsx, recipeSearch.ts, DishAtlas.tsx, DishEncyclopedia.tsx. RecipeIndex page with filtering. CountriesIndex.tsx.",
+      "gaps": ["AI-powered search is supabase function but not confirmed as default search path", "Filter performance on large dataset not audited", "Atlas clustering / landmark grouping depth not audited"]
+    },
+    {
+      "id": "U-5",
+      "title": "Performance, offline and low-data mode (PWA)",
+      "status": "PARTIAL",
+      "evidence": "usePWA.ts, offlineStore.ts, OfflineRecipes.tsx, DataSaverImage.tsx, useDataSaver.ts, OfflineIndicator.tsx. CookMode acquires wake lock.",
+      "gaps": ["No confirmed service worker / workbox plugin in vite.config.ts (not fully audited)", "Offline pack download UI limited to 'recently viewed' caching", "Low-data mode is a toggle, not a fully separate asset serving path"]
+    },
+    {
+      "id": "U-6",
+      "title": "Trust cues, accessibility and inclusive design",
+      "status": "PARTIAL",
+      "evidence": "RecipeTrustNotice.tsx + verificationLabel.ts. SourceCitations.tsx. RecipeCulturalContext.tsx. PronunciationGuide.tsx. RecipeProvenance.tsx. CulturalStoryCard.tsx.",
+      "gaps": ["No ARIA audit documented", "No formal accessibility testing in CI", "Inclusive design for screen readers / low-vision not confirmed beyond semantic HTML"]
+    },
+    {
+      "id": "U-7",
+      "title": "Feedback loops and UX research",
+      "status": "N/A",
+      "evidence": "User research / usability testing is an ops process. No code deliverable.",
+      "gaps": []
+    }
+  ],
+  "verdict": "The codebase demonstrates strong Sprint 0 and Quick Wins (R0-R1) execution: consent-gated analytics, indexGate/create-freeze, /install noindex, full Recipe JSON-LD with recipeCuisine/aggregateRating gates, 6 comparison guides, Jump to Recipe, and a production-grade Cook Mode with unit toggle, checklist persistence and servings scaler are all fully implemented. The five highest-traffic country hubs (Nigeria, Ghana, Kenya, Ethiopia, South Africa) have dedicated seoPillar pages; all 10 priority countries have editorial hub content (startHere + shopAbroad) in countryGuides.ts. The claimed 'executed_in_repo' stub is broadly accurate for Sprint 0 but overstates completeness on T-C1 (5 of 10 countries lack dedicated pillar pages), R2-2 (no corrections page), and R1-4 (no A/B infrastructure). Long-horizon items (R2-R5, internationalisation, AI-search readiness, lifecycle email, passport/badges UI, and all social-distribution items) are either NOT_DONE or OPS_ONLY, which is expected for a Sprint-0 audit but should not be confused with 'executed_in_repo' as the stub implies for some.",
+  "highest_priority_gaps": [
+    "T-C1 / R2-1: 5 missing country pillar pages — create /egyptian-recipes, /senegalese-recipes, /tanzanian-recipes, /moroccan-recipes, /zambian-recipes in seoPillars.mjs and add them to countryRecipePillars.ts (all editorial content already exists in countryGuides.ts)",
+    "T-D1 / R2-3: hreflang + fr/ar/pt localisation — no i18n routing, no hreflang injection, no translated pages; this is a full roadmap gap with no code started",
+    "T-E2 / R4-5: AI-search readiness — missing public/llms.txt and GEO-specific structured data; low-effort quick win that also supports citation in answer engines",
+    "R0-5 / B-5: VITE_BRAND_SAME_AS not set in .env — sameAs code is complete but social profiles not yet claimed; OPS blocker preventing Organization schema from reaching its full entity-authority value",
+    "R-3 / R1-5: No lifecycle email series or ESP integration — newsletter capture exists but no automated welcome drip; highest retention-impact gap in the entire playbook",
+    "R3-1 / R-4: Passport/badges have DB backend but no UI — user_passport_stamps rows are written but no /passport or /badges page exists for users to see their progress",
+    "R1-1 / T-B1: No A/B test infrastructure — title overrides are deployed but without variant assignment or holdout groups, 28-day CTR measurement is impossible"
+  ]
+}

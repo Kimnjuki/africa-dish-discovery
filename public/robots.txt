@@ -183,6 +183,7 @@ Disallow: /my-list
 Disallow: /download-my-data
 Disallow: /household
 Disallow: /pantry
+Disallow: /passport
 Disallow: /meal-planner
 Disallow: /meal-planner-calendar
 Disallow: /import-recipe
@@ -208,4 +209,6 @@ Disallow: /registerSW.js
 Disallow: /sw.js
 Disallow: /*workbox-*.js$
 
+# AI citation preference map (GEO)
+# https://www.ladhaquest.com/llms.txt
 Sitemap: https://www.ladhaquest.com/sitemap.xml

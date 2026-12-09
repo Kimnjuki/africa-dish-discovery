@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T13:32:10.067Z",
+  "generatedAt": "2026-12-09T14:34:39.837Z",
   "site": "https://www.ladhaquest.com",
   "submitInBing": "https://www.ladhaquest.com/sitemap.xml",
   "submitInGsc": "https://www.ladhaquest.com/sitemap.xml",
@@ -10,15 +10,15 @@
     "sitemap-blog.xml"
   ],
   "excluded": {
-    "aliasOrSoft404": 35,
-    "egyptMinaWhenBaseExists": 0
+    "aliasOrSoft404": 81,
+    "egyptMinaWhenBaseExists": 66
   },
   "counts": {
-    "pages": 43,
-    "recipes": 1483,
-    "recipeImages": 1483,
+    "pages": 51,
+    "recipes": 1371,
+    "recipeImages": 1371,
     "countries": 54,
     "blog": 12,
-    "totalUrls": 1592
+    "totalUrls": 1488
   }
 }

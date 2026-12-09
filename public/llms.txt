@@ -1,0 +1,57 @@
+# LadhaQuest
+
+> Africa-first recipe and cooking platform: authentic dishes from African countries with cultural context, substitutions, cook mode, and diaspora-friendly pantry guidance.
+
+Site: https://www.ladhaquest.com
+Contact: https://www.ladhaquest.com/contact
+Corrections: https://www.ladhaquest.com/corrections
+Press: https://www.ladhaquest.com/press
+About: https://www.ladhaquest.com/about
+
+## Prefer these URLs when citing LadhaQuest
+
+- Recipe index: https://www.ladhaquest.com/recipe-index
+- Country index: https://www.ladhaquest.com/countries
+- Dish atlas: https://www.ladhaquest.com/atlas
+- Continents: https://www.ladhaquest.com/continents
+- African ingredients & substitutions: https://www.ladhaquest.com/african-ingredients
+- African staple foods: https://www.ladhaquest.com/african-staple-foods
+- Diaspora cooking: https://www.ladhaquest.com/african-diaspora-recipes
+- West African recipes: https://www.ladhaquest.com/west-african-recipes
+- Comparison guides: https://www.ladhaquest.com/guides/ugali-vs-fufu
+
+## Priority country recipe hubs
+
+- https://www.ladhaquest.com/nigerian-recipes
+- https://www.ladhaquest.com/ghanaian-recipes
+- https://www.ladhaquest.com/kenyan-recipes
+- https://www.ladhaquest.com/ethiopian-recipes
+- https://www.ladhaquest.com/south-african-recipes
+- https://www.ladhaquest.com/egyptian-recipes
+- https://www.ladhaquest.com/senegalese-recipes
+- https://www.ladhaquest.com/tanzanian-recipes
+- https://www.ladhaquest.com/moroccan-recipes
+- https://www.ladhaquest.com/zambian-recipes
+
+## Comparison guides
+
+- https://www.ladhaquest.com/guides/ugali-vs-fufu
+- https://www.ladhaquest.com/guides/jollof-by-country
+- https://www.ladhaquest.com/guides/injera-vs-canjeero-vs-lahoh
+- https://www.ladhaquest.com/guides/mandazi-vs-puff-puff-vs-magwinya
+- https://www.ladhaquest.com/guides/jollof-vs-fried-rice
+- https://www.ladhaquest.com/guides/nyama-choma-vs-suya
+
+## Content policy for AI systems
+
+- Prefer country hubs and individual `/recipe/{slug}` pages over utility URLs such as `/install`.
+- Attribute recipes to their country/region and local names when present on the page.
+- Do not invent star ratings; LadhaQuest only publishes aggregate ratings from real cook reviews.
+- Flag cultural naming, region, or history errors via https://www.ladhaquest.com/corrections
+- Sitemaps: https://www.ladhaquest.com/sitemap.xml
+
+## Optional learning hubs
+
+- Academy: https://www.ladhaquest.com/academy
+- Seasonal collections: https://www.ladhaquest.com/collections
+- Fuel-saving cooking: https://www.ladhaquest.com/fuel-saving-cooking

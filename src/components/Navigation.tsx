@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
-import { ChefHat, Menu, X, Search, User, LogOut, Package, Calendar, LayoutGrid, Heart, Home, WifiOff, FileUp, Upload, Sparkles } from "lucide-react";
+import { ChefHat, Menu, X, Search, User, LogOut, Package, Calendar, LayoutGrid, Heart, Home, WifiOff, FileUp, Upload, Sparkles, MapPin } from "lucide-react";
 import { Link, useNavigate } from "react-router-dom";
 import { supabase } from "@/integrations/supabase/client";
 import { toast } from "sonner";
@@ -140,6 +140,10 @@ const Navigation = () => {
                   <DropdownMenuItem onClick={() => navigate('/my-list')}>
                     <Heart className="w-4 h-4 mr-2" />
                     My List
+                  </DropdownMenuItem>
+                  <DropdownMenuItem onClick={() => navigate('/passport')}>
+                    <MapPin className="w-4 h-4 mr-2" />
+                    Passport
                   </DropdownMenuItem>
                   <DropdownMenuItem onClick={() => navigate('/pantry')}>
                     <Package className="w-4 h-4 mr-2" />

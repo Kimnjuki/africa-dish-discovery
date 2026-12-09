@@ -139,7 +139,11 @@ export function RecipeProvenance({
             </Link>
           </Button>
           <p className="mt-2 text-xs text-muted-foreground">
-            Spot a naming, region, or history error? Help us keep this dish culturally accurate.
+            Spot a naming, region, or history error? Help us keep this dish culturally accurate.{" "}
+            <Link to="/corrections" className="text-primary hover:underline">
+              Corrections policy
+            </Link>
+            .
           </p>
         </div>
       </CardContent>

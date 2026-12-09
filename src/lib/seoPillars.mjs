@@ -244,6 +244,232 @@ export const SEO_PILLARS = [
     relatedCountries: [{ href: "/country/south-africa", label: "South Africa food guide" }],
   },
   {
+    path: "/egyptian-recipes",
+    title: "Egyptian Food & Recipes: Koshari, Ful, Molokhia",
+    description:
+      "Egyptian food guide with authentic recipes — koshari, ful medames, hawawshi, and molokhia — with steps, tips, and diaspora-friendly pantry swaps.",
+    h1: "Egyptian Food & Recipes: Koshari, Ful Medames & Street Classics",
+    keywords:
+      "Egyptian recipes, Egyptian food, koshari recipe, ful medames, hawawshi, molokhia, traditional Egyptian dishes",
+    intro:
+      "Egyptian cooking is grain-first and ancient: overnight ful, layered koshari, green molokhia, and baladi bread as utensil. This hub gathers approachable Egyptian recipes for home cooks abroad.",
+    directAnswer:
+      "Start Egyptian cooking with ful medames or koshari, then add hawawshi for a street-food night. Bread and a hot tomato-garlic sauce finish most plates.",
+    sections: [
+      {
+        heading: "Staples of the Egyptian table",
+        paragraphs: [
+          "Ful medames and taameya anchor breakfast. Koshari layers rice, lentils, and pasta under spicy tomato sauce. Molokhia is cooked to a green velvet and served with chicken or rabbit and rice.",
+          "Street classics like hawawshi (spiced mince in baladi bread) travel well to diaspora kitchens with pita and common spices.",
+        ],
+      },
+      {
+        heading: "Easy Egyptian dinners abroad",
+        paragraphs: [
+          "Stock dried fava beans, brown lentils, short pasta, rice, cumin, and garlic. Pita stands in for baladi bread. Each LadhaQuest recipe lists substitutions when specialty greens or spices are scarce.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What Egyptian dish should beginners cook first?",
+        a: "Cook ful medames or koshari first. Both use pantry staples and teach Egyptian seasoning without specialty equipment.",
+      },
+      {
+        q: "What is koshari?",
+        a: "Koshari is Egypt’s national comfort bowl: rice, lentils, and pasta topped with chickpeas, fried onions, and a spicy tomato-garlic sauce.",
+      },
+    ],
+    featuredSlugs: ["koshari", "ful-medames", "classic-beef-hawawshi"],
+    countrySlug: "egypt",
+    relatedPillars: [
+      { href: "/african-staple-foods", label: "African staple foods" },
+      { href: "/african-diaspora-recipes", label: "Diaspora cooking" },
+      { href: "/vegetarian-african-recipes", label: "Vegetarian African recipes" },
+    ],
+    relatedCountries: [
+      { href: "/country/egypt", label: "Egypt food guide" },
+      { href: "/country/morocco", label: "Morocco" },
+      { href: "/moroccan-recipes", label: "Moroccan recipes" },
+    ],
+  },
+  {
+    path: "/senegalese-recipes",
+    title: "Senegalese Food & Recipes: Thieboudienne, Yassa, Mafé",
+    description:
+      "Senegalese food guide with authentic recipes — thieboudienne, chicken yassa, and peanut mafé — plus broken-rice technique and diaspora pantry tips.",
+    h1: "Senegalese Food & Recipes: Thieboudienne, Yassa & Peanut Stews",
+    keywords:
+      "Senegalese recipes, thieboudienne, chicken yassa, mafé, Senegalese food, West African rice dishes",
+    intro:
+      "Senegal gave West Africa its rice canon: thieboudienne, onion-lime yassa, and groundnut mafé. This hub collects Senegalese recipes for cooks who want one communal bowl done right.",
+    directAnswer:
+      "Start with chicken yassa, then attempt thieboudienne when you have a wide pot. Broken or jasmine rice, mustard, lime, and groundnut paste cover most weeknight Senegalese cooking abroad.",
+    sections: [
+      {
+        heading: "Rice, onion, and peanut traditions",
+        paragraphs: [
+          "Thieboudienne is fish and stuffed vegetables with broken rice. Yassa lifts chicken or fish with caramelised onion, mustard, and citrus. Mafé thickens with groundnut paste for a weeknight stew.",
+          "Drinks and sides such as bissap (hibiscus) and thiakry dessert round out festive tables. Browse the Senegal country guide for meal structure and Tabaski customs.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What is thieboudienne?",
+        a: "Thieboudienne (ceebu jën) is Senegal’s national dish: broken rice cooked in a tomato-tamarind fish broth with stuffed vegetables.",
+      },
+      {
+        q: "Can I make Senegalese yassa without a specialty market?",
+        a: "Yes. Chicken, onions, mustard, lime or lemon, and oil are enough for a strong yassa. Smoked paprika or anchovy paste can hint at fermented seafood depth when needed.",
+      },
+    ],
+    featuredSlugs: ["thieboudienne", "chicken-yassa-senegal"],
+    countrySlug: "senegal",
+    relatedPillars: [
+      { href: "/west-african-recipes", label: "West African recipes" },
+      { href: "/nigerian-recipes", label: "Nigerian recipes" },
+      { href: "/ghanaian-recipes", label: "Ghanaian recipes" },
+    ],
+    relatedCountries: [
+      { href: "/country/senegal", label: "Senegal food guide" },
+      { href: "/country/nigeria", label: "Nigeria" },
+      { href: "/country/ghana", label: "Ghana" },
+    ],
+  },
+  {
+    path: "/tanzanian-recipes",
+    title: "Tanzanian Food & Recipes: Pilau, Urojo, Nyama Choma",
+    description:
+      "Tanzanian food guide spanning highland ugali kitchens and Swahili coastal pilau — urojo, biryani, chapati, and nyama choma with diaspora-friendly steps.",
+    h1: "Tanzanian Food & Recipes: Pilau, Urojo & Coastal Classics",
+    keywords:
+      "Tanzanian recipes, Tanzanian food, pilau Tanzania, urojo Zanzibar, nyama choma, Swahili recipes, East African food",
+    intro:
+      "Tanzanian cooking spans inland ugali pots and Swahili coast spice: coconut milk, cloves, cardamom, and weekend nyama choma. This hub gathers highland and coastal recipes for home cooks.",
+    directAnswer:
+      "Coast cooks should start with pilau or urojo; inland kitchens begin with ugali and a simple stew. Pilau masala, coconut milk, and maize meal cover most Tanzanian weeknights abroad.",
+    sections: [
+      {
+        heading: "Highlands and Swahili coast",
+        paragraphs: [
+          "Inland tables centre on ugali with beans, greens, or fish stew. The coast leans into pilau, biryani, mishkaki, and Zanzibar mix (urojo) with tamarind and chickpea flour.",
+          "Breakfast often means uji or chai with chapati or mandazi. Festive Eid and wedding tables bring coastal biryani and shared goat.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What Tanzanian dish should beginners cook first?",
+        a: "Cook pilau or ugali with a simple stew first. Coastal cooks can try urojo when ready for a multi-texture street soup.",
+      },
+      {
+        q: "Is Tanzanian pilau the same as biryani?",
+        a: "Related but not identical. Pilau is typically one-pot spiced rice with meat; coastal biryani is more layered. Compare recipes on LadhaQuest to taste both.",
+      },
+    ],
+    featuredSlugs: ["pilau-tanzania", "urojo-tanzania", "nyama-choma", "biryani-yapwani-tanzania"],
+    countrySlug: "tanzania",
+    relatedPillars: [
+      { href: "/kenyan-recipes", label: "Kenyan recipes" },
+      { href: "/african-staple-foods", label: "African staple foods" },
+      { href: "/african-diaspora-recipes", label: "Diaspora cooking" },
+    ],
+    relatedCountries: [
+      { href: "/country/tanzania", label: "Tanzania food guide" },
+      { href: "/country/kenya", label: "Kenya" },
+      { href: "/kenyan-recipes", label: "Kenyan recipes" },
+    ],
+  },
+  {
+    path: "/moroccan-recipes",
+    title: "Moroccan Food & Recipes: Tagine, Couscous, Harira",
+    description:
+      "Moroccan food guide with authentic recipes — tagine, couscous, harira, and breads — plus ras el hanout, preserved lemon tips, and diaspora swaps.",
+    h1: "Moroccan Food & Recipes: Tagine, Couscous & Harira",
+    keywords:
+      "Moroccan recipes, tagine recipe, couscous Morocco, harira, Moroccan food, ras el hanout, preserved lemon",
+    intro:
+      "Moroccan cuisine balances salt and sweet in slow tagines, Friday couscous, and mint-tea hospitality. This hub collects approachable Moroccan recipes for weeknights and festive tables.",
+    directAnswer:
+      "Start with a weeknight tagine or harira, then graduate to Friday couscous. Ras el hanout, preserved lemons, medium couscous, and a heavy lidded pot cover most Moroccan cooking abroad.",
+    sections: [
+      {
+        heading: "Tagine, couscous, and bread",
+        paragraphs: [
+          "Tagines simmer meat or vegetables with spices under a conical lid. Couscous is steamed and served with seven-vegetable broth on Fridays. Khobz bread is the utensil at almost every meal.",
+          "Ramadan evenings often open with harira, dates, and sweets. Browse the Morocco country guide for meal structure and festive customs.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Do I need a clay tagine to cook Moroccan food?",
+        a: "No. A heavy pot with a tight lid works for most home tagines. Low, slow heat matters more than the vessel shape.",
+      },
+      {
+        q: "What Moroccan dish should beginners cook first?",
+        a: "Start with harira or a simple chicken or vegetable tagine, then try couscous when you can manage steaming or a quality instant couscous with homemade broth.",
+      },
+    ],
+    featuredSlugs: ["couscous-morocco", "harira", "tagine"],
+    countrySlug: "morocco",
+    relatedPillars: [
+      { href: "/egyptian-recipes", label: "Egyptian recipes" },
+      { href: "/african-staple-foods", label: "African staple foods" },
+      { href: "/african-diaspora-recipes", label: "Diaspora cooking" },
+    ],
+    relatedCountries: [
+      { href: "/country/morocco", label: "Morocco food guide" },
+      { href: "/country/egypt", label: "Egypt" },
+      { href: "/egyptian-recipes", label: "Egyptian recipes" },
+    ],
+  },
+  {
+    path: "/zambian-recipes",
+    title: "Zambian Food & Recipes: Nshima, Katapa, Relishes",
+    description:
+      "Zambian food guide centred on nshima with relishes — greens, beans, groundnut stews, and katapa — with diaspora-friendly maize meal tips.",
+    h1: "Zambian Food & Recipes: Nshima, Greens & Groundnut Relishes",
+    keywords:
+      "Zambian recipes, nshima, Zambian food, katapa, ndiwo, African maize meal recipes",
+    intro:
+      "Zambian cooking is nshima-centred: a firm maize swallow eaten with relish (ndiwo) of greens, beans, fish, or groundnut stews. This hub gathers everyday Zambian recipes for home cooks.",
+    directAnswer:
+      "Cook nshima first, then add a greens relish or groundnut stew. Fine white maize meal, peanut butter or groundnuts, and leafy greens cover most Zambian weeknights abroad.",
+    sections: [
+      {
+        heading: "Nshima and ndiwo",
+        paragraphs: [
+          "Nshima is the daily swallow. Relishes range from simple tomato-onion greens to kapenta fish, beans, and cassava-leaf katapa. Weekend tables may add grilled fish or chicken.",
+          "Independence and wedding gatherings pile nshima high with several relishes. Each recipe lists swaps when cassava leaves or dried fish are hard to find.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "What is nshima?",
+        a: "Nshima is Zambia’s firm maize-meal swallow, eaten by hand with relish. It is closely related to ugali, pap, and sadza across Southern and Eastern Africa.",
+      },
+      {
+        q: "What should beginners cook first from Zambia?",
+        a: "Start with nshima plus a tomato-onion greens relish or a simple groundnut stew, then try katapa-style cassava leaf or spinach dishes.",
+      },
+    ],
+    featuredSlugs: ["nshima-zambia", "katapa-zambia", "lumanda-zambia"],
+    countrySlug: "zambia",
+    relatedPillars: [
+      { href: "/african-staple-foods", label: "African staple foods" },
+      { href: "/south-african-recipes", label: "South African recipes" },
+      { href: "/kenyan-recipes", label: "Kenyan recipes" },
+    ],
+    relatedCountries: [
+      { href: "/country/zambia", label: "Zambia food guide" },
+      { href: "/country/south-africa", label: "South Africa" },
+      { href: "/country/tanzania", label: "Tanzania" },
+    ],
+  },
+  {
     path: "/west-african-recipes",
     title: "West African Food: Jollof, Fufu & Stews",
     description:
@@ -285,6 +511,7 @@ export const SEO_PILLARS = [
       { href: "/guides/jollof-by-country", label: "Jollof by country" },
       { href: "/nigerian-recipes", label: "Nigerian recipes" },
       { href: "/ghanaian-recipes", label: "Ghanaian recipes" },
+      { href: "/senegalese-recipes", label: "Senegalese recipes" },
       { href: "/african-staple-foods", label: "Staple foods" },
     ],
     relatedCountries: [

@@ -65,6 +65,8 @@ const SeasonalCollections = lazy(() => import("./pages/SeasonalCollections"));
 const FuelSaving = lazy(() => import("./pages/FuelSaving"));
 const DataExport = lazy(() => import("./pages/DataExport"));
 const PressKit = lazy(() => import("./pages/PressKit"));
+const Corrections = lazy(() => import("./pages/Corrections"));
+const Passport = lazy(() => import("./pages/Passport"));
 const ImportRecipe = lazy(() => import("./pages/ImportRecipe"));
 const CreatorStudio = lazy(() => import("./pages/CreatorStudio"));
 const CreatorProfile = lazy(() => import("./pages/CreatorProfile"));
@@ -153,6 +155,11 @@ const App = () => (
               <Route path="/ghanaian-recipes" element={<SeoPillar />} />
               <Route path="/ethiopian-recipes" element={<SeoPillar />} />
               <Route path="/south-african-recipes" element={<SeoPillar />} />
+              <Route path="/egyptian-recipes" element={<SeoPillar />} />
+              <Route path="/senegalese-recipes" element={<SeoPillar />} />
+              <Route path="/tanzanian-recipes" element={<SeoPillar />} />
+              <Route path="/moroccan-recipes" element={<SeoPillar />} />
+              <Route path="/zambian-recipes" element={<SeoPillar />} />
               <Route path="/west-african-recipes" element={<SeoPillar />} />
               <Route path="/african-staple-foods" element={<SeoPillar />} />
               <Route path="/vegetarian-african-recipes" element={<SeoPillar />} />
@@ -166,6 +173,8 @@ const App = () => (
               <Route path="/fuel-saving-cooking" element={<FuelSaving />} />
               <Route path="/download-my-data" element={<DataExport />} />
               <Route path="/press" element={<PressKit />} />
+              <Route path="/corrections" element={<Corrections />} />
+              <Route path="/passport" element={<Passport />} />
               {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
               <Route path="*" element={<NotFound />} />
             </Routes>

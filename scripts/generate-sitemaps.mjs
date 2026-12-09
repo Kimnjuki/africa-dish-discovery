@@ -338,6 +338,8 @@ const staticPages = [
   { path: "/collections", priority: "0.8", changefreq: "weekly" },
   { path: "/fuel-saving-cooking", priority: "0.75", changefreq: "monthly" },
   { path: "/press", priority: "0.4", changefreq: "monthly" },
+  { path: "/corrections", priority: "0.4", changefreq: "monthly" },
+  // /passport is signed-in progress — keep out of sitemaps (page is noindex)
   // Academy lessons
   { path: "/academy/mise-en-place-african-kitchen", priority: "0.65", changefreq: "monthly" },
   { path: "/academy/know-your-heat-jiko-gas-electric", priority: "0.65", changefreq: "monthly" },
