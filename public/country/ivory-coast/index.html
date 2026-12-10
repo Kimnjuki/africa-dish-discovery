@@ -2,22 +2,28 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="google-site-verification" content="dPmFX7u2osDHkceM9ocHpcC81UT8aIxl9vQ-KeBgoMY" />
+    <meta name="msvalidate.01" content="0B8B1512C564440D65647936958B2322" />
     
     <!-- PWA Meta Tags -->
     <meta name="theme-color" content="#D97706" />
+    <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-    <meta name="apple-mobile-web-app-title" content="TasteAfrica" />
+    <meta name="apple-mobile-web-app-title" content="LadhaQuest" />
+    <link rel="icon" href="/favicon.ico" />
     <link rel="apple-touch-icon" href="/pwa-192x192.png" />
     <link rel="manifest" href="/manifest.webmanifest" />
     
     <!-- Primary Meta Tags -->
     <title>Ivory Coast Food &amp; Recipes | LadhaQuest</title>
     <meta name="description" content="Ivory Coast's kitchens draw on the staples, spice traditions and cooking techniques of the wider region. The dishes below are documented with their local…" />
-    <meta name="keywords" content="african recipes, african food, west african recipes, nigerian recipes, ghanaian food, kenyan cuisine, ethiopian recipes, pantry management, recipe matching, jollof rice, doro wat, bobotie" />
-    <meta name="author" content="TasteAfrica" />
-    <meta name="robots" content="index, follow" />
+    <meta name="keywords" content="african recipes, african food, nigerian recipes, jollof rice, egusi soup, ethiopian recipes, doro wat, kenyan food, ghanaian recipes, moroccan tagine, african cooking, pantry matching" />
+    <meta name="author" content="LadhaQuest" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <!-- Use https://…__LQ_PATH__ so Vite does not rewrite a bare __LQ_CANONICAL__
+         token into the homepage URL during build. nginx sub_filters this. -->
     <link rel="canonical" href="https://www.ladhaquest.com/country/ivory-coast" />
 
     <!-- Open Graph / Facebook -->
@@ -25,24 +31,42 @@
     <meta property="og:description" content="Ivory Coast's kitchens draw on the staples, spice traditions and cooking techniques of the wider region. The dishes below are documented with their local…" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://www.ladhaquest.com/country/ivory-coast" />
-    <meta property="og:image" content="https://6fde0ee8-1c45-43f7-b769-be75373bc9da.lovableproject.com/placeholder.svg" />
-    <meta property="og:site_name" content="TasteAfrica" />
+    <meta property="og:image" content="https://www.ladhaquest.com/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:site_name" content="LadhaQuest" />
+    <meta property="og:locale" content="en_US" />
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Ivory Coast Food &amp; Recipes | LadhaQuest" />
     <meta name="twitter:description" content="Ivory Coast's kitchens draw on the staples, spice traditions and cooking techniques of the wider region. The dishes below are documented with their local…" />
-    <meta name="twitter:image" content="https://6fde0ee8-1c45-43f7-b769-be75373bc9da.lovableproject.com/placeholder.svg" />
+    <meta name="twitter:image" content="https://www.ladhaquest.com/og-image.jpg" />
 
     <!-- JSON-LD Structured Data for SEO -->
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Ivory Coast Recipes","description":"Ivory Coast's kitchens draw on the staples, spice traditions and cooking techniques of the wider region. The dishes below are documented with their local…","url":"https://www.ladhaquest.com/country/ivory-coast","about":{"@type":"Country","name":"Ivory Coast"},"isPartOf":{"@type":"WebSite","name":"LadhaQuest","url":"https://www.ladhaquest.com"},"mainEntity":{"@type":"ItemList","itemListOrder":"https://schema.org/ItemListOrderAscending","numberOfItems":20,"itemListElement":[{"@type":"ListItem","position":1,"name":"Alloco","url":"https://www.ladhaquest.com/recipe/alloco"},{"@type":"ListItem","position":2,"name":"Alloco","url":"https://www.ladhaquest.com/recipe/alloco-c-te-d-ivoire"},{"@type":"ListItem","position":3,"name":"Aloko Poisson","url":"https://www.ladhaquest.com/recipe/aloko-poisson-c-te-d-ivoire"},{"@type":"ListItem","position":4,"name":"Atoupkou","url":"https://www.ladhaquest.com/recipe/atoupkou-c-te-d-ivoire"},{"@type":"ListItem","position":5,"name":"Attiéké","url":"https://www.ladhaquest.com/recipe/atti-k-c-te-d-ivoire"},{"@type":"ListItem","position":6,"name":"Attiéké Braisé","url":"https://www.ladhaquest.com/recipe/attieke-braise-abidjan"},{"@type":"ListItem","position":7,"name":"Attiéké (Ivorian Couscous)","url":"https://www.ladhaquest.com/recipe/attieke-ci"},{"@type":"ListItem","position":8,"name":"Attieke with Grilled Chicken","url":"https://www.ladhaquest.com/recipe/attieke-grilled-chicken"},{"@type":"ListItem","position":9,"name":"Attiéké with Grilled Fish and Peppe","url":"https://www.ladhaquest.com/recipe/attieke-grilled-fish-peppe-ivory-coast"},{"@type":"ListItem","position":10,"name":"Choco","url":"https://www.ladhaquest.com/recipe/choco-c-te-d-ivoire"},{"@type":"ListItem","position":11,"name":"Foutou Banane","url":"https://www.ladhaquest.com/recipe/foutou-banane-c-te-d-ivoire"},{"@type":"ListItem","position":12,"name":"Garba","url":"https://www.ladhaquest.com/recipe/garba-c-te-d-ivoire"},{"@type":"ListItem","position":13,"name":"Garba","url":"https://www.ladhaquest.com/recipe/garba-ivory-coast"},{"@type":"ListItem","position":14,"name":"Garba Tuna","url":"https://www.ladhaquest.com/recipe/garba-tuna-ivorian-street"},{"@type":"ListItem","position":15,"name":"Gbele","url":"https://www.ladhaquest.com/recipe/gbele-c-te-d-ivoire"},{"@type":"ListItem","position":16,"name":"Kedjenou de Poulet","url":"https://www.ladhaquest.com/recipe/kedjenou-de-poulet-ivory-coast"},{"@type":"ListItem","position":17,"name":"Kejenou","url":"https://www.ladhaquest.com/recipe/kejenou-c-te-d-ivoire"},{"@type":"ListItem","position":18,"name":"Koliko","url":"https://www.ladhaquest.com/recipe/koliko-c-te-d-ivoire"},{"@type":"ListItem","position":19,"name":"Sauce Claire","url":"https://www.ladhaquest.com/recipe/sauce-claire-c-te-d-ivoire"},{"@type":"ListItem","position":20,"name":"Soupe Graine","url":"https://www.ladhaquest.com/recipe/soupe-graine-c-te-d-ivoire"}]}}</script>
-    <script type="module" crossorigin src="/assets/index-CylF5rEm.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-B87RJ3T4.css">
-  <link rel="manifest" href="/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/registerSW.js"></script></head>
+    <style>
+      /* Crawlable shell only — replaced when the React app mounts */
+      #seo-shell { font-family: Georgia, "Times New Roman", serif; max-width: 48rem; margin: 0 auto; padding: 1.5rem; line-height: 1.5; color: #1a1a1a; }
+      #seo-shell nav ul, #seo-shell ul { padding-left: 1.25rem; }
+      #seo-shell a { color: #9a3412; }
+    </style>
+    <script type="module" crossorigin src="/assets/index-DH_VAsXm.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/vendor-query-CF91tHpO.js">
+    <link rel="modulepreload" crossorigin href="/assets/vendor-react-DpoNgn_d.js">
+    <link rel="modulepreload" crossorigin href="/assets/vendor-supabase-D8WM_oo2.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-VHfY1rRK.css">
+  <link rel="manifest" href="/manifest.webmanifest"></head>
 
   <body>
-    <div id="root"><div id="seo-shell">
-<header>
+    <div id="root">
+      <!--
+        Critical for non-JS / limited-JS crawlers (Screaming Frog HTML crawl, etc.):
+        H1 + copy + real <a> outlinks must exist in the initial HTML shell.
+        React replaces this tree on mount.
+      -->
+      <div id="seo-shell">
+        <header>
           <p><a href="/">LadhaQuest</a> — Africa-first recipes</p>
           <nav aria-label="Primary">
             <ul>
@@ -59,7 +83,8 @@
             </ul>
           </nav>
         </header>
-<main>
+
+        <main>
           <h1>Ivory Coast recipes</h1>
           <p>Ivory Coast's kitchens draw on the staples, spice traditions and cooking techniques of the wider region. The dishes below are documented with their local names, authentic ingredient lists and the cultural occasions they belong to, so you can cook them the way they are cooked at home. Markets and home gardens supply the seasonings that define everyday pots — chilli, aromatics, fermented condiments and oils — while starches such as grain porridges, root swallows, rice or flatbreads carry each stew to the table.</p>
           
@@ -81,6 +106,15 @@
             <li><a href="/cuisine-map">Cuisine map</a></li>
           </ul>
         </main>
-</div></div>
+
+        <footer>
+          <p>
+            <a href="/privacy-policy">Privacy Policy</a> ·
+            <a href="/terms-of-service">Terms of Service</a> ·
+            <a href="/sitemap.xml">Sitemap</a>
+          </p>
+        </footer>
+      </div>
+    </div>
   </body>
 </html>

@@ -1,0 +1,3081 @@
+{
+  "meta": {
+    "title": "LadhaQuest Growth Playbook: UX, Traffic, Brand Distinctiveness, Visibility and Retention",
+    "site": "https://www.ladhaquest.com",
+    "prepared_on": "2026-12-08",
+    "analysis_window": "Google Search Console, last 7 days: 2026-11-30 to 2026-12-06 (Web search type)",
+    "inputs_used": [
+      "GSC exports: Chart, Queries (top 1,000), Pages (814 URLs), Countries (161), Devices, Search_appearance, Filters",
+      "Supabase/Postgres schema (public.*) describing recipes, dishes, ingredients, retention, gamification and monetization tables",
+      "Earlier draft: ladhaquest_comprehensive_growth_strategy.json (re-verified against raw data; several claims corrected, see corrections_to_earlier_draft)",
+      "Light external landscape check via web search (competitor set and category context)"
+    ],
+    "method": [
+      "1) Quantify the baseline from raw GSC rows, not from summaries.",
+      "2) Segment by URL type, ranking band, device, country and query intent to locate the biggest leaks.",
+      "3) Separate VERIFIED facts (computed from the data) from HYPOTHESES (plausible causes that need a site crawl or analytics to confirm).",
+      "4) Map every tactic to an industry-proven framework and to concrete tables/fields that already exist in the schema.",
+      "5) Prioritise with RICE and sequence into a 90-day plan plus a 6-12 month horizon.",
+      "6) Define KPIs, instrumentation and experiment rules so results can be proven rather than assumed."
+    ],
+    "confidence_and_limits": [
+      "LIVE SITE NOT CRAWLED: www.ladhaquest.com blocks automated fetching (robots disallowed) and no indexed page content was returned by search. Everything about on-page content, templates, speed and markup is therefore a hypothesis to confirm with a crawl (Screaming Frog / Sitebulb), PageSpeed Insights and Rich Results Test. Findings about URL structure, rankings, CTR, devices and geography are verified from the GSC exports.",
+      "SMALL SAMPLE: 33 clicks and 5,825 impressions in 7 days. CTR differences on individual pages are statistically noisy (e.g., 0 clicks on 322 impressions can happen by chance at a true CTR of 1-2%). Treat page-level CTR as a prioritisation signal, then validate with 28+ days and the full 16-month GSC history.",
+      "QUERY DATA IS PARTIAL: the 1,000 exported queries cover only 2,990 impressions (about 51% of 5,825) and 9 of 33 clicks. Roughly 73% of clicks come from anonymised long-tail queries that GSC hides, which itself indicates a long-tail-driven site.",
+      "PAGES vs CHART TOTALS DIFFER: per-URL impressions sum to 6,122 versus 5,825 in the chart because GSC aggregates differently by property and URL grouping. Use the chart for site totals and the Pages export for relative comparisons.",
+      "NO ANALYTICS DATA PROVIDED: engagement, bounce, scroll, conversion, retention cohorts, Core Web Vitals field data and backlink data were not supplied, so UX and retention guidance is framework-based with explicit instrumentation to collect the missing evidence.",
+      "TARGET NUMBERS ARE PLANNING ASSUMPTIONS, not forecasts. Scenario maths is shown transparently so the assumptions can be challenged."
+    ],
+    "how_to_read": "Each pillar contains objective, evidence, proven methodologies, numbered guidelines (why, steps, effort, impact, KPIs) and anti-patterns. Section 'roadmap' sequences everything; 'priority_matrix' ranks by RICE."
+  },
+  "executive_summary": {
+    "one_line_thesis": "LadhaQuest already ranks for hundreds of obscure, low-competition African dish names but converts almost none of that visibility into clicks, repeat visits or brand recall. The fastest wins are fixing duplicate/inconsistent URLs, engineering the search snippet, and turning a recipe site into a defensible, verifiable Pan-African food knowledge platform with a built-in habit loop.",
+    "headline_numbers": {
+      "clicks_7d": 33,
+      "impressions_7d": 5825,
+      "ctr_pct": 0.57,
+      "mean_daily_position": 19.5,
+      "urls_with_impressions": 814,
+      "branded_queries_in_top_1000": 0,
+      "latest_day_impressions_vs_prior_6day_avg": "1601 vs 704 (x2.3)",
+      "clicks_first_vs_last_3_days": "7 -> 22"
+    },
+    "top_findings": [
+      {
+        "rank": 1,
+        "finding": "Snippet-level conversion is the biggest leak.",
+        "evidence": "348 URLs sit at positions 4 to under 11 and earn 3186 impressions but only 18 clicks (0.56% CTR). Pages at positions 1-3 convert at 4.0% (tiny volume: 150 impressions). The ranking is already there; the click is not.",
+        "confidence": "verified (rates) / hypothesis (cause)"
+      },
+      {
+        "rank": 2,
+        "finding": "Duplicate and inconsistent URL architecture splits signals.",
+        "evidence": "125 identical slugs exist under both /recipe/ and /dish/; 31 URLs have trailing-slash twins; 19 slugs end in an import artefact ('-mina'); 12 slugs contain non-ASCII characters; canonical staples have no country suffix (e.g., /recipe/injera at position 55.7) while the rest do.",
+        "confidence": "verified"
+      },
+      {
+        "rank": 3,
+        "finding": "Demand is long-tail, multi-language and diaspora-led.",
+        "evidence": "The #1 query has only 181 impressions/week; 57% of exported queries are 1-2 words (dish names). 28 exported queries are non-ASCII (Arabic, French, Portuguese, Hebrew). 70.6% of impressions and 26 of 33 clicks come from outside Africa; the US alone is 22.5% of impressions.",
+        "confidence": "verified"
+      },
+      {
+        "rank": 4,
+        "finding": "Head terms are not yet winnable; authority is the gap.",
+        "evidence": "Canonical staples rank deep: /recipe/injera 55.7 (165 impr), 'ugali recipe' 47.8, 'injera recipe' 71.3, /country/nigeria 50.9, /country/ghana 54.1. These need topical authority, links and a stronger hub page, not just snippet tweaks.",
+        "confidence": "verified (rank) / hypothesis (cause)"
+      },
+      {
+        "rank": 5,
+        "finding": "Zero brand demand and a name-collision risk.",
+        "evidence": "No top-1,000 query contains the brand. 'Ladha' is also used by an unrelated East African culinary competition (Ladha Za Afrika), so brand entity signals (Organization schema, sameAs, consistent naming) matter early.",
+        "confidence": "verified (brand queries) / observed in web search (collision)"
+      },
+      {
+        "rank": 6,
+        "finding": "Mobile is the primary surface.",
+        "evidence": "69.4% of impressions are mobile (position 15.0) vs desktop 29.5% (position 32.3). Many impressions come from Zambia, Nigeria, Kenya, Ghana, Zimbabwe: mid-range devices and variable bandwidth.",
+        "confidence": "verified"
+      },
+      {
+        "rank": 7,
+        "finding": "The schema is far richer than the front-end growth loops currently exploit.",
+        "evidence": "Tables already exist for verification, history sources, pronunciation, ingredient aliases/substitutions/availability, passports, badges, challenges, meal plans with share tokens, personalised recommendations, translations, creator profiles and venues. These are the raw material for a differentiated, habit-forming product.",
+        "confidence": "verified (schema) / hypothesis (how much is live in the UI)"
+      }
+    ],
+    "strategic_choice": "Own the category 'verified, culturally-attributed Pan-African food knowledge with cook-along tools' rather than competing as another recipe blog. Recipe volume is a commodity; verification, pronunciation, ingredient substitution for the diaspora, and country-level depth are not."
+  },
+  "data_foundation": {
+    "daily_trend": [
+      {
+        "date": "2026-11-30",
+        "clicks": 0,
+        "impressions": 729,
+        "ctr_pct": 0,
+        "position": 21.3
+      },
+      {
+        "date": "2026-12-01",
+        "clicks": 2,
+        "impressions": 756,
+        "ctr_pct": 0.26,
+        "position": 21.8
+      },
+      {
+        "date": "2026-12-02",
+        "clicks": 5,
+        "impressions": 666,
+        "ctr_pct": 0.75,
+        "position": 19.1
+      },
+      {
+        "date": "2026-12-03",
+        "clicks": 4,
+        "impressions": 572,
+        "ctr_pct": 0.7,
+        "position": 14.6
+      },
+      {
+        "date": "2026-12-04",
+        "clicks": 3,
+        "impressions": 607,
+        "ctr_pct": 0.49,
+        "position": 18.7
+      },
+      {
+        "date": "2026-12-05",
+        "clicks": 10,
+        "impressions": 894,
+        "ctr_pct": 1.12,
+        "position": 18.8
+      },
+      {
+        "date": "2026-12-06",
+        "clicks": 9,
+        "impressions": 1601,
+        "ctr_pct": 0.56,
+        "position": 22.1
+      }
+    ],
+    "trend_reading": "Clicks rose from 0-2/day to 9-10/day by 5-6 Dec and impressions doubled on 6 Dec (1,601). Positions averaged better on 3 Dec (14.6) than on 6 Dec (22.1), consistent with newly indexed or newly surfaced URLs entering the long tail. Do not extrapolate from 7 days; start a weekly baseline now.",
+    "devices": [
+      {
+        "device": "Mobile",
+        "clicks": 20,
+        "impressions": 4045,
+        "ctr_pct": 0.49,
+        "position": 15.01
+      },
+      {
+        "device": "Desktop",
+        "clicks": 12,
+        "impressions": 1720,
+        "ctr_pct": 0.7,
+        "position": 32.29
+      },
+      {
+        "device": "Tablet",
+        "clicks": 1,
+        "impressions": 60,
+        "ctr_pct": 1.67,
+        "position": 6.67
+      }
+    ],
+    "device_reading": "Mobile has 2.3x the impressions at a much better average position (15.0 vs 32.3) yet lower CTR (0.49% vs 0.70%). Mobile SERPs push organic results down and favour rich results, so image, title and recipe-card quality matter more there.",
+    "search_appearance": [
+      {
+        "type": "Recipe rich results",
+        "clicks": 21,
+        "impressions": 2488,
+        "ctr_pct": 0.84,
+        "position": 22.72
+      },
+      {
+        "type": "Recipe Gallery",
+        "clicks": 5,
+        "impressions": 1023,
+        "ctr_pct": 0.49,
+        "position": 7.26
+      }
+    ],
+    "search_appearance_reading": "Recipe structured data is recognised (Recipe rich results 2,488 impressions; Recipe Gallery 1,023 at position 7.3). Recipe Gallery is an image-led carousel, so its 0.49% CTR points to thumbnail and title quality, not ranking.",
+    "geography": {
+      "african_countries": {
+        "count": 48,
+        "impressions": 1710,
+        "clicks": 7,
+        "share_of_impressions_pct": 29.4
+      },
+      "outside_africa": {
+        "count": 113,
+        "impressions": 4115,
+        "clicks": 26,
+        "share_of_impressions_pct": 70.6
+      },
+      "top_markets": [
+        {
+          "country": "United States",
+          "clicks": 10,
+          "impressions": 1309,
+          "position": 19.68
+        },
+        {
+          "country": "United Kingdom",
+          "clicks": 2,
+          "impressions": 427,
+          "position": 18.44
+        },
+        {
+          "country": "Australia",
+          "clicks": 2,
+          "impressions": 129,
+          "position": 19.36
+        },
+        {
+          "country": "Sweden",
+          "clicks": 2,
+          "impressions": 57,
+          "position": 22.93
+        },
+        {
+          "country": "South Africa",
+          "clicks": 1,
+          "impressions": 383,
+          "position": 19.86
+        },
+        {
+          "country": "Canada",
+          "clicks": 1,
+          "impressions": 276,
+          "position": 20.76
+        },
+        {
+          "country": "Zambia",
+          "clicks": 1,
+          "impressions": 227,
+          "position": 7.96
+        },
+        {
+          "country": "Nigeria",
+          "clicks": 1,
+          "impressions": 192,
+          "position": 18.16
+        },
+        {
+          "country": "Kenya",
+          "clicks": 1,
+          "impressions": 144,
+          "position": 19.06
+        },
+        {
+          "country": "Germany",
+          "clicks": 1,
+          "impressions": 107,
+          "position": 26.58
+        }
+      ],
+      "africa_rank_note": "African markets rank unusually well (Zambia 8.0, Zimbabwe 7.5, Namibia 6.3, Malawi 6.9, Ghana 12.3) but with small volume; US/UK rank around 18-20. Local-language and local-ingredient relevance wins at home, authority is needed abroad.",
+      "small_markets_with_high_ctr": [
+        "Ireland 4.2% (pos 5.4)",
+        "Sweden 3.5% (pos 22.9)",
+        "Mexico 5.3%",
+        "Seychelles 6.3%"
+      ]
+    },
+    "page_type_breakdown": {
+      "country": {
+        "urls": 27,
+        "clicks": 0,
+        "impressions": 260,
+        "ctr_pct": 0,
+        "mean_position": 36.9
+      },
+      "dish": {
+        "urls": 238,
+        "clicks": 3,
+        "impressions": 871,
+        "ctr_pct": 0.34,
+        "mean_position": 26.9
+      },
+      "guides": {
+        "urls": 3,
+        "clicks": 0,
+        "impressions": 351,
+        "ctr_pct": 0,
+        "mean_position": 8.4
+      },
+      "home": {
+        "urls": 1,
+        "clicks": 1,
+        "impressions": 5,
+        "ctr_pct": 20,
+        "mean_position": 4.8
+      },
+      "hub_or_utility": {
+        "urls": 28,
+        "clicks": 1,
+        "impressions": 420,
+        "ctr_pct": 0.24,
+        "mean_position": 22.3
+      },
+      "other": {
+        "urls": 3,
+        "clicks": 0,
+        "impressions": 13,
+        "ctr_pct": 0,
+        "mean_position": 12.7
+      },
+      "recipe": {
+        "urls": 510,
+        "clicks": 28,
+        "impressions": 4166,
+        "ctr_pct": 0.67,
+        "mean_position": 22.5
+      },
+      "story": {
+        "urls": 4,
+        "clicks": 0,
+        "impressions": 36,
+        "ctr_pct": 0,
+        "mean_position": 20
+      }
+    },
+    "position_band_breakdown": {
+      "pos_1_3": {
+        "urls": 59,
+        "impressions": 150,
+        "clicks": 6,
+        "ctr_pct": 4
+      },
+      "pos_4_10": {
+        "urls": 348,
+        "impressions": 3186,
+        "clicks": 18,
+        "ctr_pct": 0.56
+      },
+      "pos_11_20": {
+        "urls": 104,
+        "impressions": 1050,
+        "clicks": 3,
+        "ctr_pct": 0.29
+      },
+      "pos_21_50": {
+        "urls": 155,
+        "impressions": 1066,
+        "clicks": 5,
+        "ctr_pct": 0.47
+      },
+      "pos_51_plus": {
+        "urls": 148,
+        "impressions": 670,
+        "clicks": 1,
+        "ctr_pct": 0.15
+      }
+    },
+    "structural_counts": {
+      "slugs_present_in_both_recipe_and_dish": 125,
+      "trailing_slash_url_pairs": 31,
+      "trailing_slash_impressions": 160,
+      "mina_suffix_slugs": 19,
+      "non_ascii_slugs": 12,
+      "nonascii_queries_in_top_1000": 28,
+      "query_word_length_distribution_pct": {
+        "1": 19.6,
+        "2": 37.3,
+        "3": 25.7,
+        "4": 10.8,
+        "5": 6.6
+      },
+      "utility_urls_seen_in_search": [
+        "/sitemap-pages.xml",
+        "/install",
+        "/recipe-index?country=Kenya",
+        "/contact and /contact/",
+        "/recipes and /recipes/"
+      ]
+    },
+    "striking_distance_pages_pos_4_12_zero_clicks": [
+      {
+        "path": "/guides/ugali-vs-fufu",
+        "impressions": 328,
+        "clicks": 0,
+        "position": 7.01
+      },
+      {
+        "path": "/recipe/egyptian-tarb",
+        "impressions": 322,
+        "clicks": 0,
+        "position": 7.9
+      },
+      {
+        "path": "/recipe/katapa-zambia",
+        "impressions": 129,
+        "clicks": 0,
+        "position": 6.99
+      },
+      {
+        "path": "/recipe/feseekh-egypt",
+        "impressions": 126,
+        "clicks": 0,
+        "position": 9.83
+      },
+      {
+        "path": "/dish/lumanda-zambia",
+        "impressions": 71,
+        "clicks": 0,
+        "position": 9.04
+      },
+      {
+        "path": "/recipe/tente-zambia",
+        "impressions": 69,
+        "clicks": 0,
+        "position": 7.68
+      },
+      {
+        "path": "/recipe/mosutlhane-botswana",
+        "impressions": 58,
+        "clicks": 0,
+        "position": 8.36
+      },
+      {
+        "path": "/recipe/jollof-rice-liberian",
+        "impressions": 47,
+        "clicks": 0,
+        "position": 7.13
+      },
+      {
+        "path": "/recipe/banku-and-tilapia-ghana",
+        "impressions": 44,
+        "clicks": 0,
+        "position": 10.93
+      },
+      {
+        "path": "/dish/isijingi-south-africa",
+        "impressions": 41,
+        "clicks": 0,
+        "position": 8.15
+      },
+      {
+        "path": "/dish/kwanga-dr-congo",
+        "impressions": 40,
+        "clicks": 0,
+        "position": 11.38
+      },
+      {
+        "path": "/recipe/fruta-pão-assada-sao-tome-and-principe",
+        "impressions": 39,
+        "clicks": 0,
+        "position": 7.1
+      },
+      {
+        "path": "/recipe/matangara-namibia",
+        "impressions": 37,
+        "clicks": 0,
+        "position": 5.95
+      },
+      {
+        "path": "/recipe/mhandire-zimbabwe",
+        "impressions": 36,
+        "clicks": 0,
+        "position": 5.81
+      },
+      {
+        "path": "/recipe/kaiings-south-africa",
+        "impressions": 34,
+        "clicks": 0,
+        "position": 6.12
+      }
+    ],
+    "page_two_pages_pos_13_20": [
+      {
+        "path": "/recipe/gurasa-sudan",
+        "impressions": 134,
+        "clicks": 0,
+        "position": 14.16
+      },
+      {
+        "path": "/recipe/aseeda-sudan",
+        "impressions": 82,
+        "clicks": 0,
+        "position": 12.65
+      },
+      {
+        "path": "/recipe/derere-zimbabwe",
+        "impressions": 41,
+        "clicks": 0,
+        "position": 12.83
+      },
+      {
+        "path": "/recipe/prego-no-pão-mozambique",
+        "impressions": 39,
+        "clicks": 0,
+        "position": 16
+      },
+      {
+        "path": "/atlas",
+        "impressions": 33,
+        "clicks": 0,
+        "position": 13.58
+      },
+      {
+        "path": "/recipe/urojo-tanzania",
+        "impressions": 30,
+        "clicks": 0,
+        "position": 15.6
+      },
+      {
+        "path": "/recipe/koba-akondro-madagascar",
+        "impressions": 28,
+        "clicks": 0,
+        "position": 18.54
+      },
+      {
+        "path": "/dish/bonongwe-malawi",
+        "impressions": 25,
+        "clicks": 0,
+        "position": 14.08
+      },
+      {
+        "path": "/recipe/pepe-soup-nigeria",
+        "impressions": 25,
+        "clicks": 0,
+        "position": 15.2
+      }
+    ],
+    "deep_ranking_high_demand_pages_pos_over_30": [
+      {
+        "path": "/recipe/injera",
+        "impressions": 165,
+        "clicks": 0,
+        "position": 55.7
+      },
+      {
+        "path": "/recipe/dombolo-steamed-south-africa",
+        "impressions": 86,
+        "clicks": 0,
+        "position": 36.14
+      },
+      {
+        "path": "/blog",
+        "impressions": 69,
+        "clicks": 0,
+        "position": 42.74
+      },
+      {
+        "path": "/country/nigeria",
+        "impressions": 65,
+        "clicks": 0,
+        "position": 50.89
+      },
+      {
+        "path": "/country/ghana",
+        "impressions": 41,
+        "clicks": 0,
+        "position": 54.12
+      },
+      {
+        "path": "/west-african-recipes",
+        "impressions": 40,
+        "clicks": 0,
+        "position": 39.4
+      },
+      {
+        "path": "/recipe/everyday-egyptian-rice-egypt-mina",
+        "impressions": 30,
+        "clicks": 0,
+        "position": 57.07
+      },
+      {
+        "path": "/recipe/pilau-tanzania",
+        "impressions": 27,
+        "clicks": 0,
+        "position": 31.22
+      },
+      {
+        "path": "/recipe/classic-beef-hawawshi",
+        "impressions": 25,
+        "clicks": 0,
+        "position": 37.28
+      }
+    ],
+    "data_gaps_to_close_in_week_1": [
+      "Export GSC through the API/BigQuery bulk export to retain history beyond 16 months and to escape the 1,000-row UI limit.",
+      "Pull GSC Indexing report (Indexed vs 'Crawled - currently not indexed' vs 'Duplicate without user-selected canonical').",
+      "Pull Core Web Vitals field data (mobile) and run PageSpeed Insights on the 10 highest-impression templates.",
+      "Install GA4 (or equivalent privacy-friendly analytics) with the event taxonomy in measurement_framework; connect GA4 to Search Console.",
+      "Run a full crawl for canonical, hreflang, structured data, internal link depth, orphan pages and thin pages.",
+      "Pull backlink profile (Ahrefs, Semrush, Bing Webmaster or Moz free tier) to quantify referring domains vs competitors.",
+      "Add Bing Webmaster Tools; Bing also feeds several AI assistants and alternative search engines."
+    ]
+  },
+  "corrections_to_earlier_draft": [
+    "The earlier draft quoted '147 duplicate dish slugs'. Re-computed from Pages.csv: 125 slugs appear under both /recipe/ and /dish/ (126 slugs appear under two or more of recipe/dish/story). Direction of the issue is unchanged, the count is slightly lower.",
+    "The earlier draft recommended seeding aggregateRating with 'authentic initial ratings from community taste-testers'. This is removed: Google's review/structured-data policies require ratings to reflect real user reviews. Use real reviews from the recipe_reviews table (with moderation) and show rating markup only when genuine ratings exist.",
+    "The earlier draft proposed a blanket 301 from /dish/ to /recipe/. The schema models a 1-to-many relation (dishes -> recipes via recipes.dish_id), so the correct rule is intent-based: merge 1:1 pairs into the canonical page that best fits intent; keep /dish/ as the hub only where a dish has 2+ recipe variants.",
+    "The earlier draft used Core Web Vitals targets stricter than Google's published 'good' thresholds as if they were thresholds. Google's thresholds are LCP <= 2.5s, INP <= 200ms, CLS <= 0.1 at the 75th percentile; stricter numbers here are labelled internal targets.",
+    "Earlier recommendation to 'seed' 10-20x traffic growth in 6 months is replaced with explicit scenarios with stated assumptions."
+  ],
+  "diagnosis": [
+    {
+      "id": "D1",
+      "severity": "critical",
+      "title": "Page-1 visibility with near-zero clicks",
+      "verified_facts": [
+        "348 URLs at positions 4 to under 11: 3186 impressions, 18 clicks (0.56% CTR).",
+        "/guides/ugali-vs-fufu: 328 impressions, position 7.0, 0 clicks. /recipe/egyptian-tarb: 322, position 7.9, 0 clicks. /recipe/katapa-zambia: 129, position 7.0, 0 clicks. /recipe/feseekh-egypt: 126, position 9.8, 0 clicks.",
+        "Query 'tarb' 181 impressions at 8.0; 'ugali vs fufu' 123 at 8.4; 'gurasa' 81 at 11.2; 'katapa' 76 at 7.0; all 0 clicks."
+      ],
+      "plausible_causes_to_test": [
+        "Titles/descriptions do not state the plain-English meaning for people who searched a native word (definition-intent searchers get the answer from the snippet, knowledge panel or an AI overview).",
+        "Thumbnails in Recipe Gallery/rich results are weak, cropped badly or not food-forward.",
+        "No visible rating, time or calorie cues in the snippet because the markup is incomplete or there are no genuine reviews.",
+        "SERP features above the result push it below the fold on mobile.",
+        "Some of these impressions may be bot or low-intent exposure; sample size is small."
+      ],
+      "how_to_confirm": "Inspect the live SERP for the top 10 queries on a mobile device; run Rich Results Test; compare titles with the three results above; check Search Appearance per page in GSC; wait for 28 days of data."
+    },
+    {
+      "id": "D2",
+      "severity": "critical",
+      "title": "URL duplication, inconsistency and slug hygiene",
+      "verified_facts": [
+        "125 slugs duplicated across /recipe/ and /dish/.",
+        "31 trailing-slash duplicates carrying 160 impressions.",
+        "19 slugs ending '-mina' (import artefact), 12 slugs with non-ASCII characters (e.g., fruta-pão, bourgeois-grillé).",
+        "Variants such as /recipe/trida-handmade-pasta-chicken-algeria, /recipe/trida-handmade-pasta-with-chicken-algeria and /dish/trida-handmade-pasta-with-chicken-algeria; /recipe/bissap-juice-senegal vs bissap-senegal.",
+        "Utility URLs indexed: /sitemap-pages.xml, /install, /recipe-index?country=Kenya."
+      ],
+      "impact": "Splits links, internal anchors and behavioural signals, wastes crawl budget, makes Google choose canonicals unpredictably and is the likeliest reason staples such as /recipe/injera (55.7) and 'ugali recipe' (47.8) fail to reach page one."
+    },
+    {
+      "id": "D3",
+      "severity": "high",
+      "title": "Head-term authority gap (hubs and staples)",
+      "verified_facts": [
+        "/country/nigeria 50.9, /country/ghana 54.1, /west-african-recipes 39.4, /kenyan-recipes 36.3, /south-african-recipes 57.0, /recipe-index 73.4.",
+        "'injera recipe' 71.3, 'ugali recipe' 47.8, 'african recipes' 27.9."
+      ],
+      "impact": "Hubs are the pages that should rank for high-volume queries and distribute authority to long-tail dishes. Today they are weaker than individual long-tail pages."
+    },
+    {
+      "id": "D4",
+      "severity": "high",
+      "title": "Off-niche and thin content diluting topical focus",
+      "verified_facts": [
+        "Non-African pages are indexed: scandinavian-baked-salmon, thai-iced-tea, lemon-herb-baked-salmon, baked-feta-pasta, beef-rendang-indonesia, tonkotsu-ramen-japan.",
+        "Schema fields such as is_african, item_type, verification_status, safety_notes, missing_recipes_report and missing_items_report show content QA already exists as concepts."
+      ],
+      "impact": "Weakens the 'Pan-African authority' signal and the brand story. Easy to fix with rules."
+    },
+    {
+      "id": "D5",
+      "severity": "high",
+      "title": "Language and locale mismatch",
+      "verified_facts": [
+        "28 non-English queries (Arabic for Egyptian/Libyan dishes, French for Madagascar/Senegal/West Africa, Portuguese for fruta-pao and Mozambique, Hebrew).",
+        "recipe_translations and pronunciation_guides tables exist but no localized URLs appear in the Pages export."
+      ],
+      "impact": "Local-language demand is already arriving and ranking at positions 1-10 for many of these queries, but the pages are English, so click-through and satisfaction are likely low."
+    },
+    {
+      "id": "D6",
+      "severity": "medium",
+      "title": "No brand demand and no retention signal visible",
+      "verified_facts": [
+        "0 branded queries in the top 1,000; homepage has 5 impressions.",
+        "About (3.5), Press (10.8), Academy (10.3), Atlas (13.6) and Cuisine Map (6.4) get tiny impressions: these differentiating assets are under-linked and under-described."
+      ],
+      "impact": "Everything depends on one-off search visits; there is no return path to compound growth."
+    },
+    {
+      "id": "D7",
+      "severity": "medium",
+      "title": "Mobile performance and UX risk (hypothesis)",
+      "verified_facts": [
+        "69.4% mobile impressions; high share from African networks.",
+        "A /install route exists, indicating a PWA intention."
+      ],
+      "impact": "Unknown until field data is checked, but recipe sites commonly lose users to heavy images, ads/popups and layout shift. Verify before investing."
+    }
+  ],
+  "opportunity_model": {
+    "purpose": "Show the size of the prize with transparent assumptions so priorities can be argued with evidence.",
+    "baseline_weekly": {
+      "impressions": 5825,
+      "clicks": 33,
+      "ctr_pct": 0.57
+    },
+    "levers": [
+      {
+        "lever": "Snippet engineering on positions 4-10",
+        "addressable_impressions_weekly": 3186,
+        "current_clicks": 18,
+        "if_ctr_reaches": {
+          "1.5pct": 48,
+          "2.5pct": 80,
+          "4pct": 127
+        },
+        "assumption": "Published CTR curves from large SEO studies (Advanced Web Ranking, Sistrix, Backlinko) vary widely by SERP features, but positions 4-10 typically earn low-single-digit CTR; 1.5-4% is a cautious planning band for informational food queries, not a guarantee."
+      },
+      {
+        "lever": "Move positions 11-20 onto page one",
+        "addressable_impressions_weekly": 1050,
+        "assumption": "If 25% of these impressions shift to positions 6-10 at 2% CTR, that adds roughly 5 clicks/week from existing URLs alone."
+      },
+      {
+        "lever": "Consolidate duplicates and lift staples",
+        "addressable_impressions_weekly": "unknown until search volume is pulled",
+        "assumption": "Head terms (injera, ugali, jollof, fufu, tagine) carry orders of magnitude more demand than obscure dishes. Reaching page one for even a few is the largest upside; it also needs links and hub quality."
+      },
+      {
+        "lever": "Multilingual pages (fr, ar, pt)",
+        "addressable_impressions_weekly": 51,
+        "assumption": "Visible non-English query impressions are a floor, not the total; non-English demand is under-reported because of query anonymisation."
+      },
+      {
+        "lever": "Retention and return visits",
+        "addressable_impressions_weekly": "n/a",
+        "assumption": "Returning visitors compound traffic (direct, email, PWA, branded search) and improve behavioural signals; model after instrumentation exists."
+      }
+    ],
+    "scenarios_weekly_clicks": [
+      {
+        "name": "Conservative (90 days)",
+        "impressions": 7000,
+        "ctr_pct": 1.2,
+        "clicks": 84,
+        "requires": "Duplicate cleanup + title/meta rewrite on top 100 pages + schema fixes"
+      },
+      {
+        "name": "Base (90 days)",
+        "impressions": 10000,
+        "ctr_pct": 2,
+        "clicks": 200,
+        "requires": "All of the above + hub rebuilds + first 30 comparison/guide pages + 3 languages started"
+      },
+      {
+        "name": "Stretch (90 days)",
+        "impressions": 15000,
+        "ctr_pct": 2.8,
+        "clicks": 420,
+        "requires": "Base + digital PR links + video/Pinterest distribution compounding"
+      },
+      {
+        "name": "Base (6 months)",
+        "impressions": 18000,
+        "ctr_pct": 2.5,
+        "clicks": 450,
+        "requires": "Sustained content cadence, authority links, retention loop live"
+      }
+    ],
+    "reading_guide": "Scenario clicks = impressions x CTR. They are targets to steer by, to be re-based after the first 28 days of clean data."
+  },
+  "competitive_landscape": {
+    "observed_set_from_web_search": [
+      {
+        "name": "African Bites",
+        "type": "Recipe blog",
+        "notes": "Strong category pages (dinner, snacks, sides, healthy), ebook lead magnet, heavy Pan-African coverage; the main commercial competitor for generic 'african recipes' terms."
+      },
+      {
+        "name": "The Foreign Fork",
+        "type": "Global recipe blog",
+        "notes": "Interactive map search and 'Countries We've Cooked' framing, strong social profile links (Facebook, Instagram, Pinterest, YouTube)."
+      },
+      {
+        "name": "Chef's Pencil",
+        "type": "Recipe/news site",
+        "notes": "Wide category taxonomy; limited cultural depth per dish."
+      },
+      {
+        "name": "Food52, Saveur, Food Network",
+        "type": "Large publishers",
+        "notes": "High domain authority on 'african recipes' and 'what is jollof rice'-type queries; limited per-dish ethnolinguistic nuance."
+      },
+      {
+        "name": "TasteAtlas",
+        "type": "Rankings/encyclopedia",
+        "notes": "Wins on 'best African dishes' rankings and is widely cited by media; weak on instructions."
+      },
+      {
+        "name": "The African Gourmet",
+        "type": "Scholarly food archive",
+        "notes": "Publishes an llms.txt and emphasises ethnolinguistic specificity to avoid 'pan-African flattening'; a model for provenance-first positioning."
+      },
+      {
+        "name": "Feast Afrique",
+        "type": "Digital library",
+        "notes": "190+ books and collections on West African foodways; history/reference authority but not a cooking tool."
+      },
+      {
+        "name": "Recidemia and similar aggregators",
+        "type": "Recipe aggregators",
+        "notes": "Index-style coverage with codes; low brand."
+      }
+    ],
+    "whitespace_ladhaquest_can_own": [
+      "Per-dish provenance: ethnolinguistic origin, native name, pronunciation, sources (schema: dishes.original_name_native, phonetic_spelling, primary_tribe_ethnicity, history_sources, cultural_sources).",
+      "A verification badge: recipes.is_verified_authentic and verification_status turned into a visible trust label with named reviewers.",
+      "Diaspora-ready cooking: alias-aware ingredient search, substitutions with flavour/texture impact, and availability/price by country (ingredients, ingredient_aliases, ingredient_substitutions, ingredient_availability).",
+      "Whole-continent coverage (54 countries) with dish-level depth for under-documented cuisines (Comoros, Burundi, Eritrea, Libya, Sao Tome, Seychelles, Djibouti already surface in GSC).",
+      "A progression system for learning African food culture (passport stamps, badges, challenges) that Western recipe blogs do not have.",
+      "A citable dataset: the arXiv 'World Wide Dishes' study found generative models perform worse on African dishes than US dishes, which strengthens the case for a verified, machine-readable African food reference that AI systems and journalists can cite."
+    ],
+    "positioning_statement_draft": "LadhaQuest is the verified home of African food knowledge: every dish with its true name, story, sources, and a recipe you can actually cook wherever you live."
+  },
+  "pillars": {
+    "pillar_1_traffic_growth": {
+      "objective": "Convert existing page-one visibility into clicks, lift staples and hubs onto page one, and widen the funnel with language, link and distribution layers, in that order.",
+      "frameworks": [
+        "Technical SEO hygiene first (Google Search Central: canonicalization, sitemaps, structured data, hreflang)",
+        "Hub-and-spoke topic clusters / pillar pages",
+        "SERP CTR engineering: title-link, snippet and image optimisation measured with controlled before/after tests",
+        "Search-intent mapping (informational / navigational / transactional / local) and content-type matching",
+        "E-E-A-T: experience, expertise, authoritativeness, trust (Search Quality Rater Guidelines; Helpful Content guidance)",
+        "Digital PR and entity-based link earning; Pinterest/YouTube/Discover as secondary search surfaces",
+        "RICE prioritisation and 28-day test windows"
+      ],
+      "references": {
+        "recipe_structured_data": "https://developers.google.com/search/docs/appearance/structured-data/recipe",
+        "canonicalization": "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls",
+        "hreflang": "https://developers.google.com/search/docs/specialty/international/localized-versions",
+        "core_web_vitals": "https://web.dev/articles/vitals",
+        "helpful_content_eeat": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+        "title_links": "https://developers.google.com/search/docs/appearance/title-link",
+        "schema_org_recipe": "https://schema.org/Recipe",
+        "nngroup": "https://www.nngroup.com"
+      },
+      "workstreams": {
+        "A_technical_foundation": {
+          "goal": "One page, one URL, one canonical, correctly indexable, correctly described.",
+          "guidelines": [
+            {
+              "id": "T-A1",
+              "strategy": "Canonical architecture decision: dish hub vs recipe page (intent-based, not blanket redirect)",
+              "why": "The schema has dishes (1) -> recipes (N). 125 slugs exist as both /dish/ and /recipe/. Blanket redirects lose the hub concept; leaving both splits signals.",
+              "steps": [
+                "Export every /dish/ and /recipe/ URL with dish_id, recipe count per dish, impressions, clicks, position, inbound internal links and word count.",
+                "Rule 1: dish with exactly one recipe -> merge into ONE canonical page (default /recipe/{slug}) because Recipe rich results and Recipe Gallery already attach to /recipe/ pages (4,166 of 6,122 page impressions). Move the dish story (origin, native name, pronunciation, sources) into labelled sections of that page; 301 /dish/{slug} -> /recipe/{slug}.",
+                "Rule 2: dish with 2+ recipe variants (regional, modern/traditional via recipes.variant_type) -> /dish/{slug} becomes the hub canonical for the dish name query; each /recipe/{slug} variant keeps a distinct title (e.g., 'Traditional X', 'Quick weeknight X') and self-canonicalises.",
+                "Rule 3: /story/ pages (4 URLs) fold into the dish/recipe page as a section; 301 them.",
+                "Keep the page with the highest combined impressions+links as the target; never redirect to a page that loses content the other had.",
+                "Update internal links, sitemaps and breadcrumbs to the final canonical only; then re-submit sitemaps and monitor 'Page indexing' for 4-6 weeks."
+              ],
+              "effort": "L",
+              "impact": "very high",
+              "kpis": [
+                "Duplicate slug pairs: 125 -> 0",
+                "'Duplicate without user-selected canonical' count -> 0",
+                "Median position of merged pages improves >=3 positions in 8 weeks",
+                "Impressions per canonical page up (consolidated)"
+              ],
+              "evidence_from_data": [
+                "125 overlapping slugs",
+                "dish URLs: 238 URLs, 871 impressions, 3 clicks vs recipe URLs: 510, 4,166, 28"
+              ],
+              "tools": [
+                "Screaming Frog / Sitebulb",
+                "GSC Page indexing + URL Inspection",
+                "Supabase SQL",
+                "Redirect map in CDN/edge config"
+              ],
+              "owner": "SEO lead + backend engineer",
+              "pitfalls": [
+                "Redirect chains",
+                "Redirecting to pages with thinner content",
+                "Forgetting hreflang/sitemap updates"
+              ]
+            },
+            {
+              "id": "T-A2",
+              "strategy": "URL normalisation: trailing slash, case, parameters, slugs",
+              "why": "31 trailing-slash twins, '-mina' artefact slugs, non-ASCII slugs and inconsistent country suffixes create duplicates and weak shareable URLs.",
+              "steps": [
+                "Pick one pattern (recommend no trailing slash) and enforce with a single 301 at the edge; add self-referencing rel=canonical to every indexable page.",
+                "Slug standard: ascii-transliterated, lowercase, {dish-name}[-{country}] only when the name is ambiguous. Map accents (fruta-pao, bourgeois-grille). Keep the accented form in the H1 and name fields.",
+                "Strip '-mina' and similar import suffixes; 301 old to new; keep an url_redirects table (see schema_additions) so redirects are data, not code.",
+                "Collapse near-duplicate variants (trida-handmade-pasta-* x3, bissap-* x4) into one canonical each.",
+                "Parameter URLs (/recipe-index?country=Kenya): canonical to the clean hub (/kenyan-recipes) or noindex,follow; never in sitemap.",
+                "Remove /sitemap-pages.xml, /install and other utility URLs from indexation (noindex) and from search-facing internal links."
+              ],
+              "effort": "M",
+              "impact": "high",
+              "kpis": [
+                "Trailing-slash URLs indexed: 31 -> 0",
+                "Non-ASCII slugs: 12 -> 0",
+                "Redirect chains = 0 (crawler check)"
+              ],
+              "evidence_from_data": [
+                "31 trailing-slash pairs (160 impressions)",
+                "19 '-mina' slugs",
+                "12 non-ASCII slugs"
+              ],
+              "owner": "Backend engineer"
+            },
+            {
+              "id": "T-A3",
+              "strategy": "Sitemap, robots and indexation governance",
+              "why": "Search engines need a clean list of canonical, valuable URLs; quality gates stop thin pages from diluting the site.",
+              "steps": [
+                "Generate sitemaps by type (recipes, dishes/hubs, countries, guides, blog, languages) with accurate lastmod from recipes.updated_at; only canonical 200 URLs.",
+                "Index gate: a page is indexable only if it passes a checklist (is_african true, summary >=120 words, >=1 image with alt, ingredients + steps present, safety_notes where relevant, verification_status not 'draft'). Everything else gets noindex until fixed.",
+                "Use the existing missing_recipes_report / missing_items_report tables as the QA backlog feed.",
+                "Submit to Google Search Console and Bing Webmaster Tools; enable IndexNow for fast Bing/Yandex discovery.",
+                "Do not block CSS/JS/images in robots.txt; allow reputable AI/search crawlers by deliberate policy (see AI search workstream)."
+              ],
+              "effort": "S",
+              "impact": "medium-high",
+              "kpis": [
+                "Sitemap URLs equal canonical indexable URLs (100%)",
+                "Indexed / submitted ratio >90%",
+                "'Crawled - currently not indexed' trending down"
+              ],
+              "owner": "SEO + backend"
+            },
+            {
+              "id": "T-A4",
+              "strategy": "Off-niche pruning and topical focus",
+              "why": "Thai iced tea, tonkotsu ramen, rendang, baked feta pasta and Scandinavian salmon do not support the 'African food authority' signal.",
+              "steps": [
+                "Query recipes where is_african = false or continent <> 'Africa' (the schema already has these fields).",
+                "Decision per page: (a) delete + 301 to the closest African equivalent, (b) keep as noindex 'world equivalent' context linked from the African dish via recipes.world_equivalent_dish, or (c) reframe as a genuine African-diaspora fusion with a verified story.",
+                "Keep 'African fusion' only when it has a documented cultural link (e.g., egusi-ramen-fusion needs a story or removal)."
+              ],
+              "effort": "S",
+              "impact": "medium",
+              "kpis": [
+                "Non-African indexable pages: ~14 -> 0",
+                "Share of site tagged is_african = true and indexable: 100%"
+              ],
+              "evidence_from_data": [
+                "Off-niche URLs found in Pages.csv: salmon x3, thai-iced-tea, baked-feta-pasta, rendang, tonkotsu-ramen"
+              ]
+            },
+            {
+              "id": "T-A5",
+              "strategy": "Core Web Vitals and mobile rendering baseline",
+              "why": "Core Web Vitals are a ranking signal (tie-breaker) and, more importantly, the main driver of mobile abandonment on mid-range devices.",
+              "steps": [
+                "Measure with PageSpeed Insights / CrUX / GSC Core Web Vitals report for recipe, dish, country and home templates.",
+                "Google 'good' thresholds at the 75th percentile: LCP <= 2.5 s, INP <= 200 ms, CLS <= 0.1. Internal targets: LCP <= 2.0 s, INP <= 150 ms, CLS <= 0.05 on mobile 4G.",
+                "Fixes: preload and prioritise the LCP hero (fetchpriority=high), AVIF/WebP with srcset/sizes, explicit width/height, lazy-load below the fold, self-host/subset fonts with font-display: swap, defer third-party scripts, edge-cache HTML, avoid popups that cover content on mobile.",
+                "Budget: 150 KB critical-path JS, <300 KB image weight above the fold."
+              ],
+              "effort": "M",
+              "impact": "high",
+              "kpis": [
+                "75th-percentile LCP, INP, CLS all 'Good' for mobile on >=90% of URLs",
+                "Mobile bounce rate -15%"
+              ],
+              "tools": [
+                "PageSpeed Insights",
+                "CrUX dashboard",
+                "WebPageTest",
+                "Lighthouse CI in the deploy pipeline"
+              ]
+            }
+          ]
+        },
+        "B_serp_ctr_engineering": {
+          "goal": "Turn the 3,000+ weekly page-one impressions into clicks.",
+          "guidelines": [
+            {
+              "id": "T-B1",
+              "strategy": "Controlled title/meta rewrite for the top 100 impression pages",
+              "why": "Titles and descriptions are the cheapest lever and fully in your control; Google may rewrite them, so write them to match the page and the query.",
+              "steps": [
+                "Start with striking-distance pages (data_foundation.striking_distance_pages_pos_4_12_zero_clicks) and the top queries.",
+                "Title formula for dish queries: {Dish name} ({plain-English meaning}) Recipe from {Country} | {time or key differentiator} | LadhaQuest. Keep ~50-60 characters visible on mobile.",
+                "Meta description formula (140-155 chars): answer the definition in <=15 words, state the payoff (time, servings, authentic/verified), end with a verb CTA ('Cook it with substitutes you can find abroad').",
+                "Guide pages (e.g., Ugali vs Fufu): title '{A} vs {B}: Differences in Taste, Texture and How to Cook Each'; first 50 words = the direct answer, then a comparison table; FAQ block below.",
+                "Test method: split pages into matched groups (A: change, B: hold) by impressions and position; run 28 days; compare CTR at equal position using GSC page-filter exports (or CausalImpact for small groups). Roll out winners and keep a changelog (date, URL, old/new).",
+                "Never keyword-stuff or promise what the page does not deliver; Google rewrites misleading titles."
+              ],
+              "effort": "M",
+              "impact": "very high",
+              "kpis": [
+                "CTR for positions 4-10 pages: 0.56% -> 2.0% (60 days) -> 3.0% (120 days)",
+                "Total clicks per 1,000 impressions"
+              ],
+              "evidence_from_data": [
+                "/guides/ugali-vs-fufu 328 impr at 7.0, 0 clicks",
+                "/recipe/egyptian-tarb 322 at 7.9, 0 clicks",
+                "/recipe/katapa-zambia 129 at 7.0, 0 clicks"
+              ],
+              "tools": [
+                "GSC API",
+                "Looker Studio",
+                "Google Sheets changelog",
+                "CausalImpact"
+              ]
+            },
+            {
+              "id": "T-B2",
+              "strategy": "Complete and truthful Recipe structured data",
+              "why": "Recipe rich results and Recipe Gallery already deliver 3,511 impressions; richer valid markup improves eligibility, feature display and snippet clarity.",
+              "steps": [
+                "Validate every template with Rich Results Test; fix errors and warnings.",
+                "Required: name, image. Recommended: author, datePublished, description, keywords, recipeCategory, recipeCuisine (country + 'African'), prepTime, cookTime, totalTime (ISO 8601), recipeYield, recipeIngredient, recipeInstructions as HowToStep (with images where available), nutrition (calories etc. from recipes.calories/protein/carbs/fats), video where available.",
+                "Provide 3 image ratios (16:9, 4:3, 1:1), min 1200 px wide, in the markup; first image = the finished dish, bright, unobstructed.",
+                "aggregateRating and review ONLY from real moderated user reviews (recipe_reviews where moderation_status = 'approved') and only when count >= a sensible minimum (e.g., 5). Do not seed or fabricate ratings: it violates Google guidelines and risks manual actions.",
+                "Add Organization and WebSite (with SearchAction) on the home page, BreadcrumbList everywhere, FAQPage only where visible Q&A exists (note: FAQ rich results are now limited to well-known authoritative sites, but the markup still helps machines parse content), and a Person schema for creators/reviewers.",
+                "Add Dataset or ItemList schema on hub and country pages."
+              ],
+              "effort": "M",
+              "impact": "high",
+              "kpis": [
+                "0 errors and <5% warnings in the GSC Enhancements > Recipe report",
+                "Recipe Gallery CTR 0.49% -> >=2%",
+                "Share of recipe pages with video or step images"
+              ],
+              "tools": [
+                "Rich Results Test",
+                "Schema Markup Validator",
+                "GSC Enhancements"
+              ]
+            },
+            {
+              "id": "T-B3",
+              "strategy": "Image-first SERP optimisation (Recipe Gallery, Google Images, Discover, Pinterest)",
+              "why": "Recipe Gallery is an image carousel at position 7.3 with 0.49% CTR: the thumbnail is the ad.",
+              "steps": [
+                "Shoot or commission bright, high-contrast hero images with the dish plated, in natural light, consistent crop; avoid clutter and text overlays.",
+                "Use descriptive file names (egyptian-tarb-recipe.jpg), alt text that describes the dish plainly, and captions for step photos.",
+                "Use media_assets (is_primary_thumbnail, step_number, license_source, credit) to enforce one primary thumbnail per recipe and to track licensing; replace any stock or AI imagery of African dishes that misrepresents them.",
+                "Enable max-image-preview:large in robots meta for Discover eligibility and add a 1200 px 'hero' variant.",
+                "Auto-generate Pinterest-ready vertical pins (2:3) per recipe and push to a Pinterest business account with rich pins."
+              ],
+              "effort": "M",
+              "impact": "high",
+              "kpis": [
+                "Image-search impressions and clicks (GSC Search type: Image)",
+                "Gallery CTR",
+                "Pinterest outbound clicks"
+              ],
+              "pitfalls": [
+                "AI-generated food photos mislead users and the arXiv World Wide Dishes study shows image models often misrepresent African dishes; use real photography."
+              ]
+            },
+            {
+              "id": "T-B4",
+              "strategy": "Definition-intent and comparison content (win the snippet, keep the click)",
+              "why": "Queries like 'tarb', 'lumanda in english', 'is ugali and fufu the same' are answered fast. The page must give the short answer and a reason to scroll.",
+              "steps": [
+                "Top-of-page 'Quick answer' (40-50 words) plus a mini-card: native name, pronunciation, country, main ingredients, serves/time.",
+                "Below it: why it matters, how to cook, substitutes, variations, FAQs.",
+                "Publish the comparison cluster (Ugali vs Fufu is already 328 impressions): Jollof (Nigeria/Ghana/Senegal/Liberia), Injera vs Canjeero vs Lahoh, Mandazi vs Puff-puff vs Magwinya, Chapati vs Roti vs Sabaayad, Posho vs Nshima vs Sadza vs Pap vs Ugali, Egusi vs Pumpkin seed stews, Berbere vs Mitmita vs Ras el hanout.",
+                "Interlink each comparison to the dish pages it names; add a 'Cook both' CTA."
+              ],
+              "effort": "M",
+              "impact": "high",
+              "kpis": [
+                "Comparison pages in top 5 for target queries",
+                "CTR of guide pages >= 3%"
+              ],
+              "evidence_from_data": [
+                "'ugali vs fufu' 123 + 'fufu vs ugali' 24 + 'is ugali and fufu the same' 10+10"
+              ]
+            }
+          ]
+        },
+        "C_content_architecture_and_authority": {
+          "goal": "Make hubs the highest-authority pages and every dish reachable in three clicks.",
+          "guidelines": [
+            {
+              "id": "T-C1",
+              "strategy": "Rebuild country and regional hubs as the primary ranking assets",
+              "why": "Hubs rank 36-57 on average while single dishes rank 6-10. Hubs should own 'Nigerian food', 'Ghanaian recipes', 'Kenyan food' queries and push authority down.",
+              "steps": [
+                "Country page template: 800-1,500 useful words of original content (staples, flavour base, street food, festive dishes, drinks, regional differences, how to shop abroad), a curated top-12 dish grid, filters (difficulty, time, vegetarian, heat_level), a map, and 'start here' trail.",
+                "Use data: dishes + recipes count, average heat_level, top ingredients per country (computed from recipe_ingredients), is_verified_authentic share.",
+                "Add 'Best of' lists: 'Best Nigerian soups', 'Easy Ghanaian dishes', 'East African street food'.",
+                "Consolidate duplicate hub routes: /nigerian-recipes, /country/nigeria, /west-african-recipes, /recipe-index. Pick one canonical per intent and redirect the rest.",
+                "Add 8-15 contextual internal links from each hub to dishes and from each dish back to its hub, region hub and 3 related dishes (use recipe_similarity_scores)."
+              ],
+              "effort": "L",
+              "impact": "very high",
+              "kpis": [
+                "Hub average position <15 for 'country + food/recipes' queries",
+                "Hub clicks >= 10% of site clicks",
+                "Internal links per dish >= 8"
+              ],
+              "evidence_from_data": [
+                "/country/nigeria 50.9",
+                "/country/ghana 54.1",
+                "/kenyan-recipes 36.3 (only hub with a click)",
+                "/south-african-recipes 57.0"
+              ]
+            },
+            {
+              "id": "T-C2",
+              "strategy": "Staple-dish 'definitive guide' program",
+              "why": "Staples (injera, ugali, jollof, fufu, tagine, suya, mandazi, chapati, bunny chow, egusi) carry the real volume but compete with large publishers.",
+              "steps": [
+                "Pick 25 staples. Each gets a 2,000-3,000-word definitive guide: origin and etymology, regional variants, step-by-step with photos/video, troubleshooting, shopping and substitutes by country, nutrition, serving, FAQs, expert/elder quote, sources.",
+                "Show first-hand experience: step photos from a real cook, tested notes, failure fixes.",
+                "Add a visible 'Reviewed by' and 'Last verified' line linked to a creator/reviewer profile (creator_profiles, verification_status).",
+                "Target 3-5 earned links per guide via outreach (see D workstream)."
+              ],
+              "effort": "L",
+              "impact": "very high",
+              "kpis": [
+                "Staples ranking top 10: 0 -> 10 in 6 months",
+                "Organic clicks from staples >30% of total"
+              ],
+              "evidence_from_data": [
+                "/recipe/injera 55.7",
+                "'ugali recipe' 47.8",
+                "'injera recipe' 71.3"
+              ]
+            },
+            {
+              "id": "T-C3",
+              "strategy": "Long-tail programmatic engine with quality gates",
+              "why": "The site already gets impressions from hundreds of obscure dishes (e.g., bonbon coco, gemere, kanda ti nyma). This is a rare asset: scale it carefully.",
+              "steps": [
+                "Template every dish page identically: summary, native name, pronunciation, region, history with cited sources, ingredients with substitutions, steps, FAQs, related dishes.",
+                "Gate: no page published at scale without a human-checked story and at least one external source in history_sources/cultural_sources.",
+                "Prioritise countries with ranking momentum and low competition (Madagascar, Burundi, Eritrea, Libya, CAR, Comoros, Seychelles, Namibia, Botswana, Zambia).",
+                "Fill gaps systematically from missing_recipes_report/missing_items_report; track coverage per country (target 20+ verified dishes per country, 54 countries).",
+                "Avoid thin duplication: do not publish near-identical variants; use variant_type to differentiate meaningfully."
+              ],
+              "effort": "L",
+              "impact": "high",
+              "kpis": [
+                "Verified dishes per country >=20",
+                "Indexed/published ratio >90%",
+                "Long-tail impressions growth +20% MoM"
+              ]
+            },
+            {
+              "id": "T-C4",
+              "strategy": "Query-to-content workflow (use GSC as the editorial calendar)",
+              "why": "Your own queries reveal naming variants and missing intents ('brukutu/burukutu', 'pilau/pilaou', 'ingera', 'tchep/thieboudienne').",
+              "steps": [
+                "Weekly: export queries with impressions >= 5 and position 6-30; map to URL; mark gap (no page), mismatch (wrong page ranking) or optimise (title/section).",
+                "Add alias handling: use ingredient_aliases for ingredients and a dish_aliases field/table for dish spellings so pages answer all common spellings in headings, FAQs and schema alternateName.",
+                "Create 'What is X?', 'X in English', 'How to pronounce X' sections where the queries show it."
+              ],
+              "effort": "S",
+              "impact": "medium-high",
+              "kpis": [
+                "Number of queries mapped to a purposeful page",
+                "Alias coverage per top-200 dishes"
+              ],
+              "evidence_from_data": [
+                "'brukutu' vs 'burukutu' vs 'brukutu drink'",
+                "'fruta pao' vs 'fruta pão' vs 'fruta-pão'",
+                "'pilau' vs 'pilaou'"
+              ]
+            }
+          ]
+        },
+        "D_international_and_local": {
+          "goal": "Meet Arabic, French and Portuguese demand, and win African markets where you already rank 6-12.",
+          "guidelines": [
+            {
+              "id": "T-D1",
+              "strategy": "Localised language versions with hreflang",
+              "why": "28 non-English queries already surface, many at positions 1-10 (Arabic for Egyptian/Libyan dishes, French for Senegal/Madagascar/Cote d'Ivoire, Portuguese for fruta-pao and Mozambique).",
+              "steps": [
+                "Phase 1: translate the top 50 pages by impressions per language (ar, fr, pt) using recipe_translations; human-review via verified translators (translations.verified).",
+                "URL pattern: /fr/recipe/{slug}, /ar/..., /pt/... with reciprocal hreflang annotations (including x-default) in HTML or sitemaps; translate title, meta, H1, schema fields (name, description, recipeIngredient, recipeInstructions).",
+                "Keep native dish names untranslated; add transliteration and phonetic spellings.",
+                "Do not auto-translate at scale without review; machine translation of food culture often errs.",
+                "For Arabic, ensure RTL layout and Arabic numerals/measure conventions."
+              ],
+              "effort": "L",
+              "impact": "high",
+              "kpis": [
+                "Impressions from non-English queries +300% in 6 months",
+                "Localized page CTR vs English baseline"
+              ],
+              "evidence_from_data": [
+                "Arabic queries for Egyptian ahwa, kebda eskandarani, hawawshi; Libyan zumita",
+                "French: tchep, langouste a la vanille, ingredients pour tchep senegalais; Portuguese: fruta pao assada"
+              ]
+            },
+            {
+              "id": "T-D2",
+              "strategy": "Africa-first localisation: ingredient names, units, prices and availability",
+              "why": "African countries rank well (Zambia 8.0, Zimbabwe 7.5, Namibia 6.3) but with tiny volume. Local relevance is the way to grow it.",
+              "steps": [
+                "Show local ingredient names per country (ingredient_aliases.country_code, is_primary_local_name) and local units (cups vs grams vs tins).",
+                "Show approximate local prices/availability using ingredient_availability; start with Kenya, Nigeria, Ghana, South Africa, Zambia, Tanzania, Uganda, Zimbabwe.",
+                "Lite mode and WhatsApp share buttons; M-Pesa/mobile-money-friendly monetisation later (see retention)."
+              ],
+              "effort": "M",
+              "impact": "medium-high",
+              "kpis": [
+                "African click share 21% -> 35%",
+                "WhatsApp shares per 1,000 sessions"
+              ]
+            },
+            {
+              "id": "T-D3",
+              "strategy": "Diaspora market playbook (US, UK, Canada, Australia, Sweden, Germany)",
+              "why": "Outside Africa is 70.6% of impressions and 26 of 33 clicks. These users need sourcing help, cultural context and trust.",
+              "steps": [
+                "Create 'Where to buy African ingredients in [country/city]' pages using venues and affiliate_suppliers; include online stores and shipping notes.",
+                "US/UK/CA/AU: use cups+oz and metric toggle; use imperial in the US default; list nearest substitutes (collards for kontomire, etc.) from ingredient_substitutions with flavour/texture impact.",
+                "Event pages: Black History Month, Heritage Month, Africa Day (25 May), Eid, Christmas/Kwanzaa, Ramadan iftar menus.",
+                "Partner with diaspora creators and community stores."
+              ],
+              "effort": "M",
+              "impact": "high",
+              "kpis": [
+                "US/UK CTR: 0.76%/0.47% -> 2%",
+                "Affiliate clicks per 1,000 sessions"
+              ]
+            }
+          ]
+        },
+        "E_authority_links_and_ai_search": {
+          "goal": "Add the off-site authority that head terms require, and be citable by journalists and AI assistants.",
+          "guidelines": [
+            {
+              "id": "T-E1",
+              "strategy": "Linkable assets and digital PR",
+              "why": "Head-term ranking needs referring domains; competitors such as TasteAtlas gain press citations through rankings and data.",
+              "steps": [
+                "Create 4-6 original, citable assets: 'The African Food Atlas' (interactive map of dishes by country with data), 'Pan-African Pantry Index' (ingredient prices/availability by country), 'African Dish Name Glossary' with pronunciations, 'Jollof Wars: A Data-led Comparison', 'Heritage Calendar of African Festivals and Foods'.",
+                "Pitch to African and diaspora media, food journalists, universities, cultural institutions, embassies' culture desks, and cooking educators; offer expert quotes and data.",
+                "Use HARO-style services (Qwoted, Featured, Connectively successors), Help a B2B Writer and local press lists.",
+                "Seek contributions from named chefs/elders; interview series 'Grandmother's Table'.",
+                "Wikipedia/Wikidata: add accurate citations to dish articles only where LadhaQuest content is a genuine source, never spam. Maintain a Wikidata item for the brand if notability criteria are met (ingredients already have wikidata_qid)."
+              ],
+              "effort": "L",
+              "impact": "high",
+              "kpis": [
+                "Referring domains: baseline -> +60 in 6 months",
+                "Branded queries per week",
+                "Press mentions per quarter"
+              ],
+              "pitfalls": [
+                "Paid link schemes",
+                "Link exchanges",
+                "Low-quality directories"
+              ]
+            },
+            {
+              "id": "T-E2",
+              "strategy": "AI-search readiness (GEO / answer engines)",
+              "why": "Assistants cite pages that are structured, factual, sourced and entity-clear. A verified African-food reference is rare and valuable.",
+              "steps": [
+                "Make facts extractable: short definition paragraph, labelled fields, tables, JSON-LD, stable URLs and clear authorship.",
+                "Publish a public, citable data page per dish (name variants, country, ethnolinguistic group, ingredients, sources).",
+                "Add an llms.txt describing the site structure and allowed use (a low-cost, still-unproven practice; competitors such as The African Gourmet already publish one) and decide AI-crawler policy deliberately in robots.txt.",
+                "Track citations: query ChatGPT, Gemini, Perplexity, Copilot and Google AI Overviews monthly for 50 target prompts ('what is tarb', 'authentic jollof recipe Ghana') and log whether LadhaQuest is cited.",
+                "Maintain a corrections page to build trust."
+              ],
+              "effort": "M",
+              "impact": "medium-high",
+              "kpis": [
+                "AI citation share across 50 tracked prompts",
+                "Referral traffic from AI assistants (GA4 referrers)"
+              ]
+            },
+            {
+              "id": "T-E3",
+              "strategy": "Distribution flywheel: YouTube Shorts, Pinterest, Instagram, TikTok, WhatsApp",
+              "why": "Recipe discovery is visual and social; each channel returns links, brand searches and audiences for the newsletter.",
+              "steps": [
+                "Repurpose each recipe into a 30-60 s vertical video (hands, sizzle, final plate) plus a 6-8 pin set; link every asset back to the canonical URL.",
+                "Weekly 'Dish of the Week' series and 'Say it right' pronunciation shorts (data from pronunciation_guides).",
+                "Embed videos in pages (VideoObject schema) to increase dwell time and rich-result eligibility.",
+                "Community channels: WhatsApp channel and Telegram for Africa, Facebook groups for diaspora."
+              ],
+              "effort": "M",
+              "impact": "medium-high",
+              "kpis": [
+                "Social-referred sessions",
+                "Branded search volume",
+                "Video views to site CTR"
+              ]
+            }
+          ]
+        }
+      },
+      "anti_patterns": [
+        "Mass-publishing AI-written recipes without testing or sources.",
+        "Fake ratings or reviews.",
+        "Redirecting every /dish/ to /recipe/ without checking intent and variant count.",
+        "Translating with raw machine output and no review.",
+        "Chasing head-term keywords before consolidating authority."
+      ]
+    },
+    "pillar_2_user_experience": {
+      "objective": "Make every visit fast, trustworthy and easy to act on, whether the user is cooking now on a 4G phone in Lusaka or planning a diaspora weekend in Houston.",
+      "frameworks": [
+        "Jobs-To-Be-Done: 'I need to cook this authentic dish tonight with what I can buy near me.' / 'Tell me what this dish is.' / 'Plan my week.'",
+        "Nielsen Norman Group usability heuristics and progressive disclosure",
+        "Mobile-first design, performance budgets, Core Web Vitals",
+        "Accessibility: WCAG 2.2 AA",
+        "Information scent and findability (IA, search, filters)",
+        "Experimentation: A/B testing with guardrail metrics"
+      ],
+      "personas": [
+        {
+          "name": "Diaspora Explorer",
+          "location": "US/UK/CA/AU",
+          "job": "Cook a dish from home or heritage with hard-to-find ingredients",
+          "needs": [
+            "Substitutions",
+            "Unit conversion",
+            "Where to buy",
+            "Story to share"
+          ]
+        },
+        {
+          "name": "Everyday African Cook",
+          "location": "Nigeria, Kenya, Ghana, Zambia etc.",
+          "job": "Make a familiar dish properly or learn another country's",
+          "needs": [
+            "Local names",
+            "Low-data pages",
+            "Local prices",
+            "WhatsApp share"
+          ]
+        },
+        {
+          "name": "Curious Food Learner",
+          "location": "Global",
+          "job": "Understand what a dish is and its culture",
+          "needs": [
+            "Quick answer",
+            "Pronunciation",
+            "History with sources",
+            "Comparisons"
+          ]
+        },
+        {
+          "name": "Planner / Family Cook",
+          "location": "Global",
+          "job": "Plan meals and a shopping list",
+          "needs": [
+            "Meal plans",
+            "Shopping lists",
+            "Dietary filters",
+            "Serving scaling"
+          ]
+        }
+      ],
+      "guidelines": [
+        {
+          "id": "U-1",
+          "strategy": "Answer-first recipe page with a 'Jump to Recipe' and quick-facts card",
+          "why": "Search arrivals decide in seconds; definition-intent users must see the answer, cook-intent users must see ingredients.",
+          "steps": [
+            "Above the fold on mobile: dish name (native + English), 1-sentence definition, hero image, time/serves/difficulty/heat chips, verified badge, 'Jump to recipe' and 'Save' buttons.",
+            "Sticky mini bar with Save, Share, Scale servings.",
+            "Progressive disclosure: collapsible 'History and culture', 'Variations', 'Substitutes' under the recipe card.",
+            "Test: ingredients before the story or story first? Run an A/B with scroll depth and cook-start as metrics."
+          ],
+          "effort": "M",
+          "impact": "high",
+          "kpis": [
+            "Mobile bounce rate -15 to -20%",
+            "Recipe-card interaction rate >=35%",
+            "Engaged time >=2m30s"
+          ],
+          "owner": "Product designer + front-end"
+        },
+        {
+          "id": "U-2",
+          "strategy": "Cook Mode and interactive recipe tools",
+          "why": "Messy hands, wasted phone wake-ups and scaling mistakes are the top pain points in kitchen use.",
+          "steps": [
+            "Cook Mode: one step per screen, large text, Screen Wake Lock API, voice 'next step', built-in timers (recipe steps with durations).",
+            "Servings scaler (0.5x-4x) with fractions and unit toggle (metric/US) defaulting by country.",
+            "Ingredient checklist that persists, with 'add missing to shopping list' (shopping_list_items.is_pantry_missing).",
+            "Step photos and loop videos from media_assets (media_type video_loop)."
+          ],
+          "effort": "M",
+          "impact": "high",
+          "kpis": [
+            "Cook Mode activation rate on mobile >=12%",
+            "Completion rate (user_recipe_interactions.completion_percentage)",
+            "Abandon rate -10%"
+          ]
+        },
+        {
+          "id": "U-3",
+          "strategy": "Diaspora ingredient intelligence",
+          "why": "Missing ingredients are the biggest barrier outside Africa and are a differentiator for the platform.",
+          "steps": [
+            "On each ingredient: tap to see aliases by country, what it looks like, where to buy, and ranked substitutes with ratio, flavour/texture impact and cooking adjustments (ingredient_substitutions fields).",
+            "'I'm in [country]' selector persisted in profile.city/country; adjusts names, units and suppliers.",
+            "Dietary filter chips from dietary_tags / allergen_tags with an allergen banner and safety_notes.",
+            "Affiliate links only through affiliate_suppliers with clear labelling."
+          ],
+          "effort": "M",
+          "impact": "high",
+          "kpis": [
+            "Substitution tooltip engagement >=18%",
+            "Affiliate CTR",
+            "Pages/session +25%"
+          ]
+        },
+        {
+          "id": "U-4",
+          "strategy": "Findability: search, filters and the atlas",
+          "why": "Visitors arrive on obscure dishes; success depends on discovering a second dish.",
+          "steps": [
+            "Global search with typo tolerance and alias/native-name matching (ingredient_aliases + dish aliases), autosuggest with country flags.",
+            "Facets: country, region, course (category), diet, time, difficulty, heat_level, occasion_tags, verified only.",
+            "Interactive map and Atlas (/cuisine-map, /atlas exist) with region trails and a mobile-friendly list fallback.",
+            "'Related dishes' and 'Same ingredient, different country' modules from recipe_similarity_scores.",
+            "Reduce utility pages indexed (recipe-index parameter pages) but keep them usable for users."
+          ],
+          "effort": "M",
+          "impact": "high",
+          "kpis": [
+            "Search usage rate",
+            "Search exit rate",
+            "Second-page-view rate >=45%"
+          ]
+        },
+        {
+          "id": "U-5",
+          "strategy": "Performance, offline and low-data mode (PWA)",
+          "why": "69% mobile and many African networks; speed is a feature.",
+          "steps": [
+            "Implement Service Worker caching for visited recipes and a 'Save for offline' button; make /install a real onboarding prompt (not indexed).",
+            "Data-saver mode: skip autoplay, serve smaller images, defer video.",
+            "Performance budget enforced in CI (Lighthouse CI)."
+          ],
+          "effort": "M",
+          "impact": "medium-high",
+          "kpis": [
+            "PWA installs / returning mobile users >=3%",
+            "LCP good on 90% of mobile URLs"
+          ]
+        },
+        {
+          "id": "U-6",
+          "strategy": "Trust cues, accessibility and inclusive design",
+          "why": "Cultural content demands credibility; accessibility expands reach and is increasingly a legal expectation.",
+          "steps": [
+            "Visible provenance: author/reviewer, verified status, sources, last verified date, corrections link.",
+            "Accessibility: colour contrast >=4.5:1, semantic headings, alt text, keyboard navigation, focus states, captions for video, audio for pronunciation with transcripts.",
+            "Language switcher and RTL support.",
+            "No intrusive interstitials on mobile; ads (if used) limited and fixed-size to avoid CLS."
+          ],
+          "effort": "M",
+          "impact": "medium",
+          "kpis": [
+            "WCAG 2.2 AA audit passes",
+            "Trust-related feedback (NPS comments)"
+          ]
+        },
+        {
+          "id": "U-7",
+          "strategy": "Feedback loops and UX research",
+          "why": "Without analytics and qualitative research, UX improvements are guesses.",
+          "steps": [
+            "Instrument events (see measurement_framework). Add Microsoft Clarity or Hotjar for heatmaps and session replays with consent.",
+            "Quarterly 5-user usability tests per persona; 1-question on-page survey ('Did you find what you needed?').",
+            "Run monthly experiments with pre-registered hypotheses and guardrail metrics (bounce, CWV)."
+          ],
+          "effort": "S",
+          "impact": "medium",
+          "kpis": [
+            "Experiments per month >=2",
+            "Task success rate >=85%"
+          ]
+        }
+      ],
+      "anti_patterns": [
+        "Long life-story preambles before the recipe",
+        "Popups covering content on mobile",
+        "Auto-playing sound",
+        "Hiding ingredients behind logins",
+        "Unit-less quantities"
+      ]
+    },
+    "pillar_3_brand_uniqueness_and_visibility": {
+      "objective": "Be unmistakably the verified, respectful home of African food knowledge and be remembered, named and searched.",
+      "frameworks": [
+        "Category design and positioning (Dunford/Ries & Trout): own a category, not a keyword",
+        "Brand distinctiveness (Byron Sharp / Ehrenberg-Bass): distinctive assets and mental availability",
+        "E-E-A-T and entity SEO: Organization, Person, sameAs and knowledge graph",
+        "Content pillars and storytelling (Story Brand / narrative frameworks)",
+        "Community-led growth and ethical cultural attribution"
+      ],
+      "guidelines": [
+        {
+          "id": "B-1",
+          "strategy": "Positioning and messaging architecture",
+          "why": "Competitors are generalist blogs or rankings. LadhaQuest can be the verified reference with real cooking utility.",
+          "steps": [
+            "Positioning: 'The verified atlas of African food: true names, true stories, recipes that work where you live.'",
+            "Three proof pillars: Verified (named reviewers, sources), Rooted (native names, pronunciation, ethnolinguistic attribution), Practical (substitutes, availability, tools).",
+            "Explain 'Ladha' (Swahili for taste/flavour) on the About page and in a brand story; keep naming consistent (LadhaQuest everywhere) and distinct from the 'Ladha Za Afrika' event.",
+            "Voice: warm, respectful, precise; avoid 'exotic', 'tribal' tropes; credit communities."
+          ],
+          "effort": "S",
+          "impact": "high",
+          "kpis": [
+            "Aided/unaided brand recall in surveys",
+            "Branded query volume",
+            "Direct traffic share"
+          ]
+        },
+        {
+          "id": "B-2",
+          "strategy": "Visible Verification System",
+          "why": "The schema has is_verified_authentic, verification_status, history_sources, cultural_sources and regional review fields in uploads: a ready-made trust engine.",
+          "steps": [
+            "Define verification levels (Draft, Community, Reviewed, Elder/Chef verified) shown as a badge with a tooltip explaining criteria.",
+            "Show reviewer name, region and date; link to creator_profiles; display sources.",
+            "Publish an Editorial and Verification Policy page and a Corrections log.",
+            "Regional reviewer network (uploads.regional_reviewer_id/review_region) with credits and rewards."
+          ],
+          "effort": "M",
+          "impact": "very high",
+          "kpis": [
+            "Verified share of top-100 pages =100%",
+            "Trust score in surveys",
+            "Press/citation mentions of the verification system"
+          ]
+        },
+        {
+          "id": "B-3",
+          "strategy": "Signature proprietary assets",
+          "why": "Distinctive assets create memory and links.",
+          "steps": [
+            "The Ladha Atlas: interactive map with flavour profiles (heat_level, umami_level, carbon_footprint_score).",
+            "Ladha Passport: collect stamps by cooking dishes (user_passport_stamps), unlock badges (badges), shareable passport cards.",
+            "Say-It-Right audio library from pronunciation_guides.",
+            "The Pantry Index and Substitution Guide.",
+            "Visual identity: consistent colour system derived from African textile/spice palettes, a recognisable photo style and a logo mark usable as a stamp."
+          ],
+          "effort": "L",
+          "impact": "high",
+          "kpis": [
+            "Passport shares",
+            "Referral links to atlas assets",
+            "Social saves"
+          ]
+        },
+        {
+          "id": "B-4",
+          "strategy": "Content pillars that only LadhaQuest can publish",
+          "why": "Differentiated content earns links and loyalty.",
+          "steps": [
+            "Pillar 1 Dish Stories: origin, etymology, ethnolinguistic group, sources.",
+            "Pillar 2 Say It Right: pronunciation and name variants.",
+            "Pillar 3 Pantry & Substitutes: ingredient science for the diaspora.",
+            "Pillar 4 Heritage Calendar: festivals, fasting and feast foods (Ramadan, Timkat, Africa Day).",
+            "Pillar 5 Cooks of Africa: profiles and interviews with home cooks and chefs.",
+            "Cadence: 2 guides + 1 profile + 10 dish pages per week, with 1 flagship asset per quarter."
+          ],
+          "effort": "M",
+          "impact": "high",
+          "kpis": [
+            "Pages per pillar",
+            "Engagement per pillar",
+            "Links per pillar"
+          ]
+        },
+        {
+          "id": "B-5",
+          "strategy": "Entity and brand SERP management",
+          "why": "A new brand should own its own search results and knowledge panel.",
+          "steps": [
+            "Organization schema with name, alternateName ('Ladha Quest'), logo, sameAs (social, Wikidata if eligible), contact; consistent NAP/branding across profiles.",
+            "Claim social handles, Google Business-type profiles if applicable, Crunchbase, LinkedIn, Product Hunt, YouTube, Pinterest, X, Instagram, TikTok.",
+            "Publish an About, Press kit and media page (/press exists with 12 impressions) with logos, facts and spokespersons.",
+            "Monitor brand SERP monthly: owned results should fill page one for 'LadhaQuest'."
+          ],
+          "effort": "S",
+          "impact": "medium-high",
+          "kpis": [
+            "Brand query impressions",
+            "Owned results in top 10 for brand"
+          ]
+        },
+        {
+          "id": "B-6",
+          "strategy": "Ethical sourcing and community partnership",
+          "why": "Respect builds trust and avoids cultural extraction.",
+          "steps": [
+            "Credit contributors and communities, obtain consent for family recipes, and offer revenue-share or visibility to creators.",
+            "Use creator_profiles.attribution_preference to honour how a creator wants to be credited.",
+            "Avoid generic 'African' labels when the dish is specific to an ethnic group or nation; tag primary_tribe_ethnicity where known."
+          ],
+          "effort": "S",
+          "impact": "medium",
+          "kpis": [
+            "Contributor retention",
+            "Creator NPS"
+          ]
+        }
+      ],
+      "anti_patterns": [
+        "Pan-African flattening",
+        "Stock/AI imagery that misrepresents dishes",
+        "Unattributed recipes",
+        "Inconsistent brand naming"
+      ]
+    },
+    "pillar_4_user_retention": {
+      "objective": "Convert one-off search visits into weekly cooks, subscribers and contributors, and measure it with cohorts.",
+      "frameworks": [
+        "AARRR (pirate metrics) and cohort retention analysis",
+        "Hook Model (trigger, action, variable reward, investment) by Nir Eyal",
+        "Fogg Behavior Model: motivation, ability, prompt",
+        "Lifecycle marketing and RFM segmentation",
+        "Gamification: progress, streaks, collections, social proof (use responsibly)",
+        "Community-led growth and creator ecosystems"
+      ],
+      "north_star_metric": "Weekly Active Cooks: unique users who start or complete a recipe (Cook Mode started, 'cook' interaction) in 7 days.",
+      "guidelines": [
+        {
+          "id": "R-1",
+          "strategy": "Define the activation moment and onboarding",
+          "why": "Most visitors arrive via a single dish page; the first 60 seconds decide whether they come back.",
+          "steps": [
+            "Activation event (hypothesis to test): 'Saved a recipe OR started Cook Mode OR subscribed' within the first session.",
+            "Soft prompts: after scroll >50% or recipe interaction, offer 'Save this and get the shopping list' with one-tap email/Google sign-in. No hard gates.",
+            "Profile quick-setup (profiles.dietary_restrictions, favorite_cuisines, preferred_difficulty, cooking_time_preference, city) in <30 s, populated progressively.",
+            "Seed taste profile (user_taste_profiles) from the first three interactions."
+          ],
+          "effort": "M",
+          "impact": "very high",
+          "kpis": [
+            "Visitor -> signed-up rate >=3%",
+            "Activation rate >=25% of signed-ups",
+            "Day-7 retention >=20% (target to calibrate)"
+          ]
+        },
+        {
+          "id": "R-2",
+          "strategy": "Save, collections and shopping/meal-plan loops",
+          "why": "Utility drives habit. The schema supports saved items, favorites, meal plans with share tokens and shopping lists.",
+          "steps": [
+            "Save to collections (favorites.collection_name, saved_items) with default 'Saved Recipes' and prompts for 'Weekend Feast', 'Vegetarian'.",
+            "One-click 'Plan my week' template (meal_plan_templates) with premium templates; meal plan sharing via share_token and a public page for virality.",
+            "Auto shopping list grouped by aisle and checked against pantry_items; deep link to suppliers (affiliate_suppliers).",
+            "Pantry reminders for ingredients nearing expiry (pantry_items.expires_at) with 'cook this tonight' suggestions."
+          ],
+          "effort": "M",
+          "impact": "high",
+          "kpis": [
+            "Saves per active user",
+            "Meal plans created per 100 users",
+            "Shopping-list to cook conversion"
+          ]
+        },
+        {
+          "id": "R-3",
+          "strategy": "Lifecycle email, push and WhatsApp program",
+          "why": "Owned channels turn one visit into many; newsletter_subscribers already stores preferences.",
+          "steps": [
+            "Welcome series (5 emails over 14 days): Welcome + brand story; Your first dish; Pantry basics; Say it right; Join the Passport.",
+            "Weekly 'Dish of the Week' + a seasonal/heritage hook; segment by favorite_cuisines and country; send time by timezone.",
+            "Behavioural triggers: saved but not cooked after 3 days; abandoned Cook Mode; pantry items expiring; new dish from the country they love.",
+            "Win-back flow at 30/60 days with best-of content.",
+            "Use double opt-in where required, easy unsubscribe, preference centre, and respect consent (GDPR/UK PECR/Kenya DPA/Nigeria NDPA/POPIA).",
+            "Web push for returning mobile users; WhatsApp Channel for Africa with opt-in."
+          ],
+          "effort": "M",
+          "impact": "high",
+          "kpis": [
+            "Newsletter subscribers per 1,000 sessions >=15",
+            "Open rate >40% (privacy-adjusted) and click rate >3%",
+            "Email-attributed weekly sessions"
+          ]
+        },
+        {
+          "id": "R-4",
+          "strategy": "Passport, badges and challenges (responsible gamification)",
+          "why": "Progress and collection motivate return visits; tables user_passport_stamps, badges, user_badges, events and user_challenges exist.",
+          "steps": [
+            "Rules: stamp awarded when a user cooks a dish (self-reported with photo optional) or completes a quiz; region completion unlocks badges (region_completed jsonb).",
+            "Seasonal events: 'Africa Day Challenge', 'Ramadan Table', 'Jollof Week', 'East Africa Street Food Month'.",
+            "Share cards (passport page with OG image) to drive acquisition.",
+            "Avoid dark patterns: no punitive streaks; allow streak freezes; keep it fun."
+          ],
+          "effort": "M",
+          "impact": "medium-high",
+          "kpis": [
+            "Passport adoption >=10% of active users",
+            "Challenge completion >=25%",
+            "Referral sign-ups from shares"
+          ]
+        },
+        {
+          "id": "R-5",
+          "strategy": "Community, UGC and creators",
+          "why": "Reviews, photos, variations and submissions deepen content and loyalty (uploads, recipe_reviews, creator_profiles).",
+          "steps": [
+            "Prompt 'I cooked this' photo and rating after cook; incentives: badges, credits on page.",
+            "Submission workflow with statuses (pending, in_review, needs_revision, approved) and clear feedback; publish contributors with credit.",
+            "Review moderation (moderation_status) with SLA <48 h; surface helpful tips and fixes.",
+            "Monthly community spotlights and creator newsletter."
+          ],
+          "effort": "M",
+          "impact": "high",
+          "kpis": [
+            "Reviews per 100 cooks",
+            "Approved submissions per month",
+            "Contributor 90-day retention"
+          ]
+        },
+        {
+          "id": "R-6",
+          "strategy": "Personalisation and recommendations",
+          "why": "Tables for interactions, taste profiles, recommendations and similarity exist; use them to increase pages per session and return visits.",
+          "steps": [
+            "Feed 'For you', 'Trending', 'Because you cooked X', 'New in your favourite country' using personalized_recommendations categories.",
+            "Start simple: content-based similarity + popularity; add collaborative filtering once data allows; log shown/clicked to learn.",
+            "Respect dietary_restrictions, allergens and heat tolerance (spice_tolerance).",
+            "Offer transparency: 'why you see this'."
+          ],
+          "effort": "L",
+          "impact": "medium-high",
+          "kpis": [
+            "Recommendation CTR >=8%",
+            "Pages per session +30%",
+            "7-day return rate"
+          ]
+        },
+        {
+          "id": "R-7",
+          "strategy": "Monetisation that supports retention (not hurts it)",
+          "why": "Sustainable revenue enables content investment; it must not degrade UX.",
+          "steps": [
+            "Affiliate ingredients and cookware (shopping_list_items.affiliate_link / affiliate_supplier_id), clearly disclosed.",
+            "Premium: advanced meal-plan templates (meal_plan_templates.is_premium), offline cookbook, ad-free, printable PDFs.",
+            "Sponsorships from African brands and tourism boards with strict editorial independence labels.",
+            "Test mobile-money and local payment options for Africa."
+          ],
+          "effort": "M",
+          "impact": "medium",
+          "kpis": [
+            "Revenue per 1,000 sessions",
+            "Premium conversion",
+            "Guardrail: CWV and bounce unchanged"
+          ]
+        },
+        {
+          "id": "R-8",
+          "strategy": "Cohort retention analytics and churn learning",
+          "why": "What you cannot measure you cannot improve.",
+          "steps": [
+            "Cohorts by acquisition source (organic, social, email), country and first dish type; track D1/D7/D30 returns and weekly active cooks.",
+            "Identify 'aha' actions correlated with retention (e.g., saving 3 recipes within 7 days) via simple logistic or uplift analysis.",
+            "Quarterly retention review feeding the roadmap."
+          ],
+          "effort": "S",
+          "impact": "high",
+          "kpis": [
+            "D7 and D30 retention by cohort",
+            "Resurrection rate",
+            "Share of sessions from returning users >=30%"
+          ]
+        }
+      ],
+      "anti_patterns": [
+        "Pop-up email forms on first scroll",
+        "Hard login walls",
+        "Buying subscribers",
+        "Over-emailing",
+        "Streak guilt mechanics"
+      ]
+    }
+  },
+  "schema_leverage_map": {
+    "purpose": "Shows which existing tables/fields already support each growth play, and where small schema additions are needed.",
+    "existing_assets_to_leverage": [
+      {
+        "growth_play": "Trust badge and provenance on every page",
+        "tables_fields": [
+          "recipes.is_verified_authentic",
+          "recipes.verification_status",
+          "recipes.history_sources",
+          "dishes.cultural_sources",
+          "cultural_stories.sources / is_verified",
+          "uploads.regional_reviewer_id / review_region",
+          "creator_profiles.verified"
+        ]
+      },
+      {
+        "growth_play": "Pronunciation and native-name SEO and UX",
+        "tables_fields": [
+          "dishes.original_name_native",
+          "dishes.phonetic_spelling",
+          "dishes.audio_pronunciation_url",
+          "pronunciation_guides"
+        ]
+      },
+      {
+        "growth_play": "Diaspora substitutions, local names and availability",
+        "tables_fields": [
+          "ingredient_aliases (country_code, is_primary_local_name)",
+          "ingredient_substitutions (quantity_ratio, flavor_impact, texture_impact, cooking_adjustments)",
+          "ingredient_availability (availability_score, typical_price, currency)",
+          "affiliate_suppliers",
+          "venues / venue_offerings"
+        ]
+      },
+      {
+        "growth_play": "Rich Recipe schema",
+        "tables_fields": [
+          "recipes.prep_time_minutes/cook_time_minutes/servings",
+          "recipes.calories/protein/carbs/fats",
+          "recipes.cuisine_type/category/tags",
+          "recipe_ingredients (display_text, grams_estimate)",
+          "media_assets (step_number, is_primary_thumbnail)",
+          "recipe_reviews (only approved ratings)"
+        ]
+      },
+      {
+        "growth_play": "Hub quality and internal linking",
+        "tables_fields": [
+          "regions",
+          "recipes.region_id/country/continent",
+          "recipe_similarity_scores",
+          "discover_filters",
+          "trends"
+        ]
+      },
+      {
+        "growth_play": "Multilingual pages",
+        "tables_fields": [
+          "recipe_translations (language_code, verified)",
+          "creator_profiles.languages"
+        ]
+      },
+      {
+        "growth_play": "Retention loops",
+        "tables_fields": [
+          "favorites",
+          "saved_items",
+          "meal_plans (share_token, is_public)",
+          "planned_meals",
+          "shopping_lists / shopping_list_items",
+          "pantry_items (expires_at)",
+          "user_passport_stamps",
+          "badges / user_badges",
+          "events / user_challenges",
+          "newsletter_subscribers.preferences"
+        ]
+      },
+      {
+        "growth_play": "Personalisation",
+        "tables_fields": [
+          "user_recipe_interactions (duration, completion_percentage, device_type)",
+          "user_taste_profiles",
+          "personalized_recommendations (shown_to_user, clicked)"
+        ]
+      },
+      {
+        "growth_play": "Content QA and gap filling",
+        "tables_fields": [
+          "missing_recipes_report",
+          "missing_items_report",
+          "missing_recipes_staging",
+          "recipes.safety_notes / item_type",
+          "ai_audit_log (validated)"
+        ]
+      },
+      {
+        "growth_play": "Editorial and blog",
+        "tables_fields": [
+          "blog_posts (meta_title, meta_description, is_featured, published_at)",
+          "cultural_stories"
+        ]
+      }
+    ],
+    "gaps_and_recommended_additions": [
+      {
+        "name": "url_redirects",
+        "purpose": "Data-driven 301 map: old_path, new_path, status_code, created_at, reason, last_hit_at.",
+        "why": "Consolidation of 125 duplicate pairs, 31 slug variants and future renames without code deploys."
+      },
+      {
+        "name": "recipes.canonical_slug / canonical_entity",
+        "purpose": "Explicit canonical target and 'index_policy' (index, noindex, redirect).",
+        "why": "Make indexation decisions auditable and queryable."
+      },
+      {
+        "name": "dish_aliases",
+        "purpose": "dish_id, alias, language, country_code, is_primary, spelling_variant.",
+        "why": "Handle brukutu/burukutu, pilau/pilaou, fruta pao/pão and local names for search and schema alternateName."
+      },
+      {
+        "name": "analytics_events (or use GA4/PostHog)",
+        "purpose": "event_name, user_id/anon_id, session_id, recipe_id, properties jsonb, created_at.",
+        "why": "user_recipe_interactions captures cooking behaviour but not search entry, scroll, CTA clicks or email events."
+      },
+      {
+        "name": "recipe_rating_summary (materialised view)",
+        "purpose": "recipe_id, rating_count, rating_avg from approved recipe_reviews.",
+        "why": "Feed aggregateRating only when real, with threshold logic."
+      },
+      {
+        "name": "email_events / lifecycle_state",
+        "purpose": "Track sends, opens, clicks, suppression, stage in welcome series.",
+        "why": "Close the loop between newsletter_subscribers and behaviour."
+      },
+      {
+        "name": "seo_experiments",
+        "purpose": "experiment_id, url, change_type, old_value, new_value, start_date, end_date, metric deltas.",
+        "why": "Audit title/meta tests and learn what works."
+      },
+      {
+        "name": "referral_links / share_events",
+        "purpose": "Track shares of passports, meal plans, recipes by channel.",
+        "why": "Measure viral coefficient."
+      },
+      {
+        "name": "Row-Level Security and PII review",
+        "purpose": "meal_plans and saved_items show no foreign key on user_id in the schema; confirm they are tied to auth users and protected by RLS policies and cascade rules, as with pantry_items and favorites.",
+        "why": "Trust and compliance as personalisation grows."
+      }
+    ]
+  },
+  "measurement_framework": {
+    "north_star": "Weekly Active Cooks (users who start Cook Mode or log a 'cook' interaction in 7 days)",
+    "kpi_tree": {
+      "acquisition": [
+        "GSC clicks, impressions, CTR, average position (by page type, country, device, language)",
+        "Indexed canonical URLs",
+        "Referring domains",
+        "Branded impressions/clicks",
+        "Share of traffic by channel (organic, social, email, direct, AI referrals)"
+      ],
+      "activation": [
+        "Visitor -> save / cook start / subscribe",
+        "Time to first meaningful action",
+        "Recipe card interaction rate",
+        "Search usage"
+      ],
+      "engagement": [
+        "Engaged time, pages/session, scroll depth",
+        "Cook Mode starts and completions",
+        "Servings scaler and substitution tooltip usage",
+        "Audio pronunciation plays"
+      ],
+      "retention": [
+        "D1/D7/D30 return rate by cohort",
+        "Weekly Active Cooks",
+        "Sessions from returning users",
+        "Email-attributed sessions",
+        "PWA installs"
+      ],
+      "referral_and_revenue": [
+        "Shares per 1,000 sessions",
+        "Passport/meal-plan share conversions",
+        "Affiliate clicks and revenue per 1,000 sessions",
+        "Premium conversion"
+      ],
+      "quality_and_trust": [
+        "% pages verified",
+        "Corrections per 1,000 pages",
+        "Review rating distribution",
+        "Core Web Vitals pass rate"
+      ]
+    },
+    "event_taxonomy_ga4": [
+      {
+        "event": "view_recipe",
+        "params": [
+          "recipe_id",
+          "dish_id",
+          "country",
+          "language",
+          "entry_source"
+        ]
+      },
+      {
+        "event": "jump_to_recipe",
+        "params": [
+          "recipe_id",
+          "device"
+        ]
+      },
+      {
+        "event": "scale_servings",
+        "params": [
+          "recipe_id",
+          "from",
+          "to"
+        ]
+      },
+      {
+        "event": "toggle_units",
+        "params": [
+          "recipe_id",
+          "unit"
+        ]
+      },
+      {
+        "event": "view_substitution",
+        "params": [
+          "ingredient_id",
+          "substitute_id",
+          "country"
+        ]
+      },
+      {
+        "event": "play_pronunciation",
+        "params": [
+          "dish_id",
+          "language"
+        ]
+      },
+      {
+        "event": "start_cook_mode",
+        "params": [
+          "recipe_id"
+        ]
+      },
+      {
+        "event": "complete_cook_mode",
+        "params": [
+          "recipe_id",
+          "completion_percentage"
+        ]
+      },
+      {
+        "event": "save_recipe",
+        "params": [
+          "recipe_id",
+          "collection"
+        ]
+      },
+      {
+        "event": "add_to_shopping_list",
+        "params": [
+          "recipe_id",
+          "missing_count"
+        ]
+      },
+      {
+        "event": "search",
+        "params": [
+          "term",
+          "results_count",
+          "selected_result"
+        ]
+      },
+      {
+        "event": "newsletter_signup",
+        "params": [
+          "source",
+          "placement"
+        ]
+      },
+      {
+        "event": "share",
+        "params": [
+          "content_type",
+          "channel"
+        ]
+      },
+      {
+        "event": "earn_stamp",
+        "params": [
+          "dish_id",
+          "region_id"
+        ]
+      },
+      {
+        "event": "affiliate_click",
+        "params": [
+          "supplier_id",
+          "ingredient_id"
+        ]
+      }
+    ],
+    "dashboards": [
+      "Weekly SEO dashboard (Looker Studio on GSC bulk export): clicks, impressions, CTR by type/band; striking-distance list; new/lost rankings; indexation.",
+      "Product dashboard: activation funnel, retention cohorts, feature usage.",
+      "Content QA dashboard: verified share, missing coverage by country, thin-page count, redirect hits.",
+      "Brand dashboard: branded queries, direct traffic, press mentions, AI citations."
+    ],
+    "experimentation_rules": [
+      "Every test has a hypothesis, one primary metric, guardrail metrics (CWV, bounce, revenue), minimum duration (28 days for SEO; 2 full weeks and sample size calculation for UX).",
+      "Change one variable per page group; log in seo_experiments.",
+      "Because volume is small, aggregate by page group, not single pages; use CausalImpact or difference-in-differences.",
+      "Do not ship more than one site-wide change per week so effects can be attributed."
+    ],
+    "review_cadence": {
+      "daily": "Index/crawl errors and deploy checks",
+      "weekly": "SEO dashboard, striking-distance list, content queue, experiment status",
+      "monthly": "Cohort retention, content performance by pillar, backlink growth, AI citation audit",
+      "quarterly": "Strategy review, usability tests, roadmap reprioritisation"
+    },
+    "target_ladder": [
+      {
+        "horizon": "30 days",
+        "targets": {
+          "duplicate slug pairs": "<=40 remaining",
+          "titles rewritten": 100,
+          "recipe schema errors": 0,
+          "analytics + events live": true
+        }
+      },
+      {
+        "horizon": "90 days",
+        "targets": {
+          "weekly clicks": "84-420 (see opportunity_model)",
+          "CTR": "1.2%-2.8%",
+          "canonical duplicates": 0,
+          "hubs rebuilt": 10,
+          "languages live": "1-3 (top 50 pages each)",
+          "newsletter subscribers": 500,
+          "CWV good (mobile)": ">=90% of URLs"
+        }
+      },
+      {
+        "horizon": "6 months",
+        "targets": {
+          "weekly clicks": "~450 (base)",
+          "staples top-10": 10,
+          "referring domains": "+60",
+          "D30 retention": "calibrate to cohort data",
+          "Weekly Active Cooks": "set baseline then +10% MoM"
+        }
+      }
+    ]
+  },
+  "roadmap": [
+    {
+      "phase": "Sprint 0: Days 0-7 - Measure and stabilise",
+      "objective": "Get trustworthy data and stop the bleeding.",
+      "actions": [
+        {
+          "id": "R0-1",
+          "action": "Install GA4 + event taxonomy; connect GSC; set up BigQuery bulk export; add Bing Webmaster Tools.",
+          "owner": "Analytics/dev",
+          "links": [
+            "measurement_framework"
+          ]
+        },
+        {
+          "id": "R0-2",
+          "action": "Full crawl and PageSpeed baseline; export indexing report; list canonical conflicts.",
+          "owner": "SEO",
+          "links": [
+            "T-A1",
+            "T-A5"
+          ]
+        },
+        {
+          "id": "R0-3",
+          "action": "Freeze creation of new /dish/ + /recipe/ duplicates and non-African imports; add the index gate checklist.",
+          "owner": "Content lead",
+          "links": [
+            "T-A3",
+            "T-A4"
+          ]
+        },
+        {
+          "id": "R0-4",
+          "action": "noindex utility URLs (/sitemap-pages.xml, /install, parameter pages); fix robots/sitemap.",
+          "owner": "Dev",
+          "links": [
+            "T-A2"
+          ]
+        },
+        {
+          "id": "R0-5",
+          "action": "Add Organization/WebSite schema and brand sameAs; claim brand profiles.",
+          "owner": "SEO",
+          "links": [
+            "B-5"
+          ]
+        }
+      ]
+    },
+    {
+      "phase": "Days 8-30 - Quick wins",
+      "objective": "Recover clicks from existing impressions and clean architecture.",
+      "actions": [
+        {
+          "id": "R1-1",
+          "action": "Rewrite titles/meta for the top 100 impression pages in two matched test groups; start 28-day measurement.",
+          "owner": "SEO + editor",
+          "links": [
+            "T-B1"
+          ]
+        },
+        {
+          "id": "R1-2",
+          "action": "Validate and complete Recipe schema; fix thumbnails for the top 50 recipes; set max-image-preview:large.",
+          "owner": "Dev + designer",
+          "links": [
+            "T-B2",
+            "T-B3"
+          ]
+        },
+        {
+          "id": "R1-3",
+          "action": "Execute duplicate consolidation wave 1 (top 50 pairs by impressions) and trailing-slash/slug normalisation.",
+          "owner": "Dev + SEO",
+          "links": [
+            "T-A1",
+            "T-A2"
+          ]
+        },
+        {
+          "id": "R1-4",
+          "action": "Ship answer-first recipe template + Jump to Recipe + quick-facts card (A/B).",
+          "owner": "Product/design",
+          "links": [
+            "U-1"
+          ]
+        },
+        {
+          "id": "R1-5",
+          "action": "Launch welcome email series and exit-intent-free newsletter modules (inline after recipes).",
+          "owner": "Growth",
+          "links": [
+            "R-3"
+          ]
+        },
+        {
+          "id": "R1-6",
+          "action": "Publish 4 comparison guides (Ugali vs Fufu refresh + 3 new).",
+          "owner": "Editorial",
+          "links": [
+            "T-B4"
+          ]
+        }
+      ]
+    },
+    {
+      "phase": "Days 31-60 - Authority and differentiation",
+      "objective": "Make hubs and verification visible; open language and link channels.",
+      "actions": [
+        {
+          "id": "R2-1",
+          "action": "Rebuild 10 priority country hubs (Nigeria, Ghana, Kenya, South Africa, Ethiopia, Egypt, Senegal, Zambia, Tanzania, Morocco) and consolidate hub routes.",
+          "owner": "Editorial + dev",
+          "links": [
+            "T-C1"
+          ]
+        },
+        {
+          "id": "R2-2",
+          "action": "Release visible verification badges, reviewer bylines, sources and corrections page.",
+          "owner": "Editorial + dev",
+          "links": [
+            "B-2"
+          ]
+        },
+        {
+          "id": "R2-3",
+          "action": "Launch fr/ar/pt for the top 50 pages each with hreflang.",
+          "owner": "Localisation lead",
+          "links": [
+            "T-D1"
+          ]
+        },
+        {
+          "id": "R2-4",
+          "action": "Cook Mode, servings scaler and unit toggle live; substitution tooltips for top 200 ingredients.",
+          "owner": "Product/dev",
+          "links": [
+            "U-2",
+            "U-3"
+          ]
+        },
+        {
+          "id": "R2-5",
+          "action": "Start digital PR with the first linkable asset (Atlas or Glossary); outreach to 100 targets.",
+          "owner": "PR/Growth",
+          "links": [
+            "T-E1",
+            "B-3"
+          ]
+        },
+        {
+          "id": "R2-6",
+          "action": "Evaluate title test; roll out winners to the next 300 pages.",
+          "owner": "SEO",
+          "links": [
+            "T-B1"
+          ]
+        }
+      ]
+    },
+    {
+      "phase": "Days 61-90 - Retention and scale",
+      "objective": "Install the habit loop and scale what works.",
+      "actions": [
+        {
+          "id": "R3-1",
+          "action": "Launch Passport + badges + first seasonal challenge (Africa Day-style or Heritage Month equivalent for the calendar).",
+          "owner": "Product",
+          "links": [
+            "R-4"
+          ]
+        },
+        {
+          "id": "R3-2",
+          "action": "Meal plans with share tokens, shopping list and pantry reminders live.",
+          "owner": "Product",
+          "links": [
+            "R-2"
+          ]
+        },
+        {
+          "id": "R3-3",
+          "action": "Recommendations v1 (content-based) and 'For you' module.",
+          "owner": "Data/dev",
+          "links": [
+            "R-6"
+          ]
+        },
+        {
+          "id": "R3-4",
+          "action": "PWA offline recipes and low-data mode.",
+          "owner": "Dev",
+          "links": [
+            "U-5"
+          ]
+        },
+        {
+          "id": "R3-5",
+          "action": "Complete duplicate consolidation waves 2-3; finalise redirects table; audit indexing.",
+          "owner": "SEO + dev",
+          "links": [
+            "T-A1"
+          ]
+        },
+        {
+          "id": "R3-6",
+          "action": "YouTube Shorts/Pinterest cadence of 5+ assets/week; WhatsApp channel pilot.",
+          "owner": "Social",
+          "links": [
+            "T-E3"
+          ]
+        }
+      ]
+    },
+    {
+      "phase": "Months 4-6 - Compound",
+      "objective": "Win head terms and widen audience.",
+      "actions": [
+        {
+          "id": "R4-1",
+          "action": "Publish 25 staple definitive guides; build links to them.",
+          "links": [
+            "T-C2",
+            "T-E1"
+          ]
+        },
+        {
+          "id": "R4-2",
+          "action": "Expand verified coverage to >=20 dishes per priority country; scale programmatic pages behind quality gates.",
+          "links": [
+            "T-C3"
+          ]
+        },
+        {
+          "id": "R4-3",
+          "action": "Affiliate and premium experiments; sponsorship pilot.",
+          "links": [
+            "R-7"
+          ]
+        },
+        {
+          "id": "R4-4",
+          "action": "Quarterly usability tests; retention analysis and onboarding iteration.",
+          "links": [
+            "U-7",
+            "R-8"
+          ]
+        },
+        {
+          "id": "R4-5",
+          "action": "AI-citation tracking and llms.txt/data pages.",
+          "links": [
+            "T-E2"
+          ]
+        }
+      ]
+    },
+    {
+      "phase": "Months 7-12 - Category leadership",
+      "objective": "Become the default reference.",
+      "actions": [
+        {
+          "id": "R5-1",
+          "action": "Mobile apps or deeper PWA, if cohort data justifies it.",
+          "links": [
+            "U-5"
+          ]
+        },
+        {
+          "id": "R5-2",
+          "action": "Public dataset/API for researchers and educators; academic and museum partnerships.",
+          "links": [
+            "B-3",
+            "T-E2"
+          ]
+        },
+        {
+          "id": "R5-3",
+          "action": "Regional creator programme with revenue share; annual 'State of African Food' report.",
+          "links": [
+            "R-5",
+            "T-E1"
+          ]
+        },
+        {
+          "id": "R5-4",
+          "action": "Expand languages (Swahili, Amharic, Yoruba, Hausa, Zulu) based on demand data.",
+          "links": [
+            "T-D1"
+          ]
+        }
+      ]
+    }
+  ],
+  "priority_matrix_rice": {
+    "method": "RICE = Reach x Impact x Confidence / Effort. Reach, impact, confidence and effort are estimates by the analyst, intended to rank, not to predict; re-score after week 1 data.",
+    "ranked": [
+      {
+        "initiative": "T-B1 Title/meta rewrite (top 100)",
+        "reach_est": 3200,
+        "impact_0_25_to_3": 2,
+        "confidence": 0.7,
+        "effort_person_weeks": 2,
+        "rice_score": 2240
+      },
+      {
+        "initiative": "T-B2 Recipe schema completion/validation",
+        "reach_est": 3500,
+        "impact_0_25_to_3": 1,
+        "confidence": 0.8,
+        "effort_person_weeks": 2,
+        "rice_score": 1400
+      },
+      {
+        "initiative": "U-1 Answer-first template",
+        "reach_est": 3000,
+        "impact_0_25_to_3": 1,
+        "confidence": 0.6,
+        "effort_person_weeks": 3,
+        "rice_score": 600
+      },
+      {
+        "initiative": "B-2 Visible verification",
+        "reach_est": 3000,
+        "impact_0_25_to_3": 1,
+        "confidence": 0.5,
+        "effort_person_weeks": 4,
+        "rice_score": 375
+      },
+      {
+        "initiative": "T-A2 URL normalisation",
+        "reach_est": 800,
+        "impact_0_25_to_3": 1,
+        "confidence": 0.9,
+        "effort_person_weeks": 2,
+        "rice_score": 360
+      },
+      {
+        "initiative": "T-A1 Canonical consolidation (125 pairs)",
+        "reach_est": 1500,
+        "impact_0_25_to_3": 2,
+        "confidence": 0.7,
+        "effort_person_weeks": 6,
+        "rice_score": 350
+      },
+      {
+        "initiative": "T-A5 CWV remediation",
+        "reach_est": 4000,
+        "impact_0_25_to_3": 0.5,
+        "confidence": 0.5,
+        "effort_person_weeks": 4,
+        "rice_score": 250
+      },
+      {
+        "initiative": "R-3 Lifecycle email",
+        "reach_est": 600,
+        "impact_0_25_to_3": 2,
+        "confidence": 0.6,
+        "effort_person_weeks": 3,
+        "rice_score": 240
+      },
+      {
+        "initiative": "T-C1 Hub rebuilds (10)",
+        "reach_est": 1500,
+        "impact_0_25_to_3": 2,
+        "confidence": 0.6,
+        "effort_person_weeks": 8,
+        "rice_score": 225
+      },
+      {
+        "initiative": "T-B3 Thumbnail/image optimisation",
+        "reach_est": 1000,
+        "impact_0_25_to_3": 1,
+        "confidence": 0.6,
+        "effort_person_weeks": 3,
+        "rice_score": 200
+      },
+      {
+        "initiative": "T-E1 Digital PR assets",
+        "reach_est": 2000,
+        "impact_0_25_to_3": 2,
+        "confidence": 0.4,
+        "effort_person_weeks": 8,
+        "rice_score": 200
+      },
+      {
+        "initiative": "U-2 Cook Mode + scaler",
+        "reach_est": 1200,
+        "impact_0_25_to_3": 1,
+        "confidence": 0.6,
+        "effort_person_weeks": 4,
+        "rice_score": 180
+      },
+      {
+        "initiative": "T-C2 Staple guides (25)",
+        "reach_est": 2000,
+        "impact_0_25_to_3": 3,
+        "confidence": 0.4,
+        "effort_person_weeks": 14,
+        "rice_score": 171
+      },
+      {
+        "initiative": "T-D1 Localised pages (3 languages)",
+        "reach_est": 600,
+        "impact_0_25_to_3": 2,
+        "confidence": 0.5,
+        "effort_person_weeks": 8,
+        "rice_score": 75
+      },
+      {
+        "initiative": "T-A4 Off-niche pruning",
+        "reach_est": 100,
+        "impact_0_25_to_3": 0.5,
+        "confidence": 0.9,
+        "effort_person_weeks": 1,
+        "rice_score": 45
+      },
+      {
+        "initiative": "R-4 Passport + challenges",
+        "reach_est": 500,
+        "impact_0_25_to_3": 1,
+        "confidence": 0.4,
+        "effort_person_weeks": 5,
+        "rice_score": 40
+      }
+    ]
+  },
+  "risks_and_guardrails": [
+    {
+      "risk": "Consolidation causes temporary ranking dips",
+      "mitigation": "Redirect in waves, keep content parity, monitor GSC daily, rollback plan, update sitemaps and internal links first."
+    },
+    {
+      "risk": "Over-optimised or misleading titles",
+      "mitigation": "Match titles to page content; test in groups; watch rewrite rates in GSC."
+    },
+    {
+      "risk": "Scaled thin or AI-generated pages",
+      "mitigation": "Quality gate, human verification, sources required; keep noindex until passing."
+    },
+    {
+      "risk": "Cultural inaccuracy or misattribution",
+      "mitigation": "Regional reviewers, corrections log, ethnolinguistic tagging, community advisory panel."
+    },
+    {
+      "risk": "Privacy/compliance (GDPR, UK GDPR, POPIA, Kenya DPA, Nigeria NDPA, CCPA)",
+      "mitigation": "Consent management, data minimisation, RLS on user tables, DPA with vendors, clear privacy policy (already /privacy-policy)."
+    },
+    {
+      "risk": "Fake or incentivised ratings",
+      "mitigation": "Only genuine reviews in markup; disclose incentives; moderate."
+    },
+    {
+      "risk": "Small-sample misreads",
+      "mitigation": "28+ day windows, group-level tests, 16-month history, confidence intervals."
+    },
+    {
+      "risk": "Team capacity",
+      "mitigation": "Sequence by RICE; automate QA; use creators and freelancers for translation/photography."
+    },
+    {
+      "risk": "Search algorithm and AI-overview volatility",
+      "mitigation": "Diversify channels (email, social, PWA, direct), build brand demand."
+    }
+  ],
+  "appendix": {
+    "page_level_action_list_top_30_by_impressions": [
+      {
+        "path": "/guides/ugali-vs-fufu",
+        "impressions": 328,
+        "clicks": 0,
+        "position": 7.01,
+        "actions": [
+          "Rewrite title/meta; verify thumbnail and Recipe schema; add quick-answer block"
+        ]
+      },
+      {
+        "path": "/recipe/egyptian-tarb",
+        "impressions": 322,
+        "clicks": 0,
+        "position": 7.9,
+        "actions": [
+          "Rewrite title/meta; verify thumbnail and Recipe schema; add quick-answer block"
+        ]
+      },
+      {
+        "path": "/recipe/injera",
+        "impressions": 165,
+        "clicks": 0,
+        "position": 55.7,
+        "actions": [
+          "Treat as authority page: expand to definitive guide, build links, consolidate competing URLs"
+        ]
+      },
+      {
+        "path": "/recipe/gurasa-sudan",
+        "impressions": 134,
+        "clicks": 0,
+        "position": 14.16,
+        "actions": [
+          "Strengthen on-page depth, FAQs, internal links from hub; target top 10"
+        ]
+      },
+      {
+        "path": "/recipe/katapa-zambia",
+        "impressions": 129,
+        "clicks": 0,
+        "position": 6.99,
+        "actions": [
+          "Rewrite title/meta; verify thumbnail and Recipe schema; add quick-answer block"
+        ]
+      },
+      {
+        "path": "/recipe/feseekh-egypt",
+        "impressions": 126,
+        "clicks": 0,
+        "position": 9.83,
+        "actions": [
+          "Rewrite title/meta; verify thumbnail and Recipe schema; add quick-answer block"
+        ]
+      },
+      {
+        "path": "/recipe/dombolo-steamed-south-africa",
+        "impressions": 86,
+        "clicks": 0,
+        "position": 36.14,
+        "actions": [
+          "Treat as authority page: expand to definitive guide, build links, consolidate competing URLs"
+        ]
+      },
+      {
+        "path": "/recipe/aseeda-sudan",
+        "impressions": 82,
+        "clicks": 0,
+        "position": 12.65,
+        "actions": [
+          "Strengthen on-page depth, FAQs, internal links from hub; target top 10"
+        ]
+      },
+      {
+        "path": "/dish/lumanda-zambia",
+        "impressions": 71,
+        "clicks": 0,
+        "position": 9.04,
+        "actions": [
+          "Check recipe twin; merge or make hub per T-A1",
+          "Rewrite title/meta; verify thumbnail and Recipe schema; add quick-answer block"
+        ]
+      },
+      {
+        "path": "/recipe/tente-zambia",
+        "impressions": 69,
+        "clicks": 0,
+        "position": 7.68,
+        "actions": [
+          "Rewrite title/meta; verify thumbnail and Recipe schema; add quick-answer block"
+        ]
+      },
+      {
+        "path": "/blog",
+        "impressions": 69,
+        "clicks": 0,
+        "position": 42.74,
+        "actions": [
+          "Treat as authority page: expand to definitive guide, build links, consolidate competing URLs"
+        ]
+      },
+      {
+        "path": "/recipe/burukutu-nigeria",
+        "impressions": 66,
+        "clicks": 1,
+        "position": 9.15,
+        "actions": [
+          "Monitor"
+        ]
+      },
+      {
+        "path": "/country/nigeria",
+        "impressions": 65,
+        "clicks": 0,
+        "position": 50.89,
+        "actions": [
+          "Treat as authority page: expand to definitive guide, build links, consolidate competing URLs",
+          "Rebuild as hub per T-C1"
+        ]
+      },
+      {
+        "path": "/recipe/bonbon-coco-madagascar",
+        "impressions": 59,
+        "clicks": 3,
+        "position": 10.27,
+        "actions": [
+          "Monitor"
+        ]
+      },
+      {
+        "path": "/recipe/mosutlhane-botswana",
+        "impressions": 58,
+        "clicks": 0,
+        "position": 8.36,
+        "actions": [
+          "Rewrite title/meta; verify thumbnail and Recipe schema; add quick-answer block"
+        ]
+      },
+      {
+        "path": "/recipe/jollof-rice-liberian",
+        "impressions": 47,
+        "clicks": 0,
+        "position": 7.13,
+        "actions": [
+          "Rewrite title/meta; verify thumbnail and Recipe schema; add quick-answer block"
+        ]
+      },
+      {
+        "path": "/recipe/banku-and-tilapia-ghana",
+        "impressions": 44,
+        "clicks": 0,
+        "position": 10.93,
+        "actions": [
+          "Rewrite title/meta; verify thumbnail and Recipe schema; add quick-answer block"
+        ]
+      },
+      {
+        "path": "/recipe/mahamri-kenya",
+        "impressions": 43,
+        "clicks": 0,
+        "position": 24.49,
+        "actions": [
+          "Monitor"
+        ]
+      },
+      {
+        "path": "/dish/isijingi-south-africa",
+        "impressions": 41,
+        "clicks": 0,
+        "position": 8.15,
+        "actions": [
+          "Check recipe twin; merge or make hub per T-A1",
+          "Rewrite title/meta; verify thumbnail and Recipe schema; add quick-answer block"
+        ]
+      },
+      {
+        "path": "/recipe/derere-zimbabwe",
+        "impressions": 41,
+        "clicks": 0,
+        "position": 12.83,
+        "actions": [
+          "Strengthen on-page depth, FAQs, internal links from hub; target top 10"
+        ]
+      },
+      {
+        "path": "/country/ghana",
+        "impressions": 41,
+        "clicks": 0,
+        "position": 54.12,
+        "actions": [
+          "Treat as authority page: expand to definitive guide, build links, consolidate competing URLs",
+          "Rebuild as hub per T-C1"
+        ]
+      },
+      {
+        "path": "/dish/kwanga-dr-congo",
+        "impressions": 40,
+        "clicks": 0,
+        "position": 11.38,
+        "actions": [
+          "Check recipe twin; merge or make hub per T-A1",
+          "Strengthen on-page depth, FAQs, internal links from hub; target top 10"
+        ]
+      },
+      {
+        "path": "/west-african-recipes",
+        "impressions": 40,
+        "clicks": 0,
+        "position": 39.4,
+        "actions": [
+          "Treat as authority page: expand to definitive guide, build links, consolidate competing URLs",
+          "Rebuild as hub per T-C1"
+        ]
+      },
+      {
+        "path": "/recipe/fruta-pão-assada-sao-tome-and-principe",
+        "impressions": 39,
+        "clicks": 0,
+        "position": 7.1,
+        "actions": [
+          "Rewrite title/meta; verify thumbnail and Recipe schema; add quick-answer block"
+        ]
+      },
+      {
+        "path": "/recipe/prego-no-pão-mozambique",
+        "impressions": 39,
+        "clicks": 0,
+        "position": 16,
+        "actions": [
+          "Strengthen on-page depth, FAQs, internal links from hub; target top 10"
+        ]
+      },
+      {
+        "path": "/recipe/matangara-namibia",
+        "impressions": 37,
+        "clicks": 0,
+        "position": 5.95,
+        "actions": [
+          "Rewrite title/meta; verify thumbnail and Recipe schema; add quick-answer block"
+        ]
+      },
+      {
+        "path": "/recipe/mhandire-zimbabwe",
+        "impressions": 36,
+        "clicks": 0,
+        "position": 5.81,
+        "actions": [
+          "Rewrite title/meta; verify thumbnail and Recipe schema; add quick-answer block"
+        ]
+      },
+      {
+        "path": "/dish/garri-nigeria",
+        "impressions": 36,
+        "clicks": 0,
+        "position": 20.53,
+        "actions": [
+          "Check recipe twin; merge or make hub per T-A1",
+          "Strengthen on-page depth, FAQs, internal links from hub; target top 10"
+        ]
+      },
+      {
+        "path": "/recipe/kaiings-south-africa",
+        "impressions": 34,
+        "clicks": 0,
+        "position": 6.12,
+        "actions": [
+          "Rewrite title/meta; verify thumbnail and Recipe schema; add quick-answer block"
+        ]
+      },
+      {
+        "path": "/recipe/banku-okro-stew-ghana",
+        "impressions": 34,
+        "clicks": 0,
+        "position": 11.68,
+        "actions": [
+          "Strengthen on-page depth, FAQs, internal links from hub; target top 10"
+        ]
+      }
+    ],
+    "title_templates": {
+      "dish_recipe": "{Dish} ({English meaning}) Recipe from {Country} | {Key benefit/time}",
+      "definition_dish": "What Is {Dish}? {One-line meaning} + Authentic Recipe",
+      "comparison": "{A} vs {B}: Differences in Taste, Texture and How to Cook Each",
+      "hub_country": "{Country} Food: {N} Authentic Dishes, Staples and Where to Start",
+      "hub_region": "{Region} African Recipes: Traditional Dishes by Country",
+      "ingredient": "{Ingredient}: What It Is, Local Names and Best Substitutes"
+    },
+    "meta_description_template": "{Answer in <=15 words}. {Payoff: time, serves, verified}. {CTA verb phrase}.",
+    "page_template_blueprint_recipe": [
+      "H1 with native + English",
+      "Quick answer (40-50 words)",
+      "Facts card (time, serves, heat, difficulty, verified badge)",
+      "Jump to Recipe / Save / Share",
+      "Ingredients with scale, unit toggle and tap-substitutes",
+      "Steps with timers and photos",
+      "Cultural story and history with sources",
+      "Pronunciation audio",
+      "Variations and regional notes",
+      "FAQs",
+      "Related dishes and hub links",
+      "Reviews and photos",
+      "Reviewer and last-verified box",
+      "Newsletter inline module"
+    ],
+    "redirect_rules": [
+      "Use 301 for permanent consolidation; 410 only for removed off-niche pages with no equivalent.",
+      "One hop only; update internal links so redirects are not used internally.",
+      "Preserve query-intent: redirect to the page that answers the same question.",
+      "Keep redirects live for at least 12 months."
+    ],
+    "canonical_decision_matrix": [
+      {
+        "case": "Dish has 1 recipe",
+        "canonical": "/recipe/{slug}",
+        "action": "Merge story into recipe; 301 /dish/ to it"
+      },
+      {
+        "case": "Dish has 2+ recipes",
+        "canonical": "/dish/{slug} hub plus unique /recipe/ variants",
+        "action": "Hub for dish-name query; variants differentiated by title and intent"
+      },
+      {
+        "case": "Story-only page",
+        "canonical": "Parent dish/recipe",
+        "action": "Fold in as section; 301"
+      },
+      {
+        "case": "Parameter/filter URL",
+        "canonical": "Clean hub",
+        "action": "canonical or noindex,follow; exclude from sitemap"
+      },
+      {
+        "case": "Off-niche recipe",
+        "canonical": "n/a",
+        "action": "Delete+301 to African equivalent or noindex"
+      }
+    ],
+    "technical_checklist": [
+      "HTTPS everywhere, HSTS, no mixed content",
+      "One hostname (www) with 301 from apex",
+      "Self-referencing canonicals",
+      "Sitemaps by type, lastmod accurate",
+      "hreflang reciprocal with x-default",
+      "Structured data valid",
+      "Images: AVIF/WebP, width/height, lazy",
+      "Fonts: subset, swap",
+      "No intrusive interstitials",
+      "404 and 410 handling",
+      "Log-file or crawl-stats review monthly",
+      "Accessible markup"
+    ],
+    "recipe_jsonld_template": {
+      "@context": "https://schema.org",
+      "@type": "Recipe",
+      "name": "{{dish_name}} ({{english_meaning}}) - {{country}}",
+      "alternateName": [
+        "{{native_name}}",
+        "{{common_spelling_variant}}"
+      ],
+      "image": [
+        "{{img_16x9}}",
+        "{{img_4x3}}",
+        "{{img_1x1}}"
+      ],
+      "author": {
+        "@type": "Person",
+        "name": "{{creator_display_name}}",
+        "url": "{{creator_profile_url}}"
+      },
+      "reviewedBy": {
+        "@type": "Person",
+        "name": "{{reviewer_name}}"
+      },
+      "datePublished": "{{created_at}}",
+      "dateModified": "{{updated_at}}",
+      "description": "{{summary_40_to_160_chars}}",
+      "recipeCuisine": [
+        "{{country}}",
+        "African"
+      ],
+      "recipeCategory": "{{category}}",
+      "keywords": "{{tags_csv}}",
+      "prepTime": "PT{{prep}}M",
+      "cookTime": "PT{{cook}}M",
+      "totalTime": "PT{{total}}M",
+      "recipeYield": "{{servings}} servings",
+      "recipeIngredient": [
+        "{{display_text}}"
+      ],
+      "recipeInstructions": [
+        {
+          "@type": "HowToStep",
+          "name": "{{step_title}}",
+          "text": "{{step_text}}",
+          "image": "{{step_image}}"
+        }
+      ],
+      "nutrition": {
+        "@type": "NutritionInformation",
+        "calories": "{{calories}} calories",
+        "proteinContent": "{{protein}} g",
+        "carbohydrateContent": "{{carbs}} g",
+        "fatContent": "{{fats}} g"
+      },
+      "aggregateRating": "INCLUDE ONLY IF rating_count >= threshold from approved recipe_reviews",
+      "video": "INCLUDE ONLY IF a video exists (VideoObject)"
+    },
+    "query_clusters_observed": [
+      {
+        "cluster": "Single dish names (native)",
+        "examples": [
+          "tarb",
+          "gurasa",
+          "katapa",
+          "feseekh",
+          "kwanga",
+          "lumanda",
+          "tchep",
+          "isijingi"
+        ],
+        "action": "Quick-answer + pronunciation + title with English meaning"
+      },
+      {
+        "cluster": "Comparison / 'same as' queries",
+        "examples": [
+          "ugali vs fufu",
+          "fufu vs ugali",
+          "is ugali and fufu the same"
+        ],
+        "action": "Guide page with comparison table; internal link to both dishes"
+      },
+      {
+        "cluster": "Spelling variants",
+        "examples": [
+          "brukutu / burukutu",
+          "pilau / pilaou",
+          "fruta pao / fruta pão",
+          "aseeda / aseeda sudan"
+        ],
+        "action": "dish_aliases + alternateName + headings"
+      },
+      {
+        "cluster": "Local-language",
+        "examples": [
+          "Arabic Egyptian/Libyan dishes",
+          "French tchep, langouste a la vanille",
+          "Portuguese fruta pao"
+        ],
+        "action": "Localised pages with hreflang"
+      },
+      {
+        "cluster": "Head terms",
+        "examples": [
+          "injera",
+          "ugali recipe",
+          "injera recipe",
+          "african recipes",
+          "ogbono"
+        ],
+        "action": "Staples program, hub rebuild, links"
+      }
+    ]
+  },
+  "sources_and_standards": {
+    "google_search_central": [
+      "Recipe structured data",
+      "Consolidate duplicate URLs / canonicalization",
+      "Title links",
+      "Localized versions (hreflang)",
+      "Creating helpful, reliable, people-first content",
+      "Image SEO and max-image-preview"
+    ],
+    "web_performance": [
+      "web.dev Core Web Vitals (LCP, INP, CLS thresholds)",
+      "WCAG 2.2"
+    ],
+    "ux_and_growth_methods": [
+      "Nielsen Norman Group heuristics",
+      "Jobs-To-Be-Done",
+      "AARRR",
+      "Hook Model (Nir Eyal)",
+      "Fogg Behavior Model",
+      "RICE (Intercom)",
+      "Ehrenberg-Bass brand distinctiveness"
+    ],
+    "landscape_observations": "Competitor and context observations come from a web search on 2026-12-08; the live site could not be crawled (robots disallowed)."
+  }
+}

@@ -2,60 +2,131 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="google-site-verification" content="dPmFX7u2osDHkceM9ocHpcC81UT8aIxl9vQ-KeBgoMY" />
+    <meta name="msvalidate.01" content="0B8B1512C564440D65647936958B2322" />
     
     <!-- PWA Meta Tags -->
     <meta name="theme-color" content="#D97706" />
+    <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-    <meta name="apple-mobile-web-app-title" content="TasteAfrica" />
+    <meta name="apple-mobile-web-app-title" content="LadhaQuest" />
+    <link rel="icon" href="/favicon.ico" />
     <link rel="apple-touch-icon" href="/pwa-192x192.png" />
     <link rel="manifest" href="/manifest.webmanifest" />
     
     <!-- Primary Meta Tags -->
-    <title>African Recipes Abroad | Easy Ingredients &amp; Beginner Guides</title>
-    <meta name="description" content="African recipes for beginners cooking abroad — easy-to-find ingredients, meal prep ideas, grocery tips, and authentic methods adapted for the US, UK, and beyond." />
-    <meta name="keywords" content="african recipes, african food, west african recipes, nigerian recipes, ghanaian food, kenyan cuisine, ethiopian recipes, pantry management, recipe matching, jollof rice, doro wat, bobotie" />
-    <meta name="author" content="TasteAfrica" />
-    <meta name="robots" content="index, follow" />
+    <title>African Diaspora Recipes | Cook Authentic Food Abroad</title>
+    <meta name="description" content="African recipes for the diaspora — local dish names, supermarket swaps, US/UK/EU grocery tips, meal prep, and authentic methods you can cook tonight." />
+    <meta name="keywords" content="african recipes, african food, nigerian recipes, jollof rice, egusi soup, ethiopian recipes, doro wat, kenyan food, ghanaian recipes, moroccan tagine, african cooking, pantry matching" />
+    <meta name="author" content="LadhaQuest" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <!-- Use https://…__LQ_PATH__ so Vite does not rewrite a bare __LQ_CANONICAL__
+         token into the homepage URL during build. nginx sub_filters this. -->
     <link rel="canonical" href="https://www.ladhaquest.com/african-diaspora-recipes" />
 
     <!-- Open Graph / Facebook -->
-    <meta property="og:title" content="African Recipes Abroad | Easy Ingredients &amp; Beginner Guides" />
-    <meta property="og:description" content="African recipes for beginners cooking abroad — easy-to-find ingredients, meal prep ideas, grocery tips, and authentic methods adapted for the US, UK, and beyond." />
+    <meta property="og:title" content="African Diaspora Recipes | Cook Authentic Food Abroad" />
+    <meta property="og:description" content="African recipes for the diaspora — local dish names, supermarket swaps, US/UK/EU grocery tips, meal prep, and authentic methods you can cook tonight." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://www.ladhaquest.com/african-diaspora-recipes" />
-    <meta property="og:image" content="https://6fde0ee8-1c45-43f7-b769-be75373bc9da.lovableproject.com/placeholder.svg" />
-    <meta property="og:site_name" content="TasteAfrica" />
+    <meta property="og:image" content="https://www.ladhaquest.com/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:site_name" content="LadhaQuest" />
+    <meta property="og:locale" content="en_US" />
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="African Recipes Abroad | Easy Ingredients &amp; Beginner Guides" />
-    <meta name="twitter:description" content="African recipes for beginners cooking abroad — easy-to-find ingredients, meal prep ideas, grocery tips, and authentic methods adapted for the US, UK, and beyond." />
-    <meta name="twitter:image" content="https://6fde0ee8-1c45-43f7-b769-be75373bc9da.lovableproject.com/placeholder.svg" />
+    <meta name="twitter:title" content="African Diaspora Recipes | Cook Authentic Food Abroad" />
+    <meta name="twitter:description" content="African recipes for the diaspora — local dish names, supermarket swaps, US/UK/EU grocery tips, meal prep, and authentic methods you can cook tonight." />
+    <meta name="twitter:image" content="https://www.ladhaquest.com/og-image.jpg" />
 
     <!-- JSON-LD Structured Data for SEO -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "TasteAfrica",
-      "description": "Discover 50+ iconic African recipes from across the continent",
-      "url": "https://tasteafrica.com",
-      "potentialAction": {
-        "@type": "SearchAction",
-        "target": "https://tasteafrica.com/search?q={search_term_string}",
-        "query-input": "required name=search_term_string"
-      }
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://www.ladhaquest.com/#website",
+          "name": "LadhaQuest",
+          "url": "https://www.ladhaquest.com/",
+          "description": "Africa-first cooking platform with 2,100+ authentic recipes, local substitutions, and meal planning.",
+          "publisher": { "@id": "https://www.ladhaquest.com/#organization" },
+          "inLanguage": "en",
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": {
+              "@type": "EntryPoint",
+              "urlTemplate": "https://www.ladhaquest.com/recipe-index?q={search_term_string}"
+            },
+            "query-input": "required name=search_term_string"
+          }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://www.ladhaquest.com/#organization",
+          "name": "LadhaQuest",
+          "alternateName": "Ladha Quest",
+          "url": "https://www.ladhaquest.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://www.ladhaquest.com/pwa-512x512.png"
+          },
+          "description": "The verified atlas of African food: true names, true stories, recipes that work where you live.",
+          "email": "hello@ladhaquest.com",
+          "sameAs": [
+            "https://www.ladhaquest.com/about",
+            "https://www.ladhaquest.com/press"
+          ]
+        },
+        {
+          "@type": "ItemList",
+          "name": "Featured African recipes on LadhaQuest",
+          "itemListOrder": "https://schema.org/ItemListOrderAscending",
+          "numberOfItems": 12,
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "url": "https://www.ladhaquest.com/recipe/egusi-soup-nigeria", "name": "Egusi Soup" },
+            { "@type": "ListItem", "position": 2, "url": "https://www.ladhaquest.com/recipe/doro-wat-ethiopia", "name": "Doro Wat" },
+            { "@type": "ListItem", "position": 3, "url": "https://www.ladhaquest.com/recipe/ethiopian-injera", "name": "Ethiopian Injera" },
+            { "@type": "ListItem", "position": 4, "url": "https://www.ladhaquest.com/recipe/bobotie-south-africa", "name": "Bobotie" },
+            { "@type": "ListItem", "position": 5, "url": "https://www.ladhaquest.com/recipe/banku-and-tilapia-ghana", "name": "Banku and Tilapia" },
+            { "@type": "ListItem", "position": 6, "url": "https://www.ladhaquest.com/recipe/chicken-yassa-senegal", "name": "Chicken Yassa" },
+            { "@type": "ListItem", "position": 7, "url": "https://www.ladhaquest.com/recipe/egyptian-koshari", "name": "Egyptian Koshari" },
+            { "@type": "ListItem", "position": 8, "url": "https://www.ladhaquest.com/recipe/bunny-chow", "name": "Bunny Chow" },
+            { "@type": "ListItem", "position": 9, "url": "https://www.ladhaquest.com/recipe/couscous-morocco", "name": "Couscous" },
+            { "@type": "ListItem", "position": 10, "url": "https://www.ladhaquest.com/recipe/beef-stew-ugali-kenya", "name": "Beef Stew with Ugali" },
+            { "@type": "ListItem", "position": 11, "url": "https://www.ladhaquest.com/recipe/jollof-rice-nigeria", "name": "Jollof Rice" },
+            { "@type": "ListItem", "position": 12, "url": "https://www.ladhaquest.com/recipe/suya-nigeria", "name": "Suya" }
+          ]
+        }
+      ]
     }
     </script>
-    <script type="module" crossorigin src="/assets/index-CylF5rEm.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-B87RJ3T4.css">
-  <link rel="manifest" href="/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/registerSW.js"></script></head>
+    <style>
+      /* Crawlable shell only — replaced when the React app mounts */
+      #seo-shell { font-family: Georgia, "Times New Roman", serif; max-width: 48rem; margin: 0 auto; padding: 1.5rem; line-height: 1.5; color: #1a1a1a; }
+      #seo-shell nav ul, #seo-shell ul { padding-left: 1.25rem; }
+      #seo-shell a { color: #9a3412; }
+    </style>
+    <script type="module" crossorigin src="/assets/index-DH_VAsXm.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/vendor-query-CF91tHpO.js">
+    <link rel="modulepreload" crossorigin href="/assets/vendor-react-DpoNgn_d.js">
+    <link rel="modulepreload" crossorigin href="/assets/vendor-supabase-D8WM_oo2.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-VHfY1rRK.css">
+  <link rel="manifest" href="/manifest.webmanifest"></head>
 
   <body>
-    <div id="root"><div id="seo-shell">
-<header>
+    <div id="root">
+      <!--
+        Critical for non-JS / limited-JS crawlers (Screaming Frog HTML crawl, etc.):
+        H1 + copy + real <a> outlinks must exist in the initial HTML shell.
+        React replaces this tree on mount.
+      -->
+      <div id="seo-shell">
+        <header>
           <p><a href="/">LadhaQuest</a> — Africa-first recipes</p>
           <nav aria-label="Primary">
             <ul>
@@ -72,19 +143,38 @@
             </ul>
           </nav>
         </header>
-<main>
+
+        <main>
           <h1>African Diaspora Recipes: Cook Authentic Food Abroad</h1>
-          <p><strong>To cook African food abroad, start with dishes that use supermarket staples — tomato-pepper rice, bean stews, greens, grilled marinades — then add one specialty spice or seed at a time. LadhaQuest recipes list swaps for hard-to-find items.</strong></p>
-          <p>Cooking African food outside the continent should feel possible on a weeknight. This hub focuses on beginner-friendly African recipes, grocery strategies, and substitutions that keep flavor honest.</p>
-          <h2>A practical diaspora pantry</h2>
-<p>Stock maize flour or polenta alternatives for ugali-style swallows, good paprika and cayenne, peanut butter for groundnut soups, canned tomatoes, onions, garlic, ginger, and frozen greens. Add egusi, berbere, or suya spice when you find them.</p>
-<p>Meal prep works well with stews and sauces: cook once, refrigerate, and rotate rice, chapati, or store-bought flatbreads through the week.</p>
+          <p><strong>To cook African food abroad, start with dishes that use supermarket staples — tomato-pepper rice, bean stews, greens, grilled marinades — then add one specialty spice or seed at a time. Search by the name you know at home (nsima, mafé, thieb, moi moi); LadhaQuest maps local names and lists swaps for hard-to-find items.</strong></p>
+          
+          <p>Cooking African food outside the continent should feel possible on a weeknight. This hub is built for diaspora kitchens: local names you grew up with, supermarket-first ingredients, and substitutions that keep flavor honest in the US, UK, Canada, EU, and Gulf.</p>
+          <h2>Search by the name you know</h2>
+<p>Diaspora cooks often search under village, market, or colonial-era spellings. On LadhaQuest, recipes surface local and native names alongside English titles — nsima/nshima, ceebu jen/thieboudienne, mafé/peanut stew, moi moi/moin moin — so you land on the dish your family actually cooks.</p>
+<p>Use AI search or the recipe index and type the local name first. Country hubs (Kenya, Nigeria, Senegal, Ethiopia, South Africa) deepen context when you want regional technique, not just a generic “African stew.”</p>
+<h2>A practical diaspora pantry</h2>
+<p>Stock maize flour or fine cornmeal for ugali-style swallows, good paprika and cayenne, natural peanut butter for groundnut soups, canned tomatoes, onions, garlic, ginger, and frozen greens. Add egusi, berbere, suya spice, dried crayfish, or palm oil when you find an African or Caribbean market.</p>
+<p>Meal prep works well with stews and sauces: cook once, refrigerate, and rotate rice, chapati, or store-bought flatbreads through the week. Freeze pepper bases and peanut soups in portions.</p>
+<h2>Grocery strategy by city type</h2>
+<p>In large metros (London, NYC, Toronto, Paris, Houston), start at African, Caribbean, or Middle Eastern grocers for egusi, dried fish, cassava leaves, and spice blends — then fill gaps at mainstream chains.</p>
+<p>In smaller towns, prioritize recipes with listed substitutions: spinach for ugwu or cassava leaves, pumpkin seeds for egusi, chili flakes plus smoked paprika for suya heat, and polenta for ugali when white maize flour is scarce. The ingredients pillar maps each swap with notes.</p>
 <h2>Beginner African cooking path</h2>
-<p>Week 1: jollof or a simple stew. Week 2: ugali with greens. Week 3: a peanut soup or bean dish. Week 4: an Ethiopian lentil wot. Use country hubs for cultural context and the ingredients pillar for substitutions.</p>
+<p>Week 1: jollof or a simple tomato stew. Week 2: ugali (or nsima/sadza) with greens. Week 3: peanut soup (mafé) or beans. Week 4: an Ethiopian lentil wot with store-bought injera if needed. Use country hubs for cultural context and cook mode for hands-free steps.</p>
+<h2>Keep taste memory without gatekeeping</h2>
+<p>Authenticity here means recognizable technique and seasoning — not punishing cooks who lack a full Lagos or Nairobi market. Each recipe page pairs local names, ethnic or regional notes when known, and diaspora-friendly swaps so the dish stays itself while still getting onto the table.</p>
           <h2>Frequently asked questions</h2>
-          <dl><dt>How do I cook African food in the US with local groceries?</dt><dd>Choose recipes with listed substitutions, shop international aisles for spices, and use frozen greens or spinach when cassava leaves or ugwu are unavailable.</dd><dt>What African meal prep ideas work for busy weeks?</dt><dd>Batch tomato-pepper bases, peanut soups, and bean stews. Pair with rice, store-bought chapati, or quick ugali during the week.</dd></dl>
-          <h2>Explore related pages</h2><ul><li><a href="/african-ingredients">Ingredients &amp; swaps</a></li><li><a href="/kenyan-recipes">Kenyan recipes</a></li><li><a href="/west-african-recipes">West African recipes</a></li><li><a href="/vegetarian-african-recipes">Vegetarian options</a></li></ul>
+          <dl><dt>How do I cook African food in the US with local groceries?</dt><dd>Choose recipes with listed substitutions, shop international aisles for spices, and use frozen greens or spinach when cassava leaves or ugwu are unavailable. Start with jollof, stews, beans, and grilled marinades before specialty swallows.</dd><dt>What African meal prep ideas work for busy weeks?</dt><dd>Batch tomato-pepper bases, peanut soups, and bean stews. Pair with rice, store-bought chapati, or quick ugali during the week. Freeze sauce portions for 2–3 months.</dd><dt>Why do African dishes have so many different names?</dt><dd>The same staple often travels under local, colonial, and diaspora spellings — nsima vs nshima, thieb vs ceebu jen, moi moi vs moin moin. LadhaQuest indexes those aliases so search finds the right recipe without forcing one English label.</dd><dt>Where should I shop for African ingredients abroad?</dt><dd>African and Caribbean grocers first for seeds, dried fish, and spice blends; then mainstream stores for produce, rice, peanut butter, and frozen greens. See the African ingredients guide for item-by-item substitutes.</dd></dl>
+          <h2>Explore related pages</h2><ul><li><a href="/african-ingredients">Ingredients &amp; swaps</a></li><li><a href="/african-recipes-uk">UK diaspora kitchen</a></li><li><a href="/african-recipes-canada">Canada diaspora kitchen</a></li><li><a href="/african-recipes-australia">Australia diaspora kitchen</a></li><li><a href="/african-recipes-germany">Germany diaspora kitchen</a></li><li><a href="/african-recipes-sweden">Sweden diaspora kitchen</a></li><li><a href="/kenyan-recipes">Kenyan recipes</a></li><li><a href="/west-african-recipes">West African recipes</a></li><li><a href="/vegetarian-african-recipes">Vegetarian options</a></li><li><a href="/academy">Cooking Academy</a></li></ul>
         </main>
-</div></div>
+
+        <footer>
+          <p>
+            <a href="/privacy-policy">Privacy Policy</a> ·
+            <a href="/terms-of-service">Terms of Service</a> ·
+            <a href="/sitemap.xml">Sitemap</a>
+          </p>
+        </footer>
+      </div>
+    </div>
   </body>
 </html>

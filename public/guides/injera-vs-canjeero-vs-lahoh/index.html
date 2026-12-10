@@ -2,22 +2,28 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="google-site-verification" content="dPmFX7u2osDHkceM9ocHpcC81UT8aIxl9vQ-KeBgoMY" />
+    <meta name="msvalidate.01" content="0B8B1512C564440D65647936958B2322" />
     
     <!-- PWA Meta Tags -->
     <meta name="theme-color" content="#D97706" />
+    <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-    <meta name="apple-mobile-web-app-title" content="TasteAfrica" />
+    <meta name="apple-mobile-web-app-title" content="LadhaQuest" />
+    <link rel="icon" href="/favicon.ico" />
     <link rel="apple-touch-icon" href="/pwa-192x192.png" />
     <link rel="manifest" href="/manifest.webmanifest" />
     
     <!-- Primary Meta Tags -->
     <title>Injera vs Canjeero vs Lahoh: Taste &amp; Texture</title>
     <meta name="description" content="Injera, canjeero and lahoh are spongy fermented flatbreads with different sourness and thickness. Compare them, then cook the one you can source." />
-    <meta name="keywords" content="injera vs canjeero, lahoh vs injera, somali canjeero, djibouti lahoh, ethiopian injera" />
-    <meta name="author" content="TasteAfrica" />
+    <meta name="keywords" content="african recipes, african food, nigerian recipes, jollof rice, egusi soup, ethiopian recipes, doro wat, kenyan food, ghanaian recipes, moroccan tagine, african cooking, pantry matching" />
+    <meta name="author" content="LadhaQuest" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <!-- Use https://…__LQ_PATH__ so Vite does not rewrite a bare __LQ_CANONICAL__
+         token into the homepage URL during build. nginx sub_filters this. -->
     <link rel="canonical" href="https://www.ladhaquest.com/guides/injera-vs-canjeero-vs-lahoh" />
 
     <!-- Open Graph / Facebook -->
@@ -25,37 +31,102 @@
     <meta property="og:description" content="Injera, canjeero and lahoh are spongy fermented flatbreads with different sourness and thickness. Compare them, then cook the one you can source." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://www.ladhaquest.com/guides/injera-vs-canjeero-vs-lahoh" />
-    <meta property="og:image" content="https://6fde0ee8-1c45-43f7-b769-be75373bc9da.lovableproject.com/placeholder.svg" />
-    <meta property="og:site_name" content="TasteAfrica" />
+    <meta property="og:image" content="https://www.ladhaquest.com/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:site_name" content="LadhaQuest" />
+    <meta property="og:locale" content="en_US" />
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Injera vs Canjeero vs Lahoh: Taste &amp; Texture" />
     <meta name="twitter:description" content="Injera, canjeero and lahoh are spongy fermented flatbreads with different sourness and thickness. Compare them, then cook the one you can source." />
-    <meta name="twitter:image" content="https://6fde0ee8-1c45-43f7-b769-be75373bc9da.lovableproject.com/placeholder.svg" />
+    <meta name="twitter:image" content="https://www.ladhaquest.com/og-image.jpg" />
 
     <!-- JSON-LD Structured Data for SEO -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "TasteAfrica",
-      "description": "Discover 50+ iconic African recipes from across the continent",
-      "url": "https://tasteafrica.com",
-      "potentialAction": {
-        "@type": "SearchAction",
-        "target": "https://tasteafrica.com/search?q={search_term_string}",
-        "query-input": "required name=search_term_string"
-      }
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://www.ladhaquest.com/#website",
+          "name": "LadhaQuest",
+          "url": "https://www.ladhaquest.com/",
+          "description": "Africa-first cooking platform with 2,100+ authentic recipes, local substitutions, and meal planning.",
+          "publisher": { "@id": "https://www.ladhaquest.com/#organization" },
+          "inLanguage": "en",
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": {
+              "@type": "EntryPoint",
+              "urlTemplate": "https://www.ladhaquest.com/recipe-index?q={search_term_string}"
+            },
+            "query-input": "required name=search_term_string"
+          }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://www.ladhaquest.com/#organization",
+          "name": "LadhaQuest",
+          "alternateName": "Ladha Quest",
+          "url": "https://www.ladhaquest.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://www.ladhaquest.com/pwa-512x512.png"
+          },
+          "description": "The verified atlas of African food: true names, true stories, recipes that work where you live.",
+          "email": "hello@ladhaquest.com",
+          "sameAs": [
+            "https://www.ladhaquest.com/about",
+            "https://www.ladhaquest.com/press"
+          ]
+        },
+        {
+          "@type": "ItemList",
+          "name": "Featured African recipes on LadhaQuest",
+          "itemListOrder": "https://schema.org/ItemListOrderAscending",
+          "numberOfItems": 12,
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "url": "https://www.ladhaquest.com/recipe/egusi-soup-nigeria", "name": "Egusi Soup" },
+            { "@type": "ListItem", "position": 2, "url": "https://www.ladhaquest.com/recipe/doro-wat-ethiopia", "name": "Doro Wat" },
+            { "@type": "ListItem", "position": 3, "url": "https://www.ladhaquest.com/recipe/ethiopian-injera", "name": "Ethiopian Injera" },
+            { "@type": "ListItem", "position": 4, "url": "https://www.ladhaquest.com/recipe/bobotie-south-africa", "name": "Bobotie" },
+            { "@type": "ListItem", "position": 5, "url": "https://www.ladhaquest.com/recipe/banku-and-tilapia-ghana", "name": "Banku and Tilapia" },
+            { "@type": "ListItem", "position": 6, "url": "https://www.ladhaquest.com/recipe/chicken-yassa-senegal", "name": "Chicken Yassa" },
+            { "@type": "ListItem", "position": 7, "url": "https://www.ladhaquest.com/recipe/egyptian-koshari", "name": "Egyptian Koshari" },
+            { "@type": "ListItem", "position": 8, "url": "https://www.ladhaquest.com/recipe/bunny-chow", "name": "Bunny Chow" },
+            { "@type": "ListItem", "position": 9, "url": "https://www.ladhaquest.com/recipe/couscous-morocco", "name": "Couscous" },
+            { "@type": "ListItem", "position": 10, "url": "https://www.ladhaquest.com/recipe/beef-stew-ugali-kenya", "name": "Beef Stew with Ugali" },
+            { "@type": "ListItem", "position": 11, "url": "https://www.ladhaquest.com/recipe/jollof-rice-nigeria", "name": "Jollof Rice" },
+            { "@type": "ListItem", "position": 12, "url": "https://www.ladhaquest.com/recipe/suya-nigeria", "name": "Suya" }
+          ]
+        }
+      ]
     }
     </script>
-    <script type="module" crossorigin src="/assets/index-CylF5rEm.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-B87RJ3T4.css">
-  <link rel="manifest" href="/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/registerSW.js"></script></head>
+    <style>
+      /* Crawlable shell only — replaced when the React app mounts */
+      #seo-shell { font-family: Georgia, "Times New Roman", serif; max-width: 48rem; margin: 0 auto; padding: 1.5rem; line-height: 1.5; color: #1a1a1a; }
+      #seo-shell nav ul, #seo-shell ul { padding-left: 1.25rem; }
+      #seo-shell a { color: #9a3412; }
+    </style>
+    <script type="module" crossorigin src="/assets/index-DH_VAsXm.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/vendor-query-CF91tHpO.js">
+    <link rel="modulepreload" crossorigin href="/assets/vendor-react-DpoNgn_d.js">
+    <link rel="modulepreload" crossorigin href="/assets/vendor-supabase-D8WM_oo2.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-VHfY1rRK.css">
+  <link rel="manifest" href="/manifest.webmanifest"></head>
 
   <body>
-    <div id="root"><div id="seo-shell">
-<header>
+    <div id="root">
+      <!--
+        Critical for non-JS / limited-JS crawlers (Screaming Frog HTML crawl, etc.):
+        H1 + copy + real <a> outlinks must exist in the initial HTML shell.
+        React replaces this tree on mount.
+      -->
+      <div id="seo-shell">
+        <header>
           <p><a href="/">LadhaQuest</a> — Africa-first recipes</p>
           <nav aria-label="Primary">
             <ul>
@@ -72,7 +143,8 @@
             </ul>
           </nav>
         </header>
-<main>
+
+        <main>
           <h1>Injera vs Canjeero vs Lahoh: Differences in Taste, Texture and How to Cook Each</h1>
           <p><strong>All three are fermented, spongy flatbreads. Injera is the large, sour teff platter of Ethiopia and Eritrea. Canjeero is the smaller, milder Somali breakfast bread. Lahoh is the Horn of Africa pancake, often wheat-based and a bit thinner.</strong></p>
           <table><caption>Injera, canjeero and lahoh</caption><thead><tr><th scope="col">Bread</th><th scope="col">Grain and sourness</th><th scope="col">How it is eaten</th></tr></thead><tbody><tr><th scope="row">Injera</th><td>Teff, distinctly sour, large and spongy</td><td>Platter for wot and stews</td></tr><tr><th scope="row">Canjeero</th><td>Often milder and smaller than injera</td><td>Somali breakfast or with stew</td></tr><tr><th scope="row">Lahoh</th><td>Often wheat, spongy, a little thinner</td><td>Djibouti and Somali meals</td></tr></tbody></table>
@@ -86,6 +158,15 @@
           <dl><dt>Is canjeero the same as injera?</dt><dd>They are related fermented flatbreads. Canjeero is typically smaller and milder; injera is the large sour teff platter.</dd><dt>What is lahoh made of?</dt><dd>Lahoh is a spongy fermented pancake from the Horn of Africa, often wheat-based, served in Djibouti and Somalia. Use the lahoh recipe rather than an injera batter.</dd></dl>
           <h2>Explore related pages</h2><ul><li><a href="/recipe/injera">Ethiopian injera</a></li><li><a href="/recipe/canjeero-somalia">Somali canjeero</a></li><li><a href="/recipe/lahoh-djibouti">Djiboutian lahoh</a></li><li><a href="/ethiopian-recipes">Ethiopian recipes</a></li><li><a href="/guides/ugali-vs-fufu">Ugali vs fufu</a></li><li><a href="/guides/mandazi-vs-puff-puff-vs-magwinya">Mandazi vs puff-puff vs magwinya</a></li></ul>
         </main>
-</div></div>
+
+        <footer>
+          <p>
+            <a href="/privacy-policy">Privacy Policy</a> ·
+            <a href="/terms-of-service">Terms of Service</a> ·
+            <a href="/sitemap.xml">Sitemap</a>
+          </p>
+        </footer>
+      </div>
+    </div>
   </body>
 </html>

@@ -1,0 +1,226 @@
+[
+  {
+    "id": "9da8891b-66d6-4066-91cb-a1bf99a0f489",
+    "slug": "biryani-yapwani-tanzania",
+    "name": "Biryani ya Pwani",
+    "image_url": "https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43?w=800&q=80&auto=format&fit=crop",
+    "summary": "Coastal biryani layered with spiced rice and meat or seafood.",
+    "category": "Main"
+  },
+  {
+    "id": "15b80eff-a089-4106-96e8-15e7ffb76bee",
+    "slug": "chapati-tanzania",
+    "name": "Chapati",
+    "image_url": "https://images.unsplash.com/photo-1612874742237-6526221588e3?w=800&q=80&auto=format&fit=crop",
+    "summary": "Soft, layered pan-fried flatbread served with stews, beans, or tea.",
+    "category": "Main"
+  },
+  {
+    "id": "58eb849e-f604-4b9a-96af-78aec27255e0",
+    "slug": "chipsi-mayai-tanzanian-omelette",
+    "name": "Chipsi Mayai",
+    "image_url": "https://images.unsplash.com/photo-1551024506-0bccd828d307?w=800",
+    "summary": "Tanzania's iconic fry omelette — the ultimate Dar es Salaam street food.",
+    "category": "Street Food"
+  },
+  {
+    "id": "27b603d6-494e-468a-bd87-c6ed433791c7",
+    "slug": "coconut-bean-soup-tanzania",
+    "name": "Coconut Bean Soup",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Traditional_Tanzanian_food_-_pilau_kuku%2C_mishkaki%2C_ndizi%2C_%26c..JPG/1280px-Traditional_Tanzanian_food_-_pilau_kuku%2C_mishkaki%2C_ndizi%2C_%26c..JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "summary": "Coastal Tanzanian soup of kidney beans simmered in coconut milk with turmeric and lime.",
+    "category": "Soup"
+  },
+  {
+    "id": "2be69dda-5cc5-4048-b088-36df30d2ac16",
+    "slug": "dafu-tanzania",
+    "name": "Dafu",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/dafu-tanzania.jpg",
+    "summary": "Fresh coconut eaten raw or with spices, lime, and salt.",
+    "category": "Main"
+  },
+  {
+    "id": "7b7547e7-b958-4e24-857e-017dbfc0b9e4",
+    "slug": "fish-curry-east-africa",
+    "name": "Fish Curry",
+    "image_url": "https://images.unsplash.com/photo-1563245372-f21724e3856d?w=800&q=80&auto=format&fit=crop",
+    "summary": "Indian Ocean-influenced fish curry with coconut, tamarind, and Swahili spices.",
+    "category": "Main"
+  },
+  {
+    "id": "51ec2fc0-d3f6-44d6-b916-5b60232ba2f3",
+    "slug": "kuku-paka-tanzania",
+    "name": "Kuku Paka",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/kuku-paka-tanzania.jpg",
+    "summary": "Chicken in coconut curry, especially famous along the Swahili coast.",
+    "category": "Main"
+  },
+  {
+    "id": "ef6c70b7-6427-4a7b-90ff-206d6575e47f",
+    "slug": "maharage-ya-nazi-tanzania",
+    "name": "Maharage ya Nazi",
+    "image_url": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=800&q=80&auto=format&fit=crop",
+    "summary": "Beans cooked in coconut milk and aromatics.",
+    "category": "Main"
+  },
+  {
+    "id": "add6c05c-c977-40c0-b9ee-bb0d8cb90d7c",
+    "slug": "mchemsho-tanzania",
+    "name": "Mchemsho",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/mchemsho-tanzania.jpg",
+    "summary": "Boiled meat and vegetables served with a delicately spiced broth.",
+    "category": "Main"
+  },
+  {
+    "id": "265233e6-3aa1-4755-8eb9-a3c9c82806d4",
+    "slug": "mchuzi-biringani-tanzania",
+    "name": "Mchuzi wa Biringani",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/mchuzi-biringani-tanzania.jpg",
+    "summary": "Eggplant stew in tomato, coconut, or spice-rich sauce.",
+    "category": "Main"
+  },
+  {
+    "id": "24988b9a-62d8-468b-a725-8ab67ab65ecb",
+    "slug": "mchuzi-wa-samaki-tanzania",
+    "name": "Mchuzi wa Samaki",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Traditional_deshelling_of_Bambara_groundnut%2C_Singida%2C_Tanzania.jpg/1280px-Traditional_deshelling_of_Bambara_groundnut%2C_Singida%2C_Tanzania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "summary": "Tanzanian coconut fish curry with turmeric, tamarind, and fresh vegetables - a coastal dinner specialty.",
+    "category": "Dinner"
+  },
+  {
+    "id": "9d425802-923c-4cc1-abfa-c27280e8006a",
+    "slug": "mishkaki-tanzania",
+    "name": "Mishkaki",
+    "image_url": "https://images.unsplash.com/photo-1553163147-622ab57be1c7?w=800&q=80&auto=format&fit=crop",
+    "summary": "Grilled meat skewers marinated in spices and citrus, sold street-side.",
+    "category": "Main"
+  },
+  {
+    "id": "5854e845-b305-4008-8235-dcc4f47b05e5",
+    "slug": "mkate-mayai",
+    "name": "Mkate Mayai",
+    "image_url": "https://images.unsplash.com/photo-1509722747041-616f39b57569?w=1200&q=85&fm=jpg",
+    "summary": "Bread omelette - street food breakfast specialty.",
+    "category": null
+  },
+  {
+    "id": "a7adb8be-36a2-4a49-9950-296e419c4712",
+    "slug": "ndizi-nyama-tanzania",
+    "name": "Ndizi Nyama",
+    "image_url": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=800&q=80&auto=format&fit=crop",
+    "summary": "Banana and meat stew with a sweet-savory coastal balance.",
+    "category": "Main"
+  },
+  {
+    "id": "e5a3813f-ee7b-4b67-8920-88840f319569",
+    "slug": "nyama-choma-pwani-tanzania",
+    "name": "Nyama Choma ya Pwani",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/nyama-choma-pwani-tanzania.jpg",
+    "summary": "Coastal grilled meat finished with coconut and tamarind glaze.",
+    "category": "Main"
+  },
+  {
+    "id": "a3690f54-0eab-4060-8804-b27856e74cdb",
+    "slug": "pilau",
+    "name": "Pilau",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Polu.jpg/1280px-Polu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "summary": "Fragrant spiced rice with meat. Swahili coastal specialty.",
+    "category": null
+  },
+  {
+    "id": "383661d5-f089-4e56-856a-ded290059f18",
+    "slug": "pilau-tanzania",
+    "name": "Pilau",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Tanzania_Pandemic_Disaster_Response_Exercise%2C_March_2011_%285514726864%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "summary": "Aromatic spiced rice with tender beef, cooked in a rich blend of pilau masala - Tanzania's festive lunch dish.",
+    "category": "Lunch"
+  },
+  {
+    "id": "0a9717c6-3e13-4ca2-b676-dd7edc973f3c",
+    "slug": "pweza-wa-nazi-octopus-zanzibar",
+    "name": "Pweza wa Nazi (Octopus in Coconut)",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/THE_TANZANIAN_FOOD.jpg/1280px-THE_TANZANIAN_FOOD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "summary": "Coastal favorite.",
+    "category": null
+  },
+  {
+    "id": "3b5974e5-51cf-49e1-8402-63050d43f15b",
+    "slug": "pweza-wa-nazi-tanzania",
+    "name": "Pweza wa Nazi",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Traditional_cookware.jpg/1280px-Traditional_cookware.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "summary": "Tanzanian Octopus in Coconut. A heritage dish from Zanzibar and coastal Tanzania, highlighting the region's abundant seafood and coconut resources.",
+    "category": "Main Course"
+  },
+  {
+    "id": "db4307e6-1693-4197-ae8d-8cf8d5b5f70c",
+    "slug": "tangawizi-tanzania",
+    "name": "Tangawizi",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Tanzania_Food_Ugali_and_Mlenda.jpg/1280px-Tanzania_Food_Ugali_and_Mlenda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "summary": "Intense Tanzanian fresh ginger juice with lime - a fiery, refreshing drink sold across the country.",
+    "category": "Drinks"
+  },
+  {
+    "id": "eb625680-52b0-4680-afb9-845e9900e500",
+    "slug": "uji-tanzania",
+    "name": "Uji",
+    "image_url": "https://images.unsplash.com/photo-1576577445504-6af96477db52?w=800&q=80&auto=format&fit=crop",
+    "summary": "Fermented or plain grain porridge for breakfast or a light supper.",
+    "category": "Main"
+  },
+  {
+    "id": "bb24126c-b822-4d72-b831-33f6dfa44aa6",
+    "slug": "urojo-mix-zanzibar-stonetown",
+    "name": "Urojo Mix",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Ark_is_docking_from_Bagamoyo_Tanzania.jpg/1280px-Ark_is_docking_from_Bagamoyo_Tanzania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "summary": "Zanzibar's famous \"mix\" — tangy tamarind broth with bhajias, eggs, and mango.",
+    "category": "Soup"
+  },
+  {
+    "id": "314aaaaa-2814-4b63-a622-2149a4bd7112",
+    "slug": "urojo-tanzania",
+    "name": "Urojo",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Urojo_Zanzibar_112018.jpg",
+    "summary": "Zanzibar Mix Street Soup. Often referred to as \"Zanzibar Mix,\" this is a legendary street food from the island of Zanzibar and the coastal city of Mombasa. It represents a culinary melting pot of Indian, Arab, and African infl…",
+    "category": "Soup"
+  },
+  {
+    "id": "2522d10a-284d-4622-9265-4c75db1b4072",
+    "slug": "urojo-zanzibar-mix-tanzania",
+    "name": "Urojo (Zanzibar Mix)",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/The_Cast_Anchorman_%2811024286614%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "summary": "Playful textures, famous in Stone Town.",
+    "category": null
+  },
+  {
+    "id": "0b49ba41-a471-4ebb-98af-37153adb3837",
+    "slug": "vitumbua-tanzania",
+    "name": "Vitumbua",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Mishkaki%2C_Chipsi_and_Traditional_Kachumbari_%28E-African_Salsa%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "summary": "Crispy coconut rice pancakes, sweetened and spiced with cardamom - a beloved Swahili breakfast from Tanzania.",
+    "category": "Breakfast"
+  },
+  {
+    "id": "c60f1608-1c45-4385-af33-d526676c53a4",
+    "slug": "wali-na-maharage-ya-nazi",
+    "name": "Wali na Maharage ya Nazi",
+    "image_url": "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=800&q=80&auto=format&fit=crop",
+    "summary": "Rice and beans cooked in coconut milk — a cross-border coastal staple.",
+    "category": "Main"
+  },
+  {
+    "id": "6e58caa6-3b35-425a-9822-c1906d65d103",
+    "slug": "wali-wa-nazi-tanzania",
+    "name": "Wali wa Nazi",
+    "image_url": "https://images.unsplash.com/photo-1559054663-e8d23213f55c?w=800&q=80&auto=format",
+    "summary": "Coconut rice, often paired with fish, curries, or vegetables.",
+    "category": "Main"
+  },
+  {
+    "id": "95c25f8b-1b71-40dd-9ee9-241c077be765",
+    "slug": "zanzibar-pizza-tanzania",
+    "name": "Zanzibar Pizza",
+    "image_url": "https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=800&q=80&auto=format",
+    "summary": "Street-food wrap of thin dough filled with eggs, meat, vegetables, and cheese.",
+    "category": "Main"
+  }
+]
