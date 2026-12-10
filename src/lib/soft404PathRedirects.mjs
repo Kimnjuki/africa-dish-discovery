@@ -42,19 +42,41 @@ export const SOFT404_PATH_REDIRECTS = [
   ["/dish/cachupa-cape-verdean-cape-verde", "/recipe/cachupa"],
   ["/story/cachupa-cape-verdean-cape-verde", "/recipe/cachupa"],
 
-  // Morocco pack / GSC noindex leftovers → canonical recipes or country hub
+  // Morocco pack / GSC noindex leftovers → canonical cookable recipes
   ["/dish/rfissa-morocco", "/recipe/rfissa-marocaine-lentil"],
   ["/story/rfissa-morocco", "/recipe/rfissa-marocaine-lentil"],
   ["/recipe/rfissa-morocco", "/recipe/rfissa-marocaine-lentil"],
   ["/dish/roasted-chickpeas", "/recipe/crispy-chickpeas"],
   ["/story/roasted-chickpeas", "/recipe/crispy-chickpeas"],
   ["/recipe/roasted-chickpeas", "/recipe/crispy-chickpeas"],
-  ["/dish/amlou-morocco", "/country/morocco"],
-  ["/story/amlou-morocco", "/country/morocco"],
-  ["/recipe/amlou-morocco", "/country/morocco"],
-  ["/dish/stuffed-sardines-morocco", "/country/morocco"],
-  ["/story/stuffed-sardines-morocco", "/country/morocco"],
-  ["/recipe/stuffed-sardines-morocco", "/country/morocco"],
+  // Keep /recipe/{slug} indexable; only dish/story aliases hop to the recipe.
+  ["/dish/amlou-morocco", "/recipe/amlou-morocco"],
+  ["/story/amlou-morocco", "/recipe/amlou-morocco"],
+  ["/dish/stuffed-sardines-morocco", "/recipe/stuffed-sardines-morocco"],
+  ["/story/stuffed-sardines-morocco", "/recipe/stuffed-sardines-morocco"],
+  ["/dish/vegetable-tagine-morocco", "/recipe/vegetable-tagine-morocco"],
+  ["/story/vegetable-tagine-morocco", "/recipe/vegetable-tagine-morocco"],
+  ["/dish/kefta-mkaouara-morocco", "/recipe/kefta-mkaouara-morocco"],
+  ["/story/kefta-mkaouara-morocco", "/recipe/kefta-mkaouara-morocco"],
+  ["/dish/chorba-morocco", "/recipe/chorba-morocco"],
+  ["/story/chorba-morocco", "/recipe/chorba-morocco"],
+  ["/dish/nous-nous-morocco", "/recipe/nous-nous-morocco"],
+  ["/story/nous-nous-morocco", "/recipe/nous-nous-morocco"],
+  ["/dish/fish-chermoula-morocco", "/recipe/fish-chermoula-morocco"],
+  ["/story/fish-chermoula-morocco", "/recipe/fish-chermoula-morocco"],
+  ["/dish/chicken-preserved-lemon-olives-tagine-morocco", "/recipe/chicken-preserved-lemon-olives-tagine-morocco"],
+  ["/story/chicken-preserved-lemon-olives-tagine-morocco", "/recipe/chicken-preserved-lemon-olives-tagine-morocco"],
+
+  // African drink aliases from GSC Excluded-by-noindex
+  ["/dish/ginger-beer-liberia", "/recipe/liberian-ginger-beer"],
+  ["/story/ginger-beer-liberia", "/recipe/liberian-ginger-beer"],
+  ["/recipe/ginger-beer-liberia", "/recipe/liberian-ginger-beer"],
+  ["/dish/dolo-burkina-faso", "/recipe/millet-beer-burkina-faso"],
+  ["/story/dolo-burkina-faso", "/recipe/millet-beer-burkina-faso"],
+  ["/recipe/dolo-burkina-faso", "/recipe/millet-beer-burkina-faso"],
+  ["/dish/lotoko-drc", "/recipe/palm-wine-central-africa"],
+  ["/story/lotoko-drc", "/recipe/palm-wine-central-africa"],
+  ["/recipe/lotoko-drc", "/recipe/palm-wine-central-africa"],
 
   // Truncations from noindex / crawled-not-indexed reports
   ["/dish/arroz-com-feij", "/recipe/arroz-com-feijão-de-oleo-de-palma-angola"],
