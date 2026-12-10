@@ -244,6 +244,12 @@ export const EXTRA_RECIPE_ALIAS_PAIRS = [
   ["rfissa-morocco", "rfissa-marocaine-lentil"],
   ["roasted-chickpeas", "crispy-chickpeas"],
   ["zobo-nigeria", "zobo-drink-nigeria"],
+  // GSC "Crawled – not indexed" African recipe losers still returning 404.
+  ["miyan-kuka-baobab-leaf-soup-nigeria-north", "miyan-kuka-baobab-soup-nigeria"],
+  ["puff-puff-nigeria", "puff-puff-african-doughnuts"],
+  ["yam-pottage-asaro-nigeria", "yam-porridge-asaro-nigeria"],
+  ["ofada-stew-nigeria", "ofada-stew-ayamase-green"],
+  ["fufu-and-egusi-soup-nigeria", "fufu-and-egusi-soup"],
 ];
 
 /**

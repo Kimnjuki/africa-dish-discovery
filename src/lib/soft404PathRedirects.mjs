@@ -78,6 +78,23 @@ export const SOFT404_PATH_REDIRECTS = [
   ["/story/lotoko-drc", "/recipe/palm-wine-central-africa"],
   ["/recipe/lotoko-drc", "/recipe/palm-wine-central-africa"],
 
+  // GSC crawled-not-indexed African recipe slug variants
+  ["/dish/miyan-kuka-baobab-leaf-soup-nigeria-north", "/recipe/miyan-kuka-baobab-soup-nigeria"],
+  ["/story/miyan-kuka-baobab-leaf-soup-nigeria-north", "/recipe/miyan-kuka-baobab-soup-nigeria"],
+  ["/recipe/miyan-kuka-baobab-leaf-soup-nigeria-north", "/recipe/miyan-kuka-baobab-soup-nigeria"],
+  ["/dish/puff-puff-nigeria", "/recipe/puff-puff-african-doughnuts"],
+  ["/story/puff-puff-nigeria", "/recipe/puff-puff-african-doughnuts"],
+  ["/recipe/puff-puff-nigeria", "/recipe/puff-puff-african-doughnuts"],
+  ["/dish/yam-pottage-asaro-nigeria", "/recipe/yam-porridge-asaro-nigeria"],
+  ["/story/yam-pottage-asaro-nigeria", "/recipe/yam-porridge-asaro-nigeria"],
+  ["/recipe/yam-pottage-asaro-nigeria", "/recipe/yam-porridge-asaro-nigeria"],
+  ["/dish/ofada-stew-nigeria", "/recipe/ofada-stew-ayamase-green"],
+  ["/story/ofada-stew-nigeria", "/recipe/ofada-stew-ayamase-green"],
+  ["/recipe/ofada-stew-nigeria", "/recipe/ofada-stew-ayamase-green"],
+  ["/dish/fufu-and-egusi-soup-nigeria", "/recipe/fufu-and-egusi-soup"],
+  ["/story/fufu-and-egusi-soup-nigeria", "/recipe/fufu-and-egusi-soup"],
+  ["/recipe/fufu-and-egusi-soup-nigeria", "/recipe/fufu-and-egusi-soup"],
+
   // Truncations from noindex / crawled-not-indexed reports
   ["/dish/arroz-com-feij", "/recipe/arroz-com-feijão-de-oleo-de-palma-angola"],
   ["/story/arroz-com-feij", "/recipe/arroz-com-feijão-de-oleo-de-palma-angola"],
