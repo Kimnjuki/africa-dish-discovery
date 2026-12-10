@@ -112,6 +112,7 @@ export function RecipeMobilePrepTabs({
                 variant="outline"
                 className="h-11 w-11"
                 onClick={() => onMultiplierChange(Math.max(0.25, Math.round((multiplier - 0.25) * 100) / 100))}
+                aria-label="Fewer servings"
               >
                 <Minus className="h-4 w-4" />
               </Button>
@@ -122,6 +123,7 @@ export function RecipeMobilePrepTabs({
                 variant="outline"
                 className="h-11 w-11"
                 onClick={() => onMultiplierChange(Math.min(6, Math.round((multiplier + 0.25) * 100) / 100))}
+                aria-label="More servings"
               >
                 <Plus className="h-4 w-4" />
               </Button>

@@ -508,6 +508,7 @@ const OfflineRecipes = () => {
                             size="icon"
                             onClick={() => removeFromCache(recipe.id)}
                             className="text-destructive hover:text-destructive"
+                            aria-label={`Remove ${recipe.name || "recipe"} from offline cache`}
                           >
                             <Trash2 className="w-4 h-4" />
                           </Button>

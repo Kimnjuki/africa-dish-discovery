@@ -110,13 +110,20 @@ export default defineConfig({
     },
   },
   build: {
+    // Avoid injecting vite/modulepreload-polyfill into index.html — Rollup
+    // 4.67+ rejects that virtual import as an invalid "source phase" import
+    // when vite-plugin-pwa wraps the build (breaks local + some CI builds).
+    // Native <link rel="modulepreload"> is enough for our supported browsers.
+    modulePreload: { polyfill: false },
     rollupOptions: {
       output: {
+        // Do NOT force recharts into a named vendor chunk: Rollup can pull
+        // shared utils (e.g. clsx via cn()) into that chunk and modulepreload
+        // ~400KB of charts on every page. Let recharts stay with lazy routes.
         manualChunks: {
           "vendor-react": ["react", "react-dom", "react-router-dom"],
           "vendor-supabase": ["@supabase/supabase-js"],
           "vendor-query": ["@tanstack/react-query"],
-          "vendor-charts": ["recharts"],
         },
       },
     },

@@ -84,6 +84,7 @@ export function PronunciationGuide({
             variant={isPlaying ? "default" : "outline"}
             onClick={handlePlay}
             className="shrink-0"
+            aria-label={isPlaying ? "Stop pronunciation" : "Play pronunciation"}
           >
             {isPlaying ? (
               <VolumeX className="h-4 w-4" />
@@ -95,7 +96,13 @@ export function PronunciationGuide({
       )}
       
       {!audioUrl && (
-        <Button size="icon" variant="ghost" disabled className="shrink-0">
+        <Button
+          size="icon"
+          variant="ghost"
+          disabled
+          className="shrink-0"
+          aria-label="Pronunciation audio unavailable"
+        >
           <Volume2 className="h-4 w-4 text-muted-foreground" />
         </Button>
       )}

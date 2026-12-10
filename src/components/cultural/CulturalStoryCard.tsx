@@ -64,6 +64,7 @@ export function CulturalStoryCard({ story, onPlay }: CulturalStoryCardProps) {
               variant="secondary"
               className="absolute inset-0 m-auto w-12 h-12 rounded-full"
               onClick={onPlay}
+              aria-label="Play video"
             >
               <Play className="h-5 w-5" />
             </Button>

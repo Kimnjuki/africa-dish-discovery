@@ -155,6 +155,7 @@ export const MealPlanShare = ({
                   variant="outline"
                   size="icon"
                   onClick={copyToClipboard}
+                  aria-label={copied ? "Link copied" : "Copy share link"}
                 >
                   {copied ? (
                     <Check className="w-4 h-4 text-green-500" />

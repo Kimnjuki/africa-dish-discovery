@@ -177,6 +177,7 @@ const FeaturedRecipes = () => {
                       addToFavorites(recipe);
                     }}
                     title={user ? "Add to favorites" : "Sign in to save"}
+                    aria-label={user ? "Add to favorites" : "Sign in to save"}
                   >
                     {user ? <Heart className="w-4 h-4" /> : <Lock className="w-4 h-4" />}
                   </Button>

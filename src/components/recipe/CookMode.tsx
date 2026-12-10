@@ -573,6 +573,7 @@ export const CookMode = ({
             variant="ghost"
             className="h-9 w-9 text-inherit"
             onClick={() => setLocalMult((m) => Math.max(0.25, Math.round((m - 0.25) * 100) / 100))}
+            aria-label="Fewer servings"
           >
             <Minus className="h-3.5 w-3.5" />
           </Button>
@@ -583,6 +584,7 @@ export const CookMode = ({
             variant="ghost"
             className="h-9 w-9 text-inherit"
             onClick={() => setLocalMult((m) => Math.min(6, Math.round((m + 0.25) * 100) / 100))}
+            aria-label="More servings"
           >
             <Plus className="h-3.5 w-3.5" />
           </Button>
