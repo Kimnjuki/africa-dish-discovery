@@ -250,6 +250,17 @@ export const EXTRA_RECIPE_ALIAS_PAIRS = [
   ["yam-pottage-asaro-nigeria", "yam-porridge-asaro-nigeria"],
   ["ofada-stew-nigeria", "ofada-stew-ayamase-green"],
   ["fufu-and-egusi-soup-nigeria", "fufu-and-egusi-soup"],
+  ["abacha-with-ugba-ng", "abacha-ugba-ng"],
+  ["abacha-african-salad-ng", "abacha-african-salad-nigeria"],
+  ["achara-pickled-vegetables-ng", "achara-ng"],
+  ["banga-soup-niger-delta-ng", "banga-soup-ng"],
+  ["ofe-oha-oha-leaf-soup-nigeria", "ofe-oha-leaf-soup-nigeria"],
+  ["kilishi-spiced-jerky-nigeria", "kilishi-spiced-jerky"],
+  ["tuwo-shinkafa-with-miyan-taushe-nigeria-north", "tuwo-shinkafa-miyan-taushe-nigeria"],
+  ["ofada-rice-with-ayamase-sauce-ng", "ofada-rice-ng"],
+  ["moin-moin-steamed-bean-pudding-ng", "moin-moin-nigeria"],
+  // Cookbook "Nigerian Peanut Soup" import → real African groundnut soup
+  ["nigerian-peanut-soup-soup", "groundnut-soup-nigeria"],
 ];
 
 /**
