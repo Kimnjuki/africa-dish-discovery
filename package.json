@@ -22,6 +22,8 @@
     "test:pantry-experiment": "node --experimental-strip-types scripts/test-pantry-experiment.ts",
     "sitemap": "node scripts/generate-sitemaps.mjs",
     "indexnow": "node scripts/indexnow.mjs",
+    "indexnow:priority": "node scripts/indexnow-priority.mjs",
+    "seo:bing-redirects": "node scripts/write-soft404-nginx.mjs && node scripts/write-recipe-alias-nginx.mjs",
     "prerender": "node scripts/prerender-seo.mjs",
     "preview": "vite preview",
     "seed:ingredients": "node scripts/import-ingredient-graph.mjs",

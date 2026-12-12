@@ -144,17 +144,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/ad-m-soup-togo</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=1200&amp;q=85&amp;auto=format&amp;fit=crop&amp;dish=ad-m-soup-togo</image:loc>
-      <image:title>Adémè Soup</image:title>
-      <image:caption>Adémè Soup — Togo — Jute leaf (molokhia) soup — Togo&apos;s draw soup eaten with akpan or rice.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/adalu-nigeria</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -174,6 +163,17 @@
       <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/adas-lentil-stew-morocco.jpg</image:loc>
       <image:title>Adas (Moroccan Lentil Stew)</image:title>
       <image:caption>Adas (Moroccan Lentil Stew) — Morocco — Brown lentils simmered with onion, tomato, cumin, paprika and turmeric into a thick, warming stew.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/ademe-soup-togo</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=1200&amp;q=85&amp;auto=format&amp;fit=crop&amp;dish=ad-m-soup-togo</image:loc>
+      <image:title>Adémè Soup</image:title>
+      <image:caption>Adémè Soup — Togo — Togolese adémè (jute leaf) draw soup with smoked fish, crab, and palm oil — served with akoumé, akpan, or rice.</image:caption>
     </image:image>
   </url>
   <url>
@@ -562,6 +562,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/amlou-morocco</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/amlou-morocco.jpg</image:loc>
+      <image:title>Amlou (Almond, Argan Oil and Honey Spread)</image:title>
+      <image:caption>Amlou (Almond, Argan Oil and Honey Spread) — Morocco — A thick, drizzly paste of roasted almonds, toasted argan oil and honey, spread on bread.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/aprapransa-ghana</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -570,6 +581,28 @@
       <image:loc>https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1200&amp;q=85&amp;fm=jpg</image:loc>
       <image:title>Aprapransa</image:title>
       <image:caption>Aprapransa — Ghana — Ga heritage dish; deeply smoky.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/arajira-niger</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/arajira-niger.jpg</image:loc>
+      <image:title>Arajira</image:title>
+      <image:caption>Arajira — Niger — Millet and milk dish, sometimes with dates or cheese.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/araz-bil-khodra-mauritania</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/araz-bil-khodra-mauritania.jpg</image:loc>
+      <image:title>Araz Bil Khodra</image:title>
+      <image:caption>Araz Bil Khodra — Mauritania — Rice with mixed vegetables and optional meat.</image:caption>
     </image:image>
   </url>
   <url>
@@ -727,6 +760,28 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/ataya-mali</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/ataya-mali.jpg</image:loc>
+      <image:title>Ataya</image:title>
+      <image:caption>Ataya — Mali — Three-glass green tea ritual with mint and sugar.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/ataya-senegal</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/ataya-senegal.jpg</image:loc>
+      <image:title>Ataya</image:title>
+      <image:caption>Ataya — Senegal — Green tea brewed three times with mint and sugar.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/atoupkou-c-te-d-ivoire</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -735,17 +790,6 @@
       <image:loc>https://images.unsplash.com/photo-1574484284002-952d92456975?w=1200&amp;q=85&amp;auto=format&amp;fit=crop&amp;dish=atoupkou-c-te-d-ivoire</image:loc>
       <image:title>Atoupkou</image:title>
       <image:caption>Atoupkou — Ivory Coast — Steamed plantain stuffed with spiced fish — a Lagoon community delicacy from the south.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/atti-k-c-te-d-ivoire</loc>
-    <lastmod>2026-08-06</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://images.unsplash.com/photo-1564834724105-918b73d1b9e0?w=1200&amp;q=85&amp;auto=format&amp;fit=crop&amp;dish=atti-k-c-te-d-ivoire</image:loc>
-      <image:title>Attiéké</image:title>
-      <image:caption>Attiéké — Ivory Coast — Fermented cassava couscous — fluffy, tangy, and served alongside grilled fish or chicken.</image:caption>
     </image:image>
   </url>
   <url>
@@ -1013,6 +1057,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/banana-sao-tome-and-principe</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/banana-sao-tome-and-principe.jpg</image:loc>
+      <image:title>Grilled Banana</image:title>
+      <image:caption>Grilled Banana — Sao Tome and Principe — Grilled or boiled local banana, eaten as a snack or side in São Tomé and Príncipe.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/banana-stew-great-lakes</loc>
     <lastmod>2026-09-07</lastmod>
     <changefreq>weekly</changefreq>
@@ -1035,6 +1090,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/banana-wine-central-african-republic</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/banana-wine-central-african-republic.jpg</image:loc>
+      <image:title>Banana Wine</image:title>
+      <image:caption>Banana Wine — Central African Republic — Fermented banana drink.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/bananes-au-four-gabon</loc>
     <lastmod>2026-07-25</lastmod>
     <changefreq>weekly</changefreq>
@@ -1043,6 +1109,17 @@
       <image:loc>https://images.unsplash.com/photo-1578474846511-04ba529f0b88?w=800&amp;q=80&amp;auto=format</image:loc>
       <image:title>Bananes au Four</image:title>
       <image:caption>Bananes au Four — Gabon — Oven-baked or fire-roasted plantains with spiced oil or palm butter.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/banfora-burkina-faso</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/banfora-burkina-faso.jpg</image:loc>
+      <image:title>Banfora</image:title>
+      <image:caption>Banfora — Burkina Faso — Pan-fried shortcrust rounds studded with dried pineapple, dusted with cinnamon sugar.</image:caption>
     </image:image>
   </url>
   <url>
@@ -1120,6 +1197,17 @@
       <image:loc>https://upload.wikimedia.org/wikipedia/commons/0/03/Boiled_Riped_plantain_and_sausage_vegetable_stew.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled</image:loc>
       <image:title>Banku and Okro Stew</image:title>
       <image:caption>Banku and Okro Stew — Ghana — Sour banku with silky okro.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/baobab-juice-mauritania</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/baobab-juice-mauritania.jpg</image:loc>
+      <image:title>Baobab Juice</image:title>
+      <image:caption>Baobab Juice — Mauritania — Baobab-fruit drink.</image:caption>
     </image:image>
   </url>
   <url>
@@ -1277,6 +1365,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/ben-saalga-burkina-faso</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/ben-saalga-burkina-faso.jpg</image:loc>
+      <image:title>Ben-saalga</image:title>
+      <image:caption>Ben-saalga — Burkina Faso — Fermented pearl-millet gruel sold as street breakfast and weaning food in Ouagadougou.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/benachin-fish-senegal</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -1307,6 +1406,28 @@
       <image:loc>https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1200&amp;q=85&amp;auto=format&amp;fit=crop&amp;dish=benachin-vegetable-gambia</image:loc>
       <image:title>Benachin (Vegetable)</image:title>
       <image:caption>Benachin (Vegetable) — Gambia — All-vegetable one-pot rice — a Gambian Ramadan staple when meat is reserved for iftar.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/bengfalle-burkina-faso</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/bengfalle-burkina-faso.jpg</image:loc>
+      <image:title>Bengfalle</image:title>
+      <image:caption>Bengfalle — Burkina Faso — Millet couscous served with leaf or okra sauce.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/benkida-burkina-faso</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/benkida-burkina-faso.jpg</image:loc>
+      <image:title>Benkida</image:title>
+      <image:caption>Benkida — Burkina Faso — Fermented millet porridge, sometimes with milk.</image:caption>
     </image:image>
   </url>
   <url>
@@ -1398,6 +1519,28 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/bili-bili-cameroon</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/bili-bili-cameroon.jpg</image:loc>
+      <image:title>Bili-bili</image:title>
+      <image:caption>Bili-bili — Cameroon — Sorghum beer from the northern regions.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/bili-bili-central-african-republic</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/bili-bili-central-african-republic.jpg</image:loc>
+      <image:title>Bili-bili</image:title>
+      <image:caption>Bili-bili — Central African Republic — Sour red millet beer served warm.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/biltong-soup-namibia</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -1453,25 +1596,47 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/bissap-juice</loc>
-    <lastmod>2026-11-24</lastmod>
+    <loc>https://www.ladhaquest.com/recipe/bissap-gabon</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://live.staticflickr.com/65535/54347774856_6181a188d3_b.jpg</image:loc>
-      <image:title>Bissap Juice</image:title>
-      <image:caption>Bissap Juice — Senegal — Refreshing hibiscus drink with mint and orange blossom water.</image:caption>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/bissap-gabon.jpg</image:loc>
+      <image:title>Bissap</image:title>
+      <image:caption>Bissap — Gabon — Hibiscus flower drink.</image:caption>
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/bissap-juice-senegal</loc>
-    <lastmod>2026-11-24</lastmod>
+    <loc>https://www.ladhaquest.com/recipe/bissap-mali</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6UHvN9pL5zm2Lc-Be-ubzesLsFoFC9Y9wh2GzKKrGsJV6c459krISyEIk&amp;s=10</image:loc>
-      <image:title>Bissap Juice</image:title>
-      <image:caption>Bissap Juice — Senegal — Senegalese hibiscus drink with fresh mint, vanilla, and orange blossom water - Africa&apos;s most elegant refreshment.</image:caption>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/bissap-mali.jpg</image:loc>
+      <image:title>Bissap</image:title>
+      <image:caption>Bissap — Mali — Hibiscus flower drink, often with mint and ginger.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/bissap-mauritania</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/bissap-mauritania.jpg</image:loc>
+      <image:title>Bissap</image:title>
+      <image:caption>Bissap — Mauritania — Sweetened hibiscus flower drink.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/bissap-niger</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/bissap-niger.jpg</image:loc>
+      <image:title>Bissap</image:title>
+      <image:caption>Bissap — Niger — Cold sweet hibiscus tea.</image:caption>
     </image:image>
   </url>
   <url>
@@ -1483,17 +1648,6 @@
       <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/bissap-senegal.jpg</image:loc>
       <image:title>Bissap</image:title>
       <image:caption>Bissap — Senegal — Hibiscus flower drink sweetened with sugar and perfumed with mint — West Africa&apos;s signature drink.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/bissap-sn</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://images.unsplash.com/photo-1558857563-b371033873b8?w=1200&amp;q=85&amp;fm=jpg</image:loc>
-      <image:title>Bissap (Hibiscus Tea)</image:title>
-      <image:caption>Bissap (Hibiscus Tea) — Senegal — Sweet, tart hibiscus iced tea from Senegal.</image:caption>
     </image:image>
   </url>
   <url>
@@ -1527,6 +1681,17 @@
       <image:loc>https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Traditional_Food_Markets_%2812%29.jpg/1280px-Traditional_Food_Markets_%2812%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</image:loc>
       <image:title>Bissara with Dried Mint</image:title>
       <image:caption>Bissara with Dried Mint — Egypt — Puréed fava beans cooked with coriander, parsley, and garlic, sprinkled with dried mint and olive oil.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/bitoke-democratic-republic-of-the-congo</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/bitoke-democratic-republic-of-the-congo.jpg</image:loc>
+      <image:title>Bitoke</image:title>
+      <image:caption>Bitoke — Democratic Republic of the Congo — Steamed green plantain.</image:caption>
     </image:image>
   </url>
   <url>
@@ -2003,6 +2168,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/brochettes-cameroon</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/brochettes-cameroon.jpg</image:loc>
+      <image:title>Brochettes</image:title>
+      <image:caption>Brochettes — Cameroon — Charcoal-grilled beef or goat skewers with spice rub.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/brochettes-de-mouton-chad</loc>
     <lastmod>2026-08-06</lastmod>
     <changefreq>weekly</changefreq>
@@ -2165,6 +2341,17 @@
       <image:loc>https://images.unsplash.com/photo-1603073163308-9654c3fb70b5?w=800&amp;q=80&amp;auto=format&amp;fit=crop</image:loc>
       <image:title>Cacana com Amendoim</image:title>
       <image:caption>Cacana com Amendoim — Mozambique — Seasonal wild greens cooked with peanuts in coconut milk.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/cacharamba-sao-tome-and-principe</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/cacharamba-sao-tome-and-principe.jpg</image:loc>
+      <image:title>Cacharamba</image:title>
+      <image:caption>Cacharamba — Sao Tome and Principe — Distilled sugarcane spirit.</image:caption>
     </image:image>
   </url>
   <url>
@@ -2363,6 +2550,17 @@
       <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/cambuulo-somalia.jpg</image:loc>
       <image:title>Cambuulo</image:title>
       <image:caption>Cambuulo — Somalia — Slow-cooked adzuki beans mixed with butter, sugar, and sometimes sesame.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/camel-with-dates-mauritania</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/camel-with-dates-mauritania.jpg</image:loc>
+      <image:title>Camel with Dates</image:title>
+      <image:caption>Camel with Dates — Mauritania — Slow-cooked camel meat with dates and desert spices.</image:caption>
     </image:image>
   </url>
   <url>
@@ -3213,6 +3411,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/couscous-mauritania</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/couscous-mauritania.jpg</image:loc>
+      <image:title>Couscous</image:title>
+      <image:caption>Couscous — Mauritania — Steamed semolina served with meat or vegetable sauce.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/couscous-morocco</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
@@ -3400,6 +3609,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/degue-burkina-faso</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/degue-burkina-faso.jpg</image:loc>
+      <image:title>Degue</image:title>
+      <image:caption>Degue — Burkina Faso — Millet couscous in sweetened yogurt.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/degue-mali</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -3499,6 +3719,28 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/ditakh-senegal</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/ditakh-senegal.jpg</image:loc>
+      <image:title>Ditakh</image:title>
+      <image:caption>Ditakh — Senegal — Tart green fruit juice with sugar.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/djablani-mali</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/djablani-mali.jpg</image:loc>
+      <image:title>Djablani</image:title>
+      <image:caption>Djablani — Mali — Fresh ginger juice with lemon and sugar.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/djagacida-cape-verde</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -3551,6 +3793,17 @@
       <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/djerma-millet-couscous-niger.jpg</image:loc>
       <image:title>Djerma Millet Couscous</image:title>
       <image:caption>Djerma Millet Couscous — Niger — Millet couscous with baobab.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/djerma-niger</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/djerma-niger.jpg</image:loc>
+      <image:title>Djerma</image:title>
+      <image:caption>Djerma — Niger — Millet or rice porridge served with savoury sauce.</image:caption>
     </image:image>
   </url>
   <url>
@@ -3639,6 +3892,17 @@
       <image:loc>https://images.unsplash.com/photo-1576402187878-974f70c890a5?w=1200&amp;q=85&amp;auto=format&amp;fit=crop&amp;dish=dod-benin</image:loc>
       <image:title>Dodô</image:title>
       <image:caption>Dodô — Benin — Fried ripe plantain — Benin&apos;s name for the ubiquitous West African fried plantain.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/dodo-niger</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/dodo-niger.jpg</image:loc>
+      <image:title>Dodo</image:title>
+      <image:caption>Dodo — Niger — Deep-fried plantain slices.</image:caption>
     </image:image>
   </url>
   <url>
@@ -4401,6 +4665,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/fataya-senegal</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/fataya-senegal.jpg</image:loc>
+      <image:title>Fataya</image:title>
+      <image:caption>Fataya — Senegal — Small fried turnovers with spiced meat or fish filling.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/fatiit-batata-libya</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
@@ -4500,6 +4775,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/firire-senegal</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/firire-senegal.png</image:loc>
+      <image:title>Firire</image:title>
+      <image:caption>Firire — Senegal — Fried fish served with onion sauce and bread or rice.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/fish-chermoula-morocco</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
@@ -4519,6 +4805,17 @@
       <image:loc>https://images.unsplash.com/photo-1563245372-f21724e3856d?w=800&amp;q=80&amp;auto=format&amp;fit=crop</image:loc>
       <image:title>Fish Curry</image:title>
       <image:caption>Fish Curry — Tanzania — Indian Ocean-influenced fish curry with coconut, tamarind, and Swahili spices.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/fish-in-leaves-equatorial-guinea</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/fish-in-leaves-equatorial-guinea.jpg</image:loc>
+      <image:title>Fish in Leaves</image:title>
+      <image:caption>Fish in Leaves — Equatorial Guinea — Grilled fish with pumpkin seeds, wrapped in leaves.</image:caption>
     </image:image>
   </url>
   <url>
@@ -4896,6 +5193,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/ful-medames-sudan</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/ful-medames-sudan.jpg</image:loc>
+      <image:title>Ful Medames</image:title>
+      <image:caption>Ful Medames — Sudan — Mashed fava beans with sesame oil, cheese, egg and chilli.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/ful-sudani-south-south-sudan</loc>
     <lastmod>2026-08-04</lastmod>
     <changefreq>weekly</changefreq>
@@ -5039,6 +5347,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/gala-chad</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/gala-chad.jpg</image:loc>
+      <image:title>Gala</image:title>
+      <image:caption>Gala — Chad — Homemade millet or sorghum beer.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/galinha-a-zambeziana-mozambique</loc>
     <lastmod>2026-11-07</lastmod>
     <changefreq>weekly</changefreq>
@@ -5047,6 +5366,17 @@
       <image:loc>https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Menu_for_NFC_Peri_Peri_Chicken_%28175_High_Street%2C_Northfleet%2C_Gravesend_DA11_9HG%29.jpg/1280px-Menu_for_NFC_Peri_Peri_Chicken_%28175_High_Street%2C_Northfleet%2C_Gravesend_DA11_9HG%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</image:loc>
       <image:title>Galinha à Zambeziana</image:title>
       <image:caption>Galinha à Zambeziana — Mozambique — Addictive coconut-peri-peri.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/gapalo-burkina-faso</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/gapalo-burkina-faso.jpg</image:loc>
+      <image:title>Gapalo</image:title>
+      <image:caption>Gapalo — Burkina Faso — Soured milk with millet grains.</image:caption>
     </image:image>
   </url>
   <url>
@@ -5259,6 +5589,28 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/gingembre-senegal</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/gingembre-senegal.jpg</image:loc>
+      <image:title>Gingembre</image:title>
+      <image:caption>Gingembre — Senegal — Spicy fresh ginger juice.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/ginger-beer-central-african-republic</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/ginger-beer-central-african-republic.jpg</image:loc>
+      <image:title>Ginger Beer</image:title>
+      <image:caption>Ginger Beer — Central African Republic — Fizzy ginger drink.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/ginger-beer-sierra-leone</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
@@ -5267,6 +5619,28 @@
       <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/ginger-beer-sierra-leone.jpg</image:loc>
       <image:title>Ginger Beer</image:title>
       <image:caption>Ginger Beer — Sierra Leone — Spicy homemade ginger beer — fiery, cold, and quintessentially West African.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/ginger-drink-equatorial-guinea</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/ginger-drink-equatorial-guinea.jpg</image:loc>
+      <image:title>Ginger Drink</image:title>
+      <image:caption>Ginger Drink — Equatorial Guinea — Sweet-spicy ginger infusion.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/ginger-juice-cameroon</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/ginger-juice-cameroon.jpg</image:loc>
+      <image:title>Ginger Juice</image:title>
+      <image:caption>Ginger Juice — Cameroon — Spicy fresh ginger juice.</image:caption>
     </image:image>
   </url>
   <url>
@@ -5303,6 +5677,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/gonre-burkina-faso</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/gonre-burkina-faso.jpg</image:loc>
+      <image:title>Gonre</image:title>
+      <image:caption>Gonre — Burkina Faso — Sorghum or millet dish with leafy sauce.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/gored-gored-ethiopia</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -5336,6 +5721,28 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/gravana-rum-sao-tome-and-principe</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/gravana-rum-sao-tome-and-principe.jpg</image:loc>
+      <image:title>Gravana Rum</image:title>
+      <image:caption>Gravana Rum — Sao Tome and Principe — Sugarcane rum from the dry season.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/grilled-capitaine-central-african-republic</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/grilled-capitaine-central-african-republic.jpg</image:loc>
+      <image:title>Grilled Capitaine</image:title>
+      <image:caption>Grilled Capitaine — Central African Republic — Nile perch grilled with chilli and lime.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/grilled-chicken-shish-taouk</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -5358,6 +5765,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/grilled-fish-mauritania</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/grilled-fish-mauritania.jpg</image:loc>
+      <image:title>Grilled Fish</image:title>
+      <image:caption>Grilled Fish — Mauritania — Coastal grilled fish with lemon and chilli.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/grilled-octopus-with-ful-medames</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -5366,6 +5784,17 @@
       <image:loc>https://upload.wikimedia.org/wikipedia/commons/4/48/Grilled_Fish_2.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled</image:loc>
       <image:title>Grilled Octopus with Ful Medames</image:title>
       <image:caption>Grilled Octopus with Ful Medames — Egypt — Tender braised and charred octopus tentacles served over warm, spiced slow-cooked fava bean ful.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/grilled-safou-sao-tome-and-principe</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/grilled-safou-sao-tome-and-principe.jpg</image:loc>
+      <image:title>Grilled Safou</image:title>
+      <image:caption>Grilled Safou — Sao Tome and Principe — Grilled African pear served as a snack or side.</image:caption>
     </image:image>
   </url>
   <url>
@@ -5520,6 +5949,17 @@
       <image:loc>https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Akple_07.jpg/1280px-Akple_07.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</image:loc>
       <image:title>Groundnut Stew</image:title>
       <image:caption>Groundnut Stew — Ghana — A rich and creamy peanut-based stew with chicken, tomatoes, and spices, served over rice or fufu.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/guinea-fowl-paella-equatorial-guinea</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/guinea-fowl-paella-equatorial-guinea.jpg</image:loc>
+      <image:title>Guinea Fowl Paella</image:title>
+      <image:caption>Guinea Fowl Paella — Equatorial Guinea — Rice dish with guinea fowl and vegetables.</image:caption>
     </image:image>
   </url>
   <url>
@@ -5963,17 +6403,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/injera-et</loc>
-    <lastmod>2026-11-07</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Injera_02.jpg/1280px-Injera_02.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</image:loc>
-      <image:title>Injera (Sourdough Flatbread)</image:title>
-      <image:caption>Injera (Sourdough Flatbread) — Ethiopia — Spongy Ethiopian flatbread used as utensil and plate.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/injera-pizza-ethiopian</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -6015,6 +6444,17 @@
       <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/irio-kenya.jpg</image:loc>
       <image:title>Irio</image:title>
       <image:caption>Irio — Kenya — Mashed peas, potatoes, and maize brightened with leafy greens.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/ishink-niger</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/ishink-niger.jpg</image:loc>
+      <image:title>Ishink</image:title>
+      <image:caption>Ishink — Niger — Sorghum, rice or millet with green-leaf, vegetable or meat sauce.</image:caption>
     </image:image>
   </url>
   <url>
@@ -6081,6 +6521,17 @@
       <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/isombe-rya-burundi-burundi.jpg</image:loc>
       <image:title>Isombe rya Burundi</image:title>
       <image:caption>Isombe rya Burundi — Burundi — Pounded cassava-leaf stew.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/jabana-coffee-sudan</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/jabana-coffee-sudan.jpg</image:loc>
+      <image:title>Jabana Coffee</image:title>
+      <image:caption>Jabana Coffee — Sudan — Strong coffee brewed in a clay jabana pot.</image:caption>
     </image:image>
   </url>
   <url>
@@ -6172,6 +6623,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/jus-de-weda-burkina-faso</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/jus-de-weda-burkina-faso.jpg</image:loc>
+      <image:title>Jus de Weda</image:title>
+      <image:caption>Jus de Weda — Burkina Faso — Juice from the weda (Saba senegalensis) liane fruit, sweetened.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/kaab-el-ghzal-morocco</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
@@ -6235,17 +6697,6 @@
       <image:loc>https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Fried_Tilapia%2C_Ugali%2C_Sukuma_Wiki_and_Kachumbari_%28From_Kisumu%29.JPG/1280px-Fried_Tilapia%2C_Ugali%2C_Sukuma_Wiki_and_Kachumbari_%28From_Kisumu%29.JPG?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</image:loc>
       <image:title>Kachumbari</image:title>
       <image:caption>Kachumbari — Kenya — Fresh tomato and onion salad. Perfect with grilled meats.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/kachumbari-ke</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/IMAGES-2651_08.jpg/1280px-IMAGES-2651_08.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</image:loc>
-      <image:title>Kachumbari (Tomato &amp; Onion Salad)</image:title>
-      <image:caption>Kachumbari (Tomato &amp; Onion Salad) — Kenya — Fresh tomato and onion salad with cilantro and lime.</image:caption>
     </image:image>
   </url>
   <url>
@@ -6436,6 +6887,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/kanyanga-democratic-republic-of-the-congo</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/kanyanga-democratic-republic-of-the-congo.jpg</image:loc>
+      <image:title>Kanyanga</image:title>
+      <image:caption>Kanyanga — Democratic Republic of the Congo — Distilled sugarcane or grain spirit.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/kapana-namibia</loc>
     <lastmod>2026-11-07</lastmod>
     <changefreq>weekly</changefreq>
@@ -6557,6 +7019,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/karkanji-central-african-republic</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/karkanji-central-african-republic.jpg</image:loc>
+      <image:title>Karkanji</image:title>
+      <image:caption>Karkanji — Central African Republic — Hibiscus drink with ginger and cloves.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/karkanji-chad</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -6565,6 +7038,17 @@
       <image:loc>https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Feuille_de_la_plante_savonnier.jpg/1280px-Feuille_de_la_plante_savonnier.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</image:loc>
       <image:title>Karkanji</image:title>
       <image:caption>Karkanji — Chad — Chadian hibiscus and ginger drink with lime - the Sahel&apos;s signature refreshment.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/karkanji-republic-of-the-congo</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/karkanji-republic-of-the-congo.jpg</image:loc>
+      <image:title>Karkanji</image:title>
+      <image:caption>Karkanji — Republic of the Congo — Hibiscus drink.</image:caption>
     </image:image>
   </url>
   <url>
@@ -7019,6 +7503,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/koko-central-african-republic</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/koko-central-african-republic.jpg</image:loc>
+      <image:title>Koko</image:title>
+      <image:caption>Koko — Central African Republic — Wild gnetum leaves with peanut and smoked fish.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/koko-millet-porridge-ghana</loc>
     <lastmod>2026-07-23</lastmod>
     <changefreq>weekly</changefreq>
@@ -7228,6 +7723,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/kossam-cameroon</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/kossam-cameroon.jpg</image:loc>
+      <image:title>Kossam</image:title>
+      <image:caption>Kossam — Cameroon — Soured milk of Fulani herders.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/koulikouli-tchadien-chad</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
@@ -7294,6 +7800,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/kunafa-sudan</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/kunafa-sudan.jpg</image:loc>
+      <image:title>Kunafa</image:title>
+      <image:caption>Kunafa — Sudan — Sweet shredded-pastry dessert with syrup or cheese.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/kunafah</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -7316,6 +7833,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/kunu-niger</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/kunu-niger.jpg</image:loc>
+      <image:title>Kunu</image:title>
+      <image:caption>Kunu — Niger — Spiced millet or sorghum drink with ginger and cloves.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/kunu-zaki-nigeria</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -7324,6 +7852,17 @@
       <image:loc>https://images.unsplash.com/photo-1606787366850-de6330128bfc?w=1200&amp;q=85&amp;auto=format&amp;fit=crop&amp;dish=kunu-zaki-nigeria</image:loc>
       <image:title>Kunu Zaki</image:title>
       <image:caption>Kunu Zaki — Nigeria — Spiced fermented millet drink with ginger, pepper, and clove — the Hausa&apos;s refreshing cool drink.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/kwanga-central-african-republic</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/kwanga-central-african-republic.jpg</image:loc>
+      <image:title>Kwanga</image:title>
+      <image:caption>Kwanga — Central African Republic — Fermented cassava paste wrapped and steamed.</image:caption>
     </image:image>
   </url>
   <url>
@@ -7357,6 +7896,28 @@
       <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/la-boule-chad.jpg</image:loc>
       <image:title>La Boule</image:title>
       <image:caption>La Boule — Chad — Millet or sorghum porridge ball — Chad&apos;s everyday staple eaten by hand.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/laakh-mali</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/laakh-mali.jpg</image:loc>
+      <image:title>Laakh</image:title>
+      <image:caption>Laakh — Mali — Millet porridge with milk and sugar.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/laban-niger</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/laban-niger.jpg</image:loc>
+      <image:title>Laban</image:title>
+      <image:caption>Laban — Niger — Frozen or chilled fermented-milk drink.</image:caption>
     </image:image>
   </url>
   <url>
@@ -7610,6 +8171,17 @@
       <image:loc>https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Water_buckets.jpg/1280px-Water_buckets.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</image:loc>
       <image:title>Lekhotloane</image:title>
       <image:caption>Lekhotloane — Lesotho — Basotho steamed dumplings — soft wheat dough balls cooked in stew broth.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/lemoun-hari-niger</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/lemoun-hari-niger.jpg</image:loc>
+      <image:title>Lemoun Hari</image:title>
+      <image:caption>Lemoun Hari — Niger — Lemon and ginger tea with sugar.</image:caption>
     </image:image>
   </url>
   <url>
@@ -8185,6 +8757,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/makara-central-african-republic</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/makara-central-african-republic.jpg</image:loc>
+      <image:title>Makara</image:title>
+      <image:caption>Makara — Central African Republic — Fried leavened dough rounds sold at markets.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/makayabu-drc</loc>
     <lastmod>2026-09-03</lastmod>
     <changefreq>weekly</changefreq>
@@ -8248,6 +8831,17 @@
       <image:loc>https://upload.wikimedia.org/wikipedia/commons/b/b8/Malakwang_dish.jpg</image:loc>
       <image:title>Malakwang</image:title>
       <image:caption>Malakwang — Uganda — Tangy Hibiscus Stew. Another classic from the Acholi community in Uganda, Malakwang is distinguished by its unique sour-nutty flavor profile.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/malamba-equatorial-guinea</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/malamba-equatorial-guinea.jpg</image:loc>
+      <image:title>Malamba</image:title>
+      <image:caption>Malamba — Equatorial Guinea — Fermented palm sap.</image:caption>
     </image:image>
   </url>
   <url>
@@ -8361,6 +8955,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/manioc-gabon</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/manioc-gabon.jpg</image:loc>
+      <image:title>Manioc</image:title>
+      <image:caption>Manioc — Gabon — Boiled or pounded cassava served with stew.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/maraq-djibouti</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
@@ -8402,6 +9007,17 @@
       <image:loc>https://live.staticflickr.com/65535/52747372684_4ba2cd8f5f_b.jpg</image:loc>
       <image:title>Marqa</image:title>
       <image:caption>Marqa — Algeria — A broad term for slow-cooked Maghrebi vegetable and meat stews, marqa is the everyday cooking pot of North Africa. Unlike the festive tagine or the elaborate couscous, marqa is Tues…</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/marrara-chad</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/marrara-chad.jpg</image:loc>
+      <image:title>Marrara</image:title>
+      <image:caption>Marrara — Chad — Festive goat-offal stew with vegetables.</image:caption>
     </image:image>
   </url>
   <url>
@@ -8622,6 +9238,17 @@
       <image:loc>https://cdn.tasteatlas.com/images/dishes/d3f55bf93b724052a0e2c3fb73892b09.jpg?w=600</image:loc>
       <image:title>Mbesses</image:title>
       <image:caption>Mbesses — Morocco — A compressed semolina and almond sweet from Morocco&apos;s Atlantic coast cities — Rabat and Casablanca. Mbesses are formed into decorative moulds pressed with traditional patterns. Th…</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/mbinga-equatorial-guinea</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/mbinga-equatorial-guinea.jpg</image:loc>
+      <image:title>Mbinga</image:title>
+      <image:caption>Mbinga — Equatorial Guinea — Okra, palm-oil and meat or fish stew.</image:caption>
     </image:image>
   </url>
   <url>
@@ -8922,6 +9549,28 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/mint-tea-mauritania</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/mint-tea-mauritania.jpg</image:loc>
+      <image:title>Mint Tea</image:title>
+      <image:caption>Mint Tea — Mauritania — Green tea with fresh mint and sugar, served in three glasses.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/miondo-cameroon</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/miondo-cameroon.jpg</image:loc>
+      <image:title>Miondo</image:title>
+      <image:caption>Miondo — Cameroon — Short fermented cassava leaf-wrapped sticks.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/mishkaki-tanzania</loc>
     <lastmod>2026-08-06</lastmod>
     <changefreq>weekly</changefreq>
@@ -9029,17 +9678,6 @@
       <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/mkate-wa-sinya-malawi.jpg</image:loc>
       <image:title>Mkate wa Sinya</image:title>
       <image:caption>Mkate wa Sinya — Malawi — Yao steamed sweet rice cake with coconut.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/mkatra-foutra-comorien-comoros</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/mkatra-foutra-comorien-comoros.jpg</image:loc>
-      <image:title>Mkatra Foutra Comorien</image:title>
-      <image:caption>Mkatra Foutra Comorien — Comoros — Coconut flatbread.</image:caption>
     </image:image>
   </url>
   <url>
@@ -9703,6 +10341,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/mullah-ahmar-sudan</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/mullah-ahmar-sudan.jpg</image:loc>
+      <image:title>Mullah Ahmar</image:title>
+      <image:caption>Mullah Ahmar — Sudan — Red mincemeat stew eaten with asida.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/mullah-bamia-sudan</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -9868,6 +10517,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/nasha-sudan</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/nasha-sudan.jpg</image:loc>
+      <image:title>Nasha</image:title>
+      <image:caption>Nasha — Sudan — Fermented sorghum drink served warm or cold.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/ndagala-burundi</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
@@ -9978,6 +10638,28 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/ngalakh-senegal</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/ngalakh-senegal.jpg</image:loc>
+      <image:title>Ngalakh</image:title>
+      <image:caption>Ngalakh — Senegal — Easter millet-and-peanut porridge with baobab fruit.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/ngbako-central-african-republic</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/ngbako-central-african-republic.jpg</image:loc>
+      <image:title>Ngbako</image:title>
+      <image:caption>Ngbako — Central African Republic — Spirit distilled from cassava and maize flour.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/ngoana-lesotho</loc>
     <lastmod>2026-08-06</lastmod>
     <changefreq>weekly</changefreq>
@@ -9986,6 +10668,17 @@
       <image:loc>https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&amp;fit=crop&amp;w=800&amp;q=80&amp;sig=125</image:loc>
       <image:title>Ngoana</image:title>
       <image:caption>Ngoana — Lesotho — A less common but traditional porridge made from pounded sorghum, known for its coarser texture.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/ngoundja-central-african-republic</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/ngoundja-central-african-republic.jpg</image:loc>
+      <image:title>Ngoundja</image:title>
+      <image:caption>Ngoundja — Central African Republic — Pounded cassava leaves with peanut paste and palm oil.</image:caption>
     </image:image>
   </url>
   <url>
@@ -10374,6 +11067,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/odika-chicken-gabon</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/odika-chicken-gabon.jpg</image:loc>
+      <image:title>Odika Chicken</image:title>
+      <image:caption>Odika Chicken — Gabon — Chicken in odika/wild mango-seed sauce.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/odika-sauce-gabon</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
@@ -10382,6 +11086,17 @@
       <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/odika-sauce-gabon.png</image:loc>
       <image:title>Odika Sauce</image:title>
       <image:caption>Odika Sauce — Gabon — Wild-mango-seed sauce.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/odontol-cameroon</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/odontol-cameroon.jpg</image:loc>
+      <image:title>Odontol</image:title>
+      <image:caption>Odontol — Cameroon — Distilled spirit from the eastern forest region.</image:caption>
     </image:image>
   </url>
   <url>
@@ -10704,6 +11419,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/osang-tea-equatorial-guinea</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/osang-tea-equatorial-guinea.jpg</image:loc>
+      <image:title>Osang Tea</image:title>
+      <image:caption>Osang Tea — Equatorial Guinea — Herbal tea from dried local leaves.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/osbane</loc>
     <lastmod>2026-11-07</lastmod>
     <changefreq>weekly</changefreq>
@@ -10847,6 +11573,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/palm-wine-cameroon</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/palm-wine-cameroon.jpg</image:loc>
+      <image:title>Palm Wine</image:title>
+      <image:caption>Palm Wine — Cameroon — Fresh or fermented palm sap.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/palm-wine-central-africa</loc>
     <lastmod>2026-08-06</lastmod>
     <changefreq>weekly</changefreq>
@@ -10855,6 +11592,50 @@
       <image:loc>https://images.unsplash.com/photo-1606756790138-261d2b21cd75?w=800&amp;q=80&amp;auto=format</image:loc>
       <image:title>Palm Wine</image:title>
       <image:caption>Palm Wine — Democratic Republic of the Congo — Fermented palm sap — Central Africa&apos;s most beloved traditional alcoholic beverage.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/palm-wine-central-african-republic</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/palm-wine-central-african-republic.jpg</image:loc>
+      <image:title>Palm Wine</image:title>
+      <image:caption>Palm Wine — Central African Republic — Palm sap, sometimes flavoured with bitter bark.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/palm-wine-gabon</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/palm-wine-gabon.jpg</image:loc>
+      <image:title>Palm Wine</image:title>
+      <image:caption>Palm Wine — Gabon — Palm sap drunk fresh or fermented.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/palm-wine-republic-of-the-congo</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/palm-wine-republic-of-the-congo.jpg</image:loc>
+      <image:title>Palm Wine</image:title>
+      <image:caption>Palm Wine — Republic of the Congo — Palm sap drunk fresh or fermented.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/palm-wine-sao-tome-and-principe</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/palm-wine-sao-tome-and-principe.jpg</image:loc>
+      <image:title>Palm Wine</image:title>
+      <image:caption>Palm Wine — Sao Tome and Principe — Palm sap, fresh or fermented.</image:caption>
     </image:image>
   </url>
   <url>
@@ -10888,6 +11669,17 @@
       <image:loc>https://upload.wikimedia.org/wikipedia/commons/3/35/People_at_work-4446.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled</image:loc>
       <image:title>Papa le Moroho</image:title>
       <image:caption>Papa le Moroho — Lesotho — Lesotho cornmeal porridge with sautéed wild greens - the mountain kingdom&apos;s staple dinner.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/pastels-senegal</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/pastels-senegal.jpg</image:loc>
+      <image:title>Pastels</image:title>
+      <image:caption>Pastels — Senegal — Fried pastry parcels filled with spiced fish or meat.</image:caption>
     </image:image>
   </url>
   <url>
@@ -10932,6 +11724,17 @@
       <image:loc>https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=800&amp;q=80&amp;auto=format&amp;fit=crop</image:loc>
       <image:title>Peanut Sauce with Rice</image:title>
       <image:caption>Peanut Sauce with Rice — Democratic Republic of the Congo — Fragrant peanut sauce served over rice — a cross-border Central African classic.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/peanut-stew-equatorial-guinea</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/peanut-stew-equatorial-guinea.jpg</image:loc>
+      <image:title>Peanut Stew</image:title>
+      <image:caption>Peanut Stew — Equatorial Guinea — Creamy peanut stew with chicken or vegetables.</image:caption>
     </image:image>
   </url>
   <url>
@@ -11177,6 +11980,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/plantain-gabon</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/plantain-gabon.jpg</image:loc>
+      <image:title>Plantain</image:title>
+      <image:caption>Plantain — Gabon — Boiled, fried or roasted plantain.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/plantain-porridge-nigeria</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -11240,6 +12054,28 @@
       <image:loc>https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Boiled_beans.jpg/1280px-Boiled_beans.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</image:loc>
       <image:title>Plasas (Sierra Leone Greens)</image:title>
       <image:caption>Plasas (Sierra Leone Greens) — Sierra Leone — Creamy cassava leaf stew with palm oil and smoked fish, a Sierra Leonean comfort food.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/poisson-a-l-etouffee-gabon</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/poisson-a-l-etouffee-gabon.jpg</image:loc>
+      <image:title>Poisson a l Etouffee</image:title>
+      <image:caption>Poisson a l Etouffee — Gabon — Fish smothered with leaves, pepper and spices.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/ponche-sao-tome-and-principe</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/ponche-sao-tome-and-principe.jpg</image:loc>
+      <image:title>Ponche</image:title>
+      <image:caption>Ponche — Sao Tome and Principe — Honey and aguardente punch.</image:caption>
     </image:image>
   </url>
   <url>
@@ -11804,6 +12640,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/riz-au-gras-mali</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/riz-au-gras-mali.jpg</image:loc>
+      <image:title>Riz au Gras</image:title>
+      <image:caption>Riz au Gras — Mali — Tomato rice with meat and vegetables.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/riz-au-gras-niger-niger</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -12167,6 +13014,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/samak-mutabal-mauritania</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/samak-mutabal-mauritania.jpg</image:loc>
+      <image:title>Samak Mutabal</image:title>
+      <image:caption>Samak Mutabal — Mauritania — Spiced fish dish with herbs and chilli.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/sambos-madagascar</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -12255,6 +13113,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/sanga-cameroon</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/sanga-cameroon.jpg</image:loc>
+      <image:title>Sanga</image:title>
+      <image:caption>Sanga — Cameroon — Maize and greens cooked in palm-nut juice.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/satini-reken-seychelles</loc>
     <lastmod>2026-08-04</lastmod>
     <changefreq>weekly</changefreq>
@@ -12285,6 +13154,17 @@
       <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/sauce-claire-c-te-d-ivoire.jpg</image:loc>
       <image:title>Sauce Claire</image:title>
       <image:caption>Sauce Claire — Ivory Coast — Light clear tomato and onion sauce — the base sauce of Ivorian daily cooking.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/sauce-d-arachide-central-african-republic</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/sauce-d-arachide-central-african-republic.jpg</image:loc>
+      <image:title>Sauce d Arachide</image:title>
+      <image:caption>Sauce d Arachide — Central African Republic — Peanut sauce with chicken or beef over rice or gozo.</image:caption>
     </image:image>
   </url>
   <url>
@@ -12519,6 +13399,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/shieria-sudan</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/shieria-sudan.jpg</image:loc>
+      <image:title>Shieria</image:title>
+      <image:caption>Shieria — Sudan — Sweetened vermicelli pasta with milk and nuts.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/shiro-eritrean-chickpea</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -12747,6 +13638,17 @@
       <image:loc>https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Through_unknown_African_countries%3B_the_first_expedition_from_Somaliland_to_Lake_Lamu_%281897%29_%2814592523588%29.jpg/1280px-Through_unknown_African_countries%3B_the_first_expedition_from_Somaliland_to_Lake_Lamu_%281897%29_%2814592523588%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</image:loc>
       <image:title>Smoked Beet Cream</image:title>
       <image:caption>Smoked Beet Cream — Egypt — Earthy red beets roasted and wood-smoked, then simmered in cream and vinegar before puréeing.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/smoked-fish-republic-of-the-congo</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/smoked-fish-republic-of-the-congo.jpg</image:loc>
+      <image:title>Smoked Fish</image:title>
+      <image:caption>Smoked Fish — Republic of the Congo — Smoked river fish served with cassava or plantain.</image:caption>
     </image:image>
   </url>
   <url>
@@ -13003,6 +13905,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/spaghetti-au-soumbala-burkina-faso</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/spaghetti-au-soumbala-burkina-faso.jpg</image:loc>
+      <image:title>Spaghetti au Soumbala</image:title>
+      <image:caption>Spaghetti au Soumbala — Burkina Faso — Pasta simmered in a soumbala-scented chicken and dried-fish sauce.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/spinach-stew-car</loc>
     <lastmod>2026-09-03</lastmod>
     <changefreq>weekly</changefreq>
@@ -13077,6 +13990,17 @@
       <image:loc>https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Wife%27s_Stuffed_Pie.jpg/1280px-Wife%27s_Stuffed_Pie.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</image:loc>
       <image:title>Stuffed Pigeon Hamam Mahshi</image:title>
       <image:caption>Stuffed Pigeon Hamam Mahshi — Egypt — Whole squab (pigeon) stuffed with spiced freekeh or rice, simmered and roasted to deep golden brown.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/stuffed-sardines-morocco</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/stuffed-sardines-morocco.png</image:loc>
+      <image:title>Stuffed Sardines with Chermoula (Sardines Mchermla)</image:title>
+      <image:caption>Stuffed Sardines with Chermoula (Sardines Mchermla) — Morocco — Butterflied sardines sandwiched with chermoula paste, floured and fried until crisp.</image:caption>
     </image:image>
   </url>
   <url>
@@ -13421,6 +14345,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/tabaldi-sudan</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/tabaldi-sudan.jpg</image:loc>
+      <image:title>Tabaldi</image:title>
+      <image:caption>Tabaldi — Sudan — Baobab-fruit juice.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/tagine</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
@@ -13509,6 +14444,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/tamarind-juice-mali</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/tamarind-juice-mali.jpg</image:loc>
+      <image:title>Tamarind Juice</image:title>
+      <image:caption>Tamarind Juice — Mali — Sweet-sour tamarind infusion.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/tamatiesmoor-south-africa</loc>
     <lastmod>2026-07-23</lastmod>
     <changefreq>weekly</changefreq>
@@ -13517,6 +14463,28 @@
       <image:loc>https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&amp;fit=crop&amp;w=800&amp;q=80&amp;sig=26</image:loc>
       <image:title>Tamatiesmoor</image:title>
       <image:caption>Tamatiesmoor — South Africa — A simple and versatile South African tomato and onion relish or sauce, often served with pap or boerewors.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/tamiya-sudan</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/tamiya-sudan.jpg</image:loc>
+      <image:title>Tamiya</image:title>
+      <image:caption>Tamiya — Sudan — Fried fava-bean patties with herbs and spices.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/tangawisi-democratic-republic-of-the-congo</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/tangawisi-democratic-republic-of-the-congo.jpg</image:loc>
+      <image:title>Tangawisi</image:title>
+      <image:caption>Tangawisi — Democratic Republic of the Congo — Ginger-based tonic drink.</image:caption>
     </image:image>
   </url>
   <url>
@@ -13553,6 +14521,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/tattabara-niger</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/tattabara-niger.jpg</image:loc>
+      <image:title>Tattabara</image:title>
+      <image:caption>Tattabara — Niger — Flame-grilled flattened pigeon.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/tchep-bou-dien</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -13583,6 +14562,39 @@
       <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/tchoutchouka-morocco.jpg</image:loc>
       <image:title>Tchoutchouka (Pepper and Tomato Stew)</image:title>
       <image:caption>Tchoutchouka (Pepper and Tomato Stew) — Morocco — Peppers, tomatoes and garlic stewed with cumin and paprika, optionally with eggs poached on top.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/tea-chad</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/tea-chad.png</image:loc>
+      <image:title>Tea</image:title>
+      <image:caption>Tea — Chad — Black or green tea, often with mint and sugar.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/tea-republic-of-the-congo</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/tea-republic-of-the-congo.jpg</image:loc>
+      <image:title>Tea</image:title>
+      <image:caption>Tea — Republic of the Congo — Sweet tea with milk.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/tedo-burkina-faso</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/tedo-burkina-faso.jpg</image:loc>
+      <image:title>Tédo</image:title>
+      <image:caption>Tédo — Burkina Faso — Sweet-sour drink made from baobab fruit pulp (pain de singe / toédo).</image:caption>
     </image:image>
   </url>
   <url>
@@ -13938,6 +14950,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/to-mali</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/to-mali.jpg</image:loc>
+      <image:title>To</image:title>
+      <image:caption>To — Mali — Dense millet, sorghum or maize paste eaten with sauce.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/to-okra-sauce-mali</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -13957,6 +14980,17 @@
       <image:loc>https://images.unsplash.com/photo-1610440042657-612c34d95e9f?auto=format&amp;fit=crop&amp;w=800&amp;q=80&amp;sig=13</image:loc>
       <image:title>Tomato Bredie</image:title>
       <image:caption>Tomato Bredie — South Africa — A rich, slow-cooked lamb and tomato stew, seasoned with cinnamon, cloves, and chili.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/tope-equatorial-guinea</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/tope-equatorial-guinea.jpg</image:loc>
+      <image:title>Tope</image:title>
+      <image:caption>Tope — Equatorial Guinea — Fresh palm wine.</image:caption>
     </image:image>
   </url>
   <url>
@@ -14037,6 +15071,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/tuareg-tea-niger</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/tuareg-tea-niger.jpg</image:loc>
+      <image:title>Tuareg Tea</image:title>
+      <image:caption>Tuareg Tea — Niger — Strong green tea with sugar, poured in ritual style.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/tuo-zaafi-ayoyo-soup</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -14100,6 +15145,17 @@
       <image:loc>https://live.staticflickr.com/65535/52775465751_1df47f0be0_b.jpg</image:loc>
       <image:title>Tuwo Shinkafa with Miyan Taushe</image:title>
       <image:caption>Tuwo Shinkafa with Miyan Taushe — Nigeria — Hausa staple.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/tuwo-shinkafa-niger</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/tuwo-shinkafa-niger.jpg</image:loc>
+      <image:title>Tuwo Shinkafa</image:title>
+      <image:caption>Tuwo Shinkafa — Niger — Dense pounded-rice balls served with stew.</image:caption>
     </image:image>
   </url>
   <url>
@@ -14686,6 +15742,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/wesla-burkina-faso</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/wesla-burkina-faso.jpg</image:loc>
+      <image:title>Wesla</image:title>
+      <image:caption>Wesla — Burkina Faso — Steamed white-sorghum or millet couscous (ouesla), often eaten with leaf or peanut sauce.</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/white-ants-uganda</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -14829,6 +15896,17 @@
     </image:image>
   </url>
   <url>
+    <loc>https://www.ladhaquest.com/recipe/yamaccu-burkina-faso</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/yamaccu-burkina-faso.jpg</image:loc>
+      <image:title>Yamaccu</image:title>
+      <image:caption>Yamaccu — Burkina Faso — Fresh ginger beverage sweetened and chilled (yammaccudji).</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://www.ladhaquest.com/recipe/yassa-de-frango-bissau-guinea-bissau</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
@@ -14892,6 +15970,17 @@
       <image:loc>https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/KFC%2C_Panzhou%2C_Guizhou%2C_China.jpg/1280px-KFC%2C_Panzhou%2C_Guizhou%2C_China.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</image:loc>
       <image:title>Za’atar-Cured Salmon with Tzatziki and Salmon Roe</image:title>
       <image:caption>Za’atar-Cured Salmon with Tzatziki and Salmon Roe — Egypt — Center-cut salmon fillet cured in salt, lemon zest, sugar, and earthy za&apos;atar, served thin over tzatziki.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/zabi-burkina-faso</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/zabi-burkina-faso.jpg</image:loc>
+      <image:title>Zabi</image:title>
+      <image:caption>Zabi — Burkina Faso — Festive millet dish served with sauce.</image:caption>
     </image:image>
   </url>
   <url>

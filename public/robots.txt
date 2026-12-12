@@ -28,7 +28,7 @@
 # (Cloudflare rewrites this block at the edge — do not put Google Disallows here.)
 
 User-agent: *
-Content-Signal: search=yes,ai-train=no,use=reference
+Content-Signal: search=yes,ai-input=yes,ai-train=no,use=reference
 Allow: /
 
 # Training crawlers
@@ -175,6 +175,26 @@ Disallow: /
 # LadhaQuest crawl rules — MUST stay outside the CF managed block (CF rewrites
 # everything between BEGIN/END and was dropping these Disallows at the edge).
 User-agent: *
+Allow: /
+
+# Bing / Bingbot — explicit allow for public recipe, country, and hub surfaces
+User-agent: bingbot
+Allow: /
+Allow: /recipe/
+Allow: /country/
+Allow: /recipe-index
+Allow: /countries
+Allow: /atlas
+Allow: /llms.txt
+Allow: /sitemap.xml
+Allow: /sitemap-*.xml
+Disallow: /auth
+Disallow: /admin/
+Disallow: /pantry
+Disallow: /meal-planner
+Disallow: /offline-recipes
+
+User-agent: BingPreview
 Allow: /
 
 # App-only surfaces (auth / personalization)

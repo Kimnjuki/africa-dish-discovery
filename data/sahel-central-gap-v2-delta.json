@@ -1,0 +1,480 @@
+{
+  "meta": {
+    "title": "LadhaQuest — Sahel/Central v2 delta (validated Burkina adds only)",
+    "generated": "2026-12-11",
+    "parent": "v2 import-ready JSON 99 records",
+    "decision": {
+      "already_on_platform": 90,
+      "add": 7,
+      "skip_merge": [
+        "gourmantche-couscous-burkina-faso (covered by Wesla/Ouesla + Gourmantché tag)",
+        "grilled-banana-sao-tome-and-principe (rename existing banana-sao-tome-and-principe)"
+      ],
+      "do_not_reimport_excluded": [
+        "djerma-*",
+        "ngoundja",
+        "sauce-d-arachide",
+        "grilled-capitaine / bangui-grille",
+        "manioc/plantain Gabon",
+        "dolo (already live as dolo + millet beer)"
+      ]
+    }
+  },
+  "dishes": [
+    {
+      "name": "Ben-saalga",
+      "country": "Burkina Faso",
+      "region": "Sahel",
+      "continent": "Africa",
+      "slug": "ben-saalga-burkina-faso",
+      "summary": "Fermented pearl-millet gruel sold as street breakfast and weaning food in Ouagadougou.",
+      "original_name_native": "Ben-saalga",
+      "cultural_significance": "Pearl-millet fermented gruel widely studied in Ouagadougou as a street and complementary weaning food; related to but distinct from denser benkida.",
+      "primary_tribe_ethnicity": null,
+      "cultural_sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16822200/",
+          "type": "peer_reviewed",
+          "used_for": "microbiology and process description of ben-saalga"
+        },
+        {
+          "url": "https://edepot.wur.nl/120702",
+          "type": "secondary_web",
+          "used_for": "WUR recipe booklet process outline"
+        }
+      ]
+    },
+    {
+      "name": "Banfora",
+      "country": "Burkina Faso",
+      "region": "Sahel",
+      "continent": "Africa",
+      "slug": "banfora-burkina-faso",
+      "summary": "Pan-fried shortcrust rounds studded with dried pineapple, dusted with cinnamon sugar.",
+      "original_name_native": "Banfora",
+      "cultural_significance": "Sweet pan-fried pineapple pastry associated with Burkina Faso in international recipe literature (often compared to Welsh cakes); named after the Cascades town of Banfora. Local primary culinary ethnography is still thin.",
+      "primary_tribe_ethnicity": null,
+      "cultural_sources": [
+        {
+          "url": "https://www.chainbaker.com/banfora/",
+          "type": "secondary_web",
+          "used_for": "method and description"
+        },
+        {
+          "url": "https://www.latendresseencuisine.com/biscuits-a-lananas-a-la-poele/",
+          "type": "secondary_web",
+          "used_for": "French-language Burkinabé presentation"
+        }
+      ]
+    },
+    {
+      "name": "Wesla",
+      "country": "Burkina Faso",
+      "region": "Sahel",
+      "continent": "Africa",
+      "slug": "wesla-burkina-faso",
+      "summary": "Steamed white-sorghum or millet couscous (ouesla), often eaten with leaf or peanut sauce.",
+      "original_name_native": "Ouesla",
+      "cultural_significance": "Documented as couscous de mil et de sorgho blanc (ouesla) among traditional Burkinabé staples; associated especially with Gourmantché and other eastern communities. Corrects the cracked-maize mislabel in the draft catalogue.",
+      "primary_tribe_ethnicity": "Gourmantché",
+      "cultural_sources": [
+        {
+          "url": "https://opendocs.ids.ac.uk/opendocs/handle/123456789/11531",
+          "type": "secondary_web",
+          "used_for": "IDS food-habits study naming ouesla"
+        },
+        {
+          "url": "https://lefaso.net/spip.php?article151384",
+          "type": "secondary_web",
+          "used_for": "Gourmantché culinary identity context"
+        }
+      ]
+    },
+    {
+      "name": "Spaghetti au Soumbala",
+      "country": "Burkina Faso",
+      "region": "Sahel",
+      "continent": "Africa",
+      "slug": "spaghetti-au-soumbala-burkina-faso",
+      "summary": "Pasta simmered in a soumbala-scented chicken and dried-fish sauce.",
+      "original_name_native": "Spaghetti au soumbala",
+      "cultural_significance": "Contemporary Burkinabé home and restaurant dish marrying imported pasta with fermented locust bean (soumbala); also made with rice. Distinct from a plain soumbala sauce catalogue entry.",
+      "primary_tribe_ethnicity": null,
+      "cultural_sources": [
+        {
+          "url": "https://www.afriqueopinion.ch/riz-ou-spaghettis-au-soumbala-du-burkina-faso/",
+          "type": "secondary_web",
+          "used_for": "recipe outline"
+        },
+        {
+          "url": "https://nutrition.bf/sites/default/files/2024-01/livret_mets_nationaux_volume-1.pdf",
+          "type": "secondary_web",
+          "used_for": "national recipe booklet context for soumbala dishes"
+        }
+      ]
+    },
+    {
+      "name": "Tédo",
+      "country": "Burkina Faso",
+      "region": "Sahel",
+      "continent": "Africa",
+      "slug": "tedo-burkina-faso",
+      "summary": "Sweet-sour drink made from baobab fruit pulp (pain de singe / toédo).",
+      "original_name_native": "Toédo",
+      "cultural_significance": "Baobab cooler known in Burkina Faso as tédo or toédo (pain de singe); listed among traditional Burkinabé drinks alongside bissap and zoom-koom.",
+      "primary_tribe_ethnicity": null,
+      "cultural_sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Burkinabe_cuisine",
+          "type": "secondary_web",
+          "used_for": "drink inventory"
+        },
+        {
+          "url": "https://fr.wikipedia.org/wiki/Cuisine_burkinab%C3%A9",
+          "type": "secondary_web",
+          "used_for": "toédo naming"
+        }
+      ]
+    },
+    {
+      "name": "Yamaccu",
+      "country": "Burkina Faso",
+      "region": "Sahel",
+      "continent": "Africa",
+      "slug": "yamaccu-burkina-faso",
+      "summary": "Fresh ginger beverage sweetened and chilled (yammaccudji).",
+      "original_name_native": "Yammaccudji",
+      "cultural_significance": "Ginger drink of Burkina Faso, related to West African gnamakoudji / djablani preparations; sold alongside other local juices.",
+      "primary_tribe_ethnicity": null,
+      "cultural_sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Burkinabe_cuisine",
+          "type": "secondary_web",
+          "used_for": "yamaccu / yammaccudji listing"
+        }
+      ]
+    },
+    {
+      "name": "Jus de Weda",
+      "country": "Burkina Faso",
+      "region": "Sahel",
+      "continent": "Africa",
+      "slug": "jus-de-weda-burkina-faso",
+      "summary": "Juice from the weda (Saba senegalensis) liane fruit, sweetened.",
+      "original_name_native": "Jus de weda",
+      "cultural_significance": "Drink from the wild liane fruit known as weda (Saba senegalensis), part of Burkina Faso's traditional juice repertoire.",
+      "primary_tribe_ethnicity": null,
+      "cultural_sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Burkinabe_cuisine",
+          "type": "secondary_web",
+          "used_for": "jus de weda listing"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Saba_senegalensis",
+          "type": "secondary_web",
+          "used_for": "botanical identity of weda fruit"
+        }
+      ]
+    }
+  ],
+  "recipes": [
+    {
+      "name": "Ben-saalga",
+      "slug": "ben-saalga-burkina-faso",
+      "dish_slug": "ben-saalga-burkina-faso",
+      "country": "Burkina Faso",
+      "continent": "Africa",
+      "is_african": true,
+      "cuisine_type": "Burkina Faso",
+      "category": "Staple / Side",
+      "item_type": "dish",
+      "summary": "Fermented pearl-millet gruel sold as street breakfast and weaning food in Ouagadougou.",
+      "brief_description": "Thin fermented millet porridge, often sweetened with ginger and sugar.",
+      "ingredients": [
+        { "name": "pearl millet", "quantity": "250 g, cleaned" },
+        { "name": "water", "quantity": "for soaking, grinding and cooking" },
+        { "name": "ginger", "quantity": "1 small piece, grated (optional)" },
+        { "name": "sugar", "quantity": "to taste" },
+        { "name": "salt", "quantity": "pinch (optional)" }
+      ],
+      "steps": [
+        { "step": 1, "instruction": "Wash pearl millet, soak 12–24 hours in clean water, then drain." },
+        { "step": 2, "instruction": "Wet-mill or grind the soaked grain with a little water to a smooth paste." },
+        { "step": 3, "instruction": "Dilute the paste with water, leave in a covered vessel to ferment naturally 12–24 hours until mildly sour." },
+        { "step": 4, "instruction": "Optionally sieve to remove bran; bring the fermented slurry to a boil, stirring constantly until it thickens to a pourable gruel." },
+        { "step": 5, "instruction": "Finish with grated ginger and sugar (or salt). Serve warm as breakfast or complementary weaning food." }
+      ],
+      "tags": ["Burkina Faso", "Sahel", "porridge", "fermented", "street food", "Ouagadougou"],
+      "dietary_tags": ["vegetarian", "vegan"],
+      "allergen_tags": [],
+      "occasion_tags": ["breakfast"],
+      "history": "Ben-saalga is a spontaneously fermented pearl-millet gruel of Burkina Faso. Food-science studies in Ouagadougou document soaking, wet milling, fermentation and cooking as the core process; it is sold by street vendors and used as a weaning food, distinct from denser fermented pastes such as benkida.",
+      "history_sources": [
+        { "url": "https://pubmed.ncbi.nlm.nih.gov/16822200/", "type": "peer_reviewed", "used_for": "process and microbiology" },
+        { "url": "https://edepot.wur.nl/120702", "type": "secondary_web", "used_for": "recipe booklet outline" }
+      ],
+      "is_verified_authentic": false,
+      "verification_status": "unverified_secondary_source",
+      "safety_notes": null,
+      "difficulty": "Medium",
+      "servings": 4,
+      "prep_time_minutes": 30,
+      "cook_time_minutes": 30,
+      "_extra": { "local_names": ["Ben-saalga", "Ben saalga"] }
+    },
+    {
+      "name": "Banfora",
+      "slug": "banfora-burkina-faso",
+      "dish_slug": "banfora-burkina-faso",
+      "country": "Burkina Faso",
+      "continent": "Africa",
+      "is_african": true,
+      "cuisine_type": "Burkina Faso",
+      "category": "Dessert",
+      "item_type": "dish",
+      "summary": "Pan-fried shortcrust rounds studded with dried pineapple, dusted with cinnamon sugar.",
+      "brief_description": "Pineapple-studded pastry cooked on a griddle like Welsh cakes.",
+      "ingredients": [
+        { "name": "wheat flour", "quantity": "250 g" },
+        { "name": "butter", "quantity": "125 g, cold" },
+        { "name": "sugar", "quantity": "100 g, plus extra for dusting" },
+        { "name": "dried pineapple", "quantity": "60 g, diced" },
+        { "name": "egg", "quantity": "1" },
+        { "name": "baking powder", "quantity": "1 tsp" },
+        { "name": "cinnamon", "quantity": "1 tsp for dusting" },
+        { "name": "oil or butter", "quantity": "for pan-frying" }
+      ],
+      "steps": [
+        { "step": 1, "instruction": "Mix flour, baking powder, salt and sugar. Rub in cold butter to fine crumbs." },
+        { "step": 2, "instruction": "Stir in diced dried pineapple, then bind with the egg (add a spoon of milk if too dry)." },
+        { "step": 3, "instruction": "Roll to about 1–1.5 cm thick and cut into rounds." },
+        { "step": 4, "instruction": "Pan-fry gently in a little oil and butter until golden on both sides (about 5–6 minutes per side)." },
+        { "step": 5, "instruction": "Dust with cinnamon sugar while warm; cool slightly before serving." }
+      ],
+      "tags": ["Burkina Faso", "Sahel", "dessert", "fried pastry", "pineapple"],
+      "dietary_tags": ["vegetarian"],
+      "allergen_tags": ["gluten", "eggs", "milk"],
+      "occasion_tags": [],
+      "history": "Banfora is presented in international and French recipe sources as a Burkinabé pineapple griddle cake, named for the Cascades town known for sugarcane. Primary ethnographic sources confirming everyday local practice remain limited, so the record stays unverified.",
+      "history_sources": [
+        { "url": "https://www.chainbaker.com/banfora/", "type": "secondary_web", "used_for": "method" },
+        { "url": "https://www.latendresseencuisine.com/biscuits-a-lananas-a-la-poele/", "type": "secondary_web", "used_for": "Burkinabé framing" }
+      ],
+      "is_verified_authentic": false,
+      "verification_status": "needs_primary_source",
+      "safety_notes": null,
+      "difficulty": "Medium",
+      "servings": 4,
+      "prep_time_minutes": 20,
+      "cook_time_minutes": 20,
+      "_extra": { "local_names": ["Banfora"] }
+    },
+    {
+      "name": "Wesla",
+      "slug": "wesla-burkina-faso",
+      "dish_slug": "wesla-burkina-faso",
+      "country": "Burkina Faso",
+      "continent": "Africa",
+      "is_african": true,
+      "cuisine_type": "Burkina Faso",
+      "category": "Staple / Side",
+      "item_type": "dish",
+      "summary": "Steamed white-sorghum or millet couscous (ouesla), often eaten with leaf or peanut sauce.",
+      "brief_description": "Hand-rolled cereal couscous steamed and served with sauce.",
+      "ingredients": [
+        { "name": "white sorghum or millet flour", "quantity": "400 g" },
+        { "name": "water", "quantity": "for rolling and steaming" },
+        { "name": "salt", "quantity": "to taste" },
+        { "name": "leaf or peanut sauce", "quantity": "for serving" }
+      ],
+      "steps": [
+        { "step": 1, "instruction": "Moisten flour with salted water and roll between the palms into fine couscous granules." },
+        { "step": 2, "instruction": "Steam the granules in a couscoussier or colander over boiling water until tender, fluffing once or twice." },
+        { "step": 3, "instruction": "Serve hot with a leafy, okra or peanut sauce according to household tradition." }
+      ],
+      "tags": ["Burkina Faso", "Sahel", "staple", "couscous", "Gourmantché", "ouesla"],
+      "dietary_tags": ["vegetarian", "vegan"],
+      "allergen_tags": [],
+      "occasion_tags": [],
+      "history": "Wesla (also written ouesla) is millet or white-sorghum couscous listed among traditional Burkinabé staples in food-habits research. It is associated with Gourmantché and related eastern communities; a separate 'Gourmantché couscous' draft entry was merged here to avoid a near-duplicate.",
+      "history_sources": [
+        { "url": "https://opendocs.ids.ac.uk/opendocs/handle/123456789/11531", "type": "secondary_web", "used_for": "ouesla naming" }
+      ],
+      "is_verified_authentic": false,
+      "verification_status": "unverified_secondary_source",
+      "safety_notes": null,
+      "difficulty": "Medium",
+      "servings": 4,
+      "prep_time_minutes": 40,
+      "cook_time_minutes": 30,
+      "_extra": { "local_names": ["Wesla", "Ouesla", "Gourmantché couscous"] }
+    },
+    {
+      "name": "Spaghetti au Soumbala",
+      "slug": "spaghetti-au-soumbala-burkina-faso",
+      "dish_slug": "spaghetti-au-soumbala-burkina-faso",
+      "country": "Burkina Faso",
+      "continent": "Africa",
+      "is_african": true,
+      "cuisine_type": "Burkina Faso",
+      "category": "Main",
+      "item_type": "dish",
+      "summary": "Pasta simmered in a soumbala-scented chicken and dried-fish sauce.",
+      "brief_description": "Spaghetti cooked in fermented locust-bean sauce with chicken.",
+      "ingredients": [
+        { "name": "spaghetti", "quantity": "400 g" },
+        { "name": "chicken", "quantity": "1 small bird, cut up" },
+        { "name": "soumbala (fermented locust bean)", "quantity": "2–3 balls, crumbled" },
+        { "name": "onion", "quantity": "2" },
+        { "name": "garlic", "quantity": "4 cloves" },
+        { "name": "dried fish", "quantity": "small piece, pounded (optional)" },
+        { "name": "oil", "quantity": "for frying" },
+        { "name": "parsley", "quantity": "handful" },
+        { "name": "salt and pepper", "quantity": "to taste" }
+      ],
+      "steps": [
+        { "step": 1, "instruction": "Season chicken and par-cook, then fry in oil until lightly browned." },
+        { "step": 2, "instruction": "Add sliced onion, crushed garlic and parsley; stir in crumbled soumbala and pounded dried fish." },
+        { "step": 3, "instruction": "Add a little water and simmer so the soumbala perfumes the sauce." },
+        { "step": 4, "instruction": "Add more water, then the spaghetti; cook until pasta is tender and coated. Adjust salt." },
+        { "step": 5, "instruction": "Serve hot, optionally with pounded chili and a pinch of extra soumbala on the side." }
+      ],
+      "tags": ["Burkina Faso", "Sahel", "main dish", "pasta", "soumbala"],
+      "dietary_tags": [],
+      "allergen_tags": ["gluten", "fish"],
+      "occasion_tags": [],
+      "history": "Spaghetti (or rice) au soumbala is a modern Burkinabé preparation that folds fermented locust bean into everyday pasta cookery. It sits alongside older soumbala sauces documented in national recipe booklets.",
+      "history_sources": [
+        { "url": "https://www.afriqueopinion.ch/riz-ou-spaghettis-au-soumbala-du-burkina-faso/", "type": "secondary_web", "used_for": "recipe" }
+      ],
+      "is_verified_authentic": false,
+      "verification_status": "unverified_secondary_source",
+      "safety_notes": null,
+      "difficulty": "Medium",
+      "servings": 4,
+      "prep_time_minutes": 20,
+      "cook_time_minutes": 40,
+      "_extra": { "local_names": ["Spaghetti au soumbala", "Riz au soumbala"] }
+    },
+    {
+      "name": "Tédo",
+      "slug": "tedo-burkina-faso",
+      "dish_slug": "tedo-burkina-faso",
+      "country": "Burkina Faso",
+      "continent": "Africa",
+      "is_african": true,
+      "cuisine_type": "Burkina Faso",
+      "category": "Drinks",
+      "item_type": "drink",
+      "summary": "Sweet-sour drink made from baobab fruit pulp (pain de singe / toédo).",
+      "brief_description": "Baobab fruit cooler sweetened with sugar.",
+      "ingredients": [
+        { "name": "baobab fruit pulp", "quantity": "100 g" },
+        { "name": "water", "quantity": "1 litre" },
+        { "name": "sugar", "quantity": "to taste" }
+      ],
+      "steps": [
+        { "step": 1, "instruction": "Soak baobab pulp in cool water, rubbing to release the powder from the fibres." },
+        { "step": 2, "instruction": "Strain through a fine cloth; discard seeds and fibre." },
+        { "step": 3, "instruction": "Sweeten to taste, chill, and serve." }
+      ],
+      "tags": ["Burkina Faso", "Sahel", "drinks", "baobab", "fruit juice", "toédo"],
+      "dietary_tags": ["vegetarian", "vegan", "alcohol-free"],
+      "allergen_tags": [],
+      "occasion_tags": [],
+      "history": "Tédo (toédo, pain de singe) is the Burkinabé baobab-fruit drink listed with other traditional coolers such as bissap and zoom-koom.",
+      "history_sources": [
+        { "url": "https://en.wikipedia.org/wiki/Burkinabe_cuisine", "type": "secondary_web", "used_for": "drink inventory" }
+      ],
+      "is_verified_authentic": false,
+      "verification_status": "unverified_secondary_source",
+      "safety_notes": null,
+      "difficulty": "Easy",
+      "servings": 4,
+      "prep_time_minutes": 15,
+      "cook_time_minutes": 0,
+      "_extra": { "local_names": ["Tédo", "Toédo", "Pain de singe"] }
+    },
+    {
+      "name": "Yamaccu",
+      "slug": "yamaccu-burkina-faso",
+      "dish_slug": "yamaccu-burkina-faso",
+      "country": "Burkina Faso",
+      "continent": "Africa",
+      "is_african": true,
+      "cuisine_type": "Burkina Faso",
+      "category": "Drinks",
+      "item_type": "drink",
+      "summary": "Fresh ginger beverage sweetened and chilled (yammaccudji).",
+      "brief_description": "Spicy ginger drink of Burkina Faso.",
+      "ingredients": [
+        { "name": "fresh ginger", "quantity": "150 g" },
+        { "name": "water", "quantity": "1 litre" },
+        { "name": "sugar", "quantity": "to taste" },
+        { "name": "lemon", "quantity": "optional, to taste" }
+      ],
+      "steps": [
+        { "step": 1, "instruction": "Peel and blend or grate the ginger with water." },
+        { "step": 2, "instruction": "Strain; sweeten and add lemon if desired." },
+        { "step": 3, "instruction": "Chill and serve." }
+      ],
+      "tags": ["Burkina Faso", "Sahel", "drinks", "ginger drink"],
+      "dietary_tags": ["vegetarian", "vegan", "alcohol-free"],
+      "allergen_tags": [],
+      "occasion_tags": [],
+      "history": "Yamaccu (yammaccudji) is the Burkinabé ginger beverage, a local form of the wider West African fresh-ginger juice tradition.",
+      "history_sources": [
+        { "url": "https://en.wikipedia.org/wiki/Burkinabe_cuisine", "type": "secondary_web", "used_for": "naming" }
+      ],
+      "is_verified_authentic": false,
+      "verification_status": "unverified_secondary_source",
+      "safety_notes": null,
+      "difficulty": "Easy",
+      "servings": 4,
+      "prep_time_minutes": 15,
+      "cook_time_minutes": 0,
+      "_extra": { "local_names": ["Yamaccu", "Yammaccudji"] }
+    },
+    {
+      "name": "Jus de Weda",
+      "slug": "jus-de-weda-burkina-faso",
+      "dish_slug": "jus-de-weda-burkina-faso",
+      "country": "Burkina Faso",
+      "continent": "Africa",
+      "is_african": true,
+      "cuisine_type": "Burkina Faso",
+      "category": "Drinks",
+      "item_type": "drink",
+      "summary": "Juice from the weda (Saba senegalensis) liane fruit, sweetened.",
+      "brief_description": "Sweetened juice of the wild weda fruit.",
+      "ingredients": [
+        { "name": "weda fruit (Saba senegalensis)", "quantity": "ripe pulp" },
+        { "name": "water", "quantity": "as needed" },
+        { "name": "sugar", "quantity": "to taste" }
+      ],
+      "steps": [
+        { "step": 1, "instruction": "Open ripe weda fruits and scoop the pulp away from seeds." },
+        { "step": 2, "instruction": "Dilute pulp with water, mash, and strain." },
+        { "step": 3, "instruction": "Sweeten, chill, and serve." }
+      ],
+      "tags": ["Burkina Faso", "Sahel", "drinks", "fruit juice", "weda"],
+      "dietary_tags": ["vegetarian", "vegan", "alcohol-free"],
+      "allergen_tags": [],
+      "occasion_tags": [],
+      "history": "Jus de weda is made from Saba senegalensis, a wild liane fruit of the Sahel, and is listed among traditional Burkinabé juices.",
+      "history_sources": [
+        { "url": "https://en.wikipedia.org/wiki/Burkinabe_cuisine", "type": "secondary_web", "used_for": "drink listing" },
+        { "url": "https://en.wikipedia.org/wiki/Saba_senegalensis", "type": "secondary_web", "used_for": "botany" }
+      ],
+      "is_verified_authentic": false,
+      "verification_status": "unverified_secondary_source",
+      "safety_notes": null,
+      "difficulty": "Easy",
+      "servings": 4,
+      "prep_time_minutes": 15,
+      "cook_time_minutes": 0,
+      "_extra": { "local_names": ["Jus de weda", "Weda"] }
+    }
+  ]
+}

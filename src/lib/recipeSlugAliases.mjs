@@ -261,6 +261,22 @@ export const EXTRA_RECIPE_ALIAS_PAIRS = [
   ["moin-moin-steamed-bean-pudding-ng", "moin-moin-nigeria"],
   // Cookbook "Nigerian Peanut Soup" import → real African groundnut soup
   ["nigerian-peanut-soup-soup", "groundnut-soup-nigeria"],
+  // Bing Webmaster: mangled accent slug + query variants → ASCII winners
+  ["ad-m-soup-togo", "ademe-soup-togo"],
+  ["ademe-togo", "ademe-soup-togo"],
+  ["ademe-dessi-togo", "ademe-soup-togo"],
+  ["sauce-ademe-togo", "ademe-soup-togo"],
+  ["poulet-byciclette-burkina-faso", "poulet-bicyclette-burkina-faso"],
+  ["poulet-byciclette-burkina", "poulet-bicyclette-burkina-faso"],
+  ["chakcouta-algeria", "chakchouka-algeria"],
+  ["chakcouta", "chakchouka-algeria"],
+  ["ranon-ampango-madagascar", "ranonpango-madagascar"],
+  ["ranonampango-madagascar", "ranonpango-madagascar"],
+  ["ranon-apango-madagascar", "ranonpango-madagascar"],
+  ["mullah-robe-sudan", "mullah-roab-sudan"],
+  ["mullah-robe", "mullah-roab-sudan"],
+  ["baasto-somali-food", "baasto-somalia"],
+  ["baasto-somali", "baasto-somalia"],
 ];
 
 /**

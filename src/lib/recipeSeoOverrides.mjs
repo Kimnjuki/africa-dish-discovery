@@ -303,6 +303,93 @@ export const RECIPE_SEO_OVERRIDES = {
     description:
       "Nigerian moi moi (moin moin): steamed bean pudding with peppers and spices. Wrap method and serving ideas.",
   },
+
+  // --- Bing Webmaster long-tail pack (impressions, 0% CTR; Dec 2026) ---
+  "baasto-somalia": {
+    title: "Baasto Recipe — Somali Pasta with Sauce",
+    description:
+      "How to make Somali baasto: pasta tossed in spiced tomato-meat sauce. Ingredients, method, and East African serving tips.",
+  },
+  "ranonpango-madagascar": {
+    title: "Ranon'ampango Recipe — Madagascar Burnt-Rice Drink",
+    description:
+      "Traditional Malagasy ranon'ampango (ranonpango): toasted-rice water drink. How to brew it and when Malagasy cooks serve it.",
+  },
+  "poulet-bicyclette-burkina-faso": {
+    title: "Poulet Bicyclette Recipe — Burkina Faso",
+    description:
+      "Burkinabé poulet bicyclette: free-range grilled chicken with spicy seasoning. Ingredients, grill method, and sides.",
+  },
+  "sopa-de-pescado-bata-equatorial-guinea": {
+    title: "Sopa de Pescado Recipe — Equatorial Guinea",
+    description:
+      "Equatorial Guinean sopa de pescado (Bata-style fish soup): coastal broth with fish, peppers, and local seasonings.",
+  },
+  "fah-fah-djibouti": {
+    title: "Fah Fah Recipe — Djibouti Goat Stew",
+    description:
+      "How to cook Djiboutian fah fah: slow goat or mutton stew with spices. Ingredients, simmer method, and rice pairing.",
+  },
+  "fah-fah-bil-riz-djibouti": {
+    title: "Fah Fah bil Riz — Djibouti Stew with Rice",
+    description:
+      "Djibouti fah fah bil riz: aromatic meat stew served over rice. Step-by-step ingredients and cooking times.",
+  },
+  sfinz: {
+    title: "Sfinz Recipe — Libyan Fried Dough Breakfast",
+    description:
+      "How to make sfinz (Libyan fried dough): light yeasted fritters for breakfast with honey or eggs. Method and tips.",
+  },
+  "eba-nigeria": {
+    title: "Eba Recipe — Nigerian Garri Swallow",
+    description:
+      "How to make Nigerian eba from garri: smooth cassava swallow for egusi, okra, or pepper soup. Texture tips included.",
+  },
+  "mullah-roab-sudan": {
+    title: "Mullah Roab Recipe — Sudanese Yogurt Stew",
+    description:
+      "Sudanese mullah roab (robe): yogurt-based stew for asida. Ingredients, simmer method, and serving with sorghum porridge.",
+  },
+  "areesh-cheese-with-nigella": {
+    title: "Areesh Cheese Recipe — Nigella Breakfast",
+    description:
+      "Egyptian gebna areesh with nigella seeds: soft fresh cheese breakfast. How to serve areesh with oil, herbs, and bread.",
+  },
+  "kalembula-zambia": {
+    title: "Kalembula Recipe — Zambian Sweet Potato Leaves",
+    description:
+      "What kalembula is in English: Zambian sweet-potato-leaf relish. How to cook it with groundnuts and serve with nshima.",
+  },
+  "chakchouka-algeria": {
+    title: "Chakchouka Recipe — Algerian Egg Pepper Stew",
+    description:
+      "Algerian chakchouka (shakshuka / chakcouta): peppers, tomatoes, and eggs. Step-by-step North African breakfast method.",
+  },
+  "gateau-piment-mauritius": {
+    title: "Gateau Piment Recipe — Mauritian Chili Cakes",
+    description:
+      "Mauritian gateau piment: crispy split-pea fritters with chili. Main ingredients, frying method, and tea-time tips.",
+  },
+  "sukuma-wiki-kenyan-collards": {
+    title: "Sukuma Wiki Recipe — Kenyan Collard Greens",
+    description:
+      "How to make Kenyan sukuma wiki (collard greens): sautéed with onion and tomato. Step-by-step method and ugali pairing.",
+  },
+  "fouti-guinea": {
+    title: "Fouti Recipe — Guinean Cassava Leaf Dish",
+    description:
+      "Guinean fouti: cassava-leaf preparation with local seasonings. Ingredients (ingredientes), method, and what to serve with it.",
+  },
+  "ademe-soup-togo": {
+    title: "Ademe Soup Recipe — Togolese Jute Leaves",
+    description:
+      "How to make Togolese adémè soup (ademe déssi / crincrin): slimy jute-leaf sauce with smoked fish, crab, and palm oil.",
+  },
+  "ad-m-soup-togo": {
+    title: "Ademe Soup Recipe — Togolese Jute Leaves",
+    description:
+      "How to make Togolese adémè soup (ademe déssi / crincrin): slimy jute-leaf sauce with smoked fish, crab, and palm oil.",
+  },
 };
 
 /** Dish encyclopedia pages — keep definitional so they don't steal recipe CTR. */

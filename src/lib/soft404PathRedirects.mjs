@@ -36,6 +36,25 @@ export const SOFT404_PATH_REDIRECTS = [
   // Encyclopedia-only slugs that should consolidate to cookable recipes
   ["/dish/shakshuka", "/recipe/chakchouka-algeria"],
   ["/story/shakshuka", "/recipe/chakchouka-algeria"],
+
+  // Bing Webmaster query-variant / mangled-slug consolidations (Dec 2026)
+  ["/recipe/ad-m-soup-togo", "/recipe/ademe-soup-togo"],
+  ["/dish/ad-m-soup-togo", "/recipe/ademe-soup-togo"],
+  ["/story/ad-m-soup-togo", "/recipe/ademe-soup-togo"],
+  ["/recipe/ademe-togo", "/recipe/ademe-soup-togo"],
+  ["/dish/ademe-togo", "/recipe/ademe-soup-togo"],
+  ["/recipe/ademe-dessi-togo", "/recipe/ademe-soup-togo"],
+  ["/recipe/poulet-byciclette-burkina-faso", "/recipe/poulet-bicyclette-burkina-faso"],
+  ["/dish/poulet-byciclette-burkina-faso", "/recipe/poulet-bicyclette-burkina-faso"],
+  ["/recipe/chakcouta-algeria", "/recipe/chakchouka-algeria"],
+  ["/dish/chakcouta", "/recipe/chakchouka-algeria"],
+  ["/recipe/chakcouta", "/recipe/chakchouka-algeria"],
+  ["/recipe/ranon-ampango-madagascar", "/recipe/ranonpango-madagascar"],
+  ["/dish/ranon-ampango-madagascar", "/recipe/ranonpango-madagascar"],
+  ["/recipe/mullah-robe-sudan", "/recipe/mullah-roab-sudan"],
+  ["/dish/mullah-robe-sudan", "/recipe/mullah-roab-sudan"],
+  ["/recipe/baasto-somali", "/recipe/baasto-somalia"],
+  ["/dish/baasto-somali", "/recipe/baasto-somalia"],
   ["/dish/t-mali", "/recipe/to-okra-sauce-mali"],
   ["/story/t-mali", "/recipe/to-okra-sauce-mali"],
 
