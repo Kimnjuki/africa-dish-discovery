@@ -374,10 +374,14 @@ try {
   [recipes, dishes, recipeCountries, dbBlog] = await Promise.all([
     // Africa-first crawl graph: only African recipes enter sitemap-recipes.xml
     // (Global cookbook imports stay in the app but are demoted from search).
-    fetchAll("recipes", "id,slug,name,dish_id,summary,country,image_url,updated_at,created_at,is_african,continent", {
+    fetchAll(
+      "recipes",
+      "id,slug,name,dish_id,summary,country,image_url,updated_at,created_at,is_african,continent,tags,history,category",
+      {
       filter: "slug=not.is.null&or=(is_african.eq.true,continent.eq.Africa)",
       order: "slug.asc",
-    }),
+    }
+    ),
     fetchAll("dishes", "id,slug,name,summary,updated_at,created_at,cultural_significance,continent,country", {
       filter: "slug=not.is.null",
       order: "slug.asc",
@@ -401,11 +405,24 @@ try {
   process.exit(0);
 }
 
+const COOKBOOK_RIGHTS_RE =
+  /everything soup cookbook|b\.?\s*j\.?\s*hanson|michael mina|my egypt|cookbook of uganda|paula wolfert|anissa helou/i;
+function isCookbookQuarantined(r) {
+  const blob = [...(r.tags || []), r.history || "", r.category || ""].join(" ");
+  return COOKBOOK_RIGHTS_RE.test(blob);
+}
+
 const uniqueRecipes = new Map();
 let excludedAlias = 0;
 let excludedEgyptMinaDup = 0;
+let excludedRights = 0;
 for (const r of recipes) {
   if (!r.slug) continue;
+  // T01: keep commercial cookbook-derived recipes out of the crawl graph.
+  if (isCookbookQuarantined(r)) {
+    excludedRights++;
+    continue;
+  }
   // Drop near-duplicate losers (alias pairs + soft404 recipe redirects).
   if (RECIPE_EXCLUDE_SLUGS.has(r.slug)) {
     excludedAlias += 1;
@@ -546,6 +563,7 @@ const summary = {
   excluded: {
     aliasOrSoft404: excludedAlias,
     egyptMinaWhenBaseExists: excludedEgyptMinaDup,
+    cookbookRightsQuarantine: excludedRights,
   },
   counts: {
     pages: staticPages.length,

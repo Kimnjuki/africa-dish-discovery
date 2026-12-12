@@ -43,25 +43,26 @@ const FeaturedRecipes = () => {
     try {
       const africaFilter = "is_african.eq.true,continent.eq.Africa";
       const listCols =
-        "id,name,slug,country,summary,prep_time,cook_time,servings,difficulty,tags,image_url,calories,protein,carbs,fats,ingredients,steps";
+        "id,name,slug,country,summary,prep_time,cook_time,servings,difficulty,tags,history,image_url,calories,protein,carbs,fats,ingredients,steps";
       const { data, error } = await supabase
         .from("recipes")
         .select(listCols)
         .or(africaFilter)
         .not("image_url", "is", null)
         .order("created_at", { ascending: false })
-        .limit(6);
+        .limit(24);
 
       if (error) throw error;
-      let rows = data || [];
+      const { isPubliclyListable } = await import("@/lib/content-rights");
+      let rows = (data || []).filter((r) => isPubliclyListable(r)).slice(0, 6);
       if (rows.length < 6) {
         const { data: fallback } = await supabase
           .from("recipes")
           .select(listCols)
           .or(africaFilter)
           .order("created_at", { ascending: false })
-          .limit(6);
-        rows = fallback || rows;
+          .limit(24);
+        rows = (fallback || rows).filter((r) => isPubliclyListable(r)).slice(0, 6);
       }
       setRecipes(rows.map(withParsedRecipeFields));
     } catch (error) {

@@ -78,22 +78,8 @@ function stepText(step: StepValue): string {
   return String(step.instruction || step.text || step.description || step.name || "");
 }
 
-function suitableForDiet(tags?: string[] | null): string[] | undefined {
-  if (!tags?.length) return undefined;
-  const map: Record<string, string> = {
-    vegan: "https://schema.org/VeganDiet",
-    vegetarian: "https://schema.org/VegetarianDiet",
-    "gluten-free": "https://schema.org/GlutenFreeDiet",
-    "gluten free": "https://schema.org/GlutenFreeDiet",
-    keto: "https://schema.org/KetogenicDiet",
-    "low-carb": "https://schema.org/LowCalorieDiet",
-    halal: "https://schema.org/HalalDiet",
-  };
-  const urls = tags
-    .map((t) => map[t.toLowerCase().trim()])
-    .filter((u): u is string => Boolean(u));
-  return urls.length ? [...new Set(urls)] : undefined;
-}
+// T02: suitableForDiet must not emit from legacy dietary_tags (unsafe claims).
+// Re-enable via diet-claims.ts once derived/verified coverage exists.
 
 /** Injects schema.org/Recipe JSON-LD into document head for the current recipe. */
 export const RecipeSchema = ({
@@ -193,7 +179,7 @@ export const RecipeSchema = ({
           })
         : [],
       nutrition: buildRecipeNutrition(recipe),
-      suitableForDiet: suitableForDiet(recipe.dietary_tags),
+      // omitted until diet claims are derived/verified (T02)
       isAccessibleForFree: true,
       mainEntityOfPage: slug ? `${siteOrigin}/recipe/${slug}` : undefined,
     };

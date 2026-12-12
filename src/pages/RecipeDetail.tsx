@@ -40,6 +40,7 @@ import { countryPath } from "@/lib/countryCanonical";
 import { resolveRecipeSeo, toCanonicalUrl } from "@/lib/recipeSeoOverrides";
 import { getRecipeSeoEnrichment } from "@/lib/recipeSeoEnrichment";
 import { isAfricanRecipe } from "@/lib/africaFilter";
+import { isCookbookDerived, isPubliclyListable } from "@/lib/content-rights";
 import {
   canonicalRecipeSlug,
   isEgyptMinaSlug,
@@ -465,9 +466,16 @@ const RecipeDetail = () => {
           emptyMethod ||
           (Boolean(recipe) && !african) ||
           // Import artefacts stay reachable but out of the index until renamed.
-          isEgyptMinaSlug(slug)
+          isEgyptMinaSlug(slug) ||
+          (Boolean(recipe) && !isPubliclyListable(recipe))
         }
       />
+      {recipe && isCookbookDerived(recipe) && (
+        <div className="border-b border-amber-500/40 bg-amber-500/10 px-4 py-3 text-center text-sm text-amber-950 dark:text-amber-100">
+          This recipe is under content-rights review and is not indexed. We are rewriting or
+          licensing sourced cookbook text before full publication.
+        </div>
+      )}
       {recipe && (
         <RecipeSchema
           recipe={{

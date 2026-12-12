@@ -29,7 +29,7 @@ export function RecipeMobilePrepTabs({
   carbs,
   fats,
   safetyNotes,
-  allergenTags,
+  allergenTags: _allergenTags,
   country,
   dishName,
 }: {
@@ -46,10 +46,12 @@ export function RecipeMobilePrepTabs({
   carbs?: number | null;
   fats?: number | null;
   safetyNotes?: string | null;
+  /** @deprecated T02 — legacy tags are not displayed */
   allergenTags?: string[] | null;
   country?: string | null;
   dishName?: string | null;
 }) {
+  void _allergenTags;
   const [tab, setTab] = useState<TabId>("ingredients");
   const [checked, setChecked] = useState<Set<number>>(() => new Set());
 
@@ -75,14 +77,14 @@ export function RecipeMobilePrepTabs({
 
   return (
     <section className="md:hidden">
-      {(safetyNotes || (allergenTags && allergenTags.length > 0)) && (
-        <div className="mb-4 rounded-lg border border-amber-500/30 bg-amber-500/10 p-3 text-sm">
-          {allergenTags && allergenTags.length > 0 && (
-            <p className="mb-1 font-medium">Allergens: {allergenTags.join(", ")}</p>
-          )}
-          {safetyNotes && <p className="text-muted-foreground">{safetyNotes}</p>}
-        </div>
-      )}
+      {/* T02: hide unverified allergen_tags; always show conservative notice */}
+      <div className="mb-4 rounded-lg border border-amber-500/30 bg-amber-500/10 p-3 text-sm">
+        <p className="mb-1 font-medium">Allergen information is being verified</p>
+        <p className="text-muted-foreground">
+          Always check labels; ingredient substitutions change allergen information.
+          {safetyNotes ? ` ${safetyNotes}` : ""}
+        </p>
+      </div>
 
       <div className="sticky top-16 z-20 -mx-4 border-b bg-background/95 px-4 backdrop-blur">
         <div className="flex gap-1 py-2">

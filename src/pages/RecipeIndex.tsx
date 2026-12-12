@@ -27,6 +27,7 @@ import { LocalNameToggle, usePreferLocalNames } from "@/components/recipe/LocalN
 import { shouldIndexFacetUrl, canonicalForFacetUrl } from "@/lib/facetIndexation";
 import { countryPath, facetCountryLabel, sameCountry } from "@/lib/countryCanonical";
 import { track, EVENTS } from "@/lib/analytics";
+import { isPubliclyListable } from "@/lib/content-rights";
 
 /** Index-list recipe — steps intentionally omitted to reduce payload. */
 interface IndexRecipe {
@@ -137,7 +138,7 @@ const RecipeIndex = () => {
       const recipeRes = await supabase
         .from("recipes")
         .select(
-          "id,name,slug,country,continent,category,summary,difficulty,prep_time,cook_time,servings,tags,dietary_tags,image_url,ingredients,calories,protein,carbs,fats,dishes(original_name_native)"
+          "id,name,slug,country,continent,category,summary,difficulty,prep_time,cook_time,servings,tags,history,dietary_tags,image_url,ingredients,calories,protein,carbs,fats,dishes(original_name_native)"
         )
         .or("is_african.eq.true,continent.eq.Africa")
         .order("name", { ascending: true })
@@ -149,13 +150,16 @@ const RecipeIndex = () => {
           (
             data as unknown as Array<
               IndexRecipe & {
+                history?: string | null;
                 dishes?:
                   | { original_name_native?: string | null }
                   | { original_name_native?: string | null }[]
                   | null;
               }
             >
-          ).map((row) => {
+          )
+            .filter((row) => isPubliclyListable(row))
+            .map((row) => {
             const dish = Array.isArray(row.dishes) ? row.dishes[0] : row.dishes;
             const native = dish?.original_name_native?.trim();
             return {
@@ -210,8 +214,8 @@ const RecipeIndex = () => {
       if (except !== "category" && categoryFilter && r.category !== categoryFilter) return false;
       if (except !== "difficulty" && difficultyFilter && r.difficulty !== difficultyFilter)
         return false;
-      if (except !== "diet" && dietFilter && !(r.dietary_tags || []).includes(dietFilter))
-        return false;
+      // T02: diet facet disabled — legacy dietary_tags are unsafe to filter on
+      void dietFilter;
       if (
         except !== "time" &&
         timeFilter > 0 &&
@@ -260,7 +264,7 @@ const RecipeIndex = () => {
       countries: count("country", (r) => (r.country ? facetCountryLabel(r.country) : r.country)).slice(0, 30),
       continents: count("continent", (r) => r.continent),
       categories: count("category", (r) => r.category).slice(0, 12),
-      diets: countDiet(),
+      diets: [] as [string, number][], // T02: disabled until derived claims
       difficulties: count("difficulty", (r) => r.difficulty),
     };
   }, [recipes, params, queryExpansion]);
@@ -279,7 +283,7 @@ const RecipeIndex = () => {
       if (continent && r.continent !== continent) return false;
       if (category && r.category !== category) return false;
       if (difficulty && r.difficulty !== difficulty) return false;
-      if (diet && !(r.dietary_tags || []).includes(diet)) return false;
+      void diet; // T02: ignore legacy diet query param
       if (time > 0 && (r.prep_time || 0) + (r.cook_time || 0) > time) return false;
       if (queryExpansion.normalized && !recipeMatchesExpanded(r, queryExpansion)) return false;
       if (ingredient && !recipeHasIngredient(r, ingredient)) return false;
@@ -529,7 +533,7 @@ const RecipeIndex = () => {
                       const heading = preferLocal && local ? local : r.name;
                       const gloss = preferLocal && local ? r.name : local;
                       const matchNote = explainRecipeMatch(r, queryExpansion);
-                      const dietBadges = (r.dietary_tags || []).filter(Boolean).slice(0, 2);
+                      // T02: never show legacy dietary_tags as fact badges
                       return (
                         <Link
                           key={r.id}
@@ -583,19 +587,6 @@ const RecipeIndex = () => {
                                   </span>
                                 )}
                               </div>
-                              {dietBadges.length > 0 && (
-                                <div className="flex flex-wrap gap-1 mb-2">
-                                  {dietBadges.map((d) => (
-                                    <Badge
-                                      key={d}
-                                      variant="outline"
-                                      className="text-[10px] px-1.5 py-0"
-                                    >
-                                      {d}
-                                    </Badge>
-                                  ))}
-                                </div>
-                              )}
                               {r.calories ? (
                                 <NutritionBadge
                                   calories={Math.round(r.calories)}
