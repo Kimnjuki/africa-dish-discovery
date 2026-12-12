@@ -73,6 +73,9 @@ import {
 import { useOfflinePantrySync } from "@/hooks/useOfflinePantrySync";
 import { usePWA } from "@/hooks/usePWA";
 
+/** Local-only pantry owner when the visitor is not signed in. */
+const GUEST_PANTRY_ID = "guest-local";
+
 const PantryDashboard = () => {
   const [pantryItems, setPantryItems] = useState<PantryItemWithExpiry[]>([]);
   const [newIngredient, setNewIngredient] = useState("");
@@ -102,16 +105,23 @@ const PantryDashboard = () => {
 
   useOfflinePantrySync(user?.id);
 
+  const pantryOwnerId = user?.id ?? GUEST_PANTRY_ID;
+  const isGuest = !user;
+
   useEffect(() => {
     checkAuth();
   }, []);
 
   useEffect(() => {
     if (user) {
-      loadPantryItems();
-      loadHouseholdPantry();
+      void migrateGuestPantryIfNeeded(user.id).then(() => {
+        loadPantryItems();
+        loadHouseholdPantry();
+      });
+    } else if (!loading) {
+      loadGuestPantry();
     }
-  }, [user]);
+  }, [user, loading]);
 
   const checkAuth = async () => {
     const { data: { session } } = await supabase.auth.getSession();
@@ -123,8 +133,41 @@ const PantryDashboard = () => {
     savePantrySnapshot(userId, items);
   };
 
+  const loadGuestPantry = () => {
+    const snap = getPantrySnapshot(GUEST_PANTRY_ID);
+    setPantryItems((snap?.items as PantryItemWithExpiry[]) || []);
+    setUsingOfflineSnapshot(Boolean(snap?.items?.length));
+  };
+
+  /** One-time: push guest-local items into the signed-in cloud pantry. */
+  const migrateGuestPantryIfNeeded = async (userId: string) => {
+    const guest = getPantrySnapshot(GUEST_PANTRY_ID);
+    if (!guest?.items?.length || isBrowserOffline()) return;
+    try {
+      const rows = guest.items
+        .filter((i) => i.ingredient_name)
+        .map((i) => ({
+          ingredient_name: i.ingredient_name,
+          user_id: userId,
+          quantity: i.quantity || 1,
+          unit: i.unit || "piece",
+          expires_at: i.expires_at || null,
+        }));
+      if (!rows.length) return;
+      const { error } = await supabase.from("pantry_items").insert(rows);
+      if (error) throw error;
+      savePantrySnapshot(GUEST_PANTRY_ID, []);
+      toast.success(`Saved ${rows.length} guest pantry item${rows.length === 1 ? "" : "s"} to your account`);
+    } catch (error) {
+      console.error("Guest pantry migrate failed:", error);
+    }
+  };
+
   const loadPantryItems = async () => {
-    if (!user) return;
+    if (!user) {
+      loadGuestPantry();
+      return;
+    }
 
     if (isBrowserOffline()) {
       const snap = getPantrySnapshot(user.id);
@@ -196,22 +239,25 @@ const PantryDashboard = () => {
 
   const addIngredient = async (name?: string, quantity?: number, unit?: string) => {
     const ingredientName = name || newIngredient.trim();
-    if (!ingredientName || !user) return;
+    if (!ingredientName) return;
 
     const parts = splitPantryInput(ingredientName);
+    const useLocalOnly = isGuest || isBrowserOffline();
 
-    if (isBrowserOffline()) {
+    if (useLocalOnly) {
       const localItems: PantryItemWithExpiry[] = parts.map((part, i) => {
         const localId = `local_${Date.now()}_${i}_${Math.random().toString(36).slice(2, 6)}`;
-        enqueuePantryOp({
-          type: "insert",
-          localId,
-          payload: {
-            ingredient_name: part,
-            quantity: quantity || 1,
-            unit: unit || "piece",
-          },
-        });
+        if (user && isBrowserOffline()) {
+          enqueuePantryOp({
+            type: "insert",
+            localId,
+            payload: {
+              ingredient_name: part,
+              quantity: quantity || 1,
+              unit: unit || "piece",
+            },
+          });
+        }
         return {
           id: localId,
           ingredient_name: part,
@@ -221,12 +267,12 @@ const PantryDashboard = () => {
       });
       const next = [...localItems, ...pantryItems];
       setPantryItems(next);
-      persistSnapshot(next, user.id);
+      persistSnapshot(next, pantryOwnerId);
       if (!name) setNewIngredient("");
       toast.success(
         parts.length > 1
-          ? `Queued ${parts.length} ingredients (offline)`
-          : `Queued ${parts[0]} (offline)`
+          ? `Added ${parts.length} ingredients${isGuest ? "" : " (offline)"}`
+          : `Added ${parts[0]}${isGuest ? "" : " (offline)"}`
       );
       return;
     }
@@ -234,7 +280,7 @@ const PantryDashboard = () => {
     try {
       const rows = parts.map((part) => ({
         ingredient_name: part,
-        user_id: user.id,
+        user_id: user!.id,
         quantity: quantity || 1,
         unit: unit || "piece",
       }));
@@ -269,14 +315,14 @@ const PantryDashboard = () => {
   };
 
   const removeIngredient = async (id: string) => {
-    if (!user) return;
-
-    if (isBrowserOffline()) {
-      enqueuePantryOp({ type: "delete", payload: { id } });
+    if (isGuest || isBrowserOffline()) {
+      if (user && isBrowserOffline()) {
+        enqueuePantryOp({ type: "delete", payload: { id } });
+      }
       const next = pantryItems.filter((item) => item.id !== id);
       setPantryItems(next);
-      persistSnapshot(next, user.id);
-      toast.success("Removed offline — will sync later");
+      persistSnapshot(next, pantryOwnerId);
+      toast.success(isGuest ? "Removed from pantry" : "Removed offline — will sync later");
       return;
     }
 
@@ -296,19 +342,19 @@ const PantryDashboard = () => {
   };
 
   const updateExpiry = async (id: string, expiresAt: string) => {
-    if (!user) return;
-
-    if (isBrowserOffline()) {
-      enqueuePantryOp({
-        type: "update",
-        payload: { id, expires_at: expiresAt },
-      });
+    if (isGuest || isBrowserOffline()) {
+      if (user && isBrowserOffline()) {
+        enqueuePantryOp({
+          type: "update",
+          payload: { id, expires_at: expiresAt },
+        });
+      }
       const next = pantryItems.map((item) =>
         item.id === id ? { ...item, expires_at: expiresAt } : item
       );
       setPantryItems(next);
-      persistSnapshot(next, user.id);
-      toast.success("Expiry queued offline");
+      persistSnapshot(next, pantryOwnerId);
+      toast.success(isGuest ? "Updated expiry date" : "Expiry queued offline");
       return;
     }
 
@@ -338,7 +384,7 @@ const PantryDashboard = () => {
   };
 
   const saveItemEdit = async () => {
-    if (!editingItem || !user) return;
+    if (!editingItem) return;
 
     const patch = {
       ingredient_name: editForm.name,
@@ -347,18 +393,20 @@ const PantryDashboard = () => {
       expires_at: editForm.expires_at || null,
     };
 
-    if (isBrowserOffline()) {
-      enqueuePantryOp({
-        type: "update",
-        payload: { id: editingItem.id, ...patch },
-      });
+    if (isGuest || isBrowserOffline()) {
+      if (user && isBrowserOffline()) {
+        enqueuePantryOp({
+          type: "update",
+          payload: { id: editingItem.id, ...patch },
+        });
+      }
       const next = pantryItems.map((item) =>
         item.id === editingItem.id ? { ...item, ...patch } : item
       );
       setPantryItems(next);
-      persistSnapshot(next, user.id);
+      persistSnapshot(next, pantryOwnerId);
       setEditingItem(null);
-      toast.success("Update queued offline");
+      toast.success(isGuest ? "Item updated" : "Update queued offline");
       return;
     }
     
@@ -595,7 +643,12 @@ const PantryDashboard = () => {
   }, [pantryItems, pantryConstraints]);
 
   const addToShoppingList = async (ingredients: string[]) => {
-    if (!user) return;
+    if (!user) {
+      toast.info("Sign in to save a shopping list across devices", {
+        action: { label: "Sign In", onClick: () => { window.location.href = "/auth"; } },
+      });
+      return;
+    }
 
     try {
       const itemsToAdd = ingredients.map(ingredient => ({
@@ -648,26 +701,20 @@ const PantryDashboard = () => {
     );
   }
 
-  if (!user) {
-    return (
-      <Card className="max-w-md mx-auto text-center">
-        <CardContent className="p-8">
-          <Sparkles className="w-12 h-12 text-primary mx-auto mb-4" />
-          <h3 className="text-xl font-bold mb-2">AI Pantry Intelligence</h3>
-          <p className="text-muted-foreground mb-4">
-            Sign in to access smart recipe matching and ingredient substitutions.
-          </p>
-          <Button asChild>
-            <a href="/auth">Sign In</a>
-          </Button>
-        </CardContent>
-      </Card>
-    );
-  }
-
   return (
     <div className="space-y-6">
-      {(isOffline || usingOfflineSnapshot) && (
+      {isGuest && (
+        <div className="rounded-lg border border-primary/20 bg-primary/5 px-4 py-3 text-sm flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+          <p className="text-muted-foreground">
+            Trying pantry as a guest — ingredients stay on this device. Sign in to sync and unlock
+            household shopping lists.
+          </p>
+          <Button asChild size="sm" className="shrink-0">
+            <Link to="/auth">Sign in free</Link>
+          </Button>
+        </div>
+      )}
+      {(isOffline || (usingOfflineSnapshot && !isGuest)) && (
         <div className="rounded-lg border border-amber-500/30 bg-amber-500/10 px-4 py-3 text-sm text-amber-900 dark:text-amber-100">
           {isOffline
             ? "You're offline. Showing your last pantry snapshot — edits queue and sync when you reconnect."

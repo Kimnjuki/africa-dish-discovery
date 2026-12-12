@@ -72,21 +72,15 @@ export const PantryShowcase = () => {
             </div>
 
             <div className="flex flex-col sm:flex-row gap-4 pt-4">
-              <Button
-                variant="hero"
-                size="lg"
-                type="button"
-                className="touch-manipulation hover:scale-100 active:scale-100"
-                onClick={scrollToPantryIntelligence}
-              >
-                Try Pantry Intelligence
-                <ArrowRight className="w-4 h-4 ml-2" />
+              <Button variant="hero" size="lg" asChild className="touch-manipulation">
+                <Link to="/pantry">
+                  Open pantry matcher
+                  <ArrowRight className="w-4 h-4 ml-2" />
+                </Link>
               </Button>
               
-              <Button variant="outline" size="lg" asChild>
-                <Link to="/recipes">
-                  Browse All Recipes
-                </Link>
+              <Button variant="outline" size="lg" type="button" onClick={scrollToPantryIntelligence}>
+                See how it works
               </Button>
             </div>
 

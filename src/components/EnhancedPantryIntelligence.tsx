@@ -301,12 +301,13 @@ const EnhancedPantryIntelligence = () => {
           <Card className="max-w-2xl mx-auto text-center">
             <CardContent className="p-12">
               <Sparkles className="w-16 h-16 text-primary mx-auto mb-6" />
-              <h3 className="text-2xl font-bold mb-4">Unlock Pantry Intelligence</h3>
+              <h3 className="text-2xl font-bold mb-4">Try pantry matching free</h3>
               <p className="text-muted-foreground mb-6">
-                Sign in to access your smart pantry management, recipe matching, and shopping list features.
+                Add ingredients and match African recipes you can cook now — no account needed to
+                start. Sign in later to sync across devices.
               </p>
               <Button variant="hero" size="lg" asChild>
-                <a href="/auth">Sign In to Continue</a>
+                <a href="/pantry">Open pantry matcher</a>
               </Button>
             </CardContent>
           </Card>

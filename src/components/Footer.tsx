@@ -58,6 +58,9 @@ const Footer = () => {
               <Link to="/african-ingredients" className="block text-sm text-background/80 hover:text-primary transition-colors">
                 Ingredients &amp; swaps
               </Link>
+              <Link to="/pantry" className="block text-sm text-background/80 hover:text-primary transition-colors">
+                Pantry matcher
+              </Link>
             </div>
           </div>
 

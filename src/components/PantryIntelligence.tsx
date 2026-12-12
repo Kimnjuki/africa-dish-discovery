@@ -205,10 +205,10 @@ const PantryIntelligence = () => {
             </CardHeader>
             <CardContent>
               <p className="text-muted-foreground mb-4">
-                Sign in to get personalized recipe suggestions based on your pantry ingredients.
+                Match African recipes to ingredients you already have — try free without signing in.
               </p>
-              <Button variant="hero" onClick={() => supabase.auth.signInWithOAuth({ provider: 'google' })}>
-                Sign In to Get Started
+              <Button variant="hero" asChild>
+                <a href="/pantry">Open pantry matcher</a>
               </Button>
             </CardContent>
           </Card>

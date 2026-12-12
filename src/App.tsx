@@ -123,7 +123,7 @@ const App = () => (
               <Route path="/meal-planner" element={<RequireAuth><MealPlanner /></RequireAuth>} />
               <Route path="/meal-planner-calendar" element={<RequireAuth><MealPlannerCalendar /></RequireAuth>} />
               <Route path="/recipe-comparison" element={<RequireAuth><RecipeComparison /></RequireAuth>} />
-              <Route path="/pantry" element={<RequireAuth><Pantry /></RequireAuth>} />
+              <Route path="/pantry" element={<Pantry />} />
               <Route path="/my-list" element={<RequireAuth><MyList /></RequireAuth>} />
               <Route path="/household" element={<RequireAuth><Household /></RequireAuth>} />
               <Route path="/submit-recipe" element={<RequireAuth><SubmitRecipe /></RequireAuth>} />

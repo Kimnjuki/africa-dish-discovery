@@ -8,11 +8,10 @@ const Pantry = () => {
   return (
     <div className="min-h-screen">
       <PageMeta
-        title="Smart Pantry Intelligence | AI Recipe Matching | LadhaQuest"
-        description="AI-powered pantry management for African cooking. Get personalized recipe suggestions based on your ingredients, smart substitutions, and reduce food waste."
-        keywords="pantry management, recipe matching, ingredient substitution, african cooking, smart kitchen, meal planning, food waste reduction"
+        title="Pantry Matcher | Cook From What You Have | LadhaQuest"
+        description="Add the African ingredients you have and instantly match recipes you can cook now — free to try, no sign-in required. Smart substitutions for diaspora kitchens."
+        keywords="pantry matcher, cook from ingredients, african recipe matching, ingredient substitution, african cooking, meal ideas from pantry"
         canonical="https://www.ladhaquest.com/pantry"
-        noIndex
       />
 
       <Navigation />
@@ -26,11 +25,11 @@ const Pantry = () => {
           <div className="absolute inset-0 bg-gradient-to-br from-black/70 via-black/50 to-primary/20" />
           <div className="container mx-auto px-6 text-center relative z-10">
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-4">
-              AI Pantry Intelligence
+              Cook from your pantry
             </h1>
             <p className="text-lg md:text-xl text-white/90 max-w-2xl mx-auto">
-              Transform your ingredients into delicious African dishes with AI-powered 
-              recipe matching and smart substitution suggestions.
+              List what you have — match African recipes you can make now. Try free without an
+              account; sign in later to sync across devices.
             </p>
           </div>
         </section>
