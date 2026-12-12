@@ -21,6 +21,7 @@
     "test:import": "node --experimental-strip-types scripts/test-recipe-import.ts",
     "test:pantry-cookability": "node --experimental-strip-types scripts/test-pantry-cookability.ts",
     "test:diet-claims": "node --experimental-strip-types scripts/test-diet-claims.ts",
+    "test:countries": "node --experimental-strip-types scripts/test-countries.ts",
     "test:unit-conversion": "node --experimental-strip-types scripts/test-unit-conversion.ts",
     "test:pantry-experiment": "node --experimental-strip-types scripts/test-pantry-experiment.ts",
     "sitemap": "node scripts/generate-sitemaps.mjs",

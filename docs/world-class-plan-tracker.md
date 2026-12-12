@@ -9,7 +9,7 @@ Source: implementation plan JSON (2026-12-13). Rules: one task at a time in `exe
 | T00 | partial | Baseline + REST probe done; live pg_dump/staging still need DATABASE_URL + Docker |
 | T01 | in_progress | App/sitemap quarantine live; DB migration written (apply on staging when URI available). D2 default = quarantine |
 | T02 | in_progress | UI hotfix + diet-claims helper + tests shipped; DB migration written for staging |
-| T10 | todo | Needs T00 |
+| T10 | in_progress | Migration + `lib/countries.ts` ready; apply blocked on DATABASE_URL |
 | T11 | todo | Needs T01, T10; decision D1 |
 | T12 | todo | Needs T00; decision D3 |
 | T13 | todo | Needs T10 |
