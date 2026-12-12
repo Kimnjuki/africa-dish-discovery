@@ -6,8 +6,9 @@
   "scripts": {
     "dev": "vite",
     "prebuild": "node scripts/generate-sitemaps.mjs || true",
-    "build": "vite build && (node scripts/prerender-seo.mjs || true) && node scripts/mirror-ascii-recipe-shells.mjs && node scripts/sync-shell-asset-hashes.mjs",
+    "build": "vite build && (node scripts/prerender-seo.mjs || true) && node scripts/mirror-ascii-recipe-shells.mjs && node scripts/sync-shell-asset-hashes.mjs && node scripts/patch-shell-meta-from-overrides.mjs",
     "seo:sync-assets": "node scripts/sync-shell-asset-hashes.mjs",
+    "seo:patch-meta": "node scripts/patch-shell-meta-from-overrides.mjs",
     "build:dev": "vite build --mode development",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit -p tsconfig.app.json",

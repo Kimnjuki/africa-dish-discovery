@@ -18,7 +18,7 @@ RUN npm config set registry https://registry.npmjs.org \
 COPY . .
 
 # Bump to force a clean builder layer when SEO shells must refresh.
-ARG LQ_SEO_BUILD_ID=2026-12-13-siteone-asset-hash-sync-v20
+ARG LQ_SEO_BUILD_ID=2026-12-13-siteone-crawl-gaps-v21
 RUN echo "lq-seo-build=${LQ_SEO_BUILD_ID}"
 
 # Optional: pass these as Coolify build-time args to refresh sitemaps/prerender.
@@ -54,8 +54,8 @@ COPY --from=builder /app/dist /usr/share/nginx/html
 COPY --from=builder /app/public/recipe /usr/share/nginx/seo-root/recipe
 COPY --from=builder /app/public/country /usr/share/nginx/seo-root/country
 COPY --from=builder /app/public/dish /usr/share/nginx/seo-root/dish
-RUN printf '%s\n' "lq-seo-build=2026-12-13-siteone-asset-hash-sync-v20" > /usr/share/nginx/html/version.txt \
- && printf '%s\n' "lq-seo-build=2026-12-13-siteone-asset-hash-sync-v20" > /usr/share/nginx/seo-root/version.txt
+RUN printf '%s\n' "lq-seo-build=2026-12-13-siteone-crawl-gaps-v21" > /usr/share/nginx/html/version.txt \
+ && printf '%s\n' "lq-seo-build=2026-12-13-siteone-crawl-gaps-v21" > /usr/share/nginx/seo-root/version.txt
 
 EXPOSE 80
 

@@ -1,0 +1,82 @@
+/**
+ * Patch public/dist recipe SEO shells' title + meta description from RECIPE_SEO_OVERRIDES.
+ * Crawlers read shells; SPA also uses overrides at runtime.
+ *
+ * node scripts/patch-shell-meta-from-overrides.mjs
+ */
+import { existsSync, readFileSync, writeFileSync } from "node:fs";
+import { resolve, dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+import { RECIPE_SEO_OVERRIDES } from "../src/lib/recipeSeoOverrides.mjs";
+
+const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
+
+function escapeHtml(s) {
+  return String(s || "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+function patchHtml(html, title, description) {
+  const t = escapeHtml(title);
+  const d = escapeHtml(description);
+  let out = html;
+
+  out = out.replace(/<title>[^<]*<\/title>/i, `<title>${t}</title>`);
+  out = out.replace(
+    /<meta\s+name="description"\s+content="[^"]*"\s*\/?>/i,
+    `<meta name="description" content="${d}" />`
+  );
+  out = out.replace(
+    /<meta\s+property="og:title"\s+content="[^"]*"\s*\/?>/i,
+    `<meta property="og:title" content="${t}" />`
+  );
+  out = out.replace(
+    /<meta\s+property="og:description"\s+content="[^"]*"\s*\/?>/i,
+    `<meta property="og:description" content="${d}" />`
+  );
+  out = out.replace(
+    /<meta\s+name="twitter:title"\s+content="[^"]*"\s*\/?>/i,
+    `<meta name="twitter:title" content="${t}" />`
+  );
+  out = out.replace(
+    /<meta\s+name="twitter:description"\s+content="[^"]*"\s*\/?>/i,
+    `<meta name="twitter:description" content="${d}" />`
+  );
+
+  // JSON-LD Recipe name + description (first occurrences in schema blob)
+  out = out.replace(
+    /("name"\s*:\s*")(?:\\.|[^"\\])*(")/,
+    `$1${JSON.stringify(title).slice(1, -1)}$2`
+  );
+  out = out.replace(
+    /("description"\s*:\s*")(?:\\.|[^"\\])*(")/,
+    `$1${JSON.stringify(description).slice(1, -1)}$2`
+  );
+
+  return out;
+}
+
+let updated = 0;
+let missing = 0;
+
+for (const [slug, seo] of Object.entries(RECIPE_SEO_OVERRIDES)) {
+  if (!seo?.title || !seo?.description) continue;
+  for (const base of ["public", "dist"]) {
+    const file = join(root, base, "recipe", slug, "index.html");
+    if (!existsSync(file)) {
+      if (base === "public") missing += 1;
+      continue;
+    }
+    const before = readFileSync(file, "utf8");
+    const after = patchHtml(before, seo.title, seo.description);
+    if (after !== before) {
+      writeFileSync(file, after);
+      updated += 1;
+    }
+  }
+}
+
+console.log(`Patched ${updated} shell files (${missing} override slugs lack public shells)`);

@@ -74,7 +74,7 @@ Traditional accompaniments include fried plantains, coleslaw, grilled chicken, o
   },
   {
     id: 2,
-    title: "Ethiopian Doro Wat: The Ultimate Spicy Chicken Stew Recipe",
+    title: "Ethiopian Doro Wat: Spicy Chicken Stew Recipe",
     slug: "ethiopian-doro-wat-recipe",
     excerpt: "Learn to make Ethiopia's national dish - Doro Wat. This rich, spicy chicken stew is perfect served with injera bread for an authentic experience.",
     content: `Doro Wat holds a special place in Ethiopian cuisine as the country's most revered dish, traditionally prepared for holidays, weddings, and religious celebrations. This deeply flavored chicken stew, enriched with berbere spice and clarified spiced butter called niter kibbeh, represents the pinnacle of Ethiopian culinary artistry.

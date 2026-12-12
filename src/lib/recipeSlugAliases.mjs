@@ -296,6 +296,14 @@ export const EXTRA_RECIPE_ALIAS_PAIRS = [
   ["chikwanga-drc", "kwanga-drc"],
   ["brukutu-nigeria", "burukutu-nigeria"],
   // bissap-juice-senegal already in WAVE2_RECIPE_ALIAS_PAIRS — do not duplicate
+  // SiteOne Dec 12: duplicate titles / near-dupes → single winners
+  ["abacha-ng", "abacha-african-salad-nigeria"],
+  ["abacha-nigeria", "abacha-african-salad-nigeria"],
+  ["chikanda-zambia-african-polony", "chikanda-zambia"],
+  ["injera-with-doro-wat", "injera-doro-wat"],
+  ["kitfo-gurage-ethiopian", "kitfo-ethiopia"],
+  ["palava-sauce-liberia-ghana", "palava-sauce-liberia"],
+  ["poulet-au-nyembwe-gabon-gabon", "nyembwe-chicken-gabon"],
 ];
 
 /**

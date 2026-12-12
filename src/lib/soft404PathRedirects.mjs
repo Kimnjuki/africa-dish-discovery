@@ -238,6 +238,22 @@ export const SOFT404_PATH_REDIRECTS = [
   ["/story/chibwabwa-zambia", "/recipe/chibwabwa-zambia"],
   ["/dish/garri-nigeria", "/recipe/eba-nigeria"],
   ["/story/garri-nigeria", "/recipe/eba-nigeria"],
+
+  // SiteOne Dec 12 duplicate-title consolidations
+  ["/recipe/abacha-ng", "/recipe/abacha-african-salad-nigeria"],
+  ["/dish/abacha-ng", "/recipe/abacha-african-salad-nigeria"],
+  ["/recipe/abacha-nigeria", "/recipe/abacha-african-salad-nigeria"],
+  ["/dish/abacha-nigeria", "/recipe/abacha-african-salad-nigeria"],
+  ["/recipe/chikanda-zambia-african-polony", "/recipe/chikanda-zambia"],
+  ["/dish/chikanda-zambia-african-polony", "/recipe/chikanda-zambia"],
+  ["/recipe/injera-with-doro-wat", "/recipe/injera-doro-wat"],
+  ["/dish/injera-with-doro-wat", "/recipe/injera-doro-wat"],
+  ["/recipe/kitfo-gurage-ethiopian", "/recipe/kitfo-ethiopia"],
+  ["/dish/kitfo-gurage-ethiopian", "/recipe/kitfo-ethiopia"],
+  ["/recipe/palava-sauce-liberia-ghana", "/recipe/palava-sauce-liberia"],
+  ["/dish/palava-sauce-liberia-ghana", "/recipe/palava-sauce-liberia"],
+  ["/recipe/poulet-au-nyembwe-gabon-gabon", "/recipe/nyembwe-chicken-gabon"],
+  ["/dish/poulet-au-nyembwe-gabon-gabon", "/recipe/nyembwe-chicken-gabon"],
 ];
 
 /**

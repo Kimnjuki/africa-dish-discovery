@@ -502,6 +502,208 @@ export const RECIPE_SEO_OVERRIDES = {
     description:
       "Sierra Leonean cassava leaf stew (plasas): ground leaves with peanut or palm oil. Method and side ideas.",
   },
+
+  // --- SiteOne crawl Dec 12: thin meta + unique winners ---
+  "abacha-african-salad-nigeria": {
+    title: "Abacha Recipe — Nigerian African Salad",
+    description:
+      "How to make Nigerian abacha (African salad): dried cassava, ugba, palm oil, and garden egg. No-cook method and tips.",
+  },
+  "chikanda-zambia": {
+    title: "Chikanda Recipe — Zambian Orchid Tuber Cake",
+    description:
+      "Zambian chikanda (African polony): orchid tubers steamed into a firm cake. Ingredients, method, and serving ideas.",
+  },
+  "injera-doro-wat": {
+    title: "Injera with Doro Wat Recipe — Ethiopia",
+    description:
+      "Ethiopian injera with doro wat: berbere chicken stew on spongy teff flatbread. How to plate and eat the classic combo.",
+  },
+  "kitfo-ethiopia": {
+    title: "Kitfo Recipe — Ethiopian Gurage Steak Tartare",
+    description:
+      "How to make Ethiopian kitfo (ክትፎ): minced beef with mitmita and niter kibbeh. Serving with injera and ayib.",
+  },
+  "palava-sauce-liberia": {
+    title: "Palava Sauce Recipe — Liberian Leafy Stew",
+    description:
+      "Liberian palava sauce: leafy greens stew with palm oil and meat or fish. Ingredients, simmer method, and rice pairing.",
+  },
+  "nyembwe-chicken-gabon": {
+    title: "Nyembwe Chicken Recipe — Gabonese Palm Cream",
+    description:
+      "Gabon’s poulet nyembwe: chicken in rich palm-cream sauce. Ingredients, cook time, and what to serve alongside.",
+  },
+  "mbatata-sweet-potato-cookies-malawi": {
+    title: "Mbatata Recipe — Malawian Sweet Potato Cookies",
+    description:
+      "How to bake Malawian mbatata cookies: sweet potato dough for tea time. Ingredients, bake method, and storage tips.",
+  },
+  "palm-butter-soup-liberia-liberia": {
+    title: "Palm Butter Soup Recipe — Liberian Gbanga",
+    description:
+      "Liberian palm butter soup (gbanga): rich palm-fruit stew with meat or fish. Step-by-step method and rice pairing.",
+  },
+  "check-rice-liberia": {
+    title: "Check Rice Recipe — Liberian Greens Rice",
+    description:
+      "Liberian check rice: rice cooked with greens and palm oil. Ingredients, one-pot method, and everyday serving tips.",
+  },
+  "pweza-wa-nazi-octopus-zanzibar": {
+    title: "Pweza wa Nazi Recipe — Zanzibar Octopus",
+    description:
+      "Zanzibar pweza wa nazi: octopus simmered in coconut sauce. Coastal Swahili method, spices, and rice pairing.",
+  },
+  "boisson-gingembre-gabon": {
+    title: "Boisson Gingembre Recipe — Gabonese Ginger Drink",
+    description:
+      "Gabonese ginger drink (boisson gingembre): spicy fresh ginger refreshment. How to brew, sweeten, and chill.",
+  },
+  "githeri-kenya": {
+    title: "Githeri Recipe — Kenyan Beans and Maize",
+    description:
+      "How to cook Kenyan githeri: maize and beans one-pot stew. Ingredients, simmer method, and everyday sides.",
+  },
+  "ifisashi-peanut-greens-zambia": {
+    title: "Ifisashi Recipe — Zambian Peanut Greens",
+    description:
+      "Zambian ifisashi: leafy greens in groundnut sauce. Vegan relish method and how to serve with nshima.",
+  },
+  "cachupa-rica-cape-verde": {
+    title: "Cachupa Rica Recipe — Cape Verde Feast Stew",
+    description:
+      "Cape Verdean cachupa rica: corn, beans, and meat feast stew. Slow-cook method and how it differs from pobre.",
+  },
+  "chambo-ya-kuuka-malawi": {
+    title: "Chambo ya Kuuka Recipe — Lake Malawi Fish",
+    description:
+      "Malawian chambo ya kuuka: Lake Malawi fish prepared traditionally. Ingredients, cook method, and nsima pairing.",
+  },
+  "kajaik-sudani-sudan": {
+    title: "Kajaik Recipe — Sudanese Dried Nile Fish",
+    description:
+      "Sudanese kajaik (كاجيك): dried Nile-fish stew. How to rehydrate, season, and serve with asida or kissra.",
+  },
+  "kittelly-liberia": {
+    title: "Kittelly Recipe — Liberian Sesame Cassava Cakes",
+    description:
+      "Liberian kittelly: sesame and cassava cakes. Ingredients, shaping tips, and when families serve them.",
+  },
+  "romazava-madagascar": {
+    title: "Romazava Recipe — Malagasy Greens Broth",
+    description:
+      "Malagasy romazava: light meat-and-greens broth. Ingredients, simmer method, and classic rice pairing.",
+  },
+  "salatat-aswad-sudan": {
+    title: "Salatat Aswad Recipe — Sudanese Eggplant Salad",
+    description:
+      "Sudanese salatat aswad (سلطة أسود): smoky mashed eggplant salad. Ingredients, char method, and mezze tips.",
+  },
+  "bamiya-bil-lahma-sudani-sudan": {
+    title: "Bamiya bil-Lahma Recipe — Sudanese Okra Stew",
+    description:
+      "Sudanese bamiya with beef: okra tomato stew. Ingredients, simmer method, and what to serve with asida.",
+  },
+  "country-chop-liberia": {
+    title: "Country Chop Recipe — Liberian Palm-Oil Rice",
+    description:
+      "Liberian country chop: one-pot palm-oil rice with vegetables and meat. Everyday method and seasoning tips.",
+  },
+  "odika-sauce-gabon": {
+    title: "Odika Sauce Recipe — Gabonese Wild Mango Seed",
+    description:
+      "Gabonese odika sauce from wild mango seeds: thick, nutty stew base. How to cook and serve with staples.",
+  },
+  "shorbat-adas-sudani-sudan": {
+    title: "Shorbat Adas Recipe — Sudanese Lentil Soup",
+    description:
+      "Sudanese shorbat adas: cumin red-lentil soup. Ingredients, blend-or-chunky method, and lemon finish.",
+  },
+  "firfir-chechebsa-ethiopia-eritrea": {
+    title: "Firfir (Chechebsa) Recipe — Ethiopian Breakfast",
+    description:
+      "Ethiopian firfir / chechebsa: torn injera or bread in spiced butter sauce. Quick breakfast method and tips.",
+  },
+  "atanga-et-manioc-gabon": {
+    title: "Atanga et Manioc Recipe — Gabon Safou Plum",
+    description:
+      "Gabonese atanga (safou) with cassava: how to soften the plum and serve with boiled manioc.",
+  },
+  "ayamase-ofada-green-stew-nigeria": {
+    title: "Ayamase Recipe — Nigerian Ofada Green Stew",
+    description:
+      "Nigerian ayamase (ofada stew): green pepper sauce for ofada rice. Ingredients, blend method, and heat tips.",
+  },
+  "biriyani-ya-pwani-kenya-coast": {
+    title: "Biriyani ya Pwani Recipe — Kenyan Coastal Rice",
+    description:
+      "Kenyan coastal biryani (biriyani ya pwani): festive spiced rice with meat. Layering method and serving tips.",
+  },
+  "nshima-kapenta-zambia-zimbabwe": {
+    title: "Nshima with Kapenta Recipe — Zambia",
+    description:
+      "Zambian nshima with kapenta: maize porridge plus dried small fish relish. How to cook both components.",
+  },
+  "akara-beans-fritters-west-africa": {
+    title: "Akara Fritters Recipe — West African Bean Cakes",
+    description:
+      "West African akara: deep-fried black-eyed pea fritters. Batter tips, frying method, and pap pairing.",
+  },
+  "lasary-voatabia-madagascar": {
+    title: "Lasary Voatabia Recipe — Malagasy Tomato Relish",
+    description:
+      "Malagasy lasary voatabia: sharp tomato salad relish. Ingredients, quick method, and what it accompanies.",
+  },
+  "mkhuto-malawi": {
+    title: "Mkhuto Recipe — Malawian Bean Pumpkin Leaves",
+    description:
+      "Malawian mkhuto (mkhwani): beans with pumpkin leaves. Ingredients, simmer method, and nsima pairing.",
+  },
+  "torbojee-liberia": {
+    title: "Torbojee Recipe — Liberian Cassava-Leaf Stew",
+    description:
+      "Liberian torbojee: beef and cassava-leaf stew. Ingredients, cook time, and how to serve with rice.",
+  },
+  "ingoho-luhya-chicken-kenya": {
+    title: "Ingoho Recipe — Luhya Village Chicken Kenya",
+    description:
+      "Kenyan Luhya ingoho: celebratory village chicken stew. Seasoning, simmer method, and ugali pairing.",
+  },
+  "kaimati-mahamri-breakfast-kenya-tanzania": {
+    title: "Kaimati & Mahamri Recipe — Coastal Breakfast",
+    description:
+      "East African kaimati and mahamri: sweet spiced fried dough for tea. Dough tips and coastal serving ideas.",
+  },
+  "ravitoto-sy-henakisoa-madagascar": {
+    title: "Ravitoto sy Henakisoa Recipe — Madagascar",
+    description:
+      "Malagasy ravitoto with pork: cassava leaves and henakisoa. Rustic simmer method and rice pairing.",
+  },
+  "fufu-and-soup-liberian-liberia": {
+    title: "Liberian Fufu and Soup Recipe",
+    description:
+      "Liberian fufu with pepper soup: cassava swallow plus spicy broth. Dough tips and classic soup pairings.",
+  },
+  sambos: {
+    title: "Sambos Recipe — Malagasy Meat Samosas",
+    description:
+      "Malagasy sambos: crisp triangular meat pastries. Filling, fold method, and frying tips for parties.",
+  },
+  "aprapransa-ghana": {
+    title: "Aprapransa Recipe — Ga Palm-Nut Toasties",
+    description:
+      "Ghanaian aprapransa: Ga heritage dish with palm nut and toasted corn. Smoky method and serving tips.",
+  },
+  "fatta-sudaniyya-sudan": {
+    title: "Fatta Sudaniyya Recipe — Sudanese Lamb Bread",
+    description:
+      "Sudanese fatta: layered bread, lamb, and yogurt. Assembly method and feast-day serving ideas.",
+  },
+  "umm-ali-sudani-sudan": {
+    title: "Umm Ali Sudani Recipe — Sudanese Bread Pudding",
+    description:
+      "Sudanese umm ali: peanut-scented milk bread pudding. Bake method, toppings, and how it differs from Egyptian.",
+  },
 };
 
 /** Dish encyclopedia pages — keep definitional so they don't steal recipe CTR. */
