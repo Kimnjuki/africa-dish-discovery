@@ -295,7 +295,7 @@ export const EXTRA_RECIPE_ALIAS_PAIRS = [
   ["kwanga-dr-congo", "kwanga-drc"],
   ["chikwanga-drc", "kwanga-drc"],
   ["brukutu-nigeria", "burukutu-nigeria"],
-  ["bissap-juice-senegal", "bissap-senegal"],
+  // bissap-juice-senegal already in WAVE2_RECIPE_ALIAS_PAIRS — do not duplicate
 ];
 
 /**
@@ -379,10 +379,11 @@ export function recipeAliasRedirectTarget(slug) {
   return loserToWinner.get(s) || null;
 }
 
-/** Nginx map lines: /recipe/loser → /recipe/winner */
+/** Nginx map lines: /recipe/loser → /recipe/winner (deduped; last winner wins). */
 export function listRecipeAliasRedirectPaths() {
-  return RECIPE_ALIAS_PAIRS.map(([loser, winner]) => [
-    `/recipe/${loser}`,
-    `/recipe/${winner}`,
-  ]);
+  const byFrom = new Map();
+  for (const [loser, winner] of RECIPE_ALIAS_PAIRS) {
+    byFrom.set(`/recipe/${loser}`, `/recipe/${winner}`);
+  }
+  return [...byFrom.entries()];
 }

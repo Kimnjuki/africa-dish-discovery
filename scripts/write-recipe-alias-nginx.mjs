@@ -16,7 +16,14 @@ if (!existsSync(nginxPath)) {
 
 const start = "# BEGIN_AUTO_RECIPE_ALIAS_REDIRECTS";
 const end = "# END_AUTO_RECIPE_ALIAS_REDIRECTS";
-const lines = listRecipeAliasRedirectPaths()
+const paths = listRecipeAliasRedirectPaths();
+const unique = new Map(paths);
+if (unique.size !== paths.length) {
+  console.warn(
+    `Deduped recipe alias paths: ${paths.length} → ${unique.size}`
+  );
+}
+const lines = [...unique.entries()]
   .sort((a, b) => a[0].localeCompare(b[0]))
   .map(([from, to]) => `    ${from}    ${to};`)
   .join("\n");
@@ -50,4 +57,4 @@ if (i >= 0 && j > i) {
 }
 
 writeFileSync(nginxPath, conf);
-console.log(`Wrote ${listRecipeAliasRedirectPaths().length} recipe alias redirects`);
+console.log(`Wrote ${unique.size} recipe alias redirects`);

@@ -217,7 +217,7 @@ export const SOFT404_PATH_REDIRECTS = [
   ["/dish/kwanga-congo", "/recipe/kwanga-drc"],
   ["/recipe/chikwanga-drc", "/recipe/kwanga-drc"],
   ["/dish/chikwanga-drc", "/recipe/kwanga-drc"],
-  ["/recipe/bissap-juice-senegal", "/recipe/bissap-senegal"],
+  // /recipe/bissap-juice-senegal is owned by recipe-alias map (WAVE2) — dish only here
   ["/dish/bissap-juice-senegal", "/recipe/bissap-senegal"],
 
   // Orphan egypt-mina leftovers still earning GSC impressions with no base winner

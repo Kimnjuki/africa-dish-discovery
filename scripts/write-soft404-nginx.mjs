@@ -20,9 +20,10 @@ if (!existsSync(nginxPath)) {
 const start = "# BEGIN_SOFT404_PATH_FIXES";
 const end = "# END_SOFT404_PATH_FIXES";
 
-const redirectLines = SOFT404_PATH_REDIRECTS.map(
-  ([from, to]) => `    ${from}    ${to};`
-).join("\n");
+const redirectByFrom = new Map(SOFT404_PATH_REDIRECTS);
+const redirectLines = [...redirectByFrom.entries()]
+  .map(([from, to]) => `    ${from}    ${to};`)
+  .join("\n");
 
 const notFoundLines = SOFT404_HARD_NOT_FOUND.map((p) => `    ${p}    1;`).join("\n");
 
