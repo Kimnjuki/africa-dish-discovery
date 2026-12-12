@@ -23,10 +23,10 @@
 export const COMPARISON_GUIDES = [
   {
     path: "/guides/ugali-vs-fufu",
-    title: "Ugali vs Fufu: Taste, Texture & How to Cook Each",
+    title: "Ugali vs Fufu — What's the Difference?",
     description:
-      "Ugali is firm maize porridge; fufu is a smooth cassava swallow. Compare taste and texture, then cook both with ingredients you can find abroad.",
-    h1: "Ugali vs Fufu: Differences in Taste, Texture and How to Cook Each",
+      "Ugali vs fufu (and fufu vs ugali): firm maize porridge vs smooth cassava swallow. Taste, texture, where each is eaten, and how to cook both abroad.",
+    h1: "Ugali vs Fufu: What's the Difference in Taste, Texture and Cooking?",
     table: {
       caption: "Ugali and fufu at a glance",
       columns: ["", "Ugali", "Fufu"],

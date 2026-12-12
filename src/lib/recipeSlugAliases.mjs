@@ -37,6 +37,17 @@ export const EGYPT_MINA_ALIAS_PAIRS = [
   ["tahina-egypt-mina", "tahina"],
   ["turkey-hawawshi-egypt-mina", "turkey-hawawshi"],
   ["tzatziki-egypt-mina", "tzatziki"],
+  // Orphans with no base winner — map to closest live Egyptian recipe
+  ["mashed-dukkah-cauliflower-egypt-mina", "dukkah-flatbread"],
+  ["beef-tenderloin-kebabs-with-egyptian-pepper-sauce-egypt-mina", "classic-beef-hawawshi"],
+  ["carob-ice-cream-egypt-mina", "om-ali"],
+  ["lemon-saffron-couscous-egypt-mina", "sayadeya-rice"],
+  ["spiced-tomato-braised-lamb-shanks-egypt-mina", "classic-beef-hawawshi"],
+  ["braised-oxtails-with-potatoes-and-shaved-carrots-egypt-mina", "classic-beef-hawawshi"],
+  ["date-chutney-egypt-mina", "om-ali"],
+  ["harissa-ratatouille-egypt-mina", "salata-baladi"],
+  ["samak-singari-egypt-mina", "sayadeya-rice"],
+  ["zaatar-cured-salmon-with-tzatziki-and-salmon-roe-egypt-mina", "zaatar-cured-salmon"],
 ];
 
 /**
@@ -277,6 +288,14 @@ export const EXTRA_RECIPE_ALIAS_PAIRS = [
   ["mullah-robe", "mullah-roab-sudan"],
   ["baasto-somali-food", "baasto-somalia"],
   ["baasto-somali", "baasto-somalia"],
+  // GSC Dec 2026 near-duplicates splitting impressions
+  ["fakoye-malien-mali", "fakoye-mali"],
+  ["fufu-ghana-ghana", "fufu-ghana"],
+  ["kwanga-congo", "kwanga-drc"],
+  ["kwanga-dr-congo", "kwanga-drc"],
+  ["chikwanga-drc", "kwanga-drc"],
+  ["brukutu-nigeria", "burukutu-nigeria"],
+  ["bissap-juice-senegal", "bissap-senegal"],
 ];
 
 /**

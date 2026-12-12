@@ -13,9 +13,9 @@ import { SEO_TITLE_WAVE2_SLUGS, isSeoTitleTreatment } from "./seoTitleExperiment
 /** @type {Record<string, SeoOverride>} */
 export const RECIPE_SEO_OVERRIDES = {
   "egyptian-tarb": {
-    title: "Tarb Recipe — Egyptian Meat in Caul Fat",
+    title: "Tarb Recipe — Egyptian Food in Caul Fat",
     description:
-      "How to make Egyptian tarb (طرب): spiced minced meat roasted in caul fat. Ingredients, oven method, and Cairo serving tips.",
+      "What is Egyptian tarb (طرب)? Spiced minced meat roasted in caul fat — ingredients, oven method, and how Cairo cooks serve it.",
   },
   "feseekh-egypt": {
     title: "Feseekh Recipe — Egyptian Fermented Fish",
@@ -28,9 +28,9 @@ export const RECIPE_SEO_OVERRIDES = {
       "How to make injera at home: teff batter, fermentation time, and cooking soft spongy Ethiopian flatbread step by step.",
   },
   "jollof-rice-liberian": {
-    title: "Liberian Jollof Rice Recipe (Easy)",
+    title: "Liberian Jollof Rice Recipe (Easy One-Pot)",
     description:
-      "Authentic Liberian jollof rice recipe — tomato-rich, one-pot West African rice distinct from Nigerian or Ghanaian styles.",
+      "Authentic Liberian jollof: tomato-rich one-pot rice distinct from Nigerian and Ghanaian styles. Steps included.",
   },
   "isijingi-south-africa": {
     title: "Isijingi Recipe — Zulu Pumpkin Porridge",
@@ -60,12 +60,12 @@ export const RECIPE_SEO_OVERRIDES = {
   "aseeda-sudan": {
     title: "Aseeda Recipe — Sudanese Sorghum Porridge",
     description:
-      "How to cook Sudanese aseeda (asida): smooth sorghum or wheat porridge with mullah stew, spices, and serving tips.",
+      "Sudanese aseeda (asida) for mullah stew: smooth sorghum porridge method, ingredients, and serving tips.",
   },
   "tente-zambia": {
-    title: "Tente Mushroom Recipe — Zambia | LadhaQuest",
+    title: "Tente Mushroom Recipe — Zambian Wild Fungi",
     description:
-      "Zambian tente wild mushroom recipe — how to cook tente (not camping tents): ingredients, method, and local tips.",
+      "How to cook Zambian tente mushrooms (not camping tents): ingredients, method, and traditional relish tips.",
   },
   "matangara-namibia": {
     title: "Matangara Recipe — Namibian Dish | LadhaQuest",
@@ -93,9 +93,9 @@ export const RECIPE_SEO_OVERRIDES = {
       "Tanzanian urojo (Zanzibar mix) soup: tangy potato-based street soup with bhajias, toppings, and authentic seasoning.",
   },
   "mosutlhane-botswana": {
-    title: "Mosutlhane Recipe — Botswana | LadhaQuest",
+    title: "Mosutlhane Recipe — Botswana Dish in English",
     description:
-      "How to make Botswanan mosutlhane: traditional ingredients, cooking method, and what mosutlhane means in English.",
+      "What is mosutlhane in English? Botswanan traditional dish — ingredients, cooking method, and serving ideas.",
   },
   "nhedzi-zimbabwe": {
     title: "Nhedzi Mushroom Soup Recipe | LadhaQuest",
@@ -119,20 +119,20 @@ export const RECIPE_SEO_OVERRIDES = {
   },
   // High-impression winner — lift CTR further (Week 1 bonus).
   "katapa-zambia": {
-    title: "Katapa Recipe — Zambian Cassava Leaves | LadhaQuest",
+    title: "Katapa Recipe — Zambian Cassava Leaves",
     description:
-      "Authentic Zambian katapa: pounded cassava leaves with groundnuts. Ingredients, cooking time, and step-by-step method.",
+      "How to cook katapa (Zambian cassava leaves with groundnuts). Ingredients, cook time, and nshima pairing.",
   },
   // Week 2 page-2 push targets.
   "gurasa-sudan": {
     title: "Gurasa Recipe — Soft Sudanese Flatbread",
     description:
-      "How to make Sudanese gurasa: soft wheat flatbread for stews and mullah. Ingredients, pan method, and serving tips.",
+      "How to make Sudanese gurasa flatbread: batter, pan method, and how it differs from injera.",
   },
   "burukutu-nigeria": {
-    title: "Burukutu (Brukutu) Drink Recipe | LadhaQuest",
+    title: "Burukutu (Brukutu) Recipe — Nigerian Drink",
     description:
-      "Traditional Nigerian burukutu: fermented sorghum or millet drink. How it’s made, taste notes, and cultural context.",
+      "What is burukutu / brukutu? Traditional Nigerian fermented sorghum drink — how it’s made and how it tastes.",
   },
   "banku-and-tilapia-ghana": {
     title: "Banku and Tilapia Recipe — Ghana | LadhaQuest",
@@ -140,9 +140,9 @@ export const RECIPE_SEO_OVERRIDES = {
       "Ghanaian banku with grilled tilapia and pepper sauce. Dough method, fish tips, and how to serve this classic meal.",
   },
   "dombolo-steamed-south-africa": {
-    title: "Dombolo Recipe — SA Steamed Dumplings | LadhaQuest",
+    title: "Dombolo Recipe — South African Steamed Dumplings",
     description:
-      "South African dombolo steamed dumplings: fluffy dough cooked over stew. Ingredients, steaming time, and serving ideas.",
+      "Fluffy South African dombolo steamed over stew: dough ingredients, steam time, and what to serve underneath.",
   },
   "feuilles-de-manioc-gabon-gabon": {
     title: "Feuilles de Manioc Recipe — Gabon | LadhaQuest",
@@ -156,9 +156,9 @@ export const RECIPE_SEO_OVERRIDES = {
       "Malagasy bonbon coco coconut sweets: grated coconut, sugar, and vanilla. Easy method, storage tips, and snack ideas.",
   },
   "mahamri-kenya": {
-    title: "Mahamri Recipe — Kenyan Fried Bread | LadhaQuest",
+    title: "Mahamri Recipe — Kenyan Cardamom Fried Bread",
     description:
-      "How to make Kenyan mahamri: soft cardamom fried bread for tea time. Dough tips, frying method, and mandazi notes.",
+      "How to make Kenyan mahamri for tea: soft cardamom dough, frying tips, and how it differs from mandazi.",
   },
   "chiponde-malawi": {
     title: "Chiponde Recipe — Malawi | LadhaQuest",
@@ -208,9 +208,9 @@ export const RECIPE_SEO_OVERRIDES = {
       "South African kaiings (pork crackling): how to render and crisp kaiings, seasoning tips, and serving ideas.",
   },
   "banku-okro-stew-ghana": {
-    title: "Banku with Okro Stew — Ghana Recipe | LadhaQuest",
+    title: "Banku and Okro Stew Recipe — Ghana",
     description:
-      "Ghanaian banku and okro stew: fermented corn dough with okra soup. Ingredients, method, and pepper tips.",
+      "Ghanaian banku with okro stew: fermented corn-cassava dumplings plus slimy okra sauce. Full method and tips.",
   },
   "pepe-soup-nigeria": {
     title: "Pepe Soup Recipe — Nigerian Pepper Soup | LadhaQuest",
@@ -238,9 +238,9 @@ export const RECIPE_SEO_OVERRIDES = {
       "Egyptian hawawshi: spiced beef in baladi bread. Filling, bake or grill method, and Cairo street-food tips.",
   },
   "bonongwe-malawi": {
-    title: "Bonongwe Recipe — Malawian Greens | LadhaQuest",
+    title: "Bonongwe Recipe — Malawian Amaranth Greens",
     description:
-      "How to cook Malawian bonongwe (amaranth greens): ingredients, method, and what bonongwe is in English.",
+      "How to cook Malawian bonongwe (amaranth greens): ingredients, quick sauté method, and nsima pairing.",
   },
   // Wave-2 SERP title cohort (50/50 holdout via seoTitleExperiment.mjs).
   "egusi-soup-nigeria": {
@@ -389,6 +389,118 @@ export const RECIPE_SEO_OVERRIDES = {
     title: "Ademe Soup Recipe — Togolese Jute Leaves",
     description:
       "How to make Togolese adémè soup (ademe déssi / crincrin): slimy jute-leaf sauce with smoked fish, crab, and palm oil.",
+  },
+
+  // --- GSC Dec 2026: high impressions, 0% CTR (pos ~5–12) ---
+  "muboora-zimbabwe": {
+    title: "Muboora Recipe — Zimbabwe Pumpkin Leaves",
+    description:
+      "How to cook Zimbabwean muboora (pumpkin leaves): ingredients, simmer method, and what to serve with sadza.",
+  },
+  "ablo-togo": {
+    title: "Ablo Recipe — Togolese Steamed Rice Cake",
+    description:
+      "How to make Togolese ablo: soft steamed fermented rice cakes. Ingredients, steaming tips, and sauce pairings.",
+  },
+  "briani-mauricien-mauritius": {
+    title: "Briani Recipe — Mauritian Biryani Rice",
+    description:
+      "Mauritian briani (biryani): fragrant spiced rice with meat. Main ingredients, layering method, and serving tips.",
+  },
+  "pepesup-equatorial-guinea": {
+    title: "Pepesup Recipe — Equatorial Guinea Pepper Soup",
+    description:
+      "How to make pepesup (Equatorial Guinean pepper soup): spicy broth with fish or meat, ingredients, and method.",
+  },
+  "moul-south-sudan": {
+    title: "Moul Recipe — South Sudanese Greens Stew",
+    description:
+      "What is moul? South Sudanese leafy greens stew — ingredients, cooking method, and traditional sides.",
+  },
+  "thiebou-yapp-senegal": {
+    title: "Thiebou Yapp Recipe — Senegalese Meat Jollof",
+    description:
+      "How to cook thiebou yapp (Senegalese meat jollof): broken rice with meat and vegetables. Step-by-step method.",
+  },
+  "impwa-zambia": {
+    title: "Impwa Recipe — Zambian Eggplant Relish",
+    description:
+      "Zambian impwa (African eggplant) relish: how to cook it with tomatoes and oil, plus nshima pairing tips.",
+  },
+  mbesses: {
+    title: "Mbesses Recipe — Algerian Semolina Cake",
+    description:
+      "How to make Algerian mbesses: syrup-soaked semolina cake. Ingredients, bake method, and tea-time serving ideas.",
+  },
+  "fufu-ghana": {
+    title: "Ghanaian Fufu Recipe — Cassava Swallow",
+    description:
+      "How to make Ghanaian fufu: pounded or dough-style cassava swallow for light soup and palm-nut stews.",
+  },
+  "zambezi-bream-namibia": {
+    title: "Zambezi Bream Recipe — Namibian Grilled Fish",
+    description:
+      "How to cook Zambezi bream the Namibian way: grilled river fish with simple seasoning and sides.",
+  },
+  "fakoye-mali": {
+    title: "Fakoye Recipe — Malian Baobab Leaf Stew",
+    description:
+      "Malian fakoye: baobab-leaf stew with meat or fish. Ingredients, simmer method, and what to serve with tô.",
+  },
+  "kwanga-drc": {
+    title: "Kwanga Recipe — Congolese Cassava Bread",
+    description:
+      "How to make kwanga (chikwanga): fermented cassava bread wrapped and steamed in leaves. DRC method and tips.",
+  },
+  "pepesup-gabon": {
+    title: "Pepesup Recipe — Central African Pepper Soup",
+    description:
+      "Central African pepesup pepper soup: spicy broth method with fish or meat for diaspora kitchens.",
+  },
+  boulou: {
+    title: "Boulou Recipe — Algerian Semolina Porridge",
+    description:
+      "Algerian boulou: comforting milk-and-semolina porridge. Ingredients, stove method, and when families serve it.",
+  },
+  "kaak-warka": {
+    title: "Kaak Warka Recipe — North African Pastry",
+    description:
+      "How to make kaak warka: North African pastry rounds. Ingredients, bake or fry method, and serving ideas.",
+  },
+  zlabia: {
+    title: "Zlabia Recipe — North African Syrup Fritters",
+    description:
+      "Zlabia (zlabiya) syrup fritters: batter, frying, and honey syrup. Maghrebi dessert method step by step.",
+  },
+  "karkade-egypt": {
+    title: "Karkade Recipe — Egyptian Hibiscus Tea",
+    description:
+      "Egyptian karkade (hibiscus tea): hot or iced. How to brew dried hibiscus, sweeten, and serve.",
+  },
+  "cacana-com-amendoim-mozambique": {
+    title: "Cacana Recipe — Mozambican Pumpkin Leaves",
+    description:
+      "Mozambican cacana com amendoim: pumpkin leaves in peanut sauce. Ingredients, simmer method, and sides.",
+  },
+  "koko-millet-porridge-ghana": {
+    title: "Koko Recipe — Ghanaian Millet Porridge",
+    description:
+      "Ghanaian koko millet porridge breakfast: fermented porridge ingredients, cook time, and street-style tips.",
+  },
+  "inyama-yenkhukhu-eswatini": {
+    title: "Inyama Yenkhukhu Recipe — Eswatini Chicken",
+    description:
+      "Eswatini inyama yenkhukhu (chicken): traditional seasoning and stew method for a Southern African table.",
+  },
+  "tchep-bou-dien": {
+    title: "Tchep Bou Dien Recipe — Senegalese Fish Rice",
+    description:
+      "Tchep / thieboudienne (ceebu jën): Senegalese fish and broken rice. Ingredients, vegetable bed method, and tips.",
+  },
+  "cassava-leaf-stew-sierra-leone": {
+    title: "Cassava Leaf Stew Recipe — Sierra Leone",
+    description:
+      "Sierra Leonean cassava leaf stew (plasas): ground leaves with peanut or palm oil. Method and side ideas.",
   },
 };
 
