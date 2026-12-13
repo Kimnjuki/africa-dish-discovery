@@ -36,6 +36,12 @@ import { resolveDishCookingPage, resolveCookSteps } from "@/lib/dishCookingFromR
 import { DishCookingGuideSections } from "@/components/recipe/DishCookingGuideSections";
 import { getCountryFlag } from "@/utils/countryFlags";
 import { itemText, toList, toSlug } from "@/lib/recipeText";
+import {
+  fetchRecipeSteps,
+  normalizeStepsForCookMode,
+  recipeStepsToStepValues,
+  type RecipeStepRow,
+} from "@/lib/recipeSteps";
 import { countryPath } from "@/lib/countryCanonical";
 import { resolveRecipeSeo, toCanonicalUrl } from "@/lib/recipeSeoOverrides";
 import { getRecipeSeoEnrichment } from "@/lib/recipeSeoEnrichment";
@@ -112,6 +118,8 @@ const RecipeDetail = () => {
   const [cookMode, setCookMode] = useState(false);
   const [rateAfterCook, setRateAfterCook] = useState(false);
   const [stepMedia, setStepMedia] = useState<StepMediaMap>({});
+  /** T14: structured steps when `recipe_steps` is migrated; null = use legacy JSON only. */
+  const [recipeStepRows, setRecipeStepRows] = useState<RecipeStepRow[] | null>(null);
   const { preferLocal, toggle: toggleLocalNames } = usePreferLocalNames();
   const { t } = useUiLocale();
   const [ratingSummary, setRatingSummary] = useState<{ average: number; count: number } | null>(
@@ -130,6 +138,7 @@ const RecipeDetail = () => {
     let cancelled = false;
     (async () => {
       setLoading(true);
+      setRecipeStepRows(null);
 
       if (isBrowserOffline()) {
         const cached = getCachedRecipes().find(
@@ -236,7 +245,7 @@ const RecipeDetail = () => {
         });
       }
 
-      const [summaryRes, relatedRes] = await Promise.all([
+      const [summaryRes, relatedRes, structuredSteps] = await Promise.all([
         supabase
           .from("recipe_ratings_summary")
           .select("average_rating, total_reviews")
@@ -254,9 +263,14 @@ const RecipeDetail = () => {
               ).limit(6);
             })()
           : Promise.resolve({ data: null as { id: string; name: string; slug?: string; country?: string; image_url?: string; category?: string }[] | null }),
+        fetchRecipeSteps(parsed.id),
       ]);
 
       if (cancelled) return;
+
+      if (structuredSteps && structuredSteps.length > 0) {
+        setRecipeStepRows(structuredSteps);
+      }
 
       const summary = summaryRes.data;
       if (summary?.total_reviews && summary.total_reviews > 0) {
@@ -313,7 +327,10 @@ const RecipeDetail = () => {
   );
   const base = dishCooking?.quick_facts?.servings || recipe?.servings || 4;
   const mult = servings / base;
-  const steps = useMemo(() => toList(recipe?.steps).map(itemText).filter(Boolean), [recipe]);
+  const steps = useMemo(() => {
+    if (recipeStepRows?.length) return normalizeStepsForCookMode(recipeStepRows);
+    return normalizeStepsForCookMode(recipe?.steps);
+  }, [recipe, recipeStepRows]);
   const tips = useMemo(() => {
     const t: string[] = [];
     const tagTips = toList(recipe?.tags).filter((x): x is string => typeof x === "string" && /tip|store|serve/i.test(x));
@@ -328,9 +345,14 @@ const RecipeDetail = () => {
   const cookIngredients = dishCooking
     ? dishCookingIngredients(dishCooking)
     : recipe?.ingredients;
+  const effectiveRecipeSteps = useMemo(() => {
+    if (recipeStepRows?.length) return recipeStepsToStepValues(recipeStepRows);
+    return recipe?.steps ?? null;
+  }, [recipe?.steps, recipeStepRows]);
+
   const cookSteps = dishCooking
     ? dishCookingSteps(dishCooking)
-    : resolveCookSteps(null, recipe?.steps, recipe?.ingredients);
+    : resolveCookSteps(null, effectiveRecipeSteps, recipe?.ingredients);
 
   const regionName = dishCooking?.hero.region || regionNameEarly;
   const localNames = useMemo(() => {
@@ -498,7 +520,7 @@ const RecipeDetail = () => {
             servings: recipe.servings,
             difficulty: recipe.difficulty,
             ingredients: recipe.ingredients,
-            steps: recipe.steps,
+            steps: effectiveRecipeSteps ?? recipe.steps,
             tags: recipe.tags,
             dietary_tags: recipe.dietary_tags,
             occasion_tags: recipe.occasion_tags,
@@ -663,7 +685,7 @@ const RecipeDetail = () => {
                           country={recipe.country}
                           imageUrl={recipe.image_url}
                           ingredients={recipe.ingredients}
-                          steps={recipe.steps}
+                          steps={effectiveRecipeSteps ?? recipe.steps}
                           servings={recipe.servings}
                           prepTime={prepMinutes(recipe)}
                           cookTime={cookMinutes(recipe)}

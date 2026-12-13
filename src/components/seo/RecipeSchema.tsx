@@ -3,6 +3,7 @@ import type { IngredientValue, StepValue } from "@/types/content";
 import { recipeSchemaImageList, toAbsoluteImageUrl } from "@/lib/recipeSchemaImages";
 import { buildRecipeKeywords } from "@/lib/recipeSchemaKeywords";
 import { buildRecipeNutrition } from "@/lib/recipeSchemaNutrition";
+import { totalMinutes } from "@/lib/recipe-time";
 import { resolveRecipeTimes, toIsoDuration } from "@/lib/recipeSchemaTimes";
 import { buildRecipeVideoObject } from "@/lib/recipeSchemaVideo";
 import { recipeCuisineValues, schemaAggregateRating } from "@/lib/recipeSchemaPolicy.mjs";
@@ -34,6 +35,7 @@ interface RecipeSchemaProps {
     prep_time_minutes?: number | null;
     cook_time?: number | null;
     cook_time_minutes?: number | null;
+    total_time_minutes?: number | null;
     servings?: number | null;
     difficulty?: string | null;
     ingredients?: IngredientValue[] | null;
@@ -91,7 +93,16 @@ export const RecipeSchema = ({
 }: RecipeSchemaProps) => {
   useEffect(() => {
     const slug = recipe.slug || "";
-    const times = resolveRecipeTimes(recipe);
+    // T12 canonical columns first (minutes), then legacy prep_time / cook_time via resolveRecipeTimes.
+    const times = resolveRecipeTimes({
+      prep_time: recipe.prep_time_minutes ?? recipe.prep_time,
+      prep_time_minutes: recipe.prep_time_minutes,
+      cook_time: recipe.cook_time_minutes ?? recipe.cook_time,
+      cook_time_minutes: recipe.cook_time_minutes,
+      steps: recipe.steps,
+    });
+    const totalForSchema =
+      recipe.total_time_minutes != null ? totalMinutes(recipe) || times.total : times.total;
 
     // Absolute multi-size URLs for Google Recipe Gallery CTR (never placeholder.svg).
     const images = recipeSchemaImageList(recipe.image_url, siteOrigin);
@@ -146,7 +157,7 @@ export const RecipeSchema = ({
       recipeYield: `${recipe.servings || 4} servings`,
       prepTime: toIsoDuration(times.prep),
       cookTime: toIsoDuration(times.cook, { allowZero: times.cookIsZero }),
-      totalTime: toIsoDuration(times.total),
+      totalTime: toIsoDuration(totalForSchema),
       recipeIngredient: Array.isArray(recipe.ingredients)
         ? recipe.ingredients.map(ingredientText).filter(Boolean)
         : [],

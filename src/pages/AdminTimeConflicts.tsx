@@ -91,9 +91,6 @@ export default function AdminTimeConflicts() {
         .update({
           prep_time_minutes: prep,
           cook_time_minutes: cook,
-          // Keep legacy in sync so the conflict view clears
-          prep_time: prep,
-          cook_time: cook,
           rights_notes: prior ? `${prior}\n${stamp}` : stamp,
         })
         .eq("id", row.id);

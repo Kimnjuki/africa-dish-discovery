@@ -22,6 +22,16 @@ function daysUntil(dateStr?: string | null): number | null {
   return Math.ceil((t - Date.now()) / (1000 * 60 * 60 * 24));
 }
 
+/** Flatten resolved ingredient UUIDs for a pantry list (T31 coverage matcher). */
+export async function collectPantryIngredientIds(pantry: PantryNameItem[]): Promise<string[]> {
+  const { pantryIdToIngredientIds } = await resolvePantryToIngredientIds(pantry);
+  const ids = new Set<string>();
+  for (const list of pantryIdToIngredientIds.values()) {
+    for (const id of list) ids.add(id);
+  }
+  return [...ids];
+}
+
 async function resolvePantryToIngredientIds(
   pantry: PantryNameItem[]
 ): Promise<{

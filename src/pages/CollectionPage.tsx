@@ -1,0 +1,146 @@
+import { useEffect, useState } from "react";
+import { Link, useParams } from "react-router-dom";
+import { supabase } from "@/integrations/supabase/client";
+import Navigation from "@/components/Navigation";
+import Footer from "@/components/Footer";
+import { PageMeta } from "@/components/seo/PageMeta";
+import { Loader2 } from "lucide-react";
+
+interface CollectionRow {
+  id: string;
+  slug: string;
+  title: string;
+  intro: string | null;
+  min_recipes: number;
+  seo_title: string | null;
+  seo_description: string | null;
+}
+
+interface RecipeCard {
+  id: string;
+  slug: string;
+  name: string;
+  summary: string | null;
+  image_url: string | null;
+}
+
+export default function CollectionPage() {
+  const { slug = "" } = useParams();
+  const [collection, setCollection] = useState<CollectionRow | null>(null);
+  const [recipes, setRecipes] = useState<RecipeCard[]>([]);
+  const [loading, setLoading] = useState(true);
+  const [thin, setThin] = useState(false);
+
+  useEffect(() => {
+    let cancelled = false;
+    (async () => {
+      setLoading(true);
+      type LooseDb = {
+        from: (table: string) => {
+          select: (cols: string) => {
+            eq: (col: string, val: string | boolean) => {
+              eq: (col: string, val: boolean) => { maybeSingle: () => Promise<{ data: CollectionRow | null }> };
+            };
+          };
+        };
+        rpc: (fn: string, args: Record<string, unknown>) => Promise<{ data: unknown }>;
+      };
+      const db = supabase as unknown as LooseDb;
+      const { data: col } = await db
+        .from("collections")
+        .select("id,slug,title,intro,min_recipes,seo_title,seo_description")
+        .eq("slug", slug)
+        .eq("is_active", true)
+        .maybeSingle();
+
+      if (cancelled) return;
+      if (!col) {
+        setCollection(null);
+        setRecipes([]);
+        setLoading(false);
+        return;
+      }
+      setCollection(col);
+
+      const { data: ids } = await db.rpc("collection_recipes", { p_slug: slug });
+      const recipeRows = (ids ?? []) as Array<{ recipe_id: string }>;
+      const recipeIds = recipeRows.map((r) => r.recipe_id);
+      if (!recipeIds.length) {
+        setRecipes([]);
+        setThin(true);
+        setLoading(false);
+        return;
+      }
+
+      const { data: recs } = await supabase
+        .from("recipes")
+        .select("id,slug,name,summary,image_url")
+        .in("id", recipeIds)
+        .eq("status", "published");
+
+      if (!cancelled) {
+        setRecipes((recs ?? []) as RecipeCard[]);
+        setThin((recs?.length ?? 0) < (col.min_recipes ?? 8));
+        setLoading(false);
+      }
+    })();
+    return () => {
+      cancelled = true;
+    };
+  }, [slug]);
+
+  const title = collection?.seo_title || collection?.title || "Collection";
+  const description = collection?.seo_description || collection?.intro || "";
+
+  return (
+    <div className="min-h-screen flex flex-col">
+      <PageMeta title={title} description={description} noIndex={thin} />
+      <Navigation />
+      <main className="container mx-auto max-w-5xl flex-1 px-4 py-10">
+        {loading ? (
+          <Loader2 className="h-8 w-8 animate-spin" />
+        ) : !collection ? (
+          <p className="text-muted-foreground">Collection not found.</p>
+        ) : (
+          <>
+            <h1 className="font-display text-3xl font-semibold tracking-tight">{collection.title}</h1>
+            {collection.intro && (
+              <p className="mt-3 max-w-2xl text-muted-foreground">{collection.intro}</p>
+            )}
+            {thin && (
+              <p className="mt-4 text-sm text-amber-700 dark:text-amber-300">
+                This collection is still growing ({recipes.length} recipes).
+              </p>
+            )}
+            <ul className="mt-8 grid gap-6 sm:grid-cols-2">
+              {recipes.map((r) => (
+                <li key={r.id}>
+                  <Link
+                    to={`/recipes/${r.slug}`}
+                    className="group block overflow-hidden rounded-lg border border-border/80"
+                  >
+                    {r.image_url && (
+                      <img
+                        src={r.image_url}
+                        alt={r.name}
+                        className="aspect-[16/10] w-full object-cover transition group-hover:scale-[1.02]"
+                        loading="lazy"
+                      />
+                    )}
+                    <div className="p-4">
+                      <h2 className="font-medium group-hover:underline">{r.name}</h2>
+                      {r.summary && (
+                        <p className="mt-1 line-clamp-2 text-sm text-muted-foreground">{r.summary}</p>
+                      )}
+                    </div>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </>
+        )}
+      </main>
+      <Footer />
+    </div>
+  );
+}

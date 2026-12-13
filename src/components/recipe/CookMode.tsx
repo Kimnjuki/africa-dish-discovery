@@ -381,6 +381,20 @@ export const CookMode = ({
       completedSteps: doneSteps.size + (doneSteps.has(index) ? 0 : 1),
     });
     track(EVENTS.COMPLETE_DISH, { recipeName, recipeId, dishId });
+    if (recipeId) {
+      const started = stepEnteredAt.current;
+      const durationSec =
+        started > 0 ? Math.max(0, Math.round((Date.now() - started) / 1000)) : null;
+      void supabase
+        .rpc("record_cook", {
+          p_recipe: recipeId,
+          p_duration_seconds: durationSec,
+          p_completion: 1,
+        })
+        .then(({ error }) => {
+          if (error) console.warn("[cook] record_cook", error.message);
+        });
+    }
     setPhase("done");
     const stamp = await awardPassportStamp({ dishId, regionId });
     if (stamp.ok) setStampMsg("Passport stamp earned for this dish.");

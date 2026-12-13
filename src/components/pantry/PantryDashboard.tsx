@@ -49,7 +49,9 @@ import {
   splitPantryInput,
   sortByCookability,
 } from "@/utils/recipeMatching";
-import { matchPantryViaIngredientGraph } from "@/lib/graphPantryMatch";
+import { collectPantryIngredientIds, matchPantryViaIngredientGraph } from "@/lib/graphPantryMatch";
+import { matchRecipesForPantry } from "@/lib/pantryRecipeMatch";
+import { applyPublicRecipeGate } from "@/lib/recipe-lifecycle";
 import {
   loadPantryConstraints,
   recipeViolatesConstraints,
@@ -95,6 +97,10 @@ const PantryDashboard = () => {
   const [experimentVariant, setExperimentVariant] = useState<PantryExperimentVariant | null>(null);
   const [sharedHouseholdItems, setSharedHouseholdItems] = useState<SharedPantryItem[]>([]);
   const [usingOfflineSnapshot, setUsingOfflineSnapshot] = useState(false);
+  const [whatCanCook, setWhatCanCook] = useState<
+    { id: string; name: string; slug: string; coverage: number; missingCount: number }[]
+  >([]);
+  const [whatCanCookLoading, setWhatCanCookLoading] = useState(false);
   const [pantryConstraints, setPantryConstraints] = useState<PantryMatchConstraints>(() =>
     typeof window !== "undefined"
       ? loadPantryConstraints()
@@ -104,6 +110,73 @@ const PantryDashboard = () => {
   const { isOffline } = usePWA();
 
   useOfflinePantrySync(user?.id);
+
+  // T31: ranked recipe_ingredients coverage when pantry resolves to ingredient IDs
+  useEffect(() => {
+    if (!pantryItems.length || isBrowserOffline()) {
+      setWhatCanCook([]);
+      return;
+    }
+    let cancelled = false;
+    (async () => {
+      setWhatCanCookLoading(true);
+      try {
+        const payload = pantryItems.map((item) => ({
+          id: item.id,
+          name: item.ingredient_name,
+          ingredient_name: item.ingredient_name,
+        }));
+        const pantryIds = await collectPantryIngredientIds(payload);
+        if (!pantryIds.length || cancelled) {
+          if (!cancelled) setWhatCanCook([]);
+          return;
+        }
+        const ranked = await matchRecipesForPantry({
+          pantryIngredientIds: pantryIds,
+          minCoverage: 0.35,
+          limit: 8,
+        });
+        if (!ranked.length || cancelled) {
+          if (!cancelled) setWhatCanCook([]);
+          return;
+        }
+        const recipeIds = ranked.map((r) => r.recipe_id);
+        const { data: recipes } = await applyPublicRecipeGate(
+          supabase.from("recipes").select("id,name,slug").in("id", recipeIds)
+        );
+        if (cancelled) return;
+        const meta = new Map((recipes || []).map((r) => [r.id, r]));
+        const merged = ranked
+          .map((m) => {
+            const rec = meta.get(m.recipe_id);
+            if (!rec?.slug) return null;
+            return {
+              id: rec.id,
+              name: rec.name,
+              slug: rec.slug,
+              coverage: m.coverage,
+              missingCount: m.missingIds.length,
+            };
+          })
+          .filter(Boolean) as {
+          id: string;
+          name: string;
+          slug: string;
+          coverage: number;
+          missingCount: number;
+        }[];
+        setWhatCanCook(merged);
+      } catch (err) {
+        console.warn("What-can-I-cook match failed:", err);
+        if (!cancelled) setWhatCanCook([]);
+      } finally {
+        if (!cancelled) setWhatCanCookLoading(false);
+      }
+    })();
+    return () => {
+      cancelled = true;
+    };
+  }, [pantryItems]);
 
   const pantryOwnerId = user?.id ?? GUEST_PANTRY_ID;
   const isGuest = !user;
@@ -812,6 +885,42 @@ const PantryDashboard = () => {
                 onEdit={openEditDialog}
                 onSetExpiry={updateExpiry}
               />
+
+              {pantryItems.length > 0 && (
+                <div className="mt-6 border-t pt-4">
+                  <h3 className="text-sm font-medium mb-2 flex items-center gap-2">
+                    <ChefHat className="w-4 h-4" />
+                    What you can cook
+                  </h3>
+                  {whatCanCookLoading && whatCanCook.length === 0 ? (
+                    <p className="text-sm text-muted-foreground">Finding matches…</p>
+                  ) : whatCanCook.length === 0 ? (
+                    <p className="text-sm text-muted-foreground">
+                      Add a few staples or tap Find Recipes for AI suggestions.
+                    </p>
+                  ) : (
+                    <ol className="space-y-2">
+                      {whatCanCook.map((r, i) => (
+                        <li
+                          key={r.id}
+                          className="flex items-center justify-between gap-3 text-sm"
+                        >
+                          <Link
+                            to={`/recipe/${r.slug}`}
+                            className="font-medium hover:underline truncate"
+                          >
+                            {i + 1}. {r.name}
+                          </Link>
+                          <span className="text-muted-foreground shrink-0 tabular-nums">
+                            {Math.round(r.coverage * 100)}%
+                            {r.missingCount > 0 ? ` · ${r.missingCount} missing` : ""}
+                          </span>
+                        </li>
+                      ))}
+                    </ol>
+                  )}
+                </div>
+              )}
             </CardContent>
           </Card>
 

@@ -7,33 +7,35 @@ Source: implementation plan JSON (2026-12-13). Rules: one task at a time in `exe
 | ID | Status | Notes |
 | --- | --- | --- |
 | T00 | partial | Live pg audit done; `.env` has DIRECT_URL; Docker/pg_dump staging still optional |
-| T01 | done | App/sitemap quarantine + DB applied (`content_rights_status`: 396 quarantined, 56 needs_review, 1794 legacy) |
-| T02 | done | UI + diet-claims helper shipped; DB columns (`diet_claims_verified*`) applied |
-| T10 | done | Applied live: 54 African countries, 265 aliases, 1879/2246 recipes with `country_id` |
-| T11 | done | Lifecycle applied; public filters + `/admin/publish-readiness`; D1 default in force (counts shift after T12 demotions) |
-| T12 | done | Canonical minutes + `total_time_minutes`; 353 conflicts demoted to draft; `/admin/time-conflicts`; D3 default in force |
-| T13 | done | Structured RI cols + parse queue + snapshot trigger; parser tests pass; batch exact-only run; `/admin/ingredient-parse-queue` (coverage still below 98% — queue work remains) |
-| T16 | done | Constraint sweep applied (orphan meal_plan removed, planned_meals deduped); app upserts for favorites/reviews live |
-| T30 | done | Pantry sanitized + resolved; `pantry-validate` + `splitPantryInput` prose guard; migration applied |
-| T38 | todo | Needs T00, T11, T16 |
-| T14 | todo | Needs T00 |
-| T15 | todo | Needs T00 |
-| T17 | todo | Needs T10–T15 |
-| T21 | todo | Needs T11; decision D4 |
-| T22 | todo | Needs T01, T14 |
-| T26 | todo | Needs T11, T13, T14, T22, T21 |
-| T20 | todo | Needs T11–T14, T22 |
-| T24 | todo | Needs T10, T13, T14, T17 |
-| T31 | todo | Needs T13, T30 |
-| T32 | todo | Needs T16, T30, T31, T13; decision D6 |
-| T33 | todo | Needs T15, T10 |
-| T34 | todo | Needs T31–T33, T02 |
-| T35 | todo | Needs T12–T14, T16, T33 |
-| T36 | todo | Needs T10–T13, T15, T17 |
-| T37 | todo | Needs T35 |
-| T23 | todo | Needs T10, T17 |
-| T39 | todo | Needs several prior |
-| T25 | todo | Contract step last |
+| T01 | done | App/sitemap quarantine + DB applied |
+| T02 | done | UI + diet-claims helper shipped; DB applied |
+| T10 | done | Countries + aliases applied |
+| T11 | done | Lifecycle + publish-readiness admin |
+| T12 | done | Canonical minutes + time-conflicts admin |
+| T13 | done | Structured RI + parse queue (coverage &lt;98% remains) |
+| T16 | done | Constraint sweep applied |
+| T30 | done | Pantry sanitized + validation |
+| T38 | ready/pending apply | `20261213090000_t38_rls_roles_privacy.sql` |
+| T14 | ready/pending apply | `20261213100000_t14_recipe_steps.sql` + `recipeSteps.ts` + RecipeDetail wiring |
+| T15 | ready/pending apply | `20261213110000_t15_taxonomy_terms.sql` |
+| T17 | ready/pending apply | `20261213120000_t17_search.sql` + `searchRecipes.ts` |
+| T21 | ready/pending apply | `20261213130000_t21_trust_badges.sql` |
+| T22 | ready/pending apply | `20261213150000_t22_recipe_media.sql` + `20261213151000_t22_media_assets_rights.sql` + `migrate-images.mjs` |
+| T26 | ready/pending apply | `20261213140000_t26_enable_publish_gate.sql` |
+| T20 | partial | `RecipeSchema.tsx` minutes + sitemap rights filter; Rich Results CI still open |
+| T24 | ready/pending apply | `20261213160000_t24_import_pipeline.sql` + `import-batch.mjs` + `/admin/imports` |
+| T31 | ready/pending apply | `pantryRecipeMatch.ts` + `20261213165000_t31_pantry_recipe_matches_rpc.sql` + pantry UI |
+| T32 | ready/pending apply | `20261213170000_t32_shopping_pantry_loop.sql` (D6: affiliates hidden in UI) |
+| T33 | ready/pending apply | `20261213180000_t33_taste_profile.sql` |
+| T34 | ready/pending apply | `20261213190000_t34_meal_plan_candidates.sql` + `lib/meal-planner/candidates.ts` |
+| T35 | partial | `20261213200000_t35_cook_streaks.sql` + CookMode `record_cook`; wake lock/offline polish open |
+| T36 | ready/pending apply | `20261213210000_t36_collections.sql` + `/collections/:slug` |
+| T37 | ready/pending apply | `20261213220000_t37_analytics_views.sql` + `docs/metrics.md` |
+| T23 | ready/pending apply | `20261213230000_t23_dish_quality.sql` + `merge-duplicate-dishes.mjs` |
+| T39 | ready/pending apply | `20261213240000_t39_data_quality_scorecard.sql` |
+| T25 | step1 ready | `20261213250000_t25_block_legacy_writes.sql` + app legacy write removed; step2 drops blocked 7d |
+
+**Apply pending DB (when password works):** `node scripts/apply-world-class-pending.mjs`
 
 ## Owner decisions (stop when a task needs them)
 
@@ -46,7 +48,8 @@ Source: implementation plan JSON (2026-12-13). Rules: one task at a time in `exe
 | D5 | Languages | English only |
 | D6 | Affiliate disclosure | Affiliates stay hidden |
 
-## T00 blockers to unblock next
+## Blockers
 
-1. Paste the Supabase **Database connection URI** (or set `DATABASE_URL` in `.env`) so we can `pg_dump` and run the live `pg_policies` queries.
-2. Start **Docker Desktop**, then we can `npx supabase start` and restore into local staging.
+1. **Supabase DB password** — `node scripts/_db-ping.mjs` must succeed before apply.
+2. Rotate pooler password after any chat paste.
+3. Coolify rebuild needs new git SHA after push.

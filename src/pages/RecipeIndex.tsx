@@ -29,6 +29,7 @@ import { countryPath, facetCountryLabel, sameCountry } from "@/lib/countryCanoni
 import { track, EVENTS } from "@/lib/analytics";
 import { applyPublicRecipeGate, isPubliclyPublished } from "@/lib/recipe-lifecycle";
 import { totalMinutes } from "@/lib/recipe-time";
+import { searchRecipes } from "@/lib/searchRecipes";
 
 /** Index-list recipe — steps intentionally omitted to reduce payload. */
 interface IndexRecipe {
@@ -86,6 +87,8 @@ const RecipeIndex = () => {
   const [recipes, setRecipes] = useState<IndexRecipe[]>([]);
   const [loading, setLoading] = useState(true);
   const [visible, setVisible] = useState(PAGE_SIZE);
+  /** T17: optional RPC rank boost when q length >= 2 (ilike/RPC fallback in searchRecipes). */
+  const [searchRankById, setSearchRankById] = useState<Map<string, number> | null>(null);
   const { preferLocal, toggle: toggleLocalNames } = usePreferLocalNames();
 
   const get = (key: FacetKey) => params.get(key) || "";
@@ -196,6 +199,35 @@ const RecipeIndex = () => {
 
   const queryExpansion = useMemo(() => expandSearchQuery(get("q")), [params]);
 
+  useEffect(() => {
+    const q = get("q").trim();
+    if (q.length < 2) {
+      setSearchRankById(null);
+      return;
+    }
+    let cancelled = false;
+    const run = async () => {
+      try {
+        const time = parseInt(get("time") || "0", 10);
+        const { rows } = await searchRecipes({
+          query: q,
+          maxMinutes: time > 0 ? time : undefined,
+          limit: 300,
+        });
+        if (cancelled) return;
+        setSearchRankById(
+          rows.length ? new Map(rows.map((r) => [r.recipe_id, r.rank])) : null
+        );
+      } catch {
+        if (!cancelled) setSearchRankById(null);
+      }
+    };
+    void run();
+    return () => {
+      cancelled = true;
+    };
+  }, [params]);
+
   /**
    * "Open facet" counting: for each facet group, count recipes that satisfy all
    * OTHER active filters, so the counts reflect what would remain if that facet
@@ -289,12 +321,18 @@ const RecipeIndex = () => {
     });
 
     if (!queryExpansion.normalized) return filtered;
-    return [...filtered].sort(
-      (a, b) =>
+    return [...filtered].sort((a, b) => {
+      if (searchRankById) {
+        const ra = searchRankById.get(a.id) ?? 0;
+        const rb = searchRankById.get(b.id) ?? 0;
+        if (rb !== ra) return rb - ra;
+      }
+      return (
         scoreRecipeMatch(b, queryExpansion) - scoreRecipeMatch(a, queryExpansion) ||
         a.name.localeCompare(b.name)
-    );
-  }, [recipes, params, queryExpansion]);
+      );
+    });
+  }, [recipes, params, queryExpansion, searchRankById]);
 
   // Track zero-result searches
   useEffect(() => {

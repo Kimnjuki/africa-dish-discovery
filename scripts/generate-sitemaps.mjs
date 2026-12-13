@@ -378,7 +378,7 @@ try {
       "recipes",
       "id,slug,name,dish_id,summary,country,image_url,updated_at,created_at,is_african,continent,tags,history,category,status,noindex,content_rights_status",
       {
-      // T11: crawl graph = published + indexable African recipes only
+      // T11/T20: draft + noindex already excluded here; per-row T01 rights quarantine below.
       filter:
         "slug=not.is.null&status=eq.published&noindex=eq.false&or=(is_african.eq.true,continent.eq.Africa)",
       order: "slug.asc",
@@ -415,14 +415,21 @@ function isCookbookQuarantined(r) {
   return COOKBOOK_RIGHTS_RE.test(blob);
 }
 
+/** T01: exclude quarantined / needs_review rows (draft + noindex handled in fetch filter). */
+function isRightsBlockedForSitemap(r) {
+  const status = String(r.content_rights_status || "").toLowerCase();
+  if (status === "quarantined" || status === "needs_review") return true;
+  return isCookbookQuarantined(r);
+}
+
 const uniqueRecipes = new Map();
 let excludedAlias = 0;
 let excludedEgyptMinaDup = 0;
 let excludedRights = 0;
 for (const r of recipes) {
   if (!r.slug) continue;
-  // T01: keep commercial cookbook-derived recipes out of the crawl graph.
-  if (isCookbookQuarantined(r)) {
+  // T01: keep quarantined / cookbook-derived recipes out of the crawl graph.
+  if (isRightsBlockedForSitemap(r)) {
     excludedRights++;
     continue;
   }
