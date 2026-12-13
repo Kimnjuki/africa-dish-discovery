@@ -243,6 +243,57 @@ do $$ begin
 exception when duplicate_object then null;
 end $$;
 
+-- Drop rows whose user_id is not in auth.users (cannot create profiles for them)
+create table if not exists public._t16_meal_plans_orphan_backup (like public.meal_plans including all);
+create table if not exists public._t16_saved_items_orphan_backup (like public.saved_items including all);
+create table if not exists public._t16_recipe_reviews_orphan_backup (like public.recipe_reviews including all);
+
+insert into public._t16_meal_plans_orphan_backup
+select m.* from public.meal_plans m
+where m.user_id is not null
+  and not exists (select 1 from auth.users u where u.id = m.user_id);
+
+delete from public.meal_plans m
+where m.user_id is not null
+  and not exists (select 1 from auth.users u where u.id = m.user_id);
+
+insert into public._t16_saved_items_orphan_backup
+select s.* from public.saved_items s
+where s.user_id is not null
+  and not exists (select 1 from auth.users u where u.id = s.user_id);
+
+delete from public.saved_items s
+where s.user_id is not null
+  and not exists (select 1 from auth.users u where u.id = s.user_id);
+
+insert into public._t16_recipe_reviews_orphan_backup
+select r.* from public.recipe_reviews r
+where r.user_id is not null
+  and not exists (select 1 from auth.users u where u.id = r.user_id);
+
+delete from public.recipe_reviews r
+where r.user_id is not null
+  and not exists (select 1 from auth.users u where u.id = r.user_id);
+
+-- Ensure profiles exist for remaining FK targets before VALIDATE
+insert into public.profiles (id)
+select distinct user_id from public.meal_plans
+where user_id is not null
+  and not exists (select 1 from public.profiles p where p.id = meal_plans.user_id)
+on conflict (id) do nothing;
+
+insert into public.profiles (id)
+select distinct user_id from public.saved_items
+where user_id is not null
+  and not exists (select 1 from public.profiles p where p.id = saved_items.user_id)
+on conflict (id) do nothing;
+
+insert into public.profiles (id)
+select distinct user_id from public.recipe_reviews
+where user_id is not null
+  and not exists (select 1 from public.profiles p where p.id = recipe_reviews.user_id)
+on conflict (id) do nothing;
+
 -- missing foreign keys (NOT VALID then VALIDATE)
 do $$ begin
   alter table public.meal_plans
@@ -260,13 +311,6 @@ exception when duplicate_object then null;
 end $$;
 alter table public.saved_items validate constraint saved_items_user_fk;
 
--- Ensure profiles exist for review authors before FK validate
-insert into public.profiles (id)
-select distinct user_id from public.recipe_reviews
-where user_id is not null
-  and not exists (select 1 from public.profiles p where p.id = recipe_reviews.user_id)
-on conflict (id) do nothing;
-
 alter table public.recipe_reviews drop constraint if exists recipe_reviews_user_id_fkey;
 do $$ begin
   alter table public.recipe_reviews
@@ -275,6 +319,26 @@ do $$ begin
 exception when duplicate_object then null;
 end $$;
 alter table public.recipe_reviews validate constraint recipe_reviews_user_id_fkey;
+
+create table if not exists public._t16_planned_meals_dedupe_backup (
+  like public.planned_meals including all
+);
+insert into public._t16_planned_meals_dedupe_backup
+select p.* from public.planned_meals p
+where p.id in (
+  select id from (
+    select id, row_number() over (
+      partition by meal_plan_id, day_of_week, meal_type, recipe_id
+      order by created_at, id
+    ) rn from public.planned_meals
+  ) d where d.rn > 1
+);
+delete from public.planned_meals p using (
+  select id, row_number() over (
+    partition by meal_plan_id, day_of_week, meal_type, recipe_id
+    order by created_at, id
+  ) rn from public.planned_meals
+) d where p.id = d.id and d.rn > 1;
 
 do $$ begin
   alter table public.planned_meals
