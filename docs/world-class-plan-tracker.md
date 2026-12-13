@@ -14,7 +14,7 @@ Source: implementation plan JSON (2026-12-13). Rules: one task at a time in `exe
 | T12 | done | Canonical minutes + `total_time_minutes`; 353 conflicts demoted to draft; `/admin/time-conflicts`; D3 default in force |
 | T13 | done | Structured RI cols + parse queue + snapshot trigger; parser tests pass; batch exact-only run; `/admin/ingredient-parse-queue` (coverage still below 98% — queue work remains) |
 | T16 | done | Constraint sweep applied (orphan meal_plan removed, planned_meals deduped); app upserts for favorites/reviews live |
-| T30 | todo | Needs T13 |
+| T30 | done | Pantry sanitized + resolved; `pantry-validate` + `splitPantryInput` prose guard; migration applied |
 | T38 | todo | Needs T00, T11, T16 |
 | T14 | todo | Needs T00 |
 | T15 | todo | Needs T00 |

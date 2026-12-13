@@ -5,6 +5,7 @@ import {
   type PantryMatchConstraints,
 } from "../lib/pantryConstraints.ts";
 import { compareQuantities } from "../lib/unitConversion.ts";
+import { pantryInputIsValid } from "../lib/pantry-validate.ts";
 
 export interface PantryIngredient {
   id: string;
@@ -243,7 +244,9 @@ export const splitPantryInput = (raw: string): string[] => {
       return [trimmed];
     })
     .map((p) => p.replace(/\s+/g, " ").trim())
-    .filter((p) => p.length >= 2);
+    .filter((p) => p.length >= 2)
+    // T30: drop prose / adjective fragments before they become pantry rows
+    .filter((p) => pantryInputIsValid(p));
 
   // Dedupe case-insensitively while preserving first spelling
   const seen = new Set<string>();
@@ -254,7 +257,9 @@ export const splitPantryInput = (raw: string): string[] => {
     seen.add(key);
     out.push(p);
   }
-  return out.length ? out : [text];
+  // Prefer empty over storing invalid prose as a single pantry row
+  if (!out.length) return [];
+  return out;
 };
 
 /** Expand pantry rows so multi-ingredient strings become matchable tokens. */

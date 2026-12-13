@@ -242,6 +242,13 @@ const PantryDashboard = () => {
     if (!ingredientName) return;
 
     const parts = splitPantryInput(ingredientName);
+    if (!parts.length) {
+      toast.error("That doesn't look like an ingredient name. Try a short item like “tomato” or “palm oil”.");
+      return;
+    }
+    // T30: only store quantity/unit when the user actually entered them
+    const qty = quantity != null && !Number.isNaN(Number(quantity)) ? Number(quantity) : null;
+    const unitVal = unit && String(unit).trim() ? String(unit).trim() : null;
     const useLocalOnly = isGuest || isBrowserOffline();
 
     if (useLocalOnly) {
@@ -253,16 +260,16 @@ const PantryDashboard = () => {
             localId,
             payload: {
               ingredient_name: part,
-              quantity: quantity || 1,
-              unit: unit || "piece",
+              quantity: qty,
+              unit: unitVal,
             },
           });
         }
         return {
           id: localId,
           ingredient_name: part,
-          quantity: quantity || 1,
-          unit: unit || "piece",
+          quantity: qty ?? undefined,
+          unit: unitVal ?? undefined,
         };
       });
       const next = [...localItems, ...pantryItems];
@@ -281,8 +288,10 @@ const PantryDashboard = () => {
       const rows = parts.map((part) => ({
         ingredient_name: part,
         user_id: user!.id,
-        quantity: quantity || 1,
-        unit: unit || "piece",
+        quantity: qty,
+        unit: unitVal,
+        source: "manual",
+        status: "unresolved",
       }));
       const { error } = await supabase.from("pantry_items").insert(rows);
 
