@@ -15,27 +15,25 @@ Source: implementation plan JSON (2026-12-13). Rules: one task at a time in `exe
 | T13 | done | Structured RI + parse queue (coverage &lt;98% remains) |
 | T16 | done | Constraint sweep applied |
 | T30 | done | Pantry sanitized + validation |
-| T38 | ready/pending apply | `20261213090000_t38_rls_roles_privacy.sql` |
-| T14 | ready/pending apply | `20261213100000_t14_recipe_steps.sql` + `recipeSteps.ts` + RecipeDetail wiring |
-| T15 | ready/pending apply | `20261213110000_t15_taxonomy_terms.sql` |
-| T17 | ready/pending apply | `20261213120000_t17_search.sql` + `searchRecipes.ts` |
-| T21 | ready/pending apply | `20261213130000_t21_trust_badges.sql` |
-| T22 | ready/pending apply | `20261213150000_t22_recipe_media.sql` + `20261213151000_t22_media_assets_rights.sql` + `migrate-images.mjs` |
-| T26 | ready/pending apply | `20261213140000_t26_enable_publish_gate.sql` |
+| T38 | done | Applied live 2026-12-13 (`20261213090000_t38_rls_roles_privacy.sql`) |
+| T14 | done | Applied live + `recipeSteps.ts` + RecipeDetail wiring |
+| T15 | done | Applied live (`20261213110000_t15_taxonomy_terms.sql`) |
+| T17 | done | Applied live + `searchRecipes.ts` |
+| T21 | done | Applied live (`20261213130000_t21_trust_badges.sql`) |
+| T22 | partial | Media/rights migration applied; bulk image migrate still open |
+| T26 | done | Applied live (`20261213140000_t26_enable_publish_gate.sql`) |
 | T20 | partial | `RecipeSchema.tsx` minutes + sitemap rights filter; Rich Results CI still open |
-| T24 | ready/pending apply | `20261213160000_t24_import_pipeline.sql` + `import-batch.mjs` + `/admin/imports` |
-| T31 | ready/pending apply | `pantryRecipeMatch.ts` + `20261213165000_t31_pantry_recipe_matches_rpc.sql` + pantry UI |
-| T32 | ready/pending apply | `20261213170000_t32_shopping_pantry_loop.sql` (D6: affiliates hidden in UI) |
-| T33 | ready/pending apply | `20261213180000_t33_taste_profile.sql` |
-| T34 | ready/pending apply | `20261213190000_t34_meal_plan_candidates.sql` + `lib/meal-planner/candidates.ts` |
-| T35 | partial | `20261213200000_t35_cook_streaks.sql` + CookMode `record_cook`; wake lock/offline polish open |
-| T36 | ready/pending apply | `20261213210000_t36_collections.sql` + `/collections/:slug` |
-| T37 | ready/pending apply | `20261213220000_t37_analytics_views.sql` + `docs/metrics.md` |
-| T23 | ready/pending apply | `20261213230000_t23_dish_quality.sql` + `merge-duplicate-dishes.mjs` |
-| T39 | ready/pending apply | `20261213240000_t39_data_quality_scorecard.sql` |
-| T25 | step1 ready | `20261213250000_t25_block_legacy_writes.sql` + app legacy write removed; step2 drops blocked 7d |
-
-**Apply pending DB (when password works):** `node scripts/apply-world-class-pending.mjs`
+| T24 | done | Applied live + `import-batch.mjs` + `/admin/imports` |
+| T31 | done | Applied live + `pantryRecipeMatch.ts` + pantry UI |
+| T32 | done | Applied live (staples via slug list; D6 affiliates hidden in UI) |
+| T33 | done | Applied live |
+| T34 | done | Applied live + `lib/meal-planner/candidates.ts` |
+| T35 | partial | Streaks/`record_cook` applied; wake lock/offline polish open |
+| T36 | done | Applied live + `/collections/:slug` |
+| T37 | done | Applied live + `docs/metrics.md` |
+| T23 | partial | Quality views applied; manual dupe merge + dish editor polish open |
+| T39 | done | Scorecard + snapshots table applied |
+| T25 | step1 done | Legacy write trigger live; step2 column drops after 7 clean days |
 
 ## Owner decisions (stop when a task needs them)
 
@@ -50,6 +48,6 @@ Source: implementation plan JSON (2026-12-13). Rules: one task at a time in `exe
 
 ## Blockers
 
-1. **Supabase DB password** — `node scripts/_db-ping.mjs` must succeed before apply.
-2. Rotate pooler password after any chat paste.
-3. Coolify rebuild needs new git SHA after push.
+1. Rotate pooler password after chat paste (last apply 2026-12-13).
+2. Coolify: deploy latest `main` after migration fix commit.
+3. T13 ingredient parse queue still below 98% coverage.

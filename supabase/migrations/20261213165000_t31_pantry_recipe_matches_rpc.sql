@@ -17,10 +17,9 @@ as $$
   staples as (
     select i.id
     from public.ingredients i
-  where i.is_staple
-     or i.slug in (
-       'salt','water','oil','pepper','black-pepper','vegetable-oil','cooking-oil'
-     )
+    where i.slug in (
+      'salt','water','oil','pepper','black-pepper','vegetable-oil','cooking-oil'
+    )
   ),
   required as (
     select ri.recipe_id, ri.ingredient_id

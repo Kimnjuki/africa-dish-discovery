@@ -58,7 +58,9 @@ begin
   join public.ingredients i on i.id = ri.ingredient_id
   where ri.recipe_id = any (p_recipe_ids)
     and not ri.is_optional
-    and not coalesce(i.is_staple, false)
+    and i.slug not in (
+      'salt','water','oil','pepper','black-pepper','vegetable-oil','cooking-oil'
+    )
     and not exists (
       select 1 from public.pantry_items p
       where p.user_id = v_user
