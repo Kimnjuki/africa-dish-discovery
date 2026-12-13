@@ -35,11 +35,13 @@ const SeasonalCollections = () => {
     let cancelled = false;
     (async () => {
       setLoading(true);
-      const { data } = await supabase
-        .from("recipes")
-        .select("id,name,slug,image_url,country")
-        .in("slug", collection.recipeSlugs)
-        .limit(24);
+      const { applyPublicRecipeGate } = await import("@/lib/recipe-lifecycle");
+      const { data } = await applyPublicRecipeGate(
+        supabase
+          .from("recipes")
+          .select("id,name,slug,image_url,country")
+          .in("slug", collection.recipeSlugs)
+      ).limit(24);
       if (!cancelled) {
         setRecipes((data as RecipeRow[]) || []);
         setLoading(false);

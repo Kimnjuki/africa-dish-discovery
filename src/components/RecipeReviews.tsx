@@ -273,47 +273,26 @@ export const RecipeReviews = ({
         updated_at: new Date().toISOString(),
       };
 
-      if (userReview) {
-        const { error } = await supabase
-          .from("recipe_reviews")
-          .update(payload)
-          .eq("id", userReview.id);
-
-        if (error) {
-          // Column may not be migrated yet — fall back to text-only update
-          const { error: fallbackError } = await supabase
-            .from("recipe_reviews")
-            .update({
-              rating,
-              review_text: reviewText,
-              updated_at: new Date().toISOString(),
-            })
-            .eq("id", userReview.id);
-          if (fallbackError) throw fallbackError;
-        }
-        toast.success("Review updated");
-      } else {
-        const { error } = await supabase.from("recipe_reviews").insert({
-          recipe_id: recipeId,
-          user_id: user.id,
-          ...payload,
-        });
-
-        if (error) {
-          const { error: fallbackError } = await supabase.from("recipe_reviews").insert({
-            recipe_id: recipeId,
-            user_id: user.id,
-            rating,
-            review_text: reviewText || null,
-          });
-          if (fallbackError) throw fallbackError;
-        }
-        toast.success(
-          needsModeration
+      const { upsertRecipeReview } = await import("@/lib/api/reviews");
+      const result = await upsertRecipeReview({
+        userId: user.id,
+        recipeId,
+        payload: {
+          rating: payload.rating,
+          review_text: payload.review_text,
+          made_it: payload.made_it,
+          cooked_photo_url: payload.cooked_photo_url,
+          moderation_status: payload.moderation_status,
+        },
+      });
+      if (!result.ok) throw new Error(result.message);
+      toast.success(
+        userReview
+          ? "Review updated"
+          : needsModeration
             ? "Thanks — photo/long reviews appear after a quick check"
             : "Thanks — your “I made this” rating is live"
-        );
-      }
+      );
 
       if (recipeSlug && recipeName) {
         markCooked(recipeId, recipeSlug, recipeName, recipeCountry);

@@ -40,7 +40,9 @@ import { countryPath } from "@/lib/countryCanonical";
 import { resolveRecipeSeo, toCanonicalUrl } from "@/lib/recipeSeoOverrides";
 import { getRecipeSeoEnrichment } from "@/lib/recipeSeoEnrichment";
 import { isAfricanRecipe } from "@/lib/africaFilter";
-import { isCookbookDerived, isPubliclyListable } from "@/lib/content-rights";
+import { isCookbookDerived } from "@/lib/content-rights";
+import { shouldNoIndexRecipe } from "@/lib/recipe-lifecycle";
+import { cookMinutes, prepMinutes, totalMinutes } from "@/lib/recipe-time";
 import {
   canonicalRecipeSlug,
   isEgyptMinaSlug,
@@ -241,12 +243,16 @@ const RecipeDetail = () => {
           .eq("recipe_id", parsed.id)
           .maybeSingle(),
         rec?.country
-          ? supabase
-              .from("recipes")
-              .select("id,name,slug,country,image_url,category")
-              .eq("country", rec.country)
-              .neq("id", rec.id)
-              .limit(6)
+          ? (async () => {
+              const { applyPublicRecipeGate } = await import("@/lib/recipe-lifecycle");
+              return applyPublicRecipeGate(
+                supabase
+                  .from("recipes")
+                  .select("id,name,slug,country,image_url,category")
+                  .eq("country", rec.country)
+                  .neq("id", rec.id)
+              ).limit(6);
+            })()
           : Promise.resolve({ data: null as { id: string; name: string; slug?: string; country?: string; image_url?: string; category?: string }[] | null }),
       ]);
 
@@ -467,7 +473,7 @@ const RecipeDetail = () => {
           (Boolean(recipe) && !african) ||
           // Import artefacts stay reachable but out of the index until renamed.
           isEgyptMinaSlug(slug) ||
-          (Boolean(recipe) && !isPubliclyListable(recipe))
+          shouldNoIndexRecipe(recipe)
         }
       />
       {recipe && isCookbookDerived(recipe) && (
@@ -487,8 +493,8 @@ const RecipeDetail = () => {
             country: recipe.country,
             cuisine_type: recipe.cuisine_type,
             category: recipe.category,
-            prep_time: recipe.prep_time ?? recipe.prep_time_minutes,
-            cook_time: recipe.cook_time ?? recipe.cook_time_minutes,
+            prep_time: prepMinutes(recipe),
+            cook_time: cookMinutes(recipe),
             servings: recipe.servings,
             difficulty: recipe.difficulty,
             ingredients: recipe.ingredients,
@@ -586,8 +592,9 @@ const RecipeDetail = () => {
                     slug={recipe.slug || slug}
                   />
                   <div className="mb-5 grid grid-cols-2 gap-2 text-xs sm:grid-cols-4 sm:gap-3 sm:text-sm">
-                    <div className="rounded-md border p-2 sm:p-3"><Clock className="mb-1 h-4 w-4 text-primary" />Prep {recipe.prep_time || recipe.prep_time_minutes || "—"} min</div>
-                    <div className="rounded-md border p-2 sm:p-3"><Clock className="mb-1 h-4 w-4 text-primary" />Cook {recipe.cook_time || recipe.cook_time_minutes || "—"} min</div>
+                    <div className="rounded-md border p-2 sm:p-3"><Clock className="mb-1 h-4 w-4 text-primary" />Prep {prepMinutes(recipe) ?? "—"} min</div>
+                    <div className="rounded-md border p-2 sm:p-3"><Clock className="mb-1 h-4 w-4 text-primary" />Cook {cookMinutes(recipe) ?? "—"} min</div>
+                    <div className="rounded-md border p-2 sm:p-3"><Clock className="mb-1 h-4 w-4 text-primary" />Total {totalMinutes(recipe) || "—"} min</div>
                     <div className="rounded-md border p-2 sm:p-3"><ChefHat className="mb-1 h-4 w-4 text-primary" />{recipe.difficulty || "—"}</div>
                     <div className="rounded-md border p-2 sm:p-3">
                       <span className="mb-1 block text-[10px] uppercase tracking-wide text-muted-foreground">Heat</span>
@@ -658,8 +665,8 @@ const RecipeDetail = () => {
                           ingredients={recipe.ingredients}
                           steps={recipe.steps}
                           servings={recipe.servings}
-                          prepTime={recipe.prep_time ?? recipe.prep_time_minutes}
-                          cookTime={recipe.cook_time ?? recipe.cook_time_minutes}
+                          prepTime={prepMinutes(recipe)}
+                          cookTime={cookMinutes(recipe)}
                         />
                       )}
                       <PrintRecipeButton recipe={recipe} servingMultiplier={mult} />
@@ -786,8 +793,8 @@ const RecipeDetail = () => {
                         faqs={buildDefaultRecipeFaqs({
                           name: title,
                           country,
-                          prepTime: recipe.prep_time ?? recipe.prep_time_minutes,
-                          cookTime: recipe.cook_time ?? recipe.cook_time_minutes,
+                          prepTime: prepMinutes(recipe),
+                          cookTime: cookMinutes(recipe),
                           servings: recipe.servings,
                         })}
                         idKey={`${slug}-default`}
@@ -804,8 +811,8 @@ const RecipeDetail = () => {
                             {buildDefaultRecipeFaqs({
                               name: title,
                               country,
-                              prepTime: recipe.prep_time ?? recipe.prep_time_minutes,
-                              cookTime: recipe.cook_time ?? recipe.cook_time_minutes,
+                              prepTime: prepMinutes(recipe),
+                              cookTime: cookMinutes(recipe),
                               servings: recipe.servings,
                             }).map((item, i) => (
                               <AccordionItem key={i} value={`default-faq-${i}`}>

@@ -292,19 +292,14 @@ const WorldMapRecipes = () => {
     if (!requireAuth()) return;
     
     try {
-      const { error } = await supabase
-        .from('favorites')
-        .insert({ recipe_id: recipe.id, user_id: user.id });
-      
-      if (error) {
-        if (error.code === '23505') {
-          toast.info("Already in favorites");
-        } else {
-          throw error;
-        }
-      } else {
-        toast.success(`Added ${recipe.name} to favorites`);
+      const { addFavorite } = await import("@/lib/api/favorites");
+      const result = await addFavorite({ userId: user.id, recipeId: recipe.id });
+      if (!result.ok) {
+        toast.error(result.message);
+        return;
       }
+      if (result.already) toast.info("Already in favorites");
+      else toast.success(`Added ${recipe.name} to favorites`);
     } catch (error) {
       console.error('Error adding to favorites:', error);
       toast.error("Failed to add to favorites");

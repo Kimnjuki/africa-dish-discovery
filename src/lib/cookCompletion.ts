@@ -62,34 +62,17 @@ export async function submitQuickCookRating(opts: {
     } = await supabase.auth.getUser();
     if (!user) return { ok: false, reason: "auth" };
 
-    const { data: existing } = await supabase
-      .from("recipe_reviews")
-      .select("id")
-      .eq("recipe_id", opts.recipeId)
-      .eq("user_id", user.id)
-      .maybeSingle();
-
-    if (existing?.id) {
-      const { error } = await supabase
-        .from("recipe_reviews")
-        .update({
-          rating: opts.rating,
-          made_it: true,
-          updated_at: new Date().toISOString(),
-        })
-        .eq("id", existing.id);
-      if (error) return { ok: false, reason: error.message };
-      return { ok: true };
-    }
-
-    const { error } = await supabase.from("recipe_reviews").insert({
-      recipe_id: opts.recipeId,
-      user_id: user.id,
-      rating: opts.rating,
-      made_it: true,
-      moderation_status: "approved",
+    const { upsertRecipeReview } = await import("@/lib/api/reviews");
+    const result = await upsertRecipeReview({
+      userId: user.id,
+      recipeId: opts.recipeId,
+      payload: {
+        rating: opts.rating,
+        made_it: true,
+        moderation_status: "approved",
+      },
     });
-    if (error) return { ok: false, reason: error.message };
+    if (!result.ok) return { ok: false, reason: result.message };
     return { ok: true };
   } catch (e) {
     return { ok: false, reason: e instanceof Error ? e.message : "unknown" };

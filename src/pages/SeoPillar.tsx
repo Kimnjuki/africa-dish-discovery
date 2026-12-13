@@ -39,39 +39,48 @@ const SeoPillar = () => {
       setLoading(true);
       let rows: RecipeRow[] = [];
 
+      const { applyPublicRecipeGate } = await import("@/lib/recipe-lifecycle");
+
       if (pillar.featuredSlugs?.length) {
-        const { data } = await supabase
-          .from("recipes")
-          .select("id,name,slug,image_url,brief_description,country,category")
-          .in("slug", pillar.featuredSlugs)
-          .limit(24);
+        const { data } = await applyPublicRecipeGate(
+          supabase
+            .from("recipes")
+            .select("id,name,slug,image_url,brief_description,country,category")
+            .in("slug", pillar.featuredSlugs)
+        ).limit(24);
         rows = (data as RecipeRow[]) || [];
       }
 
       if (rows.length < 8 && pillar.countrySlug) {
-        const { data } = await supabase
-          .from("recipes")
-          .select("id,name,slug,image_url,brief_description,country,category")
-          .or(countryPostgrestOr(pillar.countrySlug))
+        const { data } = await applyPublicRecipeGate(
+          supabase
+            .from("recipes")
+            .select("id,name,slug,image_url,brief_description,country,category")
+            .or(countryPostgrestOr(pillar.countrySlug))
+        )
           .order("name")
           .limit(24);
         const extra = ((data as RecipeRow[]) || []).filter((r) => !rows.some((x) => x.id === r.id));
         rows = [...rows, ...extra].slice(0, 24);
       } else if (rows.length < 8 && pillar.dietTag) {
-        const { data } = await supabase
-          .from("recipes")
-          .select("id,name,slug,image_url,brief_description,country,category,dietary_tags")
-          .contains("dietary_tags", [pillar.dietTag])
-          .or("is_african.eq.true,continent.eq.Africa")
+        const { data } = await applyPublicRecipeGate(
+          supabase
+            .from("recipes")
+            .select("id,name,slug,image_url,brief_description,country,category,dietary_tags")
+            .contains("dietary_tags", [pillar.dietTag])
+            .or("is_african.eq.true,continent.eq.Africa")
+        )
           .order("name")
           .limit(24);
         const extra = ((data as RecipeRow[]) || []).filter((r) => !rows.some((x) => x.id === r.id));
         rows = [...rows, ...extra].slice(0, 24);
       } else if (rows.length < 8) {
-        const { data } = await supabase
-          .from("recipes")
-          .select("id,name,slug,image_url,brief_description,country,category")
-          .or("is_african.eq.true,continent.eq.Africa")
+        const { data } = await applyPublicRecipeGate(
+          supabase
+            .from("recipes")
+            .select("id,name,slug,image_url,brief_description,country,category")
+            .or("is_african.eq.true,continent.eq.Africa")
+        )
           .order("name")
           .limit(16);
         const extra = ((data as RecipeRow[]) || []).filter((r) => !rows.some((x) => x.id === r.id));

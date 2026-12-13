@@ -1479,44 +1479,68 @@ export type Database = {
         Row: {
           created_at: string | null
           display_text: string | null
+          grams_estimate: number | null
+          group_label: string | null
           id: string
           ingredient_id: string
           is_optional: boolean | null
+          parse_confidence: number | null
           preparation_note: string | null
-          quantity: number | null
+          quantity: string | null
+          quantity_max: number | null
+          quantity_numeric: number | null
+          raw_text: string | null
           recipe_id: string
+          resolution_status: string
           review_status: string | null
           sort_order: number | null
           source: string | null
           unit: string | null
+          unit_normalized: string | null
         }
         Insert: {
           created_at?: string | null
           display_text?: string | null
+          grams_estimate?: number | null
+          group_label?: string | null
           id?: string
           ingredient_id: string
           is_optional?: boolean | null
+          parse_confidence?: number | null
           preparation_note?: string | null
-          quantity?: number | null
+          quantity?: string | null
+          quantity_max?: number | null
+          quantity_numeric?: number | null
+          raw_text?: string | null
           recipe_id: string
+          resolution_status?: string
           review_status?: string | null
           sort_order?: number | null
           source?: string | null
           unit?: string | null
+          unit_normalized?: string | null
         }
         Update: {
           created_at?: string | null
           display_text?: string | null
+          grams_estimate?: number | null
+          group_label?: string | null
           id?: string
           ingredient_id?: string
           is_optional?: boolean | null
+          parse_confidence?: number | null
           preparation_note?: string | null
-          quantity?: number | null
+          quantity?: string | null
+          quantity_max?: number | null
+          quantity_numeric?: number | null
+          raw_text?: string | null
           recipe_id?: string
+          resolution_status?: string
           review_status?: string | null
           sort_order?: number | null
           source?: string | null
           unit?: string | null
+          unit_normalized?: string | null
         }
         Relationships: [
           {
@@ -1730,6 +1754,7 @@ export type Database = {
       recipes: {
         Row: {
           allergen_tags: string[] | null
+          avg_rating: number | null
           brief_description: string | null
           calories: number | null
           carbon_footprint_score: number | null
@@ -1755,23 +1780,38 @@ export type Database = {
           id: string
           image_url: string | null
           ingredients: Json
+          content_rights_status:
+            | Database["public"]["Enums"]["content_rights_status"]
+            | null
+          country_id: string | null
+          diet_claims_verified: boolean
+          diet_claims_verified_at: string | null
+          diet_claims_verified_by: string | null
+          geo_scope: string
           is_african: boolean | null
           is_verified_authentic: boolean | null
           item_type: string | null
           local_names: string[] | null
           name: string
+          noindex: boolean
           occasion_tags: string[] | null
           ethnic_group: string | null
+          passive_time_minutes: number | null
           prep_time: number | null
           prep_time_minutes: number | null
           protein: number | null
+          published_at: string | null
+          rating_count: number
           region_id: string | null
+          rights_notes: string | null
           safety_notes: string | null
           servings: number | null
           slug: string
+          status: Database["public"]["Enums"]["recipe_status"]
           steps: Json | null
           summary: string | null
           tags: string[] | null
+          total_time_minutes: number | null
           umami_level: number | null
           updated_at: string | null
           variant_type:
@@ -1788,19 +1828,27 @@ export type Database = {
           carbon_footprint_score?: number | null
           carbs?: number | null
           category?: string | null
+          content_rights_status?:
+            | Database["public"]["Enums"]["content_rights_status"]
+            | null
           continent?: string | null
           cook_time?: number | null
           cook_time_minutes?: number | null
           country: string
+          country_id?: string | null
           created_at?: string | null
           created_by?: string | null
           cuisine_type?: string | null
           cultural_heritage_status?: string | null
+          diet_claims_verified?: boolean
+          diet_claims_verified_at?: string | null
+          diet_claims_verified_by?: string | null
           dietary_tags?: string[] | null
           difficulty?: string | null
           dish_id?: string | null
           ethnic_group?: string | null
           fats?: number | null
+          geo_scope?: string
           global_rank_taste_atlas?: number | null
           heat_level?: number | null
           heat_profile?: string | null
@@ -1814,14 +1862,19 @@ export type Database = {
           item_type?: string | null
           local_names?: string[] | null
           name: string
+          noindex?: boolean
           occasion_tags?: string[] | null
+          passive_time_minutes?: number | null
           prep_time?: number | null
           prep_time_minutes?: number | null
           protein?: number | null
+          published_at?: string | null
           region_id?: string | null
+          rights_notes?: string | null
           safety_notes?: string | null
           servings?: number | null
           slug: string
+          status?: Database["public"]["Enums"]["recipe_status"]
           steps?: Json | null
           summary?: string | null
           tags?: string[] | null
@@ -1841,19 +1894,27 @@ export type Database = {
           carbon_footprint_score?: number | null
           carbs?: number | null
           category?: string | null
+          content_rights_status?:
+            | Database["public"]["Enums"]["content_rights_status"]
+            | null
           continent?: string | null
           cook_time?: number | null
           cook_time_minutes?: number | null
           country?: string
+          country_id?: string | null
           created_at?: string | null
           created_by?: string | null
           cuisine_type?: string | null
           cultural_heritage_status?: string | null
+          diet_claims_verified?: boolean
+          diet_claims_verified_at?: string | null
+          diet_claims_verified_by?: string | null
           dietary_tags?: string[] | null
           difficulty?: string | null
           dish_id?: string | null
           ethnic_group?: string | null
           fats?: number | null
+          geo_scope?: string
           global_rank_taste_atlas?: number | null
           heat_level?: number | null
           heat_profile?: string | null
@@ -1867,14 +1928,19 @@ export type Database = {
           item_type?: string | null
           local_names?: string[] | null
           name?: string
+          noindex?: boolean
           occasion_tags?: string[] | null
+          passive_time_minutes?: number | null
           prep_time?: number | null
           prep_time_minutes?: number | null
           protein?: number | null
+          published_at?: string | null
           region_id?: string | null
+          rights_notes?: string | null
           safety_notes?: string | null
           servings?: number | null
           slug?: string
+          status?: Database["public"]["Enums"]["recipe_status"]
           steps?: Json | null
           summary?: string | null
           tags?: string[] | null
@@ -2656,6 +2722,81 @@ export type Database = {
       }
     }
     Views: {
+      recipe_ingredient_parse_queue: {
+        Row: {
+          candidate_ingredient_ids: string[]
+          created_at: string
+          id: string
+          line_no: number
+          parsed: Json | null
+          raw_text: string
+          recipe_id: string
+          resolved_by: string | null
+          status: string
+        }
+        Insert: {
+          candidate_ingredient_ids?: string[]
+          created_at?: string
+          id?: string
+          line_no: number
+          parsed?: Json | null
+          raw_text: string
+          recipe_id: string
+          resolved_by?: string | null
+          status?: string
+        }
+        Update: {
+          candidate_ingredient_ids?: string[]
+          created_at?: string
+          id?: string
+          line_no?: number
+          parsed?: Json | null
+          raw_text?: string
+          recipe_id?: string
+          resolved_by?: string | null
+          status?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "recipe_ingredient_parse_queue_recipe_id_fkey"
+            columns: ["recipe_id"]
+            isOneToOne: false
+            referencedRelation: "recipes"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      recipe_publish_readiness: {
+        Row: {
+          blockers: string[] | null
+          content_rights_status:
+            | Database["public"]["Enums"]["content_rights_status"]
+            | null
+          country: string | null
+          id: string | null
+          is_african: boolean | null
+          name: string | null
+          noindex: boolean | null
+          slug: string | null
+          status: Database["public"]["Enums"]["recipe_status"] | null
+        }
+        Relationships: []
+      }
+      recipe_time_conflicts: {
+        Row: {
+          cook_conflict: boolean | null
+          cook_time: number | null
+          cook_time_minutes: number | null
+          id: string | null
+          name: string | null
+          prep_conflict: boolean | null
+          prep_time: number | null
+          prep_time_minutes: number | null
+          slug: string | null
+          status: Database["public"]["Enums"]["recipe_status"] | null
+        }
+        Relationships: []
+      }
       discover_africa: {
         Row: {
           cook_time: number | null
@@ -2774,6 +2915,15 @@ export type Database = {
     }
     Enums: {
       app_role: "admin" | "moderator" | "user"
+      content_rights_status:
+        | "original"
+        | "licensed"
+        | "public_domain"
+        | "cc_licensed"
+        | "legacy_unreviewed"
+        | "needs_review"
+        | "quarantined"
+      recipe_status: "draft" | "in_review" | "published" | "archived"
       recipe_variant_type:
         | "Traditional_Village"
         | "Modern_City"
@@ -2908,6 +3058,16 @@ export const Constants = {
   public: {
     Enums: {
       app_role: ["admin", "moderator", "user"],
+      content_rights_status: [
+        "original",
+        "licensed",
+        "public_domain",
+        "cc_licensed",
+        "legacy_unreviewed",
+        "needs_review",
+        "quarantined",
+      ],
+      recipe_status: ["draft", "in_review", "published", "archived"],
       recipe_variant_type: [
         "Traditional_Village",
         "Modern_City",

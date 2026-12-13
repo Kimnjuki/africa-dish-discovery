@@ -19,6 +19,7 @@ import { NutritionBadge } from "@/components/NutritionBadge";
 import RecipeImagePlaceholder from "@/components/RecipeImagePlaceholder";
 import { withParsedRecipeFields, type IngredientValue, type StepValue } from "@/types/content";
 import { toSlug } from "@/lib/recipeText";
+import { totalMinutes } from "@/lib/recipe-time";
 
 interface Recipe {
   id: string;
@@ -28,6 +29,9 @@ interface Recipe {
   summary: string;
   prep_time: number;
   cook_time: number;
+  prep_time_minutes?: number;
+  cook_time_minutes?: number;
+  total_time_minutes?: number;
   servings: number;
   difficulty: string;
   tags: string[];
@@ -84,12 +88,15 @@ const Meals = () => {
 
   const fetchRecipes = async () => {
     try {
-      const { data, error } = await supabase
-        .from("recipes")
-        .select(
-          "id,name,slug,country,summary,prep_time,cook_time,servings,difficulty,tags,ingredients,steps,image_url,category,calories,protein,carbs,fats"
-        )
-        .or("is_african.eq.true,continent.eq.Africa")
+      const { applyPublicRecipeGate } = await import("@/lib/recipe-lifecycle");
+      const { data, error } = await applyPublicRecipeGate(
+        supabase
+          .from("recipes")
+          .select(
+            "id,name,slug,country,summary,prep_time,cook_time,prep_time_minutes,cook_time_minutes,total_time_minutes,servings,difficulty,tags,ingredients,steps,image_url,category,calories,protein,carbs,fats"
+          )
+          .or("is_african.eq.true,continent.eq.Africa")
+      )
         .order("created_at", { ascending: false })
         .limit(120);
 
@@ -404,7 +411,7 @@ const Meals = () => {
                       </div>
                       
                       <div className="flex items-center justify-between text-xs text-muted-foreground mb-2">
-                        <span>⏱️ {recipe.prep_time + recipe.cook_time} min</span>
+                        <span>⏱️ {totalMinutes(recipe)} min</span>
                         <span>🍽️ {recipe.servings} servings</span>
                         <span>📊 {recipe.difficulty}</span>
                       </div>

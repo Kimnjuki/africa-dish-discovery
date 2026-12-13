@@ -376,9 +376,11 @@ try {
     // (Global cookbook imports stay in the app but are demoted from search).
     fetchAll(
       "recipes",
-      "id,slug,name,dish_id,summary,country,image_url,updated_at,created_at,is_african,continent,tags,history,category",
+      "id,slug,name,dish_id,summary,country,image_url,updated_at,created_at,is_african,continent,tags,history,category,status,noindex,content_rights_status",
       {
-      filter: "slug=not.is.null&or=(is_african.eq.true,continent.eq.Africa)",
+      // T11: crawl graph = published + indexable African recipes only
+      filter:
+        "slug=not.is.null&status=eq.published&noindex=eq.false&or=(is_african.eq.true,continent.eq.Africa)",
       order: "slug.asc",
     }
     ),
@@ -388,7 +390,8 @@ try {
     }),
     // Country hubs in sitemap: African cuisines only (closes Global dilution).
     fetchAll("recipes", "country,updated_at", {
-      filter: "country=not.is.null&or=(is_african.eq.true,continent.eq.Africa)",
+      filter:
+        "country=not.is.null&status=eq.published&noindex=eq.false&or=(is_african.eq.true,continent.eq.Africa)",
       order: "country.asc",
     }),
     fetchAll("blog_posts", "slug,title,excerpt,image_url,published_at,updated_at,is_published", {

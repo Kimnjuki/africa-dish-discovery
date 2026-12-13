@@ -21,6 +21,7 @@ import {
   countryPostgrestOr,
 } from "@/lib/countryCanonical";
 import { countryRecipePillar } from "@/lib/countryRecipePillars";
+import { totalMinutes } from "@/lib/recipe-time";
 
 interface Recipe {
   id: string;
@@ -33,6 +34,9 @@ interface Recipe {
   continent: string | null;
   prep_time: number | null;
   cook_time: number | null;
+  prep_time_minutes?: number | null;
+  cook_time_minutes?: number | null;
+  total_time_minutes?: number | null;
   servings: number | null;
   calories: number | null;
   protein: number | null;
@@ -81,10 +85,13 @@ const CountryRecipes = () => {
     }
     (async () => {
       setLoading(true);
-      const { data } = await supabase
-        .from("recipes")
-        .select("id,name,slug,image_url,brief_description,difficulty,category,continent,prep_time,cook_time,servings,calories,protein,carbs,fats,tags,ingredients")
-        .or(countryPostgrestOr(canonicalSlug))
+      const { applyPublicRecipeGate } = await import("@/lib/recipe-lifecycle");
+      const { data } = await applyPublicRecipeGate(
+        supabase
+          .from("recipes")
+          .select("id,name,slug,image_url,brief_description,difficulty,category,continent,prep_time,cook_time,prep_time_minutes,cook_time_minutes,total_time_minutes,servings,calories,protein,carbs,fats,tags,ingredients")
+          .or(countryPostgrestOr(canonicalSlug))
+      )
         .order("name")
         .limit(300);
       setRecipes((data as unknown as Recipe[]) || []);
@@ -314,9 +321,9 @@ const CountryRecipes = () => {
                       {r.difficulty && <Badge variant="outline">{r.difficulty}</Badge>}
                       <NutritionBadge calories={r.calories ?? undefined} protein={r.protein ?? undefined} carbs={r.carbs ?? undefined} fats={r.fats ?? undefined} />
                     </div>
-                    {(r.prep_time || r.cook_time || r.servings) && (
+                    {(totalMinutes(r) > 0 || r.servings) && (
                       <div className="flex items-center gap-3 mt-2 text-xs text-muted-foreground">
-                        {(r.prep_time || r.cook_time) && <span>⏱️ {(r.prep_time ?? 0) + (r.cook_time ?? 0)} min</span>}
+                        {totalMinutes(r) > 0 && <span>⏱️ {totalMinutes(r)} min</span>}
                         {r.servings && <span>🍽️ {r.servings} servings</span>}
                       </div>
                     )}

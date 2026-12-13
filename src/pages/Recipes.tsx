@@ -19,6 +19,7 @@ import recipesHero from "@/assets/recipes-hero.jpg";
 import { withParsedRecipeFields, type IngredientValue, type StepValue } from "@/types/content";
 import { readErrorMessage } from "@/lib/errors";
 import { toSlug } from "@/lib/recipeText";
+import { totalMinutes } from "@/lib/recipe-time";
 
 interface Recipe {
   id: string;
@@ -28,6 +29,9 @@ interface Recipe {
   summary: string;
   prep_time: number;
   cook_time: number;
+  prep_time_minutes?: number;
+  cook_time_minutes?: number;
+  total_time_minutes?: number;
   servings: number;
   difficulty: string;
   tags: string[];
@@ -41,7 +45,7 @@ interface Recipe {
 }
 
 const LIST_SELECT =
-  "id,name,slug,country,summary,prep_time,cook_time,servings,difficulty,tags,image_url,calories,protein,carbs,fats,ingredients,steps";
+  "id,name,slug,country,summary,prep_time,cook_time,prep_time_minutes,cook_time_minutes,total_time_minutes,servings,difficulty,tags,image_url,calories,protein,carbs,fats,ingredients,steps";
 const PAGE_LIMIT = 60;
 
 const Recipes = () => {
@@ -93,10 +97,10 @@ const Recipes = () => {
     try {
       setLoading(true);
 
-      const { data, error } = await supabase
-        .from("recipes")
-        .select(LIST_SELECT)
-        .or("is_african.eq.true,continent.eq.Africa")
+      const { applyPublicRecipeGate } = await import("@/lib/recipe-lifecycle");
+      const { data, error } = await applyPublicRecipeGate(
+        supabase.from("recipes").select(LIST_SELECT).or("is_african.eq.true,continent.eq.Africa")
+      )
         .order("created_at", { ascending: false })
         .limit(PAGE_LIMIT);
 
@@ -133,32 +137,14 @@ const Recipes = () => {
     }
 
     try {
-      // Check if already favorited
-      const { data: existing } = await supabase
-        .from('favorites')
-        .select('id')
-        .eq('recipe_id', recipeId)
-        .eq('user_id', user.id)
-        .maybeSingle();
-
-      if (existing) {
-        toast.info("Already in favorites");
+      const { addFavorite } = await import("@/lib/api/favorites");
+      const result = await addFavorite({ userId: user.id, recipeId });
+      if (!result.ok) {
+        toast.error(result.message);
         return;
       }
-
-      const { error } = await supabase
-        .from('favorites')
-        .insert({
-          recipe_id: recipeId,
-          user_id: user.id
-        });
-
-      if (error) {
-        console.error('Supabase error:', error);
-        throw error;
-      }
-
-      toast.success(`Added ${recipeName} to favorites`);
+      if (result.already) toast.info("Already in favorites");
+      else toast.success(`Added ${recipeName} to favorites`);
     } catch (error: unknown) {
       console.error('Error adding to favorites:', error);
       toast.error(readErrorMessage(error) || "Failed to add to favorites");
@@ -351,7 +337,7 @@ const Recipes = () => {
                     <div className="flex items-center justify-between text-sm text-muted-foreground mb-4">
                       <div className="flex items-center gap-1">
                         <Clock className="w-4 h-4" />
-                        <span>{(recipe.prep_time || 0) + (recipe.cook_time || 0)} min</span>
+                        <span>{totalMinutes(recipe)} min</span>
                       </div>
                       <div className="flex items-center gap-1">
                         <Users className="w-4 h-4" />

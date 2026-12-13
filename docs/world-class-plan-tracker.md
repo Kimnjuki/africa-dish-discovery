@@ -6,14 +6,14 @@ Source: implementation plan JSON (2026-12-13). Rules: one task at a time in `exe
 
 | ID | Status | Notes |
 | --- | --- | --- |
-| T00 | partial | Baseline + REST probe done; live pg_dump/staging still need DATABASE_URL + Docker |
-| T01 | in_progress | App/sitemap quarantine live; DB migration written (apply on staging when URI available). D2 default = quarantine |
-| T02 | in_progress | UI hotfix + diet-claims helper + tests shipped; DB migration written for staging |
-| T10 | in_progress | Migration + `lib/countries.ts` ready; apply blocked on DATABASE_URL |
-| T11 | todo | Needs T01, T10; decision D1 |
-| T12 | todo | Needs T00; decision D3 |
-| T13 | todo | Needs T10 |
-| T16 | todo | Needs T00 |
+| T00 | partial | Live pg audit done; `.env` has DIRECT_URL; Docker/pg_dump staging still optional |
+| T01 | done | App/sitemap quarantine + DB applied (`content_rights_status`: 396 quarantined, 56 needs_review, 1794 legacy) |
+| T02 | done | UI + diet-claims helper shipped; DB columns (`diet_claims_verified*`) applied |
+| T10 | done | Applied live: 54 African countries, 265 aliases, 1879/2246 recipes with `country_id` |
+| T11 | done | Lifecycle applied; public filters + `/admin/publish-readiness`; D1 default in force (counts shift after T12 demotions) |
+| T12 | done | Canonical minutes + `total_time_minutes`; 353 conflicts demoted to draft; `/admin/time-conflicts`; D3 default in force |
+| T13 | done | Structured RI cols + parse queue + snapshot trigger; parser tests pass; batch exact-only run; `/admin/ingredient-parse-queue` (coverage still below 98% — queue work remains) |
+| T16 | blocked | Migration + app upserts ready; **apply blocked — DIRECT_URL password auth failed** (update `.env` then apply `20261213070000_t16_constraint_sweep.sql`) |
 | T30 | todo | Needs T13 |
 | T38 | todo | Needs T00, T11, T16 |
 | T14 | todo | Needs T00 |

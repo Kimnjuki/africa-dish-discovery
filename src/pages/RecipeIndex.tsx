@@ -27,7 +27,8 @@ import { LocalNameToggle, usePreferLocalNames } from "@/components/recipe/LocalN
 import { shouldIndexFacetUrl, canonicalForFacetUrl } from "@/lib/facetIndexation";
 import { countryPath, facetCountryLabel, sameCountry } from "@/lib/countryCanonical";
 import { track, EVENTS } from "@/lib/analytics";
-import { isPubliclyListable } from "@/lib/content-rights";
+import { applyPublicRecipeGate, isPubliclyPublished } from "@/lib/recipe-lifecycle";
+import { totalMinutes } from "@/lib/recipe-time";
 
 /** Index-list recipe — steps intentionally omitted to reduce payload. */
 interface IndexRecipe {
@@ -135,12 +136,14 @@ const RecipeIndex = () => {
       // Show list ASAP; enrich ingredient graph text afterward.
       // Default Africa-first catalog for topical authority; users can still
       // open ?continent=… facets once loaded (non-Africa rows simply absent here).
-      const recipeRes = await supabase
-        .from("recipes")
-        .select(
-          "id,name,slug,country,continent,category,summary,difficulty,prep_time,cook_time,servings,tags,history,dietary_tags,image_url,ingredients,calories,protein,carbs,fats,dishes(original_name_native)"
-        )
-        .or("is_african.eq.true,continent.eq.Africa")
+      const recipeRes = await applyPublicRecipeGate(
+        supabase
+          .from("recipes")
+          .select(
+            "id,name,slug,country,continent,category,summary,difficulty,prep_time,cook_time,prep_time_minutes,cook_time_minutes,total_time_minutes,servings,tags,history,dietary_tags,image_url,ingredients,calories,protein,carbs,fats,status,noindex,content_rights_status,dishes(original_name_native)"
+          )
+          .or("is_african.eq.true,continent.eq.Africa")
+      )
         .order("name", { ascending: true })
         .limit(1500);
       if (cancelled) return;
@@ -158,7 +161,7 @@ const RecipeIndex = () => {
               }
             >
           )
-            .filter((row) => isPubliclyListable(row))
+            .filter((row) => isPubliclyPublished(row))
             .map((row) => {
             const dish = Array.isArray(row.dishes) ? row.dishes[0] : row.dishes;
             const native = dish?.original_name_native?.trim();
@@ -216,12 +219,7 @@ const RecipeIndex = () => {
         return false;
       // T02: diet facet disabled — legacy dietary_tags are unsafe to filter on
       void dietFilter;
-      if (
-        except !== "time" &&
-        timeFilter > 0 &&
-        (r.prep_time || 0) + (r.cook_time || 0) > timeFilter
-      )
-        return false;
+      if (except !== "time" && timeFilter > 0 && totalMinutes(r) > timeFilter) return false;
       if (
         except !== "q" &&
         queryExpansion.normalized &&
@@ -284,7 +282,7 @@ const RecipeIndex = () => {
       if (category && r.category !== category) return false;
       if (difficulty && r.difficulty !== difficulty) return false;
       void diet; // T02: ignore legacy diet query param
-      if (time > 0 && (r.prep_time || 0) + (r.cook_time || 0) > time) return false;
+      if (time > 0 && totalMinutes(r) > time) return false;
       if (queryExpansion.normalized && !recipeMatchesExpanded(r, queryExpansion)) return false;
       if (ingredient && !recipeHasIngredient(r, ingredient)) return false;
       return true;
@@ -528,7 +526,7 @@ const RecipeIndex = () => {
                 <>
                   <div className="grid sm:grid-cols-2 xl:grid-cols-3 gap-6">
                     {results.slice(0, visible).map((r) => {
-                      const total = (r.prep_time || 0) + (r.cook_time || 0);
+                      const total = totalMinutes(r);
                       const local = (r.local_names || []).find(Boolean);
                       const heading = preferLocal && local ? local : r.name;
                       const gloss = preferLocal && local ? r.name : local;

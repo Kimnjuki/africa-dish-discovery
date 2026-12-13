@@ -10,6 +10,7 @@ import RecipeImagePlaceholder from "./RecipeImagePlaceholder";
 import useRequireAuth from "@/hooks/useRequireAuth";
 import CookingPopup from "./CookingPopup";
 import { withParsedRecipeFields, type IngredientValue, type StepValue } from "@/types/content";
+import { totalMinutes } from "@/lib/recipe-time";
 
 interface Recipe {
   id: string;
@@ -19,6 +20,9 @@ interface Recipe {
   summary?: string;
   prep_time?: number;
   cook_time?: number;
+  prep_time_minutes?: number;
+  cook_time_minutes?: number;
+  total_time_minutes?: number;
   servings?: number;
   difficulty?: string;
   tags?: string[];
@@ -43,26 +47,26 @@ const FeaturedRecipes = () => {
     try {
       const africaFilter = "is_african.eq.true,continent.eq.Africa";
       const listCols =
-        "id,name,slug,country,summary,prep_time,cook_time,servings,difficulty,tags,history,image_url,calories,protein,carbs,fats,ingredients,steps";
-      const { data, error } = await supabase
-        .from("recipes")
-        .select(listCols)
-        .or(africaFilter)
+        "id,name,slug,country,summary,prep_time,cook_time,prep_time_minutes,cook_time_minutes,total_time_minutes,servings,difficulty,tags,history,image_url,calories,protein,carbs,fats,ingredients,steps,status,noindex,content_rights_status";
+      const { applyPublicRecipeGate, isPubliclyPublished } = await import(
+        "@/lib/recipe-lifecycle"
+      );
+      const { data, error } = await applyPublicRecipeGate(
+        supabase.from("recipes").select(listCols).or(africaFilter)
+      )
         .not("image_url", "is", null)
         .order("created_at", { ascending: false })
         .limit(24);
 
       if (error) throw error;
-      const { isPubliclyListable } = await import("@/lib/content-rights");
-      let rows = (data || []).filter((r) => isPubliclyListable(r)).slice(0, 6);
+      let rows = (data || []).filter((r) => isPubliclyPublished(r)).slice(0, 6);
       if (rows.length < 6) {
-        const { data: fallback } = await supabase
-          .from("recipes")
-          .select(listCols)
-          .or(africaFilter)
+        const { data: fallback } = await applyPublicRecipeGate(
+          supabase.from("recipes").select(listCols).or(africaFilter)
+        )
           .order("created_at", { ascending: false })
           .limit(24);
-        rows = (fallback || rows).filter((r) => isPubliclyListable(r)).slice(0, 6);
+        rows = (fallback || rows).filter((r) => isPubliclyPublished(r)).slice(0, 6);
       }
       setRecipes(rows.map(withParsedRecipeFields));
     } catch (error) {
@@ -83,19 +87,14 @@ const FeaturedRecipes = () => {
     if (!requireAuth()) return;
     
     try {
-      const { error } = await supabase
-        .from('favorites')
-        .insert({ recipe_id: recipe.id, user_id: user.id });
-      
-      if (error) {
-        if (error.code === '23505') {
-          toast.info("Already in favorites");
-        } else {
-          throw error;
-        }
-      } else {
-        toast.success(`Added ${recipe.name} to favorites`);
+      const { addFavorite } = await import("@/lib/api/favorites");
+      const result = await addFavorite({ userId: user.id, recipeId: recipe.id });
+      if (!result.ok) {
+        toast.error(result.message);
+        return;
       }
+      if (result.already) toast.info("Already in favorites");
+      else toast.success(`Added ${recipe.name} to favorites`);
     } catch (error) {
       console.error('Error adding to favorites:', error);
       toast.error("Failed to add to favorites");
@@ -200,10 +199,10 @@ const FeaturedRecipes = () => {
                   )}
 
                   <div className="flex flex-wrap gap-3 mb-4 text-xs text-muted-foreground">
-                    {(recipe.prep_time || recipe.cook_time) && (
+                    {totalMinutes(recipe) > 0 && (
                       <div className="flex items-center gap-1">
                         <Clock className="w-3 h-3 text-primary" />
-                        <span>{(recipe.prep_time || 0) + (recipe.cook_time || 0)} min</span>
+                        <span>{totalMinutes(recipe)} min</span>
                       </div>
                     )}
                     {recipe.servings && (

@@ -53,6 +53,9 @@ const EditorialReview = lazy(() => import("./pages/EditorialReview"));
 const AdminDishQA = lazy(() => import("./pages/AdminDishQA"));
 const AdminDataQuality = lazy(() => import("./pages/AdminDataQuality"));
 const AdminFirstRatings = lazy(() => import("./pages/AdminFirstRatings"));
+const AdminPublishReadiness = lazy(() => import("./pages/AdminPublishReadiness"));
+const AdminTimeConflicts = lazy(() => import("./pages/AdminTimeConflicts"));
+const AdminIngredientParseQueue = lazy(() => import("./pages/AdminIngredientParseQueue"));
 const RecipeDetail = lazy(() => import("./pages/RecipeDetail"));
 const MyList = lazy(() => import("./pages/MyList"));
 const Household = lazy(() => import("./pages/Household"));
@@ -149,6 +152,9 @@ const App = () => (
               <Route path="/admin/dish-qa" element={<AdminGate><AdminDishQA /></AdminGate>} />
               <Route path="/admin/data-quality" element={<AdminGate><AdminDataQuality /></AdminGate>} />
               <Route path="/admin/first-ratings" element={<AdminGate><AdminFirstRatings /></AdminGate>} />
+              <Route path="/admin/publish-readiness" element={<AdminGate><AdminPublishReadiness /></AdminGate>} />
+              <Route path="/admin/time-conflicts" element={<AdminGate><AdminTimeConflicts /></AdminGate>} />
+              <Route path="/admin/ingredient-parse-queue" element={<AdminGate><AdminIngredientParseQueue /></AdminGate>} />
               <Route path="/recipe/:slug" element={<RecipeDetail />} />
               <Route path="/cuisine-map" element={<CuisineMap />} />
               {/* Keyword pillars (Ubersuggest/Ahrefs cluster landing pages) */}
