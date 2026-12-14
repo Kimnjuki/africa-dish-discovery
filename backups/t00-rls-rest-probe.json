@@ -1,0 +1,1021 @@
+{
+  "generated_at": "2026-12-12T23:00:19.163Z",
+  "project": "https://qfctezxqcomhrasrsvjg.supabase.co",
+  "openapi_table_count": 50,
+  "tables_from_openapi": [
+    "affiliate_suppliers",
+    "ai_audit_log",
+    "badges",
+    "blog_posts",
+    "contact_submissions",
+    "creator_profiles",
+    "cultural_stories",
+    "discover_africa",
+    "discover_filters",
+    "dishes",
+    "events",
+    "favorites",
+    "ingredient_aliases",
+    "ingredient_availability",
+    "ingredient_substitutions",
+    "ingredients",
+    "meal_plan_templates",
+    "meal_plans",
+    "media_assets",
+    "missing_items_report",
+    "missing_recipes_report",
+    "missing_recipes_staging",
+    "newsletter_subscribers",
+    "pantry_items",
+    "personalized_recommendations",
+    "planned_meals",
+    "profiles",
+    "pronunciation_guides",
+    "recipe_ingredients",
+    "recipe_ratings_summary",
+    "recipe_reviews",
+    "recipe_similarity_scores",
+    "recipe_translations",
+    "recipes",
+    "regions",
+    "saved_items",
+    "shopping_list_items",
+    "shopping_lists",
+    "trends",
+    "uploads",
+    "user_badges",
+    "user_challenges",
+    "user_passport_stamps",
+    "user_recipe_interactions",
+    "user_roles",
+    "user_taste_profiles",
+    "venue_offerings",
+    "venues",
+    "view_leaderboard_global",
+    "view_leaderboard_regional"
+  ],
+  "probes": [
+    {
+      "table": "pantry_items",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "pantry_items",
+      "role": "service_role",
+      "status": 206,
+      "contentRange": "0-0/21",
+      "rowSample": 1,
+      "error": null
+    },
+    {
+      "table": "shopping_list_items",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "shopping_list_items",
+      "role": "service_role",
+      "status": 206,
+      "contentRange": "0-0/13",
+      "rowSample": 1,
+      "error": null
+    },
+    {
+      "table": "shopping_lists",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "shopping_lists",
+      "role": "service_role",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "favorites",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "favorites",
+      "role": "service_role",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "user_taste_profiles",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "user_taste_profiles",
+      "role": "service_role",
+      "status": 206,
+      "contentRange": "0-0/4",
+      "rowSample": 1,
+      "error": null
+    },
+    {
+      "table": "user_recipe_interactions",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "user_recipe_interactions",
+      "role": "service_role",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "meal_plans",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "meal_plans",
+      "role": "service_role",
+      "status": 206,
+      "contentRange": "0-0/2",
+      "rowSample": 1,
+      "error": null
+    },
+    {
+      "table": "planned_meals",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "planned_meals",
+      "role": "service_role",
+      "status": 206,
+      "contentRange": "0-0/2",
+      "rowSample": 1,
+      "error": null
+    },
+    {
+      "table": "profiles",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "profiles",
+      "role": "service_role",
+      "status": 206,
+      "contentRange": "0-0/8",
+      "rowSample": 1,
+      "error": null
+    },
+    {
+      "table": "contact_submissions",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "contact_submissions",
+      "role": "service_role",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "newsletter_subscribers",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "newsletter_subscribers",
+      "role": "service_role",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "ai_audit_log",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "ai_audit_log",
+      "role": "service_role",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "uploads",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "uploads",
+      "role": "service_role",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "user_roles",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "user_roles",
+      "role": "service_role",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "saved_items",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "saved_items",
+      "role": "service_role",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "recipe_reviews",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "recipe_reviews",
+      "role": "service_role",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "user_badges",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "user_badges",
+      "role": "service_role",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "user_passport_stamps",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "user_passport_stamps",
+      "role": "service_role",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "user_challenges",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "user_challenges",
+      "role": "service_role",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "creator_profiles",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "creator_profiles",
+      "role": "service_role",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "recipes",
+      "role": "anon",
+      "status": 206,
+      "contentRange": "0-0/2246",
+      "rowSample": 1,
+      "error": null
+    },
+    {
+      "table": "recipes",
+      "role": "service_role",
+      "status": 206,
+      "contentRange": "0-0/2246",
+      "rowSample": 1,
+      "error": null
+    },
+    {
+      "table": "dishes",
+      "role": "anon",
+      "status": 206,
+      "contentRange": "0-0/1574",
+      "rowSample": 1,
+      "error": null
+    },
+    {
+      "table": "dishes",
+      "role": "service_role",
+      "status": 206,
+      "contentRange": "0-0/1574",
+      "rowSample": 1,
+      "error": null
+    },
+    {
+      "table": "ingredients",
+      "role": "anon",
+      "status": 206,
+      "contentRange": "0-0/681",
+      "rowSample": 1,
+      "error": null
+    },
+    {
+      "table": "ingredients",
+      "role": "service_role",
+      "status": 206,
+      "contentRange": "0-0/681",
+      "rowSample": 1,
+      "error": null
+    },
+    {
+      "table": "blog_posts",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "blog_posts",
+      "role": "service_role",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "regions",
+      "role": "anon",
+      "status": 206,
+      "contentRange": "0-0/13",
+      "rowSample": 1,
+      "error": null
+    },
+    {
+      "table": "regions",
+      "role": "service_role",
+      "status": 206,
+      "contentRange": "0-0/13",
+      "rowSample": 1,
+      "error": null
+    },
+    {
+      "table": "media_assets",
+      "role": "anon",
+      "status": 206,
+      "contentRange": "0-0/159",
+      "rowSample": 1,
+      "error": null
+    },
+    {
+      "table": "media_assets",
+      "role": "service_role",
+      "status": 206,
+      "contentRange": "0-0/159",
+      "rowSample": 1,
+      "error": null
+    },
+    {
+      "table": "ingredient_aliases",
+      "role": "anon",
+      "status": 206,
+      "contentRange": "0-0/714",
+      "rowSample": 1,
+      "error": null
+    },
+    {
+      "table": "ingredient_aliases",
+      "role": "service_role",
+      "status": 206,
+      "contentRange": "0-0/714",
+      "rowSample": 1,
+      "error": null
+    },
+    {
+      "table": "recipe_ingredients",
+      "role": "anon",
+      "status": 206,
+      "contentRange": "0-0/14385",
+      "rowSample": 1,
+      "error": null
+    },
+    {
+      "table": "recipe_ingredients",
+      "role": "service_role",
+      "status": 206,
+      "contentRange": "0-0/14385",
+      "rowSample": 1,
+      "error": null
+    },
+    {
+      "table": "affiliate_suppliers",
+      "role": "anon",
+      "status": 206,
+      "contentRange": "0-0/30",
+      "rowSample": 1,
+      "error": null
+    },
+    {
+      "table": "affiliate_suppliers",
+      "role": "service_role",
+      "status": 206,
+      "contentRange": "0-0/30",
+      "rowSample": 1,
+      "error": null
+    },
+    {
+      "table": "badges",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "badges",
+      "role": "service_role",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "cultural_stories",
+      "role": "anon",
+      "status": 206,
+      "contentRange": "0-0/107",
+      "rowSample": 1,
+      "error": null
+    },
+    {
+      "table": "cultural_stories",
+      "role": "service_role",
+      "status": 206,
+      "contentRange": "0-0/107",
+      "rowSample": 1,
+      "error": null
+    },
+    {
+      "table": "discover_africa",
+      "role": "anon",
+      "status": 206,
+      "contentRange": "0-0/1594",
+      "rowSample": 1,
+      "error": null
+    },
+    {
+      "table": "discover_africa",
+      "role": "service_role",
+      "status": 206,
+      "contentRange": "0-0/1594",
+      "rowSample": 1,
+      "error": null
+    },
+    {
+      "table": "discover_filters",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "discover_filters",
+      "role": "service_role",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "events",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "0-0/1",
+      "rowSample": 1,
+      "error": null
+    },
+    {
+      "table": "events",
+      "role": "service_role",
+      "status": 200,
+      "contentRange": "0-0/1",
+      "rowSample": 1,
+      "error": null
+    },
+    {
+      "table": "ingredient_availability",
+      "role": "anon",
+      "status": 206,
+      "contentRange": "0-0/228",
+      "rowSample": 1,
+      "error": null
+    },
+    {
+      "table": "ingredient_availability",
+      "role": "service_role",
+      "status": 206,
+      "contentRange": "0-0/228",
+      "rowSample": 1,
+      "error": null
+    },
+    {
+      "table": "ingredient_substitutions",
+      "role": "anon",
+      "status": 206,
+      "contentRange": "0-0/86",
+      "rowSample": 1,
+      "error": null
+    },
+    {
+      "table": "ingredient_substitutions",
+      "role": "service_role",
+      "status": 206,
+      "contentRange": "0-0/86",
+      "rowSample": 1,
+      "error": null
+    },
+    {
+      "table": "meal_plan_templates",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "meal_plan_templates",
+      "role": "service_role",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "missing_items_report",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "missing_items_report",
+      "role": "service_role",
+      "status": 206,
+      "contentRange": "0-0/860",
+      "rowSample": 1,
+      "error": null
+    },
+    {
+      "table": "missing_recipes_report",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "missing_recipes_report",
+      "role": "service_role",
+      "status": 206,
+      "contentRange": "0-0/275",
+      "rowSample": 1,
+      "error": null
+    },
+    {
+      "table": "missing_recipes_staging",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "missing_recipes_staging",
+      "role": "service_role",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "personalized_recommendations",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "personalized_recommendations",
+      "role": "service_role",
+      "status": 206,
+      "contentRange": "0-0/416",
+      "rowSample": 1,
+      "error": null
+    },
+    {
+      "table": "pronunciation_guides",
+      "role": "anon",
+      "status": 206,
+      "contentRange": "0-0/400",
+      "rowSample": 1,
+      "error": null
+    },
+    {
+      "table": "pronunciation_guides",
+      "role": "service_role",
+      "status": 206,
+      "contentRange": "0-0/400",
+      "rowSample": 1,
+      "error": null
+    },
+    {
+      "table": "recipe_ratings_summary",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "recipe_ratings_summary",
+      "role": "service_role",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "recipe_similarity_scores",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "recipe_similarity_scores",
+      "role": "service_role",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "recipe_translations",
+      "role": "anon",
+      "status": 206,
+      "contentRange": "0-0/4",
+      "rowSample": 1,
+      "error": null
+    },
+    {
+      "table": "recipe_translations",
+      "role": "service_role",
+      "status": 206,
+      "contentRange": "0-0/4",
+      "rowSample": 1,
+      "error": null
+    },
+    {
+      "table": "trends",
+      "role": "anon",
+      "status": 206,
+      "contentRange": "0-0/10",
+      "rowSample": 1,
+      "error": null
+    },
+    {
+      "table": "trends",
+      "role": "service_role",
+      "status": 206,
+      "contentRange": "0-0/10",
+      "rowSample": 1,
+      "error": null
+    },
+    {
+      "table": "venue_offerings",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "venue_offerings",
+      "role": "service_role",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "venues",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "venues",
+      "role": "service_role",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "view_leaderboard_global",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "view_leaderboard_global",
+      "role": "service_role",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "view_leaderboard_regional",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "view_leaderboard_regional",
+      "role": "service_role",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    }
+  ],
+  "anon_can_read_sensitive": [
+    {
+      "table": "pantry_items",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "shopping_list_items",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "shopping_lists",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "favorites",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "user_taste_profiles",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "user_recipe_interactions",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "meal_plans",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "planned_meals",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "profiles",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "contact_submissions",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "newsletter_subscribers",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "ai_audit_log",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "uploads",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "user_roles",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "saved_items",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "recipe_reviews",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "user_badges",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "user_passport_stamps",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "user_challenges",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    },
+    {
+      "table": "creator_profiles",
+      "role": "anon",
+      "status": 200,
+      "contentRange": "*/0",
+      "rowSample": 0,
+      "error": null
+    }
+  ]
+}

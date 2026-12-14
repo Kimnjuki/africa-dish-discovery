@@ -1,0 +1,352 @@
+﻿[
+  {
+    "table": "affiliate_suppliers",
+    "mig_rls": true,
+    "mig_policies": 1,
+    "anon": "0-0/30",
+    "svc": "0-0/30"
+  },
+  {
+    "table": "ai_audit_log",
+    "mig_rls": true,
+    "mig_policies": 0,
+    "anon": "*/0",
+    "svc": "*/0"
+  },
+  {
+    "table": "badges",
+    "mig_rls": true,
+    "mig_policies": 1,
+    "anon": "*/0",
+    "svc": "*/0"
+  },
+  {
+    "table": "blog_posts",
+    "mig_rls": true,
+    "mig_policies": 1,
+    "anon": "*/0",
+    "svc": "*/0"
+  },
+  {
+    "table": "contact_submissions",
+    "mig_rls": true,
+    "mig_policies": 3,
+    "anon": "*/0",
+    "svc": "*/0"
+  },
+  {
+    "table": "creator_profiles",
+    "mig_rls": true,
+    "mig_policies": 4,
+    "anon": "*/0",
+    "svc": "*/0"
+  },
+  {
+    "table": "cultural_stories",
+    "mig_rls": true,
+    "mig_policies": 2,
+    "anon": "0-0/107",
+    "svc": "0-0/107"
+  },
+  {
+    "table": "discover_africa",
+    "mig_rls": false,
+    "mig_policies": 0,
+    "anon": "0-0/1594",
+    "svc": "0-0/1594"
+  },
+  {
+    "table": "discover_filters",
+    "mig_rls": true,
+    "mig_policies": 0,
+    "anon": "*/0",
+    "svc": "*/0"
+  },
+  {
+    "table": "dishes",
+    "mig_rls": true,
+    "mig_policies": 1,
+    "anon": "0-0/1574",
+    "svc": "0-0/1574"
+  },
+  {
+    "table": "events",
+    "mig_rls": true,
+    "mig_policies": 1,
+    "anon": "0-0/1",
+    "svc": "0-0/1"
+  },
+  {
+    "table": "favorites",
+    "mig_rls": false,
+    "mig_policies": 0,
+    "anon": "*/0",
+    "svc": "*/0"
+  },
+  {
+    "table": "ingredient_aliases",
+    "mig_rls": true,
+    "mig_policies": 2,
+    "anon": "0-0/714",
+    "svc": "0-0/714"
+  },
+  {
+    "table": "ingredient_availability",
+    "mig_rls": true,
+    "mig_policies": 1,
+    "anon": "0-0/228",
+    "svc": "0-0/228"
+  },
+  {
+    "table": "ingredient_substitutions",
+    "mig_rls": true,
+    "mig_policies": 2,
+    "anon": "0-0/86",
+    "svc": "0-0/86"
+  },
+  {
+    "table": "ingredients",
+    "mig_rls": true,
+    "mig_policies": 3,
+    "anon": "0-0/681",
+    "svc": "0-0/681"
+  },
+  {
+    "table": "meal_plan_templates",
+    "mig_rls": true,
+    "mig_policies": 1,
+    "anon": "*/0",
+    "svc": "*/0"
+  },
+  {
+    "table": "meal_plans",
+    "mig_rls": true,
+    "mig_policies": 5,
+    "anon": "*/0",
+    "svc": "0-0/2"
+  },
+  {
+    "table": "media_assets",
+    "mig_rls": true,
+    "mig_policies": 1,
+    "anon": "0-0/159",
+    "svc": "0-0/159"
+  },
+  {
+    "table": "missing_items_report",
+    "mig_rls": true,
+    "mig_policies": 2,
+    "anon": "*/0",
+    "svc": "0-0/860"
+  },
+  {
+    "table": "missing_recipes_report",
+    "mig_rls": true,
+    "mig_policies": 2,
+    "anon": "*/0",
+    "svc": "0-0/275"
+  },
+  {
+    "table": "missing_recipes_staging",
+    "mig_rls": true,
+    "mig_policies": 2,
+    "anon": "*/0",
+    "svc": "*/0"
+  },
+  {
+    "table": "newsletter_subscribers",
+    "mig_rls": true,
+    "mig_policies": 3,
+    "anon": "*/0",
+    "svc": "*/0"
+  },
+  {
+    "table": "pantry_items",
+    "mig_rls": true,
+    "mig_policies": 6,
+    "anon": "*/0",
+    "svc": "0-0/21"
+  },
+  {
+    "table": "personalized_recommendations",
+    "mig_rls": true,
+    "mig_policies": 2,
+    "anon": "*/0",
+    "svc": "0-0/416"
+  },
+  {
+    "table": "planned_meals",
+    "mig_rls": true,
+    "mig_policies": 5,
+    "anon": "*/0",
+    "svc": "0-0/2"
+  },
+  {
+    "table": "profiles",
+    "mig_rls": false,
+    "mig_policies": 4,
+    "anon": "*/0",
+    "svc": "0-0/8"
+  },
+  {
+    "table": "pronunciation_guides",
+    "mig_rls": true,
+    "mig_policies": 1,
+    "anon": "0-0/400",
+    "svc": "0-0/400"
+  },
+  {
+    "table": "recipe_ingredients",
+    "mig_rls": true,
+    "mig_policies": 2,
+    "anon": "0-0/14385",
+    "svc": "0-0/14385"
+  },
+  {
+    "table": "recipe_ratings_summary",
+    "mig_rls": false,
+    "mig_policies": 0,
+    "anon": "*/0",
+    "svc": "*/0"
+  },
+  {
+    "table": "recipe_reviews",
+    "mig_rls": true,
+    "mig_policies": 5,
+    "anon": "*/0",
+    "svc": "*/0"
+  },
+  {
+    "table": "recipe_similarity_scores",
+    "mig_rls": true,
+    "mig_policies": 1,
+    "anon": "*/0",
+    "svc": "*/0"
+  },
+  {
+    "table": "recipe_translations",
+    "mig_rls": true,
+    "mig_policies": 2,
+    "anon": "0-0/4",
+    "svc": "0-0/4"
+  },
+  {
+    "table": "recipes",
+    "mig_rls": false,
+    "mig_policies": 3,
+    "anon": "0-0/2246",
+    "svc": "0-0/2246"
+  },
+  {
+    "table": "regions",
+    "mig_rls": true,
+    "mig_policies": 1,
+    "anon": "0-0/13",
+    "svc": "0-0/13"
+  },
+  {
+    "table": "saved_items",
+    "mig_rls": true,
+    "mig_policies": 4,
+    "anon": "*/0",
+    "svc": "*/0"
+  },
+  {
+    "table": "shopping_list_items",
+    "mig_rls": false,
+    "mig_policies": 0,
+    "anon": "*/0",
+    "svc": "0-0/13"
+  },
+  {
+    "table": "shopping_lists",
+    "mig_rls": true,
+    "mig_policies": 4,
+    "anon": "*/0",
+    "svc": "*/0"
+  },
+  {
+    "table": "trends",
+    "mig_rls": false,
+    "mig_policies": 0,
+    "anon": "0-0/10",
+    "svc": "0-0/10"
+  },
+  {
+    "table": "uploads",
+    "mig_rls": true,
+    "mig_policies": 9,
+    "anon": "*/0",
+    "svc": "*/0"
+  },
+  {
+    "table": "user_badges",
+    "mig_rls": true,
+    "mig_policies": 1,
+    "anon": "*/0",
+    "svc": "*/0"
+  },
+  {
+    "table": "user_challenges",
+    "mig_rls": false,
+    "mig_policies": 2,
+    "anon": "*/0",
+    "svc": "*/0"
+  },
+  {
+    "table": "user_passport_stamps",
+    "mig_rls": true,
+    "mig_policies": 2,
+    "anon": "*/0",
+    "svc": "*/0"
+  },
+  {
+    "table": "user_recipe_interactions",
+    "mig_rls": true,
+    "mig_policies": 2,
+    "anon": "*/0",
+    "svc": "*/0"
+  },
+  {
+    "table": "user_roles",
+    "mig_rls": true,
+    "mig_policies": 2,
+    "anon": "*/0",
+    "svc": "*/0"
+  },
+  {
+    "table": "user_taste_profiles",
+    "mig_rls": true,
+    "mig_policies": 3,
+    "anon": "*/0",
+    "svc": "0-0/4"
+  },
+  {
+    "table": "venue_offerings",
+    "mig_rls": true,
+    "mig_policies": 1,
+    "anon": "*/0",
+    "svc": "*/0"
+  },
+  {
+    "table": "venues",
+    "mig_rls": true,
+    "mig_policies": 1,
+    "anon": "*/0",
+    "svc": "*/0"
+  },
+  {
+    "table": "view_leaderboard_global",
+    "mig_rls": false,
+    "mig_policies": 0,
+    "anon": "*/0",
+    "svc": "*/0"
+  },
+  {
+    "table": "view_leaderboard_regional",
+    "mig_rls": false,
+    "mig_policies": 0,
+    "anon": "*/0",
+    "svc": "*/0"
+  }
+]

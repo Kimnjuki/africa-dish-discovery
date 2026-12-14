@@ -1,0 +1,137 @@
+recipe_id,slug,line_no,raw_text,parsed_name,top_score,action
+62f44824-36c5-47bc-9a94-b0f6c75c7ee3,"abacha-african-salad-nigeria",4,"ugba (oil bean)","ugba (oil bean)",0.000,propose+queue
+a92a55cf-25b8-4f4d-90e8-bc671695bbd8,"abacha-nigeria",6,"potash (kaun)","potash (kaun)",0.000,propose+queue
+a18a3256-4a81-4bfd-a7a0-768f4bda3248,"abacha-ugba-ng",1,"1 cup dried cassava","dried cassava",0.571,propose+queue
+a18a3256-4a81-4bfd-a7a0-768f4bda3248,"abacha-ugba-ng",2,"0.5 cup ugba","ugba",0.357,propose+queue
+a18a3256-4a81-4bfd-a7a0-768f4bda3248,"abacha-ugba-ng",3,"0.25 cup palm oil","palm oil",1.000,dup-ingredient-queue
+a18a3256-4a81-4bfd-a7a0-768f4bda3248,"abacha-ugba-ng",4,"2 tbsp crayfish","crayfish",1.000,dup-ingredient-queue
+3084cc90-2c05-4d98-8f6e-94a281d63f98,"abenkwan-ghana",3,"smoked herrings","smoked herrings",0.333,propose+queue
+28ac85d3-040b-428f-acdd-68e9e16088ac,"ablo-togo",2,"1 cup corn flour","corn flour",0.545,propose+queue
+c2789ffa-bf24-4cc7-88e6-067fda1ae2e9,"accra-plantain-cameroon-snack",4,"Vanilla","Vanilla",0.500,propose+queue
+73998c4b-1694-43f2-bf3f-fbbe88e806b9,"achara-ng",1,"1 sliced cucumber","cucumber",1.000,dup-ingredient-queue
+73998c4b-1694-43f2-bf3f-fbbe88e806b9,"achara-ng",3,"1 sliced bell pepper","bell pepper",1.000,dup-ingredient-queue
+73998c4b-1694-43f2-bf3f-fbbe88e806b9,"achara-ng",4,"1 cup vinegar","vinegar",0.615,queue
+954288eb-9c5b-4311-b457-c36c105cbdce,"achard-de-légumes-madagascar",6,"2 chillies","chillies",0.364,propose+queue
+954288eb-9c5b-4311-b457-c36c105cbdce,"achard-de-légumes-madagascar",7,"vinegar","vinegar",0.615,queue
+fd27d3a5-990a-4abe-9175-93d5c4950ee9,"achard-légumes-mauricien-mauritius",8,"vinegar","vinegar",0.615,queue
+9bec1244-de05-421e-b77d-8107424082a1,"achu-yellow-soup-cameroon",3,"limestone/kanwa","limestone",0.364,propose+queue
+9bec1244-de05-421e-b77d-8107424082a1,"achu-yellow-soup-cameroon",4,"meat assortment","meat assortment",0.000,propose+queue
+9bec1244-de05-421e-b77d-8107424082a1,"achu-yellow-soup-cameroon",5,"spices","spices",0.583,propose+queue
+15e4d581-6fcd-453a-84ae-18d2058f4a0c,"afang-soup-nigeria",1,"afang leaves (wild spinach)","afang leaves (wild spinach)",0.308,propose+queue
+15e4d581-6fcd-453a-84ae-18d2058f4a0c,"afang-soup-nigeria",2,"waterleaf","waterleaf",0.455,propose+queue
+719f7958-8be7-4ced-bf3f-441821f7a307,"african-tea-kenya",3,"2-3 tablespoons black tea leaves (preferably Kenyan CTC tea, like Kericho Gold or Safari Pure)","black tea leaves",0.400,propose+queue
+9a596203-0a72-4bef-b2a5-81ec71eb8fe5,"ahriche-algeria",2,"250g lamb liver","lamb liver",0.500,propose+queue
+9a596203-0a72-4bef-b2a5-81ec71eb8fe5,"ahriche-algeria",3,"250g lamb heart","lamb heart",0.455,propose+queue
+9a596203-0a72-4bef-b2a5-81ec71eb8fe5,"ahriche-algeria",4,"250g caul fat (crépine)","caul fat",0.000,propose+queue
+9a596203-0a72-4bef-b2a5-81ec71eb8fe5,"ahriche-algeria",11,"Skewers","Skewers",0.000,propose+queue
+4e8b0f89-6373-4d0b-b30b-f0825bd279ca,"akidi-nigeria",1,"akidi (black beans with 'hair')","akidi (black beans with 'hair')",0.407,propose+queue
+ba705aaa-c5a8-4f12-bbf2-0b229b09dddc,"akoho-sy-sakay-madagascar",2,"3 tbsp sakay chilli paste","sakay chilli paste",0.000,propose+queue
+78adb13e-ce37-43e2-951a-f2616da81669,"akpan-benin",1,"2 cups White corn flour","White corn flour",0.647,queue
+78adb13e-ce37-43e2-951a-f2616da81669,"akpan-benin",2,"4 cups Water","Water",1.000,dup-ingredient-queue
+78adb13e-ce37-43e2-951a-f2616da81669,"akpan-benin",3,"1/2 cup Sugar","Sugar",1.000,dup-ingredient-queue
+78adb13e-ce37-43e2-951a-f2616da81669,"akpan-benin",4,"1 tsp Vanilla extract","Vanilla extract",1.000,dup-ingredient-queue
+78adb13e-ce37-43e2-951a-f2616da81669,"akpan-benin",5,"1/2 cup Evaporated milk","Evaporated milk",1.000,dup-ingredient-queue
+78adb13e-ce37-43e2-951a-f2616da81669,"akpan-benin",6,"for serving Ice","for serving Ice",0.000,propose+queue
+b604eaaf-ea2f-428b-8012-c8b593a02372,"akpeteshie-chicken-ghana",2,"akpeteshie (palm wine gin)","akpeteshie (palm wine gin)",0.400,propose+queue
+6bafd2e0-fde3-454f-81b6-601439857319,"alexandrian-seafood-rice",1,"1.5 cups medium-grain rice","medium-grain rice",0.000,propose+queue
+6bafd2e0-fde3-454f-81b6-601439857319,"alexandrian-seafood-rice",3,"6 ounces calamari rings","calamari rings",0.000,propose+queue
+6bafd2e0-fde3-454f-81b6-601439857319,"alexandrian-seafood-rice",4,"2.5 cups seafood stock","seafood stock",0.333,propose+queue
+6bafd2e0-fde3-454f-81b6-601439857319,"alexandrian-seafood-rice",5,"1 medium yellow onion","yellow onion",0.462,propose+queue
+6bafd2e0-fde3-454f-81b6-601439857319,"alexandrian-seafood-rice",6,"4 cloves garlic cloves","garlic cloves",0.500,propose+queue
+bb3edfa2-62be-4aa3-8b39-f5b7706fde6a,"algerian-lemonade",1,"5 Lemons","Lemons",0.625,queue
+bb3edfa2-62be-4aa3-8b39-f5b7706fde6a,"algerian-lemonade",2,"1 Orange","Orange",1.000,dup-ingredient-queue
+bb3edfa2-62be-4aa3-8b39-f5b7706fde6a,"algerian-lemonade",3,"1/2 cup Sugar","Sugar",1.000,dup-ingredient-queue
+bb3edfa2-62be-4aa3-8b39-f5b7706fde6a,"algerian-lemonade",4,"6 Lemon verbena leaves","Lemon verbena leaves",0.560,propose+queue
+bb3edfa2-62be-4aa3-8b39-f5b7706fde6a,"algerian-lemonade",5,"1 liter Water","liter Water",0.600,queue
+bb3edfa2-62be-4aa3-8b39-f5b7706fde6a,"algerian-lemonade",6,"plenty Ice","plenty Ice",0.364,propose+queue
+d6903d9a-1782-4c67-9526-c3be013c7dba,"alouda-mauritius",1,"4 cups Milk","Milk",1.000,dup-ingredient-queue
+d6903d9a-1782-4c67-9526-c3be013c7dba,"alouda-mauritius",2,"2 tbsp Basil seeds (tukmaria)","Basil seeds",0.500,propose+queue
+d6903d9a-1782-4c67-9526-c3be013c7dba,"alouda-mauritius",3,"3 tbsp Rose syrup","Rose syrup",0.375,propose+queue
+d6903d9a-1782-4c67-9526-c3be013c7dba,"alouda-mauritius",4,"1 tsp Agar-agar","Agar-agar",0.375,propose+queue
+d6903d9a-1782-4c67-9526-c3be013c7dba,"alouda-mauritius",5,"3 tbsp Sugar","Sugar",1.000,dup-ingredient-queue
+d6903d9a-1782-4c67-9526-c3be013c7dba,"alouda-mauritius",7,"1 tsp Vanilla extract","Vanilla extract",1.000,dup-ingredient-queue
+20b2bd12-24db-49eb-89c2-d761277ae347,"amarula-cream-south-africa",1,"120ml Amarula cream liqueur","Amarula cream liqueur",0.000,propose+queue
+20b2bd12-24db-49eb-89c2-d761277ae347,"amarula-cream-south-africa",2,"60ml Milk","Milk",1.000,dup-ingredient-queue
+20b2bd12-24db-49eb-89c2-d761277ae347,"amarula-cream-south-africa",3,"2 scoops Vanilla ice cream","scoops Vanilla ice cream",0.320,propose+queue
+20b2bd12-24db-49eb-89c2-d761277ae347,"amarula-cream-south-africa",5,"for dusting Cocoa powder","for dusting Cocoa powder",0.520,propose+queue
+9cba7f1f-7904-47fb-b6d8-6ead01b9c289,"aprapransa-ghana",2,"palm nut soup base","palm nut soup base",0.000,propose+queue
+425f2a7b-05d4-44e5-a93c-76311407a724,"araz-bil-khodra-mauritania",6,"meat","meat",0.556,propose+queue
+96498d15-f0cd-4505-8913-67c323c7f3fc,"areesh-cheese-with-nigella",1,"8 ounces fresh Areesh cheese","fresh Areesh cheese",0.412,propose+queue
+96498d15-f0cd-4505-8913-67c323c7f3fc,"areesh-cheese-with-nigella",2,"1 teaspoon nigella seeds","nigella seeds",0.316,propose+queue
+96498d15-f0cd-4505-8913-67c323c7f3fc,"areesh-cheese-with-nigella",3,"2 tablespoons olive oil","olive oil",1.000,dup-ingredient-queue
+a5b1a775-71ff-443d-9870-a90cb1ea7a0f,"arroz-com-feijão-de-oleo-de-palma-angola",2,"1 can (400g) cooked beans","cooked beans",0.333,propose+queue
+a5b1a775-71ff-443d-9870-a90cb1ea7a0f,"arroz-com-feijão-de-oleo-de-palma-angola",5,"3 tbsp red palm oil (dendê)","red palm oil",1.000,dup-ingredient-queue
+34235f4f-2dda-467b-b00c-77b34bf98a93,"assidat-zgougou",1,"to taste zgougou (Aleppo pine seeds)","to taste zgougou",0.000,propose+queue
+34235f4f-2dda-467b-b00c-77b34bf98a93,"assidat-zgougou",2,"to taste flour","to taste flour",0.429,propose+queue
+34235f4f-2dda-467b-b00c-77b34bf98a93,"assidat-zgougou",3,"to taste milk","to taste milk",0.421,propose+queue
+34235f4f-2dda-467b-b00c-77b34bf98a93,"assidat-zgougou",4,"to taste sugar","to taste sugar",0.429,propose+queue
+34235f4f-2dda-467b-b00c-77b34bf98a93,"assidat-zgougou",5,"to taste honey","to taste honey",0.429,propose+queue
+34235f4f-2dda-467b-b00c-77b34bf98a93,"assidat-zgougou",6,"to taste cream","to taste cream",0.421,propose+queue
+34235f4f-2dda-467b-b00c-77b34bf98a93,"assidat-zgougou",7,"to taste toasted nuts","to taste toasted nuts",0.364,propose+queue
+08ac7754-8d5b-419c-af3f-0e7263561f38,"ataya-mali",1,"green tea","green tea",0.526,propose+queue
+5e8bab86-7516-483f-8a3a-480c26c4e336,"atti-k-c-te-d-ivoire",2,"starter culture (fermented cassava)","starter culture (fermented cassava)",0.462,propose+queue
+890be109-add2-40c3-b5c0-9f8d1bd3f563,"attieke-braise-abidjan",1,"Attiéké","Attiéké",0.000,propose+queue
+0e745bda-bc3a-46ee-84a3-7e85d83cca94,"attieke-grilled-chicken",2,"2 lbs Chicken","Chicken",1.000,dup-ingredient-queue
+0e745bda-bc3a-46ee-84a3-7e85d83cca94,"attieke-grilled-chicken",3,"3 large Onions","onion",1.000,dup-ingredient-queue
+0e745bda-bc3a-46ee-84a3-7e85d83cca94,"attieke-grilled-chicken",4,"3-4 Habanero","Habanero",1.000,dup-ingredient-queue
+0e745bda-bc3a-46ee-84a3-7e85d83cca94,"attieke-grilled-chicken",5,"3 tbsp Lemon juice","Lemon juice",1.000,dup-ingredient-queue
+982e35f5-709b-4951-aa9c-18932f4f4921,"attieke-grilled-fish-peppe-ivory-coast",1,"attiéké (cassava couscous)","attiéké (cassava couscous)",0.364,propose+queue
+982e35f5-709b-4951-aa9c-18932f4f4921,"attieke-grilled-fish-peppe-ivory-coast",2,"whole fish","whole fish",0.375,propose+queue
+a146991b-41e5-46d2-a259-02b40270b12f,"ayamase-ofada-green-stew-nigeria",2,"green habaneros","green habaneros",0.471,propose+queue
+a146991b-41e5-46d2-a259-02b40270b12f,"ayamase-ofada-green-stew-nigeria",5,"assorted meats","assorted meats",0.476,propose+queue
+92195e39-9e96-4773-a2e4-0cb800afea23,"babenda-burkina",1,"500g mixed greens (spinach, sorrel, amaranth)","mixed greens",0.389,propose+queue
+3808c334-23d7-4b46-a32d-d6f2805d1803,"balangu-niger-niger",1,"1kg mutton","mutton",0.000,propose+queue
+3808c334-23d7-4b46-a32d-d6f2805d1803,"balangu-niger-niger",2,"yaji spice mix","yaji spice mix",0.316,propose+queue
+26301e1a-b5c1-4f51-8d96-596f2342943e,"banfora-burkina-faso",7,"1 tsp for dusting cinnamon","for dusting cinnamon",0.429,propose+queue
+26301e1a-b5c1-4f51-8d96-596f2342943e,"banfora-burkina-faso",8,"for pan-frying oil or butter","for pan-frying oil or butter",0.323,propose+queue
+8fd0c399-617d-4380-961d-8d1cb20b5769,"banga-rice-nigeria",2,"palm nut cream","palm nut cream",0.400,propose+queue
+8fd0c399-617d-4380-961d-8d1cb20b5769,"banga-rice-nigeria",6,"obeletete spice","obeletete spice",0.316,propose+queue
+8fd0c399-617d-4380-961d-8d1cb20b5769,"banga-rice-nigeria",7,"oburunbebe stick","oburunbebe stick",0.000,propose+queue
+63a0811b-04cf-4a8e-9bb2-b08940a57899,"banga-soup-ng",1,"1 cup banga paste","banga paste",1.000,dup-ingredient-queue
+63a0811b-04cf-4a8e-9bb2-b08940a57899,"banga-soup-ng",2,"1 can coconut milk","coconut milk",1.000,dup-ingredient-queue
+63a0811b-04cf-4a8e-9bb2-b08940a57899,"banga-soup-ng",3,"3 tbsp crayfish","crayfish",1.000,dup-ingredient-queue
+63a0811b-04cf-4a8e-9bb2-b08940a57899,"banga-soup-ng",4,"0.5 lb perch fish","perch fish",0.000,propose+queue
+63a0811b-04cf-4a8e-9bb2-b08940a57899,"banga-soup-ng",5,"0.5 cup utazi leaves","utazi leaves",0.462,propose+queue
+5be90c5c-1d14-45c6-af41-db9e4e518e4e,"banga-soup-nigeria",1,"palm fruit","palm fruit",0.471,propose+queue
+73f27e35-950e-4822-a589-efe1c1220490,"baobab-juice-mauritania",1,"baobab fruit","baobab fruit",0.538,propose+queue
+12cc65b5-5e34-41a5-b475-b63f1adcb71d,"barafu-uganda",1,"2 large ripe mangoes (approx. 700g), peeled and pitted","ripe mangoes",0.357,propose+queue
+3c18291d-4f5b-444e-b733-c29f543c8369,"basbousa",1,"to taste semolina","to taste semolina",0.529,propose+queue
+3c18291d-4f5b-444e-b733-c29f543c8369,"basbousa",2,"to taste yogurt","to taste yogurt",0.467,propose+queue
+3c18291d-4f5b-444e-b733-c29f543c8369,"basbousa",4,"to taste butter","to taste butter",0.467,propose+queue
+3c18291d-4f5b-444e-b733-c29f543c8369,"basbousa",5,"to taste baking powder","to taste baking powder",0.636,queue
+3c18291d-4f5b-444e-b733-c29f543c8369,"basbousa",6,"to taste coconut","to taste coconut",0.500,propose+queue
+3c18291d-4f5b-444e-b733-c29f543c8369,"basbousa",7,"to taste simple syrup","to taste simple syrup",0.360,propose+queue
+3c18291d-4f5b-444e-b733-c29f543c8369,"basbousa",8,"to taste almonds","to taste almonds",0.500,propose+queue
+3c18291d-4f5b-444e-b733-c29f543c8369,"basbousa",9,"to taste rose water","to taste rose water",0.579,propose+queue
+836e951d-ba6b-45af-b1a0-05caabcf80e7,"bastila-bahriya",1,"to taste warqa pastry","to taste warqa pastry",0.650,queue
+836e951d-ba6b-45af-b1a0-05caabcf80e7,"bastila-bahriya",2,"to taste seafood (shrimp, fish)","to taste seafood",0.435,propose+queue
+836e951d-ba6b-45af-b1a0-05caabcf80e7,"bastila-bahriya",3,"to taste vermicelli","to taste vermicelli",0.579,propose+queue
+836e951d-ba6b-45af-b1a0-05caabcf80e7,"bastila-bahriya",4,"to taste herbs","to taste herbs",0.474,propose+queue
+836e951d-ba6b-45af-b1a0-05caabcf80e7,"bastila-bahriya",5,"to taste saffron","to taste saffron",0.500,propose+queue
+836e951d-ba6b-45af-b1a0-05caabcf80e7,"bastila-bahriya",6,"to taste ginger","to taste ginger",0.467,propose+queue
+836e951d-ba6b-45af-b1a0-05caabcf80e7,"bastila-bahriya",7,"to taste parsley","to taste parsley",0.500,propose+queue
+bc5445f9-681b-453a-8598-94bdb9dfebe5,"beef-stew-ugali-kenya",1,"500 g beef chuck or stewing beef, cubed","beef chuck or stewing beef, cubed",0.353,propose+queue
+bc5445f9-681b-453a-8598-94bdb9dfebe5,"beef-stew-ugali-kenya",2,"300 g potatoes, peeled and cubed","potatoes, peeled and cubed",0.375,propose+queue
+bc5445f9-681b-453a-8598-94bdb9dfebe5,"beef-stew-ugali-kenya",3,"2 medium carrots, sliced","carrots, sliced",0.533,propose+queue
+bc5445f9-681b-453a-8598-94bdb9dfebe5,"beef-stew-ugali-kenya",4,"1 large onion, diced","onion, diced",0.500,propose+queue
+bc5445f9-681b-453a-8598-94bdb9dfebe5,"beef-stew-ugali-kenya",5,"3 medium tomatoes, blended","tomatoes, blended",0.529,propose+queue
+bc5445f9-681b-453a-8598-94bdb9dfebe5,"beef-stew-ugali-kenya",6,"2 tbsp tomato paste","tomato paste",1.000,dup-ingredient-queue
+bc5445f9-681b-453a-8598-94bdb9dfebe5,"beef-stew-ugali-kenya",7,"3 cloves garlic, minced","garlic, minced",0.500,propose+queue
+bc5445f9-681b-453a-8598-94bdb9dfebe5,"beef-stew-ugali-kenya",8,"3 tbsp cooking oil","cooking oil",0.333,propose+queue
+bc5445f9-681b-453a-8598-94bdb9dfebe5,"beef-stew-ugali-kenya",9,"500 ml beef stock or water","beef stock or water",0.320,propose+queue
+bc5445f9-681b-453a-8598-94bdb9dfebe5,"beef-stew-ugali-kenya",10,"to taste salt, pepper, mixed spice","to taste salt",0.526,propose+queue
+28a215b3-afb6-4211-85e2-22a6d9b7a89b,"beignets-de-banane-central-african-republic",1,"4 ripe bananas","ripe bananas",0.385,propose+queue
+c68c3558-30ff-4cc5-88ce-837c7f6dff1b,"ben-saalga-burkina-faso",2,"for soaking, grinding and cooking water","for soaking",0.333,propose+queue
+c68c3558-30ff-4cc5-88ce-837c7f6dff1b,"ben-saalga-burkina-faso",3,"1 small piece, grated (optional) ginger","piece",0.000,propose+queue
+618cc659-184f-4bae-a3c2-0e42b1e78b77,"benachin-fish-senegal",8,"fermented clam (yeet)","fermented clam (yeet)",0.333,propose+queue
+216f1989-890f-4510-8ebc-ac467766fe62,"benachin-gambia",1,"3 cups Broken rice","Broken rice",0.417,propose+queue
+216f1989-890f-4510-8ebc-ac467766fe62,"benachin-gambia",3,"4 tbsp Tomato paste","Tomato paste",1.000,dup-ingredient-queue
+216f1989-890f-4510-8ebc-ac467766fe62,"benachin-gambia",4,"2 Onion","Onion",1.000,dup-ingredient-queue
+216f1989-890f-4510-8ebc-ac467766fe62,"benachin-gambia",5,"1/4 head Cabbage","head Cabbage",0.615,queue
+216f1989-890f-4510-8ebc-ac467766fe62,"benachin-gambia",6,"1 cup Cassava","Cassava",1.000,dup-ingredient-queue
+216f1989-890f-4510-8ebc-ac467766fe62,"benachin-gambia",7,"1 Sweet potato","Sweet potato",1.000,dup-ingredient-queue
+216f1989-890f-4510-8ebc-ac467766fe62,"benachin-gambia",8,"1 Eggplant","Eggplant",1.000,dup-ingredient-queue
+216f1989-890f-4510-8ebc-ac467766fe62,"benachin-gambia",9,"2 Scotch bonnet","Scotch bonnet",1.000,dup-ingredient-queue
+216f1989-890f-4510-8ebc-ac467766fe62,"benachin-gambia",10,"1/4 cup Vegetable oil","Vegetable oil",1.000,dup-ingredient-queue
+216f1989-890f-4510-8ebc-ac467766fe62,"benachin-gambia",11,"2 tbsp Fish seasoning","Fish seasoning",0.435,propose+queue
+216f1989-890f-4510-8ebc-ac467766fe62,"benachin-gambia",12,"4 cups Water","Water",1.000,dup-ingredient-queue

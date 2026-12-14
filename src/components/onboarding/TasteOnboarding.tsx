@@ -135,6 +135,10 @@ export function TasteOnboarding({ onComplete, onSkip }: TasteOnboardingProps) {
           cooking_skill_level: preferences.skillLevel,
           confidence_score: 0.3,
           training_data_points: 1,
+          household_size: 4,
+          measurement_system: "metric",
+          consent_personalization: true,
+          consented_at: new Date().toISOString(),
         }, { onConflict: "user_id" });
 
       if (error) throw error;

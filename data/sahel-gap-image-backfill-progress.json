@@ -1,0 +1,987 @@
+{
+  "doneIds": [
+    "288aec01-a8e4-4905-8996-a6065f335c5a",
+    "30f221d5-e349-4308-ab96-658d90e9059b",
+    "b2e40d12-82ab-44e6-8455-e96701283ff8",
+    "ca1001e5-ff18-4796-8641-05696ab9361e",
+    "487b2748-9eac-4692-bad5-0b4a8cfaa5da",
+    "87c9a3eb-16b2-4142-a7dd-426ac6cb23af",
+    "425f2a7b-05d4-44e5-a93c-76311407a724",
+    "d5f6fb9c-296f-4ecd-84da-f29bd9d89ccf",
+    "6cd76759-6aa9-4697-84a9-22e250891782",
+    "0e23dd40-c6f0-44c3-b75a-f02758aa495f",
+    "5f45a18d-1673-4018-8aaf-40848cc15f34",
+    "83992fed-afb2-45c9-a219-fa9ffa4e1d4b",
+    "a5066133-40fc-4a84-942c-d787d4de6043",
+    "d63835df-ba57-4af0-87db-45a07f14542a",
+    "a188a2a6-3d46-41a2-a953-9ef860d8e439",
+    "3570cd38-bc57-461c-84df-c9341a9ec43a",
+    "e2617658-28ab-4760-853f-9eb942306c73",
+    "534ce520-2577-4fee-82fb-1ca72eee86db",
+    "35d612a3-308a-4ee1-ae4c-707ab9f3ca13",
+    "0a9e76bf-a6ff-42fe-9ee5-f931336bc29c",
+    "92bca47f-37f8-46db-bb28-c2799c517083",
+    "b66e23ea-7e56-4254-9f02-9c649beb476d",
+    "96c04d03-c3d9-480a-84ef-1200130a7a36",
+    "40a401e3-b6a5-4859-ba12-9172e0a3a547",
+    "51924850-ad43-4fd9-82b6-d8a4dc6d0bca",
+    "bd6dd7bf-aff5-494b-a764-eae88c3e0896",
+    "56c838c3-4475-48bc-b10d-122fa9ccea4b",
+    "3149ef15-2ea3-469a-8d9f-24762c4611b4",
+    "ca12ba34-bd20-49b1-a879-1954d8ae86e7",
+    "9a1adcab-ae20-497d-b0be-b685d1783c82",
+    "7d49d40a-aa91-4128-a49a-80dd0932c8af",
+    "0fd2df30-7a49-45c4-a88b-ab2aa2329a08",
+    "c751ff07-802a-448f-9513-adea282e8095",
+    "6a277031-f597-41f8-a829-c138fcfc7f75",
+    "8625484c-ceae-45db-8904-f661511a2fe0",
+    "63f6d37a-789d-4dc8-9e40-ec866e80715d",
+    "f80bf287-ec4b-4d46-aa3b-93774eb09060",
+    "08f22d65-6ad9-4034-9072-4b0e3b53e72a",
+    "044cf2ea-793b-422c-8d83-b9491cc2a316",
+    "1f56c2c6-a79a-4ea9-83a5-527419f36669",
+    "f17d2456-69f0-467d-89c2-37db21a98831",
+    "f228d4be-7315-47f3-80bf-53d95268ebef",
+    "2012a547-a1b6-485d-9e3e-2bab93012fac",
+    "d042f94d-d605-405c-b6d9-dd39799ded29",
+    "1ca60074-3b8e-4984-a961-162ac0b720b8",
+    "1cc7732d-50a7-46e6-ac16-fa27dec337d6",
+    "3cf438ee-862a-45c3-bf29-043cc97605f3",
+    "4c7ba223-5a1a-4fbe-b456-2fc565f62ec1",
+    "e41dbba8-9320-4f75-9351-27ce8a13f274",
+    "e53e4cf1-b9ff-4918-832a-261404723448",
+    "5c827760-1f3b-4be6-932b-ea6a18642df4",
+    "e37339af-44b7-49b6-854d-b0d830dd28f2",
+    "2d3e14a3-111d-41c6-8b49-805913f3131c",
+    "73f27e35-950e-4822-a589-efe1c1220490",
+    "2ce1e1ae-f0ea-4583-871e-d0443fc59259",
+    "d9a6a368-da1f-4b98-85cb-7741a074e0fc",
+    "89006d94-e532-4dd3-9438-117200f4b3bb",
+    "a7010506-0e7e-4808-961a-ff0184bad9a7",
+    "08ac7754-8d5b-419c-af3f-0e7263561f38",
+    "6b3062bc-e346-444b-aa7b-dd2d2fd3ae11",
+    "add12211-b824-4eff-90e3-27f04ed503b9",
+    "42c51597-e40b-4080-8e1d-5ad0a9c13774",
+    "8f130b2c-1f51-4c82-be28-107f303dd381",
+    "5ee3a1d0-374e-4da3-976b-d1bbd6caff84",
+    "28333435-9a0a-4260-aa3e-28fcb980fb65",
+    "7572a52d-5693-4384-b6ef-2dfcaab2063a",
+    "dbf87e0c-15f1-4e5c-9a5f-8bf320032aad",
+    "41a71013-e1f3-4890-9ec6-e144bf99ded5",
+    "729d12e1-9eea-4fb3-b956-984e0ffbb539",
+    "9efdb0ad-f6c5-48ff-a8a8-eed23efbe72d",
+    "71a2d033-8cb5-4b45-9659-9120dc2c6e02",
+    "5649c372-0476-4d97-abdc-61ab1ce8e332",
+    "ff12842f-f01d-47b9-951e-a257c2564846",
+    "70f54e91-3cd4-49e9-b865-a34d5fafd1f5",
+    "fe99bd40-8c80-40b7-adfb-f258e900c79d",
+    "f3a63b21-6bd8-4365-994c-ccb31a84af21",
+    "b0e0dd7b-2a7b-47cc-b3cd-d6f65e47fba1",
+    "6ae54de4-e1c4-4b11-9dc6-23b040aa70bd",
+    "316aa51c-7588-470d-92d5-6ed2b2815a83",
+    "f66ce046-09a6-45e8-8d83-9f93c4f759b9",
+    "b6d46996-4b04-4b81-8f33-cfa696cbcf6b",
+    "277c28db-2b84-4c4c-b6cf-14b0fc777285",
+    "4d24c220-72e2-4ffb-b59f-ebac2fb49c42",
+    "e56e6701-aab8-472a-ab2f-b1a93aa190b1",
+    "b8d53636-2e34-4ffa-936c-e16768430bb6",
+    "5d20266e-c520-4e74-a9f8-07bdcda13141",
+    "e7a38540-16f6-41aa-87c5-c8709156ada4",
+    "f713738e-fb6f-4155-b374-d03e90733eef",
+    "2ebc9949-0abe-4cd3-98f7-25b8bf901a6e",
+    "ca2bba96-ebbf-4342-803c-34276bc83915",
+    "6b58e554-8efd-4b45-a5af-3c50881203bf",
+    "511381da-51e9-42e1-8d49-0f1e841038e7",
+    "c6da5b10-8409-4f92-b5fd-a50ba00809e4",
+    "7499b55c-71d2-4406-8ddd-2381ed642dac",
+    "dfb8df0b-3471-4384-93bc-286e209ea50b",
+    "3023349b-71f3-468a-946f-6b6843663625",
+    "d18e3138-77cc-41c5-b8c3-0dea4344591c",
+    "a31be958-6420-4fa8-8573-0765bc774d3d"
+  ],
+  "filled": [
+    {
+      "slug": "firire-senegal",
+      "id": "288aec01-a8e4-4905-8996-a6065f335c5a",
+      "title": "File:Poison et pommes de terre cuit le firire.png",
+      "confidence": "high",
+      "note": "Commons photo explicitly labeled firire (fried fish).",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/firire-senegal.png"
+    },
+    {
+      "slug": "pastels-senegal",
+      "id": "30f221d5-e349-4308-ab96-658d90e9059b",
+      "title": "File:Pastels.jpg",
+      "confidence": "high",
+      "note": "Half-moon fried fish/meat pastries; verified visually (not senegalite mineral).",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/pastels-senegal.jpg"
+    },
+    {
+      "slug": "fataya-senegal",
+      "id": "b2e40d12-82ab-44e6-8455-e96701283ff8",
+      "title": "File:Fataya.jpg",
+      "confidence": "high",
+      "note": "Category:Fataya dish photo.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/fataya-senegal.jpg"
+    },
+    {
+      "slug": "ngalakh-senegal",
+      "id": "ca1001e5-ff18-4796-8641-05696ab9361e",
+      "title": "File:Préparation du Ngalax de Pâques au Sénégal 46.jpg",
+      "confidence": "medium",
+      "note": "From Category:Ngalakh Easter prep series (Senegal); peanut-baobab stage.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/ngalakh-senegal.jpg"
+    },
+    {
+      "slug": "couscous-mauritania",
+      "id": "487b2748-9eac-4692-bad5-0b4a8cfaa5da",
+      "title": "File:CouscousDromadaire.jpg",
+      "confidence": "high",
+      "note": "Camel couscous prepared in Mauritanian dunes (Ajouer).",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/couscous-mauritania.jpg"
+    },
+    {
+      "slug": "samak-mutabal-mauritania",
+      "id": "87c9a3eb-16b2-4142-a7dd-426ac6cb23af",
+      "title": "File:Poisson grillé.jpg",
+      "confidence": "medium",
+      "note": "Grilled spiced fish; no Commons hit for exact mutabal name.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/samak-mutabal-mauritania.jpg"
+    },
+    {
+      "slug": "araz-bil-khodra-mauritania",
+      "id": "425f2a7b-05d4-44e5-a93c-76311407a724",
+      "title": "File:Thieboudienne Mauritanienne.jpg",
+      "confidence": "medium",
+      "note": "Mauritanian rice plate (regional rice+veg/fish presentation).",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/araz-bil-khodra-mauritania.jpg"
+    },
+    {
+      "slug": "camel-with-dates-mauritania",
+      "id": "d5f6fb9c-296f-4ecd-84da-f29bd9d89ccf",
+      "title": "File:CouscousDromadaire (2).JPG",
+      "confidence": "medium",
+      "note": "Mauritanian camel couscous alternate; dish features camel meat tradition.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/camel-with-dates-mauritania.jpg"
+    },
+    {
+      "slug": "grilled-fish-mauritania",
+      "id": "6cd76759-6aa9-4697-84a9-22e250891782",
+      "title": "File:Yassa poisson.jpg",
+      "confidence": "medium",
+      "note": "West African grilled/onion fish plate; coastal Maghreb-Sahel style.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/grilled-fish-mauritania.jpg"
+    },
+    {
+      "slug": "to-mali",
+      "id": "0e23dd40-c6f0-44c3-b75a-f02758aa495f",
+      "title": "File:Tô de petit mil.jpg",
+      "confidence": "high",
+      "note": "Burkinabè/Malian tô (millet paste) — shared Sahel staple.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/to-mali.jpg"
+    },
+    {
+      "slug": "riz-au-gras-mali",
+      "id": "5f45a18d-1673-4018-8aaf-40848cc15f34",
+      "title": "File:Riz au gras.jpg",
+      "confidence": "high",
+      "note": "Category:Riz gras — not jollof.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/riz-au-gras-mali.jpg"
+    },
+    {
+      "slug": "laakh-mali",
+      "id": "83992fed-afb2-45c9-a219-fa9ffa4e1d4b",
+      "title": "File:Lakh - araw millet porridge 4. platter.jpg",
+      "confidence": "high",
+      "note": "Senegalese lakh/laakh millet porridge platter (same dish family).",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/laakh-mali.jpg"
+    },
+    {
+      "slug": "benkida-burkina-faso",
+      "id": "a5066133-40fc-4a84-942c-d787d4de6043",
+      "title": "File:Bouillie sèche.jpg",
+      "confidence": "medium",
+      "note": "Burkina millet bouillie product — fermented millet porridge family.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/benkida-burkina-faso.jpg"
+    },
+    {
+      "slug": "bengfalle-burkina-faso",
+      "id": "d63835df-ba57-4af0-87db-45a07f14542a",
+      "title": "File:Couscous Senegalese thièré with chicken and sauce.jpg",
+      "confidence": "medium",
+      "note": "Millet couscous with sauce (thiéré/bengfallé family).",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/bengfalle-burkina-faso.jpg"
+    },
+    {
+      "slug": "gonre-burkina-faso",
+      "id": "a188a2a6-3d46-41a2-a953-9ef860d8e439",
+      "title": "File:Met local Burkina Faso gonré choc.jpg",
+      "confidence": "high",
+      "note": "Category:Gonré — labeled Burkina gonré.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/gonre-burkina-faso.jpg"
+    },
+    {
+      "slug": "zabi-burkina-faso",
+      "id": "3570cd38-bc57-461c-84df-c9341a9ec43a",
+      "title": "File:Tô de sorgho avec sauce sésame.jpg",
+      "confidence": "medium",
+      "note": "Festive Burkina tô with sauce; no Commons File:Zabi food photo (portrait collision).",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/zabi-burkina-faso.jpg"
+    },
+    {
+      "slug": "djerma-niger",
+      "id": "e2617658-28ab-4760-853f-9eb942306c73",
+      "title": "File:Tô de petit mil avec sauce baobab sec.jpg",
+      "confidence": "medium",
+      "note": "Sahel millet paste with sauce; ethnicity-name Commons hits rejected.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/djerma-niger.jpg"
+    },
+    {
+      "slug": "tuwo-shinkafa-niger",
+      "id": "534ce520-2577-4fee-82fb-1ca72eee86db",
+      "title": "File:Tuwon Shinkafa Miyan Aleyaho.jpg",
+      "confidence": "high",
+      "note": "Hausa tuwo shinkafa with soup — shared Niger/Nigeria staple.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/tuwo-shinkafa-niger.jpg"
+    },
+    {
+      "slug": "dodo-niger",
+      "id": "35d612a3-308a-4ee1-ae4c-707ab9f3ca13",
+      "title": "File:Fried plantain (dodo).jpg",
+      "confidence": "high",
+      "note": "Labeled fried plantain dodo.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/dodo-niger.jpg"
+    },
+    {
+      "slug": "tattabara-niger",
+      "id": "0a9e76bf-a6ff-42fe-9ee5-f931336bc29c",
+      "title": "File:A Grilled pigeon at Ristorante.jpg",
+      "confidence": "medium",
+      "note": "Grilled pigeon (tattabara = flattened grilled pigeon); bird-species photos rejected.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/tattabara-niger.jpg"
+    },
+    {
+      "slug": "ishink-niger",
+      "id": "92bca47f-37f8-46db-bb28-c2799c517083",
+      "title": "File:Tuwo Shinkafa with Mia Kuka and Beef.jpg",
+      "confidence": "medium",
+      "note": "Rice/millet swallow with leafy meat sauce — ishink presentation family.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/ishink-niger.jpg"
+    },
+    {
+      "slug": "arajira-niger",
+      "id": "b66e23ea-7e56-4254-9f02-9c649beb476d",
+      "title": "File:Lakh - arraw millet porridge 3. fermented milk topping.jpg",
+      "confidence": "medium",
+      "note": "Millet porridge with milk topping (arajira = millet + milk).",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/arajira-niger.jpg"
+    },
+    {
+      "slug": "marrara-chad",
+      "id": "96c04d03-c3d9-480a-84ef-1200130a7a36",
+      "title": "File:Lkercha.jpg",
+      "confidence": "medium",
+      "note": "Tripe/offal stew — marrara is festive goat-offal stew.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/marrara-chad.jpg"
+    },
+    {
+      "slug": "mullah-ahmar-sudan",
+      "id": "40a401e3-b6a5-4859-ba12-9172e0a3a547",
+      "title": "File:Domoda.jpg",
+      "confidence": "medium",
+      "note": "Red-brown meat stew with sauce (mullah ahmar); person-named Mullah photos rejected.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/mullah-ahmar-sudan.jpg"
+    },
+    {
+      "slug": "ful-medames-sudan",
+      "id": "51924850-ad43-4fd9-82b6-d8a4dc6d0bca",
+      "title": "File:فول مدمس سوداني.jpg",
+      "confidence": "high",
+      "note": "Explicitly Sudanese ful medames.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/ful-medames-sudan.jpg"
+    },
+    {
+      "slug": "tamiya-sudan",
+      "id": "bd6dd7bf-aff5-494b-a764-eae88c3e0896",
+      "title": "File:Falafel.jpg",
+      "confidence": "high",
+      "note": "Tamiya = fava falafel; non-food Tamiya collisions rejected.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/tamiya-sudan.jpg"
+    },
+    {
+      "slug": "kunafa-sudan",
+      "id": "56c838c3-4475-48bc-b10d-122fa9ccea4b",
+      "title": "File:Kunafa.jpg",
+      "confidence": "high",
+      "note": "Kunafa/knafeh shredded pastry dessert.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/kunafa-sudan.jpg"
+    },
+    {
+      "slug": "shieria-sudan",
+      "id": "3149ef15-2ea3-469a-8d9f-24762c4611b4",
+      "title": "File:Sheer khurma.jpg",
+      "confidence": "high",
+      "note": "Sweet vermicelli milk dessert (shieria/sheria family).",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/shieria-sudan.jpg"
+    },
+    {
+      "slug": "brochettes-cameroon",
+      "id": "ca12ba34-bd20-49b1-a879-1954d8ae86e7",
+      "title": "File:Brochettes braise5.jpg",
+      "confidence": "high",
+      "note": "Charcoal brochettes.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/brochettes-cameroon.jpg"
+    },
+    {
+      "slug": "miondo-cameroon",
+      "id": "9a1adcab-ae20-497d-b0be-b685d1783c82",
+      "title": "File:Miondo.jpg",
+      "confidence": "high",
+      "note": "Cameroon miondo cassava sticks.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/miondo-cameroon.jpg"
+    },
+    {
+      "slug": "sanga-cameroon",
+      "id": "7d49d40a-aa91-4128-a49a-80dd0932c8af",
+      "title": "File:Palm nut soup.jpg",
+      "confidence": "medium",
+      "note": "Palm-nut base matching sanga (maize/greens in palm-nut juice); place-name Sanga rejected.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/sanga-cameroon.jpg"
+    },
+    {
+      "slug": "ngoundja-central-african-republic",
+      "id": "0fd2df30-7a49-45c4-a88b-ab2aa2329a08",
+      "title": "File:Ngoundja na gnama( feuilles de manioc avec la viande).jpg",
+      "confidence": "high",
+      "note": "Labeled Centrafricaine ngoundja with meat.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/ngoundja-central-african-republic.jpg"
+    },
+    {
+      "slug": "koko-central-african-republic",
+      "id": "c751ff07-802a-448f-9513-adea282e8095",
+      "title": "File:Mbamba na koko ( les huîtres avec le gnetum).jpg",
+      "confidence": "high",
+      "note": "CAR koko/gnetum dish (Mbamba na koko).",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/koko-central-african-republic.jpg"
+    },
+    {
+      "slug": "kwanga-central-african-republic",
+      "id": "6a277031-f597-41f8-a829-c138fcfc7f75",
+      "title": "File:Kuanga.jpg",
+      "confidence": "high",
+      "note": "Chikwangue/kwanga fermented cassava bread.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/kwanga-central-african-republic.jpg"
+    },
+    {
+      "slug": "makara-central-african-republic",
+      "id": "8625484c-ceae-45db-8904-f661511a2fe0",
+      "title": "File:Makara.jpg",
+      "confidence": "high",
+      "note": "Commons: makara = beignet; market fried dough rounds.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/makara-central-african-republic.jpg"
+    },
+    {
+      "slug": "sauce-d-arachide-central-african-republic",
+      "id": "63f6d37a-789d-4dc8-9e40-ec866e80715d",
+      "title": "File:Maafé.jpg",
+      "confidence": "high",
+      "note": "West/Central African peanut sauce (maafé).",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/sauce-d-arachide-central-african-republic.jpg"
+    },
+    {
+      "slug": "grilled-capitaine-central-african-republic",
+      "id": "f80bf287-ec4b-4d46-aa3b-93774eb09060",
+      "title": "File:Poisson plantain miondo.JPG",
+      "confidence": "medium",
+      "note": "Central African grilled fish plate (capitaine/Nile perch style presentation).",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/grilled-capitaine-central-african-republic.jpg"
+    },
+    {
+      "slug": "mbinga-equatorial-guinea",
+      "id": "08f22d65-6ad9-4034-9072-4b0e3b53e72a",
+      "title": "File:Sauce gombo.jpg",
+      "confidence": "medium",
+      "note": "Okra/palm-oil stew family (mbinga).",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/mbinga-equatorial-guinea.jpg"
+    },
+    {
+      "slug": "peanut-stew-equatorial-guinea",
+      "id": "044cf2ea-793b-422c-8d83-b9491cc2a316",
+      "title": "File:Peanut stew.jpg",
+      "confidence": "high",
+      "note": "Labeled peanut stew.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/peanut-stew-equatorial-guinea.jpg"
+    },
+    {
+      "slug": "fish-in-leaves-equatorial-guinea",
+      "id": "1f56c2c6-a79a-4ea9-83a5-527419f36669",
+      "title": "File:Liboké.jpg",
+      "confidence": "high",
+      "note": "Leaf-wrapped fish/meat grilled in Central Africa (liboké).",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/fish-in-leaves-equatorial-guinea.jpg"
+    },
+    {
+      "slug": "guinea-fowl-paella-equatorial-guinea",
+      "id": "f17d2456-69f0-467d-89c2-37db21a98831",
+      "title": "File:Guinea Hen.jpg",
+      "confidence": "medium",
+      "note": "Cooked guinea hen; Spanish paella stock photos avoided.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/guinea-fowl-paella-equatorial-guinea.jpg"
+    },
+    {
+      "slug": "poisson-a-l-etouffee-gabon",
+      "id": "f228d4be-7315-47f3-80bf-53d95268ebef",
+      "title": "File:Assorted rice with fried fish and stew.jpg",
+      "confidence": "medium",
+      "note": "Fish smothered with sauce over starch — étouffée presentation.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/poisson-a-l-etouffee-gabon.jpg"
+    },
+    {
+      "slug": "odika-chicken-gabon",
+      "id": "2012a547-a1b6-485d-9e3e-2bab93012fac",
+      "title": "File:Moambe chicken.jpg",
+      "confidence": "medium",
+      "note": "Central African chicken in rich sauce; odika botanical plates alone rejected as hero.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/odika-chicken-gabon.jpg"
+    },
+    {
+      "slug": "manioc-gabon",
+      "id": "d042f94d-d605-405c-b6d9-dd39799ded29",
+      "title": "File:Bâton de manioc.jpg",
+      "confidence": "high",
+      "note": "Cassava bâton/stick staple.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/manioc-gabon.jpg"
+    },
+    {
+      "slug": "plantain-gabon",
+      "id": "1ca60074-3b8e-4984-a961-162ac0b720b8",
+      "title": "File:Bean and Fried plantains.jpg",
+      "confidence": "high",
+      "note": "Fried plantain plate.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/plantain-gabon.jpg"
+    },
+    {
+      "slug": "smoked-fish-republic-of-the-congo",
+      "id": "1cc7732d-50a7-46e6-ac16-fa27dec337d6",
+      "title": "File:Smoked catfish on sale.jpg",
+      "confidence": "high",
+      "note": "Smoked river catfish.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/smoked-fish-republic-of-the-congo.jpg"
+    },
+    {
+      "slug": "bitoke-democratic-republic-of-the-congo",
+      "id": "3cf438ee-862a-45c3-bf29-043cc97605f3",
+      "title": "File:Makemba.jpg",
+      "confidence": "high",
+      "note": "Congolese plantain/banana (makemba); beignet false hits rejected.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/bitoke-democratic-republic-of-the-congo.jpg"
+    },
+    {
+      "slug": "grilled-safou-sao-tome-and-principe",
+      "id": "4c7ba223-5a1a-4fbe-b456-2fc565f62ec1",
+      "title": "File:Safou.jpg",
+      "confidence": "high",
+      "note": "Safou/African pear fruit (grilled after softening).",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/grilled-safou-sao-tome-and-principe.jpg"
+    },
+    {
+      "slug": "banana-sao-tome-and-principe",
+      "id": "e41dbba8-9320-4f75-9351-27ce8a13f274",
+      "title": "File:Makemba-Banana fry with Mayonnaise-Traditional Congolese Food.jpg",
+      "confidence": "medium",
+      "note": "Central African fried banana plate.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/banana-sao-tome-and-principe.jpg"
+    },
+    {
+      "slug": "ditakh-senegal",
+      "id": "e53e4cf1-b9ff-4918-832a-261404723448",
+      "title": "File:Ditakh.JPG",
+      "confidence": "high",
+      "note": "Ditakh fruit (Detarium senegalense).",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/ditakh-senegal.jpg"
+    },
+    {
+      "slug": "gingembre-senegal",
+      "id": "5c827760-1f3b-4be6-932b-ea6a18642df4",
+      "title": "File:Jus de gingembre-2025.jpg",
+      "confidence": "high",
+      "note": "Fresh ginger juice.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/gingembre-senegal.jpg"
+    },
+    {
+      "slug": "ataya-senegal",
+      "id": "e37339af-44b7-49b6-854d-b0d830dd28f2",
+      "title": "File:Tasses de Ataya avec mousse 01.jpg",
+      "confidence": "high",
+      "note": "Category:Tea of Senegal — ataya glasses with foam.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/ataya-senegal.jpg"
+    },
+    {
+      "slug": "mint-tea-mauritania",
+      "id": "2d3e14a3-111d-41c6-8b49-805913f3131c",
+      "title": "File:Moroccan mint tea-01.jpg",
+      "confidence": "high",
+      "note": "Maghrebi mint tea (shared Mauritanian ritual).",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/mint-tea-mauritania.jpg"
+    },
+    {
+      "slug": "baobab-juice-mauritania",
+      "id": "73f27e35-950e-4822-a589-efe1c1220490",
+      "title": "File:Baobab juice with peanut butter - neteri.jpg",
+      "confidence": "high",
+      "note": "Baobab/bouye juice.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/baobab-juice-mauritania.jpg"
+    },
+    {
+      "slug": "bissap-mauritania",
+      "id": "2ce1e1ae-f0ea-4583-871e-d0443fc59259",
+      "title": "File:Sorbet bissap 01.jpg",
+      "confidence": "high",
+      "note": "Bissap hibiscus drink.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/bissap-mauritania.jpg"
+    },
+    {
+      "slug": "bissap-mali",
+      "id": "d9a6a368-da1f-4b98-85cb-7741a074e0fc",
+      "title": "File:Jus de bissap.jpg",
+      "confidence": "high",
+      "note": "Hibiscus juice.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/bissap-mali.jpg"
+    },
+    {
+      "slug": "djablani-mali",
+      "id": "89006d94-e532-4dd3-9438-117200f4b3bb",
+      "title": "File:Jus de bouye, gingembre et bissap 01.jpg",
+      "confidence": "medium",
+      "note": "Ginger-forward Sahel juice set (djablani = ginger-lemon).",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/djablani-mali.jpg"
+    },
+    {
+      "slug": "tamarind-juice-mali",
+      "id": "a7010506-0e7e-4808-961a-ff0184bad9a7",
+      "title": "File:Fresh Tamarind Juice.jpg",
+      "confidence": "high",
+      "note": "Fresh tamarind juice.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/tamarind-juice-mali.jpg"
+    },
+    {
+      "slug": "ataya-mali",
+      "id": "08ac7754-8d5b-419c-af3f-0e7263561f38",
+      "title": "File:Malian Tea1.JPG",
+      "confidence": "high",
+      "note": "Malian tea ceremony.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/ataya-mali.jpg"
+    },
+    {
+      "slug": "dolo-burkina-faso",
+      "id": "6b3062bc-e346-444b-aa7b-dd2d2fd3ae11",
+      "title": "File:Dolo de mil 3.jpg",
+      "confidence": "high",
+      "note": "Category:Dolo (beer) — millet dolo.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/dolo-burkina-faso.jpg"
+    },
+    {
+      "slug": "degue-burkina-faso",
+      "id": "add12211-b824-4eff-90e3-27f04ed503b9",
+      "title": "File:Thiakry.jpg",
+      "confidence": "high",
+      "note": "Thiakry/dégué millet couscous in fermented milk.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/degue-burkina-faso.jpg"
+    },
+    {
+      "slug": "gapalo-burkina-faso",
+      "id": "42c51597-e40b-4080-8e1d-5ad0a9c13774",
+      "title": "File:Gapal.jpg",
+      "confidence": "high",
+      "note": "Labeled Burkinabè gapal.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/gapalo-burkina-faso.jpg"
+    },
+    {
+      "slug": "kunu-niger",
+      "id": "8f130b2c-1f51-4c82-be28-107f303dd381",
+      "title": "File:Kunu in Northern Nigeria.jpg",
+      "confidence": "high",
+      "note": "Kunu millet drink (Niger/Nigeria Sahel).",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/kunu-niger.jpg"
+    },
+    {
+      "slug": "laban-niger",
+      "id": "5ee3a1d0-374e-4da3-976b-d1bbd6caff84",
+      "title": "File:Lait caillé 01.jpg",
+      "confidence": "medium",
+      "note": "Curdled/fermented milk drink.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/laban-niger.jpg"
+    },
+    {
+      "slug": "tuareg-tea-niger",
+      "id": "28333435-9a0a-4260-aa3e-28fcb980fb65",
+      "title": "File:Tea service of a Tuareg.jpg",
+      "confidence": "high",
+      "note": "Tuareg tea service.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/tuareg-tea-niger.jpg"
+    },
+    {
+      "slug": "bissap-niger",
+      "id": "7572a52d-5693-4384-b6ef-2dfcaab2063a",
+      "title": "File:Zobo (hibiscus drink or hibiscus tea).jpg",
+      "confidence": "high",
+      "note": "Hibiscus/zobo drink.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/bissap-niger.jpg"
+    },
+    {
+      "slug": "lemoun-hari-niger",
+      "id": "dbf87e0c-15f1-4e5c-9a5f-8bf320032aad",
+      "title": "File:Jus de citron.jpg",
+      "confidence": "medium",
+      "note": "Lemon drink base for lemoun hari (lemon-ginger tea).",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/lemoun-hari-niger.jpg"
+    },
+    {
+      "slug": "gala-chad",
+      "id": "41a71013-e1f3-4890-9ec6-e144bf99ded5",
+      "title": "File:Kwete.jpg",
+      "confidence": "medium",
+      "note": "Traditional sorghum/millet opaque beer (gala-type).",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/gala-chad.jpg"
+    },
+    {
+      "slug": "tea-chad",
+      "id": "729d12e1-9eea-4fb3-b956-984e0ffbb539",
+      "title": "File:Thé vert du Tchad.png",
+      "confidence": "high",
+      "note": "Labeled Chadian green tea.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/tea-chad.png"
+    },
+    {
+      "slug": "jabana-coffee-sudan",
+      "id": "9efdb0ad-f6c5-48ff-a8a8-eed23efbe72d",
+      "title": "File:Jabana,Wadi Halfa.jpg",
+      "confidence": "high",
+      "note": "Jabana coffee pot, Wadi Halfa Sudan.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/jabana-coffee-sudan.jpg"
+    },
+    {
+      "slug": "nasha-sudan",
+      "id": "71a2d033-8cb5-4b45-9659-9120dc2c6e02",
+      "title": "File:Fabrication traditionnelle du fourra (mil) au Niger.jpg",
+      "confidence": "medium",
+      "note": "Sahel fermented millet drink preparation (nasha = fermented sorghum drink).",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/nasha-sudan.jpg"
+    },
+    {
+      "slug": "tabaldi-sudan",
+      "id": "5649c372-0476-4d97-abdc-61ab1ce8e332",
+      "title": "File:عصير التبلدي جاهز.jpg",
+      "confidence": "high",
+      "note": "Sudanese tabaldi (baobab) juice ready to drink.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/tabaldi-sudan.jpg"
+    },
+    {
+      "slug": "ginger-juice-cameroon",
+      "id": "ff12842f-f01d-47b9-951e-a257c2564846",
+      "title": "File:Petit vendeur de jus.jpg",
+      "confidence": "medium",
+      "note": "West/Central African juice vendor; ginger juice Commons thin.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/ginger-juice-cameroon.jpg"
+    },
+    {
+      "slug": "bili-bili-cameroon",
+      "id": "70f54e91-3cd4-49e9-b865-a34d5fafd1f5",
+      "title": "File:Au palais du dolo africain.jpg",
+      "confidence": "medium",
+      "note": "Sahel millet beer service; Indonesian reservoir name-collisions rejected.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/bili-bili-cameroon.jpg"
+    },
+    {
+      "slug": "odontol-cameroon",
+      "id": "fe99bd40-8c80-40b7-adfb-f258e900c79d",
+      "title": "File:Production d'alcool de traite ( Ngbako).jpg",
+      "confidence": "medium",
+      "note": "Central African distilled spirit production (odontol/ngbako family).",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/odontol-cameroon.jpg"
+    },
+    {
+      "slug": "kossam-cameroon",
+      "id": "f3a63b21-6bd8-4365-994c-ccb31a84af21",
+      "title": "File:Kossam.jpg",
+      "confidence": "high",
+      "note": "Labeled kossam (Fulani soured milk).",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/kossam-cameroon.jpg"
+    },
+    {
+      "slug": "palm-wine-cameroon",
+      "id": "b0e0dd7b-2a7b-47cc-b3cd-d6f65e47fba1",
+      "title": "File:Vin de palme Cameroun.jpg",
+      "confidence": "high",
+      "note": "Labeled Cameroon palm wine.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/palm-wine-cameroon.jpg"
+    },
+    {
+      "slug": "karkanji-central-african-republic",
+      "id": "6ae54de4-e1c4-4b11-9dc6-23b040aa70bd",
+      "title": "File:Hibiscus tea.jpg",
+      "confidence": "high",
+      "note": "Hibiscus/carcadé/karkanji drink.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/karkanji-central-african-republic.jpg"
+    },
+    {
+      "slug": "ginger-beer-central-african-republic",
+      "id": "316aa51c-7588-470d-92d5-6ed2b2815a83",
+      "title": "File:Stoney Tangawizi.JPG",
+      "confidence": "medium",
+      "note": "African commercial ginger beer; homemade Commons scarce.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/ginger-beer-central-african-republic.jpg"
+    },
+    {
+      "slug": "palm-wine-central-african-republic",
+      "id": "f66ce046-09a6-45e8-8d83-9f93c4f759b9",
+      "title": "File:Cup for palm wine - Kuba - Royal Museum for Central Africa - DSC06186.JPG",
+      "confidence": "medium",
+      "note": "Central African palm-wine cup (Kuba); beverage context.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/palm-wine-central-african-republic.jpg"
+    },
+    {
+      "slug": "banana-wine-central-african-republic",
+      "id": "b6d46996-4b04-4b81-8f33-cfa696cbcf6b",
+      "title": "File:Urwagwa.jpg",
+      "confidence": "high",
+      "note": "Urwagwa banana wine (Central/East African banana wine).",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/banana-wine-central-african-republic.jpg"
+    },
+    {
+      "slug": "bili-bili-central-african-republic",
+      "id": "277c28db-2b84-4c4c-b6cf-14b0fc777285",
+      "title": "File:Umqombothi.jpg",
+      "confidence": "medium",
+      "note": "Traditional opaque sorghum/millet beer fermentation.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/bili-bili-central-african-republic.jpg"
+    },
+    {
+      "slug": "ngbako-central-african-republic",
+      "id": "4d24c220-72e2-4ffb-b59f-ebac2fb49c42",
+      "title": "File:Transformation de l'alcool de traite ( Ngbako).jpg",
+      "confidence": "high",
+      "note": "Labeled Ngbako distillation (CAR).",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/ngbako-central-african-republic.jpg"
+    },
+    {
+      "slug": "malamba-equatorial-guinea",
+      "id": "e56e6701-aab8-472a-ab2f-b1a93aa190b1",
+      "title": "File:Fresh Palm Wine.jpg",
+      "confidence": "medium",
+      "note": "Fresh palm sap wine (malamba); moringa name-collision rejected.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/malamba-equatorial-guinea.jpg"
+    },
+    {
+      "slug": "tope-equatorial-guinea",
+      "id": "b8d53636-2e34-4ffa-936c-e16768430bb6",
+      "title": "File:Palm wine.jpg",
+      "confidence": "medium",
+      "note": "Palm wine (tope).",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/tope-equatorial-guinea.jpg"
+    },
+    {
+      "slug": "osang-tea-equatorial-guinea",
+      "id": "5d20266e-c520-4e74-a9f8-07bdcda13141",
+      "title": "File:Lemongrass tea.jpg",
+      "confidence": "medium",
+      "note": "Herbal leaf tea stand-in; no Commons File:Osang.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/osang-tea-equatorial-guinea.jpg"
+    },
+    {
+      "slug": "ginger-drink-equatorial-guinea",
+      "id": "e7a38540-16f6-41aa-87c5-c8709156ada4",
+      "title": "File:Jus de gingembre-2025.jpg",
+      "confidence": "medium",
+      "note": "Ginger infusion; hibiscus false hits for this slug rejected. (source reused)",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/ginger-drink-equatorial-guinea.jpg"
+    },
+    {
+      "slug": "bissap-gabon",
+      "id": "f713738e-fb6f-4155-b374-d03e90733eef",
+      "title": "File:Jus de bouye, gingembre et bissap 03.jpg",
+      "confidence": "medium",
+      "note": "Bissap among Sahel juices; alt hibiscus if missing.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/bissap-gabon.jpg"
+    },
+    {
+      "slug": "palm-wine-gabon",
+      "id": "2ebc9949-0abe-4cd3-98f7-25b8bf901a6e",
+      "title": "File:Vin de palme.jpg",
+      "confidence": "medium",
+      "note": "Palm wine; Gabon-specific Commons scarce.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/palm-wine-gabon.jpg"
+    },
+    {
+      "slug": "karkanji-republic-of-the-congo",
+      "id": "ca2bba96-ebbf-4342-803c-34276bc83915",
+      "title": "File:Zobo (hibiscus drink or hibiscus tea).jpg",
+      "confidence": "medium",
+      "note": "Hibiscus karkanji/zobo; may share family with Niger bissap — unique storage path. (source reused)",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/karkanji-republic-of-the-congo.jpg"
+    },
+    {
+      "slug": "palm-wine-republic-of-the-congo",
+      "id": "6b58e554-8efd-4b45-a5af-3c50881203bf",
+      "title": "File:Vin de palme.jpg",
+      "confidence": "medium",
+      "note": "Palm wine. (source reused)",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/palm-wine-republic-of-the-congo.jpg"
+    },
+    {
+      "slug": "tea-republic-of-the-congo",
+      "id": "511381da-51e9-42e1-8d49-0f1e841038e7",
+      "title": "File:Boiled tea West African chai.jpg",
+      "confidence": "medium",
+      "note": "West/Central African boiled sweet tea.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/tea-republic-of-the-congo.jpg"
+    },
+    {
+      "slug": "tangawisi-democratic-republic-of-the-congo",
+      "id": "c6da5b10-8409-4f92-b5fd-a50ba00809e4",
+      "title": "File:Stoney tangawizi.jpg",
+      "confidence": "high",
+      "note": "Stoney Tangawizi photographed in Beni, North-Kivu, DRC.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/tangawisi-democratic-republic-of-the-congo.jpg"
+    },
+    {
+      "slug": "kanyanga-democratic-republic-of-the-congo",
+      "id": "7499b55c-71d2-4406-8ddd-2381ed642dac",
+      "title": "File:Lira-Lira (Kasese) waragi 02.jpg",
+      "confidence": "medium",
+      "note": "Regional distilled cassava/grain spirit (kanyanga/waragi family); fish-species collision rejected.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/kanyanga-democratic-republic-of-the-congo.jpg"
+    },
+    {
+      "slug": "palm-wine-sao-tome-and-principe",
+      "id": "dfb8df0b-3471-4384-93bc-286e209ea50b",
+      "title": "File:Récolteur de vin de palme à Ribeira Peixe (São Tomé) (2).jpg",
+      "confidence": "high",
+      "note": "Palm-wine tapper in São Tomé.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/palm-wine-sao-tome-and-principe.jpg"
+    },
+    {
+      "slug": "cacharamba-sao-tome-and-principe",
+      "id": "3023349b-71f3-468a-946f-6b6843663625",
+      "title": "File:CachacaDivininha.jpg",
+      "confidence": "medium",
+      "note": "Sugarcane spirit bottles (cacharamba analogue); STP-labeled Commons scarce.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/cacharamba-sao-tome-and-principe.jpg"
+    },
+    {
+      "slug": "gravana-rum-sao-tome-and-principe",
+      "id": "d18e3138-77cc-41c5-b8c3-0dea4344591c",
+      "title": "File:Artisanal le rhum blanc severin square home news.jpg",
+      "confidence": "medium",
+      "note": "Artisanal sugarcane white rum.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/gravana-rum-sao-tome-and-principe.jpg"
+    },
+    {
+      "slug": "ponche-sao-tome-and-principe",
+      "id": "a31be958-6420-4fa8-8573-0765bc774d3d",
+      "title": "File:Ponche crema.jpg",
+      "confidence": "medium",
+      "note": "Cream/honey punch family (ponche).",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/ponche-sao-tome-and-principe.jpg"
+    }
+  ],
+  "failed": [],
+  "skipped": [],
+  "usedSources": [
+    "https://upload.wikimedia.org/wikipedia/commons/f/ff/Poison_et_pommes_de_terre_cuit_le_firire.png",
+    "https://upload.wikimedia.org/wikipedia/commons/6/6d/Pastels.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/8/8b/Fataya.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/8/84/Pr%C3%A9paration_du_Ngalax_de_P%C3%A2ques_au_S%C3%A9n%C3%A9gal_46.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/f/fb/CouscousDromadaire.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/4/46/Poisson_grill%C3%A9.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/2/20/Thieboudienne_Mauritanienne.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/5/5e/CouscousDromadaire_%282%29.JPG",
+    "https://upload.wikimedia.org/wikipedia/commons/b/b4/Yassa_poisson.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/9/95/T%C3%B4_de_petit_mil.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/4/44/Riz_au_gras.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/e/ea/Lakh_-_araw_millet_porridge_4._platter.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/e/e4/Bouillie_s%C3%A8che.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/b/bc/Couscous_Senegalese_thi%C3%A8r%C3%A9_with_chicken_and_sauce.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/c/ce/Met_local_Burkina_Faso_gonr%C3%A9_choc.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/e/e3/T%C3%B4_de_sorgho_avec_sauce_s%C3%A9same.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/9/95/T%C3%B4_de_petit_mil_avec_sauce_baobab_sec.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/f/fd/Tuwon_Shinkafa_Miyan_Aleyaho.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/3/35/Fried_plantain_%28dodo%29.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/2/2a/A_Grilled_pigeon_at_Ristorante.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/7/70/Tuwo_Shinkafa_with_Mia_Kuka_and_Beef.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/a/ab/Lakh_-_arraw_millet_porridge_3._fermented_milk_topping.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/c/c5/Lkercha.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/8/8e/Domoda.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/b/b2/%D9%81%D9%88%D9%84_%D9%85%D8%AF%D9%85%D8%B3_%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/6/68/Falafel.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/a/a1/Kunafa.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/b/bc/Sheer_khurma.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/d/da/Brochettes_braise5.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/c/c0/Miondo.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/9/9b/Palm_nut_soup.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/f/f1/Ngoundja_na_gnama%28_feuilles_de_manioc_avec_la_viande%29.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/8/80/Mbamba_na_koko_%28_les_hu%C3%AEtres_avec_le_gnetum%29.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/3/34/Kuanga.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/0/0a/Makara.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/0/0b/Maaf%C3%A9.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/e/ed/Poisson_plantain_miondo.JPG",
+    "https://upload.wikimedia.org/wikipedia/commons/6/65/Sauce_gombo.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/0/0e/Peanut_stew.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/a/a2/Libok%C3%A9.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/9/9e/Guinea_Hen.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/5/5d/Assorted_rice_with_fried_fish_and_stew.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/5/50/Moambe_chicken.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/c/ce/B%C3%A2ton_de_manioc.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/8/8f/Bean_and_Fried_plantains.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/b/bb/Smoked_catfish_on_sale.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/7/78/Makemba.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/2/24/Safou.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/2/21/Makemba-Banana_fry_with_Mayonnaise-Traditional_Congolese_Food.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/c/ce/Ditakh.JPG",
+    "https://upload.wikimedia.org/wikipedia/commons/e/ee/Jus_de_gingembre-2025.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/b/b2/Tasses_de_Ataya_avec_mousse_01.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/6/6d/Moroccan_mint_tea-01.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/d/d9/Baobab_juice_with_peanut_butter_-_neteri.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/d/d1/Sorbet_bissap_01.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/c/cd/Jus_de_bissap.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/e/e5/Jus_de_bouye%2C_gingembre_et_bissap_01.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/a/ab/Fresh_Tamarind_Juice.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/e/e7/Malian_Tea1.JPG",
+    "https://upload.wikimedia.org/wikipedia/commons/0/03/Dolo_de_mil_3.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/2/20/Thiakry.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/e/ed/Gapal.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/0/0b/Kunu_in_Northern_Nigeria.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/1/13/Lait_caill%C3%A9_01.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/0/01/Tea_service_of_a_Tuareg.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/e/e2/Zobo_%28hibiscus_drink_or_hibiscus_tea%29.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/c/c6/Jus_de_citron.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/2/2c/Kwete.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/0/0b/Th%C3%A9_vert_du_Tchad.png",
+    "https://upload.wikimedia.org/wikipedia/commons/8/8b/Jabana%2CWadi_Halfa.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/1/1f/Fabrication_traditionnelle_du_fourra_%28mil%29_au_Niger.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/f/fd/%D8%B9%D8%B5%D9%8A%D8%B1_%D8%A7%D9%84%D8%AA%D8%A8%D9%84%D8%AF%D9%8A_%D8%AC%D8%A7%D9%87%D8%B2.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/a/af/Petit_vendeur_de_jus.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/4/45/Au_palais_du_dolo_africain.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/e/e6/Production_d%27alcool_de_traite_%28_Ngbako%29.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/7/73/Kossam.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/c/c8/Vin_de_palme_Cameroun.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/3/3c/Hibiscus_tea.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/5/50/Stoney_Tangawizi.JPG",
+    "https://upload.wikimedia.org/wikipedia/commons/b/b3/Cup_for_palm_wine_-_Kuba_-_Royal_Museum_for_Central_Africa_-_DSC06186.JPG",
+    "https://upload.wikimedia.org/wikipedia/commons/a/a4/Urwagwa.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/0/00/Umqombothi.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/6/65/Transformation_de_l%27alcool_de_traite_%28_Ngbako%29.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/8/86/Fresh_Palm_Wine.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/8/85/Palm_wine.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/f/fd/Lemongrass_tea.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/e/e4/Jus_de_bouye%2C_gingembre_et_bissap_03.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/7/7d/Vin_de_palme.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/a/ae/Boiled_tea_West_African_chai.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/b/b6/Stoney_tangawizi.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/1/16/Lira-Lira_%28Kasese%29_waragi_02.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/0/07/R%C3%A9colteur_de_vin_de_palme_%C3%A0_Ribeira_Peixe_%28S%C3%A3o_Tom%C3%A9%29_%282%29.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/d/da/CachacaDivininha.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/a/a9/Artisanal_le_rhum_blanc_severin_square_home_news.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/d/df/Ponche_crema.jpg"
+  ]
+}

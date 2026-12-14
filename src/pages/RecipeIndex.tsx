@@ -30,6 +30,7 @@ import { track, EVENTS } from "@/lib/analytics";
 import { applyPublicRecipeGate, isPubliclyPublished } from "@/lib/recipe-lifecycle";
 import { totalMinutes } from "@/lib/recipe-time";
 import { searchRecipes } from "@/lib/searchRecipes";
+import { fetchDietTermsByRecipeIds } from "@/lib/recipeTaxonomy";
 
 /** Index-list recipe — steps intentionally omitted to reduce payload. */
 interface IndexRecipe {
@@ -46,6 +47,8 @@ interface IndexRecipe {
   servings?: number | null;
   tags?: string[] | null;
   dietary_tags?: string[] | null;
+  /** T15: derived/verified diet slugs only (safe to filter). */
+  verified_diet_slugs?: string[];
   image_url?: string | null;
   local_names?: string[] | null;
   ingredients: IngredientValue[] | null;
@@ -172,9 +175,20 @@ const RecipeIndex = () => {
               ...row,
               local_names: native ? [native] : row.local_names || null,
               graph_ingredient_text: null,
+              verified_diet_slugs: [] as string[],
             };
           })
         );
+        const ids = (data as { id: string }[]).map((r) => r.id);
+        fetchDietTermsByRecipeIds(ids).then((dietMap) => {
+          if (cancelled) return;
+          setRecipes((prev) =>
+            prev.map((r) => ({
+              ...r,
+              verified_diet_slugs: (dietMap.get(r.id) || []).map((t) => t.slug),
+            }))
+          );
+        });
       }
       setLoading(false);
 
@@ -249,8 +263,9 @@ const RecipeIndex = () => {
       if (except !== "category" && categoryFilter && r.category !== categoryFilter) return false;
       if (except !== "difficulty" && difficultyFilter && r.difficulty !== difficultyFilter)
         return false;
-      // T02: diet facet disabled — legacy dietary_tags are unsafe to filter on
-      void dietFilter;
+      if (except !== "diet" && dietFilter) {
+        if (!(r.verified_diet_slugs || []).includes(dietFilter)) return false;
+      }
       if (except !== "time" && timeFilter > 0 && totalMinutes(r) > timeFilter) return false;
       if (
         except !== "q" &&
@@ -281,7 +296,7 @@ const RecipeIndex = () => {
       const m = new Map<string, number>();
       for (const r of recipes) {
         if (!testExcept(r, "diet")) continue;
-        for (const d of r.dietary_tags || []) {
+        for (const d of r.verified_diet_slugs || []) {
           if (d) m.set(d, (m.get(d) || 0) + 1);
         }
       }
@@ -294,7 +309,7 @@ const RecipeIndex = () => {
       countries: count("country", (r) => (r.country ? facetCountryLabel(r.country) : r.country)).slice(0, 30),
       continents: count("continent", (r) => r.continent),
       categories: count("category", (r) => r.category).slice(0, 12),
-      diets: [] as [string, number][], // T02: disabled until derived claims
+      diets: countDiet(),
       difficulties: count("difficulty", (r) => r.difficulty),
     };
   }, [recipes, params, queryExpansion]);
@@ -313,7 +328,7 @@ const RecipeIndex = () => {
       if (continent && r.continent !== continent) return false;
       if (category && r.category !== category) return false;
       if (difficulty && r.difficulty !== difficulty) return false;
-      void diet; // T02: ignore legacy diet query param
+      if (diet && !(r.verified_diet_slugs || []).includes(diet)) return false;
       if (time > 0 && totalMinutes(r) > time) return false;
       if (queryExpansion.normalized && !recipeMatchesExpanded(r, queryExpansion)) return false;
       if (ingredient && !recipeHasIngredient(r, ingredient)) return false;

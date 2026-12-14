@@ -1,0 +1,29 @@
+{
+  "description": "Collapse http→https and trailing-slash into one 301 so GSC stops chaining 307→301 on alias URLs.",
+  "notes": [
+    "Cloudflare 'Always Use HTTPS' currently emits 307 Temporary for www http:// URLs.",
+    "Replace or override it with these Bulk/Dynamic Redirect Rules (301).",
+    "Apply in CF Dashboard → Rules → Redirect Rules, or via API with CF_API_TOKEN + CF_ZONE_ID."
+  ],
+  "rules": [
+    {
+      "name": "LQ apex http to www https (strip trailing slash)",
+      "status": "301",
+      "expression": "(http.host eq \"ladhaquest.com\")",
+      "target": "https://www.ladhaquest.com${uri_path_without_trailing_slash}${query}"
+    },
+    {
+      "name": "LQ www http to https (strip trailing slash)",
+      "status": "301",
+      "expression": "(http.host eq \"www.ladhaquest.com\" and not ssl)",
+      "target": "https://www.ladhaquest.com${uri_path_without_trailing_slash}${query}"
+    }
+  ],
+  "dashboard_steps": [
+    "Rules → Redirect Rules → Create rule",
+    "If: Hostname equals www.ladhaquest.com AND SSL/TLS is off",
+    "Then: Dynamic redirect → https://www.ladhaquest.com + regex_replace(http.request.uri.path, \"/$\", \"\") + query",
+    "Status code: 301",
+    "Disable overlapping Always Use HTTPS 307 if this rule covers the same traffic"
+  ]
+}

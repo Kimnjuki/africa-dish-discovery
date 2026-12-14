@@ -9,7 +9,15 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { useToast } from "@/hooks/use-toast";
-import { CheckCircle2, Loader2, XCircle, Database, Link2, Shuffle } from "lucide-react";
+import {
+  Table,
+  TableBody,
+  TableCell,
+  TableHead,
+  TableHeader,
+  TableRow,
+} from "@/components/ui/table";
+import { CheckCircle2, Loader2, XCircle, Database, Link2, Shuffle, Camera } from "lucide-react";
 import { readErrorMessage } from "@/lib/errors";
 import { track, EVENTS } from "@/lib/analytics";
 
@@ -24,6 +32,30 @@ interface AliasRow {
   ingredient_id: string;
   ingredients?: { name: string; slug: string | null; wikidata_qid?: string | null } | null;
 }
+
+interface ScorecardRow {
+  metric: string;
+  numerator: number;
+  denominator: number;
+}
+
+type ScorecardLooseDb = {
+  from: (table: string) => {
+    select: (cols: string) => Promise<{
+      data: ScorecardRow[] | null;
+      error: { message: string } | null;
+    }>;
+  };
+};
+
+type SnapshotsLooseDb = {
+  from: (table: string) => {
+    upsert: (
+      rows: { taken_on: string; metric: string; numerator: number; denominator: number }[],
+      opts?: { onConflict?: string }
+    ) => Promise<{ error: { message: string } | null }>;
+  };
+};
 
 interface Stats {
   recipes: number;
@@ -42,6 +74,10 @@ export default function AdminDataQuality() {
   const [aliases, setAliases] = useState<AliasRow[]>([]);
   const [loading, setLoading] = useState(true);
   const [busyId, setBusyId] = useState<string | null>(null);
+  const [scorecard, setScorecard] = useState<ScorecardRow[]>([]);
+  const [scorecardLoading, setScorecardLoading] = useState(true);
+  const [snapshotBusy, setSnapshotBusy] = useState(false);
+  const [snapshotNeedsScript, setSnapshotNeedsScript] = useState(false);
 
   const loadStats = useCallback(async () => {
     const headCount = async (p: PromiseLike<{ count: number | null }>) => {
@@ -97,10 +133,55 @@ export default function AdminDataQuality() {
     setLoading(false);
   }, [toast]);
 
+  const loadScorecard = useCallback(async () => {
+    setScorecardLoading(true);
+    const { data, error } = await (supabase as unknown as ScorecardLooseDb)
+      .from("data_quality_scorecard")
+      .select("metric,numerator,denominator");
+    if (error) {
+      toast({ title: "Scorecard unavailable", description: error.message, variant: "destructive" });
+      setScorecard([]);
+    } else {
+      setScorecard(data || []);
+    }
+    setScorecardLoading(false);
+  }, [toast]);
+
+  const snapshotToday = async () => {
+    if (scorecard.length === 0) {
+      toast({ title: "Nothing to snapshot", description: "Load the scorecard first.", variant: "destructive" });
+      return;
+    }
+    setSnapshotBusy(true);
+    setSnapshotNeedsScript(false);
+    const takenOn = new Date().toISOString().slice(0, 10);
+    const payload = scorecard.map((r) => ({
+      taken_on: takenOn,
+      metric: r.metric,
+      numerator: Number(r.numerator),
+      denominator: Number(r.denominator),
+    }));
+    const { error } = await (supabase as unknown as SnapshotsLooseDb)
+      .from("data_quality_snapshots")
+      .upsert(payload, { onConflict: "taken_on,metric" });
+    if (error) {
+      setSnapshotNeedsScript(true);
+      toast({
+        title: "Snapshot blocked (RLS?)",
+        description: error.message,
+        variant: "destructive",
+      });
+    } else {
+      toast({ title: "Snapshot saved", description: `Metrics recorded for ${takenOn}.` });
+    }
+    setSnapshotBusy(false);
+  };
+
   useEffect(() => {
     void loadStats();
     void loadProposed();
-  }, [loadStats, loadProposed]);
+    void loadScorecard();
+  }, [loadStats, loadProposed, loadScorecard]);
 
   const setStatus = async (row: AliasRow, status: "approved" | "rejected") => {
     setBusyId(row.id);
@@ -166,6 +247,12 @@ export default function AdminDataQuality() {
               <Link to="/admin/first-ratings">First ratings push</Link>
             </Button>
             <Button asChild variant="outline" size="sm">
+              <Link to="/admin/dish-dedup">Dish dedup</Link>
+            </Button>
+            <Button asChild variant="outline" size="sm">
+              <Link to="/admin/external-images">External images</Link>
+            </Button>
+            <Button asChild variant="outline" size="sm">
               <Link to="/editorial-review">Recipe editorial</Link>
             </Button>
           </div>
@@ -216,11 +303,78 @@ export default function AdminDataQuality() {
           </Card>
         </div>
 
-        <Tabs defaultValue="aliases">
+        <Tabs defaultValue="scorecard">
           <TabsList>
+            <TabsTrigger value="scorecard">Scorecard (T39)</TabsTrigger>
             <TabsTrigger value="aliases">Proposed aliases</TabsTrigger>
             <TabsTrigger value="guide">Editor guide</TabsTrigger>
           </TabsList>
+          <TabsContent value="scorecard" className="mt-4 space-y-4">
+            <div className="flex flex-wrap items-center gap-2">
+              <Button
+                size="sm"
+                disabled={snapshotBusy || scorecardLoading}
+                onClick={() => void snapshotToday()}
+              >
+                {snapshotBusy ? (
+                  <Loader2 className="h-4 w-4 animate-spin mr-1" />
+                ) : (
+                  <Camera className="h-4 w-4 mr-1" />
+                )}
+                Snapshot today
+              </Button>
+              <Button variant="ghost" size="sm" onClick={() => void loadScorecard()}>
+                Refresh scorecard
+              </Button>
+            </div>
+            {snapshotNeedsScript ? (
+              <p className="text-sm text-muted-foreground rounded-md border border-dashed p-3">
+                Client insert may be blocked. Run{" "}
+                <code className="text-xs">node scripts/snapshot-data-quality.mjs</code> with{" "}
+                <code className="text-xs">DIRECT_URL</code> in <code className="text-xs">.env</code>.
+              </p>
+            ) : null}
+            {scorecardLoading ? (
+              <div className="flex justify-center py-12">
+                <Loader2 className="h-6 w-6 animate-spin text-muted-foreground" />
+              </div>
+            ) : scorecard.length === 0 ? (
+              <p className="text-sm text-muted-foreground py-8 text-center">
+                No scorecard rows (apply T39 migration first).
+              </p>
+            ) : (
+              <Card>
+                <CardContent className="pt-6">
+                  <Table>
+                    <TableHeader>
+                      <TableRow>
+                        <TableHead>Metric</TableHead>
+                        <TableHead className="text-right">Numerator</TableHead>
+                        <TableHead className="text-right">Denominator</TableHead>
+                        <TableHead className="text-right">%</TableHead>
+                      </TableRow>
+                    </TableHeader>
+                    <TableBody>
+                      {scorecard.map((row) => {
+                        const denom = Number(row.denominator);
+                        const num = Number(row.numerator);
+                        const pct =
+                          denom > 0 ? `${Math.round((num / denom) * 1000) / 10}%` : "—";
+                        return (
+                          <TableRow key={row.metric}>
+                            <TableCell className="font-mono text-xs">{row.metric}</TableCell>
+                            <TableCell className="text-right tabular-nums">{num}</TableCell>
+                            <TableCell className="text-right tabular-nums">{denom}</TableCell>
+                            <TableCell className="text-right tabular-nums">{pct}</TableCell>
+                          </TableRow>
+                        );
+                      })}
+                    </TableBody>
+                  </Table>
+                </CardContent>
+              </Card>
+            )}
+          </TabsContent>
           <TabsContent value="aliases" className="mt-4 space-y-3">
             {loading ? (
               <div className="flex justify-center py-12">

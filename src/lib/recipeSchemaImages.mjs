@@ -1,10 +1,50 @@
 /**
  * Absolute recipe images for JSON-LD / Google Recipe Gallery.
  * Shared by RecipeSchema (via TS wrapper) and prerender-seo.mjs.
+ *
+ * Googlebot must be able to fetch every Recipe.image URL. Hosts that 403
+ * Googlebot (Wikimedia uploads, Supabase image transforms) are treated as
+ * missing and replaced with the site og-image fallback — otherwise GSC
+ * reports "Missing field image" even when the JSON-LD key is present.
  */
 
 const SITE = "https://www.ladhaquest.com";
 const FALLBACK = `${SITE}/og-image.jpg`;
+
+/** Hosts Googlebot cannot reliably fetch for rich-result validation. */
+const BLOCKED_IMAGE_HOSTS = [
+  "upload.wikimedia.org",
+  "commons.wikimedia.org",
+  "wikipedia.org",
+];
+
+/**
+ * @param {string} hostname
+ */
+function isBlockedImageHost(hostname) {
+  const h = String(hostname || "").toLowerCase();
+  return BLOCKED_IMAGE_HOSTS.some((b) => h === b || h.endsWith(`.${b}`));
+}
+
+/**
+ * Supabase image transforms (`/render/image/`) 403 Googlebot.
+ * Prefer the public object URL which returns 200 image/jpeg.
+ * @param {URL} u
+ * @returns {URL}
+ */
+function normalizeSupabaseImageUrl(u) {
+  if (!u.pathname.includes("/storage/v1/")) return u;
+  const next = new URL(u.toString());
+  if (next.pathname.includes("/storage/v1/render/image/public/")) {
+    next.pathname = next.pathname.replace(
+      "/storage/v1/render/image/public/",
+      "/storage/v1/object/public/"
+    );
+    // Transform query params are meaningless on object/public.
+    next.search = "";
+  }
+  return next;
+}
 
 /**
  * @param {string|null|undefined} url
@@ -18,23 +58,30 @@ export function toAbsoluteImageUrl(url, siteOrigin = SITE) {
     return fallback;
   }
   try {
-    return new URL(raw, siteOrigin).toString();
+    let u = new URL(raw, siteOrigin);
+    u = normalizeSupabaseImageUrl(u);
+    if (isBlockedImageHost(u.hostname)) return fallback;
+    return u.toString();
   } catch {
     return fallback;
   }
 }
 
 /**
- * Build a Gallery-friendly image list: absolute URLs + multi-aspect variants.
- * Google Recipe Gallery prefers 1x1 / 4x3 / 16x9 candidates for richer CTR.
+ * Build a Gallery-friendly image list: absolute URLs Googlebot can fetch.
+ * Unsplash keeps multi-size crops; Supabase uses a single public object URL
+ * (render transforms 403 bots). Always ends with at least one working URL.
  * @param {string|null|undefined} url
  * @param {string} [siteOrigin]
  * @returns {string[]}
  */
 export function recipeSchemaImageList(url, siteOrigin = SITE) {
+  const fallback = `${siteOrigin}/og-image.jpg`;
   const absolute = toAbsoluteImageUrl(url, siteOrigin);
+
   try {
     const u = new URL(absolute);
+
     if (u.hostname.includes("unsplash.com")) {
       const widths = [1200, 800, 400];
       return widths.map((w) => {
@@ -46,34 +93,18 @@ export function recipeSchemaImageList(url, siteOrigin = SITE) {
         return clean.toString();
       });
     }
-    // Supabase Storage image transformation → multi-aspect crops for Gallery.
-    if (
-      u.pathname.includes("/storage/v1/object/public/") ||
-      u.pathname.includes("/storage/v1/render/image/public/")
-    ) {
-      const publicPath = u.pathname.replace(
-        "/storage/v1/object/public/",
-        "/storage/v1/render/image/public/"
-      );
-      const base = `${u.origin}${publicPath}`;
-      const crops = [
-        { width: 1200, height: 1200 }, // 1:1
-        { width: 1200, height: 900 }, // 4:3
-        { width: 1200, height: 675 }, // 16:9
-      ];
-      return crops.map(({ width, height }) => {
-        const out = new URL(base);
-        out.searchParams.set("width", String(width));
-        out.searchParams.set("height", String(height));
-        out.searchParams.set("resize", "cover");
-        out.searchParams.set("quality", "75");
-        return out.toString();
-      });
+
+    // Supabase public object — one stable URL Googlebot can fetch (200 JPEG).
+    if (u.pathname.includes("/storage/v1/object/public/")) {
+      const primary = `${u.origin}${u.pathname}`;
+      return primary === fallback ? [fallback] : [primary, fallback];
     }
   } catch {
     /* fall through */
   }
-  return [absolute];
+
+  if (absolute === fallback) return [fallback];
+  return [absolute, fallback];
 }
 
 export { SITE as RECIPE_SCHEMA_SITE, FALLBACK as RECIPE_IMAGE_FALLBACK };

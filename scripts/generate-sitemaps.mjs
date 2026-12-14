@@ -273,6 +273,42 @@ ${children
   writeFileSync(resolve(publicDir, "sitemap.xml"), body);
 }
 
+async function rpcJson(fn, body) {
+  const res = await fetch(`${url}/rest/v1/rpc/${fn}`, {
+    method: "POST",
+    headers: { ...headers, "Content-Type": "application/json", Prefer: "return=representation" },
+    body: JSON.stringify(body),
+  });
+  if (!res.ok) return [];
+  const data = await res.json();
+  return Array.isArray(data) ? data : [];
+}
+
+async function loadIndexableCollectionPages() {
+  let cols = [];
+  try {
+    cols = await fetchAll("collections", "slug,min_recipes", {
+      filter: "is_active=eq.true",
+      order: "slug.asc",
+    });
+  } catch {
+    return [];
+  }
+  const pages = [];
+  for (const c of cols) {
+    const rows = await rpcJson("collection_recipes", { p_slug: c.slug });
+    const min = Number(c.min_recipes) || 8;
+    if (rows.length >= min) {
+      pages.push({
+        path: `/collections/${c.slug}`,
+        priority: "0.75",
+        changefreq: "weekly",
+      });
+    }
+  }
+  return pages;
+}
+
 async function fetchAll(table, select, { filter = "", order = "slug.asc" } = {}) {
   const pageSize = 1000;
   let from = 0;
@@ -369,9 +405,9 @@ const staticPages = [
 
 console.log("Fetching content from Supabase…");
 
-let recipes, dishes, recipeCountries, dbBlog;
+let recipes, dishes, recipeCountries, dbBlog, collectionPages;
 try {
-  [recipes, dishes, recipeCountries, dbBlog] = await Promise.all([
+  [recipes, dishes, recipeCountries, dbBlog, collectionPages] = await Promise.all([
     // Africa-first crawl graph: only African recipes enter sitemap-recipes.xml
     // (Global cookbook imports stay in the app but are demoted from search).
     fetchAll(
@@ -398,6 +434,7 @@ try {
       filter: "is_published=eq.true&slug=not.is.null",
       order: "slug.asc",
     }).catch(() => []),
+    loadIndexableCollectionPages().catch(() => []),
   ]);
 } catch (err) {
   console.warn(
@@ -488,9 +525,11 @@ for (const name of legacyExtra) {
   if (existsSync(p)) unlinkSync(p);
 }
 
+const pagesForSitemap = [...staticPages, ...(collectionPages || [])];
+
 const pagesFile = writeUrlset(
   "sitemap-pages.xml",
-  staticPages.map((p) =>
+  pagesForSitemap.map((p) =>
     urlEntry({
       loc: p.path,
       lastmod: today,
@@ -576,13 +615,14 @@ const summary = {
     cookbookRightsQuarantine: excludedRights,
   },
   counts: {
-    pages: staticPages.length,
+    pages: pagesForSitemap.length,
+    t36Collections: (collectionPages || []).length,
     recipes: uniqueRecipes.size,
     recipeImages: imageCount,
     countries: countryMap.size,
     blog: blogMap.size,
     totalUrls:
-      staticPages.length +
+      pagesForSitemap.length +
       uniqueRecipes.size +
       countryMap.size +
       blogMap.size,

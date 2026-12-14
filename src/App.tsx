@@ -57,6 +57,8 @@ const AdminPublishReadiness = lazy(() => import("./pages/AdminPublishReadiness")
 const AdminTimeConflicts = lazy(() => import("./pages/AdminTimeConflicts"));
 const AdminIngredientParseQueue = lazy(() => import("./pages/AdminIngredientParseQueue"));
 const AdminImports = lazy(() => import("./pages/AdminImports"));
+const AdminDishDedup = lazy(() => import("./pages/AdminDishDedup"));
+const AdminExternalImages = lazy(() => import("./pages/AdminExternalImages"));
 const CollectionPage = lazy(() => import("./pages/CollectionPage"));
 const RecipeDetail = lazy(() => import("./pages/RecipeDetail"));
 const MyList = lazy(() => import("./pages/MyList"));
@@ -158,6 +160,8 @@ const App = () => (
               <Route path="/admin/time-conflicts" element={<AdminGate><AdminTimeConflicts /></AdminGate>} />
               <Route path="/admin/ingredient-parse-queue" element={<AdminGate><AdminIngredientParseQueue /></AdminGate>} />
               <Route path="/admin/imports" element={<AdminGate><AdminImports /></AdminGate>} />
+              <Route path="/admin/dish-dedup" element={<AdminGate><AdminDishDedup /></AdminGate>} />
+              <Route path="/admin/external-images" element={<AdminGate><AdminExternalImages /></AdminGate>} />
               <Route path="/collections/:slug" element={<CollectionPage />} />
               <Route path="/recipe/:slug" element={<RecipeDetail />} />
               <Route path="/cuisine-map" element={<CuisineMap />} />

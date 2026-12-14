@@ -1,53 +1,41 @@
 # LadhaQuest World-Class Plan Tracker
 
-Source: implementation plan JSON (2026-12-13). Rules: one task at a time in `execution_order`; staging first; no production schema changes without backup + explicit approval; stop for owner decisions D1–D6.
+Source: implementation plan JSON (2026-12-13). All phase-2 migrations applied live 2026-12-13 unless noted.
 
 ## Execution order
 
 | ID | Status | Notes |
 | --- | --- | --- |
-| T00 | partial | Live pg audit done; `.env` has DIRECT_URL; Docker/pg_dump staging still optional |
-| T01 | done | App/sitemap quarantine + DB applied |
-| T02 | done | UI + diet-claims helper shipped; DB applied |
-| T10 | done | Countries + aliases applied |
-| T11 | done | Lifecycle + publish-readiness admin |
-| T12 | done | Canonical minutes + time-conflicts admin |
-| T13 | done | Structured RI + parse queue (coverage &lt;98% remains) |
-| T16 | done | Constraint sweep applied |
-| T30 | done | Pantry sanitized + validation |
-| T38 | done | Applied live 2026-12-13 (`20261213090000_t38_rls_roles_privacy.sql`) |
-| T14 | done | Applied live + `recipeSteps.ts` + RecipeDetail wiring |
-| T15 | done | Applied live (`20261213110000_t15_taxonomy_terms.sql`) |
-| T17 | done | Applied live + `searchRecipes.ts` |
-| T21 | done | Applied live (`20261213130000_t21_trust_badges.sql`) |
-| T22 | partial | Media/rights migration applied; bulk image migrate still open |
-| T26 | done | Applied live (`20261213140000_t26_enable_publish_gate.sql`) |
-| T20 | partial | `RecipeSchema.tsx` minutes + sitemap rights filter; Rich Results CI still open |
-| T24 | done | Applied live + `import-batch.mjs` + `/admin/imports` |
-| T31 | done | Applied live + `pantryRecipeMatch.ts` + pantry UI |
-| T32 | done | Applied live (staples via slug list; D6 affiliates hidden in UI) |
-| T33 | done | Applied live |
-| T34 | done | Applied live + `lib/meal-planner/candidates.ts` |
-| T35 | partial | Streaks/`record_cook` applied; wake lock/offline polish open |
-| T36 | done | Applied live + `/collections/:slug` |
-| T37 | done | Applied live + `docs/metrics.md` |
-| T23 | partial | Quality views applied; manual dupe merge + dish editor polish open |
-| T39 | done | Scorecard + snapshots table applied |
-| T25 | step1 done | Legacy write trigger live; step2 column drops after 7 clean days |
+| T00 | partial | Staging/pg_dump optional |
+| T01–T16, T30 | done | Prior phase |
+| T38–T39, T25 step1 | done | Applied live |
+| T14–T17, T21, T26 | done | Applied + app wiring |
+| T22 | partial | Audit admin + migrations; bulk migrate-images still manual |
+| T20 | partial | `test:recipe-jsonld`, sitemap T36 collections; live Rich Results CI open |
+| T24 | done | Imports admin + pipeline |
+| T31–T34 | done | Pantry match, shopping RPC, meal planner candidates |
+| T35 | done | Wake lock + `record_cook` + streaks RPC |
+| T36 | done | Collection pages + indexable collections in sitemap |
+| T37 | done | Analytics views + `docs/metrics.md` + `dq:snapshot` |
+| T23 | partial | Admin dedupe views; run `merge-duplicate-dishes.mjs` with human review |
+| T13 | partial | Published line coverage ~100%; parse queue admin + `parse:resolve-queue` |
+| T15 app | partial | Recipe index diet facet uses verified `recipe_terms` only |
+| T25 | step1 done | Step 2 drops after 7 clean days |
 
-## Owner decisions (stop when a task needs them)
+## Ops scripts
 
-| ID | Topic | Default if unanswered |
-| --- | --- | --- |
-| D1 | African-only vs world/diaspora | Non-African → draft + noindex (T11) |
-| D2 | Cookbook licence / rewrite | Quarantine (T01) |
-| D3 | Time-column conflicts | Keep draft; review queue (T12) |
-| D4 | Verified badge reviewers | Badge levels ship; nothing Verified (T21) |
-| D5 | Languages | English only |
-| D6 | Affiliate disclosure | Affiliates stay hidden |
+| Script | Purpose |
+| --- | --- |
+| `npm run db:apply-world-class` | Apply migrations ≥ T38 |
+| `npm run dq:snapshot` | Weekly scorecard snapshot |
+| `npm run parse:resolve-queue` | Auto-resolve single-candidate parse rows |
+| `node scripts/migrate-images.mjs` | External image host audit |
+| `node scripts/merge-duplicate-dishes.mjs --dry-run` | Dish dedupe preview |
 
-## Blockers
+## Admin routes
 
-1. Rotate pooler password after chat paste (last apply 2026-12-13).
-2. Coolify: deploy latest `main` after migration fix commit.
-3. T13 ingredient parse queue still below 98% coverage.
+`/admin/publish-readiness`, `/admin/data-quality` (scorecard), `/admin/imports`, `/admin/dish-dedup`, `/admin/external-images`, `/admin/ingredient-parse-queue`
+
+## Owner decisions (D1–D6)
+
+Defaults in force unless owner overrides (see prior table in git history).

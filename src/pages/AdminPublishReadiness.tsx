@@ -178,6 +178,24 @@ export default function AdminPublishReadiness() {
             ) : null}
           </ul>
         )}
+
+        <nav
+          className="mt-10 flex flex-wrap gap-x-4 gap-y-2 border-t pt-6 text-sm text-muted-foreground"
+          aria-label="Admin tools"
+        >
+          <Link to="/admin/imports" className="hover:text-foreground hover:underline">
+            Imports
+          </Link>
+          <Link to="/admin/dish-dedup" className="hover:text-foreground hover:underline">
+            Dish dedup
+          </Link>
+          <Link to="/admin/external-images" className="hover:text-foreground hover:underline">
+            External images
+          </Link>
+          <Link to="/admin/data-quality" className="hover:text-foreground hover:underline">
+            Data quality
+          </Link>
+        </nav>
       </main>
       <Footer />
     </div>

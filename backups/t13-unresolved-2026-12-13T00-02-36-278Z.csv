@@ -1,0 +1,103 @@
+recipe_id,slug,line_no,raw_text,parsed_name,top_score,action
+96498d15-f0cd-4505-8913-67c323c7f3fc,"areesh-cheese-with-nigella",1,"2 tablespoons olive oil","olive oil",0.980,dup-ingredient-queue
+3808c334-23d7-4b46-a32d-d6f2805d1803,"balangu-niger-niger",1,"1 piece Cayenne Pepper","Cayenne Pepper",0.980,dup-ingredient-queue
+3808c334-23d7-4b46-a32d-d6f2805d1803,"balangu-niger-niger",2,"1 piece salt","salt",0.980,dup-ingredient-queue
+c68c3558-30ff-4cc5-88ce-837c7f6dff1b,"ben-saalga-burkina-faso",2,"pinch salt","salt",0.980,dup-ingredient-queue
+d63835df-ba57-4af0-87db-45a07f14542a,"bengfalle-burkina-faso",2,"leaf sauce","leaf sauce",0.000,propose+queue
+b72128f4-e371-40ae-b255-73f224db652c,"beringela-recheada-angola",6,"1 tsp dried oregano","dried oregano",0.000,propose+queue
+bf988114-6c15-4fe4-bf5d-71a347453ea9,"berkoukes",1,"to taste pasta pearls","to taste pasta pearls",0.000,propose+queue
+bf988114-6c15-4fe4-bf5d-71a347453ea9,"berkoukes",2,"to taste lamb","to taste lamb",0.000,propose+queue
+bf988114-6c15-4fe4-bf5d-71a347453ea9,"berkoukes",3,"to taste carrots","to taste carrots",0.500,propose+queue
+bf988114-6c15-4fe4-bf5d-71a347453ea9,"berkoukes",4,"to taste turnips","to taste turnips",0.000,propose+queue
+bf988114-6c15-4fe4-bf5d-71a347453ea9,"berkoukes",5,"to taste onions","to taste onions",0.000,propose+queue
+bf988114-6c15-4fe4-bf5d-71a347453ea9,"berkoukes",6,"to taste tomatoes","to taste tomatoes",0.600,queue
+bf988114-6c15-4fe4-bf5d-71a347453ea9,"berkoukes",7,"to taste ras el hanout","to taste ras el hanout",0.636,queue
+bf988114-6c15-4fe4-bf5d-71a347453ea9,"berkoukes",9,"to taste cilantro","to taste cilantro",0.529,propose+queue
+1a71de95-420a-4301-b0cc-fe2824eb83fc,"berkoukes-m-hammer",1,"to taste hand-rolled pasta pearls","to taste hand-rolled pasta pearls",0.613,queue
+1a71de95-420a-4301-b0cc-fe2824eb83fc,"berkoukes-m-hammer",2,"to taste lamb","to taste lamb",0.500,propose+queue
+1a71de95-420a-4301-b0cc-fe2824eb83fc,"berkoukes-m-hammer",3,"to taste paprika","to taste paprika",0.500,propose+queue
+1a71de95-420a-4301-b0cc-fe2824eb83fc,"berkoukes-m-hammer",5,"to taste onions","to taste onions",0.500,propose+queue
+1a71de95-420a-4301-b0cc-fe2824eb83fc,"berkoukes-m-hammer",6,"to taste tomatoes","to taste tomatoes",0.600,queue
+1a71de95-420a-4301-b0cc-fe2824eb83fc,"berkoukes-m-hammer",7,"to taste ras el hanout","to taste ras el hanout",0.636,queue
+12678934-d593-43f5-9916-e2cfe00e098c,"besara",2,"0.5 cup fresh parsley","fresh parsley",1.000,dup-ingredient-queue
+12678934-d593-43f5-9916-e2cfe00e098c,"besara",3,"0.5 cup fresh cilantro","fresh cilantro",0.600,queue
+12678934-d593-43f5-9916-e2cfe00e098c,"besara",5,"0.5 cup fried onions","fried onions",0.000,propose+queue
+8f16accb-d521-4a24-89d9-652ad6315dd1,"bichak",1,"to taste phyllo pastry","to taste phyllo pastry",0.000,propose+queue
+8f16accb-d521-4a24-89d9-652ad6315dd1,"bichak",2,"to taste meat or spinach filling","to taste meat or spinach filling",0.000,propose+queue
+8f16accb-d521-4a24-89d9-652ad6315dd1,"bichak",3,"to taste eggs","to taste eggs",0.000,propose+queue
+8f16accb-d521-4a24-89d9-652ad6315dd1,"bichak",4,"to taste onions","to taste onions",0.500,propose+queue
+8f16accb-d521-4a24-89d9-652ad6315dd1,"bichak",5,"to taste cheese","to taste cheese",0.467,propose+queue
+8f16accb-d521-4a24-89d9-652ad6315dd1,"bichak",6,"to taste black pepper","to taste black pepper",0.619,queue
+5e856f49-4e8a-4194-9128-27f3ae926c73,"bikalga-burkina-faso",1,"500g dried Roselle (Hibiscus sabdariffa) seeds","dried Roselle seeds",0.000,propose+queue
+5e856f49-4e8a-4194-9128-27f3ae926c73,"bikalga-burkina-faso",3,"200g wood ash (from hardwood like shea or baobab, for alkaline solution)","wood ash",0.000,propose+queue
+5e856f49-4e8a-4194-9128-27f3ae926c73,"bikalga-burkina-faso",4,"500ml water (for alkaline solution)","water",0.980,dup-ingredient-queue
+5545b2e3-fea6-44ca-a503-caf49d70d6b6,"biltong-soup-namibia",6,"100g finely grated or powdered biltong","finely grated or powdered biltong",0.000,propose+queue
+cdbcb8ab-362b-4ddd-a87f-838328cde59c,"biltong-south-africa",2,"250 ml brown vinegar","brown vinegar",0.000,propose+queue
+cdbcb8ab-362b-4ddd-a87f-838328cde59c,"biltong-south-africa",7,"Saltpetre (optional, pinch)","Saltpetre",0.000,propose+queue
+10828fdf-13b8-4624-9093-0996712becfe,"biriyani-ya-pwani-kenya-coast",4,"biryani spices","biryani spices",0.467,propose+queue
+49691971-ae45-4b70-805f-3589f1939387,"bissap-juice-senegal",1,"2 cups Dried hibiscus flowers","Dried hibiscus flowers",0.739,queue
+49691971-ae45-4b70-805f-3589f1939387,"bissap-juice-senegal",2,"1/2 cup Fresh mint leaves","Fresh mint leaves",0.000,propose+queue
+49691971-ae45-4b70-805f-3589f1939387,"bissap-juice-senegal",3,"1 Vanilla pod","Vanilla pod",0.667,queue
+49691971-ae45-4b70-805f-3589f1939387,"bissap-juice-senegal",4,"1 tbsp Orange blossom water","Orange blossom water",0.980,dup-ingredient-queue
+49691971-ae45-4b70-805f-3589f1939387,"bissap-juice-senegal",5,"3/4 cup Sugar","Sugar",0.980,dup-ingredient-queue
+49691971-ae45-4b70-805f-3589f1939387,"bissap-juice-senegal",6,"2 liters Water","liters Water",0.500,propose+queue
+49691971-ae45-4b70-805f-3589f1939387,"bissap-juice-senegal",7,"1 cup Pineapple","Pineapple",0.980,dup-ingredient-queue
+95f25e38-7d43-45c6-bf86-5e8105a3f365,"blablá-sao-tome-and-principe",3,"1 breadfruit, cubed","breadfruit",0.000,propose+queue
+95f25e38-7d43-45c6-bf86-5e8105a3f365,"blablá-sao-tome-and-principe",10,"1L fish stock","fish stock",0.615,queue
+b791f899-8983-43c5-aaec-8873c50dc8d6,"bobotie-stuffed-sweet-potatoes",2,"g ground beef or lentils","ground beef or lentils",0.593,propose+queue
+b791f899-8983-43c5-aaec-8873c50dc8d6,"bobotie-stuffed-sweet-potatoes",3,"large onion","onion",0.980,dup-ingredient-queue
+b791f899-8983-43c5-aaec-8873c50dc8d6,"bobotie-stuffed-sweet-potatoes",4,"tbsp curry powder","curry powder",0.980,dup-ingredient-queue
+b791f899-8983-43c5-aaec-8873c50dc8d6,"bobotie-stuffed-sweet-potatoes",5,"tbsp apricot jam","apricot jam",0.667,queue
+b791f899-8983-43c5-aaec-8873c50dc8d6,"bobotie-stuffed-sweet-potatoes",6,"cup egg-milk mixture","egg-milk mixture",0.000,propose+queue
+b791f899-8983-43c5-aaec-8873c50dc8d6,"bobotie-stuffed-sweet-potatoes",7,"cup chutney","chutney",0.000,propose+queue
+5a9b2a97-a9ee-4338-8216-0efe79bded21,"boeber-south-africa",4,"50g sago pearls, soaked","sago pearls",0.000,propose+queue
+528e21a4-edf1-4c5e-8002-dbbf140130b7,"boerewors-south-africa",3,"250 g beef or pork back fat","beef or pork back fat",0.462,propose+queue
+528e21a4-edf1-4c5e-8002-dbbf140130b7,"boerewors-south-africa",5,"1 tsp ground clove","ground clove",0.000,propose+queue
+528e21a4-edf1-4c5e-8002-dbbf140130b7,"boerewors-south-africa",7,"1 tsp ground allspice","ground allspice",0.000,propose+queue
+528e21a4-edf1-4c5e-8002-dbbf140130b7,"boerewors-south-africa",10,"60 ml brown vinegar","brown vinegar",0.500,propose+queue
+17f67fd3-211e-4292-9243-77e0fa302e2e,"bogobe-botswana",5,"100ml lukewarm water (for fermented version, 'ting')","lukewarm water",0.600,queue
+17f67fd3-211e-4292-9243-77e0fa302e2e,"bogobe-botswana",6,"2-3 days fermentation time (for 'ting')","days fermentation time",0.000,propose+queue
+56c53e4a-254f-4365-8b64-39d474ed9b5f,"boko-boko-burundi",1,"2 cups cracked wheat (bulgur)","cracked wheat",0.000,propose+queue
+5c69a0dc-dd3e-4326-9eb1-7bf1c4b5d0e5,"boko-boko-harees-burundi",1,"300g cracked wheat","cracked wheat",0.500,propose+queue
+2e9aa655-395b-4fe0-b2e7-a9ecc8e50958,"boli-nigeria",1,"unripe or semi-ripe plantains","unripe or semi-ripe plantains",0.000,propose+queue
+2e9aa655-395b-4fe0-b2e7-a9ecc8e50958,"boli-nigeria",2,"roasted groundnuts","roasted groundnuts",0.458,propose+queue
+2e9aa655-395b-4fe0-b2e7-a9ecc8e50958,"boli-nigeria",4,"pepper sauce","pepper sauce",0.538,propose+queue
+a3fa8960-f5ac-471b-b8d5-52e7cd5b750b,"bonbon-coco-madagascar",4,"1 vanilla pod","vanilla pod",0.667,queue
+513e4f6d-4b90-4c26-bebc-1e6956c6cbeb,"bouillon-brèdes-mauritius",1,"500 g mixed brèdes (chouchou, cresson)","mixed brèdes",0.000,propose+queue
+b60bd686-5a46-4e65-bf13-213ae84b7aeb,"boulettes-de-poisson-senegal",1,"white fish (thiof or snapper)","white fish (thiof or snapper)",0.000,propose+queue
+31258734-e9cc-4590-ab9c-dc9988712220,"boulettes-mauricienne-mauritius",2,"200 g chayote","chayote",0.000,propose+queue
+31258734-e9cc-4590-ab9c-dc9988712220,"boulettes-mauricienne-mauritius",3,"dim sum wrappers","dim sum wrappers",0.000,propose+queue
+2febde1f-5c40-49b9-801e-6b8d386ee653,"bourek",1,"to taste brick pastry","to taste brick pastry",0.538,propose+queue
+2febde1f-5c40-49b9-801e-6b8d386ee653,"bourek",2,"to taste minced meat","to taste minced meat",0.455,propose+queue
+2febde1f-5c40-49b9-801e-6b8d386ee653,"bourek",3,"to taste cheese","to taste cheese",0.500,propose+queue
+2febde1f-5c40-49b9-801e-6b8d386ee653,"bourek",4,"to taste eggs","to taste eggs",0.500,propose+queue
+2febde1f-5c40-49b9-801e-6b8d386ee653,"bourek",5,"to taste onions","to taste onions",0.500,propose+queue
+2febde1f-5c40-49b9-801e-6b8d386ee653,"bourek",7,"to taste pepper","to taste pepper",0.467,propose+queue
+2febde1f-5c40-49b9-801e-6b8d386ee653,"bourek",8,"to taste oil for frying","to taste oil",0.500,propose+queue
+9b388b15-7cc0-432a-a395-da7206a451db,"bourgeois-grillé-seychelles",1,"1kg snapper","snapper",0.000,propose+queue
+fde72849-7492-4aaa-ad82-709210a55a2d,"bouye-juice-senegal",1,"baobab fruit pulp","baobab fruit pulp",0.722,queue
+fde72849-7492-4aaa-ad82-709210a55a2d,"bouye-juice-senegal",4,"vanilla (optional)","vanilla (optional)",0.471,propose+queue
+90ffcce4-2d30-46d7-a4d6-5330355e3373,"bouyon-bred-seychelles",1,"500 g mixed bred greens","mixed bred greens",0.765,queue
+5f1dab36-ef3b-4ef8-bfe8-0f98bc0a9521,"braai-south-africa",1,"1 kg boerewors coil","boerewors coil",0.000,propose+queue
+5f1dab36-ef3b-4ef8-bfe8-0f98bc0a9521,"braai-south-africa",3,"4 sirloin steaks","sirloin steaks",0.000,propose+queue
+5f1dab36-ef3b-4ef8-bfe8-0f98bc0a9521,"braai-south-africa",5,"1 cup chakalaka","chakalaka",0.000,propose+queue
+5f1dab36-ef3b-4ef8-bfe8-0f98bc0a9521,"braai-south-africa",7,"Hardwood (kameeldoring or rooikrans) and charcoal","Hardwood and charcoal",0.000,propose+queue
+5f1dab36-ef3b-4ef8-bfe8-0f98bc0a9521,"braai-south-africa",8,"Mealies (corn) optional","Mealies optional",0.000,propose+queue
+501c8d5a-7606-4428-b4d8-f0b4da026095,"briani-mauricien-mauritius",6,"biryani masala","biryani masala",0.000,propose+queue
+e83687d8-d166-4b82-b2e9-ca2f012769d3,"brik-tunisia",1,"4 sheets malsouka (warqa) or thin filo","sheets malsouka or thin filo",0.000,propose+queue
+a6d2cde6-ec6d-4b5b-aa48-ee070e63f443,"brik-tunisien-fried-pastry",1,"4 brik sheets","brik sheets",0.000,propose+queue
+ca12ba34-bd20-49b1-a879-1954d8ae86e7,"brochettes-cameroon",1,"beef or goat","beef or goat",0.000,propose+queue
+ca12ba34-bd20-49b1-a879-1954d8ae86e7,"brochettes-cameroon",3,"chilli","chilli",0.625,queue
+51a27657-8a60-4f78-8e33-605d1ee12bfc,"brochettes-rwanda",8,"Wooden skewers, soaked","Wooden skewers",0.533,propose+queue
+51a27657-8a60-4f78-8e33-605d1ee12bfc,"brochettes-rwanda",10,"Hot chili sauce","Hot chili sauce",0.000,propose+queue
+cee20180-e6b4-4916-ac75-5ff0eb67cb32,"bsissa",1,"to taste roasted barley flour","to taste roasted barley flour",0.519,propose+queue
+cee20180-e6b4-4916-ac75-5ff0eb67cb32,"bsissa",2,"to taste olive oil","to taste olive oil",0.706,queue
+cee20180-e6b4-4916-ac75-5ff0eb67cb32,"bsissa",4,"to taste cumin","to taste cumin",0.474,propose+queue
+cee20180-e6b4-4916-ac75-5ff0eb67cb32,"bsissa",5,"to taste fennel","to taste fennel",0.467,propose+queue
+cee20180-e6b4-4916-ac75-5ff0eb67cb32,"bsissa",6,"to taste coriander","to taste coriander",0.556,propose+queue
+7bc6d98f-b4c7-472b-9b12-c638a93efdfb,"bunny-chow",1,"1 White loaf bread","White loaf bread",0.000,propose+queue
+7bc6d98f-b4c7-472b-9b12-c638a93efdfb,"bunny-chow",2,"2 cups Beef or chicken curry","Beef or chicken curry",0.571,propose+queue
+7bc6d98f-b4c7-472b-9b12-c638a93efdfb,"bunny-chow",3,"1 chopped Onion","chopped Onion",0.000,propose+queue
+7bc6d98f-b4c7-472b-9b12-c638a93efdfb,"bunny-chow",4,"1 clove Garlic","Garlic",0.980,dup-ingredient-queue
+7bc6d98f-b4c7-472b-9b12-c638a93efdfb,"bunny-chow",5,"2 tsp Curry powder","Curry powder",0.980,dup-ingredient-queue
+da03c333-121d-49c4-9880-894a08d56ed4,"bunny-chow-durban-curry-bread",1,"Bread loaf","Bread loaf",0.647,queue

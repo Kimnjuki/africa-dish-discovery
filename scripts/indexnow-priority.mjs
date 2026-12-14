@@ -16,8 +16,22 @@ const host = "www.ladhaquest.com";
 const endpoint = "https://api.indexnow.org/indexnow";
 const dry = process.argv.includes("--dry");
 
-/** GSC Dec 12 + Bing priority winners for fast re-crawl after CTR/redirect fixes. */
+/**
+ * Canonical winners for fast re-crawl after CTR/redirect fixes.
+ * Includes Dec 14 GSC "Page with redirect" pending destinations (slash/http/dish
+ * aliases themselves stay non-indexed; we only submit the 200 winners).
+ */
 const PRIORITY_PATHS = [
+  "/country/nigeria",
+  "/recipe/tchep-bou-dien",
+  "/recipe/paida-zimbabwe",
+  "/recipe/inyama-yenkhukhu-eswatini",
+  "/recipe/pepe-soup-nigeria",
+  "/recipe/kat-kat-banane-seychelles",
+  "/recipe/mataba-comoros",
+  "/recipe/futali-malawi",
+  "/recipe/vindaye-poisson-mauritius",
+  "/recipe/ugali-kenya",
   "/recipe/egyptian-tarb",
   "/recipe/kwanga-drc",
   "/recipe/injera",
@@ -41,7 +55,6 @@ const PRIORITY_PATHS = [
   "/recipe/impwa-zambia",
   "/recipe/mbesses",
   "/recipe/burukutu-nigeria",
-  "/recipe/tchep-bou-dien",
   "/recipe/ademe-soup-togo",
   "/guides/ugali-vs-fufu",
   "/recipe/dukkah-flatbread",
@@ -52,6 +65,7 @@ const PRIORITY_PATHS = [
   "/llms.txt",
   "/sitemap.xml",
   "/sitemap-recipes.xml",
+  "/sitemap-countries.xml",
 ];
 
 function findKey() {

@@ -1,0 +1,60 @@
+{
+  "filled": [
+    {
+      "slug": "ben-saalga-burkina-faso",
+      "id": "c68c3558-30ff-4cc5-88ce-837c7f6dff1b",
+      "title": "File:Lakh - arraw millet porridge 3. fermented milk topping.jpg",
+      "confidence": "medium",
+      "note": "Fermented millet porridge with topping (ben-saalga family analogue; no Commons File:Ben-saalga).",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/ben-saalga-burkina-faso.jpg"
+    },
+    {
+      "slug": "banfora-burkina-faso",
+      "id": "26301e1a-b5c1-4f51-8d96-596f2342943e",
+      "title": "File:Welsh cakes.jpg",
+      "confidence": "medium",
+      "note": "Banfora is pan-fried pineapple shortcakes often compared to Welsh cakes; no labeled Banfora Commons photo.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/banfora-burkina-faso.jpg"
+    },
+    {
+      "slug": "wesla-burkina-faso",
+      "id": "0fbac174-bbc9-4e9b-b74c-4d59172d2477",
+      "title": "File:Couscous Senegalese thièré with chicken and sauce.jpg",
+      "confidence": "medium",
+      "note": "Millet couscous (ouesla/wesla staple type). Fallback file: File:Couscous Senegalese thièré with chicken and sauce.jpg.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/wesla-burkina-faso.jpg"
+    },
+    {
+      "slug": "spaghetti-au-soumbala-burkina-faso",
+      "id": "e54b6284-d956-4db3-9b38-7c69605f9b0e",
+      "title": "File:Soumbala burkinabè.jpg",
+      "confidence": "medium",
+      "note": "Authentic Burkinabè soumbala (key flavouring); pasta-plate Commons hits are generic.",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/spaghetti-au-soumbala-burkina-faso.jpg"
+    },
+    {
+      "slug": "tedo-burkina-faso",
+      "id": "1ad6d811-1f1b-491f-8f92-0c3827f5280b",
+      "title": "File:Baobab juice - color.jpg",
+      "confidence": "high",
+      "note": "Baobab/pain-de-singe juice (tédo/toédo).",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/tedo-burkina-faso.jpg"
+    },
+    {
+      "slug": "yamaccu-burkina-faso",
+      "id": "8a45d80a-ff59-4783-8279-0f47de5b8fe8",
+      "title": "File:Ginger Juice, with other Herbs. Traditional Congolese Juice to treat Cold Cough and Sore Throat.jpg",
+      "confidence": "medium",
+      "note": "Central/West African fresh ginger juice analogue (yamaccu).",
+      "publicUrl": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/yamaccu-burkina-faso.jpg"
+    }
+  ],
+  "failed": [
+    {
+      "slug": "jus-de-weda-burkina-faso",
+      "reason": "resolve",
+      "file": "File:Saba senegalensis - ripe fruit pulp.jpg"
+    }
+  ],
+  "skipped": []
+}

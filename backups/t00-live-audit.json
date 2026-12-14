@@ -1,0 +1,19 @@
+{
+  "at": "2026-12-12T23:44:53.598Z",
+  "noRls": [],
+  "enums": [
+    {
+      "typname": "app_role",
+      "labels": "{admin,moderator,user}"
+    },
+    {
+      "typname": "recipe_variant_type",
+      "labels": "{Traditional_Village,Modern_City,Diaspora_Quick,Fusion,Health_Conscious}"
+    }
+  ],
+  "counts": {
+    "recipes": "2246",
+    "dishes": "1574",
+    "ingredients": "681"
+  }
+}

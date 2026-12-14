@@ -18,6 +18,8 @@ import {
 } from "@/lib/recipeBox";
 import { getRecentlyViewed, type RecentRecipe } from "@/lib/recentlyViewed";
 import { toast } from "sonner";
+import { createShoppingListFromRecipes } from "@/lib/shoppingListApi";
+import { ShoppingCart } from "lucide-react";
 
 const TABS: { id: SavedItemType; label: string; path: (s: string) => string }[] = [
   // Saved dish slugs resolve via nginx 301 to /recipe/* when a recipe exists.
@@ -45,6 +47,22 @@ const MyList = () => {
   }, []);
 
   const folderEntries = box.entries.filter((e) => e.folderId === activeFolder);
+
+  const handleShoppingListFromFolder = async () => {
+    const ids = folderEntries.map((e) => e.recipeId).filter(Boolean);
+    if (ids.length === 0) return;
+    if (!user) {
+      toast.error("Sign in to build a pantry-aware shopping list.");
+      return;
+    }
+    const folderName = box.folders.find((f) => f.id === activeFolder)?.name || "Shopping list";
+    const { listId, error } = await createShoppingListFromRecipes(ids, folderName);
+    if (error || !listId) {
+      toast.error(error || "Could not create list");
+      return;
+    }
+    toast.success("Shopping list created from folder recipes");
+  };
 
   const handleCreateFolder = () => {
     if (!newFolder.trim()) return;
@@ -126,6 +144,12 @@ const MyList = () => {
               <Plus className="mr-1.5 h-4 w-4" />
               Add folder
             </Button>
+            {folderEntries.length > 0 && (
+              <Button type="button" variant="secondary" onClick={() => void handleShoppingListFromFolder()}>
+                <ShoppingCart className="mr-1.5 h-4 w-4" />
+                Shopping list (T32)
+              </Button>
+            )}
             {!["favorites", "weeknight", "cooked"].includes(activeFolder) && (
               <Button
                 type="button"

@@ -23,10 +23,23 @@ import {
   buildDishRecipeIndexes,
   resolveDishRecipeSlug,
 } from "../src/lib/dishRecipeRedirect.mjs";
-import { canonicalRecipeSlug } from "../src/lib/recipeSlugAliases.mjs";
+import {
+  canonicalRecipeSlug,
+  recipeAliasRedirectTarget,
+  RECIPE_SITEMAP_EXCLUDES,
+} from "../src/lib/recipeSlugAliases.mjs";
+import { SOFT404_PATH_REDIRECTS } from "../src/lib/soft404PathRedirects.mjs";
 import { getCountryGuide } from "../src/data/countryGuides.mjs";
 import { collectAlternateNames } from "../src/lib/localDishNames.mjs";
 import { recipeCuisineValues, schemaAggregateRating } from "../src/lib/recipeSchemaPolicy.mjs";
+
+/** Soft-404 / encyclopedia dish paths that must never ship as indexable 200 shells. */
+const SOFT404_DISH_TO_RECIPE = new Map(
+  SOFT404_PATH_REDIRECTS.filter(([from]) => from.startsWith("/dish/")).map(([from, to]) => [
+    from.slice("/dish/".length),
+    to.replace(/^\/recipe\//, ""),
+  ])
+);
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = resolve(__dirname, "..");
@@ -272,13 +285,6 @@ async function fetchDishes() {
   return rows;
 }
 
-function wordCount(text) {
-  return String(text || "")
-    .replace(/<[^>]+>/g, " ")
-    .split(/\s+/)
-    .filter(Boolean).length;
-}
-
 function dishRedirectHtml(recipeSlug) {
   const target = `${site}/recipe/${recipeSlug}`;
   return `<!DOCTYPE html>
@@ -390,7 +396,10 @@ function injectMeta(html, recipeRaw, rating = null) {
             localName ? ` (${localName})` : ""
           }. Ingredients, steps, and cultural context on LadhaQuest.`
   );
-  const canonical = toCanonicalUrl(`/recipe/${recipe.slug}`);
+  // Always self-canonical the ASCII/alias winner — never bake loser slugs into shells
+  // (GSC: "Duplicate, Google chose different canonical than user").
+  const publicSlug = canonicalRecipeSlug(recipe.slug);
+  const canonical = toCanonicalUrl(`/recipe/${publicSlug}`);
   const images = recipeSchemaImageList(recipe.image_url, site);
   const image = images[0] || toAbsoluteImageUrl(null, site);
   const ingredients = asList(recipe.ingredients).slice(0, 40);
@@ -1058,10 +1067,23 @@ if (!url || !key) {
     const countries = new Map();
     for (const recipe of recipes) {
       if (!recipe.slug) continue;
+      const publicSlug = canonicalRecipeSlug(recipe.slug);
+      // Skip alias losers / egypt-mina orphans — nginx 301s them; publishing a
+      // self-canonical 200 shell feeds GSC duplicate-canonical + soft-404 buckets.
+      if (
+        recipeAliasRedirectTarget(recipe.slug) ||
+        RECIPE_SITEMAP_EXCLUDES.has(recipe.slug) ||
+        (recipe.slug.endsWith("-egypt-mina") && publicSlug === recipe.slug)
+      ) {
+        continue;
+      }
       const rating = ratingsById.get(recipe.id) || null;
       if (rating) recipesWithRatings++;
       if (buildRecipeNutrition(recipe)) recipesWithNutrition++;
-      publishHtml(`recipe/${recipe.slug}`, injectMeta(baseHtml, recipe, rating));
+      publishHtml(
+        `recipe/${publicSlug}`,
+        injectMeta(baseHtml, { ...recipe, slug: publicSlug }, rating)
+      );
       written++;
       const name = String(recipe.country || "").trim();
       if (!name) continue;
@@ -1070,7 +1092,10 @@ if (!url || !key) {
       if (!countries.has(slug)) countries.set(slug, { name, recipes: [] });
       const bucket = countries.get(slug);
       if (bucket.recipes.length < 24) {
-        bucket.recipes.push({ slug: recipe.slug, name: recipe.name || recipe.slug });
+        bucket.recipes.push({
+          slug: publicSlug,
+          name: recipe.name || publicSlug,
+        });
       }
     }
     for (const [slug, info] of countries) {
@@ -1087,10 +1112,10 @@ if (!url || !key) {
       const canonical = `${site}/country/${slug}`;
       const h1 = `${name} recipes`;
       const recipeLinks = info.recipes
-        .map(
-          (r) =>
-            `<li><a href="/recipe/${escapeHtml(r.slug)}">${escapeHtml(r.name)}</a></li>`
-        )
+        .map((r) => {
+          const hrefSlug = canonicalRecipeSlug(r.slug);
+          return `<li><a href="/recipe/${escapeHtml(hrefSlug)}">${escapeHtml(r.name)}</a></li>`;
+        })
         .join("");
       const mealList = (guide.mealStructure || [])
         .map((item) => `<li>${escapeHtml(item)}</li>`)
@@ -1115,7 +1140,7 @@ if (!url || !key) {
             "@type": "ListItem",
             position: i + 1,
             name: r.name,
-            url: `${site}/recipe/${r.slug}`,
+            url: `${site}/recipe/${canonicalRecipeSlug(r.slug)}`,
           })),
         },
       };
@@ -1166,14 +1191,17 @@ if (!url || !key) {
     const dishRedirectPairs = [];
     for (const dish of dishes) {
       if (!dish?.slug || String(dish.slug).length < 3) continue;
-      const continent = String(dish.continent || "").toLowerCase();
-      const isAfrica = continent === "africa";
       // Exact slug, dish_id, name, or unique stem → hard redirect (nginx map + HTML).
       const resolvedSlug = resolveDishRecipeSlug(dish, dishRecipeIndexes);
       // Collapse through recipe aliases so nginx does one hop
       // (/dish/ethiopian-injera-ethiopia → /recipe/injera, not via ethiopian-injera).
-      const recipeSlug = resolvedSlug ? canonicalRecipeSlug(resolvedSlug) : null;
-      if (recipeSlug && recipeSlugSet.has(recipeSlug)) {
+      const soft404Target = SOFT404_DISH_TO_RECIPE.get(dish.slug);
+      const recipeSlug = soft404Target
+        ? soft404Target
+        : resolvedSlug
+          ? canonicalRecipeSlug(resolvedSlug)
+          : null;
+      if (recipeSlug && (recipeSlugSet.has(recipeSlug) || soft404Target)) {
         dishRedirectPairs.push([`/dish/${dish.slug}`, `/recipe/${recipeSlug}`]);
         for (const rootDir of [distDir, publicDir]) {
           const dir = resolve(rootDir, `dish/${dish.slug}`);
@@ -1183,42 +1211,9 @@ if (!url || !key) {
         dishRedirectCount++;
         continue;
       }
-      if (!isAfrica) {
-        // Non-African dish: do not publish a 200 shell (GSC crawled-not-indexed /
-        // soft-404). nginx /dish/* try_files =404 handles unknown paths.
-        continue;
-      }
-      const culture = String(dish.cultural_significance || "").trim();
-      const summary = String(dish.summary || "").trim();
-      const thin = wordCount(`${summary} ${culture}`) < 40;
-      // Thin African dishes without a recipe: do not publish a noindex 200 shell
-      // (GSC "Excluded by noindex" bloat). nginx /dish/* =404 instead.
-      if (thin) continue;
-      const title = `${dish.name} — Dish Guide | LadhaQuest`;
-      const description = clipMeta(
-        summary ||
-          culture.slice(0, 155) ||
-          `${dish.name} from ${dish.country || "Africa"}: names, region, and cultural context on LadhaQuest.`
-      );
-      let out = shellPage(baseHtml, {
-        title: title.length <= 60 ? title : `${String(dish.name).slice(0, 40)} | LadhaQuest`,
-        description,
-        canonical: `${site}/dish/${dish.slug}`,
-        h1: dish.name || dish.slug,
-        path: `/dish/${dish.slug}`,
-      });
-      // Inject cultural body so crawlers see real words (not homepage shell).
-      const bodyHtml = `<main>
-          <h1>${escapeHtml(dish.name || dish.slug)}</h1>
-          ${dish.country ? `<p><strong>Country:</strong> ${escapeHtml(dish.country)}</p>` : ""}
-          ${dish.original_name_native ? `<p><strong>Also known as:</strong> ${escapeHtml(dish.original_name_native)}</p>` : ""}
-          ${summary ? `<p>${escapeHtml(summary)}</p>` : ""}
-          ${culture ? `<h2>Cultural history</h2><p>${escapeHtml(culture.slice(0, 2500))}</p>` : ""}
-          <p><a href="/atlas">African food atlas</a> · <a href="/countries">Recipes by country</a></p>
-        </main>`;
-      out = out.replace(/<main>[\s\S]*?<\/main>/i, bodyHtml);
-      publishHtml(`dish/${dish.slug}`, out);
-      dishCount++;
+      // No cookable twin: never publish indexable /dish encyclopedia shells.
+      // They compete with /recipe/* (GSC Soft 404 + Duplicate canonical). nginx =404.
+      continue;
     }
     // Any /dish/{recipeSlug} deep link should 301 even when dishes table has no row
     // (Screaming Frog found Soft-404 SPA shells for /dish/cachupa etc.).

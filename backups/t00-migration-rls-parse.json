@@ -1,0 +1,1976 @@
+{
+  "generated_at": "2026-12-12T23:00:54.306Z",
+  "enable_count": 47,
+  "policy_count": 119,
+  "enables": [
+    "affiliate_suppliers",
+    "ai_audit_log",
+    "badges",
+    "blog_posts",
+    "contact_submissions",
+    "creator_profiles",
+    "cultural_stories",
+    "discover_filters",
+    "dish_aliases",
+    "dishes",
+    "events",
+    "household_grocery_items",
+    "household_members",
+    "households",
+    "ingredient_aliases",
+    "ingredient_availability",
+    "ingredient_substitutions",
+    "ingredients",
+    "meal_plan_templates",
+    "meal_plans",
+    "media_assets",
+    "missing_items_report",
+    "missing_recipes_report",
+    "missing_recipes_staging",
+    "newsletter_subscribers",
+    "pantry_items",
+    "personalized_recommendations",
+    "planned_meals",
+    "pronunciation_guides",
+    "recipe_folder_items",
+    "recipe_folders",
+    "recipe_ingredients",
+    "recipe_reviews",
+    "recipe_similarity_scores",
+    "recipe_translations",
+    "regions",
+    "saved_items",
+    "shopping_lists",
+    "uploads",
+    "url_redirects",
+    "user_badges",
+    "user_passport_stamps",
+    "user_recipe_interactions",
+    "user_roles",
+    "user_taste_profiles",
+    "venue_offerings",
+    "venues"
+  ],
+  "disables": [],
+  "policies": [
+    {
+      "file": "20250825114741_e0d1255c-f66d-442f-a37f-43ee091bb0c8.sql",
+      "policy": "Events are publicly viewable",
+      "table": "events",
+      "cmd": "SELECT",
+      "body": "FOR SELECT USING (active = true)"
+    },
+    {
+      "file": "20250825114741_e0d1255c-f66d-442f-a37f-43ee091bb0c8.sql",
+      "policy": "Regions are publicly viewable",
+      "table": "regions",
+      "cmd": "SELECT",
+      "body": "FOR SELECT USING (true)"
+    },
+    {
+      "file": "20250826125859_7759fbbe-8775-4e08-a90c-0afa80f97bd7.sql",
+      "policy": "Users can view own pantry",
+      "table": "pantry_items",
+      "cmd": "SELECT",
+      "body": "FOR SELECT USING (auth.uid() = user_id)"
+    },
+    {
+      "file": "20250826125859_7759fbbe-8775-4e08-a90c-0afa80f97bd7.sql",
+      "policy": "Users can add to pantry",
+      "table": "pantry_items",
+      "cmd": "INSERT",
+      "body": "FOR INSERT WITH CHECK (auth.uid() = user_id)"
+    },
+    {
+      "file": "20250826125859_7759fbbe-8775-4e08-a90c-0afa80f97bd7.sql",
+      "policy": "Users can update own pantry",
+      "table": "pantry_items",
+      "cmd": "UPDATE",
+      "body": "FOR UPDATE USING (auth.uid() = user_id)"
+    },
+    {
+      "file": "20250826125859_7759fbbe-8775-4e08-a90c-0afa80f97bd7.sql",
+      "policy": "Users can remove from pantry",
+      "table": "pantry_items",
+      "cmd": "DELETE",
+      "body": "FOR DELETE USING (auth.uid() = user_id)"
+    },
+    {
+      "file": "20250826125859_7759fbbe-8775-4e08-a90c-0afa80f97bd7.sql",
+      "policy": "Ingredients are publicly viewable",
+      "table": "ingredients",
+      "cmd": "SELECT",
+      "body": "FOR SELECT USING (true)"
+    },
+    {
+      "file": "20250826125859_7759fbbe-8775-4e08-a90c-0afa80f97bd7.sql",
+      "policy": "Recipe ingredients are publicly viewable",
+      "table": "recipe_ingredients",
+      "cmd": "SELECT",
+      "body": "FOR SELECT USING (true)"
+    },
+    {
+      "file": "20250828105834_475abdc0-41dc-44e7-aa81-4a1849f26253.sql",
+      "policy": "Users can create own profile",
+      "table": "profiles",
+      "cmd": "INSERT",
+      "body": "FOR INSERT WITH CHECK (auth.uid() = id)"
+    },
+    {
+      "file": "20250902190706_b2aeb2a3-9b58-4b92-8d72-129e481b8150.sql",
+      "policy": "Profiles are viewable by authenticated users",
+      "table": "profiles",
+      "cmd": "SELECT",
+      "body": "FOR SELECT TO authenticated USING (true)"
+    },
+    {
+      "file": "20251004153203_a22c9e75-05b3-46f1-a0eb-f57eb7f88b71.sql",
+      "policy": "Users can view own shopping lists",
+      "table": "shopping_lists",
+      "cmd": "SELECT",
+      "body": "FOR SELECT USING (auth.uid() = user_id)"
+    },
+    {
+      "file": "20251004153203_a22c9e75-05b3-46f1-a0eb-f57eb7f88b71.sql",
+      "policy": "Users can create own shopping lists",
+      "table": "shopping_lists",
+      "cmd": "INSERT",
+      "body": "FOR INSERT WITH CHECK (auth.uid() = user_id)"
+    },
+    {
+      "file": "20251004153203_a22c9e75-05b3-46f1-a0eb-f57eb7f88b71.sql",
+      "policy": "Users can update own shopping lists",
+      "table": "shopping_lists",
+      "cmd": "UPDATE",
+      "body": "FOR UPDATE USING (auth.uid() = user_id)"
+    },
+    {
+      "file": "20251004153203_a22c9e75-05b3-46f1-a0eb-f57eb7f88b71.sql",
+      "policy": "Users can delete own shopping lists",
+      "table": "shopping_lists",
+      "cmd": "DELETE",
+      "body": "FOR DELETE USING (auth.uid() = user_id)"
+    },
+    {
+      "file": "20251004153203_a22c9e75-05b3-46f1-a0eb-f57eb7f88b71.sql",
+      "policy": "Anyone can view affiliate suppliers",
+      "table": "affiliate_suppliers",
+      "cmd": "SELECT",
+      "body": "FOR SELECT USING (true)"
+    },
+    {
+      "file": "20251004153203_a22c9e75-05b3-46f1-a0eb-f57eb7f88b71.sql",
+      "policy": "Anyone can view ingredients",
+      "table": "ingredients",
+      "cmd": "SELECT",
+      "body": "FOR SELECT USING (true)"
+    },
+    {
+      "file": "20251004153203_a22c9e75-05b3-46f1-a0eb-f57eb7f88b71.sql",
+      "policy": "Anyone can view media assets",
+      "table": "media_assets",
+      "cmd": "SELECT",
+      "body": "FOR SELECT USING (true)"
+    },
+    {
+      "file": "20251106104917_7e92191b-ea4b-41a9-a77b-0ee61c4df682.sql",
+      "policy": "Users can view their own meal plans",
+      "table": "meal_plans",
+      "cmd": "SELECT",
+      "body": "FOR SELECT USING (auth.uid() = user_id)"
+    },
+    {
+      "file": "20251106104917_7e92191b-ea4b-41a9-a77b-0ee61c4df682.sql",
+      "policy": "Users can create their own meal plans",
+      "table": "meal_plans",
+      "cmd": "INSERT",
+      "body": "FOR INSERT WITH CHECK (auth.uid() = user_id)"
+    },
+    {
+      "file": "20251106104917_7e92191b-ea4b-41a9-a77b-0ee61c4df682.sql",
+      "policy": "Users can update their own meal plans",
+      "table": "meal_plans",
+      "cmd": "UPDATE",
+      "body": "FOR UPDATE USING (auth.uid() = user_id)"
+    },
+    {
+      "file": "20251106104917_7e92191b-ea4b-41a9-a77b-0ee61c4df682.sql",
+      "policy": "Users can delete their own meal plans",
+      "table": "meal_plans",
+      "cmd": "DELETE",
+      "body": "FOR DELETE USING (auth.uid() = user_id)"
+    },
+    {
+      "file": "20251106104917_7e92191b-ea4b-41a9-a77b-0ee61c4df682.sql",
+      "policy": "Users can view meals in their plans",
+      "table": "planned_meals",
+      "cmd": "SELECT",
+      "body": "FOR SELECT USING ( EXISTS ( SELECT 1 FROM public.meal_plans WHERE meal_plans.id = planned_meals.meal_plan_id AND meal_plans.user_id = auth.uid() ) )"
+    },
+    {
+      "file": "20251106104917_7e92191b-ea4b-41a9-a77b-0ee61c4df682.sql",
+      "policy": "Users can add meals to their plans",
+      "table": "planned_meals",
+      "cmd": "INSERT",
+      "body": "FOR INSERT WITH CHECK ( EXISTS ( SELECT 1 FROM public.meal_plans WHERE meal_plans.id = planned_meals.meal_plan_id AND meal_plans.user_id = auth.uid() ) )"
+    },
+    {
+      "file": "20251106104917_7e92191b-ea4b-41a9-a77b-0ee61c4df682.sql",
+      "policy": "Users can update meals in their plans",
+      "table": "planned_meals",
+      "cmd": "UPDATE",
+      "body": "FOR UPDATE USING ( EXISTS ( SELECT 1 FROM public.meal_plans WHERE meal_plans.id = planned_meals.meal_plan_id AND meal_plans.user_id = auth.uid() ) )"
+    },
+    {
+      "file": "20251106104917_7e92191b-ea4b-41a9-a77b-0ee61c4df682.sql",
+      "policy": "Users can delete meals from their plans",
+      "table": "planned_meals",
+      "cmd": "DELETE",
+      "body": "FOR DELETE USING ( EXISTS ( SELECT 1 FROM public.meal_plans WHERE meal_plans.id = planned_meals.meal_plan_id AND meal_plans.user_id = auth.uid() ) )"
+    },
+    {
+      "file": "20251110161820_2a4d2009-6a25-4005-8af8-5b57fa5223cf.sql",
+      "policy": "Anyone can view recipe reviews",
+      "table": "recipe_reviews",
+      "cmd": "SELECT",
+      "body": "FOR SELECT TO public USING (true)"
+    },
+    {
+      "file": "20251110161820_2a4d2009-6a25-4005-8af8-5b57fa5223cf.sql",
+      "policy": "Authenticated users can create reviews",
+      "table": "recipe_reviews",
+      "cmd": "INSERT",
+      "body": "FOR INSERT TO authenticated WITH CHECK (auth.uid() = user_id)"
+    },
+    {
+      "file": "20251110161820_2a4d2009-6a25-4005-8af8-5b57fa5223cf.sql",
+      "policy": "Users can update their own reviews",
+      "table": "recipe_reviews",
+      "cmd": "UPDATE",
+      "body": "FOR UPDATE TO authenticated USING (auth.uid() = user_id) WITH CHECK (auth.uid() = user_id)"
+    },
+    {
+      "file": "20251110161820_2a4d2009-6a25-4005-8af8-5b57fa5223cf.sql",
+      "policy": "Users can delete their own reviews",
+      "table": "recipe_reviews",
+      "cmd": "DELETE",
+      "body": "FOR DELETE TO authenticated USING (auth.uid() = user_id)"
+    },
+    {
+      "file": "20251202192321_55a597b0-bddd-4b24-b3ae-06ecdc67f487.sql",
+      "policy": "Users can view own interactions",
+      "table": "user_recipe_interactions",
+      "cmd": "SELECT",
+      "body": "FOR SELECT USING (auth.uid() = user_id)"
+    },
+    {
+      "file": "20251202192321_55a597b0-bddd-4b24-b3ae-06ecdc67f487.sql",
+      "policy": "Users can create own interactions",
+      "table": "user_recipe_interactions",
+      "cmd": "INSERT",
+      "body": "FOR INSERT WITH CHECK (auth.uid() = user_id)"
+    },
+    {
+      "file": "20251202192321_55a597b0-bddd-4b24-b3ae-06ecdc67f487.sql",
+      "policy": "Users can view own taste profile",
+      "table": "user_taste_profiles",
+      "cmd": "SELECT",
+      "body": "FOR SELECT USING (auth.uid() = user_id)"
+    },
+    {
+      "file": "20251202192321_55a597b0-bddd-4b24-b3ae-06ecdc67f487.sql",
+      "policy": "Users can create own taste profile",
+      "table": "user_taste_profiles",
+      "cmd": "INSERT",
+      "body": "FOR INSERT WITH CHECK (auth.uid() = user_id)"
+    },
+    {
+      "file": "20251202192321_55a597b0-bddd-4b24-b3ae-06ecdc67f487.sql",
+      "policy": "Users can update own taste profile",
+      "table": "user_taste_profiles",
+      "cmd": "UPDATE",
+      "body": "FOR UPDATE USING (auth.uid() = user_id)"
+    },
+    {
+      "file": "20251202192321_55a597b0-bddd-4b24-b3ae-06ecdc67f487.sql",
+      "policy": "Users can view own recommendations",
+      "table": "personalized_recommendations",
+      "cmd": "SELECT",
+      "body": "FOR SELECT USING (auth.uid() = user_id)"
+    },
+    {
+      "file": "20251202192321_55a597b0-bddd-4b24-b3ae-06ecdc67f487.sql",
+      "policy": "System can manage recommendations",
+      "table": "personalized_recommendations",
+      "cmd": "ALL",
+      "body": "FOR ALL USING (true)"
+    },
+    {
+      "file": "20251202192321_55a597b0-bddd-4b24-b3ae-06ecdc67f487.sql",
+      "policy": "Anyone can view similarity scores",
+      "table": "recipe_similarity_scores",
+      "cmd": "SELECT",
+      "body": "FOR SELECT USING (true)"
+    },
+    {
+      "file": "20251203130917_7c1d1d92-bd6e-48c0-b2f8-406f36baca64.sql",
+      "policy": "Anyone can view cultural stories",
+      "table": "cultural_stories",
+      "cmd": "SELECT",
+      "body": "FOR SELECT USING (true)"
+    },
+    {
+      "file": "20251203130917_7c1d1d92-bd6e-48c0-b2f8-406f36baca64.sql",
+      "policy": "Authenticated users can create stories",
+      "table": "cultural_stories",
+      "cmd": "INSERT",
+      "body": "FOR INSERT WITH CHECK (auth.uid() IS NOT NULL)"
+    },
+    {
+      "file": "20251203130917_7c1d1d92-bd6e-48c0-b2f8-406f36baca64.sql",
+      "policy": "Anyone can view translations",
+      "table": "recipe_translations",
+      "cmd": "SELECT",
+      "body": "FOR SELECT USING (true)"
+    },
+    {
+      "file": "20251203130917_7c1d1d92-bd6e-48c0-b2f8-406f36baca64.sql",
+      "policy": "Authenticated users can create translations",
+      "table": "recipe_translations",
+      "cmd": "INSERT",
+      "body": "FOR INSERT WITH CHECK (auth.uid() = translated_by)"
+    },
+    {
+      "file": "20251203130917_7c1d1d92-bd6e-48c0-b2f8-406f36baca64.sql",
+      "policy": "Anyone can view pronunciation guides",
+      "table": "pronunciation_guides",
+      "cmd": "SELECT",
+      "body": "FOR SELECT USING (true)"
+    },
+    {
+      "file": "20260103132241_d8aa4eb0-821a-423a-ae03-83313db11d1c.sql",
+      "policy": "Anyone can view shared meal plans",
+      "table": "meal_plans",
+      "cmd": "SELECT",
+      "body": "FOR SELECT USING (is_public = true AND share_token IS NOT NULL)"
+    },
+    {
+      "file": "20260103132241_d8aa4eb0-821a-423a-ae03-83313db11d1c.sql",
+      "policy": "Anyone can view meals of shared plans",
+      "table": "planned_meals",
+      "cmd": "SELECT",
+      "body": "FOR SELECT USING (EXISTS ( SELECT 1 FROM meal_plans WHERE meal_plans.id = planned_meals.meal_plan_id AND meal_plans.is_public = true AND meal_plans.share_token IS NOT NULL ))"
+    },
+    {
+      "file": "20260110150829_f9b4eab6-fd2d-4726-a68a-4042581463ee.sql",
+      "policy": "Users can update own pantry items",
+      "table": "pantry_items",
+      "cmd": "UPDATE",
+      "body": "FOR UPDATE USING (auth.uid() = user_id) WITH CHECK (auth.uid() = user_id)"
+    },
+    {
+      "file": "20260113140022_974e437a-bb28-4773-8e23-f554e15a3a7d.sql",
+      "policy": "Anyone can submit contact form",
+      "table": "contact_submissions",
+      "cmd": "INSERT",
+      "body": "FOR INSERT WITH CHECK (true)"
+    },
+    {
+      "file": "20260113140022_974e437a-bb28-4773-8e23-f554e15a3a7d.sql",
+      "policy": "Anyone can subscribe to newsletter",
+      "table": "newsletter_subscribers",
+      "cmd": "INSERT",
+      "body": "FOR INSERT WITH CHECK (true)"
+    },
+    {
+      "file": "20260113140022_974e437a-bb28-4773-8e23-f554e15a3a7d.sql",
+      "policy": "Users can update own subscription",
+      "table": "newsletter_subscribers",
+      "cmd": "UPDATE",
+      "body": "FOR UPDATE USING (true)"
+    },
+    {
+      "file": "20260113140022_974e437a-bb28-4773-8e23-f554e15a3a7d.sql",
+      "policy": "Anyone can read published blog posts",
+      "table": "blog_posts",
+      "cmd": "SELECT",
+      "body": "FOR SELECT USING (is_published = true)"
+    },
+    {
+      "file": "20260508144658_00479d54-bfed-40f2-9a58-cfa4d877c689.sql",
+      "policy": "Anyone can view dishes",
+      "table": "dishes",
+      "cmd": "SELECT",
+      "body": "FOR SELECT USING (true)"
+    },
+    {
+      "file": "20260508145024_b0453724-316b-437f-ab8e-402456509ffc.sql",
+      "policy": "Anyone can view badges",
+      "table": "badges",
+      "cmd": "SELECT",
+      "body": "FOR SELECT USING (true)"
+    },
+    {
+      "file": "20260508145024_b0453724-316b-437f-ab8e-402456509ffc.sql",
+      "policy": "Anyone can view substitutions",
+      "table": "ingredient_substitutions",
+      "cmd": "SELECT",
+      "body": "FOR SELECT USING (true)"
+    },
+    {
+      "file": "20260508145024_b0453724-316b-437f-ab8e-402456509ffc.sql",
+      "policy": "Anyone can view meal plan templates",
+      "table": "meal_plan_templates",
+      "cmd": "SELECT",
+      "body": "FOR SELECT USING (true)"
+    },
+    {
+      "file": "20260508145024_b0453724-316b-437f-ab8e-402456509ffc.sql",
+      "policy": "Anyone can view recipe ingredients",
+      "table": "recipe_ingredients",
+      "cmd": "SELECT",
+      "body": "FOR SELECT USING (true)"
+    },
+    {
+      "file": "20260508145024_b0453724-316b-437f-ab8e-402456509ffc.sql",
+      "policy": "Anyone can view venues",
+      "table": "venues",
+      "cmd": "SELECT",
+      "body": "FOR SELECT USING (true)"
+    },
+    {
+      "file": "20260508145024_b0453724-316b-437f-ab8e-402456509ffc.sql",
+      "policy": "Anyone can view venue offerings",
+      "table": "venue_offerings",
+      "cmd": "SELECT",
+      "body": "FOR SELECT USING (true)"
+    },
+    {
+      "file": "20260508145024_b0453724-316b-437f-ab8e-402456509ffc.sql",
+      "policy": "Users view own badges",
+      "table": "user_badges",
+      "cmd": "SELECT",
+      "body": "FOR SELECT TO authenticated USING (user_id = auth.uid())"
+    },
+    {
+      "file": "20260508145024_b0453724-316b-437f-ab8e-402456509ffc.sql",
+      "policy": "Users view own stamps",
+      "table": "user_passport_stamps",
+      "cmd": "SELECT",
+      "body": "FOR SELECT TO authenticated USING (user_id = auth.uid())"
+    },
+    {
+      "file": "20260508145024_b0453724-316b-437f-ab8e-402456509ffc.sql",
+      "policy": "Users insert own stamps",
+      "table": "user_passport_stamps",
+      "cmd": "INSERT",
+      "body": "FOR INSERT TO authenticated WITH CHECK (user_id = auth.uid())"
+    },
+    {
+      "file": "20260508145024_b0453724-316b-437f-ab8e-402456509ffc.sql",
+      "policy": "Users update own challenges",
+      "table": "user_challenges",
+      "cmd": "UPDATE",
+      "body": "FOR UPDATE TO authenticated USING (user_id = auth.uid()) WITH CHECK (user_id = auth.uid())"
+    },
+    {
+      "file": "20260511034710_68d6b4ee-294e-46dc-b64b-7cb6bf06d442.sql",
+      "policy": "Users can view their own roles",
+      "table": "user_roles",
+      "cmd": "SELECT",
+      "body": "FOR SELECT TO authenticated USING (user_id = auth.uid())"
+    },
+    {
+      "file": "20260511034710_68d6b4ee-294e-46dc-b64b-7cb6bf06d442.sql",
+      "policy": "Admins can manage roles",
+      "table": "user_roles",
+      "cmd": "ALL",
+      "body": "FOR ALL TO authenticated USING (public.has_role(auth.uid(), 'admin')) WITH CHECK (public.has_role(auth.uid(), 'admin'))"
+    },
+    {
+      "file": "20260511034710_68d6b4ee-294e-46dc-b64b-7cb6bf06d442.sql",
+      "policy": "Admins can view all uploads",
+      "table": "uploads",
+      "cmd": "SELECT",
+      "body": "FOR SELECT TO authenticated USING (public.has_role(auth.uid(), 'admin') OR public.has_role(auth.uid(), 'moderator'))"
+    },
+    {
+      "file": "20260511034710_68d6b4ee-294e-46dc-b64b-7cb6bf06d442.sql",
+      "policy": "Admins can update uploads",
+      "table": "uploads",
+      "cmd": "UPDATE",
+      "body": "FOR UPDATE TO authenticated USING (public.has_role(auth.uid(), 'admin') OR public.has_role(auth.uid(), 'moderator')) WITH CHECK (public.has_role(auth.uid(), 'admin') OR public.has_role(auth.uid(), 'moderator'))"
+    },
+    {
+      "file": "20260511034710_68d6b4ee-294e-46dc-b64b-7cb6bf06d442.sql",
+      "policy": "Admins can delete uploads",
+      "table": "uploads",
+      "cmd": "DELETE",
+      "body": "FOR DELETE TO authenticated USING (public.has_role(auth.uid(), 'admin'))"
+    },
+    {
+      "file": "20260511034710_68d6b4ee-294e-46dc-b64b-7cb6bf06d442.sql",
+      "policy": "Admins can insert recipes",
+      "table": "recipes",
+      "cmd": "INSERT",
+      "body": "FOR INSERT TO authenticated WITH CHECK (public.has_role(auth.uid(), 'admin') OR public.has_role(auth.uid(), 'moderator'))"
+    },
+    {
+      "file": "20260511034710_68d6b4ee-294e-46dc-b64b-7cb6bf06d442.sql",
+      "policy": "Admins can update any recipe",
+      "table": "recipes",
+      "cmd": "UPDATE",
+      "body": "FOR UPDATE TO authenticated USING (public.has_role(auth.uid(), 'admin') OR public.has_role(auth.uid(), 'moderator'))"
+    },
+    {
+      "file": "20260511034710_68d6b4ee-294e-46dc-b64b-7cb6bf06d442.sql",
+      "policy": "Public can view recipe uploads",
+      "table": "storage",
+      "cmd": "SELECT",
+      "body": ".objects FOR SELECT USING (bucket_id = 'recipe-uploads')"
+    },
+    {
+      "file": "20260511034710_68d6b4ee-294e-46dc-b64b-7cb6bf06d442.sql",
+      "policy": "Users can upload to own folder",
+      "table": "storage",
+      "cmd": "INSERT",
+      "body": ".objects FOR INSERT TO authenticated WITH CHECK ( bucket_id = 'recipe-uploads' AND auth.uid()::text = (storage.foldername(name))[1] )"
+    },
+    {
+      "file": "20260511034710_68d6b4ee-294e-46dc-b64b-7cb6bf06d442.sql",
+      "policy": "Users can update own files",
+      "table": "storage",
+      "cmd": "UPDATE",
+      "body": ".objects FOR UPDATE TO authenticated USING ( bucket_id = 'recipe-uploads' AND auth.uid()::text = (storage.foldername(name))[1] )"
+    },
+    {
+      "file": "20260511034710_68d6b4ee-294e-46dc-b64b-7cb6bf06d442.sql",
+      "policy": "Users can delete own files",
+      "table": "storage",
+      "cmd": "DELETE",
+      "body": ".objects FOR DELETE TO authenticated USING ( bucket_id = 'recipe-uploads' AND auth.uid()::text = (storage.foldername(name))[1] )"
+    },
+    {
+      "file": "20260511035141_c0837d80-d4f2-44fd-89a5-884bf44efc0c.sql",
+      "policy": "Users can view own profile",
+      "table": "profiles",
+      "cmd": "SELECT",
+      "body": "FOR SELECT TO authenticated USING (auth.uid() = id)"
+    },
+    {
+      "file": "20260511035141_c0837d80-d4f2-44fd-89a5-884bf44efc0c.sql",
+      "policy": "Admins can view newsletter subscribers",
+      "table": "newsletter_subscribers",
+      "cmd": "SELECT",
+      "body": "FOR SELECT TO authenticated USING (public.has_role(auth.uid(), 'admin') OR public.has_role(auth.uid(), 'moderator'))"
+    },
+    {
+      "file": "20260511035141_c0837d80-d4f2-44fd-89a5-884bf44efc0c.sql",
+      "policy": "Admins can view contact submissions",
+      "table": "contact_submissions",
+      "cmd": "SELECT",
+      "body": "FOR SELECT TO authenticated USING (public.has_role(auth.uid(), 'admin') OR public.has_role(auth.uid(), 'moderator'))"
+    },
+    {
+      "file": "20260511035141_c0837d80-d4f2-44fd-89a5-884bf44efc0c.sql",
+      "policy": "Admins can update contact submissions",
+      "table": "contact_submissions",
+      "cmd": "UPDATE",
+      "body": "FOR UPDATE TO authenticated USING (public.has_role(auth.uid(), 'admin') OR public.has_role(auth.uid(), 'moderator')) WITH CHECK (public.has_role(auth.uid(), 'admin') OR public.has_role(auth.uid(), 'moderator'))"
+    },
+    {
+      "file": "20260511035141_c0837d80-d4f2-44fd-89a5-884bf44efc0c.sql",
+      "policy": "Users can insert own challenges",
+      "table": "user_challenges",
+      "cmd": "INSERT",
+      "body": "FOR INSERT TO authenticated WITH CHECK (auth.uid() = user_id)"
+    },
+    {
+      "file": "20260511035141_c0837d80-d4f2-44fd-89a5-884bf44efc0c.sql",
+      "policy": "Admins can view missing items report",
+      "table": "missing_items_report",
+      "cmd": "SELECT",
+      "body": "FOR SELECT TO authenticated USING (public.has_role(auth.uid(), 'admin'))"
+    },
+    {
+      "file": "20260511035141_c0837d80-d4f2-44fd-89a5-884bf44efc0c.sql",
+      "policy": "Admins can manage missing items report",
+      "table": "missing_items_report",
+      "cmd": "ALL",
+      "body": "FOR ALL TO authenticated USING (public.has_role(auth.uid(), 'admin')) WITH CHECK (public.has_role(auth.uid(), 'admin'))"
+    },
+    {
+      "file": "20260511035141_c0837d80-d4f2-44fd-89a5-884bf44efc0c.sql",
+      "policy": "Admins can view missing recipes report",
+      "table": "missing_recipes_report",
+      "cmd": "SELECT",
+      "body": "FOR SELECT TO authenticated USING (public.has_role(auth.uid(), 'admin'))"
+    },
+    {
+      "file": "20260511035141_c0837d80-d4f2-44fd-89a5-884bf44efc0c.sql",
+      "policy": "Admins can manage missing recipes report",
+      "table": "missing_recipes_report",
+      "cmd": "ALL",
+      "body": "FOR ALL TO authenticated USING (public.has_role(auth.uid(), 'admin')) WITH CHECK (public.has_role(auth.uid(), 'admin'))"
+    },
+    {
+      "file": "20260511035141_c0837d80-d4f2-44fd-89a5-884bf44efc0c.sql",
+      "policy": "Admins can view missing recipes staging",
+      "table": "missing_recipes_staging",
+      "cmd": "SELECT",
+      "body": "FOR SELECT TO authenticated USING (public.has_role(auth.uid(), 'admin'))"
+    },
+    {
+      "file": "20260511035141_c0837d80-d4f2-44fd-89a5-884bf44efc0c.sql",
+      "policy": "Admins can manage missing recipes staging",
+      "table": "missing_recipes_staging",
+      "cmd": "ALL",
+      "body": "FOR ALL TO authenticated USING (public.has_role(auth.uid(), 'admin')) WITH CHECK (public.has_role(auth.uid(), 'admin'))"
+    },
+    {
+      "file": "20260909180330_c014252a-1558-44fa-820d-8c278610cb2d.sql",
+      "policy": "Users can view their own saved items",
+      "table": "saved_items",
+      "cmd": "SELECT",
+      "body": "FOR SELECT TO authenticated USING (auth.uid() = user_id)"
+    },
+    {
+      "file": "20260909180330_c014252a-1558-44fa-820d-8c278610cb2d.sql",
+      "policy": "Users can add their own saved items",
+      "table": "saved_items",
+      "cmd": "INSERT",
+      "body": "FOR INSERT TO authenticated WITH CHECK (auth.uid() = user_id)"
+    },
+    {
+      "file": "20260909180330_c014252a-1558-44fa-820d-8c278610cb2d.sql",
+      "policy": "Users can update their own saved items",
+      "table": "saved_items",
+      "cmd": "UPDATE",
+      "body": "FOR UPDATE TO authenticated USING (auth.uid() = user_id) WITH CHECK (auth.uid() = user_id)"
+    },
+    {
+      "file": "20260909180330_c014252a-1558-44fa-820d-8c278610cb2d.sql",
+      "policy": "Users can delete their own saved items",
+      "table": "saved_items",
+      "cmd": "DELETE",
+      "body": "FOR DELETE TO authenticated USING (auth.uid() = user_id)"
+    },
+    {
+      "file": "20261114020000_f10_household_sharing.sql",
+      "policy": "Members can view their household",
+      "table": "households",
+      "cmd": "SELECT",
+      "body": "FOR SELECT TO authenticated USING (public.is_household_member(id))"
+    },
+    {
+      "file": "20261114020000_f10_household_sharing.sql",
+      "policy": "Owners can update their household",
+      "table": "households",
+      "cmd": "UPDATE",
+      "body": "FOR UPDATE TO authenticated USING (public.is_household_owner(id)) WITH CHECK (public.is_household_owner(id))"
+    },
+    {
+      "file": "20261114020000_f10_household_sharing.sql",
+      "policy": "Members can view household roster",
+      "table": "household_members",
+      "cmd": "SELECT",
+      "body": "FOR SELECT TO authenticated USING (public.is_household_member(household_id))"
+    },
+    {
+      "file": "20261114020000_f10_household_sharing.sql",
+      "policy": "Owners can remove members",
+      "table": "household_members",
+      "cmd": "DELETE",
+      "body": "FOR DELETE TO authenticated USING ( public.is_household_owner(household_id) AND user_id <> auth.uid() )"
+    },
+    {
+      "file": "20261114020000_f10_household_sharing.sql",
+      "policy": "Household members can view shared pantry",
+      "table": "pantry_items",
+      "cmd": "SELECT",
+      "body": "FOR SELECT TO authenticated USING ( user_id IS NOT NULL AND user_id <> auth.uid() AND public.can_view_household_pantry(user_id) )"
+    },
+    {
+      "file": "20261114020000_f10_household_sharing.sql",
+      "policy": "Household members can view co-member profiles",
+      "table": "profiles",
+      "cmd": "SELECT",
+      "body": "FOR SELECT TO authenticated USING (public.shares_household_with(id))"
+    },
+    {
+      "file": "20261114120000_competitive_gaps_trust_box.sql",
+      "policy": "Users manage own folders",
+      "table": "recipe_folders",
+      "cmd": "ALL",
+      "body": "FOR ALL USING (auth.uid() = user_id) WITH CHECK (auth.uid() = user_id)"
+    },
+    {
+      "file": "20261114120000_competitive_gaps_trust_box.sql",
+      "policy": "Users manage own folder items",
+      "table": "recipe_folder_items",
+      "cmd": "ALL",
+      "body": "FOR ALL USING (auth.uid() = user_id) WITH CHECK (auth.uid() = user_id)"
+    },
+    {
+      "file": "20261114120000_competitive_gaps_trust_box.sql",
+      "policy": "Cooked photos are publicly readable",
+      "table": "storage",
+      "cmd": "SELECT",
+      "body": ".objects FOR SELECT USING (bucket_id = 'cooked-photos')"
+    },
+    {
+      "file": "20261114120000_competitive_gaps_trust_box.sql",
+      "policy": "Users upload own cooked photos",
+      "table": "storage",
+      "cmd": "INSERT",
+      "body": ".objects FOR INSERT WITH CHECK ( bucket_id = 'cooked-photos' AND auth.role() = 'authenticated' AND (storage.foldername(name))[1] = auth.uid()::text )"
+    },
+    {
+      "file": "20261114120000_competitive_gaps_trust_box.sql",
+      "policy": "Users update own cooked photos",
+      "table": "storage",
+      "cmd": "UPDATE",
+      "body": ".objects FOR UPDATE USING ( bucket_id = 'cooked-photos' AND auth.uid()::text = (storage.foldername(name))[1] )"
+    },
+    {
+      "file": "20261114120000_competitive_gaps_trust_box.sql",
+      "policy": "Users delete own cooked photos",
+      "table": "storage",
+      "cmd": "DELETE",
+      "body": ".objects FOR DELETE USING ( bucket_id = 'cooked-photos' AND auth.uid()::text = (storage.foldername(name))[1] )"
+    },
+    {
+      "file": "20261116100000_f10_shared_grocery.sql",
+      "policy": "Members read shared grocery",
+      "table": "household_grocery_items",
+      "cmd": "SELECT",
+      "body": "FOR SELECT USING (public.is_household_member(household_id))"
+    },
+    {
+      "file": "20261116100000_f10_shared_grocery.sql",
+      "policy": "Members write shared grocery",
+      "table": "household_grocery_items",
+      "cmd": "INSERT",
+      "body": "FOR INSERT WITH CHECK (public.can_share_household_grocery(household_id))"
+    },
+    {
+      "file": "20261116100000_f10_shared_grocery.sql",
+      "policy": "Members update shared grocery",
+      "table": "household_grocery_items",
+      "cmd": "UPDATE",
+      "body": "FOR UPDATE USING (public.can_share_household_grocery(household_id)) WITH CHECK (public.can_share_household_grocery(household_id))"
+    },
+    {
+      "file": "20261116100000_f10_shared_grocery.sql",
+      "policy": "Members delete shared grocery",
+      "table": "household_grocery_items",
+      "cmd": "DELETE",
+      "body": "FOR DELETE USING (public.can_share_household_grocery(household_id))"
+    },
+    {
+      "file": "20261120100000_ingredient_graph_schema.sql",
+      "policy": "Public read ingredient_aliases",
+      "table": "ingredient_aliases",
+      "cmd": "SELECT",
+      "body": "FOR SELECT USING (true)"
+    },
+    {
+      "file": "20261120100000_ingredient_graph_schema.sql",
+      "policy": "Public read ingredient_availability",
+      "table": "ingredient_availability",
+      "cmd": "SELECT",
+      "body": "FOR SELECT USING (true)"
+    },
+    {
+      "file": "20261121160000_uploads_user_submit_rls.sql",
+      "policy": "Users can insert own pending uploads",
+      "table": "uploads",
+      "cmd": "INSERT",
+      "body": "FOR INSERT TO authenticated WITH CHECK ( auth.uid() = user_id AND status = 'pending' )"
+    },
+    {
+      "file": "20261121160000_uploads_user_submit_rls.sql",
+      "policy": "Users can view own uploads",
+      "table": "uploads",
+      "cmd": "SELECT",
+      "body": "FOR SELECT TO authenticated USING (auth.uid() = user_id)"
+    },
+    {
+      "file": "20261121160000_uploads_user_submit_rls.sql",
+      "policy": "Admins can view all uploads",
+      "table": "uploads",
+      "cmd": "SELECT",
+      "body": "FOR SELECT TO authenticated USING ( public.has_role(auth.uid(), 'admin') OR public.has_role(auth.uid(), 'moderator') )"
+    },
+    {
+      "file": "20261121160000_uploads_user_submit_rls.sql",
+      "policy": "Admins can update uploads",
+      "table": "uploads",
+      "cmd": "UPDATE",
+      "body": "FOR UPDATE TO authenticated USING ( public.has_role(auth.uid(), 'admin') OR public.has_role(auth.uid(), 'moderator') ) WITH CHECK ( public.has_role(auth.uid(), 'admin') OR public.has_role(auth.uid(), 'moderator') )"
+    },
+    {
+      "file": "20261121160000_uploads_user_submit_rls.sql",
+      "policy": "Admins can delete uploads",
+      "table": "uploads",
+      "cmd": "DELETE",
+      "body": "FOR DELETE TO authenticated USING (public.has_role(auth.uid(), 'admin'))"
+    },
+    {
+      "file": "20261121163000_recipes_insert_admin_only.sql",
+      "policy": "Admins can insert recipes",
+      "table": "recipes",
+      "cmd": "INSERT",
+      "body": "FOR INSERT TO authenticated WITH CHECK ( public.has_role(auth.uid(), 'admin') OR public.has_role(auth.uid(), 'moderator') )"
+    },
+    {
+      "file": "20261121180000_phase2_creator_studio.sql",
+      "policy": "Public can view creator profiles",
+      "table": "creator_profiles",
+      "cmd": "SELECT",
+      "body": "FOR SELECT USING (true)"
+    },
+    {
+      "file": "20261121180000_phase2_creator_studio.sql",
+      "policy": "Users can insert own creator profile",
+      "table": "creator_profiles",
+      "cmd": "INSERT",
+      "body": "FOR INSERT TO authenticated WITH CHECK (auth.uid() = user_id)"
+    },
+    {
+      "file": "20261121180000_phase2_creator_studio.sql",
+      "policy": "Users can update own creator profile",
+      "table": "creator_profiles",
+      "cmd": "UPDATE",
+      "body": "FOR UPDATE TO authenticated USING (auth.uid() = user_id) WITH CHECK (auth.uid() = user_id)"
+    },
+    {
+      "file": "20261121180000_phase2_creator_studio.sql",
+      "policy": "Admins can update any creator profile",
+      "table": "creator_profiles",
+      "cmd": "UPDATE",
+      "body": "FOR UPDATE TO authenticated USING ( public.has_role(auth.uid(), 'admin') OR public.has_role(auth.uid(), 'moderator') )"
+    },
+    {
+      "file": "20261121180000_phase2_creator_studio.sql",
+      "policy": "Users can edit own pending uploads",
+      "table": "uploads",
+      "cmd": "UPDATE",
+      "body": "FOR UPDATE TO authenticated USING ( auth.uid() = user_id AND status IN ('pending', 'needs_revision') ) WITH CHECK ( auth.uid() = user_id AND status IN ('pending', 'needs_revision') )"
+    },
+    {
+      "file": "20261121180000_phase2_creator_studio.sql",
+      "policy": "Public can view approved reviews",
+      "table": "recipe_reviews",
+      "cmd": "SELECT",
+      "body": "FOR SELECT USING ( moderation_status = 'approved' OR auth.uid() = user_id OR public.has_role(auth.uid(), 'admin') OR public.has_role(auth.uid(), 'moderator') )"
+    },
+    {
+      "file": "20261124150000_ingredient_graph_admin_rls.sql",
+      "policy": "Admins manage ingredient_aliases",
+      "table": "ingredient_aliases",
+      "cmd": "ALL",
+      "body": "FOR ALL USING ( public.has_role(auth.uid(), 'admin') OR public.has_role(auth.uid(), 'moderator') ) WITH CHECK ( public.has_role(auth.uid(), 'admin') OR public.has_role(auth.uid(), 'moderator') )"
+    },
+    {
+      "file": "20261124150000_ingredient_graph_admin_rls.sql",
+      "policy": "Admins update ingredients graph",
+      "table": "ingredients",
+      "cmd": "UPDATE",
+      "body": "FOR UPDATE USING ( public.has_role(auth.uid(), 'admin') OR public.has_role(auth.uid(), 'moderator') ) WITH CHECK ( public.has_role(auth.uid(), 'admin') OR public.has_role(auth.uid(), 'moderator') )"
+    },
+    {
+      "file": "20261124150000_ingredient_graph_admin_rls.sql",
+      "policy": "Admins manage ingredient_substitutions",
+      "table": "ingredient_substitutions",
+      "cmd": "ALL",
+      "body": "FOR ALL USING ( public.has_role(auth.uid(), 'admin') OR public.has_role(auth.uid(), 'moderator') ) WITH CHECK ( public.has_role(auth.uid(), 'admin') OR public.has_role(auth.uid(), 'moderator') )"
+    }
+  ],
+  "byTable": {
+    "events": {
+      "rls_enabled_in_migrations": true,
+      "policies": [
+        {
+          "file": "20250825114741_e0d1255c-f66d-442f-a37f-43ee091bb0c8.sql",
+          "policy": "Events are publicly viewable",
+          "table": "events",
+          "cmd": "SELECT",
+          "body": "FOR SELECT USING (active = true)"
+        }
+      ]
+    },
+    "regions": {
+      "rls_enabled_in_migrations": true,
+      "policies": [
+        {
+          "file": "20250825114741_e0d1255c-f66d-442f-a37f-43ee091bb0c8.sql",
+          "policy": "Regions are publicly viewable",
+          "table": "regions",
+          "cmd": "SELECT",
+          "body": "FOR SELECT USING (true)"
+        }
+      ]
+    },
+    "pantry_items": {
+      "rls_enabled_in_migrations": true,
+      "policies": [
+        {
+          "file": "20250826125859_7759fbbe-8775-4e08-a90c-0afa80f97bd7.sql",
+          "policy": "Users can view own pantry",
+          "table": "pantry_items",
+          "cmd": "SELECT",
+          "body": "FOR SELECT USING (auth.uid() = user_id)"
+        },
+        {
+          "file": "20250826125859_7759fbbe-8775-4e08-a90c-0afa80f97bd7.sql",
+          "policy": "Users can add to pantry",
+          "table": "pantry_items",
+          "cmd": "INSERT",
+          "body": "FOR INSERT WITH CHECK (auth.uid() = user_id)"
+        },
+        {
+          "file": "20250826125859_7759fbbe-8775-4e08-a90c-0afa80f97bd7.sql",
+          "policy": "Users can update own pantry",
+          "table": "pantry_items",
+          "cmd": "UPDATE",
+          "body": "FOR UPDATE USING (auth.uid() = user_id)"
+        },
+        {
+          "file": "20250826125859_7759fbbe-8775-4e08-a90c-0afa80f97bd7.sql",
+          "policy": "Users can remove from pantry",
+          "table": "pantry_items",
+          "cmd": "DELETE",
+          "body": "FOR DELETE USING (auth.uid() = user_id)"
+        },
+        {
+          "file": "20260110150829_f9b4eab6-fd2d-4726-a68a-4042581463ee.sql",
+          "policy": "Users can update own pantry items",
+          "table": "pantry_items",
+          "cmd": "UPDATE",
+          "body": "FOR UPDATE USING (auth.uid() = user_id) WITH CHECK (auth.uid() = user_id)"
+        },
+        {
+          "file": "20261114020000_f10_household_sharing.sql",
+          "policy": "Household members can view shared pantry",
+          "table": "pantry_items",
+          "cmd": "SELECT",
+          "body": "FOR SELECT TO authenticated USING ( user_id IS NOT NULL AND user_id <> auth.uid() AND public.can_view_household_pantry(user_id) )"
+        }
+      ]
+    },
+    "ingredients": {
+      "rls_enabled_in_migrations": true,
+      "policies": [
+        {
+          "file": "20250826125859_7759fbbe-8775-4e08-a90c-0afa80f97bd7.sql",
+          "policy": "Ingredients are publicly viewable",
+          "table": "ingredients",
+          "cmd": "SELECT",
+          "body": "FOR SELECT USING (true)"
+        },
+        {
+          "file": "20251004153203_a22c9e75-05b3-46f1-a0eb-f57eb7f88b71.sql",
+          "policy": "Anyone can view ingredients",
+          "table": "ingredients",
+          "cmd": "SELECT",
+          "body": "FOR SELECT USING (true)"
+        },
+        {
+          "file": "20261124150000_ingredient_graph_admin_rls.sql",
+          "policy": "Admins update ingredients graph",
+          "table": "ingredients",
+          "cmd": "UPDATE",
+          "body": "FOR UPDATE USING ( public.has_role(auth.uid(), 'admin') OR public.has_role(auth.uid(), 'moderator') ) WITH CHECK ( public.has_role(auth.uid(), 'admin') OR public.has_role(auth.uid(), 'moderator') )"
+        }
+      ]
+    },
+    "recipe_ingredients": {
+      "rls_enabled_in_migrations": true,
+      "policies": [
+        {
+          "file": "20250826125859_7759fbbe-8775-4e08-a90c-0afa80f97bd7.sql",
+          "policy": "Recipe ingredients are publicly viewable",
+          "table": "recipe_ingredients",
+          "cmd": "SELECT",
+          "body": "FOR SELECT USING (true)"
+        },
+        {
+          "file": "20260508145024_b0453724-316b-437f-ab8e-402456509ffc.sql",
+          "policy": "Anyone can view recipe ingredients",
+          "table": "recipe_ingredients",
+          "cmd": "SELECT",
+          "body": "FOR SELECT USING (true)"
+        }
+      ]
+    },
+    "shopping_lists": {
+      "rls_enabled_in_migrations": true,
+      "policies": [
+        {
+          "file": "20251004153203_a22c9e75-05b3-46f1-a0eb-f57eb7f88b71.sql",
+          "policy": "Users can view own shopping lists",
+          "table": "shopping_lists",
+          "cmd": "SELECT",
+          "body": "FOR SELECT USING (auth.uid() = user_id)"
+        },
+        {
+          "file": "20251004153203_a22c9e75-05b3-46f1-a0eb-f57eb7f88b71.sql",
+          "policy": "Users can create own shopping lists",
+          "table": "shopping_lists",
+          "cmd": "INSERT",
+          "body": "FOR INSERT WITH CHECK (auth.uid() = user_id)"
+        },
+        {
+          "file": "20251004153203_a22c9e75-05b3-46f1-a0eb-f57eb7f88b71.sql",
+          "policy": "Users can update own shopping lists",
+          "table": "shopping_lists",
+          "cmd": "UPDATE",
+          "body": "FOR UPDATE USING (auth.uid() = user_id)"
+        },
+        {
+          "file": "20251004153203_a22c9e75-05b3-46f1-a0eb-f57eb7f88b71.sql",
+          "policy": "Users can delete own shopping lists",
+          "table": "shopping_lists",
+          "cmd": "DELETE",
+          "body": "FOR DELETE USING (auth.uid() = user_id)"
+        }
+      ]
+    },
+    "affiliate_suppliers": {
+      "rls_enabled_in_migrations": true,
+      "policies": [
+        {
+          "file": "20251004153203_a22c9e75-05b3-46f1-a0eb-f57eb7f88b71.sql",
+          "policy": "Anyone can view affiliate suppliers",
+          "table": "affiliate_suppliers",
+          "cmd": "SELECT",
+          "body": "FOR SELECT USING (true)"
+        }
+      ]
+    },
+    "media_assets": {
+      "rls_enabled_in_migrations": true,
+      "policies": [
+        {
+          "file": "20251004153203_a22c9e75-05b3-46f1-a0eb-f57eb7f88b71.sql",
+          "policy": "Anyone can view media assets",
+          "table": "media_assets",
+          "cmd": "SELECT",
+          "body": "FOR SELECT USING (true)"
+        }
+      ]
+    },
+    "discover_filters": {
+      "rls_enabled_in_migrations": true,
+      "policies": []
+    },
+    "meal_plans": {
+      "rls_enabled_in_migrations": true,
+      "policies": [
+        {
+          "file": "20251106104917_7e92191b-ea4b-41a9-a77b-0ee61c4df682.sql",
+          "policy": "Users can view their own meal plans",
+          "table": "meal_plans",
+          "cmd": "SELECT",
+          "body": "FOR SELECT USING (auth.uid() = user_id)"
+        },
+        {
+          "file": "20251106104917_7e92191b-ea4b-41a9-a77b-0ee61c4df682.sql",
+          "policy": "Users can create their own meal plans",
+          "table": "meal_plans",
+          "cmd": "INSERT",
+          "body": "FOR INSERT WITH CHECK (auth.uid() = user_id)"
+        },
+        {
+          "file": "20251106104917_7e92191b-ea4b-41a9-a77b-0ee61c4df682.sql",
+          "policy": "Users can update their own meal plans",
+          "table": "meal_plans",
+          "cmd": "UPDATE",
+          "body": "FOR UPDATE USING (auth.uid() = user_id)"
+        },
+        {
+          "file": "20251106104917_7e92191b-ea4b-41a9-a77b-0ee61c4df682.sql",
+          "policy": "Users can delete their own meal plans",
+          "table": "meal_plans",
+          "cmd": "DELETE",
+          "body": "FOR DELETE USING (auth.uid() = user_id)"
+        },
+        {
+          "file": "20260103132241_d8aa4eb0-821a-423a-ae03-83313db11d1c.sql",
+          "policy": "Anyone can view shared meal plans",
+          "table": "meal_plans",
+          "cmd": "SELECT",
+          "body": "FOR SELECT USING (is_public = true AND share_token IS NOT NULL)"
+        }
+      ]
+    },
+    "planned_meals": {
+      "rls_enabled_in_migrations": true,
+      "policies": [
+        {
+          "file": "20251106104917_7e92191b-ea4b-41a9-a77b-0ee61c4df682.sql",
+          "policy": "Users can view meals in their plans",
+          "table": "planned_meals",
+          "cmd": "SELECT",
+          "body": "FOR SELECT USING ( EXISTS ( SELECT 1 FROM public.meal_plans WHERE meal_plans.id = planned_meals.meal_plan_id AND meal_plans.user_id = auth.uid() ) )"
+        },
+        {
+          "file": "20251106104917_7e92191b-ea4b-41a9-a77b-0ee61c4df682.sql",
+          "policy": "Users can add meals to their plans",
+          "table": "planned_meals",
+          "cmd": "INSERT",
+          "body": "FOR INSERT WITH CHECK ( EXISTS ( SELECT 1 FROM public.meal_plans WHERE meal_plans.id = planned_meals.meal_plan_id AND meal_plans.user_id = auth.uid() ) )"
+        },
+        {
+          "file": "20251106104917_7e92191b-ea4b-41a9-a77b-0ee61c4df682.sql",
+          "policy": "Users can update meals in their plans",
+          "table": "planned_meals",
+          "cmd": "UPDATE",
+          "body": "FOR UPDATE USING ( EXISTS ( SELECT 1 FROM public.meal_plans WHERE meal_plans.id = planned_meals.meal_plan_id AND meal_plans.user_id = auth.uid() ) )"
+        },
+        {
+          "file": "20251106104917_7e92191b-ea4b-41a9-a77b-0ee61c4df682.sql",
+          "policy": "Users can delete meals from their plans",
+          "table": "planned_meals",
+          "cmd": "DELETE",
+          "body": "FOR DELETE USING ( EXISTS ( SELECT 1 FROM public.meal_plans WHERE meal_plans.id = planned_meals.meal_plan_id AND meal_plans.user_id = auth.uid() ) )"
+        },
+        {
+          "file": "20260103132241_d8aa4eb0-821a-423a-ae03-83313db11d1c.sql",
+          "policy": "Anyone can view meals of shared plans",
+          "table": "planned_meals",
+          "cmd": "SELECT",
+          "body": "FOR SELECT USING (EXISTS ( SELECT 1 FROM meal_plans WHERE meal_plans.id = planned_meals.meal_plan_id AND meal_plans.is_public = true AND meal_plans.share_token IS NOT NULL ))"
+        }
+      ]
+    },
+    "recipe_reviews": {
+      "rls_enabled_in_migrations": true,
+      "policies": [
+        {
+          "file": "20251110161820_2a4d2009-6a25-4005-8af8-5b57fa5223cf.sql",
+          "policy": "Anyone can view recipe reviews",
+          "table": "recipe_reviews",
+          "cmd": "SELECT",
+          "body": "FOR SELECT TO public USING (true)"
+        },
+        {
+          "file": "20251110161820_2a4d2009-6a25-4005-8af8-5b57fa5223cf.sql",
+          "policy": "Authenticated users can create reviews",
+          "table": "recipe_reviews",
+          "cmd": "INSERT",
+          "body": "FOR INSERT TO authenticated WITH CHECK (auth.uid() = user_id)"
+        },
+        {
+          "file": "20251110161820_2a4d2009-6a25-4005-8af8-5b57fa5223cf.sql",
+          "policy": "Users can update their own reviews",
+          "table": "recipe_reviews",
+          "cmd": "UPDATE",
+          "body": "FOR UPDATE TO authenticated USING (auth.uid() = user_id) WITH CHECK (auth.uid() = user_id)"
+        },
+        {
+          "file": "20251110161820_2a4d2009-6a25-4005-8af8-5b57fa5223cf.sql",
+          "policy": "Users can delete their own reviews",
+          "table": "recipe_reviews",
+          "cmd": "DELETE",
+          "body": "FOR DELETE TO authenticated USING (auth.uid() = user_id)"
+        },
+        {
+          "file": "20261121180000_phase2_creator_studio.sql",
+          "policy": "Public can view approved reviews",
+          "table": "recipe_reviews",
+          "cmd": "SELECT",
+          "body": "FOR SELECT USING ( moderation_status = 'approved' OR auth.uid() = user_id OR public.has_role(auth.uid(), 'admin') OR public.has_role(auth.uid(), 'moderator') )"
+        }
+      ]
+    },
+    "user_recipe_interactions": {
+      "rls_enabled_in_migrations": true,
+      "policies": [
+        {
+          "file": "20251202192321_55a597b0-bddd-4b24-b3ae-06ecdc67f487.sql",
+          "policy": "Users can view own interactions",
+          "table": "user_recipe_interactions",
+          "cmd": "SELECT",
+          "body": "FOR SELECT USING (auth.uid() = user_id)"
+        },
+        {
+          "file": "20251202192321_55a597b0-bddd-4b24-b3ae-06ecdc67f487.sql",
+          "policy": "Users can create own interactions",
+          "table": "user_recipe_interactions",
+          "cmd": "INSERT",
+          "body": "FOR INSERT WITH CHECK (auth.uid() = user_id)"
+        }
+      ]
+    },
+    "user_taste_profiles": {
+      "rls_enabled_in_migrations": true,
+      "policies": [
+        {
+          "file": "20251202192321_55a597b0-bddd-4b24-b3ae-06ecdc67f487.sql",
+          "policy": "Users can view own taste profile",
+          "table": "user_taste_profiles",
+          "cmd": "SELECT",
+          "body": "FOR SELECT USING (auth.uid() = user_id)"
+        },
+        {
+          "file": "20251202192321_55a597b0-bddd-4b24-b3ae-06ecdc67f487.sql",
+          "policy": "Users can create own taste profile",
+          "table": "user_taste_profiles",
+          "cmd": "INSERT",
+          "body": "FOR INSERT WITH CHECK (auth.uid() = user_id)"
+        },
+        {
+          "file": "20251202192321_55a597b0-bddd-4b24-b3ae-06ecdc67f487.sql",
+          "policy": "Users can update own taste profile",
+          "table": "user_taste_profiles",
+          "cmd": "UPDATE",
+          "body": "FOR UPDATE USING (auth.uid() = user_id)"
+        }
+      ]
+    },
+    "personalized_recommendations": {
+      "rls_enabled_in_migrations": true,
+      "policies": [
+        {
+          "file": "20251202192321_55a597b0-bddd-4b24-b3ae-06ecdc67f487.sql",
+          "policy": "Users can view own recommendations",
+          "table": "personalized_recommendations",
+          "cmd": "SELECT",
+          "body": "FOR SELECT USING (auth.uid() = user_id)"
+        },
+        {
+          "file": "20251202192321_55a597b0-bddd-4b24-b3ae-06ecdc67f487.sql",
+          "policy": "System can manage recommendations",
+          "table": "personalized_recommendations",
+          "cmd": "ALL",
+          "body": "FOR ALL USING (true)"
+        }
+      ]
+    },
+    "recipe_similarity_scores": {
+      "rls_enabled_in_migrations": true,
+      "policies": [
+        {
+          "file": "20251202192321_55a597b0-bddd-4b24-b3ae-06ecdc67f487.sql",
+          "policy": "Anyone can view similarity scores",
+          "table": "recipe_similarity_scores",
+          "cmd": "SELECT",
+          "body": "FOR SELECT USING (true)"
+        }
+      ]
+    },
+    "cultural_stories": {
+      "rls_enabled_in_migrations": true,
+      "policies": [
+        {
+          "file": "20251203130917_7c1d1d92-bd6e-48c0-b2f8-406f36baca64.sql",
+          "policy": "Anyone can view cultural stories",
+          "table": "cultural_stories",
+          "cmd": "SELECT",
+          "body": "FOR SELECT USING (true)"
+        },
+        {
+          "file": "20251203130917_7c1d1d92-bd6e-48c0-b2f8-406f36baca64.sql",
+          "policy": "Authenticated users can create stories",
+          "table": "cultural_stories",
+          "cmd": "INSERT",
+          "body": "FOR INSERT WITH CHECK (auth.uid() IS NOT NULL)"
+        }
+      ]
+    },
+    "recipe_translations": {
+      "rls_enabled_in_migrations": true,
+      "policies": [
+        {
+          "file": "20251203130917_7c1d1d92-bd6e-48c0-b2f8-406f36baca64.sql",
+          "policy": "Anyone can view translations",
+          "table": "recipe_translations",
+          "cmd": "SELECT",
+          "body": "FOR SELECT USING (true)"
+        },
+        {
+          "file": "20251203130917_7c1d1d92-bd6e-48c0-b2f8-406f36baca64.sql",
+          "policy": "Authenticated users can create translations",
+          "table": "recipe_translations",
+          "cmd": "INSERT",
+          "body": "FOR INSERT WITH CHECK (auth.uid() = translated_by)"
+        }
+      ]
+    },
+    "pronunciation_guides": {
+      "rls_enabled_in_migrations": true,
+      "policies": [
+        {
+          "file": "20251203130917_7c1d1d92-bd6e-48c0-b2f8-406f36baca64.sql",
+          "policy": "Anyone can view pronunciation guides",
+          "table": "pronunciation_guides",
+          "cmd": "SELECT",
+          "body": "FOR SELECT USING (true)"
+        }
+      ]
+    },
+    "contact_submissions": {
+      "rls_enabled_in_migrations": true,
+      "policies": [
+        {
+          "file": "20260113140022_974e437a-bb28-4773-8e23-f554e15a3a7d.sql",
+          "policy": "Anyone can submit contact form",
+          "table": "contact_submissions",
+          "cmd": "INSERT",
+          "body": "FOR INSERT WITH CHECK (true)"
+        },
+        {
+          "file": "20260511035141_c0837d80-d4f2-44fd-89a5-884bf44efc0c.sql",
+          "policy": "Admins can view contact submissions",
+          "table": "contact_submissions",
+          "cmd": "SELECT",
+          "body": "FOR SELECT TO authenticated USING (public.has_role(auth.uid(), 'admin') OR public.has_role(auth.uid(), 'moderator'))"
+        },
+        {
+          "file": "20260511035141_c0837d80-d4f2-44fd-89a5-884bf44efc0c.sql",
+          "policy": "Admins can update contact submissions",
+          "table": "contact_submissions",
+          "cmd": "UPDATE",
+          "body": "FOR UPDATE TO authenticated USING (public.has_role(auth.uid(), 'admin') OR public.has_role(auth.uid(), 'moderator')) WITH CHECK (public.has_role(auth.uid(), 'admin') OR public.has_role(auth.uid(), 'moderator'))"
+        }
+      ]
+    },
+    "newsletter_subscribers": {
+      "rls_enabled_in_migrations": true,
+      "policies": [
+        {
+          "file": "20260113140022_974e437a-bb28-4773-8e23-f554e15a3a7d.sql",
+          "policy": "Anyone can subscribe to newsletter",
+          "table": "newsletter_subscribers",
+          "cmd": "INSERT",
+          "body": "FOR INSERT WITH CHECK (true)"
+        },
+        {
+          "file": "20260113140022_974e437a-bb28-4773-8e23-f554e15a3a7d.sql",
+          "policy": "Users can update own subscription",
+          "table": "newsletter_subscribers",
+          "cmd": "UPDATE",
+          "body": "FOR UPDATE USING (true)"
+        },
+        {
+          "file": "20260511035141_c0837d80-d4f2-44fd-89a5-884bf44efc0c.sql",
+          "policy": "Admins can view newsletter subscribers",
+          "table": "newsletter_subscribers",
+          "cmd": "SELECT",
+          "body": "FOR SELECT TO authenticated USING (public.has_role(auth.uid(), 'admin') OR public.has_role(auth.uid(), 'moderator'))"
+        }
+      ]
+    },
+    "blog_posts": {
+      "rls_enabled_in_migrations": true,
+      "policies": [
+        {
+          "file": "20260113140022_974e437a-bb28-4773-8e23-f554e15a3a7d.sql",
+          "policy": "Anyone can read published blog posts",
+          "table": "blog_posts",
+          "cmd": "SELECT",
+          "body": "FOR SELECT USING (is_published = true)"
+        }
+      ]
+    },
+    "dishes": {
+      "rls_enabled_in_migrations": true,
+      "policies": [
+        {
+          "file": "20260508144658_00479d54-bfed-40f2-9a58-cfa4d877c689.sql",
+          "policy": "Anyone can view dishes",
+          "table": "dishes",
+          "cmd": "SELECT",
+          "body": "FOR SELECT USING (true)"
+        }
+      ]
+    },
+    "badges": {
+      "rls_enabled_in_migrations": true,
+      "policies": [
+        {
+          "file": "20260508145024_b0453724-316b-437f-ab8e-402456509ffc.sql",
+          "policy": "Anyone can view badges",
+          "table": "badges",
+          "cmd": "SELECT",
+          "body": "FOR SELECT USING (true)"
+        }
+      ]
+    },
+    "ingredient_substitutions": {
+      "rls_enabled_in_migrations": true,
+      "policies": [
+        {
+          "file": "20260508145024_b0453724-316b-437f-ab8e-402456509ffc.sql",
+          "policy": "Anyone can view substitutions",
+          "table": "ingredient_substitutions",
+          "cmd": "SELECT",
+          "body": "FOR SELECT USING (true)"
+        },
+        {
+          "file": "20261124150000_ingredient_graph_admin_rls.sql",
+          "policy": "Admins manage ingredient_substitutions",
+          "table": "ingredient_substitutions",
+          "cmd": "ALL",
+          "body": "FOR ALL USING ( public.has_role(auth.uid(), 'admin') OR public.has_role(auth.uid(), 'moderator') ) WITH CHECK ( public.has_role(auth.uid(), 'admin') OR public.has_role(auth.uid(), 'moderator') )"
+        }
+      ]
+    },
+    "meal_plan_templates": {
+      "rls_enabled_in_migrations": true,
+      "policies": [
+        {
+          "file": "20260508145024_b0453724-316b-437f-ab8e-402456509ffc.sql",
+          "policy": "Anyone can view meal plan templates",
+          "table": "meal_plan_templates",
+          "cmd": "SELECT",
+          "body": "FOR SELECT USING (true)"
+        }
+      ]
+    },
+    "venues": {
+      "rls_enabled_in_migrations": true,
+      "policies": [
+        {
+          "file": "20260508145024_b0453724-316b-437f-ab8e-402456509ffc.sql",
+          "policy": "Anyone can view venues",
+          "table": "venues",
+          "cmd": "SELECT",
+          "body": "FOR SELECT USING (true)"
+        }
+      ]
+    },
+    "venue_offerings": {
+      "rls_enabled_in_migrations": true,
+      "policies": [
+        {
+          "file": "20260508145024_b0453724-316b-437f-ab8e-402456509ffc.sql",
+          "policy": "Anyone can view venue offerings",
+          "table": "venue_offerings",
+          "cmd": "SELECT",
+          "body": "FOR SELECT USING (true)"
+        }
+      ]
+    },
+    "user_badges": {
+      "rls_enabled_in_migrations": true,
+      "policies": [
+        {
+          "file": "20260508145024_b0453724-316b-437f-ab8e-402456509ffc.sql",
+          "policy": "Users view own badges",
+          "table": "user_badges",
+          "cmd": "SELECT",
+          "body": "FOR SELECT TO authenticated USING (user_id = auth.uid())"
+        }
+      ]
+    },
+    "user_passport_stamps": {
+      "rls_enabled_in_migrations": true,
+      "policies": [
+        {
+          "file": "20260508145024_b0453724-316b-437f-ab8e-402456509ffc.sql",
+          "policy": "Users view own stamps",
+          "table": "user_passport_stamps",
+          "cmd": "SELECT",
+          "body": "FOR SELECT TO authenticated USING (user_id = auth.uid())"
+        },
+        {
+          "file": "20260508145024_b0453724-316b-437f-ab8e-402456509ffc.sql",
+          "policy": "Users insert own stamps",
+          "table": "user_passport_stamps",
+          "cmd": "INSERT",
+          "body": "FOR INSERT TO authenticated WITH CHECK (user_id = auth.uid())"
+        }
+      ]
+    },
+    "missing_items_report": {
+      "rls_enabled_in_migrations": true,
+      "policies": [
+        {
+          "file": "20260511035141_c0837d80-d4f2-44fd-89a5-884bf44efc0c.sql",
+          "policy": "Admins can view missing items report",
+          "table": "missing_items_report",
+          "cmd": "SELECT",
+          "body": "FOR SELECT TO authenticated USING (public.has_role(auth.uid(), 'admin'))"
+        },
+        {
+          "file": "20260511035141_c0837d80-d4f2-44fd-89a5-884bf44efc0c.sql",
+          "policy": "Admins can manage missing items report",
+          "table": "missing_items_report",
+          "cmd": "ALL",
+          "body": "FOR ALL TO authenticated USING (public.has_role(auth.uid(), 'admin')) WITH CHECK (public.has_role(auth.uid(), 'admin'))"
+        }
+      ]
+    },
+    "missing_recipes_report": {
+      "rls_enabled_in_migrations": true,
+      "policies": [
+        {
+          "file": "20260511035141_c0837d80-d4f2-44fd-89a5-884bf44efc0c.sql",
+          "policy": "Admins can view missing recipes report",
+          "table": "missing_recipes_report",
+          "cmd": "SELECT",
+          "body": "FOR SELECT TO authenticated USING (public.has_role(auth.uid(), 'admin'))"
+        },
+        {
+          "file": "20260511035141_c0837d80-d4f2-44fd-89a5-884bf44efc0c.sql",
+          "policy": "Admins can manage missing recipes report",
+          "table": "missing_recipes_report",
+          "cmd": "ALL",
+          "body": "FOR ALL TO authenticated USING (public.has_role(auth.uid(), 'admin')) WITH CHECK (public.has_role(auth.uid(), 'admin'))"
+        }
+      ]
+    },
+    "missing_recipes_staging": {
+      "rls_enabled_in_migrations": true,
+      "policies": [
+        {
+          "file": "20260511035141_c0837d80-d4f2-44fd-89a5-884bf44efc0c.sql",
+          "policy": "Admins can view missing recipes staging",
+          "table": "missing_recipes_staging",
+          "cmd": "SELECT",
+          "body": "FOR SELECT TO authenticated USING (public.has_role(auth.uid(), 'admin'))"
+        },
+        {
+          "file": "20260511035141_c0837d80-d4f2-44fd-89a5-884bf44efc0c.sql",
+          "policy": "Admins can manage missing recipes staging",
+          "table": "missing_recipes_staging",
+          "cmd": "ALL",
+          "body": "FOR ALL TO authenticated USING (public.has_role(auth.uid(), 'admin')) WITH CHECK (public.has_role(auth.uid(), 'admin'))"
+        }
+      ]
+    },
+    "user_roles": {
+      "rls_enabled_in_migrations": true,
+      "policies": [
+        {
+          "file": "20260511034710_68d6b4ee-294e-46dc-b64b-7cb6bf06d442.sql",
+          "policy": "Users can view their own roles",
+          "table": "user_roles",
+          "cmd": "SELECT",
+          "body": "FOR SELECT TO authenticated USING (user_id = auth.uid())"
+        },
+        {
+          "file": "20260511034710_68d6b4ee-294e-46dc-b64b-7cb6bf06d442.sql",
+          "policy": "Admins can manage roles",
+          "table": "user_roles",
+          "cmd": "ALL",
+          "body": "FOR ALL TO authenticated USING (public.has_role(auth.uid(), 'admin')) WITH CHECK (public.has_role(auth.uid(), 'admin'))"
+        }
+      ]
+    },
+    "saved_items": {
+      "rls_enabled_in_migrations": true,
+      "policies": [
+        {
+          "file": "20260909180330_c014252a-1558-44fa-820d-8c278610cb2d.sql",
+          "policy": "Users can view their own saved items",
+          "table": "saved_items",
+          "cmd": "SELECT",
+          "body": "FOR SELECT TO authenticated USING (auth.uid() = user_id)"
+        },
+        {
+          "file": "20260909180330_c014252a-1558-44fa-820d-8c278610cb2d.sql",
+          "policy": "Users can add their own saved items",
+          "table": "saved_items",
+          "cmd": "INSERT",
+          "body": "FOR INSERT TO authenticated WITH CHECK (auth.uid() = user_id)"
+        },
+        {
+          "file": "20260909180330_c014252a-1558-44fa-820d-8c278610cb2d.sql",
+          "policy": "Users can update their own saved items",
+          "table": "saved_items",
+          "cmd": "UPDATE",
+          "body": "FOR UPDATE TO authenticated USING (auth.uid() = user_id) WITH CHECK (auth.uid() = user_id)"
+        },
+        {
+          "file": "20260909180330_c014252a-1558-44fa-820d-8c278610cb2d.sql",
+          "policy": "Users can delete their own saved items",
+          "table": "saved_items",
+          "cmd": "DELETE",
+          "body": "FOR DELETE TO authenticated USING (auth.uid() = user_id)"
+        }
+      ]
+    },
+    "households": {
+      "rls_enabled_in_migrations": true,
+      "policies": [
+        {
+          "file": "20261114020000_f10_household_sharing.sql",
+          "policy": "Members can view their household",
+          "table": "households",
+          "cmd": "SELECT",
+          "body": "FOR SELECT TO authenticated USING (public.is_household_member(id))"
+        },
+        {
+          "file": "20261114020000_f10_household_sharing.sql",
+          "policy": "Owners can update their household",
+          "table": "households",
+          "cmd": "UPDATE",
+          "body": "FOR UPDATE TO authenticated USING (public.is_household_owner(id)) WITH CHECK (public.is_household_owner(id))"
+        }
+      ]
+    },
+    "household_members": {
+      "rls_enabled_in_migrations": true,
+      "policies": [
+        {
+          "file": "20261114020000_f10_household_sharing.sql",
+          "policy": "Members can view household roster",
+          "table": "household_members",
+          "cmd": "SELECT",
+          "body": "FOR SELECT TO authenticated USING (public.is_household_member(household_id))"
+        },
+        {
+          "file": "20261114020000_f10_household_sharing.sql",
+          "policy": "Owners can remove members",
+          "table": "household_members",
+          "cmd": "DELETE",
+          "body": "FOR DELETE TO authenticated USING ( public.is_household_owner(household_id) AND user_id <> auth.uid() )"
+        }
+      ]
+    },
+    "recipe_folders": {
+      "rls_enabled_in_migrations": true,
+      "policies": [
+        {
+          "file": "20261114120000_competitive_gaps_trust_box.sql",
+          "policy": "Users manage own folders",
+          "table": "recipe_folders",
+          "cmd": "ALL",
+          "body": "FOR ALL USING (auth.uid() = user_id) WITH CHECK (auth.uid() = user_id)"
+        }
+      ]
+    },
+    "recipe_folder_items": {
+      "rls_enabled_in_migrations": true,
+      "policies": [
+        {
+          "file": "20261114120000_competitive_gaps_trust_box.sql",
+          "policy": "Users manage own folder items",
+          "table": "recipe_folder_items",
+          "cmd": "ALL",
+          "body": "FOR ALL USING (auth.uid() = user_id) WITH CHECK (auth.uid() = user_id)"
+        }
+      ]
+    },
+    "household_grocery_items": {
+      "rls_enabled_in_migrations": true,
+      "policies": [
+        {
+          "file": "20261116100000_f10_shared_grocery.sql",
+          "policy": "Members read shared grocery",
+          "table": "household_grocery_items",
+          "cmd": "SELECT",
+          "body": "FOR SELECT USING (public.is_household_member(household_id))"
+        },
+        {
+          "file": "20261116100000_f10_shared_grocery.sql",
+          "policy": "Members write shared grocery",
+          "table": "household_grocery_items",
+          "cmd": "INSERT",
+          "body": "FOR INSERT WITH CHECK (public.can_share_household_grocery(household_id))"
+        },
+        {
+          "file": "20261116100000_f10_shared_grocery.sql",
+          "policy": "Members update shared grocery",
+          "table": "household_grocery_items",
+          "cmd": "UPDATE",
+          "body": "FOR UPDATE USING (public.can_share_household_grocery(household_id)) WITH CHECK (public.can_share_household_grocery(household_id))"
+        },
+        {
+          "file": "20261116100000_f10_shared_grocery.sql",
+          "policy": "Members delete shared grocery",
+          "table": "household_grocery_items",
+          "cmd": "DELETE",
+          "body": "FOR DELETE USING (public.can_share_household_grocery(household_id))"
+        }
+      ]
+    },
+    "ingredient_aliases": {
+      "rls_enabled_in_migrations": true,
+      "policies": [
+        {
+          "file": "20261120100000_ingredient_graph_schema.sql",
+          "policy": "Public read ingredient_aliases",
+          "table": "ingredient_aliases",
+          "cmd": "SELECT",
+          "body": "FOR SELECT USING (true)"
+        },
+        {
+          "file": "20261124150000_ingredient_graph_admin_rls.sql",
+          "policy": "Admins manage ingredient_aliases",
+          "table": "ingredient_aliases",
+          "cmd": "ALL",
+          "body": "FOR ALL USING ( public.has_role(auth.uid(), 'admin') OR public.has_role(auth.uid(), 'moderator') ) WITH CHECK ( public.has_role(auth.uid(), 'admin') OR public.has_role(auth.uid(), 'moderator') )"
+        }
+      ]
+    },
+    "ingredient_availability": {
+      "rls_enabled_in_migrations": true,
+      "policies": [
+        {
+          "file": "20261120100000_ingredient_graph_schema.sql",
+          "policy": "Public read ingredient_availability",
+          "table": "ingredient_availability",
+          "cmd": "SELECT",
+          "body": "FOR SELECT USING (true)"
+        }
+      ]
+    },
+    "ai_audit_log": {
+      "rls_enabled_in_migrations": true,
+      "policies": []
+    },
+    "uploads": {
+      "rls_enabled_in_migrations": true,
+      "policies": [
+        {
+          "file": "20260511034710_68d6b4ee-294e-46dc-b64b-7cb6bf06d442.sql",
+          "policy": "Admins can view all uploads",
+          "table": "uploads",
+          "cmd": "SELECT",
+          "body": "FOR SELECT TO authenticated USING (public.has_role(auth.uid(), 'admin') OR public.has_role(auth.uid(), 'moderator'))"
+        },
+        {
+          "file": "20260511034710_68d6b4ee-294e-46dc-b64b-7cb6bf06d442.sql",
+          "policy": "Admins can update uploads",
+          "table": "uploads",
+          "cmd": "UPDATE",
+          "body": "FOR UPDATE TO authenticated USING (public.has_role(auth.uid(), 'admin') OR public.has_role(auth.uid(), 'moderator')) WITH CHECK (public.has_role(auth.uid(), 'admin') OR public.has_role(auth.uid(), 'moderator'))"
+        },
+        {
+          "file": "20260511034710_68d6b4ee-294e-46dc-b64b-7cb6bf06d442.sql",
+          "policy": "Admins can delete uploads",
+          "table": "uploads",
+          "cmd": "DELETE",
+          "body": "FOR DELETE TO authenticated USING (public.has_role(auth.uid(), 'admin'))"
+        },
+        {
+          "file": "20261121160000_uploads_user_submit_rls.sql",
+          "policy": "Users can insert own pending uploads",
+          "table": "uploads",
+          "cmd": "INSERT",
+          "body": "FOR INSERT TO authenticated WITH CHECK ( auth.uid() = user_id AND status = 'pending' )"
+        },
+        {
+          "file": "20261121160000_uploads_user_submit_rls.sql",
+          "policy": "Users can view own uploads",
+          "table": "uploads",
+          "cmd": "SELECT",
+          "body": "FOR SELECT TO authenticated USING (auth.uid() = user_id)"
+        },
+        {
+          "file": "20261121160000_uploads_user_submit_rls.sql",
+          "policy": "Admins can view all uploads",
+          "table": "uploads",
+          "cmd": "SELECT",
+          "body": "FOR SELECT TO authenticated USING ( public.has_role(auth.uid(), 'admin') OR public.has_role(auth.uid(), 'moderator') )"
+        },
+        {
+          "file": "20261121160000_uploads_user_submit_rls.sql",
+          "policy": "Admins can update uploads",
+          "table": "uploads",
+          "cmd": "UPDATE",
+          "body": "FOR UPDATE TO authenticated USING ( public.has_role(auth.uid(), 'admin') OR public.has_role(auth.uid(), 'moderator') ) WITH CHECK ( public.has_role(auth.uid(), 'admin') OR public.has_role(auth.uid(), 'moderator') )"
+        },
+        {
+          "file": "20261121160000_uploads_user_submit_rls.sql",
+          "policy": "Admins can delete uploads",
+          "table": "uploads",
+          "cmd": "DELETE",
+          "body": "FOR DELETE TO authenticated USING (public.has_role(auth.uid(), 'admin'))"
+        },
+        {
+          "file": "20261121180000_phase2_creator_studio.sql",
+          "policy": "Users can edit own pending uploads",
+          "table": "uploads",
+          "cmd": "UPDATE",
+          "body": "FOR UPDATE TO authenticated USING ( auth.uid() = user_id AND status IN ('pending', 'needs_revision') ) WITH CHECK ( auth.uid() = user_id AND status IN ('pending', 'needs_revision') )"
+        }
+      ]
+    },
+    "creator_profiles": {
+      "rls_enabled_in_migrations": true,
+      "policies": [
+        {
+          "file": "20261121180000_phase2_creator_studio.sql",
+          "policy": "Public can view creator profiles",
+          "table": "creator_profiles",
+          "cmd": "SELECT",
+          "body": "FOR SELECT USING (true)"
+        },
+        {
+          "file": "20261121180000_phase2_creator_studio.sql",
+          "policy": "Users can insert own creator profile",
+          "table": "creator_profiles",
+          "cmd": "INSERT",
+          "body": "FOR INSERT TO authenticated WITH CHECK (auth.uid() = user_id)"
+        },
+        {
+          "file": "20261121180000_phase2_creator_studio.sql",
+          "policy": "Users can update own creator profile",
+          "table": "creator_profiles",
+          "cmd": "UPDATE",
+          "body": "FOR UPDATE TO authenticated USING (auth.uid() = user_id) WITH CHECK (auth.uid() = user_id)"
+        },
+        {
+          "file": "20261121180000_phase2_creator_studio.sql",
+          "policy": "Admins can update any creator profile",
+          "table": "creator_profiles",
+          "cmd": "UPDATE",
+          "body": "FOR UPDATE TO authenticated USING ( public.has_role(auth.uid(), 'admin') OR public.has_role(auth.uid(), 'moderator') )"
+        }
+      ]
+    },
+    "url_redirects": {
+      "rls_enabled_in_migrations": true,
+      "policies": []
+    },
+    "dish_aliases": {
+      "rls_enabled_in_migrations": true,
+      "policies": []
+    },
+    "profiles": {
+      "rls_enabled_in_migrations": false,
+      "policies": [
+        {
+          "file": "20250828105834_475abdc0-41dc-44e7-aa81-4a1849f26253.sql",
+          "policy": "Users can create own profile",
+          "table": "profiles",
+          "cmd": "INSERT",
+          "body": "FOR INSERT WITH CHECK (auth.uid() = id)"
+        },
+        {
+          "file": "20250902190706_b2aeb2a3-9b58-4b92-8d72-129e481b8150.sql",
+          "policy": "Profiles are viewable by authenticated users",
+          "table": "profiles",
+          "cmd": "SELECT",
+          "body": "FOR SELECT TO authenticated USING (true)"
+        },
+        {
+          "file": "20260511035141_c0837d80-d4f2-44fd-89a5-884bf44efc0c.sql",
+          "policy": "Users can view own profile",
+          "table": "profiles",
+          "cmd": "SELECT",
+          "body": "FOR SELECT TO authenticated USING (auth.uid() = id)"
+        },
+        {
+          "file": "20261114020000_f10_household_sharing.sql",
+          "policy": "Household members can view co-member profiles",
+          "table": "profiles",
+          "cmd": "SELECT",
+          "body": "FOR SELECT TO authenticated USING (public.shares_household_with(id))"
+        }
+      ]
+    },
+    "user_challenges": {
+      "rls_enabled_in_migrations": false,
+      "policies": [
+        {
+          "file": "20260508145024_b0453724-316b-437f-ab8e-402456509ffc.sql",
+          "policy": "Users update own challenges",
+          "table": "user_challenges",
+          "cmd": "UPDATE",
+          "body": "FOR UPDATE TO authenticated USING (user_id = auth.uid()) WITH CHECK (user_id = auth.uid())"
+        },
+        {
+          "file": "20260511035141_c0837d80-d4f2-44fd-89a5-884bf44efc0c.sql",
+          "policy": "Users can insert own challenges",
+          "table": "user_challenges",
+          "cmd": "INSERT",
+          "body": "FOR INSERT TO authenticated WITH CHECK (auth.uid() = user_id)"
+        }
+      ]
+    },
+    "recipes": {
+      "rls_enabled_in_migrations": false,
+      "policies": [
+        {
+          "file": "20260511034710_68d6b4ee-294e-46dc-b64b-7cb6bf06d442.sql",
+          "policy": "Admins can insert recipes",
+          "table": "recipes",
+          "cmd": "INSERT",
+          "body": "FOR INSERT TO authenticated WITH CHECK (public.has_role(auth.uid(), 'admin') OR public.has_role(auth.uid(), 'moderator'))"
+        },
+        {
+          "file": "20260511034710_68d6b4ee-294e-46dc-b64b-7cb6bf06d442.sql",
+          "policy": "Admins can update any recipe",
+          "table": "recipes",
+          "cmd": "UPDATE",
+          "body": "FOR UPDATE TO authenticated USING (public.has_role(auth.uid(), 'admin') OR public.has_role(auth.uid(), 'moderator'))"
+        },
+        {
+          "file": "20261121163000_recipes_insert_admin_only.sql",
+          "policy": "Admins can insert recipes",
+          "table": "recipes",
+          "cmd": "INSERT",
+          "body": "FOR INSERT TO authenticated WITH CHECK ( public.has_role(auth.uid(), 'admin') OR public.has_role(auth.uid(), 'moderator') )"
+        }
+      ]
+    },
+    "storage": {
+      "rls_enabled_in_migrations": false,
+      "policies": [
+        {
+          "file": "20260511034710_68d6b4ee-294e-46dc-b64b-7cb6bf06d442.sql",
+          "policy": "Public can view recipe uploads",
+          "table": "storage",
+          "cmd": "SELECT",
+          "body": ".objects FOR SELECT USING (bucket_id = 'recipe-uploads')"
+        },
+        {
+          "file": "20260511034710_68d6b4ee-294e-46dc-b64b-7cb6bf06d442.sql",
+          "policy": "Users can upload to own folder",
+          "table": "storage",
+          "cmd": "INSERT",
+          "body": ".objects FOR INSERT TO authenticated WITH CHECK ( bucket_id = 'recipe-uploads' AND auth.uid()::text = (storage.foldername(name))[1] )"
+        },
+        {
+          "file": "20260511034710_68d6b4ee-294e-46dc-b64b-7cb6bf06d442.sql",
+          "policy": "Users can update own files",
+          "table": "storage",
+          "cmd": "UPDATE",
+          "body": ".objects FOR UPDATE TO authenticated USING ( bucket_id = 'recipe-uploads' AND auth.uid()::text = (storage.foldername(name))[1] )"
+        },
+        {
+          "file": "20260511034710_68d6b4ee-294e-46dc-b64b-7cb6bf06d442.sql",
+          "policy": "Users can delete own files",
+          "table": "storage",
+          "cmd": "DELETE",
+          "body": ".objects FOR DELETE TO authenticated USING ( bucket_id = 'recipe-uploads' AND auth.uid()::text = (storage.foldername(name))[1] )"
+        },
+        {
+          "file": "20261114120000_competitive_gaps_trust_box.sql",
+          "policy": "Cooked photos are publicly readable",
+          "table": "storage",
+          "cmd": "SELECT",
+          "body": ".objects FOR SELECT USING (bucket_id = 'cooked-photos')"
+        },
+        {
+          "file": "20261114120000_competitive_gaps_trust_box.sql",
+          "policy": "Users upload own cooked photos",
+          "table": "storage",
+          "cmd": "INSERT",
+          "body": ".objects FOR INSERT WITH CHECK ( bucket_id = 'cooked-photos' AND auth.role() = 'authenticated' AND (storage.foldername(name))[1] = auth.uid()::text )"
+        },
+        {
+          "file": "20261114120000_competitive_gaps_trust_box.sql",
+          "policy": "Users update own cooked photos",
+          "table": "storage",
+          "cmd": "UPDATE",
+          "body": ".objects FOR UPDATE USING ( bucket_id = 'cooked-photos' AND auth.uid()::text = (storage.foldername(name))[1] )"
+        },
+        {
+          "file": "20261114120000_competitive_gaps_trust_box.sql",
+          "policy": "Users delete own cooked photos",
+          "table": "storage",
+          "cmd": "DELETE",
+          "body": ".objects FOR DELETE USING ( bucket_id = 'cooked-photos' AND auth.uid()::text = (storage.foldername(name))[1] )"
+        }
+      ]
+    }
+  }
+}

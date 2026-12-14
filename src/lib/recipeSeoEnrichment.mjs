@@ -41,7 +41,7 @@ export const RECIPE_SEO_ENRICHMENT = {
       },
     ],
     internalLinks: [
-      { href: "/dish/injera", label: "Injera encyclopedia entry" },
+      { href: "/recipe/injera", label: "Injera" },
       { href: "/country/ethiopia", label: "Ethiopian recipes" },
       { href: "/blog/ethiopian-doro-wat-recipe", label: "Doro wat guide (pairs with injera)" },
       { href: "/recipe/gurasa-sudan", label: "Gurasa — Sudanese flatbread" },
@@ -70,7 +70,7 @@ export const RECIPE_SEO_ENRICHMENT = {
       },
     ],
     internalLinks: [
-      { href: "/dish/feseekh-egypt", label: "Feseekh culture & history" },
+      { href: "/recipe/feseekh-egypt", label: "Feseekh culture & history" },
       { href: "/country/egypt", label: "Egyptian recipes" },
       { href: "/recipe/egyptian-tarb", label: "Egyptian tarb" },
       { href: "/recipe/classic-beef-hawawshi", label: "Hawawshi" },
@@ -224,7 +224,7 @@ export const RECIPE_SEO_ENRICHMENT = {
       },
     ],
     internalLinks: [
-      { href: "/dish/gurasa-sudan", label: "Gurasa encyclopedia" },
+      { href: "/recipe/gurasa-sudan", label: "Gurasa" },
       { href: "/country/sudan", label: "Sudanese recipes" },
       { href: "/recipe/aseeda-sudan", label: "Sudanese aseeda" },
       { href: "/recipe/karkade-sudani-sudan", label: "Sudanese karkade" },
@@ -253,7 +253,7 @@ export const RECIPE_SEO_ENRICHMENT = {
       },
     ],
     internalLinks: [
-      { href: "/dish/burukutu-nigeria", label: "Burukutu encyclopedia" },
+      { href: "/recipe/burukutu-nigeria", label: "Burukutu" },
       { href: "/country/nigeria", label: "Nigerian recipes" },
       { href: "/recipe/ogi-nigeria", label: "Ogi (pap)" },
       { href: "/recipe/pepe-soup-nigeria", label: "Pepe soup" },
@@ -278,7 +278,7 @@ export const RECIPE_SEO_ENRICHMENT = {
       },
     ],
     internalLinks: [
-      { href: "/dish/banku-and-tilapia-ghana", label: "Banku & tilapia guide" },
+      { href: "/recipe/banku-and-tilapia-ghana", label: "Banku & tilapia guide" },
       { href: "/country/ghana", label: "Ghanaian recipes" },
       { href: "/recipe/pepe-soup-nigeria", label: "Pepe soup" },
       { href: "/recipe/jollof-rice-liberian", label: "Liberian jollof" },
@@ -303,7 +303,7 @@ export const RECIPE_SEO_ENRICHMENT = {
       },
     ],
     internalLinks: [
-      { href: "/dish/dombolo-steamed-south-africa", label: "Dombolo encyclopedia" },
+      { href: "/recipe/dombolo-steamed-south-africa", label: "Dombolo" },
       { href: "/country/south-africa", label: "South African recipes" },
       { href: "/recipe/skopo-south-africa", label: "Skopo" },
       { href: "/recipe/potbrood-namibia", label: "Potbrood" },
@@ -328,7 +328,7 @@ export const RECIPE_SEO_ENRICHMENT = {
       },
     ],
     internalLinks: [
-      { href: "/dish/feuilles-de-manioc-gabon-gabon", label: "Feuilles de manioc guide" },
+      { href: "/recipe/feuilles-de-manioc-gabon-gabon", label: "Feuilles de manioc guide" },
       { href: "/country/gabon", label: "Gabonese recipes" },
       { href: "/recipe/katapa-zambia", label: "Zambian katapa" },
       { href: "/recipe/chiponde-malawi", label: "Chiponde (Malawi)" },
@@ -361,7 +361,7 @@ export const RECIPE_SEO_ENRICHMENT = {
       },
     ],
     internalLinks: [
-      { href: "/dish/katapa-zambia", label: "Katapa encyclopedia" },
+      { href: "/recipe/katapa-zambia", label: "Katapa" },
       { href: "/country/zambia", label: "Zambian recipes" },
       { href: "/recipe/lumanda-zambia", label: "Lumanda greens" },
       { href: "/recipe/chiponde-malawi", label: "Chiponde (Malawi)" },
@@ -391,7 +391,7 @@ export const RECIPE_SEO_ENRICHMENT = {
       },
     ],
     internalLinks: [
-      { href: "/dish/bonbon-coco-madagascar", label: "Bonbon coco encyclopedia" },
+      { href: "/recipe/bonbon-coco-madagascar", label: "Bonbon coco" },
       { href: "/country/madagascar", label: "Madagascar recipes" },
       { href: "/recipe/mofo-anana-madagascar", label: "Mofo anana" },
       { href: "/recipe/koba-akondro-madagascar", label: "Koba akondro" },
@@ -421,7 +421,7 @@ export const RECIPE_SEO_ENRICHMENT = {
       },
     ],
     internalLinks: [
-      { href: "/dish/mahamri-kenya", label: "Mahamri encyclopedia" },
+      { href: "/recipe/mahamri-kenya", label: "Mahamri" },
       { href: "/country/kenya", label: "Kenyan recipes" },
       { href: "/recipe/urojo-tanzania", label: "Urojo (Zanzibar mix)" },
       { href: "/recipe/ugali-kenya", label: "Ugali" },
@@ -447,7 +447,7 @@ export const RECIPE_SEO_ENRICHMENT = {
       },
     ],
     internalLinks: [
-      { href: "/dish/lumanda-zambia", label: "Lumanda encyclopedia" },
+      { href: "/recipe/lumanda-zambia", label: "Lumanda" },
       { href: "/recipe/katapa-zambia", label: "Katapa (cassava leaves)" },
       { href: "/recipe/chiponde-malawi", label: "Chiponde" },
       { href: "/country/zambia", label: "Zambian recipes" },
@@ -472,7 +472,7 @@ export const RECIPE_SEO_ENRICHMENT = {
       },
     ],
     internalLinks: [
-      { href: "/dish/mofo-anana-madagascar", label: "Mofo anana encyclopedia" },
+      { href: "/recipe/mofo-anana-madagascar", label: "Mofo anana" },
       { href: "/recipe/bonbon-coco-madagascar", label: "Bonbon coco" },
       { href: "/recipe/koba-akondro-madagascar", label: "Koba akondro" },
       { href: "/country/madagascar", label: "Madagascar recipes" },
@@ -497,7 +497,7 @@ export const RECIPE_SEO_ENRICHMENT = {
       },
     ],
     internalLinks: [
-      { href: "/dish/urojo-tanzania", label: "Urojo encyclopedia" },
+      { href: "/recipe/urojo-tanzania", label: "Urojo" },
       { href: "/recipe/mahamri-kenya", label: "Mahamri" },
       { href: "/country/tanzania", label: "Tanzanian recipes" },
       { href: "/cuisine-map", label: "Cuisine map" },
@@ -522,7 +522,7 @@ export const RECIPE_SEO_ENRICHMENT = {
       },
     ],
     internalLinks: [
-      { href: "/dish/chiponde-malawi", label: "Chiponde encyclopedia" },
+      { href: "/recipe/chiponde-malawi", label: "Chiponde" },
       { href: "/recipe/katapa-zambia", label: "Katapa" },
       { href: "/recipe/lumanda-zambia", label: "Lumanda" },
       { href: "/country/malawi", label: "Malawian recipes" },
@@ -557,7 +557,7 @@ export const RECIPE_SEO_ENRICHMENT = {
       },
     ],
     internalLinks: [
-      { href: "/dish/jollof-rice-liberian", label: "Liberian jollof encyclopedia" },
+      { href: "/recipe/jollof-rice-liberian", label: "Liberian jollof" },
       { href: "/country/liberia", label: "Liberian recipes" },
       { href: "/recipe/banku-and-tilapia-ghana", label: "Banku and tilapia" },
       { href: "/recipe/burukutu-nigeria", label: "Burukutu" },
@@ -582,7 +582,7 @@ export const RECIPE_SEO_ENRICHMENT = {
       },
     ],
     internalLinks: [
-      { href: "/dish/fruta-pão-assada-sao-tome-and-principe", label: "Fruta pão encyclopedia" },
+      { href: "/recipe/fruta-pão-assada-sao-tome-and-principe", label: "Fruta pão" },
       { href: "/country/sao-tome-and-principe", label: "São Tomé recipes" },
       {
         href: "/recipe/frango-à-cabidela-santomense-sao-tome-and-principe",
@@ -610,7 +610,7 @@ export const RECIPE_SEO_ENRICHMENT = {
       },
     ],
     internalLinks: [
-      { href: "/dish/djagacida-cape-verde", label: "Djagacida encyclopedia" },
+      { href: "/recipe/djagacida-cape-verde", label: "Djagacida" },
       { href: "/country/cape-verde", label: "Cape Verde recipes" },
       { href: "/recipe/cachupa", label: "Cachupa" },
       {
@@ -642,7 +642,7 @@ export const RECIPE_SEO_ENRICHMENT = {
       },
     ],
     internalLinks: [
-      { href: "/dish/cachupa", label: "Cachupa encyclopedia" },
+      { href: "/recipe/cachupa", label: "Cachupa" },
       { href: "/country/cape-verde", label: "Cape Verde recipes" },
       { href: "/recipe/djagacida-cape-verde", label: "Djagacida" },
       {
@@ -671,8 +671,8 @@ export const RECIPE_SEO_ENRICHMENT = {
     ],
     internalLinks: [
       {
-        href: "/dish/frango-à-cabidela-santomense-sao-tome-and-principe",
-        label: "Cabidela encyclopedia",
+        href: "/recipe/frango-à-cabidela-santomense-sao-tome-and-principe",
+        label: "Cabidela",
       },
       { href: "/country/sao-tome-and-principe", label: "São Tomé recipes" },
       {
@@ -701,7 +701,7 @@ export const RECIPE_SEO_ENRICHMENT = {
       },
     ],
     internalLinks: [
-      { href: "/dish/bourgeois-grillé-seychelles", label: "Bourgeois grillé encyclopedia" },
+      { href: "/recipe/bourgeois-grillé-seychelles", label: "Bourgeois grillé" },
       { href: "/country/seychelles", label: "Seychelles recipes" },
       {
         href: "/recipe/fruta-pão-assada-sao-tome-and-principe",
