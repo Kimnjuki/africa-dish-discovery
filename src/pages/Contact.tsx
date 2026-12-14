@@ -182,7 +182,7 @@ const Contact = () => {
                     </div>
                     <div>
                       <h3 className="font-medium text-foreground">Based In</h3>
-                      <p className="text-muted-foreground">Global, serving Africa and beyond</p>
+                      <p className="text-muted-foreground">Nairobi, Kenya — serving cooks worldwide</p>
                     </div>
                   </div>
                 </div>

@@ -197,7 +197,19 @@ Disallow: /offline-recipes
 User-agent: BingPreview
 Allow: /
 
-# App-only surfaces (auth / personalization)
+# Google AdSense crawlers — must reach content + ads.txt during review
+User-agent: Mediapartners-Google
+Allow: /
+
+User-agent: AdsBot-Google
+Allow: /
+
+User-agent: AdsBot-Google-Mobile
+Allow: /
+
+# App-only surfaces (auth / personalization) — restate User-agent so rules
+# are not accidentally scoped only to BingPreview.
+User-agent: *
 Disallow: /auth
 Disallow: /my-list
 Disallow: /download-my-data

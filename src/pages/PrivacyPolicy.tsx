@@ -28,7 +28,7 @@ const PrivacyPolicy = () => {
             <h2 className="mb-4 text-2xl font-semibold text-foreground">1. Who we are</h2>
             <p className="leading-relaxed text-muted-foreground">
               LadhaQuest (`https://www.ladhaquest.com`) is an African recipe discovery platform
-              operated by the LadhaQuest team. Primary contact:{" "}
+              operated by the LadhaQuest team from Nairobi, Kenya. Primary contact:{" "}
               <a href="mailto:hello@ladhaquest.com" className="text-primary hover:underline">
                 hello@ladhaquest.com
               </a>
@@ -36,8 +36,9 @@ const PrivacyPolicy = () => {
               <a href="mailto:privacy@ladhaquest.com" className="text-primary hover:underline">
                 privacy@ladhaquest.com
               </a>
-              . Formal company registration details will be published here when available; until
-              then, email is the official channel for privacy and legal notices.
+              . A full registered business name and street address will be published here when
+              filings exist; until then, Nairobi, Kenya plus email are the official contact details
+              for privacy and legal notices.
             </p>
           </section>
 

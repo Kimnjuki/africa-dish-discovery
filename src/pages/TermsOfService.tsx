@@ -141,22 +141,25 @@ const TermsOfService = () => {
           <section>
             <h2 className="text-2xl font-semibold text-foreground mb-4">11. Governing Law</h2>
             <p className="text-muted-foreground leading-relaxed">
-              These Terms shall be governed by and construed in accordance with applicable laws of the operator's jurisdiction once the LadhaQuest business entity and registered address are published. Until then, disputes will be handled in good faith via{" "}
+              These Terms are governed by the laws of Kenya, where LadhaQuest is operated (Nairobi).
+              Disputes will first be handled in good faith via{" "}
               <a href="mailto:legal@ladhaquest.com" className="text-primary hover:underline">
                 legal@ladhaquest.com
               </a>
-              .
+              . A registered business entity and street address will be published when filings are
+              complete.
             </p>
           </section>
 
           <section>
             <h2 className="text-2xl font-semibold text-foreground mb-4">12. Contact Information</h2>
             <p className="text-muted-foreground leading-relaxed">
-              For questions about these Terms, please contact us at:{" "}
+              For questions about these Terms, contact{" "}
               <a href="mailto:legal@ladhaquest.com" className="text-primary hover:underline">
                 legal@ladhaquest.com
               </a>
-              . Company legal entity and postal address will be added after domain registration and business filing are complete.
+              . Operator location: Nairobi, Kenya. Registered company name and postal street address
+              will be added when business filing is complete.
             </p>
           </section>
         </div>

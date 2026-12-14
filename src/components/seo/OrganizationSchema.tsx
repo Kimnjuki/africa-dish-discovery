@@ -25,6 +25,12 @@ export function OrganizationSchema() {
           sameAs,
           description: BRAND.description,
           email: BRAND.email,
+          address: {
+            "@type": "PostalAddress",
+            addressLocality: BRAND.location.locality,
+            addressCountry: BRAND.location.countryCode,
+          },
+          areaServed: "Worldwide",
         },
         {
           "@type": "WebSite",

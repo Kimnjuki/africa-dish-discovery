@@ -43,4 +43,10 @@ export const BRAND = {
   description:
     "The verified atlas of African food: true names, true stories, recipes that work where you live.",
   email: "hello@ladhaquest.com",
+  /** City/country only — no invented street or registration number. */
+  location: {
+    locality: "Nairobi",
+    country: "Kenya",
+    countryCode: "KE",
+  },
 } as const;

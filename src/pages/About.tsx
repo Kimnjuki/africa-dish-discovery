@@ -120,8 +120,9 @@ const About = () => {
             <h2 className="text-3xl font-bold text-foreground mb-6">Who builds LadhaQuest</h2>
             <p className="text-muted-foreground leading-relaxed mb-4">
               LadhaQuest is an independent recipe discovery project focused on African cuisines,
-              pantry intelligence, and cultural cooking stories. It is built and operated by a small
-              team; we expand contributors carefully as quality standards allow.
+              pantry intelligence, and cultural cooking stories. It is built and operated from
+              Nairobi, Kenya by a small team; we expand contributors carefully as quality standards
+              allow.
             </p>
             <p className="text-muted-foreground leading-relaxed">
               Contact:{" "}

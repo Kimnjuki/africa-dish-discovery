@@ -55,7 +55,7 @@ export const HUB_SEO_CONTENT = {
       {
         heading: "Who builds LadhaQuest",
         paragraphs: [
-          "LadhaQuest is an independent recipe discovery project focused on African cuisines, pantry intelligence, and cultural cooking stories. It is built and operated by a small team; we expand contributors carefully as quality standards allow.",
+          "LadhaQuest is an independent recipe discovery project focused on African cuisines, pantry intelligence, and cultural cooking stories. It is built and operated from Nairobi, Kenya by a small team; we expand contributors carefully as quality standards allow.",
           "Contact hello@ladhaquest.com for partnerships or product questions. Press details live on the press kit. Corrections and cultural accuracy notes are welcome via the corrections page or contact form. Privacy requests go to privacy@ladhaquest.com.",
         ],
         links: [
@@ -77,7 +77,7 @@ export const HUB_SEO_CONTENT = {
   "/privacy-policy": {
     h1: "Privacy Policy",
     intro:
-      "This Privacy Policy explains how LadhaQuest (https://www.ladhaquest.com) collects, uses, and protects personal information when you browse recipes, create an account, use pantry or meal-planning tools, or contact us. Last updated December 15, 2026. Primary contacts: hello@ladhaquest.com and privacy@ladhaquest.com.",
+      "This Privacy Policy explains how LadhaQuest (https://www.ladhaquest.com), operated from Nairobi, Kenya, collects, uses, and protects personal information when you browse recipes, create an account, use pantry or meal-planning tools, or contact us. Last updated December 15, 2026. Primary contacts: hello@ladhaquest.com and privacy@ladhaquest.com.",
     sections: [
       {
         heading: "Information we collect",
@@ -103,7 +103,7 @@ export const HUB_SEO_CONTENT = {
         heading: "Subprocessors, retention, and your rights",
         paragraphs: [
           "We process account and content data with Supabase (database, authentication, storage). We may use email providers for transactional or newsletter messages. Account data is retained while your account remains active. Contact and newsletter records are retained until you request deletion or unsubscribe.",
-          "If you are in the EEA/UK or California, you may have rights to access, correct, delete, restrict, port, or object to certain processing. Email privacy@ladhaquest.com or use Download my data. Formal company registration details will be published here when available; until then email is the official channel for privacy notices.",
+          "If you are in the EEA/UK or California, you may have rights to access, correct, delete, restrict, port, or object to certain processing. Email privacy@ladhaquest.com or use Download my data. Operator location: Nairobi, Kenya. A registered business name and street address will be published when filings exist; until then Nairobi plus email are the official privacy contact channels.",
         ],
       },
     ],
@@ -138,7 +138,7 @@ export const HUB_SEO_CONTENT = {
   "/terms-of-service": {
     h1: "Terms of Service",
     intro:
-      "These Terms of Service govern your use of LadhaQuest. By accessing the site you agree to these terms. Last updated December 15, 2026. Questions: legal@ladhaquest.com.",
+      "These Terms of Service govern your use of LadhaQuest, operated from Nairobi, Kenya. By accessing the site you agree to these terms. Last updated December 15, 2026. Questions: legal@ladhaquest.com.",
     sections: [
       {
         heading: "Using the service",
@@ -151,7 +151,7 @@ export const HUB_SEO_CONTENT = {
         heading: "Advertising, affiliates, and disclaimers",
         paragraphs: [
           "LadhaQuest may display third-party advertisements, including Google AdSense, on content pages. Ads are labeled as advertisements. Do not click ads fraudulently or encourage others to do so. Some retailer links may be affiliate links and may earn a commission at no extra cost to you. Cookie preferences are described in the Privacy Policy and Cookie Policy.",
-          "Recipes are informational. We are not responsible for allergic reactions, improper food safety practices, or substitution outcomes. Always use judgment and consult professionals for dietary concerns. Company registration details will be published when available; until then contact legal@ladhaquest.com.",
+          "Recipes are informational. We are not responsible for allergic reactions, improper food safety practices, or substitution outcomes. Always use judgment and consult professionals for dietary concerns. These Terms are governed by the laws of Kenya. Operator location: Nairobi, Kenya. Registered company name and street address will be published when filings exist; until then contact legal@ladhaquest.com.",
         ],
         links: [
           { href: "/privacy-policy", label: "Privacy Policy" },
@@ -190,7 +190,7 @@ export const HUB_SEO_CONTENT = {
         heading: "How we can help",
         paragraphs: [
           "Write to us about recipe corrections, missing island or mainland dishes, media features, ingredient partnerships, or account issues. Most replies arrive within one to two business days. For cooking help, you can also browse the recipe index, atlas clusters, and country pages while you wait.",
-          "Email hello@ladhaquest.com for general inquiries. Include the dish name, country, and URL when reporting a content problem so we can verify sources quickly.",
+          "Email hello@ladhaquest.com for general inquiries. LadhaQuest is based in Nairobi, Kenya and serves cooks worldwide. Include the dish name, country, and URL when reporting a content problem so we can verify sources quickly.",
           "If you are a creator or culinary educator, tell us how you want to collaborate — guest guides, country coverage, or community cook-alongs are welcome when they deepen authentic African food storytelling. Press and partnership notes can use the same inbox with a clear subject line so we route them quickly.",
         ],
         links: [
