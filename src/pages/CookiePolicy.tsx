@@ -85,8 +85,9 @@ const CookiePolicy = () => {
               >
                 www.aboutads.info
               </a>
-              . You can also reject Marketing cookies in our Cookie Settings — ads may still be
-              limited/non-personalized where Google supports that, or not shown.
+              . You can also reject Marketing cookies in our Cookie Settings. The AdSense client
+              library may still load for verification and ad delivery; without Marketing consent we
+              request non-personalized ads where supported and do not show optional in-content units.
             </p>
           </section>
 

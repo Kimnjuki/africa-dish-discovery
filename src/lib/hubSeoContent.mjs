@@ -91,7 +91,7 @@ export const HUB_SEO_CONTENT = {
         paragraphs: [
           "Essential cookies support sign-in, security, and remembering your cookie choices. Optional analytics cookies (for example Google Analytics or GTM and Plausible) run only after you enable Analytics in Cookie Settings. Marketing cookies may be used for advertising, including Google AdSense, when ads are enabled on content pages and you opt in.",
           "Third-party vendors, including Google, use cookies to serve ads based on a user's prior visits to this website or other websites. Google's use of advertising cookies enables it and its partners to serve ads based on visits to this site and/or other sites on the Internet. You may opt out of personalized advertising at Google Ads Settings (https://www.google.com/settings/ads) or www.aboutads.info. You can also reject Marketing cookies in Cookie Settings.",
-          "Learn how Google uses data from partner sites at https://policies.google.com/technologies/partner-sites. Full cookie categories are described on /cookies.",
+          "The AdSense client library may load for site verification and ad delivery. Personalized ads require Marketing consent; without it we request non-personalized ads where supported and hide optional in-content units. Learn how Google uses data from partner sites at https://policies.google.com/technologies/partner-sites. Full cookie categories are described on /cookies.",
         ],
         links: [
           { href: "/cookies", label: "Cookie Policy" },
@@ -118,7 +118,7 @@ export const HUB_SEO_CONTENT = {
         paragraphs: [
           "Necessary cookies are required for authentication, security, load balancing, and storing your cookie preferences. They cannot be turned off if you want the site to work normally. Analytics cookies help us understand traffic and feature usage only after you opt in. Personalization cookies remember optional preferences such as units or onboarding state. Marketing cookies support advertising measurement and delivery when ads are enabled.",
           "When advertising is active and you enable Marketing cookies, third-party vendors including Google may use cookies to serve ads based on your prior visits to this site and/or other sites. Google's advertising cookies enable Google and its partners to serve ads based on those visits. Opt out of personalized ads via Google Ads Settings or www.aboutads.info, or reject Marketing cookies in Cookie Settings.",
-          "We do not load advertising scripts unless Marketing consent is granted (where consent mode applies). Rejecting Marketing cookies does not remove essential site features. Analytics remains separate so you can allow measurement without personalized ads.",
+          "The Google AdSense client library may load for site verification and ad delivery. Personalized advertising and marketing cookies run only after you Accept All or enable Marketing in Cookie Settings. Without Marketing consent we request non-personalized ads where supported and do not show optional in-content ad units. Rejecting Marketing cookies does not remove essential site features. Analytics remains separate so you can allow measurement without personalized ads.",
         ],
         links: [
           { href: "/privacy-policy", label: "Privacy Policy" },

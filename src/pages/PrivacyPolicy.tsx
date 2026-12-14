@@ -115,8 +115,9 @@ const PrivacyPolicy = () => {
               </li>
               <li>
                 Marketing cookies are off by default until you Accept All or enable Marketing in
-                Cookie Settings. We do not load AdSense scripts without that consent when consent
-                mode is active.
+                Cookie Settings. The AdSense client library may load for verification and ad
+                delivery; personalized ads require Marketing consent. Without that consent we
+                request non-personalized ads where supported and hide optional in-content ad units.
               </li>
             </ul>
             <p className="mt-4 leading-relaxed text-muted-foreground">
