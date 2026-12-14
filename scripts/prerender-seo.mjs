@@ -31,7 +31,12 @@ import {
 import { SOFT404_PATH_REDIRECTS } from "../src/lib/soft404PathRedirects.mjs";
 import { getCountryGuide } from "../src/data/countryGuides.mjs";
 import { collectAlternateNames } from "../src/lib/localDishNames.mjs";
-import { recipeCuisineValues, schemaAggregateRating } from "../src/lib/recipeSchemaPolicy.mjs";
+import {
+  howToStepName,
+  recipeCuisineValues,
+  recipeSchemaName,
+  schemaAggregateRating,
+} from "../src/lib/recipeSchemaPolicy.mjs";
 
 /** Soft-404 / encyclopedia dish paths that must never ship as indexable 200 shells. */
 const SOFT404_DISH_TO_RECIPE = new Map(
@@ -413,7 +418,7 @@ function injectMeta(html, recipeRaw, rating = null) {
   const schema = {
     "@context": "https://schema.org/",
     "@type": "Recipe",
-    name: recipe.name,
+    name: recipeSchemaName(recipe.name, publicSlug),
     description,
     image: images,
     recipeCuisine: recipeCuisineValues(recipe),
@@ -427,7 +432,8 @@ function injectMeta(html, recipeRaw, rating = null) {
     recipeInstructions: steps.map((text, i) => ({
       "@type": "HowToStep",
       position: i + 1,
-      name: `Step ${i + 1}`,
+      // Descriptive name — GSC Guided Recipes flags empty / "Step N" as missing name.
+      name: howToStepName(text, i),
       text,
       url: `${canonical}#step${i + 1}`,
       // Google recommends image or video on HowToStep; use recipe hero when no step photo.
@@ -453,7 +459,7 @@ function injectMeta(html, recipeRaw, rating = null) {
   // Only emit Recipe.video from a real video_url — never invent embeds for SEO.
   const video = buildRecipeVideoObject({
     videoUrl: recipe.video_url,
-    recipeName: recipe.name,
+    recipeName: schema.name,
     description,
     uploadDate: recipe.created_at,
     thumbnailFallback: image,

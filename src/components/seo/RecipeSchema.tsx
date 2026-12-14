@@ -6,7 +6,12 @@ import { buildRecipeNutrition } from "@/lib/recipeSchemaNutrition";
 import { totalMinutes } from "@/lib/recipe-time";
 import { resolveRecipeTimes, toIsoDuration } from "@/lib/recipeSchemaTimes";
 import { buildRecipeVideoObject } from "@/lib/recipeSchemaVideo";
-import { recipeCuisineValues, schemaAggregateRating } from "@/lib/recipeSchemaPolicy.mjs";
+import {
+  howToStepName,
+  recipeCuisineValues,
+  recipeSchemaName,
+  schemaAggregateRating,
+} from "@/lib/recipeSchemaPolicy.mjs";
 
 export interface RecipeSchemaRating {
   average: number;
@@ -109,10 +114,12 @@ export const RecipeSchema = ({
 
     // Use Person when a named human author is available; fall back to Organization.
     // Person is preferred by Google when creator_profiles exist.
-    const authorNode = authorName
+    const resolvedName = recipeSchemaName(recipe.name, slug);
+    const authorLabel = String(authorName || "").trim();
+    const authorNode = authorLabel
       ? {
           "@type": "Person",
-          name: authorName,
+          name: authorLabel,
           ...(authorUrl ? { url: authorUrl } : {}),
         }
       : {
@@ -122,9 +129,7 @@ export const RecipeSchema = ({
         };
 
     // Local / native names help diaspora + orthographic search (GSC).
-    const primaryName = String(recipe.name || "")
-      .trim()
-      .toLowerCase();
+    const primaryName = resolvedName.toLowerCase();
     const alternateName = [
       ...new Set(
         (Array.isArray(recipe.local_names) ? recipe.local_names : [])
@@ -136,7 +141,7 @@ export const RecipeSchema = ({
     const schema: Record<string, unknown> = {
       "@context": "https://schema.org/",
       "@type": "Recipe",
-      name: recipe.name,
+      name: resolvedName,
       image: images,
       author: authorNode,
       publisher: {
@@ -149,7 +154,7 @@ export const RecipeSchema = ({
       description:
         recipe.summary ||
         recipe.brief_description ||
-        `Authentic ${recipe.country || "African"} recipe for ${recipe.name}`,
+        `Authentic ${recipe.country || "African"} recipe for ${resolvedName}`,
       recipeCuisine: recipeCuisineValues(recipe),
       recipeCategory: recipe.category || "Main Course",
       keywords: buildRecipeKeywords(recipe),
@@ -177,11 +182,13 @@ export const RecipeSchema = ({
               : typeof window !== "undefined"
                 ? window.location.pathname.replace(/\/+$/, "") || "/recipe"
                 : "/recipe";
+            const text = stepText(step);
             return {
               "@type": "HowToStep",
               position: index + 1,
-              name: `Step ${index + 1}`,
-              text: stepText(step),
+              // Descriptive name — GSC Guided Recipes flags empty / "Step N" names.
+              name: howToStepName(text, index),
+              text,
               url: `${siteOrigin}${stepPath}#step${index + 1}`,
               // Recommended by Google for richer HowTo; use step photo when present,
               // otherwise the recipe hero already shown on the page.
@@ -200,17 +207,23 @@ export const RecipeSchema = ({
 
     const video = buildRecipeVideoObject({
       videoUrl: recipe.video_url,
-      recipeName: recipe.name,
+      recipeName: resolvedName,
       description: recipe.summary || recipe.brief_description,
       uploadDate: recipe.created_at,
       thumbnailFallback: images[0],
     });
     if (video) schema.video = video;
 
-    // Drop undefined keys so JSON-LD stays clean for crawlers
+    // Drop undefined keys so JSON-LD stays clean for crawlers.
+    // Keep `name` even if other empty strings are stripped — GSC treats
+    // a missing Recipe/HowToStep/Person name as a critical rich-result error.
     const cleaned = JSON.parse(
-      JSON.stringify(schema, (_k, v) => (v === undefined || v === null || v === "" ? undefined : v))
+      JSON.stringify(schema, (k, v) => {
+        if (k === "name") return v;
+        return v === undefined || v === null || v === "" ? undefined : v;
+      })
     );
+    if (!String(cleaned.name || "").trim()) cleaned.name = resolvedName;
 
     const scriptId = `recipe-schema-${slug || recipe.name}`;
 

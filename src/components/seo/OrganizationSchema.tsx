@@ -19,6 +19,7 @@ export function OrganizationSchema() {
           url: SITE,
           logo: {
             "@type": "ImageObject",
+            name: `${BRAND.name} logo`,
             url: `${SITE}/og-image.jpg`,
           },
           sameAs,

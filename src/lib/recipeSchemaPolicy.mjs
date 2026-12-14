@@ -7,6 +7,42 @@
 export const MIN_SCHEMA_RATING_COUNT = 5;
 
 /**
+ * Short HowToStep.name for Guided Recipes / GSC.
+ * Google rejects empty names and discourages non-descriptive "Step 1" labels.
+ * @param {unknown} text
+ * @param {number} [index]
+ * @returns {string}
+ */
+export function howToStepName(text, index = 0) {
+  const clean = String(text || "")
+    .replace(/\s+/g, " ")
+    .trim()
+    .replace(/^(?:step\s*)?\d+[:.)\-]\s*/i, "")
+    .replace(/^step\s+\d+\s*[:.)\-]?\s*/i, "");
+  if (!clean) return `Cooking step ${index + 1}`;
+  const first = clean.split(/(?<=[.!?])\s+/)[0] || clean;
+  if (first.length <= 60) return first.replace(/[.]+$/, "");
+  const sliced = first.slice(0, 57).replace(/\s+\S*$/, "").trim();
+  return `${sliced || first.slice(0, 57)}…`;
+}
+
+/**
+ * Never emit Recipe JSON-LD without a non-empty name (GSC: Missing field "name").
+ * @param {unknown} name
+ * @param {unknown} [slug]
+ * @returns {string}
+ */
+export function recipeSchemaName(name, slug) {
+  const fromName = String(name || "").trim();
+  if (fromName) return fromName;
+  const fromSlug = String(slug || "")
+    .trim()
+    .replace(/[-_]+/g, " ")
+    .replace(/\b\w/g, (c) => c.toUpperCase());
+  return fromSlug || "African recipe";
+}
+
+/**
  * @param {{ country?: string|null, cuisine_type?: string|null }} recipe
  * @returns {string[]}
  */
