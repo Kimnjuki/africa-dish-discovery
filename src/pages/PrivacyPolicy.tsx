@@ -1,131 +1,225 @@
+import { Link } from "react-router-dom";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { PageMeta } from "@/components/seo/PageMeta";
+import { CookieSettingsButton } from "@/components/CookieConsent";
+import { HubSeoContent } from "@/components/seo/HubSeoContent";
 
 const PrivacyPolicy = () => {
-  const lastUpdated = "January 12, 2026";
+  const lastUpdated = "December 15, 2026";
 
   return (
     <div className="min-h-screen bg-background">
       <PageMeta
         title="Privacy Policy | LadhaQuest"
-        description="Learn how LadhaQuest collects, uses, and protects your personal information. Our privacy policy explains your rights under GDPR and CCPA."
-        keywords="privacy policy, data protection, GDPR, CCPA, cookies, LadhaQuest"
+        description="How LadhaQuest collects, uses, and protects personal information, including cookies, analytics, and Google advertising."
+        keywords="privacy policy, data protection, GDPR, CCPA, cookies, AdSense, LadhaQuest"
         canonical="https://www.ladhaquest.com/privacy-policy"
       />
-      
+
       <Navigation />
-      
-      <main className="container mx-auto px-6 py-16 max-w-4xl">
-        <h1 className="text-4xl font-bold text-foreground mb-2">Privacy Policy</h1>
-        <p className="text-muted-foreground mb-8">Last Updated: {lastUpdated}</p>
-        
+
+      <main className="container mx-auto max-w-4xl px-6 py-16">
+        <h1 className="mb-2 text-4xl font-bold text-foreground">Privacy Policy</h1>
+        <p className="mb-8 text-muted-foreground">Last Updated: {lastUpdated}</p>
+
         <div className="prose prose-lg max-w-none space-y-8">
           <section>
-            <h2 className="text-2xl font-semibold text-foreground mb-4">1. Information Collection</h2>
-            <p className="text-muted-foreground leading-relaxed">
-              We collect information you provide directly to us (e.g., name/email via contact forms, account registration, newsletter subscriptions) and information collected automatically through cookies when you navigate our site. This includes:
-            </p>
-            <ul className="list-disc list-inside text-muted-foreground mt-4 space-y-2">
-              <li>Account information (email, username, profile preferences)</li>
-              <li>Pantry and recipe interaction data to personalize your experience</li>
-              <li>Device information and browsing patterns for analytics</li>
-              <li>Location data (if you choose to share it) for regional recipe recommendations</li>
-            </ul>
-          </section>
-
-          <section>
-            <h2 className="text-2xl font-semibold text-foreground mb-4">2. Cookies</h2>
-            <p className="text-muted-foreground leading-relaxed">
-              We use essential cookies for authentication and site functionality. Optional analytics cookies are only set if you enable them in Cookie Settings. We do not currently run advertising networks or Google AdSense on LadhaQuest.
-            </p>
-            <p className="text-muted-foreground leading-relaxed mt-4">
-              You can manage your cookie preferences using the "Cookie Settings" button at the bottom of our site.
-            </p>
-          </section>
-
-          <section>
-            <h2 className="text-2xl font-semibold text-foreground mb-4">2b. Subprocessors & retention</h2>
-            <p className="text-muted-foreground leading-relaxed">
-              We process account and content data with Supabase (database/auth/storage) and may use email providers for transactional or newsletter messages once configured for ladhaquest.com. Account data is retained while your account remains active. Contact submissions and newsletter records are retained until you request deletion or unsubscribe.
-            </p>
-            <p className="text-muted-foreground leading-relaxed mt-4">
-              To export or delete your data, email{" "}
+            <h2 className="mb-4 text-2xl font-semibold text-foreground">1. Who we are</h2>
+            <p className="leading-relaxed text-muted-foreground">
+              LadhaQuest (`https://www.ladhaquest.com`) is an African recipe discovery platform
+              operated by the LadhaQuest team. Primary contact:{" "}
+              <a href="mailto:hello@ladhaquest.com" className="text-primary hover:underline">
+                hello@ladhaquest.com
+              </a>
+              . Privacy requests:{" "}
               <a href="mailto:privacy@ladhaquest.com" className="text-primary hover:underline">
                 privacy@ladhaquest.com
               </a>
-              . Company legal entity and registered address will be published here once domain registration and business filings are complete.
+              . Formal company registration details will be published here when available; until
+              then, email is the official channel for privacy and legal notices.
             </p>
           </section>
 
           <section>
-            <h2 className="text-2xl font-semibold text-foreground mb-4">3. Data Usage</h2>
-            <p className="text-muted-foreground leading-relaxed">
-              We use the collected data to:
+            <h2 className="mb-4 text-2xl font-semibold text-foreground">2. Information we collect</h2>
+            <p className="leading-relaxed text-muted-foreground">
+              We collect information you provide (account email/name, contact form messages,
+              newsletter signup, pantry/meal-plan data you save) and information collected
+              automatically (device/browser data, approximate location if you allow it, and cookie
+              identifiers described below).
             </p>
-            <ul className="list-disc list-inside text-muted-foreground mt-4 space-y-2">
-              <li>Improve site performance and user experience</li>
-              <li>Analyze traffic patterns and popular recipes</li>
-              <li>Provide personalized recipe recommendations</li>
-              <li>Send newsletters and updates (with your consent)</li>
-              <li>Maintain your pantry and meal planning features</li>
+            <ul className="mt-4 list-disc space-y-2 pl-5 text-muted-foreground">
+              <li>Account and profile preferences</li>
+              <li>Recipe interactions (saves, cook mode, ratings/reviews you submit)</li>
+              <li>Pantry and shopping-list data you enter</li>
+              <li>Diagnostics and analytics events when you consent</li>
             </ul>
-            <p className="text-muted-foreground leading-relaxed mt-4">
-              <strong>We do not sell your personal data to third parties.</strong>
+          </section>
+
+          <section>
+            <h2 className="mb-4 text-2xl font-semibold text-foreground">3. Cookies & similar tech</h2>
+            <p className="leading-relaxed text-muted-foreground">
+              We use essential cookies for sign-in and security. Optional analytics, personalization,
+              and marketing cookies are controlled by Cookie Settings (footer) and only set after
+              consent where required. Full details:{" "}
+              <Link to="/cookies" className="text-primary hover:underline">
+                Cookie Policy
+              </Link>
+              . Manage preferences anytime:{" "}
+              <span className="inline-flex align-middle">
+                <CookieSettingsButton />
+              </span>
+              .
             </p>
           </section>
 
           <section>
-            <h2 className="text-2xl font-semibold text-foreground mb-4">4. CCPA/GDPR Compliance (2026 Update)</h2>
-            <p className="text-muted-foreground leading-relaxed">
-              If you are a resident of the European Economic Area (EEA) or California, you have specific rights regarding your data, including:
+            <h2 className="mb-4 text-2xl font-semibold text-foreground">
+              4. Advertising & Google AdSense
+            </h2>
+            <p className="leading-relaxed text-muted-foreground">
+              LadhaQuest may display third-party advertisements, including Google AdSense, on
+              content pages to support the platform. When advertising is enabled:
             </p>
-            <ul className="list-disc list-inside text-muted-foreground mt-4 space-y-2">
-              <li><strong>Right to Access:</strong> Request a copy of your personal data</li>
-              <li><strong>Right to Rectification:</strong> Correct inaccurate personal data</li>
-              <li><strong>Right to Erasure:</strong> Request deletion of your personal data</li>
-              <li><strong>Right to Restrict Processing:</strong> Limit how we use your data</li>
-              <li><strong>Right to Data Portability:</strong> Receive your data in a portable format</li>
-              <li><strong>Right to Object:</strong> Object to processing of your personal data</li>
+            <ul className="mt-4 list-disc space-y-2 pl-5 text-muted-foreground">
+              <li>
+                Third-party vendors, including Google, use cookies to serve ads based on a
+                user&apos;s prior visits to your website or other websites.
+              </li>
+              <li>
+                Google&apos;s use of advertising cookies enables it and its partners to serve ads
+                to your users based on their visit to this site and/or other sites on the Internet.
+              </li>
+              <li>
+                Users may opt out of personalized advertising by visiting{" "}
+                <a
+                  href="https://www.google.com/settings/ads"
+                  className="text-primary hover:underline"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Google Ads Settings
+                </a>
+                . Alternatively, you can opt out of some third-party vendors&apos; use of cookies for
+                personalized advertising by visiting{" "}
+                <a
+                  href="https://www.aboutads.info/choices/"
+                  className="text-primary hover:underline"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  www.aboutads.info
+                </a>
+                .
+              </li>
+              <li>
+                Marketing cookies are off by default until you Accept All or enable Marketing in
+                Cookie Settings. We do not load AdSense scripts without that consent when consent
+                mode is active.
+              </li>
             </ul>
-            <p className="text-muted-foreground leading-relaxed mt-4">
-              You may manage your consent via the "Cookie Settings" button at the bottom of our site, or by contacting us directly.
+            <p className="mt-4 leading-relaxed text-muted-foreground">
+              Learn how Google uses data when you use our partners&apos; sites or apps:{" "}
+              <a
+                href="https://policies.google.com/technologies/partner-sites"
+                className="text-primary hover:underline"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                How Google uses information from sites or apps that use our services
+              </a>
+              .
             </p>
           </section>
 
           <section>
-            <h2 className="text-2xl font-semibold text-foreground mb-4">5. Data Security</h2>
-            <p className="text-muted-foreground leading-relaxed">
-              We implement industry-standard security measures to protect your personal information, including encryption, secure servers, and regular security audits. However, no method of transmission over the Internet is 100% secure.
+            <h2 className="mb-4 text-2xl font-semibold text-foreground">5. Subprocessors & retention</h2>
+            <p className="leading-relaxed text-muted-foreground">
+              We process account and content data with Supabase (database, auth, storage). We may
+              use email providers for transactional or newsletter messages. Analytics vendors (for
+              example Google Analytics / GTM, Plausible) run only with analytics consent. Advertising
+              vendors (Google) run only when ads are enabled and marketing consent is granted.
+              Account data is retained while your account remains active. Contact and newsletter
+              records are retained until you request deletion or unsubscribe.
+            </p>
+            <p className="mt-4 leading-relaxed text-muted-foreground">
+              Export or delete your data via{" "}
+              <Link to="/download-my-data" className="text-primary hover:underline">
+                Download my data
+              </Link>{" "}
+              or email privacy@ladhaquest.com.
             </p>
           </section>
 
           <section>
-            <h2 className="text-2xl font-semibold text-foreground mb-4">6. Children's Privacy</h2>
-            <p className="text-muted-foreground leading-relaxed">
-              LadhaQuest is not intended for children under 13 years of age. We do not knowingly collect personal information from children under 13. If we discover that a child under 13 has provided us with personal information, we will delete it immediately.
+            <h2 className="mb-4 text-2xl font-semibold text-foreground">6. How we use data</h2>
+            <ul className="list-disc space-y-2 pl-5 text-muted-foreground">
+              <li>Operate recipes, pantry, meal planning, and cook tools</li>
+              <li>Improve reliability, safety, and content quality</li>
+              <li>Measure traffic (with consent)</li>
+              <li>Serve and measure advertising (with consent, when enabled)</li>
+              <li>Respond to support, corrections, and partnership requests</li>
+            </ul>
+            <p className="mt-4 leading-relaxed text-muted-foreground">
+              <strong className="text-foreground">We do not sell your personal data.</strong>
             </p>
           </section>
 
           <section>
-            <h2 className="text-2xl font-semibold text-foreground mb-4">7. Changes to This Policy</h2>
-            <p className="text-muted-foreground leading-relaxed">
-              We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page and updating the "Last Updated" date.
+            <h2 className="mb-4 text-2xl font-semibold text-foreground">7. GDPR / CCPA rights</h2>
+            <p className="leading-relaxed text-muted-foreground">
+              If you are in the EEA/UK or California, you may have rights to access, correct, delete,
+              restrict, port, or object to certain processing. Contact privacy@ladhaquest.com. You
+              may also manage cookie consent via Cookie Settings.
             </p>
           </section>
 
           <section>
-            <h2 className="text-2xl font-semibold text-foreground mb-4">8. Contact Us</h2>
-            <p className="text-muted-foreground leading-relaxed">
-              For any questions regarding this policy or to exercise your data rights, please contact us at:{" "}
+            <h2 className="mb-4 text-2xl font-semibold text-foreground">8. Children</h2>
+            <p className="leading-relaxed text-muted-foreground">
+              LadhaQuest is not directed to children under 13. We do not knowingly collect personal
+              information from children under 13. If we learn we have, we will delete it.
+            </p>
+          </section>
+
+          <section>
+            <h2 className="mb-4 text-2xl font-semibold text-foreground">9. Affiliate links</h2>
+            <p className="leading-relaxed text-muted-foreground">
+              Some retailer links may be affiliate links (`rel=&quot;sponsored&quot;`). Commissions do
+              not change prices you pay. See also our Terms of Service.
+            </p>
+          </section>
+
+          <section>
+            <h2 className="mb-4 text-2xl font-semibold text-foreground">10. Changes</h2>
+            <p className="leading-relaxed text-muted-foreground">
+              We may update this policy and will revise the &quot;Last Updated&quot; date above.
+            </p>
+          </section>
+
+          <section>
+            <h2 className="mb-4 text-2xl font-semibold text-foreground">11. Contact</h2>
+            <p className="leading-relaxed text-muted-foreground">
+              Privacy:{" "}
               <a href="mailto:privacy@ladhaquest.com" className="text-primary hover:underline">
                 privacy@ladhaquest.com
               </a>
+              . General:{" "}
+              <a href="mailto:hello@ladhaquest.com" className="text-primary hover:underline">
+                hello@ladhaquest.com
+              </a>
+              . Or use our{" "}
+              <Link to="/contact" className="text-primary hover:underline">
+                Contact
+              </Link>{" "}
+              form.
             </p>
           </section>
         </div>
+        <HubSeoContent path="/privacy-policy" hideHeading />
       </main>
-      
+
       <Footer />
     </div>
   );

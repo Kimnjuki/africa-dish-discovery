@@ -80,19 +80,14 @@ const PressKit = () => {
         <section className="mb-8">
           <h2 className="mb-3 text-xl font-semibold">Knowledge Panel &amp; entity claim</h2>
           <p className="mb-3 text-sm text-muted-foreground leading-relaxed">
-            Organization JSON-LD on every page exposes LadhaQuest as a brand entity with{" "}
-            <code className="text-xs">sameAs</code> links. Owned entity pages (
+            Organization structured data on every page describes LadhaQuest as a brand entity and
+            links to owned pages such as{" "}
             <Link to="/about" className="text-primary hover:underline">
-              /about
-            </Link>
-            ,{" "}
-            <Link to="/press" className="text-primary hover:underline">
-              /press
-            </Link>
-            ) are always included. After social profiles are claimed, set{" "}
-            <code className="text-xs">VITE_BRAND_SAME_AS</code> (see{" "}
-            <code className="text-xs">.env.example</code>) to Instagram, YouTube, X, LinkedIn, or
-            Wikipedia URLs so Google can merge the Knowledge Panel.
+              About
+            </Link>{" "}
+            and this press kit. As public social profiles are published, they are added to the
+            brand&apos;s sameAs entity graph so search engines can associate the Knowledge Panel
+            with consistent naming and contact details.
           </p>
           <ul className="list-disc space-y-2 pl-5 text-sm text-muted-foreground">
             <li>Keep NAP and boilerplate consistent across press, about, and social bios.</li>

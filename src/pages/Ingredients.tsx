@@ -362,7 +362,7 @@ const Ingredients = () => {
                       <p className="text-muted-foreground">
                         {searchTerm 
                           ? `No recipes found with "${searchTerm}" in ${category.name.toLowerCase()}.`
-                          : `We're working on adding more recipes with ${category.name.toLowerCase()}.`
+                          : `No recipes are listed in ${category.name.toLowerCase()} right now. Browse the recipe index or another ingredient category meanwhile.`
                         }
                       </p>
                     </div>

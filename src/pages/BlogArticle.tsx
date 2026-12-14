@@ -8,6 +8,7 @@ import { BlogImagePlaceholder } from "@/components/blog/BlogImagePlaceholder";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { blogPosts } from "@/data/blogPosts";
+import { AdSenseSlot } from "@/components/ads/AdSenseSlot";
 import { toast } from "sonner";
 
 const BlogArticle = () => {
@@ -268,6 +269,8 @@ const BlogArticle = () => {
                 {renderContent(post.content)}
               </div>
             </div>
+
+            <AdSenseSlot className="mx-auto mt-10 max-w-3xl" />
 
             {/* Tags */}
             <div className="mt-12 pt-8 border-t border-border">

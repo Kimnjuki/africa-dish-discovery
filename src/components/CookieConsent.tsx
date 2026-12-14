@@ -11,6 +11,10 @@ import {
 import { Switch } from "@/components/ui/switch";
 import { Label } from "@/components/ui/label";
 import { syncAnalyticsConsent } from "@/lib/analytics";
+import { syncAdSenseConsent } from "@/lib/adsense";
+
+/** Open Cookie Settings dialog without a full page reload. */
+export const OPEN_COOKIE_SETTINGS_EVENT = "lq:open-cookie-settings";
 
 interface CookiePreferences {
   necessary: boolean;
@@ -33,27 +37,43 @@ export const CookieConsent = () => {
   });
 
   useEffect(() => {
+    const openSettings = () => {
+      setShowBanner(false);
+      setShowSettings(true);
+    };
+    window.addEventListener(OPEN_COOKIE_SETTINGS_EVENT, openSettings);
+
     // Check if user has already made a choice
     const consent = localStorage.getItem(COOKIE_CONSENT_KEY);
     if (!consent) {
       // Show banner after a short delay for better UX
       const timer = setTimeout(() => setShowBanner(true), 1000);
-      return () => clearTimeout(timer);
-    } else {
-      // Load saved preferences and hydrate analytics tags if consented
-      const savedPreferences = localStorage.getItem(COOKIE_PREFERENCES_KEY);
-      if (savedPreferences) {
+      return () => {
+        clearTimeout(timer);
+        window.removeEventListener(OPEN_COOKIE_SETTINGS_EVENT, openSettings);
+      };
+    }
+
+    // Load saved preferences and hydrate analytics/ads tags if consented
+    const savedPreferences = localStorage.getItem(COOKIE_PREFERENCES_KEY);
+    if (savedPreferences) {
+      try {
         const prefs = JSON.parse(savedPreferences) as CookiePreferences;
         setPreferences(prefs);
         syncAnalyticsConsent(prefs.analytics === true);
+        syncAdSenseConsent(prefs.marketing === true);
+      } catch {
+        /* ignore bad prefs */
       }
     }
+    return () => window.removeEventListener(OPEN_COOKIE_SETTINGS_EVENT, openSettings);
   }, []);
 
   const saveConsent = (accepted: boolean, prefs: CookiePreferences) => {
     localStorage.setItem(COOKIE_CONSENT_KEY, accepted ? "accepted" : "rejected");
     localStorage.setItem(COOKIE_PREFERENCES_KEY, JSON.stringify(prefs));
     syncAnalyticsConsent(prefs.analytics === true);
+    syncAdSenseConsent(prefs.marketing === true);
     setShowBanner(false);
     setShowSettings(false);
   };
@@ -106,13 +126,17 @@ export const CookieConsent = () => {
                   We Value Your Privacy
                 </h3>
                 <p className="text-sm text-muted-foreground mb-4">
-                  We use cookies to enhance your browsing experience, serve personalized ads or content, 
-                  and analyze our traffic. By clicking "Accept All", you consent to our use of cookies. 
-                  Read our{" "}
+                  We use cookies for essential site features. With your consent we may also use
+                  analytics and advertising cookies (including Google AdSense when ads are enabled)
+                  and remember preferences. Read our{" "}
                   <a href="/privacy-policy" className="text-primary hover:underline">
                     Privacy Policy
                   </a>{" "}
-                  for more information.
+                  and{" "}
+                  <a href="/cookies" className="text-primary hover:underline">
+                    Cookie Policy
+                  </a>
+                  .
                 </p>
                 <div className="flex flex-wrap gap-3">
                   <Button onClick={handleAcceptAll}>
@@ -187,7 +211,8 @@ export const CookieConsent = () => {
               <div className="space-y-1">
                 <Label className="text-base font-medium">Marketing Cookies</Label>
                 <p className="text-sm text-muted-foreground">
-                  Used for advertising and tracking across websites (Google AdSense).
+                  Used for advertising (including Google AdSense) when ads are enabled on content
+                  pages. Off by default until you opt in.
                 </p>
               </div>
               <Switch 
@@ -224,7 +249,12 @@ export const CookieConsent = () => {
             For more details, see our{" "}
             <a href="/privacy-policy" className="text-primary hover:underline">
               Privacy Policy
+            </a>{" "}
+            and{" "}
+            <a href="/cookies" className="text-primary hover:underline">
+              Cookie Policy
             </a>
+            .
           </p>
         </DialogContent>
       </Dialog>
@@ -232,18 +262,17 @@ export const CookieConsent = () => {
   );
 };
 
-// Export a button component to open cookie settings from footer
+/** Open Cookie Settings from footer / policy pages without a full reload. */
 export const CookieSettingsButton = () => {
   const openSettings = () => {
-    // Remove consent to show banner again with settings
-    localStorage.removeItem(COOKIE_CONSENT_KEY);
-    window.location.reload();
+    window.dispatchEvent(new Event(OPEN_COOKIE_SETTINGS_EVENT));
   };
 
   return (
-    <button 
+    <button
+      type="button"
       onClick={openSettings}
-      className="text-sm text-muted-foreground hover:text-foreground transition-colors"
+      className="text-sm text-muted-foreground transition-colors hover:text-foreground"
     >
       Cookie Settings
     </button>

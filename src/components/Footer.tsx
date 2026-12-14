@@ -117,6 +117,9 @@ const Footer = () => {
               <Link to="/privacy-policy" className="block text-sm text-background/80 hover:text-primary transition-colors">
                 Privacy Policy
               </Link>
+              <Link to="/cookies" className="block text-sm text-background/80 hover:text-primary transition-colors">
+                Cookie Policy
+              </Link>
               <Link to="/terms-of-service" className="block text-sm text-background/80 hover:text-primary transition-colors">
                 Terms of Service
               </Link>
@@ -180,7 +183,7 @@ const Footer = () => {
 
           <div className="flex items-center gap-1 text-sm text-background/80">
             <MapPin className="w-3 h-3" />
-            <span>1,700+ Recipes • 54 African Countries</span>
+            <span>2,100+ Recipes • 54 African Countries</span>
           </div>
         </div>
       </div>

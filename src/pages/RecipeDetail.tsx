@@ -24,6 +24,8 @@ import { LocalNameToggle, usePreferLocalNames } from "@/components/recipe/LocalN
 import { RecipeProvenance } from "@/components/recipe/RecipeProvenance";
 import { SourceCitations } from "@/components/cultural/SourceCitations";
 import { RecipeReviews } from "@/components/RecipeReviews";
+import { AdSenseSlot } from "@/components/ads/AdSenseSlot";
+import { recipeAllowsAds } from "@/lib/adsenseEligibility";
 import { SaveButton } from "@/components/SaveButton";
 import { RecipeBoxSave } from "@/components/recipe/RecipeBoxSave";
 import type { StepMediaMap } from "@/lib/cookStepModel";
@@ -877,6 +879,11 @@ const RecipeDetail = () => {
                         <SourceCitations sources={recipe.history_sources} />
                       </CardContent>
                     </Card>
+                  )}
+
+                  {/* Ads only when publisher ID + marketing consent + quality gate pass. */}
+                  {!missing && recipeAllowsAds(recipe, { slug }) && (
+                    <AdSenseSlot className="mx-auto max-w-3xl" />
                   )}
 
                   {recipe.id && (

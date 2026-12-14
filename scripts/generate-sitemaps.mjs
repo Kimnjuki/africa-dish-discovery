@@ -369,6 +369,7 @@ const staticPages = [
   { path: "/contact", priority: "0.5", changefreq: "monthly" },
   // /install is a PWA utility surface — noindex, keep out of sitemaps
   { path: "/privacy-policy", priority: "0.3", changefreq: "yearly" },
+  { path: "/cookies", priority: "0.3", changefreq: "yearly" },
   { path: "/terms-of-service", priority: "0.3", changefreq: "yearly" },
   { path: "/academy", priority: "0.75", changefreq: "monthly" },
   { path: "/collections", priority: "0.8", changefreq: "weekly" },

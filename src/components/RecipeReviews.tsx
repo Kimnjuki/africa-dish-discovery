@@ -92,17 +92,24 @@ export const RecipeReviews = ({
         return;
       }
 
-      // Fallback if view empty
+      // Fallback if view empty — approved ratings only (UGC / AdSense policy).
       const { data: allReviews } = await supabase
         .from("recipe_reviews")
-        .select("rating")
+        .select("rating, moderation_status")
         .eq("recipe_id", recipeId);
 
-      if (allReviews && allReviews.length > 0) {
-        const avg = allReviews.reduce((sum, r) => sum + r.rating, 0) / allReviews.length;
+      const approved = (allReviews || []).filter((r) => {
+        const status = String(
+          (r as { moderation_status?: string | null }).moderation_status || "approved"
+        ).toLowerCase();
+        return status === "approved" || status === "";
+      });
+
+      if (approved.length > 0) {
+        const avg = approved.reduce((sum, r) => sum + r.rating, 0) / approved.length;
         setAverageRating(avg);
-        setTotalReviews(allReviews.length);
-        onSummaryChange?.({ average: avg, count: allReviews.length });
+        setTotalReviews(approved.length);
+        onSummaryChange?.({ average: avg, count: approved.length });
       } else {
         setAverageRating(0);
         setTotalReviews(0);
@@ -123,11 +130,20 @@ export const RecipeReviews = ({
           .select("*")
           .eq("recipe_id", recipeId)
           .order("created_at", { ascending: false })
-          .limit(50);
+          .limit(80);
 
         if (error) throw error;
 
-        const userIds = [...new Set((data || []).map((r) => r.user_id).filter(Boolean))];
+        // AdSense UGC policy: never show pending/rejected reviews publicly.
+        // The author's own pending review is handled via userReview form state.
+        const visible = (data || []).filter((review) => {
+          const status = String(
+            (review as { moderation_status?: string | null }).moderation_status || "approved"
+          ).toLowerCase();
+          return status === "approved" || status === "";
+        });
+
+        const userIds = [...new Set(visible.map((r) => r.user_id).filter(Boolean))];
         const nameById = new Map<string, string>();
         if (userIds.length) {
           const { data: profiles } = await supabase
@@ -139,7 +155,7 @@ export const RecipeReviews = ({
           }
         }
 
-        const reviewsWithProfiles = (data || []).map((review) => ({
+        const reviewsWithProfiles = visible.map((review) => ({
           ...review,
           profiles: { full_name: nameById.get(review.user_id) || "Anonymous" },
         }));

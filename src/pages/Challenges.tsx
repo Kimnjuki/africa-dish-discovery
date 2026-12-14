@@ -103,8 +103,23 @@ const Challenges = () => {
 
         {challenges.length === 0 ? (
           <Card>
-            <CardContent className="pt-6 text-sm text-muted-foreground">
-              No active challenges right now. Check back soon or keep cooking for passport stamps.
+            <CardContent className="space-y-4 pt-6 text-sm text-muted-foreground">
+              <p>
+                Seasonal challenge dates rotate through the year. While the next wave is being
+                scheduled, keep cooking featured African recipes and collect passport stamps — your
+                progress still counts toward future challenge badges.
+              </p>
+              <div className="flex flex-wrap gap-2">
+                <Button asChild size="sm">
+                  <Link to="/recipes">Browse recipes</Link>
+                </Button>
+                <Button asChild variant="outline" size="sm">
+                  <Link to="/passport">Open passport</Link>
+                </Button>
+                <Button asChild variant="outline" size="sm">
+                  <Link to="/country/nigeria">Nigeria guides</Link>
+                </Button>
+              </div>
             </CardContent>
           </Card>
         ) : (

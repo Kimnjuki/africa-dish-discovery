@@ -56,8 +56,8 @@ const About = () => {
                 </div>
                 <div className="bg-card p-6 rounded-xl border shadow-sm">
                   <BookOpen className="h-10 w-10 text-primary mb-4" />
-                  <h3 className="font-semibold text-foreground mb-2">1,700+ Recipes</h3>
-                  <p className="text-sm text-muted-foreground">Growing collection of dishes from Africa and beyond</p>
+                  <h3 className="font-semibold text-foreground mb-2">2,100+ Recipes</h3>
+                  <p className="text-sm text-muted-foreground">Growing collection focused on African cuisines</p>
                 </div>
                 <div className="bg-card p-6 rounded-xl border shadow-sm">
                   <Users className="h-10 w-10 text-primary mb-4" />
@@ -85,8 +85,9 @@ const About = () => {
                 </div>
                 <h3 className="text-xl font-semibold text-foreground mb-3">Authenticity</h3>
                 <p className="text-muted-foreground">
-                  Every recipe is researched and verified to ensure it represents true African 
-                  culinary traditions. We work with local chefs and food historians.
+                  We prioritize native dish names, country context, and practical method text.
+                  Where content is incomplete or rights-restricted, we noindex or rewrite it
+                  rather than pretend it is finished.
                 </p>
               </div>
               <div className="text-center">
@@ -117,13 +118,29 @@ const About = () => {
         <section className="py-16">
           <div className="container mx-auto px-6 max-w-3xl text-center">
             <h2 className="text-3xl font-bold text-foreground mb-6">Who builds LadhaQuest</h2>
+            <p className="text-muted-foreground leading-relaxed mb-4">
+              LadhaQuest is an independent recipe discovery project focused on African cuisines,
+              pantry intelligence, and cultural cooking stories. It is built and operated by a small
+              team; we expand contributors carefully as quality standards allow.
+            </p>
             <p className="text-muted-foreground leading-relaxed">
-              LadhaQuest is an independent recipe discovery project focused on African and world cuisines,
-              pantry intelligence, and cultural cooking stories. We are expanding the team as the platform grows.
-              For partnerships or press, reach us at{" "}
+              Contact:{" "}
               <a href="mailto:hello@ladhaquest.com" className="text-primary hover:underline">
                 hello@ladhaquest.com
-              </a>.
+              </a>
+              . Press:{" "}
+              <a href="/press" className="text-primary hover:underline">
+                Press kit
+              </a>
+              . Corrections:{" "}
+              <a href="/corrections" className="text-primary hover:underline">
+                Corrections
+              </a>
+              . Privacy:{" "}
+              <a href="mailto:privacy@ladhaquest.com" className="text-primary hover:underline">
+                privacy@ladhaquest.com
+              </a>
+              .
             </p>
           </div>
         </section>

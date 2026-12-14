@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T17:33:21.477Z",
+  "generatedAt": "2026-12-14T21:33:02.429Z",
   "site": "https://www.ladhaquest.com",
   "submitInBing": "https://www.ladhaquest.com/sitemap.xml",
   "submitInGsc": "https://www.ladhaquest.com/sitemap.xml",
@@ -15,11 +15,12 @@
     "cookbookRightsQuarantine": 1
   },
   "counts": {
-    "pages": 57,
+    "pages": 62,
+    "t36Collections": 4,
     "recipes": 1100,
     "recipeImages": 1100,
     "countries": 54,
     "blog": 12,
-    "totalUrls": 1223
+    "totalUrls": 1228
   }
 }

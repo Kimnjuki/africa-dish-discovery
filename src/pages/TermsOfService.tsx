@@ -1,9 +1,10 @@
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { PageMeta } from "@/components/seo/PageMeta";
+import { HubSeoContent } from "@/components/seo/HubSeoContent";
 
 const TermsOfService = () => {
-  const lastUpdated = "January 12, 2026";
+  const lastUpdated = "December 15, 2026";
 
   return (
     <div className="min-h-screen bg-background">
@@ -106,21 +107,39 @@ const TermsOfService = () => {
           </section>
 
           <section>
-            <h2 className="text-2xl font-semibold text-foreground mb-4">8. Limitation of Liability</h2>
+            <h2 className="text-2xl font-semibold text-foreground mb-4">8. Advertising &amp; affiliates</h2>
+            <p className="text-muted-foreground leading-relaxed">
+              LadhaQuest may display third-party advertisements (including Google AdSense) on content
+              pages. Ads are labeled as advertisements. You agree not to click ads fraudulently or
+              encourage others to do so. Some retailer links may be affiliate links and may earn us a
+              commission at no extra cost to you. Cookie and ad preferences are described in our{" "}
+              <a href="/privacy-policy" className="text-primary hover:underline">
+                Privacy Policy
+              </a>{" "}
+              and{" "}
+              <a href="/cookies" className="text-primary hover:underline">
+                Cookie Policy
+              </a>
+              .
+            </p>
+          </section>
+
+          <section>
+            <h2 className="text-2xl font-semibold text-foreground mb-4">9. Limitation of Liability</h2>
             <p className="text-muted-foreground leading-relaxed">
               LadhaQuest is provided "as is" without warranties of any kind. We are not liable for any indirect, incidental, special, or consequential damages arising from your use of the Service.
             </p>
           </section>
 
           <section>
-            <h2 className="text-2xl font-semibold text-foreground mb-4">9. Changes to Terms</h2>
+            <h2 className="text-2xl font-semibold text-foreground mb-4">10. Changes to Terms</h2>
             <p className="text-muted-foreground leading-relaxed">
               We reserve the right to modify these Terms at any time. We will notify users of significant changes by posting an announcement on the site. Continued use of the Service after changes constitutes acceptance of the new Terms.
             </p>
           </section>
 
           <section>
-            <h2 className="text-2xl font-semibold text-foreground mb-4">10. Governing Law</h2>
+            <h2 className="text-2xl font-semibold text-foreground mb-4">11. Governing Law</h2>
             <p className="text-muted-foreground leading-relaxed">
               These Terms shall be governed by and construed in accordance with applicable laws of the operator's jurisdiction once the LadhaQuest business entity and registered address are published. Until then, disputes will be handled in good faith via{" "}
               <a href="mailto:legal@ladhaquest.com" className="text-primary hover:underline">
@@ -131,7 +150,7 @@ const TermsOfService = () => {
           </section>
 
           <section>
-            <h2 className="text-2xl font-semibold text-foreground mb-4">11. Contact Information</h2>
+            <h2 className="text-2xl font-semibold text-foreground mb-4">12. Contact Information</h2>
             <p className="text-muted-foreground leading-relaxed">
               For questions about these Terms, please contact us at:{" "}
               <a href="mailto:legal@ladhaquest.com" className="text-primary hover:underline">
@@ -141,6 +160,7 @@ const TermsOfService = () => {
             </p>
           </section>
         </div>
+        <HubSeoContent path="/terms-of-service" hideHeading />
       </main>
       
       <Footer />

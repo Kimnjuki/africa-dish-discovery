@@ -43,7 +43,7 @@ export const HUB_SEO_CONTENT = {
       {
         heading: "What we build",
         paragraphs: [
-          "The platform combines a growing African recipe catalog with pantry intelligence, meal planning, offline packs, and an encyclopedia of dishes. We research authenticity signals such as country attribution, cultural history, and native names so cooks can trust what they are making.",
+          "The platform combines a growing African recipe catalog with pantry intelligence, meal planning, offline packs, and an encyclopedia of dishes. We prioritize native dish names, country attribution, and practical method text. Where content is incomplete or rights-restricted, we noindex or rewrite it rather than pretend it is finished.",
           "Our goal is not just more recipes. It is better cooking outcomes for African food: clearer methods, safer fermented dishes, island and mainland coverage, and tools that work on mobile-first connections.",
         ],
         links: [
@@ -53,10 +53,110 @@ export const HUB_SEO_CONTENT = {
         ],
       },
       {
+        heading: "Who builds LadhaQuest",
+        paragraphs: [
+          "LadhaQuest is an independent recipe discovery project focused on African cuisines, pantry intelligence, and cultural cooking stories. It is built and operated by a small team; we expand contributors carefully as quality standards allow.",
+          "Contact hello@ladhaquest.com for partnerships or product questions. Press details live on the press kit. Corrections and cultural accuracy notes are welcome via the corrections page or contact form. Privacy requests go to privacy@ladhaquest.com.",
+        ],
+        links: [
+          { href: "/press", label: "Press kit" },
+          { href: "/corrections", label: "Corrections" },
+          { href: "/privacy-policy", label: "Privacy Policy" },
+          { href: "/cookies", label: "Cookie Policy" },
+        ],
+      },
+      {
         heading: "Who LadhaQuest is for",
         paragraphs: [
           "Home cooks learning African cuisine for the first time, diaspora families preserving taste memory, creators documenting regional food, and travelers who want accurate recipes after a trip. Whether you need Liberian jollof, Cape Verdean cachupa, or Ethiopian injera, LadhaQuest is built to guide the cook step by step.",
-          "We also support cooks who already know the dish but need a reliable checklist — timings, servings, substitutions, and related recipes from the same country or region — so weeknight cooking stays practical. Explore the atlas, country guides, and recipe index to see how the mission shows up in every dish page.",
+          "We also support cooks who already know the dish but need a reliable checklist — timings, servings, substitutions, and related recipes from the same country or region — so weeknight cooking stays practical.",
+        ],
+      },
+    ],
+  },
+  "/privacy-policy": {
+    h1: "Privacy Policy",
+    intro:
+      "This Privacy Policy explains how LadhaQuest (https://www.ladhaquest.com) collects, uses, and protects personal information when you browse recipes, create an account, use pantry or meal-planning tools, or contact us. Last updated December 15, 2026. Primary contacts: hello@ladhaquest.com and privacy@ladhaquest.com.",
+    sections: [
+      {
+        heading: "Information we collect",
+        paragraphs: [
+          "We collect information you provide directly — such as account email and name, contact-form messages, newsletter signup, pantry items, meal plans, and recipe reviews you submit. We also collect technical data needed to operate the site, including device and browser information, approximate location if you allow it, and cookie identifiers described in our Cookie Policy.",
+          "Recipe interaction data (saves, cook mode progress, ratings) helps personalize your experience and improve content quality. We do not sell your personal data.",
+        ],
+      },
+      {
+        heading: "Cookies, analytics, and advertising",
+        paragraphs: [
+          "Essential cookies support sign-in, security, and remembering your cookie choices. Optional analytics cookies (for example Google Analytics or GTM and Plausible) run only after you enable Analytics in Cookie Settings. Marketing cookies may be used for advertising, including Google AdSense, when ads are enabled on content pages and you opt in.",
+          "Third-party vendors, including Google, use cookies to serve ads based on a user's prior visits to this website or other websites. Google's use of advertising cookies enables it and its partners to serve ads based on visits to this site and/or other sites on the Internet. You may opt out of personalized advertising at Google Ads Settings (https://www.google.com/settings/ads) or www.aboutads.info. You can also reject Marketing cookies in Cookie Settings.",
+          "Learn how Google uses data from partner sites at https://policies.google.com/technologies/partner-sites. Full cookie categories are described on /cookies.",
+        ],
+        links: [
+          { href: "/cookies", label: "Cookie Policy" },
+          { href: "/contact", label: "Contact us" },
+          { href: "/download-my-data", label: "Download my data" },
+        ],
+      },
+      {
+        heading: "Subprocessors, retention, and your rights",
+        paragraphs: [
+          "We process account and content data with Supabase (database, authentication, storage). We may use email providers for transactional or newsletter messages. Account data is retained while your account remains active. Contact and newsletter records are retained until you request deletion or unsubscribe.",
+          "If you are in the EEA/UK or California, you may have rights to access, correct, delete, restrict, port, or object to certain processing. Email privacy@ladhaquest.com or use Download my data. Formal company registration details will be published here when available; until then email is the official channel for privacy notices.",
+        ],
+      },
+    ],
+  },
+  "/cookies": {
+    h1: "Cookie Policy",
+    intro:
+      "This Cookie Policy explains how LadhaQuest uses cookies and similar technologies for essential features, analytics, personalization, and advertising (including Google AdSense when enabled). Last updated December 15, 2026. Related: Privacy Policy at /privacy-policy.",
+    sections: [
+      {
+        heading: "Cookie categories",
+        paragraphs: [
+          "Necessary cookies are required for authentication, security, load balancing, and storing your cookie preferences. They cannot be turned off if you want the site to work normally. Analytics cookies help us understand traffic and feature usage only after you opt in. Personalization cookies remember optional preferences such as units or onboarding state. Marketing cookies support advertising measurement and delivery when ads are enabled.",
+          "When advertising is active and you enable Marketing cookies, third-party vendors including Google may use cookies to serve ads based on your prior visits to this site and/or other sites. Google's advertising cookies enable Google and its partners to serve ads based on those visits. Opt out of personalized ads via Google Ads Settings or www.aboutads.info, or reject Marketing cookies in Cookie Settings.",
+          "We do not load advertising scripts unless Marketing consent is granted (where consent mode applies). Rejecting Marketing cookies does not remove essential site features. Analytics remains separate so you can allow measurement without personalized ads.",
+        ],
+        links: [
+          { href: "/privacy-policy", label: "Privacy Policy" },
+          { href: "/terms-of-service", label: "Terms of Service" },
+          { href: "/contact", label: "Contact" },
+        ],
+      },
+      {
+        heading: "How to manage cookies",
+        paragraphs: [
+          "Use Cookie Settings in the site footer to accept, reject, or customize categories. You can also control cookies in your browser. Blocking necessary cookies may break sign-in and some tools. Questions: privacy@ladhaquest.com.",
+          "If you clear site data, the consent banner may appear again so you can make a fresh choice. For more on how Google uses information from partner sites, see Google's partner-sites policy linked from our Privacy Policy.",
+        ],
+      },
+    ],
+  },
+  "/terms-of-service": {
+    h1: "Terms of Service",
+    intro:
+      "These Terms of Service govern your use of LadhaQuest. By accessing the site you agree to these terms. Last updated December 15, 2026. Questions: legal@ladhaquest.com.",
+    sections: [
+      {
+        heading: "Using the service",
+        paragraphs: [
+          "LadhaQuest provides African recipes, pantry tools, meal planning, cultural context, and related features. You are responsible for account security if you register. Do not use the service for unlawful purposes, scrape content without permission, or interfere with the platform.",
+          "User content such as reviews and submissions must be lawful and non-infringing. You grant LadhaQuest a license to display content you submit. Reviews with photos or long text may be held for moderation before they appear publicly.",
+        ],
+      },
+      {
+        heading: "Advertising, affiliates, and disclaimers",
+        paragraphs: [
+          "LadhaQuest may display third-party advertisements, including Google AdSense, on content pages. Ads are labeled as advertisements. Do not click ads fraudulently or encourage others to do so. Some retailer links may be affiliate links and may earn a commission at no extra cost to you. Cookie preferences are described in the Privacy Policy and Cookie Policy.",
+          "Recipes are informational. We are not responsible for allergic reactions, improper food safety practices, or substitution outcomes. Always use judgment and consult professionals for dietary concerns. Company registration details will be published when available; until then contact legal@ladhaquest.com.",
+        ],
+        links: [
+          { href: "/privacy-policy", label: "Privacy Policy" },
+          { href: "/cookies", label: "Cookie Policy" },
+          { href: "/contact", label: "Contact" },
         ],
       },
     ],

@@ -37,6 +37,7 @@ const SharedMealPlan = lazy(() => import("./pages/SharedMealPlan"));
 const Install = lazy(() => import("./pages/Install"));
 const OfflineRecipes = lazy(() => import("./pages/OfflineRecipes"));
 const PrivacyPolicy = lazy(() => import("./pages/PrivacyPolicy"));
+const CookiePolicy = lazy(() => import("./pages/CookiePolicy"));
 const TermsOfService = lazy(() => import("./pages/TermsOfService"));
 const About = lazy(() => import("./pages/About"));
 const Contact = lazy(() => import("./pages/Contact"));
@@ -141,6 +142,7 @@ const App = () => (
               <Route path="/install" element={<Install />} />
               <Route path="/offline-recipes" element={<OfflineRecipes />} />
               <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+              <Route path="/cookies" element={<CookiePolicy />} />
               <Route path="/terms-of-service" element={<TermsOfService />} />
               <Route path="/about" element={<About />} />
               <Route path="/contact" element={<Contact />} />
