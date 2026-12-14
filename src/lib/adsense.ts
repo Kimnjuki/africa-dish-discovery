@@ -1,20 +1,23 @@
 /**
- * Consent-gated Google AdSense loader.
- * Ads never load unless:
- *  1) VITE_ADSENSE_CLIENT (ca-pub-…) is configured
- *  2) Cookie preferences.marketing === true
- *  3) The page is allowed to show ads (content pages, not legal/auth/admin)
+ * Google AdSense helpers.
+ * - Client script is also in index.html for site verification.
+ * - Manual ad units only push when marketing consent is on and the page is allowed.
+ * - Without marketing consent we request non-personalized ads (NPA).
  */
 
 const COOKIE_PREFERENCES_KEY = "ladhaquest_cookie_preferences";
 const SCRIPT_ID = "lq-adsense-script";
+
+/** Public publisher client (safe to ship in HTML). Override with VITE_ADSENSE_CLIENT. */
+export const DEFAULT_ADSENSE_CLIENT = "ca-pub-1213461321881454";
+export const DEFAULT_ADSENSE_PUBLISHER_ID = "pub-1213461321881454";
 
 export function getAdSenseClient(): string | null {
   const raw =
     typeof import.meta !== "undefined"
       ? (import.meta as { env?: { VITE_ADSENSE_CLIENT?: string } }).env?.VITE_ADSENSE_CLIENT
       : undefined;
-  const client = String(raw || "").trim();
+  const client = String(raw || DEFAULT_ADSENSE_CLIENT).trim();
   if (!/^ca-pub-\d{10,20}$/i.test(client)) return null;
   return client;
 }
@@ -52,11 +55,8 @@ export function isAdBlockedPath(pathname: string): boolean {
   return false;
 }
 
-export function syncAdSenseConsent(marketingEnabled: boolean): void {
-  const client = getAdSenseClient();
-  if (!client || !marketingEnabled) {
-    const el = document.getElementById(SCRIPT_ID);
-    if (el) el.remove();
+function ensureAdSenseScript(client: string): void {
+  if (document.querySelector(`script[src*="adsbygoogle.js"][src*="${client}"]`)) {
     return;
   }
   if (document.getElementById(SCRIPT_ID)) return;
@@ -66,6 +66,25 @@ export function syncAdSenseConsent(marketingEnabled: boolean): void {
   s.src = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${encodeURIComponent(client)}`;
   s.crossOrigin = "anonymous";
   document.head.appendChild(s);
+}
+
+/**
+ * Keep the AdSense client script available for verification.
+ * Toggle personalized vs non-personalized based on marketing consent.
+ */
+export function syncAdSenseConsent(marketingEnabled: boolean): void {
+  const client = getAdSenseClient();
+  if (!client) return;
+  ensureAdSenseScript(client);
+  try {
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    const w = window as any;
+    w.adsbygoogle = w.adsbygoogle || [];
+    // 1 = non-personalized when marketing declined / not yet chosen
+    w.adsbygoogle.requestNonPersonalizedAds = marketingEnabled ? 0 : 1;
+  } catch {
+    /* ignore */
+  }
 }
 
 export function pushAdSlot(): void {

@@ -1,5 +1,3 @@
 # LadhaQuest ads.txt (IAB Authorized Digital Sellers)
 # https://www.ladhaquest.com/ads.txt
-#
-# After AdSense approval, set VITE_ADSENSE_PUBLISHER_ID=pub-XXXXXXXX and re-run this script.
-# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+google.com, pub-1213461321881454, DIRECT, f08c47fec0942fa0
