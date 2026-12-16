@@ -19,6 +19,249 @@ import { canonicalRecipeSlug, recipeStorageSlug } from "./recipeSlugAliases.mjs"
 
 /** @type {Record<string, RecipeEnrichment>} */
 export const RECIPE_SEO_ENRICHMENT = {
+  // --- Bing AI citations + GSC Generative AI Features winners (Dec 2026) ---
+  "chakery-senegal": {
+    dishSlug: "chakery-senegal",
+    keyPhrases: [
+      "chakery recipe",
+      "degue senegal",
+      "thiakry dessert",
+      "Senegalese millet couscous dessert",
+      "how to make chakery",
+    ],
+    faqs: [
+      {
+        q: "What is chakery (degue)?",
+        a: "Chakery (also spelled thiakry or called degue) is a Senegalese dessert of steamed millet couscous folded into sweet cream, yogurt, condensed milk, vanilla, and raisins. It is served cold at celebrations in Dakar and across the Senegalese diaspora.",
+      },
+      {
+        q: "Is chakery the same as degue?",
+        a: "Yes—degue is a widely used name for the same millet-couscous-and-cream dessert. Chakery/thiakry refers to the steamed millet pearls; the finished sweet bowl is what many cooks call degue.",
+      },
+      {
+        q: "How do you make chakery at home?",
+        a: "Steam thiakry until soft, cool it, then fold into a sweet dairy base (cream, yogurt, condensed milk) with vanilla, sugar, raisins, and nutmeg. Chill for several hours so the grains absorb the cream.",
+      },
+      {
+        q: "What can I use if I cannot find thiakry millet?",
+        a: "Look for “thiakry,” “couscous de mil,” or millet couscous in African or French markets. In a pinch, fine millet couscous or small pearl couscous can stand in, though traditional millet flavor is best.",
+      },
+    ],
+    internalLinks: [
+      { href: "/recipe/chakery-senegal", label: "Chakery (degue)" },
+      { href: "/country/senegal", label: "Senegalese recipes" },
+      { href: "/senegalese-recipes", label: "Senegal recipe hub" },
+      { href: "/recipe/thiebou-yapp-senegal", label: "Thiebou yapp" },
+      { href: "/recipe/cafe-touba-senegal", label: "Café Touba" },
+      { href: "/recipe/bissap-juice-senegal", label: "Bissap" },
+      { href: "/atlas", label: "African food atlas" },
+    ],
+  },
+  "fufu-drc": {
+    dishSlug: "fufu-drc",
+    keyPhrases: ["fufu drc", "Congolese fufu", "how to make fufu", "cassava swallow DRC"],
+    faqs: [
+      {
+        q: "What is fufu in the DRC?",
+        a: "In the Democratic Republic of the Congo, fufu is a smooth cassava (and sometimes maize) swallow—a soft dough scooped by hand and eaten with soups and stews such as pondu or fish sauces.",
+      },
+      {
+        q: "How do you make Congolese fufu?",
+        a: "Cook cassava flour (or a cassava–maize mix) with water into a stiff dough, stirring vigorously until smooth and stretchy. Serve immediately with a saucy stew.",
+      },
+      {
+        q: "What do you eat with DRC fufu?",
+        a: "Classic partners include cassava-leaf stews (pondu/saka-saka), peanut sauces, grilled or stewed fish, and spicy tomato-based sauces.",
+      },
+      {
+        q: "Is Congolese fufu the same as West African fufu?",
+        a: "They share the swallow idea but differ by starch and method. West African fufu is often pounded yam, plantain, or cassava; Congolese home fufu is commonly a stirred cassava flour dough.",
+      },
+    ],
+    internalLinks: [
+      { href: "/recipe/fufu-drc", label: "Congolese fufu" },
+      { href: "/guides/ugali-vs-fufu", label: "Ugali vs fufu guide" },
+      { href: "/recipe/saka-saka-drc", label: "Saka-saka (pondu)" },
+      { href: "/recipe/kwanga-drc", label: "Kwanga" },
+      { href: "/country/democratic-republic-of-the-congo", label: "DRC recipes" },
+      { href: "/atlas", label: "African food atlas" },
+    ],
+  },
+  "mielie-bread-south-africa": {
+    dishSlug: "mielie-bread-south-africa",
+    keyPhrases: ["mielie bread", "South African mealie bread", "mieliebrood recipe"],
+    faqs: [
+      {
+        q: "What is mielie bread?",
+        a: "Mielie bread (mealie bread) is a moist South African loaf made with sweetcorn or maize, often baked for braais and family meals.",
+      },
+      {
+        q: "Is mielie bread the same as cornbread?",
+        a: "It is related to cornbread but usually sweeter and more cake-like from creamed corn or mealies, following South African braai-side tradition.",
+      },
+      {
+        q: "What do you serve with mielie bread?",
+        a: "Serve warm with butter, alongside braai meats, stews, or soups. It is a classic braai side in South Africa and Namibia.",
+      },
+    ],
+    internalLinks: [
+      { href: "/recipe/mielie-bread-south-africa", label: "Mielie bread" },
+      { href: "/recipe/braai-south-africa", label: "Braai" },
+      { href: "/recipe/dombolo-steamed-south-africa", label: "Dombolo" },
+      { href: "/recipe/potbrood-namibia", label: "Potbrood" },
+      { href: "/country/south-africa", label: "South African recipes" },
+      { href: "/south-african-recipes", label: "South Africa hub" },
+    ],
+  },
+  "to-burkina-faso": {
+    dishSlug: "to-burkina-faso",
+    keyPhrases: ["tô burkina", "to burkina faso", "sorghum tô", "how to make tô"],
+    faqs: [
+      {
+        q: "What is tô (to) in Burkina Faso?",
+        a: "Tô (often written to) is Burkina Faso’s staple swallow—a firm porridge made from millet, sorghum, or maize flour, eaten with vegetable or meat sauces.",
+      },
+      {
+        q: "How do you eat tô?",
+        a: "Pinch soft pieces with clean hands and dip into sauces such as sauce gombo, peanut sauce, or leafy stews. It is the daily starch across much of Burkina Faso.",
+      },
+      {
+        q: "Is tô the same as fufu or ugali?",
+        a: "All are swallows, but tô is typically West African millet/sorghum-based; ugali is East/Southern African maize; fufu varies by region and starch.",
+      },
+    ],
+    internalLinks: [
+      { href: "/recipe/to-burkina-faso", label: "Tô (Burkina Faso)" },
+      { href: "/recipe/poulet-bicyclette-burkina-faso", label: "Poulet bicyclette" },
+      { href: "/recipe/sauce-gombo-burkina-faso", label: "Sauce gombo" },
+      { href: "/guides/ugali-vs-fufu", label: "Ugali vs fufu" },
+      { href: "/country/burkina-faso", label: "Burkina Faso recipes" },
+      { href: "/west-african-recipes", label: "West African recipes" },
+    ],
+  },
+  "braai-south-africa": {
+    dishSlug: "braai-south-africa",
+    keyPhrases: ["what is a braai", "South African braai", "braai recipe", "how to braai"],
+    faqs: [
+      {
+        q: "What is a braai?",
+        a: "A braai is South Africa’s charcoal or wood grill cookout—more than a barbecue. It is a social ritual with meat, sides like pap or mielie bread, and long fire-side conversation.",
+      },
+      {
+        q: "What foods are typical at a braai?",
+        a: "Boerewors, steaks, chicken, lamb chops, and sometimes fish, with sides such as pap, chakalaka, potato salad, and mielie bread.",
+      },
+      {
+        q: "Is braai the same as barbecue?",
+        a: "Related, but braai culture emphasizes wood/charcoal fire, specific cuts and sausages, and gathering as the main event—not just the cooking method.",
+      },
+    ],
+    internalLinks: [
+      { href: "/recipe/braai-south-africa", label: "Braai" },
+      { href: "/recipe/mielie-bread-south-africa", label: "Mielie bread" },
+      { href: "/recipe/bobotie-south-africa", label: "Bobotie" },
+      { href: "/recipe/potbrood-namibia", label: "Potbrood" },
+      { href: "/country/south-africa", label: "South African recipes" },
+      { href: "/south-african-recipes", label: "South Africa hub" },
+    ],
+  },
+  "prego-no-pao-mozambique": {
+    dishSlug: "prego-no-pao-mozambique",
+    keyPhrases: ["prego no pão", "Mozambique steak roll", "prego sandwich"],
+    faqs: [
+      {
+        q: "What is prego no pão?",
+        a: "Prego no pão is a Mozambican (and Portuguese-influenced) garlicky steak sandwich—thin beef in a soft roll, often with spicy sauce.",
+      },
+      {
+        q: "How do you make prego sauce?",
+        a: "Crush garlic with oil, vinegar or wine, chili, and salt into a punchy marinade/sauce for the steak and the bread.",
+      },
+      {
+        q: "What bread is used for prego?",
+        a: "A soft Portuguese-style roll is traditional. Any soft white roll that can soak juices without falling apart works at home.",
+      },
+    ],
+    internalLinks: [
+      { href: "/recipe/prego-no-pao-mozambique", label: "Prego no pão" },
+      { href: "/recipe/piri-piri-chicken-maputo", label: "Piri-piri chicken" },
+      { href: "/country/mozambique", label: "Mozambique recipes" },
+      { href: "/atlas", label: "African food atlas" },
+    ],
+  },
+  "hoenderpastei-south-africa": {
+    dishSlug: "hoenderpastei-south-africa",
+    keyPhrases: ["hoenderpastei", "South African chicken pie", "Afrikaans chicken pie"],
+    faqs: [
+      {
+        q: "What is hoenderpastei?",
+        a: "Hoenderpastei is a South African chicken pie—creamy chicken filling under pastry, a classic Afrikaans comfort bake for Sundays and potlucks.",
+      },
+      {
+        q: "How is hoenderpastei different from British chicken pie?",
+        a: "The idea is similar, but South African versions often use local seasoning, creamy white sauce, and family pastry traditions from Afrikaans kitchens.",
+      },
+      {
+        q: "Can I freeze hoenderpastei?",
+        a: "Yes—freeze baked or unbaked pie well wrapped. Reheat until the center is steaming hot.",
+      },
+    ],
+    internalLinks: [
+      { href: "/recipe/hoenderpastei-south-africa", label: "Hoenderpastei" },
+      { href: "/recipe/bobotie-south-africa", label: "Bobotie" },
+      { href: "/recipe/dombolo-steamed-south-africa", label: "Dombolo" },
+      { href: "/country/south-africa", label: "South African recipes" },
+    ],
+  },
+  "bananes-au-four-gabon": {
+    dishSlug: "bananes-au-four-gabon",
+    keyPhrases: ["bananes au four", "Gabon baked bananas", "plantain dessert Gabon"],
+    faqs: [
+      {
+        q: "What are bananes au four?",
+        a: "Bananes au four are Gabonese oven-baked bananas or plantains, often sweetened and served as a simple dessert or side.",
+      },
+      {
+        q: "Do I use sweet bananas or plantains?",
+        a: "Recipes vary—ripe plantains hold up better in the oven; sweet bananas give a softer, dessert-like result. Follow the recipe’s produce note.",
+      },
+      {
+        q: "What do you serve with bananes au four?",
+        a: "Serve warm on their own, with cream, or beside savory Gabonese stews when using less-sweet plantains.",
+      },
+    ],
+    internalLinks: [
+      { href: "/recipe/bananes-au-four-gabon", label: "Bananes au four" },
+      { href: "/recipe/feuilles-de-manioc-gabon-gabon", label: "Feuilles de manioc" },
+      { href: "/country/gabon", label: "Gabonese recipes" },
+      { href: "/atlas", label: "African food atlas" },
+    ],
+  },
+  "ziri-zouna": {
+    dishSlug: "ziri-zouna",
+    keyPhrases: ["ziri zouna", "Algerian lamb stew", "Kabyle spring stew"],
+    faqs: [
+      {
+        q: "What is ziri zouna?",
+        a: "Ziri zouna is a Kabyle Algerian spring lamb stew with artichokes and fava beans—named in connection with Amazigh culinary heritage of the mountains.",
+      },
+      {
+        q: "When is ziri zouna cooked?",
+        a: "It is associated with spring, when fava beans and artichokes are young and tender.",
+      },
+      {
+        q: "What do you serve with ziri zouna?",
+        a: "Serve with bread to soak the broth, or light couscous depending on family tradition.",
+      },
+    ],
+    internalLinks: [
+      { href: "/recipe/ziri-zouna", label: "Ziri zouna" },
+      { href: "/recipe/chakchouka-algeria", label: "Chakchouka" },
+      { href: "/country/algeria", label: "Algerian recipes" },
+      { href: "/atlas", label: "African food atlas" },
+    ],
+  },
+
   injera: {
     dishSlug: "injera",
     keyPhrases: ["Ethiopian flatbread", "teff injera recipe", "how to make injera"],

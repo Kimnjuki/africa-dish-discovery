@@ -218,14 +218,9 @@ export const RECIPE_SEO_OVERRIDES = {
       "Nigerian pepe (pepper) soup: spicy aromatic broth with meat or fish. Ingredients, spice mix, and method.",
   },
   "prego-no-pão-mozambique": {
-    title: "Prego no Pão Recipe — Mozambique Steak Roll",
+    title: "Prego no Pão Recipe — Mozambican Steak Roll",
     description:
-      "Mozambican prego no pão: garlicky steak sandwich. Marinade, roll assembly, and Portuguese-African tips.",
-  },
-  "prego-no-pao-mozambique": {
-    title: "Prego no Pão Recipe — Mozambique Steak Roll",
-    description:
-      "Mozambican prego no pão: garlicky steak sandwich. Marinade, roll assembly, and Portuguese-African tips.",
+      "Mozambique prego no pão: garlicky steak in a soft roll. Marinade, sauce, and assembly for the classic Maputo sandwich.",
   },
   "koba-akondro-madagascar": {
     title: "Koba Akondro Recipe — Madagascar | LadhaQuest",
@@ -289,9 +284,9 @@ export const RECIPE_SEO_OVERRIDES = {
       "How to make Nigerian pepper soup: aromatic spicy broth with meat or fish. Ingredients, spice blend, and tips.",
   },
   "fufu-drc": {
-    title: "Fufu Recipe — Congolese Cassava Swallow",
+    title: "How to Make Fufu (DRC) — Congolese Cassava",
     description:
-      "How to make Congolese fufu: pounded or dough-style cassava swallow for soups and stews. Method and texture tips.",
+      "Congolese fufu from the DRC: how to make cassava swallow for soups and stews. Ingredients, dough method, and texture tips.",
   },
   "attieke-ci": {
     title: "Attiéké Recipe — Ivorian Cassava Couscous",
@@ -304,21 +299,68 @@ export const RECIPE_SEO_OVERRIDES = {
       "Nigerian moi moi (moin moin): steamed bean pudding with peppers and spices. Wrap method and serving ideas.",
   },
 
+  // --- Bing AI #1 cited page + GSC Generative AI CTR winners (Dec 2026) ---
+  "chakery-senegal": {
+    title: "Chakery (Degue) Recipe — Senegalese Dessert",
+    description:
+      "How to make Senegalese chakery (degue/thiakry): millet couscous in sweet cream with vanilla and raisins. Steps, tips, and chill time.",
+  },
+  "mielie-bread-south-africa": {
+    title: "Mielie Bread Recipe — South African Mealie Loaf",
+    description:
+      "How to bake South African mielie (mealie) bread with sweetcorn. Moist braai-side loaf method, ingredients, and serving ideas.",
+  },
+  "to-burkina-faso": {
+    title: "How to Make Tô — Burkina Faso Millet Swallow",
+    description:
+      "What tô (to) is in Burkina Faso: firm millet or sorghum swallow with sauce. Ingredients, stirring method, and how to eat it.",
+  },
+  "braai-south-africa": {
+    title: "What Is a Braai? South African Grill Guide",
+    description:
+      "Braai explained: South Africa’s wood-fire cookout culture, typical meats and sides, and how a braai differs from a plain barbecue.",
+  },
+  "prego-no-pao-mozambique": {
+    title: "Prego no Pão Recipe — Mozambican Steak Roll",
+    description:
+      "Mozambique prego no pão: garlicky steak in a soft roll. Marinade, sauce, and assembly for the classic Maputo sandwich.",
+  },
+  "hoenderpastei-south-africa": {
+    title: "Hoenderpastei Recipe — South African Chicken Pie",
+    description:
+      "Afrikaans hoenderpastei (chicken pie): creamy filling and pastry. Ingredients, bake method, and make-ahead tips.",
+  },
+  "bananes-au-four-gabon": {
+    title: "Bananes au Four Recipe — Gabon Baked Bananas",
+    description:
+      "Gabonese bananes au four: oven-baked bananas or plantains. Simple dessert method and what to serve with them.",
+  },
+  "ziri-zouna": {
+    title: "Ziri Zouna Recipe — Algerian Spring Lamb Stew",
+    description:
+      "Kabyle ziri zouna: lamb with artichokes and fava beans. Spring stew ingredients, simmer method, and bread pairing.",
+  },
+  boulou: {
+    title: "Boulou Recipe — Algerian Semolina Porridge",
+    description:
+      "How to make Algerian boulou: milk-and-semolina porridge. Stove method, sweetness tips, and when families serve it.",
+  },
+
   // --- Bing Webmaster long-tail pack (impressions, 0% CTR; Dec 2026) ---
   "baasto-somalia": {
-    title: "Baasto Recipe — Somali Pasta with Sauce",
+    title: "Somali Baasto Recipe — Pasta with Sauce",
     description:
-      "How to make Somali baasto: pasta tossed in spiced tomato-meat sauce. Ingredients, method, and East African serving tips.",
+      "Somali baasto food: pasta in spiced tomato-meat sauce. How to make it at home with ingredients, method, and serving tips.",
   },
   "ranonpango-madagascar": {
-    title: "Ranon'ampango Recipe — Madagascar Burnt-Rice Drink",
+    title: "Ranon'ampango Drink Recipe — Madagascar",
     description:
-      "Traditional Malagasy ranon'ampango (ranonpango): toasted-rice water drink. How to brew it and when Malagasy cooks serve it.",
+      "What ranon'ampango (ranonpango) is: Malagasy burnt-rice water drink. How to brew the traditional toasted-rice tea.",
   },
   "poulet-bicyclette-burkina-faso": {
-    title: "Poulet Bicyclette Recipe — Burkina Faso",
+    title: "Poulet Bicyclette (Bicycle Chicken) — Burkina",
     description:
-      "Burkinabé poulet bicyclette: free-range grilled chicken with spicy seasoning. Ingredients, grill method, and sides.",
+      "Burkina Faso poulet bicyclette (byciclette / bicycle chicken): grilled free-range chicken. Seasoning, method, and sides.",
   },
   "sopa-de-pescado-bata-equatorial-guinea": {
     title: "Sopa de Pescado Recipe — Equatorial Guinea",
@@ -371,9 +413,9 @@ export const RECIPE_SEO_OVERRIDES = {
       "Mauritian gateau piment: crispy split-pea fritters with chili. Main ingredients, frying method, and tea-time tips.",
   },
   "sukuma-wiki-kenyan-collards": {
-    title: "Sukuma Wiki Recipe — Kenyan Collard Greens",
+    title: "How to Make Sukuma Wiki — Kenyan Collards",
     description:
-      "How to make Kenyan sukuma wiki (collard greens): sautéed with onion and tomato. Step-by-step method and ugali pairing.",
+      "Kenyan sukuma wiki (collard greens): sauté with onion and tomato. Step-by-step method and classic ugali pairing.",
   },
   "fouti-guinea": {
     title: "Fouti Recipe — Guinean Cassava Leaf Dish",
@@ -456,11 +498,6 @@ export const RECIPE_SEO_OVERRIDES = {
     title: "Pepesup Recipe — Central African Pepper Soup",
     description:
       "Central African pepesup pepper soup: spicy broth method with fish or meat for diaspora kitchens.",
-  },
-  boulou: {
-    title: "Boulou Recipe — Algerian Semolina Porridge",
-    description:
-      "Algerian boulou: comforting milk-and-semolina porridge. Ingredients, stove method, and when families serve it.",
   },
   "kaak-warka": {
     title: "Kaak Warka Recipe — North African Pastry",
@@ -750,9 +787,9 @@ export const DISH_SEO_OVERRIDES = {
       "Burukutu (brukutu) explained: traditional fermented grain drink of Nigeria, taste, and cultural serving context.",
   },
   "katapa-zambia": {
-    title: "What Is Katapa? Zambian Cassava Leaves",
+    title: "Katapa Leaves Recipe — Zambian Cassava Greens",
     description:
-      "Katapa explained: Zambian pounded cassava leaves with groundnuts, how it’s eaten with nshima, and the full recipe.",
+      "What katapa leaves are: Zambian cassava-leaf relish with groundnuts. How to cook it and serve with nshima.",
   },
   "bonbon-coco-madagascar": {
     title: "What Is Bonbon Coco? Malagasy Coconut Sweet",
