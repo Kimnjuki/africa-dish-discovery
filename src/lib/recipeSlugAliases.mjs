@@ -306,6 +306,9 @@ export const EXTRA_RECIPE_ALIAS_PAIRS = [
   ["poulet-au-nyembwe-gabon-gabon", "nyembwe-chicken-gabon"],
   // GSC Duplicate canonical Dec 17 — African near-dupes
   ["bunny-chow-durban-original", "bunny-chow"],
+  ["bunny-chow-durban-curry-bread", "bunny-chow"],
+  ["bunny-chow-durban-south-africa", "bunny-chow"],
+  ["bunny-chow-south-africa", "bunny-chow"],
   ["doro-wat-et", "doro-wat-ethiopia"],
   ["egusi-soup-ng", "egusi-soup-nigeria"],
   ["obe-ata-nigerian-red-stew-nigeria", "obe-ata-nigeria"],

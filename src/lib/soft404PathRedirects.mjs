@@ -419,6 +419,12 @@ export const SOFT404_PATH_REDIRECTS = [
   // GSC Duplicate canonical Dec 17 — African shells / egypt-mina / orphan hubs
   ["/dish/bunny-chow-durban-original", "/recipe/bunny-chow"],
   ["/story/bunny-chow-durban-original", "/recipe/bunny-chow"],
+  ["/dish/bunny-chow-durban-curry-bread", "/recipe/bunny-chow"],
+  ["/story/bunny-chow-durban-curry-bread", "/recipe/bunny-chow"],
+  ["/dish/bunny-chow-durban-south-africa", "/recipe/bunny-chow"],
+  ["/story/bunny-chow-durban-south-africa", "/recipe/bunny-chow"],
+  ["/dish/bunny-chow-south-africa", "/recipe/bunny-chow"],
+  ["/story/bunny-chow-south-africa", "/recipe/bunny-chow"],
   ["/dish/doro-wat-et", "/recipe/doro-wat-ethiopia"],
   ["/story/doro-wat-et", "/recipe/doro-wat-ethiopia"],
   ["/dish/egusi-soup-ng", "/recipe/egusi-soup-nigeria"],
