@@ -10,7 +10,7 @@ const Hero = () => {
   };
 
   return (
-    <section className="relative flex min-h-[85vh] items-center justify-center overflow-hidden sm:min-h-screen">
+    <section className="relative flex min-h-[76vh] items-center justify-center overflow-hidden sm:min-h-[90vh]">
       {/* Background Image with Overlay */}
       <div 
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
