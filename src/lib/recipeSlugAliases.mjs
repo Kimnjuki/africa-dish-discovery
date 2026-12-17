@@ -388,6 +388,12 @@ export const EXTRA_RECIPE_ALIAS_PAIRS = [
   ["ofe-oha-oha-leaf-soup-nigeria", "ofe-oha-leaf-soup-nigeria"],
   ["ginger-beer-liberia", "liberian-ginger-beer"],
   ["lekhotloane-lesotho", "lekhotloane-lesotho-dumplings"],
+  // GSC Alternate canonical Dec 17 — one-hop /recipes?recipe= losers
+  ["waakye-ghanaian-rice-beans", "waakye-ghana"],
+  ["kenkey-gh", "kenkey-ghana"],
+  ["riz-gras-burkina", "riz-gras-burkina-faso"],
+  ["kontonmire-cocoyam-fufu-ghana", "kontomire-stew-ghana"],
+  ["peanut-butter-soup-soup", "groundnut-soup-nigeria"],
 ];
 
 /**

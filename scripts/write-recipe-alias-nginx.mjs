@@ -28,6 +28,15 @@ const lines = [...unique.entries()]
   .map(([from, to]) => `    ${from}    ${to};`)
   .join("\n");
 
+/** /recipes?recipe=loser → /recipe/winner (one hop; avoids GSC alternate chains). */
+const queryLines = [...unique.entries()]
+  .sort((a, b) => a[0].localeCompare(b[0]))
+  .map(([from, to]) => {
+    const loser = from.replace(/^\/recipe\//, "");
+    return `    "${loser}"    ${to};`;
+  })
+  .join("\n");
+
 const block = `${start}
 # Near-duplicate cookbook slugs (GSC: chose different canonical than user).
 map $uri $lq_recipe_alias_path {
@@ -37,6 +46,11 @@ map $uri $lq_recipe_alias_path {
 map $lq_recipe_alias_path $lq_recipe_alias_redirect {
     default "";
 ${lines}
+}
+# Legacy ?recipe= deep links: resolve aliases before emitting /recipe/{slug}.
+map $arg_recipe $lq_recipes_query_dest {
+    default "";
+${queryLines}
 }
 ${end}`;
 
