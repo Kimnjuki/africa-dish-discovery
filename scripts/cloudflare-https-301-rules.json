@@ -1,9 +1,11 @@
 {
   "description": "Collapse http→https and trailing-slash into one 301 so GSC stops chaining 307→301 on alias URLs.",
   "notes": [
+    "GSC 'Page with redirect' failed validations are almost always http:// + trailing-slash chains: CF Always Use HTTPS keeps the slash, then origin strips it (2 hops).",
     "Cloudflare 'Always Use HTTPS' currently emits 307 Temporary for www http:// URLs.",
-    "Replace or override it with these Bulk/Dynamic Redirect Rules (301).",
-    "Apply in CF Dashboard → Rules → Redirect Rules, or via API with CF_API_TOKEN + CF_ZONE_ID."
+    "Replace or override it with these Bulk/Dynamic Redirect Rules (301) so http+slash collapses in one hop.",
+    "Apply in CF Dashboard → Rules → Redirect Rules, or via API with CF_API_TOKEN + CF_ZONE_ID.",
+    "https:// dish→recipe, story→recipe, cuisine-map?country=, and slash-strip on www are already one-hop at origin — leave those alone."
   ],
   "rules": [
     {
