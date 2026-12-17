@@ -699,6 +699,29 @@ export const SOFT404_PATH_REDIRECTS = [
   ["/story/prego-no-p", "/country/mozambique"],
   ["/story/red-red-ghana", "/country/ghana"],
   ["/story/rooibos-tea-za", "/country/south-africa"],
+
+  // GSC Soft 404 Dec 17 — one-hop shells to verified African winners
+  ["/story/poulet-yassa-gambia-style-gambia", "/recipe/poulet-yassa-gambia-style-gambia"],
+  ["/dish/poulet-yassa-gambia-style-gambia", "/recipe/poulet-yassa-gambia-style-gambia"],
+  ["/dish/boule-et-sauce-gombo-chad", "/recipe/boule-sauce-gombo-chad"],
+  ["/story/boule-et-sauce-gombo-chad", "/recipe/boule-sauce-gombo-chad"],
+  ["/recipe/boule-et-sauce-gombo-chad", "/recipe/boule-sauce-gombo-chad"],
+  ["/dish/nama-ya-podi-botswana", "/recipe/nama-ya-podi-botswana"],
+  ["/story/nama-ya-podi-botswana", "/recipe/nama-ya-podi-botswana"],
+  ["/dish/tiguadege-na-mali", "/recipe/tiguadege-na-mali"],
+  ["/story/tiguadege-na-mali", "/recipe/tiguadege-na-mali"],
+  ["/dish/ugandan-rolex-uganda", "/recipe/rolex-uganda"],
+  ["/story/ugandan-rolex-uganda", "/recipe/rolex-uganda"],
+  ["/dish/ugandan-rolex", "/recipe/rolex-uganda"],
+  ["/story/ugandan-rolex", "/recipe/rolex-uganda"],
+  ["/story/plantain-porridge-nigeria", "/recipe/plantain-porridge-nigeria"],
+  ["/dish/plantain-porridge-nigeria", "/recipe/plantain-porridge-nigeria"],
+  ["/dish/piri-piri-chicken-maputo-mozambique", "/recipe/piri-piri-chicken-mozambique"],
+  ["/dish/piri-piri-chicken-maputo", "/recipe/piri-piri-chicken-mozambique"],
+  ["/story/piri-piri-chicken-maputo", "/recipe/piri-piri-chicken-mozambique"],
+  ["/dish/couscous-morocco", "/recipe/couscous-morocco"],
+  ["/story/couscous-morocco", "/recipe/couscous-morocco"],
+  ["/recipe/molokhia-bouillabaisse/", "/recipe/molokhia-bouillabaisse"],
 ];
 
 /**

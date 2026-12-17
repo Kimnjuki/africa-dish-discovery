@@ -184,7 +184,7 @@ export const RECIPE_SEO_ENRICHMENT = {
     ],
     internalLinks: [
       { href: "/recipe/prego-no-pao-mozambique", label: "Prego no pão" },
-      { href: "/recipe/piri-piri-chicken-maputo", label: "Piri-piri chicken" },
+      { href: "/recipe/piri-piri-chicken-mozambique", label: "Piri-piri chicken" },
       { href: "/country/mozambique", label: "Mozambique recipes" },
       { href: "/atlas", label: "African food atlas" },
     ],

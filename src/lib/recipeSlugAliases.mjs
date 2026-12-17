@@ -309,6 +309,11 @@ export const EXTRA_RECIPE_ALIAS_PAIRS = [
   ["bunny-chow-durban-curry-bread", "bunny-chow"],
   ["bunny-chow-durban-south-africa", "bunny-chow"],
   ["bunny-chow-south-africa", "bunny-chow"],
+  // GSC Soft 404 Dec 17 — collapse weaker near-dupes onto stronger winners
+  ["piri-piri-chicken-maputo", "piri-piri-chicken-mozambique"],
+  ["piri-piri-chicken-maputo-mozambique", "piri-piri-chicken-mozambique"],
+  ["ugandan-rolex", "rolex-uganda"],
+  ["ugandan-rolex-uganda", "rolex-uganda"],
   ["doro-wat-et", "doro-wat-ethiopia"],
   ["egusi-soup-ng", "egusi-soup-nigeria"],
   ["obe-ata-nigerian-red-stew-nigeria", "obe-ata-nigeria"],

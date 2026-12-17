@@ -8889,17 +8889,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/piri-piri-chicken-maputo</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Vaikho_ni_moro.jpg/1280px-Vaikho_ni_moro.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</image:loc>
-      <image:title>Piri Piri Chicken Maputo</image:title>
-      <image:caption>Piri Piri Chicken Maputo — Mozambique — Mozambique&apos;s legendary piri piri chicken — marinated in bird&apos;s eye chili, garlic, and lime.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/plantain-porridge-nigeria</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -11430,17 +11419,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/ugandan-rolex</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Rolex_Chapati_Shop.jpg/1280px-Rolex_Chapati_Shop.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail</image:loc>
-      <image:title>Ugandan Rolex</image:title>
-      <image:caption>Ugandan Rolex — Uganda — The Ugandan Rolex is a famous street food made of a chapati wrapped around an omelette with vegetables. Cheap, filling, and customizable, it’s a favorite among university stu…</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/ujeqe-south-africa</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -12077,5 +12055,11 @@
       <image:title>Zvinyenze</image:title>
       <image:caption>Zvinyenze — Zimbabwe — Edible cicadas, a seasonal delicacy, typically roasted or fried and eaten as a crunchy, protein-rich snack.</image:caption>
     </image:image>
+  </url>
+
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/piri-piri-chicken-mozambique</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
 </urlset>
