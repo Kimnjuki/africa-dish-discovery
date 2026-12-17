@@ -1075,7 +1075,7 @@ const PantryDashboard = () => {
 
         {/* Smart Shopping List */}
         <TabsContent value="shopping" className="mt-6">
-          <SmartShoppingList pantryItems={pantryItems} userId={user.id} />
+          <SmartShoppingList pantryItems={pantryItems} userId={user?.id ?? pantryOwnerId} />
         </TabsContent>
 
         {/* Substitution Finder */}

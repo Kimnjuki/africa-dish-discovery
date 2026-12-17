@@ -83,6 +83,12 @@ const SmartShoppingList = ({ pantryItems, userId }: SmartShoppingListProps) => {
   }, [userId]);
 
   const loadShoppingList = async () => {
+    // Guest / local pantry owner has no cloud shopping list row ownership.
+    if (!userId || userId === "guest-local") {
+      setShoppingItems([]);
+      setLoading(false);
+      return;
+    }
     try {
       const { data, error } = await supabase
         .from('shopping_list_items')
