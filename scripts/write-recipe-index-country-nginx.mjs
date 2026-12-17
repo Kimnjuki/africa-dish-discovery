@@ -72,6 +72,11 @@ function addLabel(label) {
   addKey(raw, dest);
   addKey(raw.replace(/ /g, "+"), dest);
   addKey(raw.replace(/ /g, "%20"), dest);
+  // Compact forms from GSC / SearchAction (SouthAfrica, BurkinaFaso, …)
+  const compact = raw.replace(/[\s_\-]+/g, "");
+  if (compact && compact.toLowerCase() !== raw.toLowerCase()) addKey(compact, dest);
+  const slugish = toCountrySlug(raw);
+  if (slugish) addKey(slugish, dest);
 }
 
 for (const name of AFRICAN_NAMES) addLabel(name);

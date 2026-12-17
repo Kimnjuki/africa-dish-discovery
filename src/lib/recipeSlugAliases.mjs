@@ -382,6 +382,12 @@ export const EXTRA_RECIPE_ALIAS_PAIRS = [
   ["karkanji-republic-of-the-congo", "bissap-senegal"],
   ["to-mali", "to-okra-sauce-mali"],
   ["jollof-arancini-italy-nigeria", "jollof-rice-nigeria"],
+  // GSC Excluded-by-noindex Dec 17
+  ["nyembwe-gabonais-gabon", "nyembwe-chicken-gabon"],
+  ["malewa-smoked-bamboo-shoots-uganda-east", "malewa-smoked-bamboo-uganda"],
+  ["ofe-oha-oha-leaf-soup-nigeria", "ofe-oha-leaf-soup-nigeria"],
+  ["ginger-beer-liberia", "liberian-ginger-beer"],
+  ["lekhotloane-lesotho", "lekhotloane-lesotho-dumplings"],
 ];
 
 /**
