@@ -21,7 +21,7 @@ async function fetchSitemapLocs() {
     "sitemap-recipes.xml",
     "sitemap-pages.xml",
     "sitemap-countries.xml",
-    "sitemap-dishes.xml",
+    "sitemap-blog.xml",
   ];
   const locs = new Set();
   for (const f of files) {

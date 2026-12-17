@@ -38,6 +38,8 @@
     "indexnow:priority": "node scripts/indexnow-priority.mjs",
     "indexnow:gsc-pending": "node scripts/indexnow-gsc-pending.mjs",
     "indexnow:gsc-missing-name": "node scripts/indexnow-gsc-missing-name.mjs",
+    "indexnow:gsc-crawled-not-indexed": "node scripts/gsc-crawled-not-indexed-winners.mjs --submit",
+    "seo:gsc-crawled-not-indexed": "node scripts/gsc-crawled-not-indexed-winners.mjs",
     "seo:cleanup-losers": "node scripts/cleanup-alias-loser-shells.mjs",
     "seo:fix-dish-canonicals": "node scripts/fix-dish-redirect-canonicals.mjs",
     "seo:fix-egypt-mina-orphans": "node scripts/fix-orphan-egypt-mina-dishes.mjs",
