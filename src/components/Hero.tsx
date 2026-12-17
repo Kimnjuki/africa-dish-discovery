@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { ChefHat, MapPin, Globe } from "lucide-react";
+import { ChefHat, MapPin, Globe, Refrigerator } from "lucide-react";
 import { Link } from "react-router-dom";
 import heroBackground from "@/assets/hero-background.jpg";
 
@@ -33,8 +33,8 @@ const Hero = () => {
           </h1>
           
           <p className="mx-auto mb-8 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-xl md:text-2xl">
-            Authentic African recipes from the mainland and islands — cook Jollof, Injera,
-            Cachupa, and more with local names and step-by-step guides.
+            The pan-African cooking companion — 2,100+ recipes from all 54 countries, with pantry
+            matching and AI meal plans so you know what to cook tonight.
           </p>
           
           <div className="flex flex-col items-stretch justify-center gap-3 sm:flex-row sm:items-center sm:gap-4">
@@ -48,34 +48,35 @@ const Hero = () => {
               Explore African dishes
             </Button>
             
-            <Link to="/atlas" className="w-full sm:w-auto">
+            <Link to="/pantry" className="w-full sm:w-auto">
               <Button 
                 variant="earth" 
                 size="lg"
                 className="h-12 w-full rounded-full px-8 text-base sm:h-auto sm:w-auto sm:py-6 sm:text-lg"
               >
-                <MapPin className="w-5 h-5" />
-                Open the food atlas
+                <Refrigerator className="w-5 h-5" />
+                Cook from your pantry
               </Button>
             </Link>
           </div>
         </div>
         
-        {/* Stats — desktop/tablet only so mobile first viewport stays clean */}
+        {/* Stats — desktop/tablet only; link coverage claim to auditable ledger */}
         <div className="mx-auto mt-16 hidden w-full max-w-2xl grid-cols-3 items-stretch justify-items-stretch gap-8 sm:grid">
           {[
-            { number: "1,400+", label: "African recipes", icon: ChefHat },
-            { number: "5", label: "Regions", icon: MapPin },
-            { number: "54", label: "Countries & islands", icon: Globe },
+            { number: "2,100+", label: "African recipes", icon: ChefHat, href: "/coverage" },
+            { number: "5", label: "Regions", icon: MapPin, href: "/countries" },
+            { number: "54", label: "Countries verified", icon: Globe, href: "/coverage" },
           ].map((stat) => (
-            <div
+            <Link
               key={stat.label}
-              className="flex h-full flex-col items-center justify-center rounded-xl border border-primary/10 bg-card/95 p-6 text-center shadow-soft"
+              to={stat.href}
+              className="flex h-full flex-col items-center justify-center rounded-xl border border-primary/10 bg-card/95 p-6 text-center shadow-soft transition-colors hover:border-primary/30"
             >
               <stat.icon className="mb-2 h-8 w-8 text-primary" aria-hidden="true" />
               <div className="text-2xl font-bold leading-none text-primary">{stat.number}</div>
               <div className="mt-1 text-sm leading-tight text-muted-foreground">{stat.label}</div>
-            </div>
+            </Link>
           ))}
         </div>
       </div>

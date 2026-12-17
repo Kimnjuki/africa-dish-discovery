@@ -10,7 +10,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
-import { ArrowLeft, MapPin } from "lucide-react";
+import { ArrowLeft, Clock, MapPin, Star, Trophy } from "lucide-react";
 import { getCountryFlag } from "@/utils/countryFlags";
 import { NutritionBadge } from "@/components/NutritionBadge";
 import RecipeImagePlaceholder from "@/components/RecipeImagePlaceholder";
@@ -21,7 +21,7 @@ import {
   countryPostgrestOr,
 } from "@/lib/countryCanonical";
 import { countryRecipePillar } from "@/lib/countryRecipePillars";
-import { totalMinutes } from "@/lib/recipe-time";
+import { cookMinutes, prepMinutes, totalMinutes } from "@/lib/recipe-time";
 
 interface Recipe {
   id: string;
@@ -44,6 +44,9 @@ interface Recipe {
   fats: number | null;
   tags: string[] | null;
   ingredients: IngredientValue[] | null;
+  summary?: string | null;
+  rating?: number;
+  reviews?: number;
 }
 
 const STOP_WORDS = new Set([
@@ -89,12 +92,38 @@ const CountryRecipes = () => {
       const { data } = await applyPublicRecipeGate(
         supabase
           .from("recipes")
-          .select("id,name,slug,image_url,brief_description,difficulty,category,continent,prep_time,cook_time,prep_time_minutes,cook_time_minutes,total_time_minutes,servings,calories,protein,carbs,fats,tags,ingredients")
+          .select(
+            "id,name,slug,image_url,brief_description,summary,difficulty,category,continent,prep_time,cook_time,prep_time_minutes,cook_time_minutes,total_time_minutes,servings,calories,protein,carbs,fats,tags,ingredients"
+          )
           .or(countryPostgrestOr(canonicalSlug))
       )
         .order("name")
         .limit(300);
-      setRecipes((data as unknown as Recipe[]) || []);
+
+      const rows = (data as unknown as Recipe[]) || [];
+      const ids = rows.map((r) => r.id);
+      const ratingMap = new Map<string, { rating: number; reviews: number }>();
+      if (ids.length > 0) {
+        const { data: ratings } = await supabase
+          .from("recipe_ratings_summary")
+          .select("recipe_id,average_rating,total_reviews")
+          .in("recipe_id", ids.slice(0, 200));
+        for (const x of ratings || []) {
+          if (x.recipe_id) {
+            ratingMap.set(x.recipe_id, {
+              rating: Number(x.average_rating) || 0,
+              reviews: Number(x.total_reviews) || 0,
+            });
+          }
+        }
+      }
+
+      setRecipes(
+        rows.map((r) => {
+          const m = ratingMap.get(r.id);
+          return { ...r, rating: m?.rating || 0, reviews: m?.reviews || 0 };
+        })
+      );
       setActiveCategory("");
       setLoading(false);
     })();
@@ -136,6 +165,25 @@ const CountryRecipes = () => {
         .map(r => ({ name: r.name, slug: r.slug })),
     [recipes]
   );
+
+  /** TasteAtlas-style “what should I eat in X?” picks for this country. */
+  const signatureDishes = useMemo(() => {
+    const scored = recipes.map((r) => {
+      const reviews = r.reviews || 0;
+      const rating = r.rating || 0;
+      const popularity = rating * Math.min(1, Math.log10(reviews + 1) / 1.5);
+      const depth =
+        ((r.summary || r.brief_description || "").length > 80 ? 1 : 0) +
+        (r.image_url ? 1 : 0) +
+        (totalMinutes(r) > 0 ? 0.5 : 0) +
+        Math.min(1, (r.tags?.length || 0) / 4);
+      return { recipe: r, score: popularity * 1.4 + depth };
+    });
+    return scored
+      .sort((a, b) => b.score - a.score || a.recipe.name.localeCompare(b.recipe.name))
+      .slice(0, 8)
+      .map((s) => s.recipe);
+  }, [recipes]);
 
   const visible = useMemo(
     () => (activeCategory ? recipes.filter(r => r.category === activeCategory) : recipes),
@@ -266,6 +314,70 @@ const CountryRecipes = () => {
           />
         )}
 
+        {!loading && signatureDishes.length > 0 && (
+          <section className="mb-10">
+            <div className="mb-4 flex flex-wrap items-end justify-between gap-3">
+              <div>
+                <h2 className="flex items-center gap-2 text-2xl font-semibold">
+                  <Trophy className="h-5 w-5 text-primary" />
+                  What to eat in {country}
+                </h2>
+                <p className="mt-1 text-sm text-muted-foreground">
+                  Signature dishes ranked by reader ratings and recipe depth — prep and cook times
+                  included for weeknight planning.
+                </p>
+              </div>
+              <Button asChild size="sm" variant="outline">
+                <Link to="/atlas">Full African rankings</Link>
+              </Button>
+            </div>
+            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+              {signatureDishes.map((r, i) => {
+                const prep = prepMinutes(r);
+                const cook = cookMinutes(r);
+                const total = totalMinutes(r);
+                return (
+                  <Link key={r.id} to={`/recipe/${r.slug}`}>
+                    <Card className="h-full overflow-hidden transition-shadow hover:shadow-md">
+                      <div className="relative">
+                        <RecipeImagePlaceholder
+                          name={r.name}
+                          country={country}
+                          imageUrl={r.image_url}
+                          className="h-36 w-full"
+                        />
+                        <span className="absolute left-2 top-2 rounded bg-background/90 px-2 py-0.5 text-xs font-bold">
+                          #{i + 1}
+                        </span>
+                      </div>
+                      <CardContent className="p-3">
+                        <h3 className="font-semibold leading-snug line-clamp-2">{r.name}</h3>
+                        <div className="mt-2 flex flex-wrap items-center gap-2 text-xs text-muted-foreground">
+                          {r.reviews ? (
+                            <span className="inline-flex items-center gap-1">
+                              <Star className="h-3 w-3 fill-primary text-primary" />
+                              {r.rating?.toFixed(1)} ({r.reviews})
+                            </span>
+                          ) : null}
+                          {total > 0 && (
+                            <span className="inline-flex items-center gap-1">
+                              <Clock className="h-3 w-3" />
+                              {prep > 0 && cook > 0
+                                ? `${prep}+${cook} min`
+                                : `${total} min`}
+                            </span>
+                          )}
+                          {r.difficulty && <Badge variant="outline">{r.difficulty}</Badge>}
+                        </div>
+                      </CardContent>
+                    </Card>
+                  </Link>
+                );
+              })}
+            </div>
+          </section>
+        )}
+
         {categories.length > 1 && (
           <div className="flex flex-wrap gap-2 mb-6">
             <Button
@@ -321,10 +433,23 @@ const CountryRecipes = () => {
                       {r.difficulty && <Badge variant="outline">{r.difficulty}</Badge>}
                       <NutritionBadge calories={r.calories ?? undefined} protein={r.protein ?? undefined} carbs={r.carbs ?? undefined} fats={r.fats ?? undefined} />
                     </div>
-                    {(totalMinutes(r) > 0 || r.servings) && (
-                      <div className="flex items-center gap-3 mt-2 text-xs text-muted-foreground">
-                        {totalMinutes(r) > 0 && <span>⏱️ {totalMinutes(r)} min</span>}
-                        {r.servings && <span>🍽️ {r.servings} servings</span>}
+                    {(totalMinutes(r) > 0 || r.servings || (r.reviews || 0) > 0) && (
+                      <div className="flex flex-wrap items-center gap-3 mt-2 text-xs text-muted-foreground">
+                        {totalMinutes(r) > 0 && (
+                          <span className="inline-flex items-center gap-1">
+                            <Clock className="h-3 w-3" />
+                            {prepMinutes(r) > 0 && cookMinutes(r) > 0
+                              ? `${prepMinutes(r)} prep · ${cookMinutes(r)} cook`
+                              : `${totalMinutes(r)} min`}
+                          </span>
+                        )}
+                        {r.servings && <span>{r.servings} servings</span>}
+                        {(r.reviews || 0) > 0 && (
+                          <span className="inline-flex items-center gap-1">
+                            <Star className="h-3 w-3 fill-primary text-primary" />
+                            {r.rating?.toFixed(1)}
+                          </span>
+                        )}
                       </div>
                     )}
                   </CardContent>

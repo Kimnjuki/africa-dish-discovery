@@ -61,6 +61,18 @@ const Footer = () => {
               <Link to="/pantry" className="block text-sm text-background/80 hover:text-primary transition-colors">
                 Pantry matcher
               </Link>
+              <Link to="/atlas" className="block text-sm text-background/80 hover:text-primary transition-colors">
+                Food atlas &amp; rankings
+              </Link>
+              <Link to="/coverage" className="block text-sm text-background/80 hover:text-primary transition-colors">
+                Coverage ledger
+              </Link>
+              <Link to="/cooking-companion" className="block text-sm text-background/80 hover:text-primary transition-colors">
+                Cooking companion edge
+              </Link>
+              <Link to="/countries" className="block text-sm text-background/80 hover:text-primary transition-colors">
+                Recipes by country
+              </Link>
             </div>
           </div>
 
@@ -183,7 +195,9 @@ const Footer = () => {
 
           <div className="flex items-center gap-1 text-sm text-background/80">
             <MapPin className="w-3 h-3" />
-            <span>2,100+ Recipes • 54 African Countries</span>
+            <Link to="/coverage" className="hover:text-primary transition-colors">
+              2,100+ Recipes • 54 African Countries (verified)
+            </Link>
           </div>
         </div>
       </div>

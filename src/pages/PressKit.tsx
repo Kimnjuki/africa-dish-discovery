@@ -50,12 +50,24 @@ const PressKit = () => {
         <section className="mb-8">
           <h2 className="mb-3 text-xl font-semibold">Product facts</h2>
           <ul className="list-disc space-y-2 pl-5 text-muted-foreground">
-            <li>1,000+ African recipes with country and cultural attribution</li>
+            <li>
+              2,100+ African recipes with country and cultural attribution — live counts on{" "}
+              <Link to="/coverage" className="text-primary hover:underline">
+                /coverage
+              </Link>
+            </li>
             <li>
               Keyword hubs for Nigeria, Ghana, Kenya, Ethiopia, South Africa, Egypt, Senegal,
               Tanzania, Morocco, Zambia, and regional cuisines
             </li>
-            <li>Pantry matching, meal planning, shopping lists, and offline packs</li>
+            <li>
+              Competitive edge: verified 54-country coverage + pantry matching + AI meal planning +
+              ranked dish atlas — see{" "}
+              <Link to="/cooking-companion" className="text-primary hover:underline">
+                /cooking-companion
+              </Link>{" "}
+              for the matrix vs world.food, TasteAtlas, and Baku Kitchen
+            </li>
             <li>Fuel-saving / low-tech cooking guides alongside modern cook mode</li>
             <li>User data export — no lock-in of saved recipes</li>
           </ul>

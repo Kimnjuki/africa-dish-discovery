@@ -14,8 +14,10 @@ Catalog JSON: https://www.ladhaquest.com/data/open-catalog.json
 
 - Recipe index: https://www.ladhaquest.com/recipe-index
 - Country index: https://www.ladhaquest.com/countries
-- Dish atlas: https://www.ladhaquest.com/atlas
+- Coverage ledger (auditable per-country recipe counts): https://www.ladhaquest.com/coverage
+- Dish atlas (ranked discovery): https://www.ladhaquest.com/atlas
 - Continents: https://www.ladhaquest.com/continents
+- Pantry matcher: https://www.ladhaquest.com/pantry
 - African ingredients & substitutions: https://www.ladhaquest.com/african-ingredients
 - African staple foods: https://www.ladhaquest.com/african-staple-foods
 - Diaspora cooking: https://www.ladhaquest.com/african-diaspora-recipes

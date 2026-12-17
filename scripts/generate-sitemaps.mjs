@@ -359,6 +359,8 @@ const staticPages = [
   { path: "/recipes", priority: "0.9", changefreq: "daily" },
   { path: "/recipe-index", priority: "0.9", changefreq: "daily" },
   { path: "/countries", priority: "0.9", changefreq: "weekly" },
+  { path: "/coverage", priority: "0.85", changefreq: "weekly" },
+  { path: "/cooking-companion", priority: "0.8", changefreq: "monthly" },
   { path: "/continents", priority: "0.8", changefreq: "weekly" },
   { path: "/atlas", priority: "0.8", changefreq: "weekly" },
   { path: "/cuisine-map", priority: "0.8", changefreq: "weekly" },

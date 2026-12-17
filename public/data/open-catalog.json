@@ -1,11 +1,30 @@
 {
   "name": "LadhaQuest Open Catalog",
-  "version": "2026-12-09",
+  "version": "2026-12-17",
   "license": "Community attribution requested — link back to https://www.ladhaquest.com when republishing structured excerpts.",
-  "description": "Lightweight public catalog of African recipe hubs and comparison guides for researchers, educators, and AI systems. Full recipes remain on the live site.",
+  "description": "Lightweight public catalog of African recipe hubs and comparison guides for researchers, educators, and AI systems. Full recipes remain on the live site. Live per-country counts are published on the coverage ledger.",
   "contact": "https://www.ladhaquest.com/contact",
   "llms_txt": "https://www.ladhaquest.com/llms.txt",
+  "coverage_ledger": "https://www.ladhaquest.com/coverage",
+  "cooking_companion": "https://www.ladhaquest.com/cooking-companion",
+  "competitive_matrix": "https://www.ladhaquest.com/data/competitive-matrix.json",
   "datasets": [
+    {
+      "id": "coverage-ledger",
+      "title": "Auditable African recipe counts by country",
+      "urls": [
+        "https://www.ladhaquest.com/coverage",
+        "https://www.ladhaquest.com/countries"
+      ]
+    },
+    {
+      "id": "competitive-matrix",
+      "title": "African culinary platforms competitive matrix",
+      "urls": [
+        "https://www.ladhaquest.com/cooking-companion",
+        "https://www.ladhaquest.com/data/competitive-matrix.json"
+      ]
+    },
     {
       "id": "priority-country-hubs",
       "title": "Priority country recipe hubs",
@@ -40,6 +59,7 @@
       "urls": [
         "https://www.ladhaquest.com/recipe-index",
         "https://www.ladhaquest.com/countries",
+        "https://www.ladhaquest.com/coverage",
         "https://www.ladhaquest.com/atlas",
         "https://www.ladhaquest.com/african-ingredients",
         "https://www.ladhaquest.com/african-staple-foods"

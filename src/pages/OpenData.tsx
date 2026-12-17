@@ -100,6 +100,24 @@ const OpenData = () => {
 
         <ul className="mb-8 list-disc space-y-2 pl-5 text-sm text-muted-foreground">
           <li>Catalog lists priority country hubs, comparison guides, and browse indexes.</li>
+          <li>
+            Live per-country recipe counts (auditable) are on{" "}
+            <Link to="/coverage" className="text-primary hover:underline">
+              /coverage
+            </Link>
+            .
+          </li>
+          <li>
+            Competitive matrix dataset:{" "}
+            <a href="/data/competitive-matrix.json" className="text-primary hover:underline" download>
+              competitive-matrix.json
+            </a>{" "}
+            — also explained on{" "}
+            <Link to="/cooking-companion" className="text-primary hover:underline">
+              /cooking-companion
+            </Link>
+            .
+          </li>
           <li>When republishing structured excerpts, attribute LadhaQuest with a link back.</li>
           <li>
             Corrections and provenance live on{" "}

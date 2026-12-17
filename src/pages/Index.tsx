@@ -19,6 +19,11 @@ const PersonalizedRecommendations = lazy(() =>
     default: m.PersonalizedRecommendations,
   }))
 );
+const CookingCompanionEdge = lazy(() =>
+  import("@/components/CookingCompanionEdge").then((m) => ({
+    default: m.CookingCompanionEdge,
+  }))
+);
 const RecipeCollections = lazy(() => import("@/components/RecipeCollections"));
 const EnhancedPantryIntelligence = lazy(() => import("@/components/EnhancedPantryIntelligence"));
 const AfricaMap = lazy(() => import("@/components/AfricaMap"));
@@ -57,7 +62,7 @@ const Index = () => {
       <div className="min-h-screen">
         <PageMeta
           title="LadhaQuest | Authentic African Recipes from 54 Countries"
-          description="Cook authentic African food at home. 2,100+ recipes with local ingredient names, substitutions, meal planning, and offline cook mode."
+          description="Pan-African cooking companion: 2,100+ recipes from all 54 countries, pantry matching, AI meal plans, and offline cook mode."
           keywords="african recipes, african food, nigerian recipes, jollof rice, egusi soup, ethiopian recipes, kenyan food, ghanaian recipes, moroccan tagine, african cooking"
           canonical="https://www.ladhaquest.com/"
           ogImage="https://www.ladhaquest.com/og-image.jpg"
@@ -72,6 +77,9 @@ const Index = () => {
           </section>
           <Suspense fallback={<SectionFallback />}>
             <TrendingRecipes />
+          </Suspense>
+          <Suspense fallback={<SectionFallback />}>
+            <CookingCompanionEdge />
           </Suspense>
           <PantryShowcase />
           <Suspense fallback={<SectionFallback />}>

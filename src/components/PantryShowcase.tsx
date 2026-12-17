@@ -36,8 +36,9 @@ export const PantryShowcase = () => {
             </h2>
             
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Stop wasting food and money. Our AI-powered pantry system tracks your ingredients, 
-              suggests recipes you can make right now, and alerts you before items expire.
+              Catalog size alone is not a cooking companion. LadhaQuest’s pantry matcher turns
+              African recipes into meals you can cook from what you already have — with AI
+              suggestions, substitutions, and expiration alerts so dinner is decided tonight.
             </p>
 
             {/* Features */}

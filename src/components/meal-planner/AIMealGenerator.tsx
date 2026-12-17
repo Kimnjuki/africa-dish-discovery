@@ -17,7 +17,8 @@ import {
   Droplets,
   Lightbulb,
   Calendar,
-  DollarSign
+  DollarSign,
+  Refrigerator,
 } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
 import { toast } from "sonner";
@@ -84,6 +85,29 @@ export const AIMealGenerator = ({ onMealPlanGenerated, userId }: AIMealGenerator
   const [favoriteCuisines, setFavoriteCuisines] = useState<string[]>([]);
   const [generatedPlan, setGeneratedPlan] = useState<GeneratedMealPlan | null>(null);
   const [tips, setTips] = useState<string[]>([]);
+  const [pantryCount, setPantryCount] = useState<number | null>(null);
+  const [pantryPreview, setPantryPreview] = useState<string[]>([]);
+  const [preferPantry, setPreferPantry] = useState(true);
+
+  useEffect(() => {
+    let cancelled = false;
+    (async () => {
+      const { data } = await supabase
+        .from("pantry_items")
+        .select("ingredient_name")
+        .eq("user_id", userId)
+        .limit(40);
+      if (cancelled) return;
+      const names = (data || [])
+        .map((r) => r.ingredient_name?.trim())
+        .filter((n): n is string => Boolean(n));
+      setPantryCount(names.length);
+      setPantryPreview(names.slice(0, 6));
+    })();
+    return () => {
+      cancelled = true;
+    };
+  }, [userId]);
 
   const toggleDietary = (option: string) => {
     setDietaryRestrictions(prev =>
@@ -114,11 +138,15 @@ export const AIMealGenerator = ({ onMealPlanGenerated, userId }: AIMealGenerator
     setIsGenerating(true);
 
     try {
-      // Fetch user's pantry items
+      // Fetch user's pantry — the differentiator vs atlas-only competitors
       const { data: pantryItems } = await supabase
         .from('pantry_items')
         .select('ingredient_name')
         .eq('user_id', userId);
+
+      const pantryNames = preferPantry
+        ? (pantryItems?.map((p) => p.ingredient_name).filter(Boolean) as string[]) || []
+        : [];
 
       const { data, error } = await supabase.functions.invoke('ai-meal-generator', {
         body: {
@@ -130,9 +158,10 @@ export const AIMealGenerator = ({ onMealPlanGenerated, userId }: AIMealGenerator
             calorieTarget: calorieTarget[0],
             budgetPerDay: budgetPerDay[0],
             servings,
-            daysToGenerate
+            daysToGenerate,
+            preferPantryIngredients: preferPantry && pantryNames.length > 0,
           },
-          pantryItems: pantryItems?.map(p => p.ingredient_name) || []
+          pantryItems: pantryNames,
         }
       });
 
@@ -155,11 +184,17 @@ export const AIMealGenerator = ({ onMealPlanGenerated, userId }: AIMealGenerator
       if (!isPremiumUnlocked()) incrementWeeklyAiPlanCount();
 
       const left = canGenerateAiMealPlan().remaining;
+      const pantryNote =
+        preferPantry && pantryNames.length > 0
+          ? ` · pantry-aware (${pantryNames.length} ingredients)`
+          : preferPantry
+            ? " · add pantry items for better matches"
+            : "";
       toast.success(data.ai_generated ? "AI meal plan generated!" : "Meal plan generated", {
         description: data.ai_generated
           ? Number.isFinite(left)
-            ? `Optimized for your goals · ${left} free AI plans left this week`
-            : "Optimized for your preferences and nutrition goals"
+            ? `Optimized for your goals${pantryNote} · ${left} free AI plans left this week`
+            : `Optimized for your preferences${pantryNote}`
           : "Basic plan created - AI unavailable",
       });
     } catch (error: unknown) {
@@ -210,6 +245,57 @@ export const AIMealGenerator = ({ onMealPlanGenerated, userId }: AIMealGenerator
           )}
         </CardHeader>
         <CardContent className="space-y-6">
+          {/* Pantry bridge — competitive moat vs catalog-only atlases */}
+          <div
+            className={`rounded-lg border p-4 ${
+              pantryCount && pantryCount > 0
+                ? "border-primary/25 bg-primary/5"
+                : "border-dashed border-border bg-muted/30"
+            }`}
+          >
+            <div className="flex flex-wrap items-start justify-between gap-3">
+              <div className="min-w-0 flex-1">
+                <p className="flex items-center gap-2 text-sm font-semibold">
+                  <Refrigerator className="h-4 w-4 text-primary" />
+                  Pantry-aware planning
+                </p>
+                <p className="mt-1 text-sm text-muted-foreground">
+                  {pantryCount == null
+                    ? "Loading your pantry…"
+                    : pantryCount > 0
+                      ? `Using ${pantryCount} pantry ingredient${pantryCount === 1 ? "" : "s"} so plans favor what you already have.`
+                      : "Your pantry is empty. Add staples first — otherwise plans stay generic."}
+                </p>
+                {pantryPreview.length > 0 && (
+                  <div className="mt-2 flex flex-wrap gap-1.5">
+                    {pantryPreview.map((name) => (
+                      <Badge key={name} variant="secondary" className="text-xs font-normal">
+                        {name}
+                      </Badge>
+                    ))}
+                    {pantryCount != null && pantryCount > pantryPreview.length && (
+                      <Badge variant="outline" className="text-xs font-normal">
+                        +{pantryCount - pantryPreview.length} more
+                      </Badge>
+                    )}
+                  </div>
+                )}
+              </div>
+              <div className="flex flex-col items-end gap-2">
+                <label className="flex cursor-pointer items-center gap-2 text-xs text-muted-foreground">
+                  <Checkbox
+                    checked={preferPantry}
+                    onCheckedChange={(v) => setPreferPantry(v === true)}
+                  />
+                  Prefer pantry matches
+                </label>
+                <Button asChild variant="outline" size="sm">
+                  <Link to="/pantry">{pantryCount ? "Edit pantry" : "Fill pantry"}</Link>
+                </Button>
+              </div>
+            </div>
+          </div>
+
           {/* Days to Generate */}
           <div className="space-y-2">
             <Label>Plan Duration</Label>

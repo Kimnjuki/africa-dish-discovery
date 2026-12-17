@@ -41,7 +41,7 @@ export const BRAND = {
   alternateName: "Ladha Quest",
   url: SITE,
   description:
-    "The verified atlas of African food: true names, true stories, recipes that work where you live.",
+    "Pan-African cooking companion: verified recipes from all 54 countries, pantry matching, and AI meal planning.",
   email: "hello@ladhaquest.com",
   /** City/country only — no invented street or registration number. */
   location: {

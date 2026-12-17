@@ -317,6 +317,17 @@ const DishAtlas = () => {
               cooks already find on search — cassava-leaf stews, East African street breads,
               and Malagasy snacks — scored with authenticity depth and reader ratings.
             </p>
+            <div className="mt-4 flex flex-wrap gap-2">
+              <Button asChild size="sm" variant="outline">
+                <Link to="/countries">Browse by country</Link>
+              </Button>
+              <Button asChild size="sm" variant="outline">
+                <Link to="/coverage">Verify recipe counts</Link>
+              </Button>
+              <Button asChild size="sm" variant="outline">
+                <Link to="/pantry">Cook from pantry</Link>
+              </Button>
+            </div>
           </header>
 
           <section className="mb-10" aria-label="Search African dishes">

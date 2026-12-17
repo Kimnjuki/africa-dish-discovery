@@ -1,130 +1,135 @@
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import { supabase } from "@/integrations/supabase/client";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { PageMeta } from "@/components/seo/PageMeta";
 import { HubSeoContent } from "@/components/seo/HubSeoContent";
 import { Card, CardContent } from "@/components/ui/card";
 import { Skeleton } from "@/components/ui/skeleton";
-import { getCountryFlag, getContinent } from "@/utils/countryFlags";
 import { Progress } from "@/components/ui/progress";
+import { Button } from "@/components/ui/button";
+import { Badge } from "@/components/ui/badge";
 import {
-  canonicalCountrySlug,
-  countryDisplayName,
-  toCountrySlug,
-} from "@/lib/countryCanonical";
-
-interface CountryStat {
-  slug: string;
-  country: string;
-  continent: string | null;
-  count: number;
-}
+  fetchCountryCoverage,
+  type CountryCoverageSnapshot,
+} from "@/lib/countryCoverage";
+import { ShieldCheck, Download } from "lucide-react";
 
 const CountriesIndex = () => {
-  const [countries, setCountries] = useState<CountryStat[]>([]);
+  const [snapshot, setSnapshot] = useState<CountryCoverageSnapshot | null>(null);
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
+    let cancelled = false;
     (async () => {
-      const rows: { country: string | null; continent: string | null }[] = [];
-      const PAGE = 1000;
-      for (let from = 0; from < 6000; from += PAGE) {
-        const { applyPublicRecipeGate } = await import("@/lib/recipe-lifecycle");
-        const { data, error } = await applyPublicRecipeGate(
-          supabase
-            .from("recipes")
-            .select("country,continent")
-            .or("is_african.eq.true,continent.eq.Africa")
-        )
-          .not("country", "is", null)
-          .range(from, from + PAGE - 1);
-        if (error || !data || data.length === 0) break;
-        rows.push(...data);
-        if (data.length < PAGE) break;
+      try {
+        const data = await fetchCountryCoverage();
+        if (!cancelled) setSnapshot(data);
+      } finally {
+        if (!cancelled) setLoading(false);
       }
-      const map = new Map<string, CountryStat>();
-      rows.forEach((r) => {
-        const raw = r.country?.trim();
-        if (!raw) return;
-        const slug = canonicalCountrySlug(toCountrySlug(raw));
-        if (!slug) return;
-        const country = countryDisplayName(slug);
-        const cur = map.get(slug) || {
-          slug,
-          country,
-          continent: r.continent || getContinent(country),
-          count: 0,
-        };
-        cur.count += 1;
-        if (!cur.continent && r.continent) cur.continent = r.continent;
-        map.set(slug, cur);
-      });
-      setCountries([...map.values()].sort((a, b) => b.count - a.count));
-      setLoading(false);
     })();
+    return () => {
+      cancelled = true;
+    };
   }, []);
 
-  const grouped = countries.reduce((acc, c) => {
-    const k = c.continent || "Other";
-    (acc[k] = acc[k] || []).push(c);
-    return acc;
-  }, {} as Record<string, CountryStat[]>);
-
-  const africanCovered = countries.filter(
-    (c) => (c.continent || getContinent(c.country)) === "Africa"
-  ).length;
-  const africanPct = Math.min(100, Math.round((africanCovered / 54) * 100));
-  const totalRecipes = countries.reduce((sum, c) => sum + c.count, 0);
+  const grouped = useMemo(() => {
+    if (!snapshot) return [] as [string, CountryCoverageSnapshot["rows"]][];
+    const map = new Map<string, CountryCoverageSnapshot["rows"]>();
+    for (const row of snapshot.rows) {
+      const list = map.get(row.subregion) || [];
+      list.push(row);
+      map.set(row.subregion, list);
+    }
+    return [...map.entries()]
+      .map(([region, list]) => [
+        region,
+        [...list].sort((a, b) => b.count - a.count || a.name.localeCompare(b.name)),
+      ] as [string, CountryCoverageSnapshot["rows"]])
+      .sort((a, b) => a[0].localeCompare(b[0]));
+  }, [snapshot]);
 
   return (
     <div className="min-h-screen">
       <PageMeta
         title="African Recipes by Country & Island | LadhaQuest"
-        description="Browse authentic African recipes by country and island — from Nigeria and Ethiopia to Cape Verde, Madagascar, Mauritius, Seychelles and São Tomé."
+        description="Browse authentic African recipes by country — all 54 nations with live dish counts, pantry staples, and step-by-step cooking guides."
         canonical="https://www.ladhaquest.com/countries"
       />
       <Navigation />
-      <main className="container mx-auto px-6 py-12">
+      <main className="container mx-auto px-6 py-12 pt-24">
         <header className="mb-8 text-center">
           <h1 className="text-4xl md:text-5xl font-bold">African Recipes by Country</h1>
-          <p className="text-muted-foreground mt-2">
-            Explore {countries.length} African cuisines and {totalRecipes} recipes across the mainland and islands
+          <p className="text-muted-foreground mt-2 max-w-2xl mx-auto">
+            {snapshot
+              ? `${snapshot.totalRecipes.toLocaleString()} published recipes across ${snapshot.countriesWithRecipes} of ${snapshot.africanCountryTarget} African countries — counts you can audit.`
+              : "Explore African cuisines across the mainland and islands"}
           </p>
         </header>
 
-        <Card className="mb-10 max-w-2xl mx-auto">
+        <Card className="mb-8 max-w-2xl mx-auto border-primary/15">
           <CardContent className="p-6">
             <div className="flex items-center justify-between mb-2">
-              <span className="font-semibold">Every African country we've cooked</span>
-              <span className="text-sm text-muted-foreground">{africanCovered}/54</span>
+              <span className="font-semibold flex items-center gap-2">
+                <ShieldCheck className="h-4 w-4 text-primary" />
+                Verified country coverage
+              </span>
+              <span className="text-sm text-muted-foreground tabular-nums">
+                {snapshot
+                  ? `${snapshot.countriesWithRecipes}/${snapshot.africanCountryTarget}`
+                  : "—/54"}
+              </span>
             </div>
-            <Progress value={africanPct} className="h-3" />
+            <Progress value={snapshot?.coveragePercent ?? 0} className="h-3" />
             <p className="text-xs text-muted-foreground mt-2">
-              {africanPct}% of the continent covered with authentic, country-attributed recipes.
+              Every country below shows a live recipe count. Gaps stay visible — download the full
+              ledger anytime.
             </p>
+            <div className="mt-4 flex flex-wrap gap-2">
+              <Button asChild size="sm" variant="outline">
+                <Link to="/coverage">
+                  <Download className="mr-1.5 h-3.5 w-3.5" />
+                  Open coverage ledger
+                </Link>
+              </Button>
+              <Button asChild size="sm" variant="ghost">
+                <Link to="/atlas">Top dishes atlas</Link>
+              </Button>
+            </div>
           </CardContent>
         </Card>
 
-
-        {loading ? (
+        {loading || !snapshot ? (
           <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
-            {[...Array(12)].map((_, i) => <Skeleton key={i} className="h-20 w-full" />)}
+            {[...Array(12)].map((_, i) => (
+              <Skeleton key={i} className="h-20 w-full" />
+            ))}
           </div>
         ) : (
-          Object.entries(grouped).map(([continent, list]) => (
-            <section key={continent} className="mb-10">
-              <h2 className="text-2xl font-semibold mb-4">{continent}</h2>
+          grouped.map(([region, list]) => (
+            <section key={region} className="mb-10">
+              <div className="mb-4 flex items-baseline justify-between gap-3">
+                <h2 className="text-2xl font-semibold">{region}</h2>
+                <span className="text-xs text-muted-foreground tabular-nums">
+                  {list.reduce((s, c) => s + c.count, 0).toLocaleString()} recipes · {list.length}{" "}
+                  countries
+                </span>
+              </div>
               <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3">
-                {list.map(c => (
+                {list.map((c) => (
                   <Link key={c.slug} to={`/country/${c.slug}`}>
-                    <Card className="hover:shadow-md hover:border-primary/50 transition-all">
+                    <Card className="h-full hover:shadow-md hover:border-primary/50 transition-all">
                       <CardContent className="p-4 flex items-center gap-3">
-                        <span className="text-3xl">{getCountryFlag(c.country)}</span>
-                        <div className="min-w-0">
-                          <p className="font-semibold truncate">{c.country}</p>
-                          <p className="text-xs text-muted-foreground">{c.count} recipes</p>
+                        <span className="text-3xl">{c.flag}</span>
+                        <div className="min-w-0 flex-1">
+                          <p className="font-semibold truncate">{c.name}</p>
+                          <Badge
+                            variant={c.count > 0 ? "secondary" : "outline"}
+                            className="mt-1 text-[10px] tabular-nums"
+                          >
+                            {c.count} {c.count === 1 ? "dish" : "dishes"}
+                          </Badge>
                         </div>
                       </CardContent>
                     </Card>

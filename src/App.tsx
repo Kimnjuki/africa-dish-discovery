@@ -47,6 +47,8 @@ const ImageScraper = lazy(() => import("./pages/ImageScraper"));
 const CulturalStory = lazy(() => import("./pages/CulturalStory"));
 const CountryRecipes = lazy(() => import("./pages/CountryRecipes"));
 const CountriesIndex = lazy(() => import("./pages/CountriesIndex"));
+const Coverage = lazy(() => import("./pages/Coverage"));
+const CookingCompanion = lazy(() => import("./pages/CookingCompanion"));
 const DishAtlas = lazy(() => import("./pages/DishAtlas"));
 const DishEncyclopedia = lazy(() => import("./pages/DishEncyclopedia"));
 const SubmitRecipe = lazy(() => import("./pages/SubmitRecipe"));
@@ -151,6 +153,8 @@ const App = () => (
               <Route path="/image-scraper" element={<AdminGate><ImageScraper /></AdminGate>} />
               <Route path="/story/:dishSlug" element={<CulturalStory />} />
               <Route path="/countries" element={<CountriesIndex />} />
+              <Route path="/coverage" element={<Coverage />} />
+              <Route path="/cooking-companion" element={<CookingCompanion />} />
               <Route path="/atlas" element={<DishAtlas />} />
               <Route path="/dish/:dishSlug" element={<DishEncyclopedia />} />
               <Route path="/country/:countrySlug" element={<CountryRecipes />} />

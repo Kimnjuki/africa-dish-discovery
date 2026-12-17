@@ -1,8 +1,10 @@
+import { Link } from "react-router-dom";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { PageMeta } from "@/components/seo/PageMeta";
 import { HubSeoContent } from "@/components/seo/HubSeoContent";
 import { Users, Heart, Globe, Award, BookOpen, ChefHat } from "lucide-react";
+import { Button } from "@/components/ui/button";
 
 const About = () => {
   return (
@@ -24,9 +26,15 @@ const About = () => {
               Celebrating Africa's Culinary Heritage
             </h1>
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
-              LadhaQuest is more than a recipe platform—it's a journey through the diverse flavors, 
-              traditions, and stories that make African cuisine truly extraordinary.
+              LadhaQuest is the pan-African cooking companion — verified recipes from all 54
+              countries, pantry-aware matching, and AI meal planning so catalog depth becomes
+              dinner tonight.
             </p>
+            <div className="mt-6">
+              <Button asChild variant="outline">
+                <Link to="/cooking-companion">See our competitive edge</Link>
+              </Button>
+            </div>
           </div>
         </section>
 

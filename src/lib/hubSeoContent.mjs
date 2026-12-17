@@ -24,6 +24,7 @@ export const HUB_SEO_CONTENT = {
           { href: "/recipes", label: "Browse African recipes" },
           { href: "/atlas", label: "Open the food atlas" },
           { href: "/countries", label: "Recipes by country" },
+          { href: "/coverage", label: "Verify coverage ledger" },
           { href: "/cuisine-map", label: "Cuisine map of Africa" },
         ],
       },
@@ -31,6 +32,27 @@ export const HUB_SEO_CONTENT = {
         heading: "Why LadhaQuest is Africa-first",
         paragraphs: [
           "Search and discovery surfaces prioritize African dishes so topical authority stays clear. Global cookbook imports may still be reachable in the app, but organic search and default lists lead with African food from all 54 countries and African islands.",
+          "Unlike atlas-only or SEO-only competitors, LadhaQuest combines verified country-level recipe counts, pantry-aware matching, and AI meal planning so catalog size is backed by tools that help you cook tonight.",
+        ],
+      },
+    ],
+  },
+  "/coverage": {
+    h1: "African Recipe Coverage Ledger",
+    intro:
+      "A public, auditable count of published African recipes on LadhaQuest for every African country. Download the JSON snapshot anytime to verify continental coverage claims.",
+    sections: [
+      {
+        heading: "Why this ledger exists",
+        paragraphs: [
+          "Recipe catalog headlines are easy to advertise and hard for cooks to check. This ledger uses the same published and indexable filters as our browse pages, then groups counts by canonical country so aliases do not inflate totals.",
+          "Use it alongside country food guides, the dish atlas rankings, pantry matching, and meal planning — the combination that positions LadhaQuest as a pan-African cooking companion rather than a static recipe list.",
+        ],
+        links: [
+          { href: "/countries", label: "Country food guides" },
+          { href: "/atlas", label: "Dish rankings atlas" },
+          { href: "/pantry", label: "Pantry matcher" },
+          { href: "/open-data", label: "Open data catalog" },
         ],
       },
     ],
@@ -224,16 +246,17 @@ export const HUB_SEO_CONTENT = {
   "/countries": {
     h1: "African Recipes by Country & Island",
     intro:
-      "Browse authentic African recipes by country and island. Each food guide highlights local staples, how meals are structured through the day, festive dishes, and a growing list of step-by-step recipes with cultural context.",
+      "Browse authentic African recipes by country and island. Each food guide highlights local staples, how meals are structured through the day, festive dishes, and a growing list of step-by-step recipes with cultural context. Live dish counts for all 54 countries are published on the coverage ledger.",
     sections: [
       {
         heading: "Mainland and island kitchens",
         paragraphs: [
           "Open Nigeria for jollof and egusi, Ethiopia for injera and wot, Kenya for ugali and mahamri, Morocco for tagines, or South Africa for braai classics. Island hubs cover Cape Verdean cachupa, Malagasy snacks, Mauritian Creole curries, Seychellois grilled fish, Comorian coconut cooking, and Santomean breadfruit dishes.",
-          "Country pages are built for discovery and SEO clarity: one canonical hub per place, Africa-first coverage, and links into full recipes rather than thin duplicate URLs.",
+          "Country pages are built for discovery and SEO clarity: one canonical hub per place, Africa-first coverage, and links into full recipes rather than thin duplicate URLs. Each guide also surfaces signature “what to eat” picks with prep and cook times.",
           "Use this index when you know the cuisine you want — Ghanaian banku, Senegalese yassa, Egyptian koshari, or Tanzanian pilau — and need a stable place to start before opening individual recipes.",
         ],
         links: [
+          { href: "/coverage", label: "Coverage ledger" },
           { href: "/country/nigeria", label: "Nigeria" },
           { href: "/country/ethiopia", label: "Ethiopia" },
           { href: "/country/cape-verde", label: "Cape Verde" },

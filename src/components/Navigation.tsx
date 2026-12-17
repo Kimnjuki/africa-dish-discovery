@@ -80,6 +80,8 @@ const Navigation = () => {
   /** Destinations grouped under Explore — keep this short. */
   const exploreItems = [
     { label: "Countries", href: "/countries" },
+    { label: "Coverage ledger", href: "/coverage" },
+    { label: "Cooking companion", href: "/cooking-companion" },
     { label: "Meals", href: "/meals" },
     { label: "Collections", href: "/collections" },
     { label: "Ingredients & swaps", href: "/african-ingredients" },

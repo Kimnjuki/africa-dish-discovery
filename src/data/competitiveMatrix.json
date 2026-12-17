@@ -1,0 +1,342 @@
+{
+  "meta": {
+    "title": "African Culinary Platforms — Interactive Competitive Matrix",
+    "generated": "2026-12-17",
+    "scope": "Africa-focused recipe discovery, culinary atlas, and food-content platforms",
+    "subject": "LadhaQuest",
+    "description": "Structured dataset for an interactive competitive matrix comparing cuisine depth, delivery model, and market footprint. Scores are analyst estimates derived from published catalog sizes and platform positioning.",
+    "scoring_scale": {
+      "min": 1,
+      "max": 10
+    },
+    "citation_note": "Catalog figures and coverage claims are sourced from platform pages and indexed descriptions listed in sources."
+  },
+  "interaction": {
+    "default_x": "cuisine_depth_score",
+    "default_y": "market_footprint_score",
+    "bubble_size": "catalog_size",
+    "color_by": "platform_type",
+    "filters": [
+      "platform_type",
+      "delivery_model",
+      "africa_coverage"
+    ],
+    "tooltip_fields": [
+      "name",
+      "catalog_size",
+      "africa_countries",
+      "delivery_model",
+      "primary_threat"
+    ],
+    "matrix_axes": {
+      "x": "Cuisine depth (catalog breadth and country coverage)",
+      "y": "Market footprint (geographic reach and brand reach)"
+    }
+  },
+  "dimensions": [
+    {
+      "id": "cuisine_depth",
+      "label": "Cuisine depth",
+      "definition": "Breadth of African dish coverage measured by catalog size, number of African countries covered, and depth of country-level recipe structure.",
+      "inputs": [
+        "recipe_or_dish_count",
+        "africa_countries_covered",
+        "country_level_browsing",
+        "recipe_detail"
+      ]
+    },
+    {
+      "id": "delivery_model",
+      "label": "Delivery model",
+      "definition": "How the platform delivers value to users: editorial content, recipe database, culinary atlas, mobile app, or food delivery.",
+      "inputs": [
+        "content_only",
+        "app_based",
+        "marketplace",
+        "logistics"
+      ]
+    },
+    {
+      "id": "market_footprint",
+      "label": "Market footprint",
+      "definition": "Geographic and brand reach across Africa and globally, including whether the platform is African-only or part of a global food database.",
+      "inputs": [
+        "africa_countries",
+        "global_presence",
+        "brand_recognition",
+        "language_reach"
+      ]
+    }
+  ],
+  "platforms": [
+    {
+      "id": "ladhaquest",
+      "name": "LadhaQuest",
+      "website": "https://www.ladhaquest.com",
+      "platform_type": "African recipe discovery",
+      "is_subject": true,
+      "catalog_size": 2100,
+      "catalog_unit": "recipes",
+      "africa_countries": 54,
+      "africa_coverage": "All 54 African countries",
+      "cuisine_depth_score": 10.0,
+      "market_footprint_score": 5.0,
+      "delivery_model": "Content-only recipe catalog with pantry tools and AI recommendations",
+      "delivery_category": "Content and discovery",
+      "market_footprint": "Pan-African digital reach; early-stage brand",
+      "primary_market": "Home cooks exploring African cuisine",
+      "key_features": [
+        "2,100+ recipes",
+        "54-country coverage",
+        "Region and country browsing",
+        "Pantry tools",
+        "AI-powered recommendations"
+      ],
+      "strengths": [
+        "Largest published Africa-focused recipe catalog in this set",
+        "Complete 54-country coverage",
+        "Pantry-aware and AI-assisted cooking"
+      ],
+      "vulnerabilities": [
+        "Limited brand recognition versus TasteAtlas",
+        "Catalog claims are difficult for users to verify",
+        "No first-party delivery or commerce layer"
+      ],
+      "primary_threat": "world.food",
+      "threat_level": "High",
+      "sources": [
+        "https://websitelaunches.com/site/ladhaquest.com"
+      ]
+    },
+    {
+      "id": "world_food",
+      "name": "world.food",
+      "website": "https://world.food/continents/africa",
+      "platform_type": "Global culinary atlas",
+      "is_subject": false,
+      "catalog_size": 1963,
+      "catalog_unit": "signature dishes",
+      "africa_countries": 54,
+      "africa_coverage": "All 54 African countries",
+      "cuisine_depth_score": 9.6,
+      "market_footprint_score": 7.0,
+      "delivery_model": "Content-only culinary atlas with country and dish discovery",
+      "delivery_category": "Content and discovery",
+      "market_footprint": "Global food atlas with pan-African coverage",
+      "primary_market": "Travelers, food explorers, and culinary researchers",
+      "key_features": [
+        "1,963 African signature dishes",
+        "54-country Africa section",
+        "Country cuisine pages",
+        "Regional navigation"
+      ],
+      "strengths": [
+        "Closest catalog breadth to LadhaQuest",
+        "Strong country-level structure",
+        "Global culinary context"
+      ],
+      "vulnerabilities": [
+        "Less Africa-specific brand identity",
+        "No pantry or AI meal-planning layer"
+      ],
+      "primary_threat": "LadhaQuest",
+      "threat_level": "High",
+      "sources": [
+        "https://world.food/continents/africa"
+      ]
+    },
+    {
+      "id": "baku_kitchen",
+      "name": "Baku Kitchen",
+      "website": "https://bakukitchen.com/regions/africa/",
+      "platform_type": "Global culinary atlas",
+      "is_subject": false,
+      "catalog_size": 1438,
+      "catalog_unit": "dishes",
+      "africa_countries": 54,
+      "africa_coverage": "All 54 African countries",
+      "cuisine_depth_score": 8.8,
+      "market_footprint_score": 5.5,
+      "delivery_model": "Content-only dish atlas with recipes and country browsing",
+      "delivery_category": "Content and discovery",
+      "market_footprint": "Global atlas with structured African country pages",
+      "primary_market": "Home cooks and culinary researchers",
+      "key_features": [
+        "1,438 African dishes",
+        "54 African country pages",
+        "Dish-level country counts",
+        "Ingredient filtering"
+      ],
+      "strengths": [
+        "Deep country-level dish counts",
+        "Strong structured browsing",
+        "Useful for country-specific research"
+      ],
+      "vulnerabilities": [
+        "Smaller catalog than LadhaQuest",
+        "Lower brand recognition"
+      ],
+      "primary_threat": "LadhaQuest",
+      "threat_level": "Medium-high",
+      "sources": [
+        "https://bakukitchen.com/regions/africa/",
+        "https://bakukitchen.com/countries/"
+      ]
+    },
+    {
+      "id": "the_africa_blog",
+      "name": "The Africa Blog",
+      "website": "https://theafricablog.com/recipes/",
+      "platform_type": "African recipe content",
+      "is_subject": false,
+      "catalog_size": 1109,
+      "catalog_unit": "recipes",
+      "africa_countries": 54,
+      "africa_coverage": "All 54 African countries",
+      "cuisine_depth_score": 8.0,
+      "market_footprint_score": 5.0,
+      "delivery_model": "Content-only recipe website with SEO-led country pages",
+      "delivery_category": "Content and discovery",
+      "market_footprint": "Pan-African digital reach through search-driven content",
+      "primary_market": "Home cooks searching for specific African recipes",
+      "key_features": [
+        "1,109 recipes",
+        "54-country coverage",
+        "Full ingredient lists",
+        "Step-by-step methods",
+        "Cooking times"
+      ],
+      "strengths": [
+        "Highly practical recipe pages",
+        "Strong search-intent coverage",
+        "Complete country coverage"
+      ],
+      "vulnerabilities": [
+        "Smaller catalog",
+        "Less differentiated technology"
+      ],
+      "primary_threat": "LadhaQuest",
+      "threat_level": "Medium",
+      "sources": [
+        "https://theafricablog.com/recipes/"
+      ]
+    },
+    {
+      "id": "tasteatlas",
+      "name": "TasteAtlas",
+      "website": "https://www.tasteatlas.com/africa",
+      "platform_type": "Global food atlas",
+      "is_subject": false,
+      "catalog_size": null,
+      "catalog_unit": "dishes and ratings",
+      "africa_countries": 54,
+      "africa_coverage": "Pan-African coverage within a global database",
+      "cuisine_depth_score": 8.5,
+      "market_footprint_score": 10.0,
+      "delivery_model": "Content-only global food atlas with ratings, rankings, and discovery",
+      "delivery_category": "Content and discovery",
+      "market_footprint": "Global consumer brand with African city, region, and dish pages",
+      "primary_market": "Global food travelers and curious diners",
+      "key_features": [
+        "African top-100 dish rankings",
+        "City and region pages",
+        "User ratings",
+        "Global food database"
+      ],
+      "strengths": [
+        "Strongest brand recognition",
+        "High-intent food discovery traffic",
+        "Ratings and ranking credibility"
+      ],
+      "vulnerabilities": [
+        "Not Africa-specific",
+        "African catalog depth is less transparent than dedicated platforms"
+      ],
+      "primary_threat": "LadhaQuest",
+      "threat_level": "High (indirect)",
+      "sources": [
+        "https://www.tasteatlas.com/africa",
+        "https://www.tasteatlas.com/best-rated-dishes-in-africa"
+      ]
+    },
+    {
+      "id": "54_flavours",
+      "name": "54 Flavours",
+      "website": "https://54flavours.com/countries",
+      "platform_type": "African recipe archive",
+      "is_subject": false,
+      "catalog_size": null,
+      "catalog_unit": "recipes",
+      "africa_countries": 54,
+      "africa_coverage": "All 54 African countries",
+      "cuisine_depth_score": 6.0,
+      "market_footprint_score": 4.0,
+      "delivery_model": "Content-only African recipe archive",
+      "delivery_category": "Content and discovery",
+      "market_footprint": "Pan-African niche archive",
+      "primary_market": "Home cooks and African cuisine enthusiasts",
+      "key_features": [
+        "54-country index",
+        "Regional browsing",
+        "African recipe archive"
+      ],
+      "strengths": [
+        "Clear all-54-countries positioning",
+        "Simple country index"
+      ],
+      "vulnerabilities": [
+        "Much smaller recipe collection",
+        "Limited feature differentiation"
+      ],
+      "primary_threat": "LadhaQuest",
+      "threat_level": "Low-medium",
+      "sources": [
+        "https://54flavours.com/countries"
+      ]
+    },
+    {
+      "id": "african_cuisines_app",
+      "name": "African Cuisines app",
+      "website": "https://africancuisines.app/",
+      "platform_type": "African recipe mobile app",
+      "is_subject": false,
+      "catalog_size": 500,
+      "catalog_unit": "recipes",
+      "africa_countries": 54,
+      "africa_coverage": "All 54 African countries",
+      "cuisine_depth_score": 5.5,
+      "market_footprint_score": 4.5,
+      "delivery_model": "Mobile app with recipes and personal collections",
+      "delivery_category": "App-based content",
+      "market_footprint": "Pan-African mobile reach",
+      "primary_market": "Mobile-first home cooks",
+      "key_features": [
+        "500+ recipes",
+        "54-country coverage",
+        "Personal recipe collections"
+      ],
+      "strengths": [
+        "Mobile-first experience",
+        "Complete country coverage",
+        "Personal collections"
+      ],
+      "vulnerabilities": [
+        "Shallow catalog relative to LadhaQuest",
+        "Limited web discovery"
+      ],
+      "primary_threat": "LadhaQuest",
+      "threat_level": "Low",
+      "sources": [
+        "https://africancuisines.app/"
+      ]
+    }
+  ],
+  "comparison_summary": {
+    "catalog_leader": "LadhaQuest",
+    "closest_direct_competitor": "world.food",
+    "strongest_brand": "TasteAtlas",
+    "best_structured_country_depth": "Baku Kitchen",
+    "best_search_content_competitor": "The Africa Blog",
+    "key_insight": "LadhaQuest leads on published catalog size and complete country coverage, but faces its closest direct challenge from world.food and its strongest indirect challenge from TasteAtlas."
+  }
+}
