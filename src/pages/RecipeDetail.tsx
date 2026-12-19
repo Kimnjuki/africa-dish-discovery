@@ -211,27 +211,30 @@ const RecipeDetail = () => {
         return;
       }
 
-      cacheRecipe({
-        id: parsed.id!,
-        name: parsed.name,
-        country: parsed.country || "",
-        image_url: parsed.image_url ?? null,
-        prep_time: parsed.prep_time ?? null,
-        cook_time: parsed.cook_time ?? null,
-        servings: parsed.servings ?? null,
-        difficulty: parsed.difficulty ?? null,
-        summary: parsed.summary ?? null,
-        slug: parsed.slug || slug,
-        ingredients: parsed.ingredients,
-        steps: parsed.steps,
-      });
-      trackRecipeView({
-        id: parsed.id!,
-        slug: parsed.slug || slug || "",
-        name: parsed.name,
-        country: parsed.country || undefined,
-        imageUrl: parsed.image_url,
-      });
+      const canonicalSlug = canonicalRecipeSlug(parsed.slug || slug || "");
+      if (isAfricanRecipe(parsed)) {
+        cacheRecipe({
+          id: parsed.id!,
+          name: parsed.name,
+          country: parsed.country || "",
+          image_url: parsed.image_url ?? null,
+          prep_time: parsed.prep_time ?? null,
+          cook_time: parsed.cook_time ?? null,
+          servings: parsed.servings ?? null,
+          difficulty: parsed.difficulty ?? null,
+          summary: parsed.summary ?? null,
+          slug: canonicalSlug,
+          ingredients: parsed.ingredients,
+          steps: parsed.steps,
+        });
+        trackRecipeView({
+          id: parsed.id!,
+          slug: canonicalSlug,
+          name: parsed.name,
+          country: parsed.country || undefined,
+          imageUrl: parsed.image_url,
+        });
+      }
       track(EVENTS.RECIPE_VIEWED, {
         slug: parsed.slug || slug,
         name: parsed.name,

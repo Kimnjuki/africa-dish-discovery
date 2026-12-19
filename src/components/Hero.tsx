@@ -33,7 +33,7 @@ const Hero = () => {
           </h1>
           
           <p className="mx-auto mb-8 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-xl md:text-2xl">
-            The pan-African cooking companion — 2,100+ recipes from all 54 countries, with pantry
+            The pan-African cooking companion — published recipes from all 54 countries, with pantry
             matching and AI meal plans so you know what to cook tonight.
           </p>
           
@@ -64,7 +64,7 @@ const Hero = () => {
         {/* Stats — desktop/tablet only; link coverage claim to auditable ledger */}
         <div className="mx-auto mt-16 hidden w-full max-w-2xl grid-cols-3 items-stretch justify-items-stretch gap-8 sm:grid">
           {[
-            { number: "2,100+", label: "African recipes", icon: ChefHat, href: "/coverage" },
+            { number: "1,100+", label: "Published recipes", icon: ChefHat, href: "/coverage" },
             { number: "5", label: "Regions", icon: MapPin, href: "/countries" },
             { number: "54", label: "Countries verified", icon: Globe, href: "/coverage" },
           ].map((stat) => (

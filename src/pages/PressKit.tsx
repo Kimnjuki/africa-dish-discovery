@@ -51,7 +51,7 @@ const PressKit = () => {
           <h2 className="mb-3 text-xl font-semibold">Product facts</h2>
           <ul className="list-disc space-y-2 pl-5 text-muted-foreground">
             <li>
-              2,100+ African recipes with country and cultural attribution — live counts on{" "}
+              1,100+ published African recipes with country and cultural attribution — live counts on{" "}
               <Link to="/coverage" className="text-primary hover:underline">
                 /coverage
               </Link>

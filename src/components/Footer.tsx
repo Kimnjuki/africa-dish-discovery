@@ -196,7 +196,7 @@ const Footer = () => {
           <div className="flex items-center gap-1 text-sm text-background/80">
             <MapPin className="w-3 h-3" />
             <Link to="/coverage" className="hover:text-primary transition-colors">
-              2,100+ Recipes • 54 African Countries (verified)
+              1,100+ published recipes • 54 African Countries (verified)
             </Link>
           </div>
         </div>

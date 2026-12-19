@@ -15,18 +15,129 @@
  * (e.g. Halloumi Fries on /country/cyprus).
  */
 export const INDEXABLE_AFRICAN_COUNTRY_SLUGS = new Set([
+  "algeria",
+  "angola",
+  "benin",
+  "botswana",
+  "burkina-faso",
+  "burundi",
+  "cameroon",
   "cape-verde",
+  "central-african-republic",
+  "chad",
+  "comoros",
+  "democratic-republic-of-the-congo",
+  "djibouti",
+  "egypt",
+  "equatorial-guinea",
+  "eritrea",
+  "eswatini",
+  "ethiopia",
+  "gabon",
+  "gambia",
+  "ghana",
+  "guinea",
+  "guinea-bissau",
+  "ivory-coast",
+  "kenya",
+  "lesotho",
+  "liberia",
+  "libya",
+  "madagascar",
+  "malawi",
+  "mali",
+  "mauritania",
+  "mauritius",
+  "morocco",
+  "mozambique",
+  "namibia",
+  "niger",
+  "nigeria",
+  "republic-of-the-congo",
+  "rwanda",
   "sao-tome-and-principe",
+  "senegal",
+  "seychelles",
+  "sierra-leone",
+  "somalia",
+  "south-africa",
+  "south-sudan",
+  "sudan",
+  "tanzania",
+  "togo",
+  "tunisia",
+  "uganda",
+  "zambia",
+  "zimbabwe",
 ]);
 
 /** @type {CountryRecord[]} */
-export const COUNTRIES = [
-  // African island / Lusophone aliases (keep one indexable hub each).
+const AFRICAN_COUNTRIES = [
+  { slug: "algeria", name: "Algeria", aliases: [] },
+  { slug: "angola", name: "Angola", aliases: [] },
+  { slug: "benin", name: "Benin", aliases: [] },
+  { slug: "botswana", name: "Botswana", aliases: [] },
+  { slug: "burkina-faso", name: "Burkina Faso", aliases: [] },
+  { slug: "burundi", name: "Burundi", aliases: [] },
+  { slug: "cameroon", name: "Cameroon", aliases: [] },
   {
     slug: "cape-verde",
     name: "Cape Verde",
     aliases: ["Cabo Verde", "CV", "Republic of Cabo Verde"],
   },
+  { slug: "central-african-republic", name: "Central African Republic", aliases: [] },
+  { slug: "chad", name: "Chad", aliases: [] },
+  { slug: "comoros", name: "Comoros", aliases: [] },
+  {
+    slug: "democratic-republic-of-the-congo",
+    name: "Democratic Republic of the Congo",
+    aliases: ["DR Congo", "DRC", "Congo-Kinshasa"],
+  },
+  { slug: "djibouti", name: "Djibouti", aliases: [] },
+  { slug: "egypt", name: "Egypt", aliases: [] },
+  { slug: "equatorial-guinea", name: "Equatorial Guinea", aliases: [] },
+  { slug: "eritrea", name: "Eritrea", aliases: [] },
+  { slug: "eswatini", name: "Eswatini", aliases: ["Swaziland"] },
+  { slug: "ethiopia", name: "Ethiopia", aliases: [] },
+  { slug: "gabon", name: "Gabon", aliases: [] },
+  { slug: "gambia", name: "Gambia", aliases: ["The Gambia"] },
+  { slug: "ghana", name: "Ghana", aliases: [] },
+  { slug: "guinea", name: "Guinea", aliases: [] },
+  {
+    slug: "guinea-bissau",
+    name: "Guinea-Bissau",
+    aliases: ["Guinea Bissau"],
+  },
+  {
+    slug: "ivory-coast",
+    name: "Ivory Coast",
+    aliases: [
+      "Cote d'Ivoire",
+      "Côte d'Ivoire",
+      "Cote D Ivoire",
+      "Cote d Ivoire",
+    ],
+  },
+  { slug: "kenya", name: "Kenya", aliases: [] },
+  { slug: "lesotho", name: "Lesotho", aliases: [] },
+  { slug: "liberia", name: "Liberia", aliases: [] },
+  { slug: "libya", name: "Libya", aliases: [] },
+  { slug: "madagascar", name: "Madagascar", aliases: [] },
+  { slug: "malawi", name: "Malawi", aliases: [] },
+  { slug: "mali", name: "Mali", aliases: [] },
+  { slug: "mauritania", name: "Mauritania", aliases: [] },
+  { slug: "mauritius", name: "Mauritius", aliases: [] },
+  { slug: "morocco", name: "Morocco", aliases: [] },
+  { slug: "mozambique", name: "Mozambique", aliases: [] },
+  { slug: "namibia", name: "Namibia", aliases: [] },
+  { slug: "niger", name: "Niger", aliases: [] },
+  { slug: "nigeria", name: "Nigeria", aliases: [] },
+  {
+    slug: "republic-of-the-congo",
+    name: "Republic of the Congo",
+    aliases: ["Congo-Brazzaville", "Congo Republic"],
+  },
+  { slug: "rwanda", name: "Rwanda", aliases: [] },
   {
     slug: "sao-tome-and-principe",
     name: "São Tomé and Príncipe",
@@ -38,6 +149,24 @@ export const COUNTRIES = [
       "STP",
     ],
   },
+  { slug: "senegal", name: "Senegal", aliases: [] },
+  { slug: "seychelles", name: "Seychelles", aliases: [] },
+  { slug: "sierra-leone", name: "Sierra Leone", aliases: [] },
+  { slug: "somalia", name: "Somalia", aliases: [] },
+  { slug: "south-africa", name: "South Africa", aliases: [] },
+  { slug: "south-sudan", name: "South Sudan", aliases: [] },
+  { slug: "sudan", name: "Sudan", aliases: [] },
+  { slug: "tanzania", name: "Tanzania", aliases: ["United Republic of Tanzania"] },
+  { slug: "togo", name: "Togo", aliases: [] },
+  { slug: "tunisia", name: "Tunisia", aliases: [] },
+  { slug: "uganda", name: "Uganda", aliases: [] },
+  { slug: "zambia", name: "Zambia", aliases: [] },
+  { slug: "zimbabwe", name: "Zimbabwe", aliases: [] },
+];
+
+/** @type {CountryRecord[]} */
+export const COUNTRIES = [
+  ...AFRICAN_COUNTRIES,
   { slug: "argentina", name: "Argentina", aliases: ["AR", "Ar"] },
   { slug: "australia", name: "Australia", aliases: ["AU", "Au"] },
   { slug: "china", name: "China", aliases: ["CN", "Cn"] },
@@ -120,6 +249,8 @@ const queryNamesBySlug = new Map();
 
 export function toCountrySlug(name) {
   return String(name || "")
+    .normalize("NFKD")
+    .replace(/[\u0300-\u036f]/g, "")
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-+|-+$/g, "");
@@ -142,6 +273,11 @@ for (const country of COUNTRIES) {
     if (aliasSlug && aliasSlug !== country.slug) aliasToCanonical.set(aliasSlug, country.slug);
   }
 }
+
+// Legacy accent-stripped hubs produced before NFKD slug folding.
+aliasToCanonical.set("c-te-d-ivoire", "ivory-coast");
+aliasToCanonical.set("cote-d-ivoire", "ivory-coast");
+aliasToCanonical.set("s-o-tom", "sao-tome-and-principe");
 
 /**
  * Preferred country slug, or null when the slug should not be an indexable page.

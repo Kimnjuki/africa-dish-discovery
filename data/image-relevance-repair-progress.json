@@ -1,0 +1,1261 @@
+{
+  "doneIds": [
+    "f5607bd4-b25f-4084-be79-302954618fbf",
+    "58eb849e-f604-4b9a-96af-78aec27255e0",
+    "15b80eff-a089-4106-96e8-15e7ffb76bee",
+    "0870432d-d05f-4399-a71b-e3f08439e7bc",
+    "755a0939-9929-4a67-886e-cc12b5b3b79d",
+    "3570556c-0866-47cf-b87a-c5441ee3b7f0",
+    "3b82e6af-c826-4e04-a931-d26402f23553",
+    "4a7c50e6-3ebb-4102-888f-58b57dc36959",
+    "a7adb8be-36a2-4a49-9950-296e419c4712",
+    "c60f618f-57f6-40d1-ba43-2411a4f3e315",
+    "52dd9c5e-df82-4af7-aa70-b46c863e47af",
+    "7ce4f9b3-2519-4302-b08e-662a6037b9b2",
+    "5b861a90-d2e7-455a-b42a-b74ff3a7b55a",
+    "884ebcfd-c891-4249-b322-9e7f48a2cded",
+    "88e7b245-4a50-48c9-9f6c-1552c2202db5",
+    "0cb727da-d817-413d-b56a-5e15bc4a2efe",
+    "a5ecc219-658e-401e-936d-4bf595a76c0c",
+    "bdbf47f5-dce4-416b-ad81-e0d10a2322cb",
+    "e89ab227-d488-4e3a-8409-c39744bf829b",
+    "33010eab-4e14-4da0-ae52-bc2c44f17b60",
+    "5a9b2a97-a9ee-4338-8216-0efe79bded21",
+    "a035bff4-7988-4464-9616-7d1ebfe66062",
+    "1c8314d6-0941-437f-8d7f-ad80fb1bf9fc",
+    "e632c39f-af7d-4af0-8968-9df06f82ffec",
+    "a3fa8960-f5ac-471b-b8d5-52e7cd5b750b",
+    "e83687d8-d166-4b82-b2e9-ca2f012769d3",
+    "ecc61123-aa51-44cc-8bc7-2c55db0213b0",
+    "daa5959a-0643-4e5c-99d7-8d3ab30779ea",
+    "ed261a25-abc5-4f57-929e-8682c85a1455",
+    "d70f52ec-e461-4a48-bbb9-0e7cebb26dc8",
+    "1f9cdb4f-247d-4d00-b0b6-a0cfb7d2e2e1",
+    "37bf08a3-512e-4315-b72b-43c15fe507bc",
+    "83fa75f8-69f7-41c6-a204-0e9f11f7821c",
+    "236399cd-5b4b-4187-a1de-ac9c1c160839",
+    "9d425802-923c-4cc1-abfa-c27280e8006a",
+    "9cba7f1f-7904-47fb-b6d8-6ead01b9c289",
+    "0dcfa0db-3d80-4a37-a740-9006f82bd7fa",
+    "dc5019dd-dd1a-4c75-ba39-fe5424d618bf",
+    "bc5445f9-681b-453a-8598-94bdb9dfebe5",
+    "3d255abc-190a-48f9-b1c5-266aaf1f0236",
+    "555f2386-2676-48ae-95d7-0ba2cd257ac5",
+    "0c88b3e3-6954-4568-9769-f0953b8f5889",
+    "7fdb4dad-fa42-4429-8a61-d70fb5addd8c",
+    "1e9768f4-bd0f-40a3-aa30-10bf2e0bd6bb",
+    "58255bae-6453-4a66-9062-472db416ac42",
+    "b8e49622-d04b-424b-8e43-f6135bcd6677",
+    "c5e6f195-6817-4dfb-a013-299fffe953fd",
+    "f4dd4867-b847-4b9c-8baa-bd6896f29418",
+    "c0f1fa8c-87ef-440c-94a8-69dd1174c8c1",
+    "c0a0b86f-ca67-4271-8a48-7fee4eb16818",
+    "0375d092-081e-4b3c-b211-00e2f0f7c558",
+    "c39c8328-d7ff-4279-ac02-f94862d45837",
+    "7d0955aa-2913-4564-bea6-f565ca6a15be",
+    "f9d52638-58a3-4fd4-a42f-942636c881ee",
+    "7f09ba77-3327-4dcc-8007-e7d79d977664",
+    "77a3e1cc-62fd-4724-bff9-5d7540b27eb6"
+  ],
+  "usedUrls": [
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Ugandan_brown_bean_stew.jpg/1280px-Ugandan_brown_bean_stew.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Chipsi_mayai_%28zege%29.jpg/1280px-Chipsi_mayai_%28zege%29.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/f/fe/2_Chapati_warm_and_ready_to_be_eaten.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Feuilles_de_Manioc_pil%C3%A9es_02.jpg/1280px-Feuilles_de_Manioc_pil%C3%A9es_02.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/4/40/Pudding-casero-de-coco-venta-aurelio-restaurante-chipiona.JPG",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Groundnut_Soup.JPG/1280px-Groundnut_Soup.JPG",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Sombe_sauce_served_with_kalo_and_avocado.jpg/1280px-Sombe_sauce_served_with_kalo_and_avocado.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Chicken_Luwombo.JPG/3840px-Chicken_Luwombo.JPG",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Muchomo_in_Gayaza_market.JPG/1280px-Muchomo_in_Gayaza_market.JPG",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Ndizi_nyama.jpg/1280px-Ndizi_nyama.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Raw_Plantain_Fritters_-_ready_to_srve.jpg/1280px-Raw_Plantain_Fritters_-_ready_to_srve.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/2/26/Ruspolia_nitidula_male_%283788698376%29.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Posho%2C_chicken%2C_greens_and_avocado_-_Ugandan_food.jpg/1280px-Posho%2C_chicken%2C_greens_and_avocado_-_Ugandan_food.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Byodoin_Phoenix_Hall_Uji_2009.jpg/3840px-Byodoin_Phoenix_Hall_Uji_2009.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Paysage_Abala_II.jpg/1280px-Paysage_Abala_II.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/0/00/Ablo_logo.png",
+    "https://upload.wikimedia.org/wikipedia/commons/b/bb/Beans_Ball-Akara.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Beans_and_Maize_Porridge%3BAdalu.jpg/1280px-Beans_and_Maize_Porridge%3BAdalu.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/4/43/Asun.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Ayib_and_gomen.jpg/1280px-Ayib_and_gomen.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Babenda_%C3%A0_Kaya.jpg/1280px-Babenda_%C3%A0_Kaya.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Bamia-Ocras_tomate_%28cropped%29.JPG/1280px-Bamia-Ocras_tomate_%28cropped%29.JPG",
+    "https://upload.wikimedia.org/wikipedia/commons/b/b6/Bambalouni_05.JPG",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Banku_and_tilapia_1.jpg/1280px-Banku_and_tilapia_1.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/c/ce/Beyaynetu.JPG",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Bobo_a_Dish_from_Brazil.JPG/1280px-Bobo_a_Dish_from_Brazil.JPG",
+    "https://upload.wikimedia.org/wikipedia/commons/e/e1/Boeber.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Woman_frying_bofrots_001.jpg/1280px-Woman_frying_bofrots_001.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/1_bol_renverse_on_december_2023.jpg/1280px-1_bol_renverse_on_december_2023.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Bolo_de_mandioca_e_nego_bom%2C_Mercado_de_Jacobina.jpg/1280px-Bolo_de_mandioca_e_nego_bom%2C_Mercado_de_Jacobina.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/9/98/Malagasy_woman_selling_bonbon_coco_in_Toamasina_Madagascar.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/9/94/Brikdish.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Ann%27s_Caldeirada_De_Peixe_-_Portuguese_Fish_Stew_%2824922235061%29.jpg/1280px-Ann%27s_Caldeirada_De_Peixe_-_Portuguese_Fish_Stew_%2824922235061%29.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Caldo_de_peixe.jpg/1280px-Caldo_de_peixe.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/ChicoRasta_CamaraoAlhoEOleo_LuisCorreia_PI_%2839054633530%29.jpg/1280px-ChicoRasta_CamaraoAlhoEOleo_LuisCorreia_PI_%2839054633530%29.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/0/0d/Canja_de_galinha.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Chikanda2.jpg/1920px-Chikanda2.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/c/c4/LoveChinChin.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/3/34/COCONUT_RICE_AND_SALAD.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Curried_Beans.jpg/1280px-Curried_Beans.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/SaoPaulo_Municip_Dobrada.svg/1280px-SaoPaulo_Municip_Dobrada.svg.png",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Traditional_Tanzanian_food_-_pilau_kuku%2C_mishkaki%2C_ndizi%2C_%26c..JPG/1280px-Traditional_Tanzanian_food_-_pilau_kuku%2C_mishkaki%2C_ndizi%2C_%26c..JPG",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Nsenene_Totem_of_Buganda.jpg/1280px-Nsenene_Totem_of_Buganda.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Byodoin_Phoenix_Hall_Uji_2009.jpg/1280px-Byodoin_Phoenix_Hall_Uji_2009.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/1/1f/Aprapransa.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Batbout.jpg/1280px-Batbout.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/e/ee/Bazin.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Ugali_beef_stew_with_sukuma_n_fresh_tomatoes_taken_in_Nanyuki%2C_Kenya.jpg/1280px-Ugali_beef_stew_with_sukuma_n_fresh_tomatoes_taken_in_Nanyuki%2C_Kenya.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4d/Choco_frito.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/0/0a/Conkie.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/e/e4/Okra_plant_called_Delele_in_North_region%28Kalanga_language%29.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Pot_of_Egusi_soup.jpg/1280px-Pot_of_Egusi_soup.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/4/4b/Farofa_brazil.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Le_plat_fouti.jpg/1280px-Le_plat_fouti.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/b/bf/Ful_medames_%28arabic_meal%29.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/c/c7/Impwa.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/e/e7/Isidudu.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/An_Example_of_Kapenta_And_Sadza%28as_it_is_known_in_Zimbabwe%29.JPG/1280px-An_Example_of_Kapenta_And_Sadza%28as_it_is_known_in_Zimbabwe%29.JPG",
+    "https://upload.wikimedia.org/wikipedia/commons/b/b3/Kawal%2C_after_fermentation.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Kenkey_and_ground_pepper_with_sardine.jpg/3840px-Kenkey_and_ground_pepper_with_sardine.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/The_Kenyan_Chai.jpg/1280px-The_Kenyan_Chai.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Kissangua_nos_bidon.jpg/960px-Kissangua_nos_bidon.jpg",
+    "https://upload.wikimedia.org/wikipedia/commons/e/e0/Kitfo_Ethiopian_Food.JPG",
+    "https://upload.wikimedia.org/wikipedia/commons/7/7c/Koko_ya_setswana%28Setswana_chicken_breed_meat%29.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Kunu_zaki_01.jpg/1280px-Kunu_zaki_01.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/LADU_A_CULTURAL_TESTY_FOOD.jpg/1280px-LADU_A_CULTURAL_TESTY_FOOD.jpg",
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Lasopy_tongotromby.jpg/1280px-Lasopy_tongotromby.jpg"
+  ],
+  "failed": [
+    {
+      "id": "4e39ba2f-b8b5-4dee-95af-607f9d1736bc",
+      "slug": "bananes-au-four-gabon",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "7dda109f-bb3b-40d6-b1da-2d627fdc576f",
+      "slug": "bush-meat-stew-gabon",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "2b020e8f-718b-4a6f-9dd4-ce4fc1671152",
+      "slug": "cassava-groundnut-uganda",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "0ca3a7d9-bc68-4a8f-b229-f87d60220d4c",
+      "slug": "fumbwa-gabonese-gabon",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "06a3bc2a-a6d0-47b0-9f8a-1284356669d6",
+      "slug": "liboke-ya-malangwa-republic-of-the-congo",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "c775112d-e210-40b6-b38b-88578acaa041",
+      "slug": "luwombo-nsenene-uganda",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "9d425802-923c-4cc1-abfa-c27280e8006a",
+      "slug": "mishkaki-tanzania",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "5854e845-b305-4008-8235-dcc4f47b05e5",
+      "slug": "mkate-mayai",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "6e58caa6-3b35-425a-9822-c1906d65d103",
+      "slug": "wali-wa-nazi-tanzania",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "95c25f8b-1b71-40dd-9ee9-241c077be765",
+      "slug": "zanzibar-pizza-tanzania",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "95654084-f754-4e57-8e61-073704ab5563",
+      "slug": "abele-sierra-leone",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "954288eb-9c5b-4311-b457-c36c105cbdce",
+      "slug": "achard-de-légumes-madagascar",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "fd27d3a5-990a-4abe-9175-93d5c4950ee9",
+      "slug": "achard-légumes-mauricien-mauritius",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "63b9eda7-57f8-4e04-841a-43817828b843",
+      "slug": "akara-and-pap-nigeria",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "ba705aaa-c5a8-4f12-bbf2-0b229b09dddc",
+      "slug": "akoho-sy-sakay-madagascar",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "809093d3-75c1-4b59-99ad-e77e1fa4018e",
+      "slug": "akoho-sy-voanio-madagascar",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "3b4084f7-96bf-4127-b691-12f7f34c6fc0",
+      "slug": "aseeda-sudan",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "18238d41-134f-4cdf-b9a2-b32ea2beb457",
+      "slug": "asida-ya-durra-south-sudan",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "70f4f905-8d10-40e2-b36a-a50df5cedfef",
+      "slug": "atoupkou-c-te-d-ivoire",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "0dcfa0db-3d80-4a37-a740-9006f82bd7fa",
+      "slug": "batbout",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "bc5445f9-681b-453a-8598-94bdb9dfebe5",
+      "slug": "beef-stew-ugali-kenya",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "5545b2e3-fea6-44ca-a503-caf49d70d6b6",
+      "slug": "biltong-soup-namibia",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "8a278d53-9332-48da-b11e-2482866e291e",
+      "slug": "bolo-polana-mozambique",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "245aee60-b60e-47f4-ae94-e415819a41f6",
+      "slug": "bondwe-zambia",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "5f1dab36-ef3b-4ef8-bfe8-0f98bc0a9521",
+      "slug": "braai-south-africa",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "501c8d5a-7606-4428-b4d8-f0b4da026095",
+      "slug": "briani-mauricien-mauritius",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "f4791090-7b10-43b3-b24d-59abfcea7f31",
+      "slug": "caril-de-caracois-mozambique",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "8d88ad97-6233-4e4f-ae8b-d8310e1fc7e3",
+      "slug": "caril-de-mandioca-mozambique",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "61fbab28-756a-4189-a555-2a30313d0ce4",
+      "slug": "cassava-leaf-stew-sierra-leone",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "0253c3d3-cd41-4a2a-8f7b-8b663137ce86",
+      "slug": "catatos-angola",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "f2c36ae1-4a06-426a-a767-86a9aa7a924a",
+      "slug": "chigumu-malawi",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "f19005a2-4291-4f42-8be2-8173f2f58d42",
+      "slug": "chitumbuwa-chabufumu-zambia",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "3d255abc-190a-48f9-b1c5-266aaf1f0236",
+      "slug": "choco-frito-angola",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "555f2386-2676-48ae-95d7-0ba2cd257ac5",
+      "slug": "conkies-ghana",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "201d6273-3410-4ae2-bed2-ef5c58795f5b",
+      "slug": "daraba-car",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "f05ac2cb-0372-4de9-99ea-687126939cd5",
+      "slug": "delele-zambia",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "b1faeb6c-61ab-493a-be7e-65c38bc51b35",
+      "slug": "delelele-botswana",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "aa63a2a0-5e21-4c7a-98a9-450aa8307c87",
+      "slug": "deutsch-südwest-kaffee-namibia",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "097abe75-967e-4e10-85e3-2562fb39bbd0",
+      "slug": "djenkoum-benin",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "4e39ba2f-b8b5-4dee-95af-607f9d1736bc",
+      "slug": "bananes-au-four-gabon",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "7dda109f-bb3b-40d6-b1da-2d627fdc576f",
+      "slug": "bush-meat-stew-gabon",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "2b020e8f-718b-4a6f-9dd4-ce4fc1671152",
+      "slug": "cassava-groundnut-uganda",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "95fb27b4-7503-4f42-a238-41a902b4de63",
+      "slug": "flan-de-coco-gabon",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "0ca3a7d9-bc68-4a8f-b229-f87d60220d4c",
+      "slug": "fumbwa-gabonese-gabon",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "06a3bc2a-a6d0-47b0-9f8a-1284356669d6",
+      "slug": "liboke-ya-malangwa-republic-of-the-congo",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "c775112d-e210-40b6-b38b-88578acaa041",
+      "slug": "luwombo-nsenene-uganda",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "5854e845-b305-4008-8235-dcc4f47b05e5",
+      "slug": "mkate-mayai",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "6e58caa6-3b35-425a-9822-c1906d65d103",
+      "slug": "wali-wa-nazi-tanzania",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "95c25f8b-1b71-40dd-9ee9-241c077be765",
+      "slug": "zanzibar-pizza-tanzania",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "954288eb-9c5b-4311-b457-c36c105cbdce",
+      "slug": "achard-de-légumes-madagascar",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "95654084-f754-4e57-8e61-073704ab5563",
+      "slug": "abele-sierra-leone",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "fd27d3a5-990a-4abe-9175-93d5c4950ee9",
+      "slug": "achard-légumes-mauricien-mauritius",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "63b9eda7-57f8-4e04-841a-43817828b843",
+      "slug": "akara-and-pap-nigeria",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "ba705aaa-c5a8-4f12-bbf2-0b229b09dddc",
+      "slug": "akoho-sy-sakay-madagascar",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "809093d3-75c1-4b59-99ad-e77e1fa4018e",
+      "slug": "akoho-sy-voanio-madagascar",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "18238d41-134f-4cdf-b9a2-b32ea2beb457",
+      "slug": "asida-ya-durra-south-sudan",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "70f4f905-8d10-40e2-b36a-a50df5cedfef",
+      "slug": "atoupkou-c-te-d-ivoire",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "5545b2e3-fea6-44ca-a503-caf49d70d6b6",
+      "slug": "biltong-soup-namibia",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "cdd0d212-ac84-4b77-a797-9fa2e8566245",
+      "slug": "bôbô-de-camarão-sao-tome-and-principe",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "8a278d53-9332-48da-b11e-2482866e291e",
+      "slug": "bolo-polana-mozambique",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "245aee60-b60e-47f4-ae94-e415819a41f6",
+      "slug": "bondwe-zambia",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "5f1dab36-ef3b-4ef8-bfe8-0f98bc0a9521",
+      "slug": "braai-south-africa",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "501c8d5a-7606-4428-b4d8-f0b4da026095",
+      "slug": "briani-mauricien-mauritius",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "f4791090-7b10-43b3-b24d-59abfcea7f31",
+      "slug": "caril-de-caracois-mozambique",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "61fbab28-756a-4189-a555-2a30313d0ce4",
+      "slug": "cassava-leaf-stew-sierra-leone",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "8d88ad97-6233-4e4f-ae8b-d8310e1fc7e3",
+      "slug": "caril-de-mandioca-mozambique",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "0253c3d3-cd41-4a2a-8f7b-8b663137ce86",
+      "slug": "catatos-angola",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "f2c36ae1-4a06-426a-a767-86a9aa7a924a",
+      "slug": "chigumu-malawi",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "f19005a2-4291-4f42-8be2-8173f2f58d42",
+      "slug": "chitumbuwa-chabufumu-zambia",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "201d6273-3410-4ae2-bed2-ef5c58795f5b",
+      "slug": "daraba-car",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "b1faeb6c-61ab-493a-be7e-65c38bc51b35",
+      "slug": "delelele-botswana",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "aa63a2a0-5e21-4c7a-98a9-450aa8307c87",
+      "slug": "deutsch-südwest-kaffee-namibia",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "097abe75-967e-4e10-85e3-2562fb39bbd0",
+      "slug": "djenkoum-benin",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "3c944639-8fb7-4a7e-9dc4-0c7454be5c5d",
+      "slug": "dobrada-mozambique",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "8c021492-a5a4-439b-bf51-0d9a03490d62",
+      "slug": "doce-de-ginguba-angola",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "75333fff-57c2-4ed5-bc17-c5d1c3e30ee1",
+      "slug": "egusi-fried-rice-nigeria",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "409caa4e-3879-43cd-b957-720e8989816b",
+      "slug": "egusi-ramen-fusion",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "b2173861-c5a5-4e0e-8fba-52f4ddf27010",
+      "slug": "emahewu-emaswati-eswatini",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "6a741822-74c5-487e-ba20-c52c6aefd860",
+      "slug": "fah-fah-djibouti",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "9c1de3d4-170e-4541-9841-eb1e494a2f27",
+      "slug": "feijão-com-oleo-de-palma-angola",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "e8833a74-df6c-48b6-81df-749f1b5b6582",
+      "slug": "folio-mali",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "aadbe91e-8fea-467e-a8e3-dbbd0efc0d49",
+      "slug": "frango-a-cafreal-mozambique",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "8a01f330-0d69-4944-a2cf-0db5b799dda8",
+      "slug": "frango-grelhado-com-gindungo-angola",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "e8224c76-894f-473d-b298-15f551d37b8d",
+      "slug": "fufu-drc",
+      "reason": "download_failed",
+      "title": "Fufu Dough-like food in African cuisine Fufu is a pounded meal found in West African cuisine originally made from boiled cassava, plantains, and cocoyam. Fufu's prevalence in West Africa has been noted in local literature, such as Chinua Achebe's Things Fall Apart."
+    },
+    {
+      "id": "79eef412-fa3b-42d9-8210-0264a4c4a182",
+      "slug": "futali-malawi",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "83f63766-6540-4fa2-947b-5f58db9176c0",
+      "slug": "garri-nigeria",
+      "reason": "download_failed",
+      "title": "Garri Granular flour from fermented cassava In West Africa, garri is a flour, varying in texture from coarse to fine, made from fresh, starchy cassava root. Heat used in the preparation process helps remove the thermolabile cyanohydrin toxins that occur naturally in cassava plants. Garri is similar to the cassava-derived farinha de mandioca from Brazil, which is used in many food preparations, including farofa, particularly in the Nordeste region. Cassava is rich in fiber, copper, and magnesium."
+    },
+    {
+      "id": "1e9fede6-8ed3-4a8a-ac25-efdacef230e2",
+      "slug": "gateau-patate-mauritius",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "529671f7-2e31-4dae-8987-20eb6063fb90",
+      "slug": "geelrys-south-africa",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "196519d1-9759-41c7-b8f8-329c48fa199f",
+      "slug": "geskroeide-vis-south-africa",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "4910f95f-b4e9-4501-b194-06ec5f8d4575",
+      "slug": "goat-offal-stew-zambia",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "a12e4103-11d3-4a06-8127-ea5edc3ed44c",
+      "slug": "halim-mauricien-mauritius",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "2c4cdc5a-3e51-45ec-a8c5-7390ba859a78",
+      "slug": "hertzoggie-south-africa",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "f21bd463-db25-42d6-b677-34fcaa1f9a53",
+      "slug": "hoenderpastei-south-africa",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "9804d507-e5a9-4965-af6a-143408eb4bde",
+      "slug": "ifinkubala-ne-mbalala-zambia",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "65d3598c-2872-4198-b4ea-aeefaac49ec7",
+      "slug": "isijingi-south-africa",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "ff9acad9-1c2f-4546-837b-c8de176975de",
+      "slug": "kachumbari-yaku-malawi-malawi",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "3e835095-1a86-4668-ad4b-9d24c74a766f",
+      "slug": "kajaik-south-sudan",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "5fe7bf20-f5c3-4fe9-b4db-089dd6aafb7c",
+      "slug": "kalembula-zambia",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "7ca6202a-046f-42e3-8682-811cd0baaf58",
+      "slug": "kapenta-ne-sadza-zimbabwe",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "adaae59f-b322-4baf-8ca7-b65aea0429b8",
+      "slug": "kapenta-nemuriwo-zimbabwe",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "7b86b703-115d-4118-957c-749e3d943af0",
+      "slug": "kat-kat-banane-seychelles",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "44bd4750-1e45-4e77-b5b0-2d3dde09d67d",
+      "slug": "kejenou-c-te-d-ivoire",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "60b02a5b-ce51-4af0-8782-03224cc5a2f9",
+      "slug": "khobwe-malawi",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "3fa14daf-60fb-4aad-8482-1b87b98a130b",
+      "slug": "kizaca-com-peixe-angola",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "a167d2d9-225b-4ebf-9849-15bf087f3802",
+      "slug": "koko-millet-porridge-ghana",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "75b2bbf8-91fa-4e20-9696-76b228fd3f1b",
+      "slug": "koba-akondro-madagascar",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "e08b3a49-6194-4b51-af8b-c7e5174a4c10",
+      "slug": "koko-porridge-nigeria-nigeria",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "44198f70-a059-4b06-9be2-a2b7a7025baa",
+      "slug": "koliko-c-te-d-ivoire",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "e50da9fc-c182-42af-9971-dba4ed825100",
+      "slug": "kondowole-malawi",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "f8b3a851-6232-48fb-93f2-309b9eb3e795",
+      "slug": "kontomire-palaver-sauce-ghana",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "adfd00a4-73a6-4491-9bbe-14373d168d14",
+      "slug": "kpem-cameroon",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "7459577c-0580-405d-8ffa-25f20dd660d1",
+      "slug": "kpomo-stew-nigeria",
+      "reason": "no_confident_commons_match"
+    },
+    {
+      "id": "584b372b-95d2-4a62-8f14-3dcd3d75cb2c",
+      "slug": "lagosta-grelhada-cape-verde",
+      "reason": "no_confident_commons_match"
+    }
+  ],
+  "filled": [
+    {
+      "id": "f5607bd4-b25f-4084-be79-302954618fbf",
+      "slug": "bean-stew-uganda",
+      "name": "Bean Stew",
+      "country": "Uganda",
+      "from": "https://images.unsplash.com/photo-1504382103100-db7e92322d39?w=800&q=80&auto=format",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/bean-stew-uganda.jpg",
+      "title": "File:Ugandan brown bean stew.jpg",
+      "score": 24
+    },
+    {
+      "id": "58eb849e-f604-4b9a-96af-78aec27255e0",
+      "slug": "chipsi-mayai-tanzanian-omelette",
+      "name": "Chipsi Mayai",
+      "country": "Tanzania",
+      "from": "https://images.unsplash.com/photo-1551024506-0bccd828d307?w=800",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/chipsi-mayai-tanzanian-omelette.jpg",
+      "title": "File:Chipsi mayai (zege).jpg",
+      "score": 20
+    },
+    {
+      "id": "15b80eff-a089-4106-96e8-15e7ffb76bee",
+      "slug": "chapati-tanzania",
+      "name": "Chapati",
+      "country": "Tanzania",
+      "from": "https://images.unsplash.com/photo-1612874742237-6526221588e3?w=800&q=80&auto=format&fit=crop",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/chapati-tanzania.jpg",
+      "title": "Chapati South Asian unleavened wheat flatbread",
+      "score": 17
+    },
+    {
+      "id": "0870432d-d05f-4399-a71b-e3f08439e7bc",
+      "slug": "feuilles-de-manioc-gabon-gabon",
+      "name": "Feuilles de Manioc Gabon",
+      "country": "Gabon",
+      "from": "https://i.pinimg.com/736x/bd/7e/c7/bd7ec71758ef8aab3774fa7a471b561b.jpg",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/feuilles-de-manioc-gabon-gabon.jpg",
+      "title": "File:Feuilles de Manioc pilées 02.jpg",
+      "score": 10
+    },
+    {
+      "id": "755a0939-9929-4a67-886e-cc12b5b3b79d",
+      "slug": "groundnut-soup-uganda",
+      "name": "Groundnut Soup",
+      "country": "Uganda",
+      "from": "https://images.unsplash.com/photo-1504113888839-1c8eb50233d3?w=800&q=80&auto=format",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/groundnut-soup-uganda.jpg",
+      "title": "File:Groundnut Soup.JPG",
+      "score": 17
+    },
+    {
+      "id": "3570556c-0866-47cf-b87a-c5441ee3b7f0",
+      "slug": "kalo-uganda",
+      "name": "Kalo",
+      "country": "Uganda",
+      "from": "https://images.unsplash.com/photo-1482049016688-2d3e1b311543?w=800&q=80&auto=format",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/kalo-uganda.jpg",
+      "title": "File:Sombe sauce served with kalo and avocado.jpg",
+      "score": 17
+    },
+    {
+      "id": "3b82e6af-c826-4e04-a931-d26402f23553",
+      "slug": "luwombo-uganda",
+      "name": "Luwombo",
+      "country": "Uganda",
+      "from": "https://images.unsplash.com/photo-1598103442097-8b74394b95c6?w=800&auto=format&fit=crop",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/luwombo-uganda.jpg",
+      "title": "Luwombo Traditional Ugandan stew prepared using smoked young banana leaves",
+      "score": 21
+    },
+    {
+      "id": "4a7c50e6-3ebb-4102-888f-58b57dc36959",
+      "slug": "muchomo-uganda",
+      "name": "Muchomo",
+      "country": "Uganda",
+      "from": "https://images.unsplash.com/photo-1506084868230-bb9d95c24759?w=800&q=80&auto=format",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/muchomo-uganda.jpg",
+      "title": "File:Muchomo in Gayaza market.JPG",
+      "score": 15
+    },
+    {
+      "id": "a7adb8be-36a2-4a49-9950-296e419c4712",
+      "slug": "ndizi-nyama-tanzania",
+      "name": "Ndizi Nyama",
+      "country": "Tanzania",
+      "from": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=800&q=80&auto=format&fit=crop",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/ndizi-nyama-tanzania.jpg",
+      "title": "File:Ndizi nyama.jpg",
+      "score": 20
+    },
+    {
+      "id": "c60f618f-57f6-40d1-ba43-2411a4f3e315",
+      "slug": "plantain-fritters-gabon",
+      "name": "Plantain Fritters",
+      "country": "Gabon",
+      "from": "https://images.unsplash.com/photo-1585032226651-759b368d7246?w=800&q=80&auto=format",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/plantain-fritters-gabon.jpg",
+      "title": "File:Raw Plantain Fritters - ready to srve.jpg",
+      "score": 20
+    },
+    {
+      "id": "52dd9c5e-df82-4af7-aa70-b46c863e47af",
+      "slug": "posho-uganda",
+      "name": "Posho",
+      "country": "Uganda",
+      "from": "https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?w=800&q=80&auto=format",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/posho-uganda.jpg",
+      "title": "File:Posho, chicken, greens and avocado - Ugandan food.jpg",
+      "score": 19
+    },
+    {
+      "id": "7ce4f9b3-2519-4302-b08e-662a6037b9b2",
+      "slug": "akara-nigeria",
+      "name": "Akara",
+      "country": "Nigeria",
+      "from": "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=1200&q=85&auto=format&fit=crop&dish=akara-nigeria",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/akara-nigeria.jpg",
+      "title": "Akara Deep-fried bean cake",
+      "score": 19
+    },
+    {
+      "id": "5b861a90-d2e7-455a-b42a-b74ff3a7b55a",
+      "slug": "adalu-nigeria",
+      "name": "Adalu",
+      "country": "Nigeria",
+      "from": "https://images.unsplash.com/photo-1551782450-a2132b4ba21d?w=1200&q=85&auto=format&fit=crop&dish=adalu-nigeria",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/adalu-nigeria.jpg",
+      "title": "File:Beans and Maize Porridge;Adalu.jpg",
+      "score": 17
+    },
+    {
+      "id": "884ebcfd-c891-4249-b322-9e7f48a2cded",
+      "slug": "asun-nigeria",
+      "name": "Asun",
+      "country": "Nigeria",
+      "from": "https://images.unsplash.com/photo-1607330289024-1535c6b4e1c1?w=1200&q=85&auto=format&fit=crop&dish=asun-nigeria",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/asun-nigeria.jpg",
+      "title": "Asun Spiced Nigerian ethnic Yoruba barbecue meat delicacy",
+      "score": 19
+    },
+    {
+      "id": "88e7b245-4a50-48c9-9f6c-1552c2202db5",
+      "slug": "ayib-ethiopia",
+      "name": "Ayib",
+      "country": "Ethiopia",
+      "from": "https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7?w=800&q=80&auto=format&fit=crop",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/ayib-ethiopia.jpg",
+      "title": "File:Ayib and gomen.jpg",
+      "score": 15
+    },
+    {
+      "id": "0cb727da-d817-413d-b56a-5e15bc4a2efe",
+      "slug": "babenda-burkina-faso",
+      "name": "Babenda",
+      "country": "Burkina Faso",
+      "from": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=1200&q=85&auto=format&fit=crop&dish=babenda-burkina-faso",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/babenda-burkina-faso.jpg",
+      "title": "File:Babenda à Kaya.jpg",
+      "score": 15
+    },
+    {
+      "id": "a5ecc219-658e-401e-936d-4bf595a76c0c",
+      "slug": "bamia-south-sudan",
+      "name": "Bamia",
+      "country": "South Sudan",
+      "from": "https://images.unsplash.com/photo-1547592180-85f173990554?w=800",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/bamia-south-sudan.jpg",
+      "title": "File:Bamia-Ocras tomate (cropped).JPG",
+      "score": 15
+    },
+    {
+      "id": "bdbf47f5-dce4-416b-ad81-e0d10a2322cb",
+      "slug": "bambalouni",
+      "name": "Bambalouni",
+      "country": "Tunisia",
+      "from": "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=800",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/bambalouni.jpg",
+      "title": "Bambalouni Tunisian donut",
+      "score": 19
+    },
+    {
+      "id": "e89ab227-d488-4e3a-8409-c39744bf829b",
+      "slug": "banku-and-tilapia-ghana",
+      "name": "Banku and Tilapia",
+      "country": "Ghana",
+      "from": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&auto=format&fit=crop",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/banku-and-tilapia-ghana.jpg",
+      "title": "File:Banku and tilapia 1.jpg",
+      "score": 20
+    },
+    {
+      "id": "33010eab-4e14-4da0-ae52-bc2c44f17b60",
+      "slug": "beyaynetu-ethiopia",
+      "name": "Beyaynetu",
+      "country": "Ethiopia",
+      "from": "https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?w=800&q=80&auto=format&fit=crop",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/beyaynetu-ethiopia.jpg",
+      "title": "Beyaynetu Ethiopian meal",
+      "score": 21
+    },
+    {
+      "id": "5a9b2a97-a9ee-4338-8216-0efe79bded21",
+      "slug": "boeber-south-africa",
+      "name": "Boeber",
+      "country": "South Africa",
+      "from": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=800&q=80&sig=6",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/boeber-south-africa.jpg",
+      "title": "Boeber Ethnic cuisine of South Africa",
+      "score": 21
+    },
+    {
+      "id": "a035bff4-7988-4464-9616-7d1ebfe66062",
+      "slug": "bofrot",
+      "name": "Bofrot (Puff Puff)",
+      "country": "Ghana",
+      "from": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=1200&q=85&fm=jpg",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/bofrot.jpg",
+      "title": "File:Woman frying bofrots 001.jpg",
+      "score": 15
+    },
+    {
+      "id": "1c8314d6-0941-437f-8d7f-ad80fb1bf9fc",
+      "slug": "bol-renversé-mauritius",
+      "name": "Bol Renversé",
+      "country": "Mauritius",
+      "from": "https://images.unsplash.com/photo-1574894709920-11b28e7367e3?auto=format&fit=crop&w=800&q=80&sig=183",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/bol-renvers-mauritius.jpg",
+      "title": "File:1 bol renverse on december 2023.jpg",
+      "score": 10
+    },
+    {
+      "id": "e632c39f-af7d-4af0-8968-9df06f82ffec",
+      "slug": "bolo-de-mandioca-mozambique",
+      "name": "Bolo de Mandioca",
+      "country": "Mozambique",
+      "from": "https://images.unsplash.com/photo-1607330289024-1535c6b4e1c1?auto=format&fit=crop&w=800&q=80&sig=76",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/bolo-de-mandioca-mozambique.jpg",
+      "title": "File:Bolo de mandioca e nego bom, Mercado de Jacobina.jpg",
+      "score": 20
+    },
+    {
+      "id": "a3fa8960-f5ac-471b-b8d5-52e7cd5b750b",
+      "slug": "bonbon-coco-madagascar",
+      "name": "Bonbon Coco",
+      "country": "Madagascar",
+      "from": "https://images.unsplash.com/photo-1559054663-e8d23213f55c?auto=format&fit=crop&w=800&q=80&sig=172",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/bonbon-coco-madagascar.jpg",
+      "title": "File:Malagasy woman selling bonbon coco in Toamasina Madagascar.jpg",
+      "score": 22
+    },
+    {
+      "id": "e83687d8-d166-4b82-b2e9-ca2f012769d3",
+      "slug": "brik-tunisia",
+      "name": "Brik",
+      "country": "Tunisia",
+      "from": "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=800&q=80",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/brik-tunisia.jpg",
+      "title": "Brik Deep-fried pastry in North African cuisine",
+      "score": 19
+    },
+    {
+      "id": "ecc61123-aa51-44cc-8bc7-2c55db0213b0",
+      "slug": "caldeirada-de-peixe-cape-verde",
+      "name": "Caldeirada de Peixe",
+      "country": "Cape Verde",
+      "from": "https://images.unsplash.com/photo-1606756790138-261d2b21cd75?w=1200&q=85&auto=format&fit=crop&dish=caldeirada-de-peixe-cape-verde",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/caldeirada-de-peixe-cape-verde.jpg",
+      "title": "File:Ann's Caldeirada De Peixe - Portuguese Fish Stew (24922235061).jpg",
+      "score": 22
+    },
+    {
+      "id": "daa5959a-0643-4e5c-99d7-8d3ab30779ea",
+      "slug": "caldo-de-peixe-angola",
+      "name": "Caldo de Peixe",
+      "country": "Angola",
+      "from": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?auto=format&fit=crop&w=800&q=80&sig=85",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/caldo-de-peixe-angola.jpg",
+      "title": "File:Caldo de peixe.jpg",
+      "score": 20
+    },
+    {
+      "id": "ed261a25-abc5-4f57-929e-8682c85a1455",
+      "slug": "camarão-com-alho-mozambique",
+      "name": "Camarão com alho",
+      "country": "Mozambique",
+      "from": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=80&sig=70",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/camar-o-com-alho-mozambique.jpg",
+      "title": "File:ChicoRasta CamaraoAlhoEOleo LuisCorreia PI (39054633530).jpg",
+      "score": 10
+    },
+    {
+      "id": "d70f52ec-e461-4a48-bbb9-0e7cebb26dc8",
+      "slug": "canja-de-galinha-cape-verde",
+      "name": "Canja de Galinha",
+      "country": "Cape Verde",
+      "from": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=1200&q=85&auto=format&fit=crop&dish=canja-de-galinha-cape-verde",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/canja-de-galinha-cape-verde.jpg",
+      "title": "Canja de galinha Type of chicken soup",
+      "score": 24
+    },
+    {
+      "id": "1f9cdb4f-247d-4d00-b0b6-a0cfb7d2e2e1",
+      "slug": "chikanda-zambia",
+      "name": "Chikanda",
+      "country": "Zambia",
+      "from": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=800&q=80&auto=format",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/chikanda-zambia.jpg",
+      "title": "Chikanda Zambian Dish",
+      "score": 21
+    },
+    {
+      "id": "37bf08a3-512e-4315-b72b-43c15fe507bc",
+      "slug": "chin-chin-nigeria",
+      "name": "Chin Chin",
+      "country": "Nigeria",
+      "from": "https://images.unsplash.com/photo-1604152135912-04a022e23696?w=1200&q=85&auto=format&fit=crop&dish=chin-chin-nigeria",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/chin-chin-nigeria.jpg",
+      "title": "Chin chin Nigerian snack",
+      "score": 24
+    },
+    {
+      "id": "83fa75f8-69f7-41c6-a204-0e9f11f7821c",
+      "slug": "coconut-rice-nigeria-nigeria",
+      "name": "Coconut Rice (Nigeria)",
+      "country": "Nigeria",
+      "from": "https://images.unsplash.com/photo-1542010589005-d1eacc3918f2?w=1200&q=85&auto=format&fit=crop&dish=coconut-rice-nigeria-nigeria",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/coconut-rice-nigeria-nigeria.jpg",
+      "title": "File:COCONUT RICE AND SALAD.jpg",
+      "score": 17
+    },
+    {
+      "id": "236399cd-5b4b-4187-a1de-ac9c1c160839",
+      "slug": "curried-beans-south-africa",
+      "name": "Curried Beans",
+      "country": "South Africa",
+      "from": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=80&sig=29",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/curried-beans-south-africa.jpg",
+      "title": "File:Curried Beans.jpg",
+      "score": 15
+    },
+    {
+      "id": "9d425802-923c-4cc1-abfa-c27280e8006a",
+      "slug": "mishkaki-tanzania",
+      "name": "Mishkaki",
+      "country": "Tanzania",
+      "from": "https://images.unsplash.com/photo-1553163147-622ab57be1c7?w=800&q=80&auto=format&fit=crop",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/mishkaki-tanzania.jpg",
+      "title": "File:Traditional Tanzanian food - pilau kuku, mishkaki, ndizi, &c..JPG",
+      "score": 19
+    },
+    {
+      "id": "9cba7f1f-7904-47fb-b6d8-6ead01b9c289",
+      "slug": "aprapransa-ghana",
+      "name": "Aprapransa",
+      "country": "Ghana",
+      "from": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1200&q=85&fm=jpg",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/aprapransa-ghana.jpg",
+      "title": "Aprapransa Ghanaian dish featuring cornflour and soup Aprapransa, originally called 'akplijii' is a Ghanaian GaDangme(or Ga) dish prepared by heat mixing roasted corn flour with palm nut soup.",
+      "score": 21
+    },
+    {
+      "id": "0dcfa0db-3d80-4a37-a740-9006f82bd7fa",
+      "slug": "batbout",
+      "name": "Batbout",
+      "country": "Morocco",
+      "from": "https://images.unsplash.com/photo-1568471173242-461f0a730452?w=800",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/batbout.jpg",
+      "title": "File:Batbout.jpg",
+      "score": 15
+    },
+    {
+      "id": "dc5019dd-dd1a-4c75-ba39-fe5424d618bf",
+      "slug": "bazeen-libya",
+      "name": "Bazeen",
+      "country": "Libya",
+      "from": "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1200&q=85&fm=jpg",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/bazeen-libya.jpg",
+      "title": "Bazin (bread) Cooked dough and stew in Libyan cuisine Bazin alternatively recognized as Bazeen, Bézine or Bazine is an unleavened bread in the cuisine of Libya prepared with barley, water and salt. Bazin is prepared by boiling barley flour or wheat flour in water and then beating it to create a dough using a magraf, which is a unique stick designed for this purpose. The dough may then be placed in a pan and allowed time to harden, after which it is baked or steamed. The salt contributes to the hardness of the bazin. Bazin may have a paste-like and hardened texture. It may also be prepared using whole wheat flour, olive oil, honey and/or pepper as ingredients.",
+      "score": 21
+    },
+    {
+      "id": "bc5445f9-681b-453a-8598-94bdb9dfebe5",
+      "slug": "beef-stew-ugali-kenya",
+      "name": "Beef Stew with Ugali",
+      "country": "Kenya",
+      "from": "https://images.unsplash.com/photo-1547592166-23ac45744acd?w=1200&q=85&auto=format&fit=crop",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/beef-stew-ugali-kenya.jpg",
+      "title": "File:Ugali beef stew with sukuma n fresh tomatoes taken in Nanyuki, Kenya.jpg",
+      "score": 14
+    },
+    {
+      "id": "3d255abc-190a-48f9-b1c5-266aaf1f0236",
+      "slug": "choco-frito-angola",
+      "name": "Choco Frito",
+      "country": "Angola",
+      "from": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=800&q=80&sig=88",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/choco-frito-angola.jpg",
+      "title": "File:Choco frito.jpg",
+      "score": 20
+    },
+    {
+      "id": "555f2386-2676-48ae-95d7-0ba2cd257ac5",
+      "slug": "conkies-ghana",
+      "name": "Conkies",
+      "country": "Ghana",
+      "from": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=1200&q=85&auto=format&fit=crop&dish=conkies-ghana",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/conkies-ghana.jpg",
+      "title": "Conkie Steamed Caribbean corn dish Conkies are a sweet cornmeal-based food item popular in the West Indies. The essential ingredients include cornmeal, coconut, sweet potato, raisins and pumpkin and the mixture is cooked by steaming in banana leaves.",
+      "score": 19
+    },
+    {
+      "id": "0c88b3e3-6954-4568-9769-f0953b8f5889",
+      "slug": "egusi-soup-cameroon",
+      "name": "Egusi Soup",
+      "country": "Cameroon",
+      "from": "https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?w=800&q=80&auto=format",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/egusi-soup-cameroon.jpg",
+      "title": "File:Pot of Egusi soup.jpg",
+      "score": 17
+    },
+    {
+      "id": "7fdb4dad-fa42-4429-8a61-d70fb5addd8c",
+      "slug": "farofa-angola",
+      "name": "Farofa",
+      "country": "Angola",
+      "from": "https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=800&q=80&sig=86",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/farofa-angola.jpg",
+      "title": "Farofa Toasted cassava flour Farofa is toasted cassava meal. It is eaten mainly in Brazil. It can be found commercially produced and packaged but can also be prepared at home based on family recipes. Most recipes also contain some salt, smoked meat, and spices. The consistency of the mixture ranges from large grains the size of cracked bulgur wheat or couscous down to a table-salt-sized powder. Most farofas have a very smoky and slightly salty taste, by and large used to accentuate the taste of meat, particularly barbecued meat and hearty stews.",
+      "score": 19
+    },
+    {
+      "id": "1e9768f4-bd0f-40a3-aa30-10bf2e0bd6bb",
+      "slug": "fouti-guinea",
+      "name": "Fouti",
+      "country": "Guinea",
+      "from": "https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?w=800",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/fouti-guinea.jpg",
+      "title": "File:Le plat fouti.jpg",
+      "score": 15
+    },
+    {
+      "id": "58255bae-6453-4a66-9062-472db416ac42",
+      "slug": "ful-medames-eritrea",
+      "name": "Ful Medames",
+      "country": "Eritrea",
+      "from": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P27.jpeg",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/ful-medames-eritrea.jpg",
+      "title": "Ful medames Egyptian dish of cooked fava beans Ful medames, or simply ful, is a stew of cooked fava beans served with olive oil, cumin, and optionally with chopped parsley, garlic, onion, lemon juice, chili pepper and other vegetables, herbs, and spices. Ful medames is traditionally made in and served out of a large metal jug. It is notably a staple food in Egypt and is considered a national dish.",
+      "score": 24
+    },
+    {
+      "id": "b8e49622-d04b-424b-8e43-f6135bcd6677",
+      "slug": "impwa-zambia",
+      "name": "Impwa",
+      "country": "Zambia",
+      "from": "https://images.unsplash.com/photo-1528751014936-863e6e7a319c?w=800&q=80&auto=format&fit=crop",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/impwa-zambia.jpg",
+      "title": "File:Impwa.jpg",
+      "score": 15
+    },
+    {
+      "id": "c5e6f195-6817-4dfb-a013-299fffe953fd",
+      "slug": "isidudu-south-africa",
+      "name": "Isidudu",
+      "country": "South Africa",
+      "from": "https://images.unsplash.com/photo-1568376794508-ae52c6ab3929?auto=format&fit=crop&w=800&q=80&sig=25",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/isidudu-south-africa.jpg",
+      "title": "File:Isidudu.jpg",
+      "score": 15
+    },
+    {
+      "id": "f4dd4867-b847-4b9c-8baa-bd6896f29418",
+      "slug": "kapenta-sadza-zambia",
+      "name": "Kapenta with Sadza",
+      "country": "Zambia",
+      "from": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=800&q=80",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/kapenta-sadza-zambia.jpg",
+      "title": "File:An Example of Kapenta And Sadza(as it is known in Zimbabwe).JPG",
+      "score": 10
+    },
+    {
+      "id": "c0f1fa8c-87ef-440c-94a8-69dd1174c8c1",
+      "slug": "kawal-sudan",
+      "name": "Kawal",
+      "country": "Sudan",
+      "from": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkg3wVSK3AZhXhu31-zk1tvikB0SilHtOX_yzLWAqTMqJq-8dOnFrWcN68&s=10",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/kawal-sudan.jpg",
+      "title": "File:Kawal, after fermentation.jpg",
+      "score": 15
+    },
+    {
+      "id": "c0a0b86f-ca67-4271-8a48-7fee4eb16818",
+      "slug": "kenkey-ghana",
+      "name": "Kenkey",
+      "country": "Ghana",
+      "from": "https://images.unsplash.com/photo-1559847844-5315695dadae?w=1200&q=85&auto=format&fit=crop&dish=kenkey-ghana",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/kenkey-ghana.jpg",
+      "title": "Kenkey Ground maize dumpling from West Africa Kenkey is a staple swallow food similar to sourdough dumplings from the Ga and Fante-inhabited regions of West Africa, usually served with pepper crudaiola and fried fish, soup or stew.",
+      "score": 19
+    },
+    {
+      "id": "0375d092-081e-4b3c-b211-00e2f0f7c558",
+      "slug": "kenyan-chai",
+      "name": "Kenyan Chai",
+      "country": "Kenya",
+      "from": "https://images.unsplash.com/photo-1571934811356-5cc061b6821f?w=800&auto=format&fit=crop",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/kenyan-chai.jpg",
+      "title": "File:The Kenyan Chai.jpg",
+      "score": 22
+    },
+    {
+      "id": "c39c8328-d7ff-4279-ac02-f94862d45837",
+      "slug": "kissangua-angola",
+      "name": "Kissangua",
+      "country": "Angola",
+      "from": "https://images.unsplash.com/photo-1565895405127-481853366cf8?auto=format&fit=crop&w=800&q=80&sig=91",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/kissangua-angola.jpg",
+      "title": "File:Kissangua nos bidon.jpg",
+      "score": 15
+    },
+    {
+      "id": "7d0955aa-2913-4564-bea6-f565ca6a15be",
+      "slug": "kitfo-ethiopia",
+      "name": "Kitfo",
+      "country": "Ethiopia",
+      "from": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=800&auto=format&fit=crop",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/kitfo-ethiopia.jpg",
+      "title": "File:Kitfo Ethiopian Food.JPG",
+      "score": 19
+    },
+    {
+      "id": "f9d52638-58a3-4fd4-a42f-942636c881ee",
+      "slug": "kunu-zaki-nigeria",
+      "name": "Kunu Zaki",
+      "country": "Nigeria",
+      "from": "https://images.unsplash.com/photo-1606787366850-de6330128bfc?w=1200&q=85&auto=format&fit=crop&dish=kunu-zaki-nigeria",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/kunu-zaki-nigeria.jpg",
+      "title": "File:Kunu zaki 01.jpg",
+      "score": 20
+    },
+    {
+      "id": "7f09ba77-3327-4dcc-8007-e7d79d977664",
+      "slug": "ladu-comoros",
+      "name": "Ladu",
+      "country": "Comoros",
+      "from": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=800&q=80&sig=190",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/ladu-comoros.jpg",
+      "title": "File:LADU A CULTURAL TESTY FOOD.jpg",
+      "score": 17
+    },
+    {
+      "id": "77a3e1cc-62fd-4724-bff9-5d7540b27eb6",
+      "slug": "lasopy-madagascar",
+      "name": "Lasopy",
+      "country": "Madagascar",
+      "from": "https://images.unsplash.com/photo-1543353071-873f17a7a088?auto=format&fit=crop&w=800&q=80&sig=164",
+      "to": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/lasopy-madagascar.jpg",
+      "title": "File:Lasopy tongotromby.jpg",
+      "score": 15
+    }
+  ],
+  "updatedAt": "2026-12-18T20:36:31.193Z"
+}

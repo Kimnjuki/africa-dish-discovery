@@ -33,6 +33,13 @@ assert(canonicalCountrySlug("italy") === null, "italy is non-African → not ind
 assert(canonicalCountrySlug("greece-usa") === null, "fusion labels are not indexable");
 assert(canonicalCountrySlug("nigeria") === "nigeria", "African countries stay indexable");
 assert(canonicalCountrySlug("cape-verde") === "cape-verde", "African island hubs stay indexable");
+assert(canonicalCountrySlug("cote-d-ivoire") === "ivory-coast", "Cote d'Ivoire collapses to ivory-coast");
+assert(canonicalCountrySlug("c-te-d-ivoire") === "ivory-coast", "legacy accent slug collapses to ivory-coast");
+assert(countryDisplayName("ivory-coast") === "Ivory Coast", "Ivory Coast display name");
+assert(countryQueryNames("ivory-coast").includes("Ivory Coast"), "Ivory Coast query includes stored label");
+assert(countryQueryNames("guinea-bissau").includes("Guinea-Bissau"), "Guinea-Bissau query keeps hyphenated label");
+assert(countryPath("Côte d'Ivoire") === "/country/ivory-coast", "accented Ivorian labels use the ivory-coast hub");
+assert(countryPath("Ivory Coast") === "/country/ivory-coast", "Ivory Coast path stays on hub");
 assert(canonicalCountrySlug("el-salvador") === "el-salvador", "unknown place-like slugs pass through");
 assert(countryDisplayName("it") === "Italy", "display name for alias slug");
 assert(countryPath("USA") === "/countries", "non-African country path collapses to index");

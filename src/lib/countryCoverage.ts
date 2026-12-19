@@ -9,13 +9,10 @@ import { applyPublicRecipeGate } from "@/lib/recipe-lifecycle";
 import {
   AFRICAN_COUNTRY_COUNT,
   COUNTRY_DEFS,
+  resolveCountryLabel,
   type CountryDef,
 } from "@/lib/countries";
-import {
-  canonicalCountrySlug,
-  countryDisplayName,
-  toCountrySlug,
-} from "@/lib/countryCanonical";
+import { canonicalCountrySlug, countryDisplayName } from "@/lib/countryCanonical";
 import { getCountryFlag } from "@/utils/countryFlags";
 
 export type CountryCoverageRow = {
@@ -58,9 +55,9 @@ export async function fetchCountryCoverage(): Promise<CountryCoverageSnapshot> {
     for (const row of data) {
       const raw = (row as { country: string | null }).country?.trim();
       if (!raw) continue;
-      const slug = canonicalCountrySlug(toCountrySlug(raw));
-      if (!slug) continue;
-      countBySlug.set(slug, (countBySlug.get(slug) || 0) + 1);
+      const def = resolveCountryLabel(raw);
+      if (!def?.is_african) continue;
+      countBySlug.set(def.slug, (countBySlug.get(def.slug) || 0) + 1);
     }
 
     if (data.length < PAGE) break;
@@ -68,9 +65,10 @@ export async function fetchCountryCoverage(): Promise<CountryCoverageSnapshot> {
 
   const rows: CountryCoverageRow[] = AFRICAN_DEFS.map((def) => {
     const count = countBySlug.get(def.slug) || 0;
-    const name = countryDisplayName(def.slug) || def.name;
+    const publicSlug = canonicalCountrySlug(def.slug) || def.slug;
+    const name = countryDisplayName(publicSlug) || def.name;
     return {
-      slug: def.slug,
+      slug: publicSlug,
       name,
       iso2: def.iso2,
       subregion: def.subregion || "Africa",

@@ -300,7 +300,7 @@ const CookingCompanion = () => {
           </div>
           <ul className="mb-6 space-y-2 text-sm text-muted-foreground leading-relaxed">
             <li>
-              Publish live per-country counts so “2,100+ from 54 countries” is auditable — not just
+              Publish live per-country counts so the 54-country catalog claim is auditable — not just
               a headline competitors can blur.
             </li>
             <li>

@@ -1,0 +1,751 @@
+{
+  "meta": {
+    "title": "Thin-hub depth pack: Gabon, Congo, Tanzania, Uganda",
+    "generated": "2026-12-18",
+    "note": "Original LadhaQuest recipes for missing national staples and regional dishes. Not cookbook transcriptions."
+  },
+  "recipes": [
+    {
+      "name": "Capitaine Braisé",
+      "slug": "capitaine-braise-gabon",
+      "country": "Gabon",
+      "country_id": "dfb0fbfd-d678-4d42-aa7b-0cf19701b089",
+      "category": "Main",
+      "item_type": "dish",
+      "summary": "Whole grilled capitaine finished with onion, tomato, chili, and lemon.",
+      "history": "Capitaine, the Nile perch sold along the Gabonese coast and rivers, is often scored, rubbed with aromatics, and grilled over coals. In Libreville maquis the fish arrives with a sharp onion-tomato relish and is eaten with bread, plantain, or manioc.",
+      "prep_time_minutes": 20,
+      "cook_time_minutes": 30,
+      "servings": 4,
+      "difficulty": "Medium",
+      "ingredients": [
+        { "name": "fish", "quantity": 1, "unit": "piece", "display": "1 whole capitaine or firm white fish" },
+        { "name": "onion", "quantity": 2, "unit": "piece", "display": "2 onions" },
+        { "name": "tomato", "quantity": 3, "unit": "piece", "display": "3 tomatoes" },
+        { "name": "garlic", "quantity": 3, "unit": "clove", "display": "3 garlic cloves" },
+        { "name": "lemon", "quantity": 1, "unit": "piece", "display": "1 lemon" },
+        { "name": "chili", "quantity": 1, "unit": "piece", "display": "1 chili" },
+        { "name": "vegetable oil", "quantity": 2, "unit": "tbsp", "display": "2 tbsp oil" },
+        { "name": "salt", "quantity": 1, "unit": "tsp", "display": "1 tsp salt" }
+      ],
+      "steps": [
+        { "step": 1, "instruction": "Score the fish on both sides and season with salt, garlic, and lemon juice." },
+        { "step": 2, "instruction": "Grill over medium coals, turning once, until the flesh flakes." },
+        { "step": 3, "instruction": "Meanwhile soften onion, tomato, and chili in oil to make a relish." },
+        { "step": 4, "instruction": "Spoon the relish over the fish and serve hot." }
+      ]
+    },
+    {
+      "name": "Sauce Arachide",
+      "slug": "sauce-arachide-gabon",
+      "country": "Gabon",
+      "country_id": "dfb0fbfd-d678-4d42-aa7b-0cf19701b089",
+      "category": "Main",
+      "item_type": "dish",
+      "summary": "Gabonese peanut sauce simmered with meat or fish and served with manioc or rice.",
+      "history": "Peanut sauce is a household staple across Gabon. Cooks loosen roasted peanut paste with stock, tomato, and aromatics until it coats chicken, beef, or smoked fish. It sits beside nyembwe and odika as one of the sauces that define a Gabonese plate.",
+      "prep_time_minutes": 20,
+      "cook_time_minutes": 45,
+      "servings": 4,
+      "difficulty": "Easy",
+      "ingredients": [
+        { "name": "peanut butter", "quantity": 150, "unit": "g", "display": "150 g peanut paste" },
+        { "name": "chicken", "quantity": 800, "unit": "g", "display": "800 g chicken pieces" },
+        { "name": "onion", "quantity": 1, "unit": "piece", "display": "1 onion" },
+        { "name": "tomato", "quantity": 2, "unit": "piece", "display": "2 tomatoes" },
+        { "name": "garlic", "quantity": 2, "unit": "clove", "display": "2 garlic cloves" },
+        { "name": "tomato paste", "quantity": 1, "unit": "tbsp", "display": "1 tbsp tomato paste" },
+        { "name": "vegetable oil", "quantity": 2, "unit": "tbsp", "display": "2 tbsp oil" },
+        { "name": "salt", "quantity": 1, "unit": "tsp", "display": "1 tsp salt" }
+      ],
+      "steps": [
+        { "step": 1, "instruction": "Brown the chicken in oil with onion and garlic." },
+        { "step": 2, "instruction": "Add tomato and tomato paste and cook until jammy." },
+        { "step": 3, "instruction": "Whisk peanut paste with warm water and stir into the pot." },
+        { "step": 4, "instruction": "Simmer until the chicken is tender and the sauce is thick. Season and serve with manioc or rice." }
+      ]
+    },
+    {
+      "name": "Bouillon de Poisson",
+      "slug": "bouillon-de-poisson-gabon",
+      "country": "Gabon",
+      "country_id": "dfb0fbfd-d678-4d42-aa7b-0cf19701b089",
+      "category": "Soup",
+      "item_type": "dish",
+      "summary": "Light Gabonese fish broth with tomato, onion, and chili.",
+      "history": "Bouillon de poisson is everyday cooking on the Gabonese coast: fresh fish simmered in a tomato-onion broth until the stock tastes of the sea. It is ladled over rice or eaten with bread after work.",
+      "prep_time_minutes": 15,
+      "cook_time_minutes": 30,
+      "servings": 4,
+      "difficulty": "Easy",
+      "ingredients": [
+        { "name": "fish", "quantity": 700, "unit": "g", "display": "700 g firm fish steaks" },
+        { "name": "tomato", "quantity": 3, "unit": "piece", "display": "3 tomatoes" },
+        { "name": "onion", "quantity": 1, "unit": "piece", "display": "1 onion" },
+        { "name": "garlic", "quantity": 2, "unit": "clove", "display": "2 garlic cloves" },
+        { "name": "chili", "quantity": 1, "unit": "piece", "display": "1 chili" },
+        { "name": "vegetable oil", "quantity": 2, "unit": "tbsp", "display": "2 tbsp oil" },
+        { "name": "salt", "quantity": 1, "unit": "tsp", "display": "1 tsp salt" }
+      ],
+      "steps": [
+        { "step": 1, "instruction": "Soften onion, garlic, and chili in oil, then add chopped tomato." },
+        { "step": 2, "instruction": "Pour in water, season, and bring to a simmer." },
+        { "step": 3, "instruction": "Add the fish and cook gently until just done." },
+        { "step": 4, "instruction": "Taste for salt and serve the broth with rice or bread." }
+      ]
+    },
+    {
+      "name": "Sauce Gombo",
+      "slug": "sauce-gombo-gabon",
+      "country": "Gabon",
+      "country_id": "dfb0fbfd-d678-4d42-aa7b-0cf19701b089",
+      "category": "Main",
+      "item_type": "dish",
+      "summary": "Okra sauce with fish or meat, cooked until silky and served with manioc.",
+      "history": "Gombo sauce is a Central African weeknight dish that Gabonese cooks finish with smoked fish or meat. The okra thickens the tomato base so the sauce clings to manioc or rice.",
+      "prep_time_minutes": 20,
+      "cook_time_minutes": 35,
+      "servings": 4,
+      "difficulty": "Easy",
+      "ingredients": [
+        { "name": "okra", "quantity": 400, "unit": "g", "display": "400 g okra" },
+        { "name": "fish", "quantity": 400, "unit": "g", "display": "400 g smoked or fresh fish" },
+        { "name": "tomato", "quantity": 3, "unit": "piece", "display": "3 tomatoes" },
+        { "name": "onion", "quantity": 1, "unit": "piece", "display": "1 onion" },
+        { "name": "palm oil", "quantity": 2, "unit": "tbsp", "display": "2 tbsp palm oil" },
+        { "name": "chili", "quantity": 1, "unit": "piece", "display": "1 chili" },
+        { "name": "salt", "quantity": 1, "unit": "tsp", "display": "1 tsp salt" }
+      ],
+      "steps": [
+        { "step": 1, "instruction": "Fry onion in palm oil, then add tomato and chili." },
+        { "step": 2, "instruction": "Stir in sliced okra and a little water." },
+        { "step": 3, "instruction": "Add fish and simmer until the okra is tender and the sauce is glossy." },
+        { "step": 4, "instruction": "Season and serve with manioc or rice." }
+      ]
+    },
+    {
+      "name": "Brochettes de Bœuf",
+      "slug": "brochettes-de-boeuf-gabon",
+      "country": "Gabon",
+      "country_id": "dfb0fbfd-d678-4d42-aa7b-0cf19701b089",
+      "category": "Snack / Street",
+      "item_type": "dish",
+      "summary": "Charcoal-grilled beef skewers with onion, chili, and lemon.",
+      "history": "Brochettes are street food in Libreville and Port-Gentil. Vendors grill marinated beef over coals and serve the skewers with onion, chili, and bread or fried plantain.",
+      "prep_time_minutes": 25,
+      "cook_time_minutes": 15,
+      "servings": 4,
+      "difficulty": "Easy",
+      "ingredients": [
+        { "name": "beef", "quantity": 700, "unit": "g", "display": "700 g beef cubes" },
+        { "name": "onion", "quantity": 2, "unit": "piece", "display": "2 onions" },
+        { "name": "garlic", "quantity": 3, "unit": "clove", "display": "3 garlic cloves" },
+        { "name": "lemon", "quantity": 1, "unit": "piece", "display": "1 lemon" },
+        { "name": "chili", "quantity": 1, "unit": "piece", "display": "1 chili" },
+        { "name": "vegetable oil", "quantity": 2, "unit": "tbsp", "display": "2 tbsp oil" },
+        { "name": "salt", "quantity": 1, "unit": "tsp", "display": "1 tsp salt" }
+      ],
+      "steps": [
+        { "step": 1, "instruction": "Marinate beef with garlic, lemon, chili, oil, and salt." },
+        { "step": 2, "instruction": "Thread onto skewers with onion wedges." },
+        { "step": 3, "instruction": "Grill over hot coals, turning, until browned and cooked through." },
+        { "step": 4, "instruction": "Serve with extra onion and chili." }
+      ]
+    },
+    {
+      "name": "Banane Pilée",
+      "slug": "banane-pilee-gabon",
+      "country": "Gabon",
+      "country_id": "dfb0fbfd-d678-4d42-aa7b-0cf19701b089",
+      "category": "Side",
+      "item_type": "dish",
+      "summary": "Boiled plantain pounded smooth and served with sauce.",
+      "history": "Banane pilée is a Gabonese starch: ripe or half-ripe plantains are boiled, then pounded until cohesive. It is eaten with peanut sauce, nyembwe, or fish broth, much as manioc is elsewhere in the country.",
+      "prep_time_minutes": 10,
+      "cook_time_minutes": 25,
+      "servings": 4,
+      "difficulty": "Easy",
+      "ingredients": [
+        { "name": "plantain", "quantity": 6, "unit": "piece", "display": "6 ripe plantains" },
+        { "name": "salt", "quantity": 1, "unit": "tsp", "display": "1 tsp salt" },
+        { "name": "water", "quantity": 1, "unit": "l", "display": "water for boiling" }
+      ],
+      "steps": [
+        { "step": 1, "instruction": "Peel the plantains and cut into chunks." },
+        { "step": 2, "instruction": "Boil in salted water until very tender." },
+        { "step": 3, "instruction": "Drain and pound until smooth and stretchy." },
+        { "step": 4, "instruction": "Serve warm with sauce." }
+      ]
+    },
+    {
+      "name": "Makayabu",
+      "slug": "makayabu-republic-of-the-congo",
+      "country": "Republic of the Congo",
+      "country_id": "11a3141c-6ae5-41ae-8872-05b1ac0f7472",
+      "category": "Main",
+      "item_type": "dish",
+      "summary": "Salted cod or dried fish simmered with tomato, onion, and palm oil.",
+      "history": "Makayabu is salted fish that Brazzaville and Pointe-Noire cooks soak, then stew with tomato and onion. It seasons saka-saka and also stands alone with chikwangue or rice.",
+      "prep_time_minutes": 30,
+      "cook_time_minutes": 35,
+      "servings": 4,
+      "difficulty": "Easy",
+      "ingredients": [
+        { "name": "salted fish", "quantity": 400, "unit": "g", "display": "400 g salted fish, soaked" },
+        { "name": "tomato", "quantity": 3, "unit": "piece", "display": "3 tomatoes" },
+        { "name": "onion", "quantity": 1, "unit": "piece", "display": "1 onion" },
+        { "name": "palm oil", "quantity": 2, "unit": "tbsp", "display": "2 tbsp palm oil" },
+        { "name": "garlic", "quantity": 2, "unit": "clove", "display": "2 garlic cloves" },
+        { "name": "chili", "quantity": 1, "unit": "piece", "display": "1 chili" },
+        { "name": "salt", "quantity": 1, "unit": "pinch", "display": "salt to taste after soaking" }
+      ],
+      "steps": [
+        { "step": 1, "instruction": "Soak the salted fish, changing the water, until pleasantly seasoned rather than harsh." },
+        { "step": 2, "instruction": "Fry onion and garlic in palm oil, then add tomato and chili." },
+        { "step": 3, "instruction": "Add the fish and a little water; simmer until the sauce coats the flakes." },
+        { "step": 4, "instruction": "Taste before adding salt and serve with chikwangue or rice." }
+      ]
+    },
+    {
+      "name": "Ngai-Ngai",
+      "slug": "ngai-ngai-republic-of-the-congo",
+      "country": "Republic of the Congo",
+      "country_id": "11a3141c-6ae5-41ae-8872-05b1ac0f7472",
+      "category": "Main",
+      "item_type": "dish",
+      "summary": "Tangy sorrel-leaf stew with fish or meat.",
+      "history": "Ngai-ngai is Congo sorrel, cooked down into a sharp green sauce. Households simmer the leaves with onion, palm oil, and smoked fish, then eat the stew with chikwangue or rice.",
+      "prep_time_minutes": 20,
+      "cook_time_minutes": 40,
+      "servings": 4,
+      "difficulty": "Easy",
+      "ingredients": [
+        { "name": "sorrel", "quantity": 500, "unit": "g", "display": "500 g sorrel or hibiscus leaves" },
+        { "name": "fish", "quantity": 300, "unit": "g", "display": "300 g smoked fish" },
+        { "name": "onion", "quantity": 1, "unit": "piece", "display": "1 onion" },
+        { "name": "palm oil", "quantity": 2, "unit": "tbsp", "display": "2 tbsp palm oil" },
+        { "name": "chili", "quantity": 1, "unit": "piece", "display": "1 chili" },
+        { "name": "salt", "quantity": 1, "unit": "tsp", "display": "1 tsp salt" }
+      ],
+      "steps": [
+        { "step": 1, "instruction": "Wash and chop the sorrel leaves." },
+        { "step": 2, "instruction": "Soften onion in palm oil, add chili, then the leaves." },
+        { "step": 3, "instruction": "Add smoked fish and simmer until the greens collapse into a thick sauce." },
+        { "step": 4, "instruction": "Season and serve with chikwangue or rice." }
+      ]
+    },
+    {
+      "name": "Mbika",
+      "slug": "mbika-republic-of-the-congo",
+      "country": "Republic of the Congo",
+      "country_id": "11a3141c-6ae5-41ae-8872-05b1ac0f7472",
+      "category": "Main",
+      "item_type": "dish",
+      "summary": "Pumpkin-seed sauce cooked with meat or fish.",
+      "history": "Mbika is the Congolese pumpkin-seed sauce. Roasted seeds are pounded and simmered into a rich gravy for meat or fish, distinct from peanut sauce and from cassava-leaf stews.",
+      "prep_time_minutes": 25,
+      "cook_time_minutes": 40,
+      "servings": 4,
+      "difficulty": "Medium",
+      "ingredients": [
+        { "name": "pumpkin seeds", "quantity": 200, "unit": "g", "display": "200 g pumpkin seeds" },
+        { "name": "beef", "quantity": 600, "unit": "g", "display": "600 g beef or goat" },
+        { "name": "onion", "quantity": 1, "unit": "piece", "display": "1 onion" },
+        { "name": "tomato", "quantity": 2, "unit": "piece", "display": "2 tomatoes" },
+        { "name": "palm oil", "quantity": 2, "unit": "tbsp", "display": "2 tbsp palm oil" },
+        { "name": "salt", "quantity": 1, "unit": "tsp", "display": "1 tsp salt" }
+      ],
+      "steps": [
+        { "step": 1, "instruction": "Toast the pumpkin seeds and pound them to a paste." },
+        { "step": 2, "instruction": "Brown the meat with onion in palm oil, then add tomato." },
+        { "step": 3, "instruction": "Stir in the seed paste and water; simmer until the sauce thickens and the meat is tender." },
+        { "step": 4, "instruction": "Season and serve with rice or chikwangue." }
+      ]
+    },
+    {
+      "name": "Fufu de Manioc",
+      "slug": "fufu-de-manioc-republic-of-the-congo",
+      "country": "Republic of the Congo",
+      "country_id": "11a3141c-6ae5-41ae-8872-05b1ac0f7472",
+      "category": "Side",
+      "item_type": "dish",
+      "summary": "Smooth cassava fufu served with sauce.",
+      "history": "Fufu de manioc is the pounded cassava swallow of Congo-Brazzaville, softer and fresher than fermented chikwangue. Cooks boil cassava or cook flour into a dough and serve it with saka-saka, mbika, or fish stew.",
+      "prep_time_minutes": 10,
+      "cook_time_minutes": 20,
+      "servings": 4,
+      "difficulty": "Easy",
+      "ingredients": [
+        { "name": "cassava flour", "quantity": 400, "unit": "g", "display": "400 g cassava flour" },
+        { "name": "water", "quantity": 800, "unit": "ml", "display": "800 ml water" },
+        { "name": "salt", "quantity": 1, "unit": "pinch", "display": "pinch of salt" }
+      ],
+      "steps": [
+        { "step": 1, "instruction": "Bring salted water to a boil." },
+        { "step": 2, "instruction": "Rain in cassava flour while stirring hard to avoid lumps." },
+        { "step": 3, "instruction": "Beat until the dough is smooth, glossy, and pulls from the pot." },
+        { "step": 4, "instruction": "Shape into mounds and serve with sauce." }
+      ]
+    },
+    {
+      "name": "Bouillon de Poisson",
+      "slug": "bouillon-de-poisson-republic-of-the-congo",
+      "country": "Republic of the Congo",
+      "country_id": "11a3141c-6ae5-41ae-8872-05b1ac0f7472",
+      "category": "Soup",
+      "item_type": "dish",
+      "summary": "Congolese fish broth with tomato, onion, and chili.",
+      "history": "Bouillon de poisson is a Brazzaville staple: river or sea fish simmered in a light tomato broth. It is eaten with rice or bread and often finished with a spoon of pili-pili.",
+      "prep_time_minutes": 15,
+      "cook_time_minutes": 30,
+      "servings": 4,
+      "difficulty": "Easy",
+      "ingredients": [
+        { "name": "fish", "quantity": 700, "unit": "g", "display": "700 g fish steaks" },
+        { "name": "tomato", "quantity": 3, "unit": "piece", "display": "3 tomatoes" },
+        { "name": "onion", "quantity": 1, "unit": "piece", "display": "1 onion" },
+        { "name": "garlic", "quantity": 2, "unit": "clove", "display": "2 garlic cloves" },
+        { "name": "chili", "quantity": 1, "unit": "piece", "display": "1 chili" },
+        { "name": "vegetable oil", "quantity": 2, "unit": "tbsp", "display": "2 tbsp oil" },
+        { "name": "salt", "quantity": 1, "unit": "tsp", "display": "1 tsp salt" }
+      ],
+      "steps": [
+        { "step": 1, "instruction": "Fry onion, garlic, and chili, then add tomato." },
+        { "step": 2, "instruction": "Add water, salt, and the fish." },
+        { "step": 3, "instruction": "Simmer until the fish is cooked and the broth is fragrant." },
+        { "step": 4, "instruction": "Serve hot with rice or bread." }
+      ]
+    },
+    {
+      "name": "Poulet Braisé",
+      "slug": "poulet-braise-republic-of-the-congo",
+      "country": "Republic of the Congo",
+      "country_id": "11a3141c-6ae5-41ae-8872-05b1ac0f7472",
+      "category": "Main",
+      "item_type": "dish",
+      "summary": "Charcoal-grilled chicken with mustard, garlic, and chili.",
+      "history": "Poulet braisé is weekend and street cooking in Brazzaville. Chicken is marinated, grilled over coals, and served with onion, chili, and fried plantain or chikwangue.",
+      "prep_time_minutes": 30,
+      "cook_time_minutes": 40,
+      "servings": 4,
+      "difficulty": "Medium",
+      "ingredients": [
+        { "name": "chicken", "quantity": 1, "unit": "piece", "display": "1 whole chicken, jointed" },
+        { "name": "garlic", "quantity": 4, "unit": "clove", "display": "4 garlic cloves" },
+        { "name": "mustard", "quantity": 1, "unit": "tbsp", "display": "1 tbsp mustard" },
+        { "name": "lemon", "quantity": 1, "unit": "piece", "display": "1 lemon" },
+        { "name": "chili", "quantity": 1, "unit": "piece", "display": "1 chili" },
+        { "name": "onion", "quantity": 1, "unit": "piece", "display": "1 onion" },
+        { "name": "vegetable oil", "quantity": 2, "unit": "tbsp", "display": "2 tbsp oil" },
+        { "name": "salt", "quantity": 1, "unit": "tsp", "display": "1 tsp salt" }
+      ],
+      "steps": [
+        { "step": 1, "instruction": "Marinate chicken with garlic, mustard, lemon, chili, oil, and salt." },
+        { "step": 2, "instruction": "Grill over medium coals, turning, until the juices run clear." },
+        { "step": 3, "instruction": "Rest briefly and serve with sliced onion and chili." }
+      ]
+    },
+    {
+      "name": "Ugali",
+      "slug": "ugali-tanzania",
+      "country": "Tanzania",
+      "country_id": "818a808a-f82e-46a7-9980-7d5891700b0d",
+      "category": "Side",
+      "item_type": "dish",
+      "summary": "Stiff maize porridge, the everyday Tanzanian starch.",
+      "history": "Ugali is the plate that holds Tanzanian meals together. Maize flour is cooked in boiling water until it forms a firm dough, then eaten by hand with mchuzi, greens, beans, or grilled fish.",
+      "prep_time_minutes": 5,
+      "cook_time_minutes": 20,
+      "servings": 4,
+      "difficulty": "Easy",
+      "ingredients": [
+        { "name": "maize flour", "quantity": 400, "unit": "g", "display": "400 g maize flour" },
+        { "name": "water", "quantity": 1, "unit": "l", "display": "1 litre water" },
+        { "name": "salt", "quantity": 1, "unit": "pinch", "display": "pinch of salt" }
+      ],
+      "steps": [
+        { "step": 1, "instruction": "Bring salted water to a rolling boil." },
+        { "step": 2, "instruction": "Sprinkle in maize flour while stirring to prevent lumps." },
+        { "step": 3, "instruction": "Cook and beat until the ugali is stiff and pulls cleanly from the pot." },
+        { "step": 4, "instruction": "Turn onto a plate and serve with stew or greens." }
+      ]
+    },
+    {
+      "name": "Mandazi",
+      "slug": "mandazi-tanzania",
+      "country": "Tanzania",
+      "country_id": "818a808a-f82e-46a7-9980-7d5891700b0d",
+      "category": "Snack / Street",
+      "item_type": "dish",
+      "summary": "Lightly sweet fried dough served with tea.",
+      "history": "Mandazi are East African fried dough pieces, coconut-scented on the Swahili coast and everyday with chai in Dar es Salaam and inland towns. They are breakfast food and street snacks.",
+      "prep_time_minutes": 20,
+      "cook_time_minutes": 20,
+      "servings": 6,
+      "difficulty": "Easy",
+      "ingredients": [
+        { "name": "wheat flour", "quantity": 400, "unit": "g", "display": "400 g wheat flour" },
+        { "name": "coconut milk", "quantity": 200, "unit": "ml", "display": "200 ml coconut milk" },
+        { "name": "sugar", "quantity": 3, "unit": "tbsp", "display": "3 tbsp sugar" },
+        { "name": "yeast", "quantity": 1, "unit": "tsp", "display": "1 tsp yeast" },
+        { "name": "cardamom", "quantity": 1, "unit": "tsp", "display": "1 tsp cardamom" },
+        { "name": "vegetable oil", "quantity": 500, "unit": "ml", "display": "oil for frying" },
+        { "name": "salt", "quantity": 1, "unit": "pinch", "display": "pinch of salt" }
+      ],
+      "steps": [
+        { "step": 1, "instruction": "Mix flour, sugar, yeast, cardamom, salt, and coconut milk into a soft dough." },
+        { "step": 2, "instruction": "Rest until slightly puffed, then roll and cut into triangles or diamonds." },
+        { "step": 3, "instruction": "Fry in hot oil until golden on both sides." },
+        { "step": 4, "instruction": "Drain and serve warm with tea." }
+      ]
+    },
+    {
+      "name": "Mtori",
+      "slug": "mtori-tanzania",
+      "country": "Tanzania",
+      "country_id": "818a808a-f82e-46a7-9980-7d5891700b0d",
+      "category": "Soup",
+      "item_type": "dish",
+      "summary": "Chagga banana and beef soup from the Kilimanjaro highlands.",
+      "history": "Mtori is a Chagga dish: green bananas simmered with beef until the fruit breaks down into a thick, savoury soup. It is highland home cooking, distinct from coastal coconut stews.",
+      "prep_time_minutes": 20,
+      "cook_time_minutes": 50,
+      "servings": 4,
+      "difficulty": "Easy",
+      "ingredients": [
+        { "name": "green banana", "quantity": 6, "unit": "piece", "display": "6 green cooking bananas" },
+        { "name": "beef", "quantity": 500, "unit": "g", "display": "500 g beef" },
+        { "name": "onion", "quantity": 1, "unit": "piece", "display": "1 onion" },
+        { "name": "tomato", "quantity": 2, "unit": "piece", "display": "2 tomatoes" },
+        { "name": "salt", "quantity": 1, "unit": "tsp", "display": "1 tsp salt" }
+      ],
+      "steps": [
+        { "step": 1, "instruction": "Simmer beef with onion until nearly tender." },
+        { "step": 2, "instruction": "Add peeled green bananas and tomato." },
+        { "step": 3, "instruction": "Cook until the bananas collapse and thicken the broth." },
+        { "step": 4, "instruction": "Season and serve hot as a soup-stew." }
+      ]
+    },
+    {
+      "name": "Makande",
+      "slug": "makande-tanzania",
+      "country": "Tanzania",
+      "country_id": "818a808a-f82e-46a7-9980-7d5891700b0d",
+      "category": "Main",
+      "item_type": "dish",
+      "summary": "Maize and beans cooked together, often with coconut on the coast.",
+      "history": "Makande is a Tanzanian one-pot of maize kernels and beans. Inland versions are plain and filling; coastal cooks may finish the pot with coconut milk. It is a home meal rather than a restaurant showpiece.",
+      "prep_time_minutes": 20,
+      "cook_time_minutes": 90,
+      "servings": 6,
+      "difficulty": "Easy",
+      "ingredients": [
+        { "name": "maize", "quantity": 300, "unit": "g", "display": "300 g dried maize kernels, soaked" },
+        { "name": "beans", "quantity": 250, "unit": "g", "display": "250 g beans, soaked" },
+        { "name": "coconut milk", "quantity": 300, "unit": "ml", "display": "300 ml coconut milk" },
+        { "name": "onion", "quantity": 1, "unit": "piece", "display": "1 onion" },
+        { "name": "salt", "quantity": 1, "unit": "tsp", "display": "1 tsp salt" }
+      ],
+      "steps": [
+        { "step": 1, "instruction": "Boil soaked maize and beans until both are tender." },
+        { "step": 2, "instruction": "Add onion and salt." },
+        { "step": 3, "instruction": "Stir in coconut milk and simmer until creamy." },
+        { "step": 4, "instruction": "Serve hot as a main or with greens." }
+      ]
+    },
+    {
+      "name": "Dagaa wa Nazi",
+      "slug": "dagaa-wa-nazi-tanzania",
+      "country": "Tanzania",
+      "country_id": "818a808a-f82e-46a7-9980-7d5891700b0d",
+      "category": "Main",
+      "item_type": "dish",
+      "summary": "Small dried sardines simmered in coconut milk with tomato and onion.",
+      "history": "Dagaa from Lake Victoria and the coast are a cheap, everyday protein in Tanzania. Cooked in coconut milk they become dagaa wa nazi, eaten with ugali or rice.",
+      "prep_time_minutes": 15,
+      "cook_time_minutes": 25,
+      "servings": 4,
+      "difficulty": "Easy",
+      "ingredients": [
+        { "name": "dried fish", "quantity": 200, "unit": "g", "display": "200 g dagaa" },
+        { "name": "coconut milk", "quantity": 400, "unit": "ml", "display": "400 ml coconut milk" },
+        { "name": "onion", "quantity": 1, "unit": "piece", "display": "1 onion" },
+        { "name": "tomato", "quantity": 2, "unit": "piece", "display": "2 tomatoes" },
+        { "name": "chili", "quantity": 1, "unit": "piece", "display": "1 chili" },
+        { "name": "salt", "quantity": 1, "unit": "tsp", "display": "1 tsp salt" }
+      ],
+      "steps": [
+        { "step": 1, "instruction": "Rinse the dagaa and pick out any grit." },
+        { "step": 2, "instruction": "Soften onion, tomato, and chili in a little oil." },
+        { "step": 3, "instruction": "Add dagaa and coconut milk; simmer until the sauce thickens." },
+        { "step": 4, "instruction": "Season and serve with ugali or rice." }
+      ]
+    },
+    {
+      "name": "Mchicha wa Nazi",
+      "slug": "mchicha-wa-nazi-tanzania",
+      "country": "Tanzania",
+      "country_id": "818a808a-f82e-46a7-9980-7d5891700b0d",
+      "category": "Side",
+      "item_type": "dish",
+      "summary": "Amaranth or spinach greens simmered in coconut milk.",
+      "history": "Mchicha is the Swahili name for leafy greens. On the Tanzanian coast the leaves are often finished with coconut milk and served beside ugali, rice, or fish.",
+      "prep_time_minutes": 15,
+      "cook_time_minutes": 20,
+      "servings": 4,
+      "difficulty": "Easy",
+      "ingredients": [
+        { "name": "spinach", "quantity": 500, "unit": "g", "display": "500 g mchicha or spinach" },
+        { "name": "coconut milk", "quantity": 300, "unit": "ml", "display": "300 ml coconut milk" },
+        { "name": "onion", "quantity": 1, "unit": "piece", "display": "1 onion" },
+        { "name": "tomato", "quantity": 1, "unit": "piece", "display": "1 tomato" },
+        { "name": "salt", "quantity": 1, "unit": "tsp", "display": "1 tsp salt" }
+      ],
+      "steps": [
+        { "step": 1, "instruction": "Wash and chop the greens." },
+        { "step": 2, "instruction": "Soften onion and tomato, then add the leaves." },
+        { "step": 3, "instruction": "Pour in coconut milk and simmer until the greens are tender." },
+        { "step": 4, "instruction": "Season and serve with ugali or rice." }
+      ]
+    },
+    {
+      "name": "Ndizi Kaanga",
+      "slug": "ndizi-kaanga-tanzania",
+      "country": "Tanzania",
+      "country_id": "818a808a-f82e-46a7-9980-7d5891700b0d",
+      "category": "Snack / Street",
+      "item_type": "dish",
+      "summary": "Ripe plantains fried until caramelised.",
+      "history": "Ndizi kaanga are ripe plantains fried as a snack or side across Tanzania. Street vendors sell them hot, and households fry them to eat with tea, beans, or grilled meat.",
+      "prep_time_minutes": 10,
+      "cook_time_minutes": 15,
+      "servings": 4,
+      "difficulty": "Easy",
+      "ingredients": [
+        { "name": "plantain", "quantity": 4, "unit": "piece", "display": "4 ripe plantains" },
+        { "name": "vegetable oil", "quantity": 400, "unit": "ml", "display": "oil for frying" },
+        { "name": "salt", "quantity": 1, "unit": "pinch", "display": "pinch of salt" }
+      ],
+      "steps": [
+        { "step": 1, "instruction": "Peel the plantains and slice on the diagonal." },
+        { "step": 2, "instruction": "Fry in hot oil until golden and caramelised at the edges." },
+        { "step": 3, "instruction": "Drain, salt lightly, and serve hot." }
+      ]
+    },
+    {
+      "name": "Supu ya Nyama",
+      "slug": "supu-ya-nyama-tanzania",
+      "country": "Tanzania",
+      "country_id": "818a808a-f82e-46a7-9980-7d5891700b0d",
+      "category": "Soup",
+      "item_type": "dish",
+      "summary": "Clear Tanzanian beef soup with potato, carrot, and coriander.",
+      "history": "Supu ya nyama is the everyday beef soup of Tanzanian homes and cafes. Bones and meat simmer with potato and carrot into a clear broth, often served with bread, chapati, or as a starter before heavier plates.",
+      "prep_time_minutes": 15,
+      "cook_time_minutes": 70,
+      "servings": 4,
+      "difficulty": "Easy",
+      "ingredients": [
+        { "name": "beef", "quantity": 600, "unit": "g", "display": "600 g beef, bone-in if possible" },
+        { "name": "potato", "quantity": 2, "unit": "piece", "display": "2 potatoes" },
+        { "name": "carrot", "quantity": 2, "unit": "piece", "display": "2 carrots" },
+        { "name": "onion", "quantity": 1, "unit": "piece", "display": "1 onion" },
+        { "name": "tomato", "quantity": 1, "unit": "piece", "display": "1 tomato" },
+        { "name": "coriander", "quantity": 1, "unit": "bunch", "display": "fresh coriander" },
+        { "name": "salt", "quantity": 1, "unit": "tsp", "display": "1 tsp salt" }
+      ],
+      "steps": [
+        { "step": 1, "instruction": "Cover beef with water, add onion, and simmer until the broth is rich." },
+        { "step": 2, "instruction": "Add potato, carrot, and tomato." },
+        { "step": 3, "instruction": "Cook until the vegetables are tender." },
+        { "step": 4, "instruction": "Season, finish with coriander, and serve hot." }
+      ]
+    },
+    {
+      "name": "Mukene",
+      "slug": "mukene-uganda",
+      "country": "Uganda",
+      "country_id": "3f711818-c22b-4851-a87f-a95e56a98015",
+      "category": "Main",
+      "item_type": "dish",
+      "summary": "Lake Victoria silverfish fried or simmered with tomato and onion.",
+      "history": "Mukene are the tiny silver cyprinids of Lake Victoria, dried in the sun and sold across Uganda. Cooks fry them crisp or simmer them with tomato and onion to eat with posho, matoke, or sweet potato.",
+      "prep_time_minutes": 10,
+      "cook_time_minutes": 20,
+      "servings": 4,
+      "difficulty": "Easy",
+      "ingredients": [
+        { "name": "dried fish", "quantity": 200, "unit": "g", "display": "200 g mukene" },
+        { "name": "onion", "quantity": 1, "unit": "piece", "display": "1 onion" },
+        { "name": "tomato", "quantity": 2, "unit": "piece", "display": "2 tomatoes" },
+        { "name": "vegetable oil", "quantity": 2, "unit": "tbsp", "display": "2 tbsp oil" },
+        { "name": "salt", "quantity": 1, "unit": "pinch", "display": "salt to taste" }
+      ],
+      "steps": [
+        { "step": 1, "instruction": "Rinse the mukene and drain well." },
+        { "step": 2, "instruction": "Fry onion in oil, add tomato, then the silverfish." },
+        { "step": 3, "instruction": "Cook until the tomato collapses and the fish is heated through." },
+        { "step": 4, "instruction": "Serve with posho, matoke, or sweet potato." }
+      ]
+    },
+    {
+      "name": "Kabalagala",
+      "slug": "kabalagala-uganda",
+      "country": "Uganda",
+      "country_id": "3f711818-c22b-4851-a87f-a95e56a98015",
+      "category": "Snack / Street",
+      "item_type": "dish",
+      "summary": "Sweet ripe-banana pancakes fried until golden.",
+      "history": "Kabalagala are Ugandan banana fritters. Very ripe bananas are mashed with a little flour and fried into small cakes, sold in markets and made at home for tea.",
+      "prep_time_minutes": 15,
+      "cook_time_minutes": 15,
+      "servings": 4,
+      "difficulty": "Easy",
+      "ingredients": [
+        { "name": "banana", "quantity": 5, "unit": "piece", "display": "5 very ripe bananas" },
+        { "name": "wheat flour", "quantity": 120, "unit": "g", "display": "120 g wheat flour" },
+        { "name": "sugar", "quantity": 2, "unit": "tbsp", "display": "2 tbsp sugar" },
+        { "name": "vegetable oil", "quantity": 300, "unit": "ml", "display": "oil for frying" },
+        { "name": "salt", "quantity": 1, "unit": "pinch", "display": "pinch of salt" }
+      ],
+      "steps": [
+        { "step": 1, "instruction": "Mash the bananas and mix with flour, sugar, and salt." },
+        { "step": 2, "instruction": "Drop spoonfuls into hot oil and flatten slightly." },
+        { "step": 3, "instruction": "Fry until golden on both sides." },
+        { "step": 4, "instruction": "Drain and serve warm." }
+      ]
+    },
+    {
+      "name": "Ggobe",
+      "slug": "ggobe-uganda",
+      "country": "Uganda",
+      "country_id": "3f711818-c22b-4851-a87f-a95e56a98015",
+      "category": "Main",
+      "item_type": "dish",
+      "summary": "Cowpea stew cooked with onion and tomato.",
+      "history": "Ggobe are cowpeas, a staple pulse in central and eastern Uganda. They are simmered into a savoury stew and eaten with matoke, posho, or sweet potato.",
+      "prep_time_minutes": 15,
+      "cook_time_minutes": 70,
+      "servings": 4,
+      "difficulty": "Easy",
+      "ingredients": [
+        { "name": "cowpea", "quantity": 300, "unit": "g", "display": "300 g cowpeas, soaked" },
+        { "name": "onion", "quantity": 1, "unit": "piece", "display": "1 onion" },
+        { "name": "tomato", "quantity": 2, "unit": "piece", "display": "2 tomatoes" },
+        { "name": "vegetable oil", "quantity": 2, "unit": "tbsp", "display": "2 tbsp oil" },
+        { "name": "salt", "quantity": 1, "unit": "tsp", "display": "1 tsp salt" }
+      ],
+      "steps": [
+        { "step": 1, "instruction": "Boil the soaked cowpeas until tender." },
+        { "step": 2, "instruction": "Fry onion, add tomato, then stir in the beans and some cooking liquid." },
+        { "step": 3, "instruction": "Simmer until the stew thickens." },
+        { "step": 4, "instruction": "Season and serve with a starch." }
+      ]
+    },
+    {
+      "name": "Nswa",
+      "slug": "nswa-uganda",
+      "country": "Uganda",
+      "country_id": "3f711818-c22b-4851-a87f-a95e56a98015",
+      "category": "Snack / Street",
+      "item_type": "dish",
+      "summary": "Seasonal flying termites, cleaned and fried until crisp.",
+      "history": "Nswa are the winged termites that swarm after rains in Uganda. Families collect them at dusk, remove the wings, and fry them with salt and onion. They are a seasonal snack and a prized protein in many regions.",
+      "prep_time_minutes": 20,
+      "cook_time_minutes": 15,
+      "servings": 4,
+      "difficulty": "Easy",
+      "ingredients": [
+        { "name": "termite", "quantity": 300, "unit": "g", "display": "300 g cleaned flying termites" },
+        { "name": "onion", "quantity": 1, "unit": "piece", "display": "1 onion" },
+        { "name": "vegetable oil", "quantity": 2, "unit": "tbsp", "display": "2 tbsp oil" },
+        { "name": "salt", "quantity": 1, "unit": "tsp", "display": "1 tsp salt" }
+      ],
+      "steps": [
+        { "step": 1, "instruction": "Remove wings and rinse the nswa; drain well." },
+        { "step": 2, "instruction": "Fry onion in oil, then add the termites." },
+        { "step": 3, "instruction": "Cook, stirring, until crisp and fragrant." },
+        { "step": 4, "instruction": "Season with salt and serve hot." }
+      ]
+    },
+    {
+      "name": "Gonja",
+      "slug": "gonja-uganda",
+      "country": "Uganda",
+      "country_id": "3f711818-c22b-4851-a87f-a95e56a98015",
+      "category": "Snack / Street",
+      "item_type": "dish",
+      "summary": "Ripe plantains roasted until smoky and sweet.",
+      "history": "Gonja is the Ugandan roadside roast plantain. Ripe gonja bananas are grilled over charcoal and sold whole or sliced, often with groundnuts, as a snack on the way home.",
+      "prep_time_minutes": 5,
+      "cook_time_minutes": 20,
+      "servings": 4,
+      "difficulty": "Easy",
+      "ingredients": [
+        { "name": "plantain", "quantity": 4, "unit": "piece", "display": "4 ripe gonja or plantains" },
+        { "name": "groundnut", "quantity": 50, "unit": "g", "display": "50 g roasted groundnuts to serve" },
+        { "name": "salt", "quantity": 1, "unit": "pinch", "display": "optional pinch of salt" }
+      ],
+      "steps": [
+        { "step": 1, "instruction": "Leave the plantains in their skins or peel if preferred." },
+        { "step": 2, "instruction": "Roast over charcoal or in a hot oven, turning, until the skins blacken and the flesh is soft." },
+        { "step": 3, "instruction": "Peel if needed and serve hot, with salt and roasted groundnuts." }
+      ]
+    },
+    {
+      "name": "Chapati",
+      "slug": "chapati-uganda",
+      "country": "Uganda",
+      "country_id": "3f711818-c22b-4851-a87f-a95e56a98015",
+      "category": "Side",
+      "item_type": "dish",
+      "summary": "Layered wheat flatbread, everyday with stew or rolled into a Rolex.",
+      "history": "Chapati came to Uganda through Indian Ocean and South Asian trade and is now local street and home food. Soft layered chapatis are eaten with beans and stew, and they are the wrap for the Kampala Rolex.",
+      "prep_time_minutes": 30,
+      "cook_time_minutes": 20,
+      "servings": 4,
+      "difficulty": "Medium",
+      "ingredients": [
+        { "name": "wheat flour", "quantity": 400, "unit": "g", "display": "400 g wheat flour" },
+        { "name": "water", "quantity": 220, "unit": "ml", "display": "220 ml water" },
+        { "name": "vegetable oil", "quantity": 4, "unit": "tbsp", "display": "4 tbsp oil" },
+        { "name": "salt", "quantity": 1, "unit": "tsp", "display": "1 tsp salt" }
+      ],
+      "steps": [
+        { "step": 1, "instruction": "Knead flour, salt, water, and a little oil into a soft dough; rest." },
+        { "step": 2, "instruction": "Divide, oil the rounds, coil, and rest again for layers." },
+        { "step": 3, "instruction": "Roll each coil thin and cook on a hot pan with oil until browned." },
+        { "step": 4, "instruction": "Serve warm with stew or use for a Rolex." }
+      ]
+    },
+    {
+      "name": "Mandazi",
+      "slug": "mandazi-uganda",
+      "country": "Uganda",
+      "country_id": "3f711818-c22b-4851-a87f-a95e56a98015",
+      "category": "Snack / Street",
+      "item_type": "dish",
+      "summary": "Cardamom-scented fried dough for breakfast or tea.",
+      "history": "Mandazi are sold at Ugandan breakfast stalls and bus parks. The dough is lightly sweet, fried in triangles, and eaten with chai or porridge.",
+      "prep_time_minutes": 20,
+      "cook_time_minutes": 20,
+      "servings": 6,
+      "difficulty": "Easy",
+      "ingredients": [
+        { "name": "wheat flour", "quantity": 400, "unit": "g", "display": "400 g wheat flour" },
+        { "name": "milk", "quantity": 180, "unit": "ml", "display": "180 ml milk" },
+        { "name": "sugar", "quantity": 3, "unit": "tbsp", "display": "3 tbsp sugar" },
+        { "name": "yeast", "quantity": 1, "unit": "tsp", "display": "1 tsp yeast" },
+        { "name": "cardamom", "quantity": 1, "unit": "tsp", "display": "1 tsp cardamom" },
+        { "name": "vegetable oil", "quantity": 500, "unit": "ml", "display": "oil for frying" },
+        { "name": "salt", "quantity": 1, "unit": "pinch", "display": "pinch of salt" }
+      ],
+      "steps": [
+        { "step": 1, "instruction": "Mix flour, sugar, yeast, cardamom, salt, and milk into a soft dough." },
+        { "step": 2, "instruction": "Rest, roll, and cut into diamonds." },
+        { "step": 3, "instruction": "Fry until puffed and golden." },
+        { "step": 4, "instruction": "Drain and serve with tea." }
+      ]
+    }
+  ]
+}

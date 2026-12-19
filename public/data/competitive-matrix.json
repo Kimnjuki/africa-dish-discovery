@@ -75,7 +75,7 @@
       "website": "https://www.ladhaquest.com",
       "platform_type": "African recipe discovery",
       "is_subject": true,
-      "catalog_size": 2100,
+      "catalog_size": 2246,
       "catalog_unit": "recipes",
       "africa_countries": 54,
       "africa_coverage": "All 54 African countries",
@@ -86,14 +86,15 @@
       "market_footprint": "Pan-African digital reach; early-stage brand",
       "primary_market": "Home cooks exploring African cuisine",
       "key_features": [
-        "2,100+ recipes",
+        "2,273 recipes in catalog",
+        "1,331 published recipes",
         "54-country coverage",
         "Region and country browsing",
         "Pantry tools",
         "AI-powered recommendations"
       ],
       "strengths": [
-        "Largest published Africa-focused recipe catalog in this set",
+        "Largest Africa-focused recipe inventory in this set, with live published counts",
         "Complete 54-country coverage",
         "Pantry-aware and AI-assisted cooking"
       ],
@@ -337,6 +338,6 @@
     "strongest_brand": "TasteAtlas",
     "best_structured_country_depth": "Baku Kitchen",
     "best_search_content_competitor": "The Africa Blog",
-    "key_insight": "LadhaQuest leads on published catalog size and complete country coverage, but faces its closest direct challenge from world.food and its strongest indirect challenge from TasteAtlas."
+    "key_insight": "LadhaQuest leads on catalog inventory and complete 54-country coverage, while the public ledger currently lists 1,331 published recipes. The closest direct challenge remains world.food; TasteAtlas is the strongest indirect brand."
   }
 }

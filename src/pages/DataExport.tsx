@@ -43,7 +43,8 @@ const DataExport = () => {
         <p className="mb-8 text-muted-foreground leading-relaxed">
           Unlike platforms that lock your recipes away, LadhaQuest lets you export what you have saved
           on this device — recipe box folders, recently viewed dishes, pantry and meal-plan
-          snapshots, and schema.org Recipe JSON you can take elsewhere.
+          snapshots, and schema.org Recipe JSON you can take elsewhere. This file is a personal
+          offline snapshot, not a census of the public 54-country catalog.
         </p>
 
         <Card className="mb-6">
@@ -63,7 +64,14 @@ const DataExport = () => {
         </Card>
 
         <ul className="mb-8 list-disc space-y-2 pl-5 text-sm text-muted-foreground">
-          <li>JSON includes recipe box, recent views, pantry, grocery, meal plan, and cook packs.</li>
+          <li>JSON includes recipe box, recent views, pantry, grocery, meal plan, cook packs, and recipes cached for offline cooking.</li>
+          <li>
+            Offline caches reflect dishes opened on this device. Catalog coverage lives on{" "}
+            <Link to="/coverage" className="text-primary hover:underline">
+              /coverage
+            </Link>
+            .
+          </li>
           <li>CSV is a simple spreadsheet of your recipe box entries with URLs.</li>
           <li>
             Cloud-saved items in your account remain available in{" "}

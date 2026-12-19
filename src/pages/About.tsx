@@ -64,8 +64,8 @@ const About = () => {
                 </div>
                 <div className="bg-card p-6 rounded-xl border shadow-sm">
                   <BookOpen className="h-10 w-10 text-primary mb-4" />
-                  <h3 className="font-semibold text-foreground mb-2">2,100+ Recipes</h3>
-                  <p className="text-sm text-muted-foreground">Growing collection focused on African cuisines</p>
+                  <h3 className="font-semibold text-foreground mb-2">1,100+ Published Recipes</h3>
+                  <p className="text-sm text-muted-foreground">Live counts on the coverage ledger, focused on African cuisines</p>
                 </div>
                 <div className="bg-card p-6 rounded-xl border shadow-sm">
                   <Users className="h-10 w-10 text-primary mb-4" />

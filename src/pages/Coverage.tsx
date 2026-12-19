@@ -76,6 +76,13 @@ const Coverage = () => {
     return [...map.entries()].sort((a, b) => a[0].localeCompare(b[0]));
   }, [filtered]);
 
+  const thinCountries = useMemo(() => {
+    if (!snapshot) return [];
+    return [...snapshot.rows]
+      .filter((r) => r.count < 12)
+      .sort((a, b) => a.count - b.count || a.name.localeCompare(b.name));
+  }, [snapshot]);
+
   const downloadJson = () => {
     if (!snapshot) return;
     const blob = new Blob([JSON.stringify(coverageJsonPayload(snapshot), null, 2)], {
@@ -153,8 +160,8 @@ const Coverage = () => {
           <p className="mt-3 text-muted-foreground leading-relaxed">
             Catalog size claims are easy to advertise and hard to verify. This ledger counts
             every published, indexable African recipe by country — the same filters that power
-            search and country pages — so “2,100+ from 54 countries” is checkable, not just a
-            headline.
+            search and country pages — so the 54-country claim is checkable, not just a headline.
+            Personal offline exports are device caches, not this catalog census.
           </p>
         </header>
 
@@ -250,6 +257,26 @@ const Coverage = () => {
                   <CountryCoverageCard key={row.slug} row={row} />
                 ))}
               </div>
+            )}
+
+            {thinCountries.length > 0 && (
+              <section className="mt-12 mb-10 rounded-xl border border-border/60 bg-muted/20 p-6">
+                <h2 className="mb-2 text-xl font-semibold">Depth still needed</h2>
+                <p className="mb-4 text-sm text-muted-foreground leading-relaxed">
+                  All 54 countries have at least one published recipe. These hubs still have fewer
+                  than 12 public dishes, so catalog work should add depth here before expanding
+                  already-dense cuisines.
+                </p>
+                <div className="flex flex-wrap gap-2">
+                  {thinCountries.map((row) => (
+                    <Link key={row.slug} to={`/country/${row.slug}`}>
+                      <Badge variant="outline" className="tabular-nums">
+                        {row.flag} {row.name} · {row.count}
+                      </Badge>
+                    </Link>
+                  ))}
+                </div>
+              </section>
             )}
 
             <section className="mt-12 mb-10 rounded-xl border border-primary/15 bg-gradient-to-br from-primary/5 via-background to-transparent p-6">
