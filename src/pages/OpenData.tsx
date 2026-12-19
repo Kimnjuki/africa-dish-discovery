@@ -118,7 +118,14 @@ const OpenData = () => {
             </Link>
             .
           </li>
-          <li>When republishing structured excerpts, attribute LadhaQuest with a link back.</li>
+          <li>
+            When republishing structured excerpts, attribute LadhaQuest with a link back. Recommended
+            anchors and snippets:{" "}
+            <Link to="/cite" className="text-primary hover:underline">
+              /cite
+            </Link>
+            .
+          </li>
           <li>
             Corrections and provenance live on{" "}
             <Link to="/corrections" className="text-primary hover:underline">

@@ -36,13 +36,13 @@ const PAGES = [
     path: "about",
     title: "About LadhaQuest | Our Mission",
     description:
-      "LadhaQuest shares authentic African recipes, local ingredients, and culinary heritage.",
+      "LadhaQuest shares authentic African recipes, local ingredient names, and culinary heritage so home cooks and diaspora kitchens can cook with context.",
   },
   {
     path: "contact",
     title: "Contact LadhaQuest | Partnerships & Support",
     description:
-      "Contact the LadhaQuest team about recipes, partnerships, press, or product questions.",
+      "Contact LadhaQuest about recipes, partnerships, press, or product questions. We read messages about African food accuracy and platform support.",
   },
 ];
 

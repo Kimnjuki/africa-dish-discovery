@@ -62,8 +62,8 @@ const Index = () => {
       <div className="min-h-screen">
         <PageMeta
           title="LadhaQuest | Authentic African Recipes from 54 Countries"
-          description="Pan-African cooking companion: published recipes from all 54 countries, pantry matching, AI meal plans, and offline cook mode."
-          keywords="african recipes, african food, nigerian recipes, jollof rice, egusi soup, ethiopian recipes, kenyan food, ghanaian recipes, moroccan tagine, african cooking"
+          description="Cook authentic African food at home with recipes from all 54 countries, local ingredient names, substitutions, meal planning, and offline cook mode."
+          keywords="african recipes, african food, best african dishes, african food atlas, african cuisine ranking, nigerian recipes, jollof rice, egusi soup, ethiopian recipes, doro wat, kenyan food, ghanaian recipes, moroccan tagine, african cooking, cook african food at home"
           canonical="https://www.ladhaquest.com/"
           ogImage="https://www.ladhaquest.com/og-image.jpg"
         />

@@ -79,6 +79,8 @@ const PressKit = lazy(() => import("./pages/PressKit"));
 const Corrections = lazy(() => import("./pages/Corrections"));
 const Passport = lazy(() => import("./pages/Passport"));
 const OpenData = lazy(() => import("./pages/OpenData"));
+const BestRankings = lazy(() => import("./pages/BestRankings"));
+const CiteLadhaQuest = lazy(() => import("./pages/CiteLadhaQuest"));
 const Challenges = lazy(() => import("./pages/Challenges"));
 const ImportRecipe = lazy(() => import("./pages/ImportRecipe"));
 const CreatorStudio = lazy(() => import("./pages/CreatorStudio"));
@@ -157,6 +159,9 @@ const App = () => (
               <Route path="/coverage" element={<Coverage />} />
               <Route path="/cooking-companion" element={<CookingCompanion />} />
               <Route path="/atlas" element={<DishAtlas />} />
+              <Route path="/best" element={<BestRankings />} />
+              <Route path="/best/:list" element={<BestRankings />} />
+              <Route path="/cite" element={<CiteLadhaQuest />} />
               <Route path="/dish/:dishSlug" element={<DishEncyclopedia />} />
               <Route path="/country/:countrySlug" element={<CountryRecipes />} />
               <Route path="/editorial-review" element={<AdminGate><EditorialReview /></AdminGate>} />

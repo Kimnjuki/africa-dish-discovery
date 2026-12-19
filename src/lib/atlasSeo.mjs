@@ -9,7 +9,7 @@ export const ATLAS_SEO = {
     "Explore Africa’s landmark dishes: cassava-leaf stews, East African street breads, Malagasy snacks, and ranked lists of top dishes, stews, and foods to try.",
   h1: "African Food Atlas",
   keywords:
-    "african food atlas, top african dishes, katapa, mahamri, bonbon coco, african stews, foods to try in africa",
+    "african food atlas, best african dishes, top african dishes, african cuisine ranking, katapa, mahamri, bonbon coco, african stews, foods to try in africa",
 };
 
 /** @type {{ q: string, a: string }[]} */

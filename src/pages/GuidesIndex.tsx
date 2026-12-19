@@ -10,7 +10,7 @@ const GuidesIndex = () => {
     <div className="min-h-screen bg-background">
       <PageMeta
         title="African Cooking Guides | LadhaQuest"
-        description="Side-by-side African cooking guides: ugali vs fufu, jollof styles, and staple comparisons."
+        description="Side-by-side African cooking guides comparing ugali vs fufu, jollof styles, injera cousins, and grill classics such as nyama choma vs suya."
         canonical="https://www.ladhaquest.com/guides"
       />
       <Navigation />

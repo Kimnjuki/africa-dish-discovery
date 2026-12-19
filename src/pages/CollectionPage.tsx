@@ -8,6 +8,7 @@ import { Loader2 } from "lucide-react";
 import { getSeasonalCollection } from "@/data/seasonalCollections";
 import SeasonalCollections from "@/pages/SeasonalCollections";
 import { canonicalRecipeSlug } from "@/lib/recipeSlugAliases.mjs";
+import { collectionSeoDescription } from "@/lib/collectionSeo.mjs";
 
 interface CollectionRow {
   id: string;
@@ -25,6 +26,24 @@ interface RecipeCard {
   name: string;
   summary: string | null;
   image_url: string | null;
+}
+
+const RECIPE_ID_CHUNK = 80;
+
+async function fetchPublishedRecipesByIds(ids: string[]): Promise<RecipeCard[]> {
+  const recs: RecipeCard[] = [];
+  for (let i = 0; i < ids.length; i += RECIPE_ID_CHUNK) {
+    const chunk = ids.slice(i, i + RECIPE_ID_CHUNK);
+    const { data, error } = await supabase
+      .from("recipes")
+      .select("id,slug,name,summary,image_url")
+      .in("id", chunk)
+      .eq("status", "published");
+    if (error) throw error;
+    recs.push(...((data ?? []) as RecipeCard[]));
+  }
+  recs.sort((a, b) => a.name.localeCompare(b.name));
+  return recs;
 }
 
 export default function CollectionPage() {
@@ -72,7 +91,7 @@ export default function CollectionPage() {
 
       const { data: ids } = await db.rpc("collection_recipes", { p_slug: slug });
       const recipeRows = (ids ?? []) as Array<{ recipe_id: string }>;
-      const recipeIds = recipeRows.map((r) => r.recipe_id);
+      const recipeIds = recipeRows.map((r) => r.recipe_id).filter(Boolean);
       if (!recipeIds.length) {
         setRecipes([]);
         setThin(true);
@@ -80,18 +99,20 @@ export default function CollectionPage() {
         return;
       }
 
-      const { data: recs } = await supabase
-        .from("recipes")
-        .select("id,slug,name,summary,image_url")
-        .in("id", recipeIds)
-        .eq("status", "published");
+      const recs = await fetchPublishedRecipesByIds(recipeIds);
 
       if (!cancelled) {
-        setRecipes((recs ?? []) as RecipeCard[]);
-        setThin((recs?.length ?? 0) < (col.min_recipes ?? 8));
+        setRecipes(recs);
+        setThin(recs.length < (col.min_recipes ?? 8));
         setLoading(false);
       }
-    })();
+    })().catch(() => {
+      if (!cancelled) {
+        setRecipes([]);
+        setThin(true);
+        setLoading(false);
+      }
+    });
     return () => {
       cancelled = true;
     };
@@ -100,7 +121,10 @@ export default function CollectionPage() {
   if (seasonal) return <SeasonalCollections />;
 
   const title = collection?.seo_title || collection?.title || "Collection";
-  const description = collection?.seo_description || collection?.intro || "";
+  const description = collectionSeoDescription(
+    slug || "",
+    collection?.seo_description || collection?.intro || ""
+  );
 
   return (
     <div className="min-h-screen flex flex-col">
@@ -114,8 +138,10 @@ export default function CollectionPage() {
         ) : (
           <>
             <h1 className="font-display text-3xl font-semibold tracking-tight">{collection.title}</h1>
-            {collection.intro && (
-              <p className="mt-3 max-w-2xl text-muted-foreground">{collection.intro}</p>
+            {(collection.intro || description) && (
+              <p className="mt-3 max-w-2xl text-muted-foreground">
+                {collection.intro || description}
+              </p>
             )}
             {thin && (
               <p className="mt-4 text-sm text-amber-700 dark:text-amber-300">

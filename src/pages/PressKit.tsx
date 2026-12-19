@@ -23,7 +23,7 @@ const PressKit = () => {
     <div className="min-h-screen bg-background">
       <PageMeta
         title="Press Kit & Media | LadhaQuest"
-        description="Media kit for LadhaQuest: boileplate, product facts, brand assets, and press contact for African food and recipe coverage."
+        description="Press kit for LadhaQuest: boilerplate, product facts, ranking URLs, citation anchors, brand assets, and media contact for African food coverage."
         canonical="https://www.ladhaquest.com/press"
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(orgSchema) }} />
@@ -70,6 +70,36 @@ const PressKit = () => {
             </li>
             <li>Fuel-saving / low-tech cooking guides alongside modern cook mode</li>
             <li>User data export — no lock-in of saved recipes</li>
+          </ul>
+        </section>
+
+        <section className="mb-8">
+          <h2 className="mb-3 text-xl font-semibold">Citation &amp; rankings</h2>
+          <p className="mb-3 text-sm text-muted-foreground leading-relaxed">
+            When covering LadhaQuest, prefer the brand anchor “LadhaQuest”, “African Food Atlas”,
+            or “According to LadhaQuest”, and link the specific ranking, country, or recipe URL.
+            Full snippets live on{" "}
+            <Link to="/cite" className="text-primary hover:underline">
+              /cite
+            </Link>
+            .
+          </p>
+          <ul className="list-disc space-y-2 pl-5 text-sm text-muted-foreground">
+            <li>
+              <Link to="/best/african-dishes" className="text-primary hover:underline">
+                50 best African dishes to cook
+              </Link>
+            </li>
+            <li>
+              <Link to="/best/african-cuisines" className="text-primary hover:underline">
+                African cuisine ranking by catalog depth
+              </Link>
+            </li>
+            <li>
+              <Link to="/atlas" className="text-primary hover:underline">
+                African Food Atlas
+              </Link>
+            </li>
           </ul>
         </section>
 

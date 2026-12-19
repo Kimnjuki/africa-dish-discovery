@@ -73,6 +73,12 @@ const Footer = () => {
               <Link to="/atlas" className="block text-sm text-background/80 hover:text-primary transition-colors">
                 Food atlas &amp; rankings
               </Link>
+              <Link to="/best" className="block text-sm text-background/80 hover:text-primary transition-colors">
+                Best African dishes
+              </Link>
+              <Link to="/cite" className="block text-sm text-background/80 hover:text-primary transition-colors">
+                Cite LadhaQuest
+              </Link>
               <Link to="/coverage" className="block text-sm text-background/80 hover:text-primary transition-colors">
                 Coverage ledger
               </Link>

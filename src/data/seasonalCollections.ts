@@ -14,7 +14,7 @@ export const SEASONAL_COLLECTIONS: SeasonalCollection[] = [
     slug: "ramadan-iftar",
     title: "Ramadan iftar ideas",
     description:
-      "Light soups, dates-friendly plates, and shareable African dishes for breaking the fast.",
+      "African iftar plates for Ramadan: light soups, dates-friendly dishes, grilled meats, and shareable rice meals to break the fast with family.",
     activeMonths: [2, 3, 4],
     heroNote: "Favor soups, grilled meats, and gentle spices after a long day.",
     recipeSlugs: ["chicken-yassa-senegal", "koshari", "pepper-soup-nigeria"],
@@ -27,7 +27,8 @@ export const SEASONAL_COLLECTIONS: SeasonalCollection[] = [
   {
     slug: "eid-celebration",
     title: "Eid celebration table",
-    description: "Festive rice, grilled meats, and sweets for Eid gatherings.",
+    description:
+      "Festive African Eid recipes: jollof and other rice plates, grilled meats, couscous, and sweets for a generous holiday table with make-ahead tips.",
     activeMonths: [3, 4, 5, 6],
     heroNote: "Batch sauces ahead; finish rice and grill the day of.",
     recipeSlugs: ["jollof-rice-nigeria", "suya", "couscous-morocco"],
@@ -39,7 +40,8 @@ export const SEASONAL_COLLECTIONS: SeasonalCollection[] = [
   {
     slug: "christmas-african-feast",
     title: "Christmas African feast",
-    description: "Holiday classics from Kenya, South Africa, Nigeria, and beyond.",
+    description:
+      "Plan a Christmas African feast with holiday stews, rice or swallow, braai-style mains, and make-ahead sides from Kenya, Nigeria, and Ethiopia.",
     activeMonths: [11, 12, 1],
     heroNote: "Plan one showpiece stew, one rice or swallow, and a make-ahead side.",
     recipeSlugs: [
@@ -57,7 +59,8 @@ export const SEASONAL_COLLECTIONS: SeasonalCollection[] = [
   {
     slug: "independence-day-cookout",
     title: "Independence Day cookout",
-    description: "Grill-forward menus — nyama choma, suya, braai sides — for national holidays.",
+    description:
+      "Grill-forward African Independence Day menus: nyama choma, suya, braai sides, and fresh salads such as kachumbari or chakalaka for a holiday cookout.",
     activeMonths: [4, 5, 6, 7, 10],
     heroNote: "Marinate early; serve with kachumbari, chakalaka, or greens.",
     recipeSlugs: ["suya", "bunny-chow", "banku-and-tilapia-ghana"],
@@ -69,7 +72,8 @@ export const SEASONAL_COLLECTIONS: SeasonalCollection[] = [
   {
     slug: "back-to-school-meal-prep",
     title: "Back-to-school meal prep",
-    description: "Batch stews, bean pots, and freezer-friendly African dinners for busy weeks.",
+    description:
+      "Batch-cook African meal prep for busy school weeks: stews, bean pots, and freezer-friendly dinners that reheat with rice, chapati, or quick ugali.",
     activeMonths: [8, 9],
     heroNote: "Cook once, reheat with rice, chapati, or quick ugali.",
     recipeSlugs: ["egusi-soup-nigeria", "beef-stew-ugali-kenya", "bobotie"],

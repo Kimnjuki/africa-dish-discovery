@@ -326,6 +326,12 @@ const DishAtlas = () => {
                 <Link to="/coverage">Verify recipe counts</Link>
               </Button>
               <Button asChild size="sm" variant="outline">
+                <Link to="/best">Best African dishes</Link>
+              </Button>
+              <Button asChild size="sm" variant="outline">
+                <Link to="/cite">Cite LadhaQuest</Link>
+              </Button>
+              <Button asChild size="sm" variant="outline">
                 <Link to="/pantry">Cook from pantry</Link>
               </Button>
             </div>

@@ -39,6 +39,9 @@ import {
   recipeSchemaName,
   schemaAggregateRating,
 } from "../src/lib/recipeSchemaPolicy.mjs";
+import { HUB_META, HOME_DESCRIPTION } from "../src/lib/hubMeta.mjs";
+import { collectionSeoDescription } from "../src/lib/collectionSeo.mjs";
+import { recipeSeoDescription } from "../src/lib/seoDescription.mjs";
 
 /** Soft-404 / encyclopedia dish paths that must never ship as indexable 200 shells. */
 const SOFT404_DISH_TO_RECIPE = new Map(
@@ -202,30 +205,30 @@ if (existsSync(publicOg) && !existsSync(resolve(distDir, "og-image.jpg"))) {
 
 /** Keep titles ≤ ~60 chars so SERP snippets are not truncated. */
 const hubs = [
-  ["recipes", "African Recipes by Region | LadhaQuest", "Browse 2,100+ authentic African recipes with local ingredient names and substitutions.", "African recipes"],
-  ["recipe-index", "Recipe Index by Country & Diet | LadhaQuest", "Search LadhaQuest recipes by country, diet, and cook time.", "Recipe index"],
-  ["countries", "Browse Recipes by Country | LadhaQuest", "Open a food guide for each African cuisine on LadhaQuest.", "Recipes by country"],
-  ["continents", "African Regional Cuisines | LadhaQuest", "Explore West, East, North, Central, and Southern African cooking.", "African regions"],
+  ["recipes", HUB_META["/recipes"].title, HUB_META["/recipes"].description, HUB_META["/recipes"].h1],
+  ["recipe-index", HUB_META["/recipe-index"].title, HUB_META["/recipe-index"].description, HUB_META["/recipe-index"].h1],
+  ["countries", HUB_META["/countries"].title, HUB_META["/countries"].description, HUB_META["/countries"].h1],
+  ["continents", HUB_META["/continents"].title, HUB_META["/continents"].description, HUB_META["/continents"].h1],
   ["atlas", ATLAS_SEO.title, ATLAS_SEO.description, ATLAS_SEO.h1],
-  ["cuisine-map", "Cuisine Map of Africa | LadhaQuest", "Explore African dishes by region and country, with native names.", "Cuisine map of Africa"],
-  ["meals", "African Breakfast, Lunch & Dinner", "Find African meal ideas by time of day across the continent.", "African meals"],
-  ["ingredients", "African Cooking Ingredients Guide", "Spices, staples, produce, and how they are used in African kitchens.", "African cooking ingredients"],
-  ["blog", "African Food Blog | LadhaQuest", "Guides and cooking stories covering Jollof, Egusi, Doro Wat, and more.", "African food blog"],
-  ["about", "About LadhaQuest | Our Mission", "LadhaQuest shares authentic African recipes, local ingredients, and culinary heritage.", "About LadhaQuest"],
-  ["contact", "Contact LadhaQuest | Partnerships & Support", "Contact the LadhaQuest team about recipes, partnerships, press, or product questions.", "Contact LadhaQuest"],
-  ["install", "Install LadhaQuest | Offline Recipes", "Install LadhaQuest for offline access to authentic African recipes.", "Install LadhaQuest"],
+  ["cuisine-map", HUB_META["/cuisine-map"].title, HUB_META["/cuisine-map"].description, HUB_META["/cuisine-map"].h1],
+  ["meals", HUB_META["/meals"].title, HUB_META["/meals"].description, HUB_META["/meals"].h1],
+  ["ingredients", HUB_META["/ingredients"].title, HUB_META["/ingredients"].description, HUB_META["/ingredients"].h1],
+  ["blog", HUB_META["/blog"].title, HUB_META["/blog"].description, HUB_META["/blog"].h1],
+  ["about", HUB_META["/about"].title, HUB_META["/about"].description, HUB_META["/about"].h1],
+  ["contact", HUB_META["/contact"].title, HUB_META["/contact"].description, HUB_META["/contact"].h1],
+  ["install", "Install LadhaQuest | Offline Recipes", "Install LadhaQuest on your phone for offline access to authentic African recipes, cook mode, and saved dishes when the network drops.", "Install LadhaQuest"],
   ["privacy-policy", "Privacy Policy | How LadhaQuest Uses Data", "How LadhaQuest collects, uses, and protects personal information, cookies, analytics, and advertising.", "Privacy Policy"],
   ["cookies", "Cookie Policy | LadhaQuest", "How LadhaQuest uses cookies for essential features, analytics, and advertising including Google AdSense.", "Cookie Policy"],
   ["terms-of-service", "Terms of Service | Using LadhaQuest", "The terms that apply when you browse recipes, create accounts, or use LadhaQuest tools.", "Terms of Service"],
-  ["academy", "Cooking Academy | LadhaQuest", "African kitchen fundamentals: heat, spices, ugali texture, and diaspora grocery strategy.", "Cooking Academy"],
-  ["collections", "Seasonal Collections | LadhaQuest", "Holiday and seasonal African recipe collections for Ramadan, Eid, Christmas, and more.", "Seasonal collections"],
-  ["fuel-saving-cooking", "Fuel-Saving Cooking | LadhaQuest", "Low-tech and fuel-efficient African cooking: haybox, pressure, solar, and charcoal tips.", "Fuel-saving cooking"],
-  ["guides", "African Cooking Guides | LadhaQuest", "Side-by-side African cooking guides: ugali vs fufu, jollof styles, and staple comparisons.", "African cooking guides"],
-  ["press", "Press Kit | LadhaQuest", "Media kit, boilerplate, and press contact for LadhaQuest.", "Press kit"],
-  ["coverage", "African Recipe Coverage Ledger | LadhaQuest", "Public, auditable counts of published African recipes for every African country.", "African Recipe Coverage Ledger"],
-  ["cooking-companion", "African Cooking Companion | LadhaQuest", "Plan, shop, and cook African meals with pantry matching and offline cook mode.", "African cooking companion"],
-  ["corrections", "Corrections | LadhaQuest", "How LadhaQuest handles recipe, cultural, and factual corrections.", "Corrections"],
-  ["open-data", "Open Data | LadhaQuest", "Open catalog snapshots and coverage data for LadhaQuest African recipes.", "Open data"],
+  ["academy", HUB_META["/academy"].title, HUB_META["/academy"].description, HUB_META["/academy"].h1],
+  ["collections", HUB_META["/collections"].title, HUB_META["/collections"].description, HUB_META["/collections"].h1],
+  ["fuel-saving-cooking", HUB_META["/fuel-saving-cooking"].title, HUB_META["/fuel-saving-cooking"].description, HUB_META["/fuel-saving-cooking"].h1],
+  ["guides", HUB_META["/guides"].title, HUB_META["/guides"].description, HUB_META["/guides"].h1],
+  ["press", HUB_META["/press"].title, HUB_META["/press"].description, HUB_META["/press"].h1],
+  ["coverage", HUB_META["/coverage"].title, HUB_META["/coverage"].description, HUB_META["/coverage"].h1],
+  ["cooking-companion", HUB_META["/cooking-companion"].title, HUB_META["/cooking-companion"].description, HUB_META["/cooking-companion"].h1],
+  ["corrections", HUB_META["/corrections"].title, HUB_META["/corrections"].description, HUB_META["/corrections"].h1],
+  ["open-data", HUB_META["/open-data"].title, HUB_META["/open-data"].description, HUB_META["/open-data"].h1],
 ];
 
 async function fetchAfricanRecipes() {
@@ -447,13 +450,17 @@ function injectMeta(html, recipeRaw, rating = null) {
   });
   const title = clipMeta(seo.title, 60);
   const description = clipMeta(
-    seo.overridden
-      ? seo.description
-      : recipe.summary ||
+    recipeSeoDescription({
+      name: recipe.name,
+      country: recipe.country,
+      summary: seo.overridden
+        ? seo.description
+        : recipe.summary ||
           recipe.brief_description ||
           `Authentic ${recipe.country || "African"} recipe for ${recipe.name}${
             localName ? ` (${localName})` : ""
-          }. Ingredients, steps, and cultural context on LadhaQuest.`
+          }. Ingredients, steps, and cultural context on LadhaQuest.`,
+    })
   );
   // Always self-canonical the ASCII/alias winner — never bake loser slugs into shells
   // (GSC: "Duplicate, Google chose different canonical than user").
@@ -705,6 +712,8 @@ const SEO_SHELL_HEADER = `<header>
               <li><a href="/countries">Recipes by country</a></li>
               <li><a href="/continents">African regions</a></li>
               <li><a href="/atlas">Dish atlas</a></li>
+              <li><a href="/best">Best African dishes</a></li>
+              <li><a href="/cite">Cite LadhaQuest</a></li>
               <li><a href="/cuisine-map">Cuisine map</a></li>
               <li><a href="/meals">Meals</a></li>
               <li><a href="/blog">Food blog</a></li>
@@ -722,7 +731,9 @@ const SEO_SHELL_HEADER = `<header>
 function exploreListHtml(canonical) {
   return `<h2>Explore LadhaQuest</h2>
           <ul>
+            <li><a href="/best">Best African dishes</a></li>
             <li><a href="/atlas">African food atlas</a></li>
+            <li><a href="/cite">Cite LadhaQuest</a></li>
             <li><a href="/cuisine-map">Cuisine map</a></li>
             <li><a href="/recipes">Browse recipes</a></li>
             <li><a href="/recipe-index">Recipe index</a></li>
@@ -1040,8 +1051,7 @@ let hubCount = 0;
 {
   const homeHtml = shellPage(baseHtml, {
     title: "LadhaQuest | Authentic African Recipes from 54 Countries",
-    description:
-      "Cook authentic African food at home. 2,100+ recipes with local ingredient names, substitutions, meal planning, and offline cook mode.",
+    description: HOME_DESCRIPTION,
     canonical: `${site}/`,
     h1: "LadhaQuest — Authentic African Recipes from 54 Countries",
     path: "/",
@@ -1108,7 +1118,13 @@ for (const post of readStaticBlog()) {
   if (title.length > 60) {
     title = `${String(post.title || "").slice(0, 48).trim()}… | LadhaQuest`;
   }
-  const description = clipMeta(post.excerpt || post.title);
+  const description = clipMeta(
+    recipeSeoDescription({
+      name: post.title,
+      country: "Africa",
+      summary: post.excerpt || post.title,
+    })
+  );
   publishHtml(
     `blog/${post.slug}`,
     shellPage(baseHtml, {
@@ -1192,8 +1208,13 @@ if (!url || !key) {
           ? `${name} Food & Recipes | LadhaQuest`
           : `${name} Recipes | LadhaQuest`;
       const description = clipMeta(
-        guide.intro ||
-          `Explore authentic ${name} recipes on LadhaQuest — local dishes, ingredients, cultural context, and step-by-step methods from African kitchens.`
+        recipeSeoDescription({
+          name: `${name} recipes`,
+          country: name,
+          summary:
+            guide.intro ||
+            `Explore authentic ${name} recipes on LadhaQuest — local dishes, ingredients, cultural context, and step-by-step methods from African kitchens.`,
+        })
       );
       const canonical = `${site}/country/${slug}`;
       const h1 = `${name} recipes`;
@@ -1294,7 +1315,7 @@ if (!url || !key) {
       injectSeoMain(
         shellPage(baseHtml, {
           title: "Browse Recipes by Country | LadhaQuest",
-          description: "Open a food guide for each African cuisine on LadhaQuest.",
+          description: HUB_META["/countries"].description,
           canonical: `${site}/countries`,
           h1: "Recipes by country",
           path: "/countries",
@@ -1312,7 +1333,7 @@ if (!url || !key) {
       injectSeoMain(
         shellPage(baseHtml, {
           title: "Recipe Index by Country & Diet | LadhaQuest",
-          description: "Search LadhaQuest recipes by country, diet, and cook time.",
+          description: HUB_META["/recipe-index"].description,
           canonical: "__LQ_CANONICAL__",
           h1: "Recipe index",
           path: "/recipe-index",
@@ -1340,7 +1361,13 @@ if (!url || !key) {
         `blog/${post.slug}`,
         shellPage(baseHtml, {
           title,
-          description: clipMeta(post.excerpt || post.title),
+          description: clipMeta(
+            recipeSeoDescription({
+              name: post.title,
+              country: "Africa",
+              summary: post.excerpt || post.title,
+            })
+          ),
           canonical: `${site}/blog/${post.slug}`,
           h1: post.title,
           path: `/blog/${post.slug}`,
@@ -1352,7 +1379,7 @@ if (!url || !key) {
       injectSeoMain(
         shellPage(baseHtml, {
           title: "African Food Blog | LadhaQuest",
-          description: "Guides and cooking stories covering Jollof, Egusi, Doro Wat, and more.",
+          description: HUB_META["/blog"].description,
           canonical: `${site}/blog`,
           h1: "African food blog",
           path: "/blog",
@@ -1381,8 +1408,7 @@ if (!url || !key) {
       injectSeoMain(
         shellPage(baseHtml, {
           title: "Seasonal Collections | LadhaQuest",
-          description:
-            "Holiday and seasonal African recipe collections for Ramadan, Eid, Christmas, and more.",
+          description: HUB_META["/collections"].description,
           canonical: `${site}/collections`,
           h1: "Seasonal collections",
           path: "/collections",
@@ -1492,7 +1518,7 @@ if (!url || !key) {
         injectSeoMain(
           shellPage(baseHtml, {
             title: `${title} | Collections | LadhaQuest`,
-            description,
+            description: collectionSeoDescription(slug, description),
             canonical: `${site}/collections/${slug}`,
             h1: title,
             path: `/collections/${slug}`,
@@ -1530,13 +1556,18 @@ if (!url || !key) {
           const recipeIds = (Array.isArray(idRows) ? idRows : []).map((r) => r.recipe_id).filter(Boolean);
           let recipeLis = "";
           if (recipeIds.length) {
-            const recRes = await fetch(
-              `${url}/rest/v1/recipes?select=slug,name,status,noindex&id=in.(${recipeIds.join(",")})&status=eq.published`,
-              { headers: { apikey: key, Authorization: `Bearer ${key}` } }
-            );
-            const recs = recRes.ok ? await recRes.json() : [];
-            recipeLis = (recs || [])
+            const recs = [];
+            for (let i = 0; i < recipeIds.length; i += 80) {
+              const chunk = recipeIds.slice(i, i + 80);
+              const recRes = await fetch(
+                `${url}/rest/v1/recipes?select=slug,name,status,noindex&id=in.(${chunk.join(",")})&status=eq.published`,
+                { headers: { apikey: key, Authorization: `Bearer ${key}` } }
+              );
+              if (recRes.ok) recs.push(...(await recRes.json()));
+            }
+            recipeLis = recs
               .filter((r) => r?.slug && r.noindex !== true)
+              .sort((a, b) => String(a.name || a.slug).localeCompare(String(b.name || b.slug)))
               .map((r) => {
                 const href = publicRecipeHref(r.slug);
                 return `<li><a href="${escapeHtml(href)}">${escapeHtml(r.name || r.slug)}</a></li>`;
@@ -1544,7 +1575,10 @@ if (!url || !key) {
               .join("");
           }
           const title = col.seo_title || col.title || col.slug;
-          const description = col.seo_description || col.intro || title;
+          const description = collectionSeoDescription(
+            col.slug,
+            col.seo_description || col.intro || title
+          );
           publishHtml(
             `collections/${col.slug}`,
             injectSeoMain(

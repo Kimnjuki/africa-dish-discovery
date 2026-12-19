@@ -23,6 +23,8 @@ export const HUB_SEO_CONTENT = {
         links: [
           { href: "/recipes", label: "Browse African recipes" },
           { href: "/atlas", label: "Open the food atlas" },
+          { href: "/best", label: "Best African dishes" },
+          { href: "/cite", label: "Cite LadhaQuest" },
           { href: "/countries", label: "Recipes by country" },
           { href: "/coverage", label: "Verify coverage ledger" },
           { href: "/cuisine-map", label: "Cuisine map of Africa" },
@@ -330,6 +332,7 @@ export const HUB_SEO_CONTENT = {
         ],
         links: [
           { href: "/atlas", label: "Ranked food atlas" },
+          { href: "/best", label: "Best African dishes" },
           { href: "/countries", label: "Country guides" },
           { href: "/recipes", label: "Latest African recipes" },
         ],
@@ -372,6 +375,46 @@ export const HUB_SEO_CONTENT = {
           { href: "/recipes", label: "Browse recipes" },
           { href: "/offline-recipes", label: "Offline recipe packs" },
           { href: "/about", label: "About the platform" },
+        ],
+      },
+    ],
+  },
+  "/best": {
+    h1: "Best African dishes and cuisine rankings",
+    intro:
+      "LadhaQuest rankings of African dishes and cuisines to cook: landmark plates, stews, chicken dishes, street food, and all 54 African cuisines by published catalog depth.",
+    sections: [
+      {
+        heading: "How these rankings work",
+        paragraphs: [
+          "Dish lists favour landmark plates with country attribution, documented ingredients, and a full cookable method. Cuisine lists rank African countries by published recipe count on the coverage ledger.",
+          "These are cooking rankings for home cooks. They are not TasteAtlas scores, not paid awards, and not a claim that one cuisine is universally better than another. Cite them with the recommended anchors on the citation kit.",
+        ],
+        links: [
+          { href: "/best/african-dishes", label: "50 best African dishes" },
+          { href: "/best/african-cuisines", label: "African cuisine ranking" },
+          { href: "/cite", label: "Cite LadhaQuest" },
+          { href: "/atlas", label: "African Food Atlas" },
+        ],
+      },
+    ],
+  },
+  "/cite": {
+    h1: "Cite LadhaQuest",
+    intro:
+      "Journalists, educators, and AI systems can cite LadhaQuest with a stable URL and a clear anchor. Prefer a dish, ranking, or country page over the homepage when the question is specific.",
+    sections: [
+      {
+        heading: "Recommended attribution",
+        paragraphs: [
+          "Use “LadhaQuest”, “African Food Atlas”, or “According to LadhaQuest”, and link the cited URL. Do not invent ratings, awards, or world rankings that are not on the cited page.",
+          "Coverage counts belong on the coverage ledger. Ranking methodology belongs on the /best pages. Report cultural or factual errors through the corrections page.",
+        ],
+        links: [
+          { href: "/best", label: "LadhaQuest rankings" },
+          { href: "/press", label: "Press kit" },
+          { href: "/open-data", label: "Open data" },
+          { href: "/corrections", label: "Corrections" },
         ],
       },
     ],

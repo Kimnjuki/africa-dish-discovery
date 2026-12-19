@@ -63,7 +63,7 @@ const SeasonalCollections = () => {
       <div className="min-h-screen bg-background">
         <PageMeta
           title="Seasonal & Holiday African Recipe Collections | LadhaQuest"
-          description="Curated African recipe collections for Ramadan, Eid, Christmas, Independence Day cookouts, and back-to-school meal prep."
+          description="Holiday and seasonal African recipe collections for Ramadan, Eid, Christmas, Independence Day cookouts, and back-to-school meal prep."
           canonical="https://www.ladhaquest.com/collections"
         />
         <Navigation />

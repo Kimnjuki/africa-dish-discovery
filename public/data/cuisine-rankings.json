@@ -1,0 +1,276 @@
+{
+  "generatedAt": "2026-12-19",
+  "methodology": "LadhaQuest rankings are cooking lists built from the published catalog. Dish lists favour landmark plates with country attribution, documented ingredients, and a full cookable method. Cuisine lists rank African countries by published recipe count on the coverage ledger. These are not TasteAtlas scores, not paid awards, and not a claim that one cuisine is universally better than another.",
+  "rows": [
+    {
+      "slug": "egypt",
+      "name": "Egypt",
+      "count": 96
+    },
+    {
+      "slug": "nigeria",
+      "name": "Nigeria",
+      "count": 87
+    },
+    {
+      "slug": "morocco",
+      "name": "Morocco",
+      "count": 85
+    },
+    {
+      "slug": "south-africa",
+      "name": "South Africa",
+      "count": 47
+    },
+    {
+      "slug": "ghana",
+      "name": "Ghana",
+      "count": 43
+    },
+    {
+      "slug": "kenya",
+      "name": "Kenya",
+      "count": 41
+    },
+    {
+      "slug": "senegal",
+      "name": "Senegal",
+      "count": 39
+    },
+    {
+      "slug": "algeria",
+      "name": "Algeria",
+      "count": 37
+    },
+    {
+      "slug": "uganda",
+      "name": "Uganda",
+      "count": 36
+    },
+    {
+      "slug": "tanzania",
+      "name": "Tanzania",
+      "count": 30
+    },
+    {
+      "slug": "burkina-faso",
+      "name": "Burkina Faso",
+      "count": 29
+    },
+    {
+      "slug": "zambia",
+      "name": "Zambia",
+      "count": 27
+    },
+    {
+      "slug": "niger",
+      "name": "Niger",
+      "count": 25
+    },
+    {
+      "slug": "zimbabwe",
+      "name": "Zimbabwe",
+      "count": 25
+    },
+    {
+      "slug": "malawi",
+      "name": "Malawi",
+      "count": 23
+    },
+    {
+      "slug": "mozambique",
+      "name": "Mozambique",
+      "count": 23
+    },
+    {
+      "slug": "sudan",
+      "name": "Sudan",
+      "count": 23
+    },
+    {
+      "slug": "cameroon",
+      "name": "Cameroon",
+      "count": 22
+    },
+    {
+      "slug": "ethiopia",
+      "name": "Ethiopia",
+      "count": 22
+    },
+    {
+      "slug": "angola",
+      "name": "Angola",
+      "count": 21
+    },
+    {
+      "slug": "central-african-republic",
+      "name": "Central African Republic",
+      "count": 21
+    },
+    {
+      "slug": "mali",
+      "name": "Mali",
+      "count": 21
+    },
+    {
+      "slug": "mauritania",
+      "name": "Mauritania",
+      "count": 21
+    },
+    {
+      "slug": "madagascar",
+      "name": "Madagascar",
+      "count": 20
+    },
+    {
+      "slug": "republic-of-the-congo",
+      "name": "Republic of the Congo",
+      "count": 20
+    },
+    {
+      "slug": "democratic-republic-of-the-congo",
+      "name": "Democratic Republic of the Congo",
+      "count": 19
+    },
+    {
+      "slug": "gabon",
+      "name": "Gabon",
+      "count": 19
+    },
+    {
+      "slug": "tunisia",
+      "name": "Tunisia",
+      "count": 19
+    },
+    {
+      "slug": "botswana",
+      "name": "Botswana",
+      "count": 18
+    },
+    {
+      "slug": "equatorial-guinea",
+      "name": "Equatorial Guinea",
+      "count": 18
+    },
+    {
+      "slug": "somalia",
+      "name": "Somalia",
+      "count": 18
+    },
+    {
+      "slug": "chad",
+      "name": "Chad",
+      "count": 17
+    },
+    {
+      "slug": "south-sudan",
+      "name": "South Sudan",
+      "count": 17
+    },
+    {
+      "slug": "guinea",
+      "name": "Guinea",
+      "count": 16
+    },
+    {
+      "slug": "rwanda",
+      "name": "Rwanda",
+      "count": 16
+    },
+    {
+      "slug": "burundi",
+      "name": "Burundi",
+      "count": 15
+    },
+    {
+      "slug": "eritrea",
+      "name": "Eritrea",
+      "count": 15
+    },
+    {
+      "slug": "guinea-bissau",
+      "name": "Guinea-Bissau",
+      "count": 15
+    },
+    {
+      "slug": "ivory-coast",
+      "name": "Ivory Coast",
+      "count": 15
+    },
+    {
+      "slug": "lesotho",
+      "name": "Lesotho",
+      "count": 15
+    },
+    {
+      "slug": "benin",
+      "name": "Benin",
+      "count": 14
+    },
+    {
+      "slug": "comoros",
+      "name": "Comoros",
+      "count": 14
+    },
+    {
+      "slug": "djibouti",
+      "name": "Djibouti",
+      "count": 14
+    },
+    {
+      "slug": "eswatini",
+      "name": "Eswatini",
+      "count": 14
+    },
+    {
+      "slug": "gambia",
+      "name": "Gambia",
+      "count": 14
+    },
+    {
+      "slug": "liberia",
+      "name": "Liberia",
+      "count": 14
+    },
+    {
+      "slug": "libya",
+      "name": "Libya",
+      "count": 14
+    },
+    {
+      "slug": "mauritius",
+      "name": "Mauritius",
+      "count": 14
+    },
+    {
+      "slug": "namibia",
+      "name": "Namibia",
+      "count": 14
+    },
+    {
+      "slug": "sao-tome-and-principe",
+      "name": "São Tomé and Príncipe",
+      "count": 14
+    },
+    {
+      "slug": "seychelles",
+      "name": "Seychelles",
+      "count": 14
+    },
+    {
+      "slug": "sierra-leone",
+      "name": "Sierra Leone",
+      "count": 14
+    },
+    {
+      "slug": "togo",
+      "name": "Togo",
+      "count": 14
+    },
+    {
+      "slug": "cape-verde",
+      "name": "Cape Verde",
+      "count": 12
+    }
+  ]
+}
