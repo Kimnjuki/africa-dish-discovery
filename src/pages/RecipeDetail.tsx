@@ -57,6 +57,7 @@ import {
   recipeAliasRedirectTarget,
   recipeStorageSlug,
 } from "@/lib/recipeSlugAliases.mjs";
+import { canonicalizeInternalHref } from "@/lib/publicInternalHref.mjs";
 import { RecipeSeoEnrichmentBlock } from "@/components/seo/RecipeSeoEnrichment";
 import { RecipeDirectAnswer } from "@/components/recipe/RecipeDirectAnswer";
 import { RecipeSubstitutionsSummary } from "@/components/recipe/RecipeSubstitutionsSummary";
@@ -460,6 +461,10 @@ const RecipeDetail = () => {
     (!Array.isArray(recipe?.steps) || recipe.steps.length === 0) &&
     (!Array.isArray(recipe?.ingredients) || recipe.ingredients.length === 0);
 
+  const canonicalHref = slug ? canonicalizeInternalHref(`/recipe/${slug}`) : "";
+  if (canonicalHref && slug && canonicalHref !== `/recipe/${slug}`) {
+    return <Navigate to={canonicalHref} replace />;
+  }
   if (aliasTarget) {
     return <Navigate to={`/recipe/${aliasTarget}`} replace />;
   }
@@ -914,7 +919,7 @@ const RecipeDetail = () => {
                       <CardHeader><CardTitle>More from {country}</CardTitle></CardHeader>
                       <CardContent className="grid sm:grid-cols-2 gap-3">
                         {related.map((r) => (
-                          <Link key={r.id} to={`/recipe/${r.slug || toSlug(r.name)}`} className="flex gap-3 items-center rounded-md border p-2 hover:border-primary/50">
+                          <Link key={r.id} to={`/recipe/${canonicalRecipeSlug(r.slug || toSlug(r.name))}`} className="flex gap-3 items-center rounded-md border p-2 hover:border-primary/50">
                             <div className="w-14 h-14 rounded overflow-hidden shrink-0 bg-muted">
                               <RecipeImagePlaceholder name={r.name} country={r.country} imageUrl={r.image_url} className="h-14 w-14" />
                             </div>

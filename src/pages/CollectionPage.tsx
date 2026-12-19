@@ -5,6 +5,9 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { PageMeta } from "@/components/seo/PageMeta";
 import { Loader2 } from "lucide-react";
+import { getSeasonalCollection } from "@/data/seasonalCollections";
+import SeasonalCollections from "@/pages/SeasonalCollections";
+import { canonicalRecipeSlug } from "@/lib/recipeSlugAliases.mjs";
 
 interface CollectionRow {
   id: string;
@@ -26,12 +29,17 @@ interface RecipeCard {
 
 export default function CollectionPage() {
   const { slug = "" } = useParams();
+  const seasonal = Boolean(slug && getSeasonalCollection(slug));
   const [collection, setCollection] = useState<CollectionRow | null>(null);
   const [recipes, setRecipes] = useState<RecipeCard[]>([]);
   const [loading, setLoading] = useState(true);
   const [thin, setThin] = useState(false);
 
   useEffect(() => {
+    if (seasonal) {
+      setLoading(false);
+      return;
+    }
     let cancelled = false;
     (async () => {
       setLoading(true);
@@ -87,7 +95,9 @@ export default function CollectionPage() {
     return () => {
       cancelled = true;
     };
-  }, [slug]);
+  }, [slug, seasonal]);
+
+  if (seasonal) return <SeasonalCollections />;
 
   const title = collection?.seo_title || collection?.title || "Collection";
   const description = collection?.seo_description || collection?.intro || "";
@@ -116,7 +126,7 @@ export default function CollectionPage() {
               {recipes.map((r) => (
                 <li key={r.id}>
                   <Link
-                    to={`/recipes/${r.slug}`}
+                    to={`/recipe/${canonicalRecipeSlug(r.slug)}`}
                     className="group block overflow-hidden rounded-lg border border-border/80"
                   >
                     {r.image_url && (

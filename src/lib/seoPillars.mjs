@@ -70,9 +70,9 @@ export const SEO_PILLARS = [
     ],
     featuredSlugs: [
       "beef-stew-ugali-kenya",
-      "ugali-kenya",
+      "ugali-na-samaki",
       "sukuma-wiki-kenya",
-      "kenyan-chapati",
+      "chapati",
       "mahamri-kenya",
       "nyama-choma",
     ],
@@ -122,7 +122,7 @@ export const SEO_PILLARS = [
     featuredSlugs: [
       "jollof-rice-nigeria",
       "egusi-soup-nigeria",
-      "suya-nigeria",
+      "suya",
       "pepper-soup-nigeria",
     ],
     countrySlug: "nigeria",
@@ -201,7 +201,7 @@ export const SEO_PILLARS = [
         a: "Yes. Orthodox fasting traditions created many lentil, split pea, cabbage, and greens dishes that are naturally vegan when cooked with oil instead of niter kibbeh.",
       },
     ],
-    featuredSlugs: ["doro-wat-ethiopia", "injera", "shiro", "misir-wot"],
+    featuredSlugs: ["doro-wat-ethiopia", "injera", "shiro-wat-ethiopia", "misir-wat-ethiopia"],
     countrySlug: "ethiopia",
     relatedPillars: [
       { href: "/vegetarian-african-recipes", label: "Vegetarian African recipes" },
@@ -235,7 +235,7 @@ export const SEO_PILLARS = [
         a: "Bobotie is a Cape Malay–influenced baked dish of spiced minced meat topped with an egg custard, often served with yellow rice and chutney.",
       },
     ],
-    featuredSlugs: ["bobotie-south-africa", "bunny-chow", "chakalaka"],
+    featuredSlugs: ["bobotie", "bunny-chow", "chakalaka-south-africa"],
     countrySlug: "south-africa",
     relatedPillars: [
       { href: "/african-staple-foods", label: "African staple foods" },
@@ -368,7 +368,7 @@ export const SEO_PILLARS = [
         a: "Related but not identical. Pilau is typically one-pot spiced rice with meat; coastal biryani is more layered. Compare recipes on LadhaQuest to taste both.",
       },
     ],
-    featuredSlugs: ["pilau-tanzania", "urojo-tanzania", "nyama-choma", "biryani-yapwani-tanzania"],
+    featuredSlugs: ["pilau", "urojo-tanzania", "nyama-choma", "biryani-yapwani-tanzania"],
     countrySlug: "tanzania",
     relatedPillars: [
       { href: "/kenyan-recipes", label: "Kenyan recipes" },
@@ -412,7 +412,7 @@ export const SEO_PILLARS = [
         a: "Start with harira or a simple chicken or vegetable tagine, then try couscous when you can manage steaming or a quality instant couscous with homemade broth.",
       },
     ],
-    featuredSlugs: ["couscous-morocco", "harira", "tagine"],
+    featuredSlugs: ["couscous-morocco", "harira-soup", "tagine"],
     countrySlug: "morocco",
     relatedPillars: [
       { href: "/egyptian-recipes", label: "Egyptian recipes" },
@@ -609,7 +609,7 @@ export const SEO_PILLARS = [
         a: "Yes. Peanut soups, bean stews, egusi with mushrooms, and tomato-pepper sauces work with vegetables and legumes when recipes are adapted carefully.",
       },
     ],
-    featuredSlugs: ["injera", "sukuma-wiki", "shiro", "misir-wot"],
+    featuredSlugs: ["injera", "sukuma-wiki-kenya", "shiro-wat-ethiopia", "misir-wat-ethiopia"],
     dietTag: "vegetarian",
     relatedPillars: [
       { href: "/ethiopian-recipes", label: "Ethiopian recipes" },
@@ -659,7 +659,7 @@ export const SEO_PILLARS = [
         a: "Blend ground peanuts or peanut powder with paprika, cayenne, ginger, onion powder, and salt. It will be close for home grilling.",
       },
     ],
-    featuredSlugs: ["egusi-soup-nigeria", "doro-wat-ethiopia", "suya-nigeria"],
+    featuredSlugs: ["egusi-soup-nigeria", "doro-wat-ethiopia", "suya"],
     relatedPillars: [
       { href: "/ingredients", label: "Browse ingredients tool" },
       { href: "/african-diaspora-recipes", label: "Diaspora cooking guide" },
@@ -735,7 +735,7 @@ export const SEO_PILLARS = [
       "jollof-rice-nigeria",
       "beef-stew-ugali-kenya",
       "chicken-yassa-senegal",
-      "bobotie-south-africa",
+      "bobotie",
       "egusi-soup-nigeria",
       "doro-wat-ethiopia",
     ],
@@ -824,7 +824,7 @@ export const SEO_PILLARS = [
         a: "Egusi and peanut soups, bean stews, jollof sauce bases, and Ethiopian lentil wots — freeze portions and reheat with fresh rice or injera.",
       },
     ],
-    featuredSlugs: ["egusi-soup-nigeria", "doro-wat-ethiopia", "bobotie-south-africa", "moi-moi-nigeria"],
+    featuredSlugs: ["egusi-soup-nigeria", "doro-wat-ethiopia", "bobotie", "moi-moi-nigeria"],
     relatedPillars: [
       { href: "/african-diaspora-recipes", label: "All diaspora cooking" },
       { href: "/african-ingredients", label: "Ingredients & swaps" },
@@ -856,7 +856,7 @@ export const SEO_PILLARS = [
         a: "Sydney and Melbourne African/Caribbean grocers first; otherwise use listed substitutions and international spice aisles.",
       },
     ],
-    featuredSlugs: ["jollof-rice-nigeria", "chicken-yassa-senegal", "bobotie-south-africa", "akara-nigeria"],
+    featuredSlugs: ["jollof-rice-nigeria", "chicken-yassa-senegal", "bobotie", "akara-nigeria"],
     relatedPillars: [
       { href: "/african-diaspora-recipes", label: "All diaspora cooking" },
       { href: "/south-african-recipes", label: "South African recipes" },

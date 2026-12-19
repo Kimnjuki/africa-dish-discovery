@@ -18,6 +18,7 @@ import { SmartRecommendations } from "@/components/SmartRecommendations";
 import { NutritionBadge } from "@/components/NutritionBadge";
 import RecipeImagePlaceholder from "@/components/RecipeImagePlaceholder";
 import { withParsedRecipeFields, type IngredientValue, type StepValue } from "@/types/content";
+import { canonicalRecipeSlug } from "@/lib/recipeSlugAliases.mjs";
 import { toSlug } from "@/lib/recipeText";
 import { totalMinutes } from "@/lib/recipe-time";
 
@@ -374,7 +375,7 @@ const Meals = () => {
             ) : (
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 {filteredRecipes.map((recipe) => {
-                  const href = `/recipe/${recipe.slug || toSlug(recipe.name)}`;
+                  const href = `/recipe/${canonicalRecipeSlug(recipe.slug || toSlug(recipe.name))}`;
                   return (
                   <Card key={recipe.id} className="group hover:shadow-warm transition-all duration-300">
                     <Link to={href} className="aspect-video bg-gradient-map overflow-hidden rounded-t-lg block">

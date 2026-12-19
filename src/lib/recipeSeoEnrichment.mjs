@@ -5,6 +5,7 @@
  * FAQPage JSON-LD must only emit when these FAQs are visible on the page.
  */
 import { canonicalRecipeSlug, recipeStorageSlug } from "./recipeSlugAliases.mjs";
+import { canonicalizeInternalHref } from "./publicInternalHref.mjs";
 
 /**
  * @typedef {{ q: string, a: string }} FaqItem
@@ -53,7 +54,7 @@ export const RECIPE_SEO_ENRICHMENT = {
       { href: "/senegalese-recipes", label: "Senegal recipe hub" },
       { href: "/recipe/thiebou-yapp-senegal", label: "Thiebou yapp" },
       { href: "/recipe/cafe-touba-senegal", label: "Café Touba" },
-      { href: "/recipe/bissap-juice-senegal", label: "Bissap" },
+      { href: "/recipe/bissap-senegal", label: "Bissap" },
       { href: "/atlas", label: "African food atlas" },
     ],
   },
@@ -159,7 +160,7 @@ export const RECIPE_SEO_ENRICHMENT = {
     internalLinks: [
       { href: "/recipe/braai-south-africa", label: "Braai" },
       { href: "/recipe/mielie-bread-south-africa", label: "Mielie bread" },
-      { href: "/recipe/bobotie-south-africa", label: "Bobotie" },
+      { href: "/recipe/bobotie", label: "Bobotie" },
       { href: "/recipe/potbrood-namibia", label: "Potbrood" },
       { href: "/country/south-africa", label: "South African recipes" },
       { href: "/south-african-recipes", label: "South Africa hub" },
@@ -208,7 +209,7 @@ export const RECIPE_SEO_ENRICHMENT = {
     ],
     internalLinks: [
       { href: "/recipe/hoenderpastei-south-africa", label: "Hoenderpastei" },
-      { href: "/recipe/bobotie-south-africa", label: "Bobotie" },
+      { href: "/recipe/bobotie", label: "Bobotie" },
       { href: "/recipe/dombolo-steamed-south-africa", label: "Dombolo" },
       { href: "/country/south-africa", label: "South African recipes" },
     ],
@@ -393,7 +394,7 @@ export const RECIPE_SEO_ENRICHMENT = {
     internalLinks: [
       { href: "/country/tanzania", label: "Tanzanian recipes" },
       { href: "/recipe/pilau-kenya", label: "Kenyan pilau" },
-      { href: "/recipe/pilau-tanzania", label: "Tanzanian beef pilau" },
+      { href: "/recipe/pilau", label: "Tanzanian beef pilau" },
       { href: "/atlas", label: "African food atlas" },
     ],
   },
@@ -575,7 +576,7 @@ export const RECIPE_SEO_ENRICHMENT = {
       { href: "/country/gabon", label: "Gabonese recipes" },
       { href: "/recipe/katapa-zambia", label: "Zambian katapa" },
       { href: "/recipe/chiponde-malawi", label: "Chiponde (Malawi)" },
-      { href: "/recipe/sauce-feuille-guinée-guinea", label: "Sauce feuille (Guinea)" },
+      { href: "/recipe/sauce-feuille-guinee-guinea", label: "Sauce feuille (Guinea)" },
       { href: "/recipe/lumanda-zambia", label: "Lumanda greens" },
       { href: "/atlas", label: "African food atlas" },
     ],
@@ -667,7 +668,7 @@ export const RECIPE_SEO_ENRICHMENT = {
       { href: "/recipe/mahamri-kenya", label: "Mahamri" },
       { href: "/country/kenya", label: "Kenyan recipes" },
       { href: "/recipe/urojo-tanzania", label: "Urojo (Zanzibar mix)" },
-      { href: "/recipe/ugali-kenya", label: "Ugali" },
+      { href: "/recipe/ugali-na-samaki", label: "Ugali na samaki" },
       { href: "/cuisine-map", label: "Cuisine map" },
       { href: "/atlas", label: "East African cluster on the atlas" },
     ],
@@ -825,10 +826,10 @@ export const RECIPE_SEO_ENRICHMENT = {
       },
     ],
     internalLinks: [
-      { href: "/recipe/fruta-pão-assada-sao-tome-and-principe", label: "Fruta pão" },
+      { href: "/recipe/calulu-sao-tome", label: "Calulu" },
       { href: "/country/sao-tome-and-principe", label: "São Tomé recipes" },
       {
-        href: "/recipe/frango-à-cabidela-santomense-sao-tome-and-principe",
+        href: "/recipe/frango-a-cabidela-santomense-sao-tome-and-principe",
         label: "Frango à cabidela",
       },
       { href: "/recipe/cachupa", label: "Cape Verdean cachupa" },
@@ -857,8 +858,8 @@ export const RECIPE_SEO_ENRICHMENT = {
       { href: "/country/cape-verde", label: "Cape Verde recipes" },
       { href: "/recipe/cachupa", label: "Cachupa" },
       {
-        href: "/recipe/fruta-pão-assada-sao-tome-and-principe",
-        label: "Fruta pão (São Tomé)",
+        href: "/recipe/calulu-sao-tome",
+        label: "Calulu (São Tomé)",
       },
       { href: "/atlas", label: "Island cluster on the atlas" },
     ],
@@ -889,7 +890,7 @@ export const RECIPE_SEO_ENRICHMENT = {
       { href: "/country/cape-verde", label: "Cape Verde recipes" },
       { href: "/recipe/djagacida-cape-verde", label: "Djagacida" },
       {
-        href: "/recipe/frango-à-cabidela-santomense-sao-tome-and-principe",
+        href: "/recipe/frango-a-cabidela-santomense-sao-tome-and-principe",
         label: "Frango à cabidela",
       },
       { href: "/atlas", label: "Island cluster on the atlas" },
@@ -914,13 +915,13 @@ export const RECIPE_SEO_ENRICHMENT = {
     ],
     internalLinks: [
       {
-        href: "/recipe/frango-à-cabidela-santomense-sao-tome-and-principe",
+        href: "/recipe/frango-a-cabidela-santomense-sao-tome-and-principe",
         label: "Cabidela",
       },
       { href: "/country/sao-tome-and-principe", label: "São Tomé recipes" },
       {
-        href: "/recipe/fruta-pão-assada-sao-tome-and-principe",
-        label: "Fruta pão assada",
+        href: "/recipe/calulu-sao-tome",
+        label: "Calulu",
       },
       { href: "/recipe/cachupa", label: "Cape Verdean cachupa" },
       { href: "/atlas", label: "Island cluster on the atlas" },
@@ -944,11 +945,11 @@ export const RECIPE_SEO_ENRICHMENT = {
       },
     ],
     internalLinks: [
-      { href: "/recipe/bourgeois-grillé-seychelles", label: "Bourgeois grillé" },
+      { href: "/recipe/bourgeois-grille-seychelles", label: "Bourgeois grillé" },
       { href: "/country/seychelles", label: "Seychelles recipes" },
       {
-        href: "/recipe/fruta-pão-assada-sao-tome-and-principe",
-        label: "Fruta pão (São Tomé)",
+        href: "/recipe/calulu-sao-tome",
+        label: "Calulu (São Tomé)",
       },
       { href: "/recipe/bonbon-coco-madagascar", label: "Bonbon coco" },
       { href: "/atlas", label: "Island cluster on the atlas" },
@@ -972,10 +973,7 @@ function canonicalizeInternalLinks(links, recipeSlug) {
   const seen = new Set();
   for (const link of links || []) {
     if (!link?.href) continue;
-    let href = String(link.href);
-    if (href.startsWith("/dish/")) {
-      href = `/recipe/${href.slice("/dish/".length)}`;
-    }
+    let href = canonicalizeInternalHref(String(link.href));
     if (selfPaths.has(href) || seen.has(href)) continue;
     seen.add(href);
     const label = String(link.label || "")

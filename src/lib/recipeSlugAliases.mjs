@@ -257,7 +257,8 @@ export const EXTRA_RECIPE_ALIAS_PAIRS = [
   ["zobo-nigeria", "zobo-drink-nigeria"],
   // GSC "Crawled – not indexed" African recipe losers still returning 404.
   ["miyan-kuka-baobab-leaf-soup-nigeria-north", "miyan-kuka-baobab-soup-nigeria"],
-  ["puff-puff-nigeria", "puff-puff-african-doughnuts"],
+  ["puff-puff-nigeria", "puff-puff"],
+  ["puff-puff-african-doughnuts", "puff-puff"],
   ["yam-pottage-asaro-nigeria", "yam-porridge-asaro-nigeria"],
   ["ofada-stew-nigeria", "ofada-stew-ayamase-green"],
   ["fufu-and-egusi-soup-nigeria", "fufu-and-egusi-soup"],
@@ -318,12 +319,21 @@ export const EXTRA_RECIPE_ALIAS_PAIRS = [
   ["egusi-soup-ng", "egusi-soup-nigeria"],
   ["obe-ata-nigerian-red-stew-nigeria", "obe-ata-nigeria"],
   ["chipsi-mayai-tanzania", "chipsi-mayai-tanzanian-omelette"],
-  ["urojo-zanzibar-mix-tanzania-zanzibar", "urojo-zanzibar-mix-tanzania"],
-  ["pweza-wa-nazi-octopus-in-coconut-zanzibar", "pweza-wa-nazi-tanzania"],
+  ["urojo-zanzibar-mix-tanzania-zanzibar", "urojo-tanzania"],
+  ["urojo-zanzibar-mix-tanzania", "urojo-tanzania"],
+  ["pweza-wa-nazi-octopus-in-coconut-zanzibar", "pweza-wa-nazi-octopus-zanzibar"],
+  ["pweza-wa-nazi-tanzania", "pweza-wa-nazi-octopus-zanzibar"],
   ["injera-ethiopia", "injera"],
   ["shiro-et", "shiro-wat-ethiopia"],
   ["fufu-gh", "fufu-ghana"],
-  ["ugali-ke", "ugali-kenya"],
+  ["ugali-ke", "ugali-na-samaki"],
+  ["mandazi", "mandazi-ke"],
+  ["harira", "harira-soup"],
+  ["egyptian-koshari", "koshari"],
+  ["chakalaka", "chakalaka-south-africa"],
+  ["shiro", "shiro-wat-ethiopia"],
+  ["misir-wot", "misir-wat-ethiopia"],
+  ["sukuma-wiki", "sukuma-wiki-kenya"],
   ["sukuma-wiki-kenyan-greens", "sukuma-wiki-kenya"],
   ["sukuma-wiki-kenyan-kenya", "sukuma-wiki-kenya"],
   ["ugali-with-sukuma-wiki", "sukuma-wiki-kenya"],
@@ -360,7 +370,7 @@ export const EXTRA_RECIPE_ALIAS_PAIRS = [
   ["superkanja-gambia", "superkanja"],
   ["garba-ivory-coast", "garba-c-te-d-ivoire"],
   ["attieke-grilled-chicken", "attieke-ci"],
-  ["bofrot-puff-puff-ghana", "puff-puff-african-doughnuts"],
+  ["bofrot-puff-puff-ghana", "bofrot"],
   ["brik-tunisien-fried-pastry", "brik-tunisia"],
   ["brik-tunisien-tunisia", "brik-tunisia"],
   ["mkate-mayai-tanzania", "mkate-mayai"],
@@ -459,7 +469,11 @@ export function asciiFoldSlug(slug) {
 export function canonicalRecipeSlug(slug) {
   const s = String(slug || "").trim();
   if (!s) return s;
-  return loserToWinner.get(s) || s;
+  const mapped = loserToWinner.get(s);
+  if (mapped) return mapped;
+  const folded = asciiFoldSlug(s);
+  if (folded && folded !== s) return loserToWinner.get(folded) || folded;
+  return s;
 }
 
 /**

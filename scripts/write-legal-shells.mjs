@@ -8,6 +8,7 @@ import { existsSync, readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { getHubSeoContent } from "../src/lib/hubSeoContent.mjs";
+import { canonicalizeInternalHref } from "../src/lib/publicInternalHref.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const site = "https://www.ladhaquest.com";
@@ -53,6 +54,13 @@ function escapeHtml(s) {
     .replace(/"/g, "&quot;");
 }
 
+function escapeHtmlWithEmailOff(s) {
+  return escapeHtml(s).replace(
+    /([a-z0-9._%+-]+@ladhaquest\.com)/gi,
+    "<!--email_off-->$1<!--/email_off-->"
+  );
+}
+
 function mainHtml(pathKey, h1) {
   const hub = getHubSeoContent(`/${pathKey}`);
   if (!hub) throw new Error(`No hub content for /${pathKey}`);
@@ -62,14 +70,14 @@ function mainHtml(pathKey, h1) {
         ? `<h2>${escapeHtml(section.heading)}</h2>`
         : "";
       const paras = (section.paragraphs || [])
-        .map((p) => `<p>${escapeHtml(p)}</p>`)
+        .map((p) => `<p>${escapeHtmlWithEmailOff(p)}</p>`)
         .join("\n");
       const links =
         section.links && section.links.length
           ? `<ul>${section.links
               .map(
                 (l) =>
-                  `<li><a href="${escapeHtml(l.href)}">${escapeHtml(l.label)}</a></li>`
+                  `<li><a href="${escapeHtml(canonicalizeInternalHref(l.href) || l.href)}">${escapeHtml(l.label)}</a></li>`
               )
               .join("")}</ul>`
           : "";
@@ -78,12 +86,17 @@ function mainHtml(pathKey, h1) {
     .join("\n");
   return `<main>
           <h1>${escapeHtml(h1 || hub.h1)}</h1>
-          <p>${escapeHtml(hub.intro)}</p>
+          <p>${escapeHtmlWithEmailOff(hub.intro)}</p>
           ${sections}
           <h2>Explore LadhaQuest</h2>
           <ul>
             <li><a href="/recipe-index">Recipe index</a></li>
             <li><a href="/recipes">Browse recipes</a></li>
+            <li><a href="/countries">Recipes by country</a></li>
+            <li><a href="/collections">Seasonal collections</a></li>
+            <li><a href="/fuel-saving-cooking">Fuel-saving cooking</a></li>
+            <li><a href="/blog">Food blog</a></li>
+            <li><a href="/guides">Cooking guides</a></li>
             <li><a href="/about">About</a></li>
             <li><a href="/contact">Contact</a></li>
             <li><a href="/privacy-policy">Privacy Policy</a></li>

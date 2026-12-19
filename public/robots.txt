@@ -77,6 +77,17 @@ Disallow: /registerSW.js
 Disallow: /sw.js
 Disallow: /*workbox-*.js$
 
+# AI training crawlers that Cloudflare's managed block currently leaves open.
+# Keep training policy consistent: search bots may index; training bots may not.
+User-agent: DeepseekBot
+Disallow: /
+
+User-agent: xAI-Bot
+Disallow: /
+
+User-agent: xAI-Bot-Training
+Disallow: /
+
 # AI citation preference map (GEO)
 # https://www.ladhaquest.com/llms.txt
 Sitemap: https://www.ladhaquest.com/sitemap.xml

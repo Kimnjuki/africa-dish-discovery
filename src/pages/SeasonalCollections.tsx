@@ -14,6 +14,7 @@ import {
 } from "@/data/seasonalCollections";
 import { supabase } from "@/integrations/supabase/client";
 import NotFound from "@/pages/NotFound";
+import { canonicalRecipeSlug } from "@/lib/recipeSlugAliases.mjs";
 
 type RecipeRow = {
   id: string;
@@ -40,7 +41,10 @@ const SeasonalCollections = () => {
         supabase
           .from("recipes")
           .select("id,name,slug,image_url,country")
-          .in("slug", collection.recipeSlugs)
+          .in(
+            "slug",
+            collection.recipeSlugs.map((s) => canonicalRecipeSlug(s))
+          )
       ).limit(24);
       if (!cancelled) {
         setRecipes((data as RecipeRow[]) || []);
@@ -126,7 +130,7 @@ const SeasonalCollections = () => {
             {recipes.map((r) => (
               <Link
                 key={r.id}
-                to={`/recipe/${r.slug}`}
+                to={`/recipe/${canonicalRecipeSlug(r.slug)}`}
                 className="flex gap-3 rounded-lg border p-3 hover:border-primary/50"
               >
                 <div className="h-16 w-16 overflow-hidden rounded bg-muted">

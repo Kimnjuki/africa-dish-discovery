@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Clock, TrendingUp, Flame, Zap, ChefHat } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
 import RecipeImagePlaceholder from "./RecipeImagePlaceholder";
+import { canonicalRecipeSlug } from "@/lib/recipeSlugAliases.mjs";
 
 interface TrendingRecipe {
   id: string;
@@ -132,7 +133,7 @@ const TrendingRecipes = () => {
         ) : (
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
             {recipes.slice(0, 8).map((recipe, index) => {
-              const href = recipe.slug ? `/recipe/${recipe.slug}` : "/recipe-index";
+              const href = recipe.slug ? `/recipe/${canonicalRecipeSlug(recipe.slug)}` : "/recipe-index";
               return (
                 <Link key={recipe.id} to={href} className="block group">
                   <Card className="hover:shadow-warm transition-all duration-300 overflow-hidden h-full">

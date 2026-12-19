@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vite",
     "prebuild": "node scripts/write-ads-txt.mjs && node scripts/generate-sitemaps.mjs || true",
-    "build": "vite build && (node scripts/prerender-seo.mjs || true) && node scripts/write-legal-shells.mjs && node scripts/mirror-ascii-recipe-shells.mjs && node scripts/cleanup-alias-loser-shells.mjs && node scripts/patch-recipe-schema-images.mjs && node scripts/patch-recipe-schema-step-names.mjs && node scripts/sync-shell-asset-hashes.mjs && node scripts/patch-shell-meta-from-overrides.mjs",
+    "build": "vite build && (node scripts/prerender-seo.mjs || true) && node scripts/write-legal-shells.mjs && node scripts/mirror-ascii-recipe-shells.mjs && node scripts/cleanup-alias-loser-shells.mjs && node scripts/cleanup-unpublished-recipe-shells.mjs && node scripts/canonicalize-dish-shells.mjs && node scripts/patch-recipe-schema-images.mjs && node scripts/patch-recipe-schema-step-names.mjs && node scripts/sync-shell-asset-hashes.mjs && node scripts/patch-shell-meta-from-overrides.mjs",
     "seo:sync-assets": "node scripts/sync-shell-asset-hashes.mjs",
     "seo:patch-meta": "node scripts/patch-shell-meta-from-overrides.mjs",
     "build:dev": "vite build --mode development",

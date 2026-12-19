@@ -56,22 +56,7 @@ function walkHtmlFiles(dir, out = []) {
   return out;
 }
 
-const roots = [
-  resolve(root, "public", "recipe"),
-  resolve(root, "public", "dish"),
-  resolve(root, "public", "country"),
-  resolve(root, "public", "story"),
-  resolve(root, "public", "guides"),
-  resolve(root, "public", "pantry"),
-  resolve(root, "public", "blog"),
-  resolve(root, "dist", "recipe"),
-  resolve(root, "dist", "dish"),
-  resolve(root, "dist", "country"),
-  resolve(root, "dist", "story"),
-  resolve(root, "dist", "guides"),
-  resolve(root, "dist", "pantry"),
-  resolve(root, "dist", "blog"),
-];
+const roots = [resolve(root, "public"), resolve(root, "dist")];
 
 const files = roots.flatMap((d) => walkHtmlFiles(d));
 let changed = 0;

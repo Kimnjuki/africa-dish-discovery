@@ -8,10 +8,10 @@ export const EBOOK_RECIPES = [
   { name: "Injera", path: "/recipe/injera" },
   { name: "Ghanaian Banku & Tilapia", path: "/recipe/banku-and-tilapia-ghana" },
   { name: "Senegalese Chicken Yassa", path: "/recipe/chicken-yassa-senegal" },
-  { name: "South African Bobotie", path: "/recipe/bobotie-south-africa" },
-  { name: "Egyptian Koshari", path: "/recipe/egyptian-koshari" },
+  { name: "South African Bobotie", path: "/recipe/bobotie" },
+  { name: "Egyptian Koshari", path: "/recipe/koshari" },
   { name: "Moroccan Couscous", path: "/recipe/couscous-morocco" },
-  { name: "Nigerian Suya", path: "/recipe/suya-nigeria" },
+  { name: "Nigerian Suya", path: "/recipe/suya" },
   { name: "Bunny Chow", path: "/recipe/bunny-chow" },
 ];
 

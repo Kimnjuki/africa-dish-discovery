@@ -28,6 +28,7 @@ import { shouldIndexFacetUrl, canonicalForFacetUrl } from "@/lib/facetIndexation
 import { countryPath, facetCountryLabel, sameCountry } from "@/lib/countryCanonical";
 import { track, EVENTS } from "@/lib/analytics";
 import { applyPublicRecipeGate, isPubliclyPublished } from "@/lib/recipe-lifecycle";
+import { canonicalRecipeSlug } from "@/lib/recipeSlugAliases.mjs";
 import { totalMinutes } from "@/lib/recipe-time";
 import { searchRecipes } from "@/lib/searchRecipes";
 import { fetchDietTermsByRecipeIds } from "@/lib/recipeTaxonomy";
@@ -588,7 +589,7 @@ const RecipeIndex = () => {
                       return (
                         <Link
                           key={r.id}
-                          to={`/recipe/${r.slug}`}
+                          to={`/recipe/${canonicalRecipeSlug(r.slug)}`}
                           className="block group"
                           aria-label={`View recipe: ${r.name}`}
                         >

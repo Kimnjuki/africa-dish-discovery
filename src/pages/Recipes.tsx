@@ -19,6 +19,7 @@ import recipesHero from "@/assets/recipes-hero.jpg";
 import { withParsedRecipeFields, type IngredientValue, type StepValue } from "@/types/content";
 import { readErrorMessage } from "@/lib/errors";
 import { toSlug } from "@/lib/recipeText";
+import { canonicalRecipeSlug } from "@/lib/recipeSlugAliases.mjs";
 import { totalMinutes } from "@/lib/recipe-time";
 
 interface Recipe {
@@ -282,7 +283,7 @@ const Recipes = () => {
           ) : (
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
               {filteredRecipes.map((recipe) => {
-                const href = `/recipe/${recipe.slug || toSlug(recipe.name)}`;
+                const href = `/recipe/${canonicalRecipeSlug(recipe.slug || toSlug(recipe.name))}`;
                 return (
                 <Card key={recipe.id} className="group relative hover:shadow-warm transition-all duration-300 overflow-hidden">
                   <div className="relative">

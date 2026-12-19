@@ -11,6 +11,7 @@ import useRequireAuth from "@/hooks/useRequireAuth";
 import CookingPopup from "./CookingPopup";
 import { withParsedRecipeFields, type IngredientValue, type StepValue } from "@/types/content";
 import { totalMinutes } from "@/lib/recipe-time";
+import { canonicalRecipeSlug } from "@/lib/recipeSlugAliases.mjs";
 
 interface Recipe {
   id: string;
@@ -145,7 +146,7 @@ const FeaturedRecipes = () => {
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {recipes.map((recipe, index) => {
-            const href = recipe.slug ? `/recipe/${recipe.slug}` : "/recipe-index";
+            const href = recipe.slug ? `/recipe/${canonicalRecipeSlug(recipe.slug)}` : "/recipe-index";
             return (
               <Card
                 key={recipe.id}

@@ -46,9 +46,12 @@ const REDIRECT_FROM = new Set(
 /** /recipe/* losers that 301 via soft404 maps — never advertise in sitemaps. */
 const SOFT404_RECIPE_EXCLUDES = new Set(
   [...SOFT404_PATH_REDIRECTS, ...SOFT404_HARD_NOT_FOUND.map((p) => [p, null])]
-    .map(([from]) => from)
-    .filter((p) => typeof p === "string" && p.startsWith("/recipe/"))
-    .map((p) => p.slice("/recipe/".length))
+    .filter(([from, to]) => {
+      if (typeof from !== "string" || !from.startsWith("/recipe/")) return false;
+      // Keep the winner in the sitemap when the only map is slash → no-slash.
+      return to !== from.replace(/\/$/, "");
+    })
+    .map(([from]) => from.slice("/recipe/".length).replace(/\/$/, ""))
 );
 
 const RECIPE_EXCLUDE_SLUGS = new Set([
@@ -376,6 +379,7 @@ const staticPages = [
   { path: "/academy", priority: "0.75", changefreq: "monthly" },
   { path: "/collections", priority: "0.8", changefreq: "weekly" },
   { path: "/fuel-saving-cooking", priority: "0.75", changefreq: "monthly" },
+  { path: "/guides", priority: "0.75", changefreq: "monthly" },
   { path: "/press", priority: "0.4", changefreq: "monthly" },
   { path: "/corrections", priority: "0.4", changefreq: "monthly" },
   { path: "/open-data", priority: "0.5", changefreq: "monthly" },

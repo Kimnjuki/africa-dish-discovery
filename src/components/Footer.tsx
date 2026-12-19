@@ -52,6 +52,15 @@ const Footer = () => {
               <Link to="/fuel-saving-cooking" className="block text-sm text-background/80 hover:text-primary transition-colors">
                 Fuel-saving cooking
               </Link>
+              <Link to="/guides" className="block text-sm text-background/80 hover:text-primary transition-colors">
+                Cooking guides
+              </Link>
+              <Link to="/tanzanian-recipes" className="block text-sm text-background/80 hover:text-primary transition-colors">
+                Tanzanian recipes
+              </Link>
+              <Link to="/zambian-recipes" className="block text-sm text-background/80 hover:text-primary transition-colors">
+                Zambian recipes
+              </Link>
               <Link to="/african-diaspora-recipes" className="block text-sm text-background/80 hover:text-primary transition-colors">
                 Diaspora cooking
               </Link>

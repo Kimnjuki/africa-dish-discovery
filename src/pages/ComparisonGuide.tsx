@@ -6,6 +6,7 @@ import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { FaqSchema } from "@/components/seo/FaqSchema";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { getComparisonGuide } from "@/lib/comparisonGuides";
+import { canonicalizeInternalHref } from "@/lib/publicInternalHref.mjs";
 import NotFound from "@/pages/NotFound";
 
 const ComparisonGuide = () => {
@@ -29,7 +30,7 @@ const ComparisonGuide = () => {
           <Breadcrumbs
             items={[
               { label: "Home", href: "/" },
-              { label: "Guides", href: "/african-staple-foods" },
+              { label: "Guides", href: "/guides" },
               { label: guide.h1 },
             ]}
           />
@@ -95,7 +96,7 @@ const ComparisonGuide = () => {
               <ul className="space-y-2">
                 {guide.recipeLinks.map((l) => (
                   <li key={l.href}>
-                    <Link to={l.href} className="font-medium text-primary hover:underline">
+                    <Link to={canonicalizeInternalHref(l.href)} className="font-medium text-primary hover:underline">
                       {l.label}
                     </Link>
                   </li>
@@ -126,7 +127,7 @@ const ComparisonGuide = () => {
               <ul className="space-y-2">
                 {guide.related.map((l) => (
                   <li key={l.href}>
-                    <Link to={l.href} className="text-primary hover:underline">
+                    <Link to={canonicalizeInternalHref(l.href)} className="text-primary hover:underline">
                       {l.label}
                     </Link>
                   </li>

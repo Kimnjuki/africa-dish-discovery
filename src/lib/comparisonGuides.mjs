@@ -147,7 +147,7 @@ export const COMPARISON_GUIDES = [
       },
     ],
     recipeLinks: [
-      { href: "/recipe/suya-nigeria", label: "Nigerian suya" },
+      { href: "/recipe/suya", label: "Nigerian suya" },
       { href: "/kenyan-recipes", label: "Kenyan recipes" },
       { href: "/nigerian-recipes", label: "Nigerian recipes" },
       { href: "/african-ingredients", label: "Suya spice substitutes" },
@@ -318,7 +318,7 @@ export const COMPARISON_GUIDES = [
       },
     ],
     recipeLinks: [
-      { href: "/recipe/mandazi", label: "Mandazi" },
+      { href: "/recipe/mandazi-ke", label: "Mandazi" },
       { href: "/recipe/puff-puff", label: "Puff-puff" },
       { href: "/recipe/magwinya-botswana", label: "Magwinya" },
       { href: "/kenyan-recipes", label: "Kenyan recipes" },

@@ -21,9 +21,12 @@ const dry = process.argv.includes("--dry");
 const recipeRoot = resolve(root, "public/recipe");
 
 const soft404RecipeLosers = new Set(
-  SOFT404_PATH_REDIRECTS.filter(([from]) => from.startsWith("/recipe/")).map(([from]) =>
-    from.replace(/^\/recipe\//, "").replace(/\/$/, "")
-  )
+  SOFT404_PATH_REDIRECTS.filter(([from, to]) => {
+    if (!from.startsWith("/recipe/")) return false;
+    // Trailing-slash canonicalization is not a loser URL.
+    const bare = from.replace(/\/$/, "");
+    return to !== bare;
+  }).map(([from]) => from.replace(/^\/recipe\//, "").replace(/\/$/, ""))
 );
 
 let removed = 0;

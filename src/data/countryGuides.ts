@@ -33,7 +33,7 @@ export const COUNTRY_GUIDES: Record<string, CountryGuide> = {
     startHere: [
       { name: "Jollof rice", slug: "jollof-rice-nigeria" },
       { name: "Egusi soup", slug: "egusi-soup-nigeria" },
-      { name: "Suya", slug: "suya-nigeria" },
+      { name: "Suya", slug: "suya" },
       { name: "Pepper soup", slug: "pepper-soup-nigeria" },
     ],
     shopAbroad:
@@ -73,7 +73,7 @@ export const COUNTRY_GUIDES: Record<string, CountryGuide> = {
     flavours: ["ras el hanout", "preserved lemon", "saffron", "argan oil", "cumin"],
     startHere: [
       { name: "Couscous", slug: "couscous-morocco" },
-      { name: "Harira", slug: "harira" },
+      { name: "Harira", slug: "harira-soup" },
       { name: "Tagine", slug: "tagine" },
     ],
     shopAbroad:
@@ -95,7 +95,7 @@ export const COUNTRY_GUIDES: Record<string, CountryGuide> = {
       { name: "Banku and tilapia", slug: "banku-and-tilapia-ghana" },
       { name: "Waakye", slug: "waakye-ghana" },
       { name: "Groundnut soup", slug: "groundnut-soup-ghana" },
-      { name: "Banku with okro stew", slug: "banku-okro-stew-ghana" },
+      { name: "Banku", slug: "banku-ghana" },
     ],
     shopAbroad:
       "Seek fermented corn dough or kenkey mix, shito, smoked fish, palm cream, and groundnut paste. Fresh tilapia can be swapped for other firm white fish when grilling for banku.",
@@ -113,7 +113,7 @@ export const COUNTRY_GUIDES: Record<string, CountryGuide> = {
       "Christmas and weddings bring pilau, biryani and whole roast goat; coastal Eid tables serve mahamri, mbaazi and viazi karai.",
     flavours: ["coconut milk", "tamarind", "pilau masala", "coriander", "royco-style stews"],
     startHere: [
-      { name: "Ugali", slug: "ugali-kenya" },
+      { name: "Ugali na samaki", slug: "ugali-na-samaki" },
       { name: "Sukuma wiki", slug: "sukuma-wiki-kenya" },
       { name: "Nyama choma", slug: "nyama-choma" },
       { name: "Pilau", slug: "pilau-kenya" },
@@ -214,7 +214,7 @@ export const COUNTRY_GUIDES: Record<string, CountryGuide> = {
       "Eid and weddings on the coast bring biryani and pilau; inland celebrations feature goat, ugali and shared banana beer or soda.",
     flavours: ["coconut milk", "clove", "cardamom", "pilau masala", "chili"],
     startHere: [
-      { name: "Pilau", slug: "pilau-tanzania" },
+      { name: "Pilau", slug: "pilau" },
       { name: "Urojo (Zanzibar mix)", slug: "urojo-tanzania" },
       { name: "Nyama choma", slug: "nyama-choma" },
     ],

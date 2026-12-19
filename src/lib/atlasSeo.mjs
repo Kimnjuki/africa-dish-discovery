@@ -56,7 +56,7 @@ export const ATLAS_WINNER_CLUSTERS = [
       { slug: "lumanda-zambia", label: "Lumanda greens" },
       { slug: "chiponde-malawi", label: "Chiponde (Malawi)" },
       { slug: "feuilles-de-manioc-gabon-gabon", label: "Feuilles de manioc" },
-      { slug: "sauce-feuille-guinée-guinea", label: "Sauce feuille" },
+      { slug: "sauce-feuille-guinee-guinea", label: "Sauce feuille" },
     ],
     hubs: [
       { slug: "/country/zambia", label: "Zambia" },
@@ -71,8 +71,8 @@ export const ATLAS_WINNER_CLUSTERS = [
     winner: { slug: "mahamri-kenya", label: "Mahamri (Kenya)" },
     satellites: [
       { slug: "urojo-tanzania", label: "Urojo (Zanzibar mix)" },
-      { slug: "ugali-kenya", label: "Ugali" },
-      { slug: "morsik-kenya", label: "Mursik" },
+      { slug: "ugali-na-samaki", label: "Ugali na samaki" },
+      { slug: "kenyan-chai", label: "Kenyan chai" },
     ],
     hubs: [
       { slug: "/country/kenya", label: "Kenya" },
@@ -103,9 +103,9 @@ export const ATLAS_WINNER_CLUSTERS = [
     winner: { slug: "cachupa", label: "Cachupa (Cape Verde)" },
     satellites: [
       { slug: "djagacida-cape-verde", label: "Djagacida" },
-      { slug: "fruta-pão-assada-sao-tome-and-principe", label: "Fruta pão assada" },
+      { slug: "calulu-sao-tome", label: "Calulu (São Tomé)" },
       {
-        slug: "frango-à-cabidela-santomense-sao-tome-and-principe",
+        slug: "frango-a-cabidela-santomense-sao-tome-and-principe",
         label: "Frango à cabidela",
       },
       { slug: "jollof-rice-liberian", label: "Liberian jollof" },
@@ -121,11 +121,11 @@ export const ATLAS_WINNER_CLUSTERS = [
     title: "Indian Ocean Creole islands",
     blurb:
       "Mauritius, Seychelles and Comoros: Creole fish, coconut curries, and spice-coast snacks.",
-    winner: { slug: "bourgeois-grillé-seychelles", label: "Bourgeois grillé" },
+    winner: { slug: "bourgeois-grille-seychelles", label: "Bourgeois grillé" },
     satellites: [
       { slug: "vindaye-poisson-mauritius", label: "Vindaye poisson" },
       { slug: "gateau-patate-mauritius", label: "Gateau patate" },
-      { slug: "achard-légumes-mauricien-mauritius", label: "Achard légumes" },
+      { slug: "achard-legumes-mauricien-mauritius", label: "Achard légumes" },
       { slug: "pweza-wa-nazi-comoros", label: "Pweza wa nazi" },
     ],
     hubs: [
@@ -142,8 +142,8 @@ export const ATLAS_WINNER_CLUSTERS = [
     winner: { slug: "urojo-tanzania", label: "Urojo (Zanzibar mix)" },
     satellites: [
       { slug: "mahamri-kenya", label: "Mahamri" },
-      { slug: "ugali-kenya", label: "Ugali" },
-      { slug: "morsik-kenya", label: "Mursik" },
+      { slug: "ugali-na-samaki", label: "Ugali na samaki" },
+      { slug: "kenyan-chai", label: "Kenyan chai" },
     ],
     hubs: [
       { slug: "/country/tanzania", label: "Tanzania" },

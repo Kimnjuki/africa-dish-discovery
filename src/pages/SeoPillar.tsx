@@ -13,6 +13,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { getSeoPillar } from "@/lib/seoPillars";
 import { countryPostgrestOr } from "@/lib/countryCanonical";
 import NotFound from "@/pages/NotFound";
+import { canonicalRecipeSlug } from "@/lib/recipeSlugAliases.mjs";
 
 type RecipeRow = {
   id: string;
@@ -161,7 +162,7 @@ const SeoPillar = () => {
                 {recipes.map((r) => (
                   <Link
                     key={r.id}
-                    to={`/recipe/${r.slug}`}
+                    to={`/recipe/${canonicalRecipeSlug(r.slug)}`}
                     className="flex gap-3 rounded-lg border p-3 transition-colors hover:border-primary/50"
                   >
                     <div className="h-20 w-20 shrink-0 overflow-hidden rounded-md bg-muted">

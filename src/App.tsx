@@ -69,6 +69,7 @@ const Household = lazy(() => import("./pages/Household"));
 const CuisineMap = lazy(() => import("./pages/CuisineMap"));
 const SeoPillar = lazy(() => import("./pages/SeoPillar"));
 const ComparisonGuide = lazy(() => import("./pages/ComparisonGuide"));
+const GuidesIndex = lazy(() => import("./pages/GuidesIndex"));
 const Academy = lazy(() => import("./pages/Academy"));
 const AcademyLesson = lazy(() => import("./pages/AcademyLesson"));
 const SeasonalCollections = lazy(() => import("./pages/SeasonalCollections"));
@@ -192,12 +193,12 @@ const App = () => (
               <Route path="/african-recipes-australia" element={<SeoPillar />} />
               <Route path="/african-recipes-germany" element={<SeoPillar />} />
               <Route path="/african-recipes-sweden" element={<SeoPillar />} />
+              <Route path="/guides" element={<GuidesIndex />} />
               <Route path="/guides/:slug" element={<ComparisonGuide />} />
               <Route path="/challenges" element={<Challenges />} />
               <Route path="/academy" element={<Academy />} />
               <Route path="/academy/:slug" element={<AcademyLesson />} />
               <Route path="/collections" element={<SeasonalCollections />} />
-              <Route path="/collections/:slug" element={<SeasonalCollections />} />
               <Route path="/fuel-saving-cooking" element={<FuelSaving />} />
               <Route path="/download-my-data" element={<DataExport />} />
               <Route path="/press" element={<PressKit />} />

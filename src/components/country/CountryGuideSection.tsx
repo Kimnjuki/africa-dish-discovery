@@ -3,6 +3,7 @@ import { Badge } from "@/components/ui/badge";
 import { Link } from "react-router-dom";
 import { BookOpen, UtensilsCrossed, PartyPopper, Sprout, MapPin } from "lucide-react";
 import { getCountryGuide } from "@/data/countryGuides";
+import { canonicalRecipeSlug } from "@/lib/recipeSlugAliases.mjs";
 
 interface CountryGuideSectionProps {
   country: string;
@@ -51,7 +52,7 @@ export const CountryGuideSection = ({
                 {guide.startHere.map((dish) => (
                   <li key={dish.slug}>
                     <Link
-                      to={`/recipe/${dish.slug}`}
+                      to={`/recipe/${canonicalRecipeSlug(dish.slug)}`}
                       className="text-primary font-medium hover:underline"
                     >
                       {dish.name}
@@ -89,7 +90,7 @@ export const CountryGuideSection = ({
           {festiveDishes.length > 0 && (
             <div className="flex flex-wrap gap-2 mt-3">
               {festiveDishes.slice(0, 8).map((d) => (
-                <Link key={d.slug} to={`/recipe/${d.slug}`}>
+                <Link key={d.slug} to={`/recipe/${canonicalRecipeSlug(d.slug)}`}>
                   <Badge variant="outline" className="hover:bg-accent transition-colors">
                     {d.name}
                   </Badge>
@@ -138,10 +139,10 @@ export const CountryGuideSection = ({
               </div>
             </dl>
             <Link
-              to={`/recipe-index?country=${encodeURIComponent(country)}`}
+              to="/recipe-index"
               className="inline-block mt-4 text-sm text-primary hover:underline"
             >
-              Filter these recipes in the Recipe Index →
+              Browse the full recipe index →
             </Link>
           </CardContent>
         </Card>

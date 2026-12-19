@@ -22,6 +22,7 @@ import {
 } from "@/lib/countryCanonical";
 import { countryRecipePillar } from "@/lib/countryRecipePillars";
 import { cookMinutes, prepMinutes, totalMinutes } from "@/lib/recipe-time";
+import { canonicalRecipeSlug, recipeAliasRedirectTarget } from "@/lib/recipeSlugAliases.mjs";
 
 interface Recipe {
   id: string;
@@ -100,7 +101,9 @@ const CountryRecipes = () => {
         .order("name")
         .limit(300);
 
-      const rows = (data as unknown as Recipe[]) || [];
+      const rows = ((data as unknown as Recipe[]) || []).filter(
+        (r) => r.slug && !recipeAliasRedirectTarget(r.slug) && !r.slug.endsWith("-egypt-mina")
+      );
       const ids = rows.map((r) => r.id);
       const ratingMap = new Map<string, { rating: number; reviews: number }>();
       if (ids.length > 0) {
@@ -203,7 +206,7 @@ const CountryRecipes = () => {
         "@type": "ListItem",
         position: i + 1,
         name: r.name,
-        url: `https://www.ladhaquest.com/recipe/${r.slug}`,
+        url: `https://www.ladhaquest.com/recipe/${canonicalRecipeSlug(r.slug)}`,
       })),
     },
   };
@@ -337,7 +340,7 @@ const CountryRecipes = () => {
                 const cook = cookMinutes(r);
                 const total = totalMinutes(r);
                 return (
-                  <Link key={r.id} to={`/recipe/${r.slug}`}>
+                  <Link key={r.id} to={`/recipe/${canonicalRecipeSlug(r.slug)}`}>
                     <Card className="h-full overflow-hidden transition-shadow hover:shadow-md">
                       <div className="relative">
                         <RecipeImagePlaceholder
@@ -415,7 +418,7 @@ const CountryRecipes = () => {
         ) : (
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {visible.map(r => (
-              <Link key={r.id} to={`/recipe/${r.slug}`}>
+              <Link key={r.id} to={`/recipe/${canonicalRecipeSlug(r.slug)}`}>
                 <Card className="h-full hover:shadow-md transition-shadow overflow-hidden">
                   <RecipeImagePlaceholder
                     name={r.name}

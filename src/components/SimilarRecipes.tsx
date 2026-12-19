@@ -7,6 +7,7 @@ import { Skeleton } from "@/components/ui/skeleton";
 import RecipeImagePlaceholder from "@/components/RecipeImagePlaceholder";
 import { Clock, ChefHat } from "lucide-react";
 import { toSlug } from "@/lib/recipeText";
+import { canonicalRecipeSlug } from "@/lib/recipeSlugAliases.mjs";
 
 interface Recipe {
   id: string;
@@ -27,7 +28,7 @@ interface SimilarRecipesProps {
 }
 
 function recipePath(recipe: Recipe): string {
-  return `/recipe/${recipe.slug?.trim() || toSlug(recipe.name)}`;
+  return `/recipe/${canonicalRecipeSlug(recipe.slug?.trim() || toSlug(recipe.name))}`;
 }
 
 export function SimilarRecipes({ recipeId, onRecipeSelect }: SimilarRecipesProps) {

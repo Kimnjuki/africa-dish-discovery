@@ -21,6 +21,7 @@ import { supabase } from "@/integrations/supabase/client";
 import RecipeImagePlaceholder from "@/components/RecipeImagePlaceholder";
 import { getCountryFlag } from "@/utils/countryFlags";
 import { ATLAS_FAQS, ATLAS_SEO, ATLAS_WINNER_CLUSTERS } from "@/lib/atlasSeo";
+import { canonicalRecipeSlug } from "@/lib/recipeSlugAliases.mjs";
 import { toCanonicalUrl } from "@/lib/recipeSeoOverrides";
 import { Star, Trophy, Soup, Globe2, Map as MapIcon, HelpCircle, Sparkles, Search, X } from "lucide-react";
 
@@ -65,7 +66,7 @@ const ICONIC = [
 ];
 
 function clusterHref(slug: string) {
-  return slug.startsWith("/") ? slug : `/recipe/${slug}`;
+  return slug.startsWith("/") ? slug : `/recipe/${canonicalRecipeSlug(slug)}`;
 }
 
 const iconicBoost = (name: string) => {
@@ -235,7 +236,7 @@ const DishAtlas = () => {
   }, [recipes]);
 
   const renderDishCard = (r: AtlasRecipe, rank?: number) => (
-    <Link key={r.id} to={`/recipe/${r.slug || toSlug(r.name)}`}>
+    <Link key={r.id} to={`/recipe/${canonicalRecipeSlug(r.slug || toSlug(r.name))}`}>
       <Card className="h-full group overflow-hidden hover:shadow-warm transition-all">
         <div className="flex">
           <div className="w-24 shrink-0 relative">
@@ -288,7 +289,7 @@ const DishAtlas = () => {
         "@type": "ListItem",
         position: i + 1,
         name: r.name,
-        url: toCanonicalUrl(`/recipe/${r.slug || toSlug(r.name)}`),
+        url: toCanonicalUrl(`/recipe/${canonicalRecipeSlug(r.slug || toSlug(r.name))}`),
       })),
     };
   }, [ranked]);

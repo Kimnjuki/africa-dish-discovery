@@ -6,6 +6,7 @@ import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { Badge } from "@/components/ui/badge";
 import { FUEL_METHODS, FUEL_SAVER_RECIPES } from "@/data/fuelSavingGuides";
 import { Flame } from "lucide-react";
+import { canonicalRecipeSlug } from "@/lib/recipeSlugAliases.mjs";
 
 const FuelSaving = () => {
   return (
@@ -62,7 +63,7 @@ const FuelSaving = () => {
           <ul className="space-y-3">
             {FUEL_SAVER_RECIPES.map((r) => (
               <li key={r.slug} className="flex flex-wrap items-center gap-2">
-                <Link to={`/recipe/${r.slug}`} className="font-medium text-primary hover:underline">
+                <Link to={`/recipe/${canonicalRecipeSlug(r.slug)}`} className="font-medium text-primary hover:underline">
                   {r.label}
                 </Link>
                 <Badge variant="outline">{r.method}</Badge>
