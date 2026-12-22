@@ -52,6 +52,7 @@ console.log("haystackContainsTerm — no pap/paprika false positive");
 {
   assert(haystackContainsTerm("south african pap with gravy", "pap"), "pap matches word pap");
   assert(!haystackContainsTerm("smoked paprika powder", "pap"), "pap does not match paprika");
+  assert(!haystackContainsTerm("achara pickled vegetables", "acha"), "acha does not prefix-match achara");
 }
 
 console.log("recipeMatchesQuery — dish samples");
@@ -66,7 +67,24 @@ console.log("recipeMatchesQuery — dish samples");
   assert(recipeMatchesQuery(ugali, "nshima"), "nshima matches Ugali");
   assert(recipeMatchesQuery(ugali, "sadza"), "sadza matches Ugali dish");
   assert(recipeMatchesQuery(injera, "enjera"), "enjera matches Injera");
+  const pondu = { name: "Pondu", country: "Democratic Republic of the Congo", summary: "Cassava leaves", tags: [] };
+  assert(recipeMatchesQuery(pondu, "saka-saka"), "saka-saka matches Pondu");
+  const bissap = { name: "Zobo Drink", country: "Nigeria", summary: "Hibiscus", tags: ["drink"] };
+  assert(recipeMatchesQuery(bissap, "sobolo"), "sobolo matches Zobo");
+  const to = { name: "Tô", country: "Burkina Faso", summary: "Millet swallow", tags: [] };
+  assert(recipeMatchesQuery(to, "toh"), "toh matches Tô");
   assert(!recipeMatchesQuery(paprikaSoup, "pap"), "pap does not match paprika soup");
+  const achara = { name: "Achara (Pickled Vegetables)", country: "Nigeria", summary: "Pickled vegetables", tags: [] };
+  const injeraOnly = { name: "Ethiopian Injera", country: "Ethiopia", summary: "Teff flatbread", tags: ["bread"] };
+  const genericRice = { name: "Coconut Rice", country: "Kenya", summary: "Rice cooked in coconut milk", tags: ["rice"] };
+  const toDish = { name: "Tô", country: "Burkina Faso", summary: "Millet swallow served hot", tags: [] };
+  const summaryTo = { name: "Chicken Stew", country: "Ghana", summary: "Simmer to thicken the sauce", tags: [] };
+  assert(!recipeMatchesQuery(achara, "fonio"), "fonio/acha does not match Achara");
+  assert(!recipeMatchesQuery(injeraOnly, "fonio"), "fonio does not match injera via flour");
+  assert(!recipeMatchesQuery(genericRice, "jollof rice"), "jollof rice does not match generic rice");
+  assert(!recipeMatchesQuery(genericRice, "thieboudienne"), "thieboudienne does not match generic rice");
+  assert(recipeMatchesQuery(toDish, "tô"), "tô matches Tô by name");
+  assert(!recipeMatchesQuery(summaryTo, "tô"), "tô does not match the word to in a summary");
 }
 
 console.log("searchRecipes — ranking");

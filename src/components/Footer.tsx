@@ -61,6 +61,24 @@ const Footer = () => {
               <Link to="/zambian-recipes" className="block text-sm text-background/80 hover:text-primary transition-colors">
                 Zambian recipes
               </Link>
+              <Link to="/east-african-recipes" className="block text-sm text-background/80 hover:text-primary transition-colors">
+                East African food
+              </Link>
+              <Link to="/central-african-recipes" className="block text-sm text-background/80 hover:text-primary transition-colors">
+                Central African cuisine
+              </Link>
+              <Link to="/sahel-recipes" className="block text-sm text-background/80 hover:text-primary transition-colors">
+                Sahel cuisine
+              </Link>
+              <Link to="/african-breakfast-recipes" className="block text-sm text-background/80 hover:text-primary transition-colors">
+                African breakfast
+              </Link>
+              <Link to="/african-street-food" className="block text-sm text-background/80 hover:text-primary transition-colors">
+                African street food
+              </Link>
+              <Link to="/african-drinks" className="block text-sm text-background/80 hover:text-primary transition-colors">
+                African drinks
+              </Link>
               <Link to="/african-diaspora-recipes" className="block text-sm text-background/80 hover:text-primary transition-colors">
                 Diaspora cooking
               </Link>

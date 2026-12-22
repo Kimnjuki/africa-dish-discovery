@@ -93,7 +93,7 @@ export const DISH_ALIAS_GROUPS: string[][] = [
   ["nkwobi", "nkwo bi"],
   ["isi ewu", "isiewu"],
   ["katapa", "cassava leaves zambia"],
-  ["pondu", "saka saka", "sakasaka", "feuilles de manioc"],
+  ["pondu", "saka saka", "sakasaka", "saka-saka", "feuilles de manioc"],
   ["attieke", "attiéké", "atti eke"],
   ["alloco", "aloco", "fried plantain ivory"],
   ["injera pizza", "injera pizza ethiopian"],
@@ -104,12 +104,57 @@ export const DISH_ALIAS_GROUPS: string[][] = [
   ["feseekh", "fesikh", "فسيخ"],
   ["gurasa", "sudanese bread"],
   ["burukutu", "brukutu", "burukutu drink"],
-  ["kwanga", "chikwanga", "kwanga congo", "kwanga drc"],
+  ["kwanga", "chikwanga", "chikwangue", "kwanga congo", "kwanga drc"],
   ["briani", "mauritian briani", "mauritius biryani", "briani mauricien"],
   ["pepesup", "pepe soup equatorial guinea", "equatorial guinea pepper soup"],
   ["muboora", "zimbabwe pumpkin leaves", "muboora recipe"],
   ["ablo", "ablo togo", "togolese ablo"],
   ["thiebou yapp", "thiebou yap", "senegalese meat jollof"],
+  ["ndole", "ndolé", "ndole soup"],
+  ["poulet dg", "poulet directeur general", "poulet directeur général"],
+  ["moambe", "poulet moambe", "moambe chicken", "muamba", "mwamba"],
+  ["eru", "eru soup"],
+  ["achu", "achu soup", "yellow soup cameroon"],
+  ["koki", "koki beans", "koki pudding"],
+  ["okok", "eru okok"],
+  ["mbongo tchobi", "mbongo", "mbongo tchop"],
+  ["bobolo", "bobolo cameroon"],
+  ["miondo", "myondo"],
+  ["fumbwa", "fumbwa stew"],
+  ["calulu", "kalulu"],
+  ["nyembwe", "poulet nyembwe", "chicken nyembwe"],
+  ["maboke", "maboke fish"],
+  ["liboke", "liboke de poisson", "liboké"],
+  ["gozo", "gozo car"],
+  ["ngoundja", "ngoundja stew"],
+  ["bambucha", "bambucha stew"],
+  ["pepesup", "pepe sup", "pepesoup"],
+  ["dambou", "dambou millet"],
+  ["tigadeguena", "tigadèguèna", "tigadegena", "tigadene"],
+  ["riz gras", "riz au gras", "rizgras"],
+  ["benkida", "benkida burkina"],
+  ["zoom koom", "zoom-koom", "zomkom"],
+  ["daraba", "daraba chad"],
+  ["kisra", "kisra bread", "kisser"],
+  ["fura da nono", "fura", "fura da nunu"],
+  ["laakh", "lakh"],
+  ["thiakry", "chakery", "degue", "dégué"],
+  ["dibi", "dibi senegal"],
+  ["ataya", "attaya", "ataya tea"],
+  ["bissap", "bissap juice", "jus de bissap"],
+  ["zobo", "zobo drink", "sobolo"],
+  ["karkade", "karkadeh", "karkade tea"],
+  ["folere", "foléré", "folere drink"],
+  ["kunu", "kunu zaki", "kunu aya"],
+  ["zrig", "zrig mauritania"],
+  ["tangawisi", "tangawizi drink"],
+  ["palm wine", "poyo", "emu palm wine", "malafu"],
+  ["tô", "toh", "to millet", "tô burkina", "to burkina", "to burkina faso"],
+  ["chakalaka", "chakalaka recipe"],
+  ["ugali recipe", "ugali"],
+  ["injera recipe", "injera"],
+  ["egusi soup", "egusi"],
+  ["jollof rice", "jollof"],
   ["impwa", "zambia eggplant", "african eggplant zambia"],
   ["mbesses", "mbesses algeria", "algerian mbesses"],
   ["fakoye", "fakoye mali", "baobab leaf stew"],
@@ -134,7 +179,7 @@ export const INGREDIENT_ALIAS_GROUPS: string[][] = [
   ["sorghum", "mtama", "guinea corn"],
   ["millet", "bajra", "bulrush millet"],
   ["groundnut", "groundnuts", "peanut", "peanuts", "arachide"],
-  ["irú", "iru", "locust beans", "dawadawa", "ogiri"],
+  ["irú", "iru", "locust beans", "dawadawa", "ogiri", "soumbala", "sumbala"],
   ["crayfish", "dried crayfish", "dried shrimp"],
   ["stockfish", "panla", "okporoko"],
   ["yam", "puna yam", "white yam", "ji"],
@@ -155,6 +200,20 @@ export const INGREDIENT_ALIAS_GROUPS: string[][] = [
   ["tahini", "tahina", "sesame paste"],
   ["freekeh", "frikeh", "faro"],
   ["bulgur", "bulgar", "burghul"],
+  ["baobab", "baobab powder", "bouye", "kuka", "lalo"],
+  ["moringa", "moringa leaf", "zogale", "never die leaf"],
+  ["hibiscus", "hibiscus flowers", "zobo leaves", "bissap flowers", "roselle"],
+  ["tamarind", "tamarind paste", "tamarin"],
+  ["shea", "shea butter", "karite"],
+  ["ras el hanout", "ras-el-hanout"],
+  ["suya spice", "yaji", "suya pepper"],
+  ["harissa", "harissa paste"],
+  ["smoked fish", "dried fish", "eja kika"],
+  ["dried okra", "okro powder", "gbegiri"],
+  ["cassava leaves", "cassava leaf", "pondu leaves", "isombe"],
+  ["millet flour", "millet meal"],
+  ["sorghum flour", "guinea corn flour"],
+  ["fonio flour", "fonio"],
 ];
 
 export interface ExpandedQuery {
@@ -182,6 +241,27 @@ export interface SearchableRecipe {
 
 const MAX_EDIT_SHORT = 1;
 const MAX_EDIT_LONG = 2;
+
+/** Tokens that are useful alone, but too broad when they appear inside a dish phrase. */
+const GENERIC_QUERY_TOKENS = new Set([
+  "rice",
+  "soup",
+  "stew",
+  "bread",
+  "recipe",
+  "flour",
+  "oil",
+  "leaves",
+  "leaf",
+  "seed",
+  "seeds",
+  "juice",
+  "sauce",
+  "drink",
+  "tea",
+  "and",
+  "with",
+]);
 
 function buildAliasIndex(groups: string[][]): Map<string, string[]> {
   const index = new Map<string, string[]>();
@@ -274,10 +354,15 @@ function findFuzzyDishGroup(token: string): { group: string[]; canonical: string
 }
 
 function addGroupTerms(terms: Set<string>, group: string[]) {
-  for (const alias of group) {
+  const members = new Set(group.map((alias) => normalizeSearchText(alias)).filter(Boolean));
+  for (const alias of members) {
     terms.add(alias);
-    for (const part of alias.split(/\s+/)) {
-      if (part.length >= 3) terms.add(part);
+    const parts = alias.split(/\s+/);
+    if (parts.length < 2) continue;
+    // Only promote a split token when it is itself an alias for this dish/ingredient.
+    // Blind splits turn "jollof rice" into "rice" and "fonio flour" into "flour".
+    for (const part of parts) {
+      if (members.has(part)) terms.add(part);
     }
   }
 }
@@ -311,8 +396,20 @@ export function expandSearchQuery(raw: string): ExpandedQuery {
     }
   }
 
+  const phraseIngredient = ingredientAliasIndex.get(normalized);
+  if (phraseIngredient) {
+    addGroupTerms(terms, phraseIngredient);
+    if (phraseIngredient.some((a) => a !== normalized)) expanded = true;
+  }
+
   const tokens = normalized.split(/\s+/).filter((t) => t.length > 0);
   for (const token of tokens) {
+    // In a multi-word query, only keep tokens that are themselves dish/ingredient aliases.
+    // This stops "palm oil" from matching every recipe that mentions palm.
+    if (tokens.length > 1) {
+      if (GENERIC_QUERY_TOKENS.has(token)) continue;
+      if (!dishAliasIndex.has(token) && !ingredientAliasIndex.has(token)) continue;
+    }
     terms.add(token);
     const exact = dishAliasIndex.get(token);
     if (exact) {
@@ -371,7 +468,9 @@ export function expandIngredientQuery(raw: string): string[] {
   const terms = new Set<string>([normalized]);
   const exact = ingredientAliasIndex.get(normalized);
   if (exact) addGroupTerms(terms, exact);
-  for (const token of normalized.split(/\s+/)) {
+  const tokens = normalized.split(/\s+/);
+  for (const token of tokens) {
+    if (tokens.length > 1 && GENERIC_QUERY_TOKENS.has(token)) continue;
     const g = ingredientAliasIndex.get(token);
     if (g) addGroupTerms(terms, g);
   }
@@ -408,15 +507,16 @@ function recipeHaystack(recipe: SearchableRecipe): string {
   );
 }
 
-/** Avoid short-term false positives (e.g. "pap" inside "paprika"). */
+/** Avoid short-term false positives (e.g. "pap" inside "paprika", "acha" inside "achara"). */
 export function haystackContainsTerm(haystack: string, term: string): boolean {
   if (!term || term.length < 2) return false;
   if (term.length >= 5) return haystack.includes(term);
   if (haystack === term) return true;
   const padded = ` ${haystack} `;
   if (padded.includes(` ${term} `)) return true;
-  // Allow prefix of a word for medium tokens ("jollo" → "jollof") only when term length ≥ 4
-  if (term.length >= 4) {
+  // Prefix matching is only for longer typed fragments ("jollo" → "jollof").
+  // Four-letter aliases such as "acha" must stay whole-word.
+  if (term.length >= 5) {
     return padded.split(/\s+/).some((w) => w === term || w.startsWith(term));
   }
   return false;
@@ -428,7 +528,15 @@ export function haystackContainsTerm(haystack: string, term: string): boolean {
 export function recipeMatchesExpanded(recipe: SearchableRecipe, expanded: ExpandedQuery): boolean {
   if (!expanded.normalized) return true;
   const haystack = recipeHaystack(recipe);
+  const nameHaystack = normalizeSearchText(
+    [recipe.name || "", ...(recipe.local_names || [])].join(" "),
+  );
   for (const term of expanded.terms) {
+    // Two-letter tokens such as "to" (normalized Tô) should hit names, not every summary.
+    if (term.length <= 2) {
+      if (haystackContainsTerm(nameHaystack, term)) return true;
+      continue;
+    }
     if (haystackContainsTerm(haystack, term)) return true;
   }
   return false;
@@ -470,9 +578,9 @@ export function scoreRecipeMatch(recipe: SearchableRecipe, expanded: ExpandedQue
   for (const term of expanded.terms) {
     if (term.length < 2) continue;
     if (name === term) score += 100;
-    else if (name.startsWith(term)) score += 60;
+    else if (name.startsWith(term) && term.length >= 3) score += 60;
     else if (haystackContainsTerm(name, term)) score += 40;
-    else if (haystackContainsTerm(haystack, term)) score += 10;
+    else if (term.length >= 3 && haystackContainsTerm(haystack, term)) score += 10;
   }
   if (expanded.suggestion && name.includes(expanded.suggestion)) score += 15;
   const locals = (recipe.local_names || []).map((n) => normalizeSearchText(n));

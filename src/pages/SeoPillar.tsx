@@ -63,6 +63,38 @@ const SeoPillar = () => {
           .limit(24);
         const extra = ((data as RecipeRow[]) || []).filter((r) => !rows.some((x) => x.id === r.id));
         rows = [...rows, ...extra].slice(0, 24);
+      } else if (rows.length < 8 && pillar.countrySlugs?.length) {
+        const orFilter = pillar.countrySlugs
+          .map((slug) => countryPostgrestOr(slug))
+          .filter(Boolean)
+          .join(",");
+        if (orFilter) {
+          const { data } = await applyPublicRecipeGate(
+            supabase
+              .from("recipes")
+              .select("id,name,slug,image_url,brief_description,country,category")
+              .or(orFilter)
+          )
+            .order("name")
+            .limit(24);
+          const extra = ((data as RecipeRow[]) || []).filter((r) => !rows.some((x) => x.id === r.id));
+          rows = [...rows, ...extra].slice(0, 24);
+        }
+      } else if (rows.length < 8 && pillar.categoryNeedles?.length) {
+        const orFilter = pillar.categoryNeedles
+          .map((needle) => `category.ilike.%${needle.replace(/[%_,]/g, "")}%`)
+          .join(",");
+        const { data } = await applyPublicRecipeGate(
+          supabase
+            .from("recipes")
+            .select("id,name,slug,image_url,brief_description,country,category")
+            .or(orFilter)
+            .or("is_african.eq.true,continent.eq.Africa")
+        )
+          .order("name")
+          .limit(24);
+        const extra = ((data as RecipeRow[]) || []).filter((r) => !rows.some((x) => x.id === r.id));
+        rows = [...rows, ...extra].slice(0, 24);
       } else if (rows.length < 8 && pillar.dietTag) {
         const { data } = await applyPublicRecipeGate(
           supabase

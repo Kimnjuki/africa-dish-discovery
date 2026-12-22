@@ -18,6 +18,8 @@ export type SeoPillar = {
   faqs: SeoPillarFaq[];
   featuredSlugs?: string[];
   countrySlug?: string;
+  countrySlugs?: string[];
+  categoryNeedles?: string[];
   continent?: string;
   dietTag?: string;
   relatedPillars?: { href: string; label: string }[];

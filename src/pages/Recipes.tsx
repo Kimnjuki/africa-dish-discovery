@@ -214,7 +214,7 @@ const Recipes = () => {
       <PageMeta
         title="African Recipes | Authentic Dishes from West, East, North & Southern Africa | LadhaQuest"
         description="Explore authentic African recipes from Nigeria, Ghana, Kenya, Ethiopia and more. Find Jollof Rice, Fufu, Injera, Nyama Choma with step-by-step guides. Filter by country and difficulty."
-        keywords="african recipes, nigerian jollof rice, ghanaian fufu, ethiopian injera, kenyan nyama choma, african food, west african recipes, east african cuisine"
+        keywords="african recipes, nigerian jollof rice, ghanaian fufu, ethiopian injera, kenyan nyama choma, african food, west african recipes, east african cuisine, central african cuisine, sahel cuisine, african street food"
         canonical="https://www.ladhaquest.com/recipes"
       />
       {itemListJsonLd && (

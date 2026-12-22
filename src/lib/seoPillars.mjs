@@ -3,6 +3,8 @@
  * Africa-first topical authority: country hubs, regional guides, diet, staples, diaspora.
  */
 
+import { KEYWORD_SEO_PILLARS } from "./seoKeywordPillars.mjs";
+
 /**
  * @typedef {{ q: string, a: string }} Faq
  * @typedef {{
@@ -17,6 +19,8 @@
  *   faqs: Faq[],
  *   featuredSlugs?: string[],
  *   countrySlug?: string,
+ *   countrySlugs?: string[],
+ *   categoryNeedles?: string[],
  *   continent?: string,
  *   dietTag?: string,
  *   relatedPillars?: { href: string, label: string }[],
@@ -512,6 +516,8 @@ export const SEO_PILLARS = [
       { href: "/nigerian-recipes", label: "Nigerian recipes" },
       { href: "/ghanaian-recipes", label: "Ghanaian recipes" },
       { href: "/senegalese-recipes", label: "Senegalese recipes" },
+      { href: "/east-african-recipes", label: "East African food" },
+      { href: "/sahel-recipes", label: "Sahel cuisine" },
       { href: "/african-staple-foods", label: "Staple foods" },
     ],
     relatedCountries: [
@@ -585,7 +591,7 @@ export const SEO_PILLARS = [
       "Vegetarian African recipes and vegan African food ideas — Ethiopian fasting dishes, bean stews, plantain plates, and greens.",
     h1: "Vegetarian and Vegan African Recipes",
     keywords:
-      "vegetarian African recipes, vegan African food, African vegetarian dishes, vegan Ethiopian recipes, African bean stew, plantain recipes vegan",
+      "vegetarian African recipes, vegan African food, vegan African recipes, African vegetarian dishes, vegan Ethiopian recipes, African bean stew, plantain recipes vegan, gluten-free African recipes",
     intro:
       "African vegetarian cooking is not an afterthought — fasting traditions, bean stews, greens, and plantain dishes make complete meals. This collection highlights plant-forward African recipes.",
     directAnswer:
@@ -624,7 +630,7 @@ export const SEO_PILLARS = [
       "African ingredients guide covering egusi, berbere, suya spice, cassava leaves, and practical substitutes for diaspora cooking.",
     h1: "African Ingredients, Spices & Food Substitutes",
     keywords:
-      "African ingredients, African spices, African food substitutes, substitute for berbere, what is egusi, suya spice substitute, African cooking ingredients list",
+      "African ingredients, African spices, African food substitutes, substitute for egusi, substitute for palm oil, cassava leaf substitute, spinach instead of bitterleaf, where to buy fonio, substitute for berbere, what is egusi, suya spice substitute, African cooking ingredients list",
     intro:
       "Knowing African ingredients — and what to use when you cannot find them — is the competitive edge for diaspora cooks. This guide pairs definitions with substitutions and recipe links.",
     directAnswer:
@@ -657,6 +663,26 @@ export const SEO_PILLARS = [
       {
         q: "Is there a suya spice substitute?",
         a: "Blend ground peanuts or peanut powder with paprika, cayenne, ginger, onion powder, and salt. It will be close for home grilling.",
+      },
+      {
+        q: "What is a substitute for egusi?",
+        a: "Toasted pumpkin seeds are the usual diaspora swap for ground egusi. Sunflower seeds also thicken the soup, though the flavour is milder.",
+      },
+      {
+        q: "What is a substitute for palm oil?",
+        a: "Vegetable oil plus a pinch of paprika restores colour for everyday cooking. Coconut oil works in some stews but changes the flavour.",
+      },
+      {
+        q: "What is a cassava leaf substitute?",
+        a: "Spinach, collards, or kale can replace cassava leaves in a stew. They cook faster and taste milder, so reduce the simmer time.",
+      },
+      {
+        q: "Can I use spinach instead of bitterleaf?",
+        a: "Spinach is the common stand-in when bitterleaf is unavailable. Wash bitterleaf thoroughly when you can find it frozen or dried, because the bitterness is part of ndolé and similar soups.",
+      },
+      {
+        q: "Where to buy fonio?",
+        a: "Look in African or Caribbean grocers, then online specialty shops that sell West African grains. Some health-food stores stock fonio as an ancient grain.",
       },
     ],
     featuredSlugs: ["egusi-soup-nigeria", "doro-wat-ethiopia", "suya"],
@@ -926,6 +952,7 @@ export const SEO_PILLARS = [
       { href: "/ethiopian-recipes", label: "Ethiopian recipes" },
     ],
   },
+  ...KEYWORD_SEO_PILLARS,
 ];
 
 /** @type {Map<string, SeoPillar>} */

@@ -231,6 +231,12 @@ const CountryRecipes = () => {
               tanzania: "Tanzanian Food Guide: Pilau, Urojo & Coast Food",
               morocco: "Moroccan Food Guide: Tagine, Couscous & Harira",
               zambia: "Zambian Food Guide: Nshima, Katapa & Relishes",
+              cameroon: "Cameroonian Food Guide: Ndolé, Eru & Poulet DG",
+              "democratic-republic-of-the-congo": "Congolese Food Guide: Pondu, Kwanga & Moambe",
+              "republic-of-the-congo": "Congolese Food Guide: Pondu, Chikwangue & Liboke",
+              mali: "Malian Food Guide: Fakoye, Tô & Ataya",
+              chad: "Chadian Food Guide: Daraba, Boule & Sahel Stews",
+              "burkina-faso": "Burkinabè Food Guide: Tô, Riz Gras & Babenda",
             } as Record<string, string>
           )[canonicalSlug || ""] || `Authentic ${country} Recipes & Food Guide | LadhaQuest`
         }
@@ -257,6 +263,18 @@ const CountryRecipes = () => {
                 "Moroccan food guide: tagine, couscous, harira, ras el hanout pantry notes, and step-by-step recipes.",
               zambia:
                 "Zambian food guide: nshima, katapa, lumanda greens, pantry staples, and step-by-step relish recipes.",
+              cameroon:
+                "Cameroonian food guide: ndolé, eru, poulet DG, achu, pantry staples, and step-by-step recipes.",
+              "democratic-republic-of-the-congo":
+                "Congolese food guide: pondu, fufu, kwanga, moambe chicken, pantry staples, and step-by-step recipes.",
+              "republic-of-the-congo":
+                "Republic of the Congo food guide: pondu, chikwangue, liboke, pantry staples, and step-by-step recipes.",
+              mali:
+                "Malian food guide: fakoye, tô, peanut stews, ataya, bissap, pantry staples, and step-by-step recipes.",
+              chad:
+                "Chadian food guide: daraba, boule, okra sauce, pantry staples, and step-by-step Sahel recipes.",
+              "burkina-faso":
+                "Burkinabè food guide: tô, riz gras, babenda, zoom-koom, pantry staples, and step-by-step recipes.",
             } as Record<string, string>
           )[canonicalSlug || ""] ||
           `Cook authentic ${country} dishes: local names, pantry staples, meal structure, festive food and ${recipes.length}+ step-by-step African recipes on LadhaQuest.`

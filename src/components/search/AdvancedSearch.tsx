@@ -33,6 +33,7 @@ import { toast } from "sonner";
 import { readErrorMessage } from "@/lib/errors";
 import type { CookableRecipe } from "@/types/content";
 import { expandSearchQuery, searchRecipes } from "@/lib/recipeSearch";
+import { SearchKeywordChips } from "@/components/search/SearchKeywordChips";
 
 interface SearchFilters {
   country?: string;
@@ -74,8 +75,8 @@ export const AdvancedSearch = ({ onSearchResults, onLoading }: AdvancedSearchPro
   const [ingredients, setIngredients] = useState<string[]>([]);
   const [isSearching, setIsSearching] = useState(false);
 
-  const handleSearch = async () => {
-    const trimmed = query.trim();
+  const handleSearch = async (override?: string) => {
+    const trimmed = (override ?? query).trim();
     const hasFilters =
       Boolean(filters.country) ||
       Boolean(filters.difficulty) ||
@@ -127,8 +128,8 @@ export const AdvancedSearch = ({ onSearchResults, onLoading }: AdvancedSearchPro
       if (error) throw error;
 
       let recipes = (data?.recipes || []) as CookableRecipe[];
-      // When AI is off, re-rank with local synonym-aware scoring
-      if (!data?.ai_enhanced && trimmed) {
+      // Always apply local alias scoring so generic tokens cannot leak through.
+      if (trimmed) {
         recipes = searchRecipes(recipes, trimmed);
       }
 
@@ -213,7 +214,7 @@ export const AdvancedSearch = ({ onSearchResults, onLoading }: AdvancedSearchPro
           )}
         </div>
         <Button 
-          onClick={handleSearch} 
+          onClick={() => handleSearch()} 
           disabled={isSearching}
           className="h-12 px-6"
         >
@@ -227,6 +228,20 @@ export const AdvancedSearch = ({ onSearchResults, onLoading }: AdvancedSearchPro
           )}
         </Button>
       </div>
+
+      <SearchKeywordChips
+        onSelect={(seed) => {
+          if (seed.facet === "ingredient") {
+            setIngredientInput("");
+            setIngredients((prev) => (prev.includes(seed.q) ? prev : [...prev, seed.q]));
+            setQuery(seed.q);
+            void handleSearch(seed.q);
+            return;
+          }
+          setQuery(seed.q);
+          void handleSearch(seed.q);
+        }}
+      />
 
       {/* Filter Toggle */}
       <Collapsible open={showFilters} onOpenChange={setShowFilters}>

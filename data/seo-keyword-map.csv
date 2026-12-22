@@ -1,0 +1,159 @@
+keyword,intent,target_page_type,target_url,priority,catalog_status,notes
+jollof rice,recipe,recipe,/recipe/jollof-rice-nigeria,1,published,High-volume head term; published estimate 64129 / second dataset 347294
+egusi soup,recipe,recipe,/recipe/egusi-soup-nigeria,1,published,High-volume head term; published estimate 82541 / second dataset 102212
+injera recipe,recipe,recipe,/recipe/injera,1,published,Decent volume with low competition
+suya meat,recipe,recipe,/recipe/suya,1,published,High-volume head term
+moroccan couscous,recipe,recipe,/recipe/couscous-morocco,1,published,High-volume head term
+grilled goat African style,recipe,recipe_index,/recipe-index?q=goat,1,gap,Low competition; catalog has almost no goat recipes
+ugali recipe,recipe,recipe,/recipe/ugali-tanzania,1,published,ugali-kenya remains draft
+bobotie,recipe,recipe,/recipe/bobotie,1,published,Medium competition
+chakalaka recipe,recipe,recipe,/recipe/chakalaka-south-africa,1,published,High competition
+tagine recipe,recipe,recipe,/recipe/tagine,1,published,Very high competition
+pounded yam,recipe,recipe,/recipe/pounded-yam-nigeria,1,published,Second dataset ~24062
+fufu,recipe,recipe,/recipe/fufu-ghana,1,published,Also see ugali vs fufu guide
+suya,recipe,recipe,/recipe/suya,1,published,Head term
+couscous,recipe,recipe,/recipe/couscous-morocco,1,published,Also Mauritania/Tunisia versions
+tagine,recipe,recipe,/recipe/tagine,1,published,Head term
+injera,recipe,recipe,/recipe/injera,1,published,Head term
+ugali,recipe,recipe,/recipe/ugali-tanzania,2,published,Head term
+biltong,recipe,recipe,/recipe/biltong-south-africa,2,published,Head term
+ful medames,recipe,recipe,/recipe/ful-medames,2,published,Head term
+thieboudienne,recipe,recipe,/recipe/thieboudienne,2,published,Aliases: ceebu jen; tchep; thiéboudienne
+chicken yassa,recipe,recipe,/recipe/chicken-yassa-senegal,2,published,Head term
+mafe,recipe,recipe,/recipe/mafe-senegal,2,published,Also spelled mafé
+ndole,recipe,recipe,/recipe/ndole-cameroon,2,published,Cameroon landmark
+poulet DG,recipe,recipe,/recipe/poulet-dg-cameroon,2,published,Cameroon feast dish
+moambe chicken,recipe,recipe,/recipe/moambe-chicken-drc,2,published,Congolese palm-nut chicken
+kenkey,recipe,recipe,/recipe/kenkey-ghana,2,published,Head term
+banku,recipe,recipe,/recipe/banku-ghana,2,published,Head term
+waakye,recipe,recipe,/recipe/waakye-ghana,2,published,Head term
+kelewele,recipe,recipe,/recipe/kelewele-ghana,2,published,Street food
+efo riro,recipe,recipe,/recipe/efo-riro-nigeria,2,published,Head term
+pepper soup,recipe,recipe,/recipe/pepper-soup-nigeria,2,published,Head term
+akara,recipe,recipe,/recipe/akara-nigeria,2,published,Breakfast/street
+puff puff,recipe,recipe,/recipe/puff-puff,2,published,Street food
+chapati,recipe,recipe,/recipe/chapati,2,published,Head term
+pilau,recipe,recipe,/recipe/pilau,2,published,Head term
+nyama choma,recipe,recipe,/recipe/nyama-choma,2,published,Head term
+sukuma wiki,recipe,recipe,/recipe/sukuma-wiki-kenya,2,published,Head term
+matoke,recipe,recipe,/recipe/matoke-uganda,2,published,Alias: matooke
+mandazi,recipe,recipe,/recipe/mandazi-ke,2,published,Head term
+bunny chow,recipe,recipe,/recipe/bunny-chow,2,published,Head term
+harira,recipe,recipe,/recipe/harira-soup,2,published,Head term
+shakshuka,recipe,recipe,/recipe/chakchouka-algeria,2,published,African published plate is chakchouka; shakshuka slug is draft/noindex
+koshari,recipe,recipe,/recipe/koshari,2,published,Head term
+doro wat,recipe,recipe,/recipe/doro-wat-ethiopia,2,published,Head term
+tibs,recipe,recipe,/recipe/tibs-sizzling-ethiopian,2,published,Head term
+kitfo,recipe,recipe,/recipe/kitfo-ethiopia,2,published,Head term
+tô millet,recipe,recipe,/recipe/to-burkina-faso,2,published,Sahel gap; aliases toh / to millet
+dambou,recipe,recipe,/recipe/dambou-niger,2,published,Sahel gap
+kilishi,recipe,recipe,/recipe/kilishi-niger,2,published,Sahel gap
+fakoye,recipe,recipe,/recipe/fakoye-mali,2,published,Sahel gap
+tigadèguèna,recipe,recipe,/recipe/mafe-senegal,1,gap,No catalog page; closest published peanut stew is mafé
+riz gras,recipe,recipe,/recipe/riz-gras-burkina-faso,2,published,Sahel gap
+benkida,recipe,recipe,/recipe/benkida-burkina-faso,2,published,Sahel gap
+zoom-koom,recipe,recipe,/recipe/zoom-koom-burkina-faso,2,published,Sahel drink
+daraba,recipe,recipe,/recipe/daraba-chad,2,published,Sahel/Central gap
+kisra,recipe,recipe,/recipe/kisra-sudan,2,published,Sahel gap
+asida,recipe,recipe,/recipe/asida-libya,2,published,Also aseeda spellings
+mullah,recipe,recipe,/recipe/mullah-sudan,2,published,Sahel gap
+fura da nono,recipe,recipe,/recipe/fura-da-nono-niger,2,published,Sahel drink
+laakh,recipe,recipe,/recipe/laakh-mali,2,published,Sahel gap
+thiakry,recipe,recipe,/recipe/thiakry-senegal,2,published,Alias: chakery
+dibi,recipe,recipe,/recipe/dibi-senegal,2,published,Sahel/West African grill
+ataya tea,recipe,recipe,/recipe/ataya-mali,2,published,Sahel tea
+bissap,recipe,recipe,/recipe/bissap-senegal,2,published,Drink; sibling of zobo
+saka-saka,recipe,recipe,/recipe/pondu-drc,2,published,Alias of pondu/cassava leaves
+pondu,recipe,recipe,/recipe/pondu-drc,2,published,Central Africa gap
+fumbwa,recipe,recipe,/recipe/fumbwa-drc,2,published,Central Africa gap
+kwanga,recipe,recipe,/recipe/kwanga-drc,2,published,Central Africa gap
+chikwanga,recipe,recipe,/recipe/chikwangue-republic-of-the-congo,2,published,Alias of kwanga
+gozo,recipe,recipe,/recipe/gozo-car,2,published,Central Africa gap
+ngoundja,recipe,recipe,/recipe/ngoundja-central-african-republic,2,published,Central Africa gap
+koki,recipe,recipe,/recipe/koki-black-eyed-pea-pudding-cameroon,2,published,Central Africa gap
+achu soup,recipe,recipe,/recipe/achu-yellow-soup-cameroon,2,published,Central Africa gap
+eru,recipe,recipe,/recipe/eru-cameroon,2,published,Central Africa gap
+okok,recipe,recipe,/recipe/okok-cameroon,2,published,Central Africa gap
+mbongo tchobi,recipe,recipe,/recipe/mbongo-tchobi-cameroon,2,published,Central Africa gap
+bobolo,recipe,recipe,/recipe/bobolo-cameroon,2,published,Central Africa gap
+miondo,recipe,recipe,/recipe/bobolo-cameroon,2,draft,miondo-cameroon is draft; bobolo is the closest published cassava bread
+pepesup,recipe,recipe,/recipe/pepe-soup-nigeria,2,draft,pepesup-equatorial-guinea is draft
+bambucha,recipe,recipe,/recipe/bambucha-equatorial-guinea,2,published,Central Africa gap
+calulu,recipe,recipe,/recipe/calulu-angola,2,published,Central Africa gap
+poulet nyembwe,recipe,recipe,/recipe/nyembwe-chicken-gabon,2,published,Central Africa gap
+maboke,recipe,recipe,/recipe/maboke-car,2,published,Central Africa gap
+liboke,recipe,recipe,/recipe/liboke-de-poisson-drc,2,published,Central Africa gap
+karkade,recipe,recipe,/recipe/karkade-egypt,2,published,Drink
+zrig,recipe,recipe,/recipe/zrig-mauritania,2,published,Drink
+kunu,recipe,recipe,/recipe/kunu-zaki-nigeria,2,published,Drink
+foléré,recipe,recipe,/recipe/folere-cameroon,2,published,Drink
+palm wine,recipe,recipe,/recipe/poyo-sierra-leone,2,draft,Palm wine country pages remain draft; poyo is the published related drink
+tangawisi,recipe,recipe,/recipe/tangawisi-democratic-republic-of-the-congo,2,published,Drink
+zobo,recipe,recipe,/recipe/zobo-drink-nigeria,2,published,Drink
+fonio,ingredient,ingredient_hub,/african-ingredients,3,published,Also fonio-porridge recipe
+millet flour,ingredient,ingredient_hub,/african-ingredients,3,published,Pantry term
+sorghum flour,ingredient,ingredient_hub,/african-ingredients,3,published,Pantry term
+cassava leaves,ingredient,ingredient_hub,/african-ingredients,3,published,Supports pondu/saka-saka
+baobab powder,ingredient,ingredient_hub,/african-ingredients,3,published,Pantry term
+moringa leaf,ingredient,ingredient_hub,/african-ingredients,3,published,Pantry term
+egusi seeds,ingredient,ingredient_hub,/african-ingredients,3,published,Pantry term
+locust beans,ingredient,ingredient_hub,/african-ingredients,3,published,iru/dawadawa/soumbala
+soumbala,ingredient,ingredient_hub,/african-ingredients,3,published,Alias of locust beans
+dawadawa,ingredient,ingredient_hub,/african-ingredients,3,published,Alias of locust beans
+palm oil,ingredient,ingredient_hub,/african-ingredients,3,published,Pantry term
+red palm oil,ingredient,ingredient_hub,/african-ingredients,3,published,Alias of palm oil
+shea butter,ingredient,ingredient_hub,/african-ingredients,3,published,Pantry term
+scotch bonnet,ingredient,ingredient_hub,/african-ingredients,3,published,Pantry term
+ground crayfish,ingredient,ingredient_hub,/african-ingredients,3,published,Pantry term
+smoked fish,ingredient,ingredient_hub,/african-ingredients,3,published,Pantry term
+dried okra,ingredient,ingredient_hub,/african-ingredients,3,published,Pantry term
+hibiscus flowers,ingredient,ingredient_hub,/african-ingredients,3,published,Supports bissap/zobo
+tamarind paste,ingredient,ingredient_hub,/african-ingredients,3,published,Pantry term
+berbere,ingredient,ingredient_hub,/african-ingredients,3,published,Pantry term
+ras el hanout,ingredient,ingredient_hub,/african-ingredients,3,published,Pantry term
+suya spice,ingredient,ingredient_hub,/african-ingredients,3,published,Also yaji
+yaji,ingredient,ingredient_hub,/african-ingredients,3,published,Alias of suya spice
+harissa,ingredient,ingredient_hub,/african-ingredients,3,published,Pantry term
+substitute for egusi,substitute,ingredient_hub,/african-ingredients,2,published,FAQ added on ingredients pillar
+substitute for palm oil,substitute,ingredient_hub,/african-ingredients,2,published,FAQ added on ingredients pillar
+cassava leaf substitute,substitute,ingredient_hub,/african-ingredients,2,published,FAQ added on ingredients pillar
+spinach instead of bitterleaf,substitute,ingredient_hub,/african-ingredients,2,published,FAQ added on ingredients pillar
+where to buy fonio,substitute,ingredient_hub,/african-ingredients,2,published,FAQ added on ingredients pillar
+how to make jollof rice,method,recipe,/recipe/jollof-rice-nigeria,3,published,Long-tail maps to the dish page
+jollof rice recipe step by step,method,recipe,/recipe/jollof-rice-nigeria,3,published,Long-tail maps to the dish page
+easy jollof rice for beginners,method,recipe,/recipe/jollof-rice-nigeria,3,published,Long-tail maps to the dish page
+authentic egusi soup,method,recipe,/recipe/egusi-soup-nigeria,3,published,Long-tail maps to the dish page
+vegan jollof rice,diet,recipe_index,/recipe-index?q=jollof%20rice&diet=vegan,3,published,Use dietary facet plus dish; do not invent a thin URL
+gluten-free African recipes,diet,pillar,/vegetarian-african-recipes,3,published,Diet hub keywords expanded; verified diet tags preferred
+halal African dishes,diet,recipe_index,/recipe-index?diet=halal,3,published,Facet URL; confirm indexation rules
+low-carb Nigerian food,diet,recipe_index,/recipe-index?country=Nigeria,4,thin,No dedicated low-carb hub yet
+diabetic-friendly African meals,diet,recipe_index,/recipe-index,4,thin,No dedicated diabetic hub yet
+African Christmas dishes,occasion,collection,/collections/christmas-african-feast,2,published,Existing seasonal collection
+Ramadan African recipes,occasion,collection,/collections/ramadan-iftar,2,published,Existing seasonal collection
+Eid recipes Sahel,occasion,collection,/collections/eid-celebration,2,published,Existing Eid collection; Sahel dishes can be added later
+wedding party food Africa,occasion,recipe,/recipe/jollof-rice-nigeria,3,published,Party rice is the closest published landing page
+African dishes for beginners,context,pillar,/african-staple-foods,3,published,Staple hub
+African street food at home,context,pillar,/african-street-food,2,published,New intent hub
+one-pot African recipes,context,recipe,/recipe/jollof-rice-nigeria,3,published,Jollof/thieboudienne/riz gras cover this intent
+African breakfast ideas,context,pillar,/african-breakfast-recipes,2,published,New intent hub
+African food near me,local,hub,/countries,4,thin,Local intent needs city pages later
+where to buy African ingredients UK,diaspora,pillar,/african-recipes-uk,2,published,Existing diaspora hub
+African grocery online US,diaspora,pillar,/african-diaspora-recipes,3,published,Existing diaspora hub
+African food delivery,diaspora,pillar,/african-diaspora-recipes,4,thin,No delivery marketplace
+West African food,regional,pillar,/west-african-recipes,1,published,Existing regional hub
+East African food,regional,pillar,/east-african-recipes,1,published,New regional hub
+Central African cuisine,regional,pillar,/central-african-recipes,1,published,New regional hub
+Sahel cuisine,regional,pillar,/sahel-recipes,1,published,New regional hub
+Ethiopian food,regional,pillar,/ethiopian-recipes,1,published,Existing country hub
+Senegalese food,regional,pillar,/senegalese-recipes,1,published,Existing country hub
+Cameroonian food,regional,pillar,/cameroonian-recipes,1,published,New country hub
+Congolese food,regional,pillar,/congolese-recipes,1,published,New country hub covering both Congos
+Chadian food,regional,pillar,/chadian-recipes,1,published,New country hub
+Malian food,regional,pillar,/malian-recipes,1,published,New country hub
+Burkinabe food,regional,pillar,/burkinabe-recipes,1,published,New country hub
+African food history,cultural,atlas,/atlas,3,published,Atlas and dish pages
+African food pronunciation,cultural,dish,/dish/injera,3,published,Dish pages carry phonetic spelling where available
+how to pronounce jollof,cultural,recipe,/recipe/jollof-rice-nigeria,3,published,Local names on recipe pages
+thieboudienne spelling,alias,recipe,/recipe/thieboudienne,2,published,ceebu jen and thiéboudienne resolve in search aliases
+ceebu jen,alias,recipe,/recipe/thieboudienne,2,published,Search alias
+matooke,alias,recipe,/recipe/matoke-uganda,2,published,Search alias

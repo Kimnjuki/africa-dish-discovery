@@ -32,6 +32,7 @@ import { canonicalRecipeSlug } from "@/lib/recipeSlugAliases.mjs";
 import { totalMinutes } from "@/lib/recipe-time";
 import { searchRecipes } from "@/lib/searchRecipes";
 import { fetchDietTermsByRecipeIds } from "@/lib/recipeTaxonomy";
+import { SearchKeywordChips } from "@/components/search/SearchKeywordChips";
 
 /** Index-list recipe — steps intentionally omitted to reduce payload. */
 interface IndexRecipe {
@@ -432,6 +433,17 @@ const RecipeIndex = () => {
               or bookmark any view.
             </p>
           </header>
+
+          <div className="mb-8">
+            <SearchKeywordChips
+              onSelect={(seed) => {
+                const next = new URLSearchParams();
+                next.set(seed.facet === "ingredient" ? "ingredient" : "q", seed.q);
+                setParams(next, { replace: false });
+                setVisible(PAGE_SIZE);
+              }}
+            />
+          </div>
 
           <div className="grid lg:grid-cols-4 gap-8">
             <aside className="lg:col-span-1 space-y-6">

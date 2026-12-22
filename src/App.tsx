@@ -17,6 +17,7 @@ import { OrganizationSchema } from "@/components/seo/OrganizationSchema";
 // Eager load only the most critical pages
 import Index from "./pages/Index";
 import NotFound from "./pages/NotFound";
+import { listSeoPillarPaths } from "@/lib/seoPillars";
 
 // Lazy load all other pages for code-splitting
 const Continents = lazy(() => import("./pages/Continents"));
@@ -177,27 +178,10 @@ const App = () => (
               <Route path="/collections/:slug" element={<CollectionPage />} />
               <Route path="/recipe/:slug" element={<RecipeDetail />} />
               <Route path="/cuisine-map" element={<CuisineMap />} />
-              {/* Keyword pillars (Ubersuggest/Ahrefs cluster landing pages) */}
-              <Route path="/kenyan-recipes" element={<SeoPillar />} />
-              <Route path="/nigerian-recipes" element={<SeoPillar />} />
-              <Route path="/ghanaian-recipes" element={<SeoPillar />} />
-              <Route path="/ethiopian-recipes" element={<SeoPillar />} />
-              <Route path="/south-african-recipes" element={<SeoPillar />} />
-              <Route path="/egyptian-recipes" element={<SeoPillar />} />
-              <Route path="/senegalese-recipes" element={<SeoPillar />} />
-              <Route path="/tanzanian-recipes" element={<SeoPillar />} />
-              <Route path="/moroccan-recipes" element={<SeoPillar />} />
-              <Route path="/zambian-recipes" element={<SeoPillar />} />
-              <Route path="/west-african-recipes" element={<SeoPillar />} />
-              <Route path="/african-staple-foods" element={<SeoPillar />} />
-              <Route path="/vegetarian-african-recipes" element={<SeoPillar />} />
-              <Route path="/african-ingredients" element={<SeoPillar />} />
-              <Route path="/african-diaspora-recipes" element={<SeoPillar />} />
-              <Route path="/african-recipes-uk" element={<SeoPillar />} />
-              <Route path="/african-recipes-canada" element={<SeoPillar />} />
-              <Route path="/african-recipes-australia" element={<SeoPillar />} />
-              <Route path="/african-recipes-germany" element={<SeoPillar />} />
-              <Route path="/african-recipes-sweden" element={<SeoPillar />} />
+              {/* Keyword pillars (cluster landing pages, including regional demand hubs) */}
+              {listSeoPillarPaths().map((path) => (
+                <Route key={path} path={path} element={<SeoPillar />} />
+              ))}
               <Route path="/guides" element={<GuidesIndex />} />
               <Route path="/guides/:slug" element={<ComparisonGuide />} />
               <Route path="/challenges" element={<Challenges />} />

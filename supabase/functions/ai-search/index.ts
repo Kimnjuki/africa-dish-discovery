@@ -53,10 +53,11 @@ function expandDbTerms(query: string, searchTerms: unknown): string[] {
       seen.add(t);
       out.push(t);
     };
-    add(n);
-    for (const tok of n.split(/\s+/)) {
-      if (tok.length >= 3) add(tok);
-    }
+    if (n.length >= 3) add(n);
+    // Keep short dish names such as Tô (normalized "to") for exact name/slug lookup.
+    else if (n.length === 2) add(n);
+    // Do not split "jollof rice" into "rice" or "palm oil" into "oil".
+    if (n.includes(" ")) add(n.replace(/\s+/g, "-"));
   }
   return out.slice(0, 14);
 }
@@ -67,7 +68,7 @@ function haystackContainsTerm(haystack: string, term: string): boolean {
   if (haystack === term) return true;
   const padded = ` ${haystack} `;
   if (padded.includes(` ${term} `)) return true;
-  if (term.length >= 4) {
+  if (term.length >= 5) {
     return padded.split(/\s+/).some((w) => w === term || w.startsWith(term));
   }
   return false;
@@ -111,7 +112,16 @@ function recipeHaystack(recipe: RecipeRow): string {
 
 function matchesAnyTerm(recipe: RecipeRow, terms: string[]): boolean {
   const haystack = recipeHaystack(recipe);
-  return terms.some((term) => haystackContainsTerm(haystack, normalize(term)));
+  const name = normalize(
+    [recipe.name, recipe.slug ? String(recipe.slug).replace(/-/g, " ") : ""]
+      .filter(Boolean)
+      .join(" "),
+  );
+  return terms.some((raw) => {
+    const term = normalize(raw);
+    if (term.length <= 2) return haystackContainsTerm(name, term);
+    return haystackContainsTerm(haystack, term);
+  });
 }
 
 function scoreRecipe(recipe: RecipeRow, terms: string[]): number {
@@ -158,6 +168,12 @@ async function fetchNameMatches(
 ): Promise<RecipeRow[]> {
   const parts: string[] = [];
   for (const term of terms) {
+    // Short tokens such as "to" (Tô) must not wildcard-match the catalog.
+    if (term.length < 3) {
+      parts.push(`name.ilike.${term}`);
+      parts.push(`slug.ilike.${term}-%`);
+      continue;
+    }
     // Prefer name/slug; summary catches “peanut stew” style paraphrases.
     parts.push(`name.ilike.%${term}%`);
     parts.push(`slug.ilike.%${term}%`);

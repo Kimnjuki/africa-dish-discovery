@@ -73,6 +73,13 @@ These URLs already earn Bing AI citations and/or Google Search Generative AI imp
 - Germany diaspora: https://www.ladhaquest.com/african-recipes-germany
 - Sweden diaspora: https://www.ladhaquest.com/african-recipes-sweden
 - West African recipes: https://www.ladhaquest.com/west-african-recipes
+- East African food: https://www.ladhaquest.com/east-african-recipes
+- Central African cuisine: https://www.ladhaquest.com/central-african-recipes
+- Sahel cuisine: https://www.ladhaquest.com/sahel-recipes
+- North African food: https://www.ladhaquest.com/north-african-recipes
+- African breakfast: https://www.ladhaquest.com/african-breakfast-recipes
+- African street food: https://www.ladhaquest.com/african-street-food
+- African drinks: https://www.ladhaquest.com/african-drinks
 - Seasonal challenges: https://www.ladhaquest.com/challenges
 - Comparison guides: https://www.ladhaquest.com/guides/ugali-vs-fufu
 
@@ -88,6 +95,11 @@ These URLs already earn Bing AI citations and/or Google Search Generative AI imp
 - https://www.ladhaquest.com/tanzanian-recipes
 - https://www.ladhaquest.com/moroccan-recipes
 - https://www.ladhaquest.com/zambian-recipes
+- https://www.ladhaquest.com/cameroonian-recipes
+- https://www.ladhaquest.com/congolese-recipes
+- https://www.ladhaquest.com/malian-recipes
+- https://www.ladhaquest.com/chadian-recipes
+- https://www.ladhaquest.com/burkinabe-recipes
 
 ## Comparison guides (high citeability)
 

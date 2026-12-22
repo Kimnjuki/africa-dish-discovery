@@ -239,6 +239,11 @@ export const HUB_SEO_CONTENT = {
         ],
         links: [
           { href: "/countries", label: "All African countries" },
+          { href: "/west-african-recipes", label: "West African food" },
+          { href: "/east-african-recipes", label: "East African food" },
+          { href: "/central-african-recipes", label: "Central African cuisine" },
+          { href: "/sahel-recipes", label: "Sahel cuisine" },
+          { href: "/north-african-recipes", label: "North African food" },
           { href: "/cuisine-map", label: "Interactive cuisine map" },
           { href: "/atlas", label: "Landmark dishes atlas" },
         ],

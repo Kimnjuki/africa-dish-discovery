@@ -741,6 +741,151 @@ export const RECIPE_SEO_OVERRIDES = {
     description:
       "Sudanese umm ali: peanut-scented milk bread pudding. Bake method, toppings, and how it differs from Egyptian.",
   },
+  suya: {
+    title: "Suya Recipe — Nigerian Spiced Beef Skewers",
+    description:
+      "How to make Nigerian suya: yaji-spiced beef skewers, grill method, and onion-tomato sides for street-food flavour at home.",
+  },
+  bobotie: {
+    title: "Bobotie Recipe — South African Baked Mince",
+    description:
+      "Classic South African bobotie: spiced mince baked with egg custard. Ingredients, oven method, and chutney sides.",
+  },
+  "ugali-tanzania": {
+    title: "Ugali Recipe — East African Maize Porridge",
+    description:
+      "How to make ugali: firm East African maize porridge for scooping greens, stew, or grilled fish. Step-by-step method.",
+  },
+  "pounded-yam-nigeria": {
+    title: "Pounded Yam Recipe — Nigerian Iyan Swallow",
+    description:
+      "How to make Nigerian pounded yam (iyan): boil, pound, and serve with egusi or vegetable soup. Texture tips included.",
+  },
+  "chakalaka-south-africa": {
+    title: "Chakalaka Recipe — South African Relish",
+    description:
+      "How to make chakalaka: spicy South African vegetable relish with beans, peppers, and curry spices for braai plates.",
+  },
+  "couscous-morocco": {
+    title: "Moroccan Couscous Recipe — Friday Steamed Semolina",
+    description:
+      "How to make Moroccan couscous: steamed semolina with vegetables and broth. Step-by-step method and serving tips.",
+  },
+  tagine: {
+    title: "Tagine Recipe — Moroccan Slow-Cooked Stew",
+    description:
+      "How to make a Moroccan tagine: spiced stew with meat or vegetables, dried fruit, and slow simmer. Home-cook method.",
+  },
+  "ful-medames": {
+    title: "Ful Medames Recipe — Egyptian Fava Beans",
+    description:
+      "How to make ful medames: slow-cooked fava beans with garlic, lemon, and olive oil. Egyptian breakfast method.",
+  },
+  "chicken-yassa-senegal": {
+    title: "Chicken Yassa Recipe — Senegalese Onion Lemon",
+    description:
+      "How to make chicken yassa: marinated chicken with caramelised onions, mustard, and lemon. Senegalese method.",
+  },
+  "mafe-senegal": {
+    title: "Mafé Recipe — Senegalese Peanut Stew",
+    description:
+      "How to make Senegalese mafé: groundnut stew with meat or vegetables. Ingredients, simmer method, and rice pairing.",
+  },
+  "ndole-cameroon": {
+    title: "Ndolé Recipe — Cameroonian Bitterleaf Stew",
+    description:
+      "How to make Cameroonian ndolé: bitterleaf and groundnut stew with meat or fish. Ingredients and simmer method.",
+  },
+  "kenkey-ghana": {
+    title: "Kenkey Recipe — Ghanaian Fermented Corn Dumpling",
+    description:
+      "How to make Ghanaian kenkey: fermented corn dough dumplings served with fish and pepper sauce.",
+  },
+  "banku-ghana": {
+    title: "Banku Recipe — Ghanaian Fermented Dough",
+    description:
+      "How to make Ghanaian banku: fermented corn and cassava dough for soups, stews, and grilled tilapia.",
+  },
+  "kelewele-ghana": {
+    title: "Kelewele Recipe — Ghanaian Spiced Plantain",
+    description:
+      "How to make kelewele: ripe plantain fried with ginger, chilli, and spices. Ghanaian street-food method.",
+  },
+  "efo-riro-nigeria": {
+    title: "Efo Riro Recipe — Nigerian Spinach Stew",
+    description:
+      "How to make efo riro: Nigerian leafy-green stew with peppers, palm oil, and meat or fish. Step-by-step method.",
+  },
+  "puff-puff": {
+    title: "Puff Puff Recipe — Nigerian Fried Dough",
+    description:
+      "How to make Nigerian puff-puff: sweet yeast dough fried until golden. Street-snack method and tips.",
+  },
+  chapati: {
+    title: "Chapati Recipe — Kenyan Soft Flatbread",
+    description:
+      "How to make Kenyan chapati: layered, flaky flatbread for stew, beans, or tea. Step-by-step home method.",
+  },
+  "nyama-choma": {
+    title: "Nyama Choma Recipe — Kenyan Grilled Meat",
+    description:
+      "How to make nyama choma: Kenyan grilled goat or beef with salt, smoke, and kachumbari. Grill method at home.",
+  },
+  "sukuma-wiki-kenya": {
+    title: "Sukuma Wiki Recipe — Kenyan Collard Greens",
+    description:
+      "How to cook sukuma wiki: Kenyan collard greens with onion and tomato. Everyday side for ugali.",
+  },
+  "matoke-uganda": {
+    title: "Matoke Recipe — Ugandan Steamed Plantain",
+    description:
+      "How to cook Ugandan matoke: steamed green bananas mashed or served in stew. Ingredients and method.",
+  },
+  "mandazi-ke": {
+    title: "Mandazi Recipe — East African Fried Dough",
+    description:
+      "How to make mandazi: East African cardamom doughnuts for breakfast or tea. Fry method and tips.",
+  },
+  "bunny-chow": {
+    title: "Bunny Chow Recipe — Durban Curry Loaf",
+    description:
+      "How to make bunny chow: Durban curry served in a hollowed bread loaf. South African street-food method.",
+  },
+  "harira-soup": {
+    title: "Harira Recipe — Moroccan Tomato Lentil Soup",
+    description:
+      "How to make harira: Moroccan tomato, lentil, and chickpea soup for Ramadan or weeknights. Method included.",
+  },
+  koshari: {
+    title: "Koshari Recipe — Egyptian Rice Lentil Plate",
+    description:
+      "How to make koshari: Egyptian rice, lentils, pasta, chickpeas, and spicy tomato sauce. Layered street-food method.",
+  },
+  "tibs-sizzling-ethiopian": {
+    title: "Tibs Recipe — Ethiopian Sautéed Beef",
+    description:
+      "How to make Ethiopian tibs: sizzling beef or lamb with onion, chilli, and rosemary. Serve with injera.",
+  },
+  "bissap-senegal": {
+    title: "Bissap Recipe — Senegalese Hibiscus Drink",
+    description:
+      "How to make bissap: Senegalese hibiscus cooler with mint or fruit. Steep, sweeten, and serve cold.",
+  },
+  "zobo-drink-nigeria": {
+    title: "Zobo Drink Recipe — Nigerian Hibiscus Cooler",
+    description:
+      "How to make zobo: Nigerian hibiscus drink with ginger and spices. Steep method and serving tips.",
+  },
+  "pondu-drc": {
+    title: "Pondu Recipe — Congolese Cassava Leaf Stew",
+    description:
+      "How to make Congolese pondu: cassava leaves simmered with palm oil and fish or meat. Serve with fufu.",
+  },
+  "eru-cameroon": {
+    title: "Eru Recipe — Cameroonian Forest Greens Stew",
+    description:
+      "How to make Cameroonian eru: wild spinach and waterleaf stew with palm oil and smoked fish.",
+  },
 };
 
 /** Dish encyclopedia pages — keep definitional so they don't steal recipe CTR. */

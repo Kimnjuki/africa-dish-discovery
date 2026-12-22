@@ -7,7 +7,7 @@ export const HOME_DESCRIPTION =
   "Cook authentic African food at home with recipes from all 54 countries, local ingredient names, substitutions, meal planning, and offline cook mode.";
 
 export const HOME_KEYWORDS =
-  "african recipes, african food, best african dishes, african food atlas, african cuisine ranking, nigerian recipes, jollof rice, egusi soup, ethiopian recipes, doro wat, kenyan food, ghanaian recipes, moroccan tagine, african cooking, cook african food at home";
+  "african recipes, african food, best african dishes, african food atlas, african cuisine ranking, nigerian recipes, jollof rice, egusi soup, ethiopian recipes, doro wat, kenyan food, ghanaian recipes, moroccan tagine, east african food, central african cuisine, sahel cuisine, african cooking, cook african food at home";
 
 /** @type {Record<string, { title: string, description: string, h1: string }>} */
 export const HUB_META = {
