@@ -50,6 +50,9 @@ export default defineConfig({
       workbox: {
         // App shell only — recipe catalog stays out of the precache
         globPatterns: ['**/*.{js,css,html,ico,svg,webp}'],
+        // This SEO shell is served from the separate nginx seo-root. Exclude it
+        // from Workbox precaching so an edge/origin 404 cannot abort SW install.
+        globIgnores: ['recipes/index.html'],
         maximumFileSizeToCacheInBytes: 2 * 1024 * 1024, // 2 MB — skip huge JPGs
         navigateFallback: '/index.html',
         navigateFallbackDenylist: [/^\/api/, /^\/auth/],
