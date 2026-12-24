@@ -21,17 +21,52 @@ assert.equal(schemaAggregateRating({ average: 0, count: 5 }), null);
 const ok = schemaAggregateRating({ average: 4.2, count: 12 });
 assert.ok(ok && (ok as { "@type": string })["@type"] === "AggregateRating");
 
-// Googlebot cannot fetch Wikimedia / Supabase render transforms (403) —
-// Recipe.image must never emit those hosts or GSC reports "Missing field image".
+// Googlebot cannot fetch Wikimedia (403) and cannot index Supabase objects
+// (`X-Robots-Tag: none`). Recipe.image must emit same-origin /media/ URLs
+// or GSC reports "Missing field image".
 assert.equal(
   toAbsoluteImageUrl("https://upload.wikimedia.org/wikipedia/commons/2/2d/Mahamri.JPG"),
+  "https://www.ladhaquest.com/media/wm/upload/wikipedia/commons/2/2d/Mahamri.JPG"
+);
+assert.equal(
+  toAbsoluteImageUrl(
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Example.jpg/1280px-Example.jpg"
+  ),
+  "https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/3/33/Example.jpg/1280px-Example.jpg"
+);
+assert.deepEqual(
+  recipeSchemaImageList(
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Example.jpg/1280px-Example.jpg"
+  ),
+  [
+    "https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/3/33/Example.jpg/1280px-Example.jpg",
+    "https://www.ladhaquest.com/og-image.jpg",
+  ]
+);
+assert.equal(
+  toAbsoluteImageUrl("https://www.foodandwine.com/thmb/example.jpg"),
   "https://www.ladhaquest.com/og-image.jpg"
 );
 const fromRender = recipeSchemaImageList(
   "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/render/image/public/recipe-uploads/x.jpg?width=1200"
 );
-assert.ok(fromRender[0].includes("/storage/v1/object/public/"));
+assert.equal(
+  fromRender[0],
+  "https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/x.jpg"
+);
 assert.ok(!fromRender[0].includes("/render/image/"));
+assert.equal(
+  toAbsoluteImageUrl(
+    "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/delelele-botswana.jpg"
+  ),
+  "https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/relevance/delelele-botswana.jpg"
+);
+assert.equal(
+  toAbsoluteImageUrl(
+    "https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/x.jpg"
+  ),
+  "https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/x.jpg"
+);
 assert.deepEqual(recipeSchemaImageList(null), ["https://www.ladhaquest.com/og-image.jpg"]);
 
 console.log("recipe-jsonld helper tests passed");

@@ -18,7 +18,7 @@ RUN npm config set registry https://registry.npmjs.org \
 COPY . .
 
 # Bump to force a clean builder layer when SEO shells must refresh.
-ARG LQ_SEO_BUILD_ID=2026-12-19-ahrefs-crawl-fixes-v30
+ARG LQ_SEO_BUILD_ID=2026-12-24-recipe-schema-image-v32
 RUN echo "lq-seo-build=${LQ_SEO_BUILD_ID}"
 
 # Optional: pass these as Coolify build-time args to refresh sitemaps/prerender.
@@ -52,8 +52,8 @@ COPY nginx.conf /etc/nginx/conf.d/default.conf
 COPY --from=builder /app/dist /usr/share/nginx/html
 # Baked SEO shells outside html/ so a sticky Coolify html volume cannot hide them.
 COPY --from=builder /app/public /usr/share/nginx/seo-root
-RUN printf '%s\n' "lq-seo-build=2026-12-19-ahrefs-crawl-fixes-v30" > /usr/share/nginx/html/version.txt \
- && printf '%s\n' "lq-seo-build=2026-12-19-ahrefs-crawl-fixes-v30" > /usr/share/nginx/seo-root/version.txt
+RUN printf '%s\n' "lq-seo-build=2026-12-24-recipe-schema-image-v32" > /usr/share/nginx/html/version.txt \
+ && printf '%s\n' "lq-seo-build=2026-12-24-recipe-schema-image-v32" > /usr/share/nginx/seo-root/version.txt
 
 EXPOSE 80
 

@@ -31,6 +31,7 @@ import {
   SOFT404_HARD_NOT_FOUND,
   SOFT404_PATH_REDIRECTS,
 } from "../src/lib/soft404PathRedirects.mjs";
+import { toAbsoluteImageUrl } from "../src/lib/recipeSchemaImages.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = resolve(__dirname, "..");
@@ -563,7 +564,7 @@ const recipesFile = writeUrlset(
       priority: "0.8",
       image: r.image_url
         ? {
-            loc: r.image_url,
+            loc: toAbsoluteImageUrl(r.image_url, site),
             title: r.name,
             caption: [r.name, r.country, r.summary].filter(Boolean).join(" — "),
           }

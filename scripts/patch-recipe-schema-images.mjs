@@ -1,6 +1,8 @@
 /**
  * Rewrite Recipe JSON-LD + og:image in public/recipe shells so image URLs
- * are Googlebot-fetchable (no Wikimedia 403, no Supabase /render/image/ 403).
+ * are crawlable and indexable: same-origin /media/ proxies for Wikimedia
+ * (Googlebot 403) and Supabase (`X-Robots-Tag: none`), plus og-image
+ * fallback for publisher 403/460 hosts.
  *
  *   node scripts/patch-recipe-schema-images.mjs
  */
@@ -78,11 +80,26 @@ for (const d of readdirSync(recipeRoot, { withFileTypes: true }).filter((x) => x
   );
 
   if (html !== before) {
-    writeFileSync(path, html);
+    writeFileWithRetry(path, html);
     patched += 1;
   } else {
     skipped += 1;
   }
+}
+
+function writeFileWithRetry(path, contents, attempts = 6) {
+  let lastErr;
+  for (let i = 0; i < attempts; i += 1) {
+    try {
+      writeFileSync(path, contents);
+      return;
+    } catch (err) {
+      lastErr = err;
+      const waitMs = 50 * (i + 1);
+      Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, waitMs);
+    }
+  }
+  throw lastErr;
 }
 
 function decodeHtmlAttr(s) {
@@ -96,4 +113,22 @@ function escapeHtmlAttr(s) {
   return String(s).replaceAll("&", "&amp;").replaceAll('"', "&quot;");
 }
 
-console.log(`Patched ${patched} recipe shells (${skipped} unchanged)`);
+const sitemapPath = resolve(root, "public/sitemap-recipes.xml");
+let sitemapPatched = 0;
+try {
+  const xml = readFileSync(sitemapPath, "utf8");
+  const nextXml = xml.replace(/<image:loc>([^<]+)<\/image:loc>/g, (full, loc) => {
+    const decoded = decodeHtmlAttr(loc);
+    const rewritten = toAbsoluteImageUrl(decoded);
+    if (rewritten === decoded) return full;
+    sitemapPatched += 1;
+    return `<image:loc>${escapeHtmlAttr(rewritten)}</image:loc>`;
+  });
+  if (nextXml !== xml) writeFileSync(sitemapPath, nextXml);
+} catch {
+  /* sitemap may be generated later */
+}
+
+console.log(
+  `Patched ${patched} recipe shells (${skipped} unchanged); sitemap images rewritten: ${sitemapPatched}`
+);

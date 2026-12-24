@@ -2,10 +2,15 @@
  * Absolute recipe images for JSON-LD / Google Recipe Gallery.
  * Shared by RecipeSchema (via TS wrapper) and prerender-seo.mjs.
  *
- * Googlebot must be able to fetch every Recipe.image URL. Hosts that 403
- * Googlebot (Wikimedia uploads, Supabase image transforms) are treated as
- * missing and replaced with the site og-image fallback — otherwise GSC
- * reports "Missing field image" even when the JSON-LD key is present.
+ * Google requires Recipe.image URLs to be crawlable AND indexable.
+ * Two hosts fail that test even when the JSON-LD key is present:
+ *   - Wikimedia / Wikipedia CDNs 403 Googlebot
+ *   - Supabase public objects send `X-Robots-Tag: none` (noindex)
+ * GSC then reports "Missing field image".
+ *
+ * Those sources are rewritten to same-origin /media/ URLs that nginx
+ * proxies without the noindex header. Other Googlebot-blocked publisher
+ * hosts still fall back to the site og-image.
  */
 
 const SITE = "https://www.ladhaquest.com";
@@ -13,10 +18,20 @@ const FALLBACK = `${SITE}/og-image.jpg`;
 
 /** Hosts Googlebot cannot reliably fetch for rich-result validation. */
 const BLOCKED_IMAGE_HOSTS = [
-  "upload.wikimedia.org",
-  "commons.wikimedia.org",
+  "wikimedia.org",
   "wikipedia.org",
+  "goodfoodonbadplates.wordpress.com",
+  "thespruceeats.com",
+  "foodandwine.com",
+  "internationalcuisine.com",
+  "burkinamedia.com",
 ];
+
+/** Supabase projects whose public recipe objects we re-serve on-site. */
+const SUPABASE_MEDIA_PROJECTS = new Set([
+  "qfctezxqcomhrasrsvjg",
+  "mgjsolrcjxmtktlhehpz",
+]);
 
 /**
  * @param {string} hostname
@@ -24,6 +39,14 @@ const BLOCKED_IMAGE_HOSTS = [
 function isBlockedImageHost(hostname) {
   const h = String(hostname || "").toLowerCase();
   return BLOCKED_IMAGE_HOSTS.some((b) => h === b || h.endsWith(`.${b}`));
+}
+
+/**
+ * @param {string} path
+ */
+function isSafeMediaPath(path) {
+  const p = String(path || "");
+  return Boolean(p) && !p.includes("..") && !p.includes("\\") && !p.startsWith("/");
 }
 
 /**
@@ -47,6 +70,49 @@ function normalizeSupabaseImageUrl(u) {
 }
 
 /**
+ * Rewrite noindex / Googlebot-blocked image CDNs to same-origin /media/ URLs.
+ * @param {URL} u
+ * @param {string} siteOrigin
+ * @returns {string|null}
+ */
+function toSameOriginSchemaImage(u, siteOrigin) {
+  const originHost = (() => {
+    try {
+      return new URL(siteOrigin).hostname;
+    } catch {
+      return "www.ladhaquest.com";
+    }
+  })();
+
+  if (u.hostname === originHost && u.pathname.startsWith("/media/")) {
+    const path = u.pathname.replace(/\/{2,}/g, "/");
+    if (path.includes("..")) return null;
+    return `${siteOrigin}${path}`;
+  }
+
+  if (u.hostname.endsWith(".supabase.co")) {
+    const project = u.hostname.slice(0, -".supabase.co".length);
+    const prefix = "/storage/v1/object/public/";
+    if (SUPABASE_MEDIA_PROJECTS.has(project) && u.pathname.startsWith(prefix)) {
+      const rest = u.pathname.slice(prefix.length);
+      if (isSafeMediaPath(rest)) {
+        return `${siteOrigin}/media/sb/${project}/${rest}`;
+      }
+    }
+  }
+
+  if (u.hostname === "thumb.wikimedia.org" || u.hostname === "upload.wikimedia.org") {
+    const kind = u.hostname.startsWith("upload.") ? "upload" : "thumb";
+    const rest = u.pathname.replace(/^\/+/, "");
+    if (isSafeMediaPath(rest)) {
+      return `${siteOrigin}/media/wm/${kind}/${rest}`;
+    }
+  }
+
+  return null;
+}
+
+/**
  * @param {string|null|undefined} url
  * @param {string} [siteOrigin]
  */
@@ -60,7 +126,10 @@ export function toAbsoluteImageUrl(url, siteOrigin = SITE) {
   try {
     let u = new URL(raw, siteOrigin);
     u = normalizeSupabaseImageUrl(u);
+    const proxied = toSameOriginSchemaImage(u, siteOrigin);
+    if (proxied) return proxied;
     if (isBlockedImageHost(u.hostname)) return fallback;
+    if (u.hostname.endsWith(".supabase.co")) return fallback;
     return u.toString();
   } catch {
     return fallback;
@@ -69,8 +138,8 @@ export function toAbsoluteImageUrl(url, siteOrigin = SITE) {
 
 /**
  * Build a Gallery-friendly image list: absolute URLs Googlebot can fetch.
- * Unsplash keeps multi-size crops; Supabase uses a single public object URL
- * (render transforms 403 bots). Always ends with at least one working URL.
+ * Unsplash keeps multi-size crops; proxied / Supabase uses a single public URL.
+ * Always ends with at least one working URL.
  * @param {string|null|undefined} url
  * @param {string} [siteOrigin]
  * @returns {string[]}
@@ -94,8 +163,11 @@ export function recipeSchemaImageList(url, siteOrigin = SITE) {
       });
     }
 
-    // Supabase public object — one stable URL Googlebot can fetch (200 JPEG).
-    if (u.pathname.includes("/storage/v1/object/public/")) {
+    // Same-origin proxy or leftover public object — one stable crawlable URL.
+    if (
+      u.pathname.startsWith("/media/") ||
+      u.pathname.includes("/storage/v1/object/public/")
+    ) {
       const primary = `${u.origin}${u.pathname}`;
       return primary === fallback ? [fallback] : [primary, fallback];
     }
