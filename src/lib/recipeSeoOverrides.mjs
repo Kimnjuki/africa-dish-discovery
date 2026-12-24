@@ -455,9 +455,9 @@ export const RECIPE_SEO_OVERRIDES = {
       "How to make pepesup (Equatorial Guinean pepper soup): spicy broth with fish or meat, ingredients, and method.",
   },
   "moul-south-sudan": {
-    title: "Moul Recipe — South Sudanese Greens Stew",
+    title: "Moul Recipe — South Sudanese Fermented Milk",
     description:
-      "What is moul? South Sudanese leafy greens stew — ingredients, cooking method, and traditional sides.",
+      "What is moul? South Sudanese fermented milk — how to culture fresh milk, ferment 24–48 hours, and serve it cool.",
   },
   "thiebou-yapp-senegal": {
     title: "Thiebou Yapp Recipe — Senegalese Meat Jollof",

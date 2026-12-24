@@ -485,18 +485,18 @@ for (const r of recipes) {
     excludedRights++;
     continue;
   }
+  // Public URL is ASCII-canonical; accented DB slugs are alias losers (T-A2).
+  const publicSlug = canonicalRecipeSlug(r.slug);
   // Drop near-duplicate losers (alias pairs + soft404 recipe redirects).
-  if (RECIPE_EXCLUDE_SLUGS.has(r.slug)) {
+  if (RECIPE_EXCLUDE_SLUGS.has(publicSlug)) {
     excludedAlias += 1;
     continue;
   }
   // Never advertise *-egypt-mina import artefacts (even without a sibling).
-  if (r.slug.endsWith("-egypt-mina")) {
+  if (publicSlug.endsWith("-egypt-mina")) {
     excludedEgyptMinaDup += 1;
     continue;
   }
-  // Public URL is ASCII-canonical; accented DB slugs are alias losers (T-A2).
-  const publicSlug = canonicalRecipeSlug(r.slug);
   uniqueRecipes.set(publicSlug, { ...r, slug: publicSlug });
 }
 
