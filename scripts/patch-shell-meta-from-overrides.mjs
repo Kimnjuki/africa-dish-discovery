@@ -46,14 +46,22 @@ function patchHtml(html, title, description) {
     `<meta name="twitter:description" content="${d}" />`
   );
 
-  // JSON-LD Recipe name + description (first occurrences in schema blob)
-  out = out.replace(
-    /("name"\s*:\s*")(?:\\.|[^"\\])*(")/,
-    `$1${JSON.stringify(title).slice(1, -1)}$2`
-  );
+  // JSON-LD Recipe description only. Recipe.name must stay the dish name, not the SERP title.
+  const h1 = (out.match(/<article[^>]*>\s*<h1>([^<]*)<\/h1>/i) || [])[1];
+  if (h1) {
+    const dish = h1.replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;/g, "'");
+    out = out.replace(
+      /("@type"\s*:\s*"Recipe"\s*,\s*"name"\s*:\s*)("(?:\\.|[^"\\])*")/,
+      (match, prefix, quoted) => (JSON.parse(quoted) === title ? `${prefix}${JSON.stringify(dish)}` : match)
+    );
+  }
   out = out.replace(
     /("description"\s*:\s*")(?:\\.|[^"\\])*(")/,
     `$1${JSON.stringify(description).slice(1, -1)}$2`
+  );
+  out = out.replace(
+    /(<article[^>]*>\s*<h1>[^<]*<\/h1>\s*<p>)[^<]*(<\/p>)/i,
+    `$1${d}$2`
   );
 
   return out;
@@ -73,7 +81,18 @@ for (const [slug, seo] of Object.entries(RECIPE_SEO_OVERRIDES)) {
     const before = readFileSync(file, "utf8");
     const after = patchHtml(before, seo.title, seo.description);
     if (after !== before) {
-      writeFileSync(file, after);
+      let lastErr;
+      for (let i = 0; i < 8; i++) {
+        try {
+          writeFileSync(file, after);
+          lastErr = null;
+          break;
+        } catch (err) {
+          lastErr = err;
+          Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 80 * (i + 1));
+        }
+      }
+      if (lastErr) throw lastErr;
       updated += 1;
     }
   }

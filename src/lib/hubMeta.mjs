@@ -78,10 +78,10 @@ export const HUB_META = {
     h1: "Cooking Academy",
   },
   "/collections": {
-    title: "Seasonal Collections | LadhaQuest",
+    title: "African Recipe Collections | LadhaQuest",
     description:
-      "Holiday and seasonal African recipe collections for Ramadan, Eid, Christmas, Independence Day cookouts, and back-to-school meal prep.",
-    h1: "Seasonal collections",
+      "Holiday menus and curated African recipe collections, including Ramadan, Eid, Sahel cooking, millet staples, and mild dishes with no chilli.",
+    h1: "African recipe collections",
   },
   "/fuel-saving-cooking": {
     title: "Fuel-Saving Cooking | LadhaQuest",

@@ -46,6 +46,7 @@ import {
 } from "@/lib/recipeSteps";
 import { countryPath } from "@/lib/countryCanonical";
 import { resolveRecipeSeo, toCanonicalUrl } from "@/lib/recipeSeoOverrides";
+import { toAbsoluteImageUrl } from "@/lib/recipeSchemaImages";
 import { getRecipeSeoEnrichment } from "@/lib/recipeSeoEnrichment";
 import { isAfricanRecipe } from "@/lib/africaFilter";
 import { isCookbookDerived } from "@/lib/content-rights";
@@ -497,7 +498,7 @@ const RecipeDetail = () => {
         canonical={toCanonicalUrl(
           missing ? "/recipe-index" : `/recipe/${publicSlug || slug}`
         )}
-        ogImage={recipe?.image_url || undefined}
+        ogImage={recipe?.image_url ? toAbsoluteImageUrl(recipe.image_url) : undefined}
         type="article"
         noIndex={
           missing ||

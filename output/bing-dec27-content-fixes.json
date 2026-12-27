@@ -1,0 +1,1481 @@
+{
+  "appliedAt": "2026-12-27T22:00:03.106Z",
+  "changes": [
+    {
+      "slug": "boo-stew-uganda",
+      "before": {
+        "ingredients": [
+          {
+            "name": "Groundnut",
+            "unit": "piece",
+            "group": null,
+            "display": "200g roasted groundnut paste (palawele)",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "red onion",
+            "unit": "piece",
+            "group": null,
+            "display": "1 large red onion, finely chopped (about 150g)",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "Garlic",
+            "unit": "piece",
+            "group": null,
+            "display": "2-3 cloves garlic, minced (about 10g)",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "Tomatoes",
+            "unit": "piece",
+            "group": null,
+            "display": "1-2 ripe tomatoes, diced (about 200g)",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "Palm Oil",
+            "unit": "piece",
+            "group": null,
+            "display": "50ml palm oil or vegetable oil",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "bird's eye chilies",
+            "unit": null,
+            "group": null,
+            "display": "1-2 bird's eye chilies, finely chopped (optional, for heat)",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": "optional, for heat; finely chopped"
+          },
+          {
+            "name": "Water",
+            "unit": "piece",
+            "group": null,
+            "display": "1.5 liters water or light vegetable broth",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "salt",
+            "unit": "piece",
+            "group": null,
+            "display": "1 teaspoon salt, or to taste",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "Black Pepper",
+            "unit": "piece",
+            "group": null,
+            "display": "Black pepper, to taste (optional)",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          }
+        ]
+      },
+      "after": {
+        "ingredients": [
+          {
+            "name": "Cowpea leaves",
+            "unit": "g",
+            "group": null,
+            "display": "500g fresh cowpea leaves (boo), or frozen cowpea leaves, thawed",
+            "optional": false,
+            "quantity": 500,
+            "preparation_note": "finely chopped"
+          },
+          {
+            "name": "Groundnut",
+            "unit": "piece",
+            "group": null,
+            "display": "200g roasted groundnut paste (palawele)",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "red onion",
+            "unit": "piece",
+            "group": null,
+            "display": "1 large red onion, finely chopped (about 150g)",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "Garlic",
+            "unit": "piece",
+            "group": null,
+            "display": "2-3 cloves garlic, minced (about 10g)",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "Tomatoes",
+            "unit": "piece",
+            "group": null,
+            "display": "1-2 ripe tomatoes, diced (about 200g)",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "Palm Oil",
+            "unit": "piece",
+            "group": null,
+            "display": "50ml palm oil or vegetable oil",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "bird's eye chilies",
+            "unit": null,
+            "group": null,
+            "display": "1-2 bird's eye chilies, finely chopped (optional, for heat)",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": "optional, for heat; finely chopped"
+          },
+          {
+            "name": "Water",
+            "unit": "piece",
+            "group": null,
+            "display": "1.5 liters water or light vegetable broth",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "salt",
+            "unit": "piece",
+            "group": null,
+            "display": "1 teaspoon salt, or to taste",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "Black Pepper",
+            "unit": "piece",
+            "group": null,
+            "display": "Black pepper, to taste (optional)",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "chakery-senegal",
+      "before": {
+        "ingredients": [
+          {
+            "name": "heavy cream",
+            "unit": "piece",
+            "group": null,
+            "display": "heavy cream",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "condensed milk",
+            "unit": "piece",
+            "group": null,
+            "display": "condensed milk",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "yogurt",
+            "unit": "piece",
+            "group": null,
+            "display": "plain yogurt",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "Vanilla",
+            "unit": null,
+            "group": null,
+            "display": "vanilla",
+            "optional": false,
+            "quantity": null,
+            "preparation_note": null
+          },
+          {
+            "name": "raisin",
+            "unit": "piece",
+            "group": null,
+            "display": "raisins",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "nutmeg",
+            "unit": "piece",
+            "group": null,
+            "display": "nutmeg",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "sugar",
+            "unit": "piece",
+            "group": null,
+            "display": "sugar",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          }
+        ]
+      },
+      "after": {
+        "ingredients": [
+          {
+            "name": "thiakry",
+            "unit": "g",
+            "group": null,
+            "display": "250g thiakry (millet couscous)",
+            "optional": false,
+            "quantity": 250,
+            "preparation_note": null
+          },
+          {
+            "name": "heavy cream",
+            "unit": "piece",
+            "group": null,
+            "display": "heavy cream",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "condensed milk",
+            "unit": "piece",
+            "group": null,
+            "display": "condensed milk",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "yogurt",
+            "unit": "piece",
+            "group": null,
+            "display": "plain yogurt",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "Vanilla",
+            "unit": null,
+            "group": null,
+            "display": "vanilla",
+            "optional": false,
+            "quantity": null,
+            "preparation_note": null
+          },
+          {
+            "name": "raisin",
+            "unit": "piece",
+            "group": null,
+            "display": "raisins",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "nutmeg",
+            "unit": "piece",
+            "group": null,
+            "display": "nutmeg",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "sugar",
+            "unit": "piece",
+            "group": null,
+            "display": "sugar",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "shiro-wat-ethiopia",
+      "before": {
+        "ingredients": [
+          {
+            "name": "Onion",
+            "unit": "piece",
+            "group": null,
+            "display": "onions",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "Garlic",
+            "unit": "piece",
+            "group": null,
+            "display": "garlic",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "Berbere",
+            "unit": null,
+            "group": null,
+            "display": "berbere",
+            "optional": false,
+            "quantity": null,
+            "preparation_note": null
+          },
+          {
+            "name": "Water",
+            "unit": "piece",
+            "group": null,
+            "display": "water",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "salt",
+            "unit": "piece",
+            "group": null,
+            "display": "salt",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          }
+        ]
+      },
+      "after": {
+        "ingredients": [
+          {
+            "name": "Shiro powder",
+            "unit": "cup",
+            "group": null,
+            "display": "1 cup shiro powder (seasoned roasted chickpea flour)",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "Niter Kibbeh",
+            "unit": "tbsp",
+            "group": null,
+            "display": "3 tbsp niter kibbeh or vegetable oil",
+            "optional": false,
+            "quantity": 3,
+            "preparation_note": null
+          },
+          {
+            "name": "Onion",
+            "unit": "piece",
+            "group": null,
+            "display": "onions",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "Garlic",
+            "unit": "piece",
+            "group": null,
+            "display": "garlic",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "Berbere",
+            "unit": null,
+            "group": null,
+            "display": "berbere",
+            "optional": false,
+            "quantity": null,
+            "preparation_note": null
+          },
+          {
+            "name": "Water",
+            "unit": "piece",
+            "group": null,
+            "display": "water",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "salt",
+            "unit": "piece",
+            "group": null,
+            "display": "salt",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "Ginger",
+            "unit": "tsp",
+            "group": null,
+            "display": "1 tsp grated fresh ginger",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": "grated"
+          },
+          {
+            "name": "Injera",
+            "unit": null,
+            "group": null,
+            "display": "Injera, to serve",
+            "optional": false,
+            "quantity": null,
+            "preparation_note": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "areesh-cheese-with-nigella",
+      "before": {
+        "ingredients": [
+          {
+            "name": "olive oil",
+            "unit": "tablespoons",
+            "group": null,
+            "display": "olive oil",
+            "optional": false,
+            "quantity": 2,
+            "preparation_note": null
+          }
+        ]
+      },
+      "after": {
+        "ingredients": [
+          {
+            "name": "areesh cheese",
+            "unit": "g",
+            "group": null,
+            "display": "250 g gebna areesh (fresh Egyptian curd cheese) or drained cottage cheese",
+            "optional": false,
+            "quantity": 250,
+            "preparation_note": null
+          },
+          {
+            "name": "olive oil",
+            "unit": "tablespoons",
+            "group": null,
+            "display": "2 tbsp extra-virgin olive oil",
+            "optional": false,
+            "quantity": 2,
+            "preparation_note": null
+          },
+          {
+            "name": "nigella seeds",
+            "unit": "tsp",
+            "group": null,
+            "display": "1 tsp nigella seeds (habbet el baraka)",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "dried mint",
+            "unit": "tsp",
+            "group": null,
+            "display": "1 tsp dried mint",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "parsley",
+            "unit": "tbsp",
+            "group": null,
+            "display": "2 tbsp chopped fresh parsley",
+            "optional": false,
+            "quantity": 2,
+            "preparation_note": "chopped"
+          },
+          {
+            "name": "salt",
+            "unit": null,
+            "group": null,
+            "display": "Pinch of salt",
+            "optional": false,
+            "quantity": null,
+            "preparation_note": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "tsebhi-derho-eritrea",
+      "before": {
+        "ingredients": [
+          {
+            "name": "Chicken",
+            "unit": "piece",
+            "group": null,
+            "display": "chicken",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "Berbere",
+            "unit": null,
+            "group": null,
+            "display": "berbere",
+            "optional": false,
+            "quantity": null,
+            "preparation_note": null
+          },
+          {
+            "name": "tomato",
+            "unit": "piece",
+            "group": null,
+            "display": "tomatoes",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "Onion",
+            "unit": "piece",
+            "group": null,
+            "display": "onions",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "Garlic",
+            "unit": "piece",
+            "group": null,
+            "display": "garlic",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "Eggs",
+            "unit": "piece",
+            "group": null,
+            "display": "boiled eggs",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "salt",
+            "unit": "piece",
+            "group": null,
+            "display": "salt",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          }
+        ],
+        "history": "Tsebhi Derho is Eritrea's beloved chicken stew, similar to Ethiopian Doro Wat but with distinct Eritrean spicing. The dish features berbere spice and is traditionally served with injera. It represents the culinary traditions of the Tigrinya people and is central to holiday celebrations and special occasions."
+      },
+      "after": {
+        "ingredients": [
+          {
+            "name": "Chicken",
+            "unit": "piece",
+            "group": null,
+            "display": "chicken",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "Berbere",
+            "unit": null,
+            "group": null,
+            "display": "berbere",
+            "optional": false,
+            "quantity": null,
+            "preparation_note": null
+          },
+          {
+            "name": "tomato",
+            "unit": "piece",
+            "group": null,
+            "display": "tomatoes",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "Onion",
+            "unit": "piece",
+            "group": null,
+            "display": "onions",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "Garlic",
+            "unit": "piece",
+            "group": null,
+            "display": "garlic",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "Eggs",
+            "unit": "piece",
+            "group": null,
+            "display": "boiled eggs",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "salt",
+            "unit": "piece",
+            "group": null,
+            "display": "salt",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "Niter Kibbeh",
+            "unit": "tbsp",
+            "group": null,
+            "display": "3 tbsp niter kibbeh (spiced clarified butter)",
+            "optional": false,
+            "quantity": 3,
+            "preparation_note": null
+          },
+          {
+            "name": "Ginger",
+            "unit": "tbsp",
+            "group": null,
+            "display": "1 tbsp grated fresh ginger",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": "grated"
+          },
+          {
+            "name": "tomato paste",
+            "unit": "tbsp",
+            "group": null,
+            "display": "2 tbsp tomato paste",
+            "optional": false,
+            "quantity": 2,
+            "preparation_note": null
+          },
+          {
+            "name": "Water",
+            "unit": "cup",
+            "group": null,
+            "display": "2 cups water or chicken stock",
+            "optional": false,
+            "quantity": 2,
+            "preparation_note": null
+          }
+        ],
+        "history": "Tsebhi Derho is Eritrea's beloved chicken stew, similar to Ethiopian Doro Wat but with distinct Eritrean spicing. The dish features berbere spice and is traditionally served with injera. It represents the culinary traditions of the Tigrinya people and is central to holiday celebrations and special occasions.\n\nDorho Tsebhi, a rich chicken stew, is a cornerstone of Eritrean cuisine. Its origins are deeply intertwined with the culinary traditions of the Eritrean Highlands, particularly among the Tigrinya people. The use of berbere, a complex spice blend, is central to its identity and reflects ancient trade routes that brought diverse spices to the Horn of Africa. While chicken is a significant ingredient, the broader 'tsebhi' category refers to a stew, with dorho specifically meaning chicken. The evolution of this dish is linked to the availability of ingredients and the adaptation of cooking techniques over centuries, remaining a staple that represents both continuity and the influence of regional interactions."
+      }
+    },
+    {
+      "slug": "ifisashi-zambia",
+      "before": {
+        "ingredients": [
+          {
+            "name": "mixed greens",
+            "unit": "g",
+            "group": null,
+            "display": "500g Mixed greens (rape, pumpkin leaves)",
+            "optional": false,
+            "quantity": 500,
+            "preparation_note": "rape, pumpkin leaves"
+          },
+          {
+            "name": "Groundnut",
+            "unit": "piece",
+            "group": null,
+            "display": "Peanut butter",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "tomato",
+            "unit": "piece",
+            "group": null,
+            "display": "Tomatoes",
+            "optional": false,
+            "quantity": 3,
+            "preparation_note": "diced"
+          },
+          {
+            "name": "Onion",
+            "unit": "piece",
+            "group": null,
+            "display": "Onion",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": "chopped"
+          },
+          {
+            "name": "salt",
+            "unit": "piece",
+            "group": null,
+            "display": "Salt",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "Water",
+            "unit": "piece",
+            "group": null,
+            "display": "Water",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "Peanut Butter",
+            "unit": "cup",
+            "group": null,
+            "display": "1/2 cup Peanut butter",
+            "optional": false,
+            "quantity": 0.5,
+            "preparation_note": null
+          },
+          {
+            "name": "Tomatoes",
+            "unit": null,
+            "group": null,
+            "display": "3 Tomatoes",
+            "optional": false,
+            "quantity": 3,
+            "preparation_note": null
+          },
+          {
+            "name": "to taste salt",
+            "unit": null,
+            "group": null,
+            "display": "to taste Salt",
+            "optional": false,
+            "quantity": null,
+            "preparation_note": null
+          }
+        ],
+        "history": "Ifisashi is one of Zambia's most beloved dishes, showcasing the country's love of peanut-based sauces. It is often made during the rainy season when leafy greens are abundant."
+      },
+      "after": {
+        "ingredients": [
+          {
+            "name": "mixed greens",
+            "unit": "g",
+            "group": null,
+            "display": "500g Mixed greens (rape, pumpkin leaves)",
+            "optional": false,
+            "quantity": 500,
+            "preparation_note": "rape, pumpkin leaves"
+          },
+          {
+            "name": "Peanut Butter",
+            "unit": "cup",
+            "group": null,
+            "display": "1/2 cup peanut butter (or ground roasted groundnuts)",
+            "optional": false,
+            "quantity": 0.5,
+            "preparation_note": null
+          },
+          {
+            "name": "tomato",
+            "unit": "piece",
+            "group": null,
+            "display": "3 tomatoes, diced",
+            "optional": false,
+            "quantity": 3,
+            "preparation_note": "diced"
+          },
+          {
+            "name": "Onion",
+            "unit": "piece",
+            "group": null,
+            "display": "1 onion, chopped",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": "chopped"
+          },
+          {
+            "name": "Water",
+            "unit": "cup",
+            "group": null,
+            "display": "1 cup water",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "salt",
+            "unit": null,
+            "group": null,
+            "display": "Salt, to taste",
+            "optional": false,
+            "quantity": null,
+            "preparation_note": null
+          }
+        ],
+        "history": "Ifisashi is one of Zambia's most beloved dishes, showcasing the country's love of peanut-based sauces. It is often made during the rainy season when leafy greens are abundant.\n\nIfisashi is a traditional Zambian dish with deep roots in the staple food culture of the country, particularly among the Bemba people and other ethnic groups across the Northern, Luapula, and Copperbelt provinces. Its preparation reflects a history of relying on locally available ingredients, particularly groundnuts and leafy greens. The dish's evolution is tied to the agricultural cycles and the availability of groundnuts, which were historically cultivated as a significant cash crop and food source. While the specific greens used can vary by region and season, the core combination of groundnuts and vegetables has been a consistent feature of Zambian cuisine, providing a nutritious and satisfying meal, especially in rural areas where access to diverse food sources could be limited. The technique of making a rich, savory sauce from pounded or milled groundnuts is an ancient culinary practice in many parts of Central and Southern Africa."
+      }
+    },
+    {
+      "slug": "chakchouka-algeria",
+      "before": {
+        "ingredients": [
+          {
+            "name": "egg",
+            "unit": "piece",
+            "group": null,
+            "display": "Eggs",
+            "optional": false,
+            "quantity": 6,
+            "preparation_note": null
+          },
+          {
+            "name": "tomato",
+            "unit": "piece",
+            "group": null,
+            "display": "Tomatoes",
+            "optional": false,
+            "quantity": 6,
+            "preparation_note": "diced"
+          },
+          {
+            "name": "bell pepper",
+            "unit": "piece",
+            "group": null,
+            "display": "Bell peppers",
+            "optional": false,
+            "quantity": 2,
+            "preparation_note": "diced"
+          },
+          {
+            "name": "Onion",
+            "unit": "piece",
+            "group": null,
+            "display": "Onion",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": "diced"
+          },
+          {
+            "name": "Garlic",
+            "unit": "piece",
+            "group": null,
+            "display": "Garlic",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "harissa",
+            "unit": "piece",
+            "group": null,
+            "display": "Harissa",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "Cumin",
+            "unit": "piece",
+            "group": null,
+            "display": "Cumin",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "paprika",
+            "unit": "piece",
+            "group": null,
+            "display": "Paprika",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "olive oil",
+            "unit": "piece",
+            "group": null,
+            "display": "Olive oil",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "salt",
+            "unit": "piece",
+            "group": null,
+            "display": "Salt",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "Eggs",
+            "unit": null,
+            "group": null,
+            "display": "6 Eggs",
+            "optional": false,
+            "quantity": 6,
+            "preparation_note": null
+          },
+          {
+            "name": "Tomatoes",
+            "unit": null,
+            "group": null,
+            "display": "6 Tomatoes",
+            "optional": false,
+            "quantity": 6,
+            "preparation_note": null
+          },
+          {
+            "name": "to taste salt",
+            "unit": null,
+            "group": null,
+            "display": "to taste Salt",
+            "optional": false,
+            "quantity": null,
+            "preparation_note": null
+          }
+        ]
+      },
+      "after": {
+        "ingredients": [
+          {
+            "name": "egg",
+            "unit": "piece",
+            "group": null,
+            "display": "Eggs",
+            "optional": false,
+            "quantity": 6,
+            "preparation_note": null
+          },
+          {
+            "name": "tomato",
+            "unit": "piece",
+            "group": null,
+            "display": "Tomatoes",
+            "optional": false,
+            "quantity": 6,
+            "preparation_note": "diced"
+          },
+          {
+            "name": "bell pepper",
+            "unit": "piece",
+            "group": null,
+            "display": "Bell peppers",
+            "optional": false,
+            "quantity": 2,
+            "preparation_note": "diced"
+          },
+          {
+            "name": "Onion",
+            "unit": "piece",
+            "group": null,
+            "display": "Onion",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": "diced"
+          },
+          {
+            "name": "Garlic",
+            "unit": "piece",
+            "group": null,
+            "display": "Garlic",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "harissa",
+            "unit": "piece",
+            "group": null,
+            "display": "Harissa",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "Cumin",
+            "unit": "piece",
+            "group": null,
+            "display": "Cumin",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "paprika",
+            "unit": "piece",
+            "group": null,
+            "display": "Paprika",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "olive oil",
+            "unit": "piece",
+            "group": null,
+            "display": "Olive oil",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "salt",
+            "unit": "piece",
+            "group": null,
+            "display": "Salt",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          }
+        ]
+      }
+    },
+    {
+      "slug": "sambusa",
+      "before": {
+        "ingredients": [
+          {
+            "name": "Beef",
+            "unit": "piece",
+            "group": null,
+            "display": "Ground beef",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "Onion",
+            "unit": "piece",
+            "group": null,
+            "display": "Onions",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "Cumin",
+            "unit": "piece",
+            "group": null,
+            "display": "Cumin",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "Cilantro",
+            "unit": "piece",
+            "group": null,
+            "display": "Cilantro",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "ground beef",
+            "unit": "lb",
+            "group": null,
+            "display": "1 lb Ground beef",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          }
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "instruction": "Cook beef with spices"
+          },
+          {
+            "step": 2,
+            "instruction": "Let cool"
+          },
+          {
+            "step": 3,
+            "instruction": "Place filling in wrapper corner"
+          },
+          {
+            "step": 4,
+            "instruction": "Fold into triangle"
+          },
+          {
+            "step": 5,
+            "instruction": "Fry until golden"
+          }
+        ]
+      },
+      "after": {
+        "ingredients": [
+          {
+            "name": "ground beef",
+            "unit": "lb",
+            "group": null,
+            "display": "1 lb ground beef (or lamb)",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "Onion",
+            "unit": "piece",
+            "group": null,
+            "display": "2 onions, finely chopped",
+            "optional": false,
+            "quantity": 2,
+            "preparation_note": "finely chopped"
+          },
+          {
+            "name": "Cumin",
+            "unit": "tsp",
+            "group": null,
+            "display": "1 tsp ground cumin",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "coriander",
+            "unit": "tsp",
+            "group": null,
+            "display": "1 tsp ground coriander",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "Cilantro",
+            "unit": "bunch",
+            "group": null,
+            "display": "1 small bunch cilantro, chopped",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": "chopped"
+          },
+          {
+            "name": "salt",
+            "unit": null,
+            "group": null,
+            "display": "Salt and black pepper, to taste",
+            "optional": false,
+            "quantity": null,
+            "preparation_note": null
+          },
+          {
+            "name": "sambusa wrappers",
+            "unit": "piece",
+            "group": null,
+            "display": "20 sambusa wrappers, or spring roll or phyllo sheets cut into strips",
+            "optional": false,
+            "quantity": 20,
+            "preparation_note": null
+          },
+          {
+            "name": "flour",
+            "unit": "tbsp",
+            "group": null,
+            "display": "1 tbsp flour mixed with 1 tbsp water, to seal",
+            "optional": false,
+            "quantity": 1,
+            "preparation_note": null
+          },
+          {
+            "name": "oil",
+            "unit": null,
+            "group": null,
+            "display": "Oil, for deep frying",
+            "optional": false,
+            "quantity": null,
+            "preparation_note": null
+          }
+        ],
+        "steps": [
+          {
+            "step": 1,
+            "instruction": "Brown the ground beef with the onion, cumin, coriander, salt, and pepper over medium heat until cooked through and dry, 10–12 minutes. Stir in the cilantro."
+          },
+          {
+            "step": 2,
+            "instruction": "Spread the filling on a tray and let it cool completely so it does not tear the wrappers."
+          },
+          {
+            "step": 3,
+            "instruction": "Place a spoonful of filling at one corner of a wrapper strip."
+          },
+          {
+            "step": 4,
+            "instruction": "Fold the strip over itself into a tight triangle all the way to the end, then seal the edge with the flour paste."
+          },
+          {
+            "step": 5,
+            "instruction": "Deep-fry at 175°C (350°F) until golden and crisp, 3–4 minutes, then drain on paper towels."
+          }
+        ]
+      }
+    },
+    {
+      "slug": "sayadeya-rice",
+      "before": {
+        "ingredients": [
+          {
+            "name": "medium-grain rice",
+            "text": "1.5 cups medium-grain rice",
+            "unit": "cups",
+            "notes": "",
+            "amount": "1.5"
+          },
+          {
+            "name": "yellow onion",
+            "text": "1 large yellow onion",
+            "unit": "large",
+            "notes": "",
+            "amount": "1"
+          },
+          {
+            "name": "tomato paste",
+            "text": "0.25 cup tomato paste",
+            "unit": "cup",
+            "notes": "",
+            "amount": "0.25"
+          },
+          {
+            "name": "ground cumin",
+            "text": "2 teaspoons ground cumin",
+            "unit": "teaspoons",
+            "notes": "",
+            "amount": "2"
+          }
+        ],
+        "steps": [
+          "Cook diced onions in oil until dark brown, add tomato paste and spices.",
+          "Stir in rice, water, tomato, and hot pepper halves; boil, cover, and simmer until absorbed."
+        ]
+      },
+      "after": {
+        "ingredients": [
+          {
+            "name": "medium-grain rice",
+            "text": "1.5 cups medium-grain rice",
+            "unit": "cups",
+            "notes": "",
+            "amount": "1.5"
+          },
+          {
+            "name": "yellow onion",
+            "text": "1 large yellow onion",
+            "unit": "large",
+            "notes": "",
+            "amount": "1"
+          },
+          {
+            "name": "tomato paste",
+            "text": "0.25 cup tomato paste",
+            "unit": "cup",
+            "notes": "",
+            "amount": "0.25"
+          },
+          {
+            "name": "ground cumin",
+            "text": "2 teaspoons ground cumin",
+            "unit": "teaspoons",
+            "notes": "",
+            "amount": "2"
+          },
+          {
+            "name": "vegetable oil",
+            "text": "3 tbsp vegetable oil",
+            "unit": "tbsp",
+            "notes": "",
+            "amount": "3"
+          },
+          {
+            "name": "ground black pepper",
+            "text": "1/2 tsp ground black pepper",
+            "unit": "tsp",
+            "notes": "",
+            "amount": "0.5"
+          },
+          {
+            "name": "ground cardamom",
+            "text": "1/2 tsp ground cardamom",
+            "unit": "tsp",
+            "notes": "",
+            "amount": "0.5"
+          },
+          {
+            "name": "tomato",
+            "text": "1 tomato, halved",
+            "unit": "",
+            "notes": "halved",
+            "amount": "1"
+          },
+          {
+            "name": "hot green pepper",
+            "text": "2 hot green peppers, halved",
+            "unit": "",
+            "notes": "halved",
+            "amount": "2"
+          },
+          {
+            "name": "water",
+            "text": "2.25 cups water or fish stock",
+            "unit": "cups",
+            "notes": "",
+            "amount": "2.25"
+          },
+          {
+            "name": "salt",
+            "text": "1 tsp salt",
+            "unit": "tsp",
+            "notes": "",
+            "amount": "1"
+          }
+        ],
+        "steps": [
+          "Rinse the rice until the water runs clear, then drain.",
+          "Heat the oil in a heavy pot and cook the diced onion over medium heat, stirring often, until very dark brown but not burnt, 15–20 minutes.",
+          "Stir in the tomato paste, cumin, black pepper, cardamom, and salt and cook for 1 minute.",
+          "Add the rice and stir to coat, then pour in the water or fish stock and add the tomato and hot pepper halves. Bring to a boil.",
+          "Cover, reduce the heat to low, and simmer until the liquid is absorbed and the rice is tender, about 20 minutes. Rest 5 minutes, fluff, and serve with fried or baked fish."
+        ]
+      }
+    },
+    {
+      "slug": "sambusa-so",
+      "before": {
+        "status": "published",
+        "noindex": false
+      },
+      "after": {
+        "status": "draft",
+        "noindex": true
+      }
+    },
+    {
+      "slug": "dorho-tsebhi-eritrea",
+      "before": {
+        "status": "published",
+        "noindex": false
+      },
+      "after": {
+        "status": "draft",
+        "noindex": true
+      }
+    },
+    {
+      "slug": "nyembwe-gabonais-palm-chicken",
+      "before": {
+        "status": "published",
+        "noindex": false
+      },
+      "after": {
+        "status": "draft",
+        "noindex": true
+      }
+    },
+    {
+      "slug": "ifisashi-zambian-greens-peanut",
+      "before": {
+        "status": "published",
+        "noindex": false
+      },
+      "after": {
+        "status": "draft",
+        "noindex": true
+      }
+    },
+    {
+      "slug": "emahewu-emaswati-eswatini",
+      "before": {
+        "status": "published",
+        "noindex": false
+      },
+      "after": {
+        "status": "draft",
+        "noindex": true
+      }
+    },
+    {
+      "slug": "shiro-wot-ethiopia",
+      "before": {
+        "status": "published",
+        "noindex": false
+      },
+      "after": {
+        "status": "draft",
+        "noindex": true
+      }
+    },
+    {
+      "slug": "sukuma-wiki-ke",
+      "before": {
+        "status": "published",
+        "noindex": false
+      },
+      "after": {
+        "status": "draft",
+        "noindex": true
+      }
+    },
+    {
+      "slug": "mahshi-kromb",
+      "before": {
+        "status": "published",
+        "noindex": false
+      },
+      "after": {
+        "status": "draft",
+        "noindex": true
+      }
+    }
+  ]
+}

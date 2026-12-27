@@ -54,7 +54,7 @@ export const COUNTRY_GUIDES: Record<string, CountryGuide> = {
     startHere: [
       { name: "Injera", slug: "injera" },
       { name: "Doro wat", slug: "doro-wat-ethiopia" },
-      { name: "Shiro wot", slug: "shiro-wot-ethiopia" },
+      { name: "Shiro wat", slug: "shiro-wat-ethiopia" },
     ],
     shopAbroad:
       "Look for teff flour (or a teff blend), berbere, niter kibbeh or clarified butter, and dried chickpea flour for shiro. Mitmita and korerima are worth seeking for authentic heat.",

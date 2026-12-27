@@ -28,6 +28,13 @@ export const HUB_SEO_CONTENT = {
           { href: "/countries", label: "Recipes by country" },
           { href: "/coverage", label: "Verify coverage ledger" },
           { href: "/cuisine-map", label: "Cuisine map of Africa" },
+          { href: "/east-african-recipes", label: "East African recipes" },
+          { href: "/sahel-recipes", label: "Sahel recipes" },
+          { href: "/african-street-food", label: "African street food" },
+          { href: "/african-breakfast-recipes", label: "African breakfast recipes" },
+          { href: "/african-drinks", label: "African drinks" },
+          { href: "/academy", label: "Cooking Academy" },
+          { href: "/cooking-companion", label: "Cooking companion" },
         ],
       },
       {

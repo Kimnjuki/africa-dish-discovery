@@ -18,6 +18,7 @@ import { resolveRecipeTimes, toIsoDuration } from "../src/lib/recipeSchemaTimes.
 import { buildRecipeVideoObject } from "../src/lib/recipeSchemaVideo.mjs";
 import { getHubSeoContent } from "../src/lib/hubSeoContent.mjs";
 import { SEO_PILLARS } from "../src/lib/seoPillars.mjs";
+import { countryRecipePillar, countryRegionHubs } from "../src/lib/countryRecipePillars.mjs";
 import { COMPARISON_GUIDES } from "../src/lib/comparisonGuides.mjs";
 import {
   buildDishRecipeIndexes,
@@ -30,7 +31,10 @@ import {
   countryDisplayName,
   INDEXABLE_AFRICAN_COUNTRY_SLUGS,
 } from "../src/lib/countryCanonical.mjs";
-import { SOFT404_PATH_REDIRECTS } from "../src/lib/soft404PathRedirects.mjs";
+import {
+  SOFT404_HARD_NOT_FOUND,
+  SOFT404_PATH_REDIRECTS,
+} from "../src/lib/soft404PathRedirects.mjs";
 import { getCountryGuide } from "../src/data/countryGuides.mjs";
 import { collectAlternateNames } from "../src/lib/localDishNames.mjs";
 import {
@@ -41,7 +45,7 @@ import {
 } from "../src/lib/recipeSchemaPolicy.mjs";
 import { HUB_META, HOME_DESCRIPTION } from "../src/lib/hubMeta.mjs";
 import { collectionSeoDescription } from "../src/lib/collectionSeo.mjs";
-import { recipeSeoDescription } from "../src/lib/seoDescription.mjs";
+import { clipSeoDescription, recipeSeoDescription } from "../src/lib/seoDescription.mjs";
 
 /** Soft-404 / encyclopedia dish paths that must never ship as indexable 200 shells. */
 const SOFT404_DISH_TO_RECIPE = new Map(
@@ -50,6 +54,14 @@ const SOFT404_DISH_TO_RECIPE = new Map(
     to,
   ])
 );
+const HARD_NOT_FOUND_RECIPE_SLUGS = new Set(
+  SOFT404_HARD_NOT_FOUND.filter((p) => p.startsWith("/recipe/")).map((p) =>
+    p.slice("/recipe/".length).replace(/\/$/, "")
+  )
+);
+const SEO_DATE = new Date().toISOString().slice(0, 10);
+/** @type {Map<string, { href: string, label: string }[]>} */
+const pillarFeaturedRecipeLinks = new Map();
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = resolve(__dirname, "..");
@@ -110,14 +122,51 @@ function listItemText(item) {
   ).trim();
   if (stepish) return stepish;
 
+  // Prefer the stored cook line. Parser placeholders such as "1 piece Onion"
+  // hide quantities that already live on display/raw_text.
+  const display = String(item.display || item.display_text || item.raw_text || "").trim();
+  if (display) return display;
+
   // Ingredient shapes: { item|name|ingredient, quantity|amount, unit }
   const qty = item.quantity ?? item.amount;
   const unit = item.unit ? ` ${item.unit}` : "";
   const name = String(item.name || item.ingredient || item.item || "").trim();
   if (qty != null && String(qty).trim() && name) {
-    return `${String(qty).trim()}${unit} ${name}`.trim();
+    const unitNorm = String(item.unit || "").trim().toLowerCase();
+    const qtyNorm = String(qty).trim();
+    if ((unitNorm === "piece" || unitNorm === "pieces" || unitNorm === "unit") && (qtyNorm === "1" || qtyNorm === "1.0")) {
+      return name;
+    }
+    return `${qtyNorm}${unit} ${name}`.trim();
   }
   return name;
+}
+
+function formatCookMinutes(mins) {
+  const n = Number(mins);
+  if (!Number.isFinite(n) || n <= 0) return "";
+  if (n >= 1440) {
+    const days = n / 1440;
+    const label = Number.isInteger(days) ? String(days) : days.toFixed(1).replace(/\.0$/, "");
+    return `${label} day${days === 1 ? "" : "s"}`;
+  }
+  if (n >= 90) {
+    const hours = n / 60;
+    const label = Number.isInteger(hours) ? String(hours) : hours.toFixed(1).replace(/\.0$/, "");
+    return `${label} hour${hours === 1 ? "" : "s"}`;
+  }
+  return `${n} min`;
+}
+
+function stripKeywords(html) {
+  return html.replace(/\s*<meta\s+name="keywords"\s+content="[^"]*"\s*\/?>/i, "");
+}
+
+function injectJsonLd(html, data) {
+  return html.replace(
+    "</head>",
+    `<script type="application/ld+json">${JSON.stringify(data)}</script>\n</head>`
+  );
 }
 
 function asList(value) {
@@ -238,7 +287,7 @@ async function fetchAfricanRecipes() {
   while (true) {
     const res = await fetch(
       // Native/local names live on dishes — embed so prerender titles + schema get alternateName.
-      `${url}/rest/v1/recipes?select=id,slug,name,dish_id,summary,brief_description,country,image_url,prep_time,prep_time_minutes,cook_time,cook_time_minutes,servings,ingredients,steps,cuisine_type,category,calories,protein,carbs,fats,tags,dietary_tags,occasion_tags,updated_at,created_at,is_african,continent,status,noindex,dishes(original_name_native,phonetic_spelling,primary_tribe_ethnicity)&or=(is_african.eq.true,continent.eq.Africa)&slug=not.is.null&status=eq.published&noindex=eq.false&order=slug.asc&offset=${from}&limit=${pageSize}`,
+      `${url}/rest/v1/recipes?select=id,slug,name,dish_id,summary,brief_description,history,difficulty,safety_notes,country,image_url,prep_time,prep_time_minutes,cook_time,cook_time_minutes,servings,ingredients,steps,cuisine_type,category,calories,protein,carbs,fats,tags,dietary_tags,occasion_tags,updated_at,created_at,is_african,continent,status,noindex,content_rights_status,dishes(original_name_native,phonetic_spelling,primary_tribe_ethnicity)&or=(is_african.eq.true,continent.eq.Africa)&slug=not.is.null&status=eq.published&noindex=eq.false&order=slug.asc&offset=${from}&limit=${pageSize}`,
       {
         headers: {
           apikey: key,
@@ -323,7 +372,7 @@ async function fetchPublishedBlogPosts() {
   const rows = [];
   while (true) {
     const res = await fetch(
-      `${url}/rest/v1/blog_posts?select=slug,title,excerpt&is_published=eq.true&slug=not.is.null&order=slug.asc&offset=${from}&limit=${pageSize}`,
+      `${url}/rest/v1/blog_posts?select=slug,title,excerpt,content,published_at,updated_at,image_url,author_name&is_published=eq.true&slug=not.is.null&order=slug.asc&offset=${from}&limit=${pageSize}`,
       {
         headers: {
           apikey: key,
@@ -408,11 +457,7 @@ ${end}`;
 }
 
 function clipMeta(text, max = 155) {
-  const clean = stripHtml(text);
-  if (clean.length <= max) return clean;
-  const sliced = clean.slice(0, max - 1);
-  const cut = Math.max(sliced.lastIndexOf(". "), sliced.lastIndexOf(" "));
-  return `${(cut > 60 ? sliced.slice(0, cut) : sliced).trim()}…`;
+  return clipSeoDescription(stripHtml(text), max);
 }
 
 function dishJoin(recipe) {
@@ -436,7 +481,7 @@ function withLocalNames(recipe) {
   };
 }
 
-function injectMeta(html, recipeRaw, rating = null) {
+function injectMeta(html, recipeRaw, rating = null, relatedRecipes = []) {
   const recipe = withLocalNames(recipeRaw);
   const localName = Array.isArray(recipe.local_names) ? recipe.local_names[0] : "";
   const seo = resolveRecipeSeo({
@@ -450,17 +495,13 @@ function injectMeta(html, recipeRaw, rating = null) {
   });
   const title = clipMeta(seo.title, 60);
   const description = clipMeta(
-    recipeSeoDescription({
-      name: recipe.name,
-      country: recipe.country,
-      summary: seo.overridden
-        ? seo.description
-        : recipe.summary ||
-          recipe.brief_description ||
-          `Authentic ${recipe.country || "African"} recipe for ${recipe.name}${
-            localName ? ` (${localName})` : ""
-          }. Ingredients, steps, and cultural context on LadhaQuest.`,
-    })
+    seo.overridden
+      ? seo.description
+      : recipeSeoDescription({
+          name: recipe.name,
+          country: recipe.country,
+          summary: recipe.summary || recipe.brief_description || "",
+        })
   );
   // Always self-canonical the ASCII/alias winner — never bake loser slugs into shells
   // (GSC: "Duplicate, Google chose different canonical than user").
@@ -586,10 +627,20 @@ function injectMeta(html, recipeRaw, rating = null) {
     ${
       times.prep || times.cook
         ? `<p><strong>Time:</strong> ${
-            times.prep ? `${times.prep} min prep` : ""
+            times.prep ? `${escapeHtml(formatCookMinutes(times.prep))} prep` : ""
           }${times.prep && times.cook ? " · " : ""}${
-            times.cook != null ? `${times.cook} min cook` : ""
+            times.cook != null ? `${escapeHtml(formatCookMinutes(times.cook))} cook` : ""
           }${recipe.servings ? ` · ${escapeHtml(String(recipe.servings))} servings` : ""}</p>`
+        : ""
+    }
+    ${
+      recipe.brief_description && recipe.brief_description !== description
+        ? `<p>${escapeHtml(recipe.brief_description)}</p>`
+        : ""
+    }
+    ${
+      recipe.history
+        ? `<h2>Cultural context</h2><p>${escapeHtml(stripHtml(recipe.history))}</p>`
         : ""
     }
     ${nutritionBlock}
@@ -605,8 +656,33 @@ function injectMeta(html, recipeRaw, rating = null) {
         ? steps.map((s, i) => `<li id="step${i + 1}">${escapeHtml(s)}</li>`).join("")
         : "<li>Open the full recipe for step-by-step instructions.</li>"
     }</ol>
+    ${
+      recipe.safety_notes
+        ? `<h2>Kitchen notes</h2><p>${escapeHtml(stripHtml(recipe.safety_notes))}</p>`
+        : ""
+    }
     ${faqBlock}
     ${linkBlock}
+    <h2>Keep cooking</h2>
+    <ul>
+      ${
+        countryHubSlug(recipe.country)
+          ? `<li><a href="/country/${escapeHtml(countryHubSlug(recipe.country))}">${escapeHtml(
+              recipe.country || "African"
+            )} recipes</a></li>`
+          : ""
+      }
+      <li><a href="/recipe-index">Full recipe index</a></li>
+      <li><a href="/collections">Recipe collections</a></li>
+      <li><a href="/academy">Cooking Academy</a></li>
+      ${relatedRecipes
+        .slice(0, 6)
+        .map(
+          (r) =>
+            `<li><a href="/recipe/${escapeHtml(r.slug)}">${escapeHtml(r.name)}</a></li>`
+        )
+        .join("")}
+    </ul>
     ${dishLink}
     <p><a href="${canonical}">View full interactive recipe on LadhaQuest</a></p>
   `;
@@ -617,7 +693,7 @@ function injectMeta(html, recipeRaw, rating = null) {
           </article>
         </main>`;
 
-  let out = html;
+  let out = stripKeywords(html);
   out = out.replace(/<title>[^<]*<\/title>/i, `<title>${escapeHtml(title)}</title>`);
   out = out.replace(
     /<meta\s+name="description"\s+content="[^"]*"\s*\/?>/i,
@@ -693,13 +769,32 @@ function injectMeta(html, recipeRaw, rating = null) {
   return out;
 }
 
+function sleepMs(ms) {
+  Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, ms);
+}
+
+function writeFileRetry(file, contents) {
+  mkdirSync(dirname(file), { recursive: true });
+  let lastErr;
+  for (let i = 0; i < 8; i++) {
+    try {
+      writeFileSync(file, contents);
+      return;
+    } catch (err) {
+      lastErr = err;
+      sleepMs(80 * (i + 1));
+    }
+  }
+  throw lastErr;
+}
+
 function publishHtml(urlPath, html) {
   const rel = urlPath.replace(/^\/+|\/+$/g, "");
   if (!rel || rel.includes("..")) return;
   for (const rootDir of [distDir, publicDir]) {
     const dir = resolve(rootDir, rel);
     mkdirSync(dir, { recursive: true });
-    writeFileSync(resolve(dir, "index.html"), html);
+    writeFileRetry(resolve(dir, "index.html"), html);
   }
 }
 
@@ -722,6 +817,15 @@ const SEO_SHELL_HEADER = `<header>
               <li><a href="/guides">Cooking guides</a></li>
               <li><a href="/tanzanian-recipes">Tanzanian recipes</a></li>
               <li><a href="/zambian-recipes">Zambian recipes</a></li>
+              <li><a href="/east-african-recipes">East African recipes</a></li>
+              <li><a href="/central-african-recipes">Central African recipes</a></li>
+              <li><a href="/sahel-recipes">Sahel recipes</a></li>
+              <li><a href="/north-african-recipes">North African recipes</a></li>
+              <li><a href="/african-breakfast-recipes">African breakfast recipes</a></li>
+              <li><a href="/african-street-food">African street food</a></li>
+              <li><a href="/african-drinks">African drinks</a></li>
+              <li><a href="/academy">Cooking Academy</a></li>
+              <li><a href="/cooking-companion">Cooking companion</a></li>
               <li><a href="/about">About</a></li>
               <li><a href="/contact">Contact</a></li>
             </ul>
@@ -745,6 +849,11 @@ function exploreListHtml(canonical) {
             <li><a href="/guides">Cooking guides</a></li>
             <li><a href="/tanzanian-recipes">Tanzanian recipes</a></li>
             <li><a href="/zambian-recipes">Zambian recipes</a></li>
+            <li><a href="/east-african-recipes">East African recipes</a></li>
+            <li><a href="/sahel-recipes">Sahel recipes</a></li>
+            <li><a href="/african-street-food">African street food</a></li>
+            <li><a href="/academy">Cooking Academy</a></li>
+            <li><a href="/cooking-companion">Cooking companion</a></li>
             <li><a href="${canonical}">Canonical page</a></li>
           </ul>`;
 }
@@ -772,7 +881,56 @@ function comparisonTableHtml(table) {
   return `<table>${caption}<thead><tr>${head}</tr></thead><tbody>${body}</tbody></table>`;
 }
 
-function richGuideMain({ h1, intro, directAnswer, sections, faqs, links, canonical, table }) {
+function featuredRecipeLinksForPillar(pillar, catalog, countries) {
+  const bySlug = new Map();
+  for (const rec of catalog) {
+    bySlug.set(rec.slug, rec);
+    bySlug.set(canonicalRecipeSlug(rec.slug), rec);
+  }
+  const links = [];
+  const seen = new Set();
+  const add = (slug, name) => {
+    const publicSlug = canonicalRecipeSlug(slug);
+    if (!publicSlug || seen.has(publicSlug) || HARD_NOT_FOUND_RECIPE_SLUGS.has(publicSlug)) return;
+    seen.add(publicSlug);
+    links.push({ href: `/recipe/${publicSlug}`, label: name || publicSlug });
+  };
+  for (const slug of pillar.featuredSlugs || []) {
+    const rec = bySlug.get(slug) || bySlug.get(canonicalRecipeSlug(slug));
+    if (rec) add(rec.slug, rec.name);
+  }
+  if (links.length < 8) {
+    const countryKeys = [
+      ...(pillar.countrySlug ? [pillar.countrySlug] : []),
+      ...(pillar.countrySlugs || []),
+    ];
+    for (const countryKey of countryKeys) {
+      const bucket = countries.get(countryKey);
+      for (const rec of bucket?.recipes || []) {
+        add(rec.slug, rec.name);
+        if (links.length >= 12) return links;
+      }
+    }
+  }
+  return links;
+}
+
+function countryExploreHubLinks(countrySlug) {
+  const links = [];
+  const seen = new Set();
+  const add = (href, label) => {
+    const canonical = canonicalizeInternalHref(href) || href;
+    if (!canonical || seen.has(canonical)) return;
+    seen.add(canonical);
+    links.push({ href: canonical, label });
+  };
+  const pillar = countryRecipePillar(countrySlug);
+  if (pillar) add(pillar.path, pillar.label);
+  for (const hub of countryRegionHubs(countrySlug)) add(hub.path, hub.label);
+  return links;
+}
+
+function richGuideMain({ h1, intro, directAnswer, sections, faqs, links, canonical, table, recipeLinks }) {
   const sectionHtml = (sections || [])
     .map((section) => {
       const h2 = section.heading ? `<h2>${escapeHtml(section.heading)}</h2>` : "";
@@ -791,6 +949,12 @@ function richGuideMain({ h1, intro, directAnswer, sections, faqs, links, canonic
             )
             .join("")}</dl>`
       : "";
+  const recipeHtml =
+    recipeLinks && recipeLinks.length
+      ? `<h2>Featured recipes</h2><ul>${recipeLinks
+          .map((l) => `<li><a href="${escapeHtml(canonicalizeInternalHref(l.href))}">${escapeHtml(l.label)}</a></li>`)
+          .join("")}</ul>`
+      : "";
   const linkHtml =
     links && links.length
       ? `<h2>Explore related pages</h2><ul>${links
@@ -804,6 +968,7 @@ function richGuideMain({ h1, intro, directAnswer, sections, faqs, links, canonic
           ${intro ? `<p>${escapeHtml(intro)}</p>` : ""}
           ${sectionHtml}
           ${faqHtml}
+          ${recipeHtml}
           ${linkHtml}
         </main>`;
 }
@@ -825,6 +990,7 @@ function hubMainHtml(path, { h1, description, canonical }) {
         ...(pillar.relatedCountries || []),
         ...(pillar.relatedPillars || []),
       ],
+      recipeLinks: pillarFeaturedRecipeLinks.get(key) || [],
       canonical,
     });
   }
@@ -889,26 +1055,30 @@ function hubMainHtml(path, { h1, description, canonical }) {
 
 /** Inject crawlable body even when vite dist shipped an empty #root. */
 function injectSeoMain(html, mainHtml) {
-  if (/<main>[\s\S]*?<\/main>/i.test(html)) {
-    return html.replace(/<main>[\s\S]*?<\/main>/i, mainHtml);
+  let out = html;
+  if (/<div id="seo-shell">/i.test(out) && /<header>[\s\S]*?<\/header>/i.test(out)) {
+    out = out.replace(/<header>[\s\S]*?<\/header>/i, SEO_SHELL_HEADER);
+  }
+  if (/<main>[\s\S]*?<\/main>/i.test(out)) {
+    return out.replace(/<main>[\s\S]*?<\/main>/i, mainHtml);
   }
   const shell = `<div id="seo-shell">\n${SEO_SHELL_HEADER}\n${mainHtml}\n</div>`;
-  if (/<div id="seo-shell">/i.test(html)) {
-    return html.replace(
+  if (/<div id="seo-shell">/i.test(out)) {
+    return out.replace(
       /<div id="seo-shell">[\s\S]*?<\/div>\s*(?=<\/div>\s*<\/body>|<script)/i,
       shell
     );
   }
-  if (/<div id="root">\s*<\/div>/i.test(html)) {
-    return html.replace(/<div id="root">\s*<\/div>/i, `<div id="root">${shell}</div>`);
+  if (/<div id="root">\s*<\/div>/i.test(out)) {
+    return out.replace(/<div id="root">\s*<\/div>/i, `<div id="root">${shell}</div>`);
   }
-  if (/<div id="root">/i.test(html)) {
-    return html.replace(
+  if (/<div id="root">/i.test(out)) {
+    return out.replace(
       /<div id="root">[\s\S]*?<\/div>\s*(?=<script|<\/body>)/i,
       `<div id="root">${shell}</div>\n    `
     );
   }
-  return html.replace(/<\/body>/i, `${shell}\n</body>`);
+  return out.replace(/<\/body>/i, `${shell}\n</body>`);
 }
 
 function shellPage(html, { title, description, canonical, h1, path }) {
@@ -945,6 +1115,18 @@ function shellPage(html, { title, description, canonical, h1, path }) {
   out = out.replace(/<h1>[^<]*<\/h1>/i, `<h1>${escapeHtml(h1)}</h1>`);
   // Give hub/country/blog shells enough visible copy for non-JS crawlers (150+ words).
   out = injectSeoMain(out, hubMainHtml(path || "", { h1, description, canonical }));
+  if (path && path !== "/") {
+    out = stripKeywords(out);
+    out = injectJsonLd(out, {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      name: h1,
+      description,
+      url: canonical,
+      dateModified: SEO_DATE,
+      isPartOf: { "@type": "WebSite", name: "LadhaQuest", url: site },
+    });
+  }
   return out;
 }
 
@@ -1030,6 +1212,27 @@ function shellAtlasPage(html) {
   return out;
 }
 
+function markdownishToHtml(text) {
+  return String(text || "")
+    .split(/\n{2,}/)
+    .map((block) => {
+      const t = block.trim();
+      if (!t) return "";
+      if (t.startsWith("## ")) return `<h2>${escapeHtml(t.slice(3))}</h2>`;
+      const lines = t.split("\n").map((l) => l.trim()).filter(Boolean);
+      if (lines.length && lines.every((l) => l.startsWith("- "))) {
+        return `<ul>${lines.map((l) => `<li>${escapeHtml(l.slice(2))}</li>`).join("")}</ul>`;
+      }
+      if (lines.length && lines.every((l) => /^\d+\.\s/.test(l))) {
+        return `<ol>${lines
+          .map((l) => `<li>${escapeHtml(l.replace(/^\d+\.\s/, ""))}</li>`)
+          .join("")}</ol>`;
+      }
+      return `<p>${escapeHtml(t).replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")}</p>`;
+    })
+    .join("\n");
+}
+
 function readStaticBlog() {
   const path = resolve(root, "src/data/blogPosts.ts");
   if (!existsSync(path)) return [];
@@ -1037,11 +1240,227 @@ function readStaticBlog() {
   const titles = [...src.matchAll(/title:\s*"([^"]+)"/g)].map((m) => m[1]);
   const slugs = [...src.matchAll(/slug:\s*"([^"]+)"/g)].map((m) => m[1]);
   const excerpts = [...src.matchAll(/excerpt:\s*"([^"]+)"/g)].map((m) => m[1]);
+  const contents = [...src.matchAll(/content:\s*`([\s\S]*?)`/g)].map((m) => m[1]);
+  const published = [...src.matchAll(/publishedAt:\s*"([^"]+)"/g)].map((m) => m[1]);
+  const authors = [...src.matchAll(/author:\s*"([^"]+)"/g)].map((m) => m[1]);
   return slugs.map((slug, i) => ({
     slug,
     title: titles[i] || slug,
     excerpt: excerpts[i] || "",
+    content: contents[i] || excerpts[i] || "",
+    publishedAt: published[i] || SEO_DATE,
+    updatedAt: published[i] || SEO_DATE,
+    author: authors[i] || "LadhaQuest Team",
   }));
+}
+
+function readAcademyLessons() {
+  const path = resolve(root, "src/data/academyLessons.ts");
+  if (!existsSync(path)) return [];
+  const src = readFileSync(path, "utf8");
+  return src
+    .split(/slug:\s*"/)
+    .slice(1)
+    .map((chunk) => {
+      const slug = chunk.match(/^([^"]+)/)?.[1] || "";
+      const title = chunk.match(/title:\s*"([^"]+)"/)?.[1] || slug;
+      const summary = chunk.match(/summary:\s*"([^"]+)"/)?.[1] || title;
+      const bodyBlock = chunk.match(/body:\s*\[([\s\S]*?)\]/)?.[1] || "";
+      const body = [...bodyBlock.matchAll(/"([^"]+)"/g)].map((m) => m[1]);
+      const relatedBlock = chunk.match(/relatedPaths:\s*\[([\s\S]*?)\]/)?.[1] || "";
+      const related = [...relatedBlock.matchAll(/href:\s*"([^"]+)",\s*label:\s*"([^"]+)"/g)].map(
+        (m) => ({ href: m[1], label: m[2] })
+      );
+      return { slug, title, summary, body, related };
+    })
+    .filter((lesson) => lesson.slug);
+}
+
+function extraCollectionLinks() {
+  return [
+    ["ramadan-iftar", "Ramadan iftar ideas"],
+    ["eid-celebration", "Eid celebration table"],
+    ["christmas-african-feast", "Christmas African feast"],
+    ["independence-day-cookout", "Independence Day cookout"],
+    ["back-to-school-meal-prep", "Back-to-school meal prep"],
+    ["cook-with-millet-fonio-sorghum", "Cook with millet, fonio, and sorghum"],
+    ["dishes-with-no-chilli", "Dishes with no chilli"],
+    ["recipes-from-the-sahel", "Recipes from the Sahel"],
+    ["street-food-you-can-make-at-home", "Street food you can make at home"],
+    ["one-pot-dinners-under-30-minutes", "One-pot dinners under 30 minutes"],
+  ];
+}
+
+function publishBlogPost(post) {
+  let title = `${post.title} | LadhaQuest`;
+  if (title.length > 60) title = `${String(post.title || "").slice(0, 48).trim()} | LadhaQuest`;
+  const description = clipMeta(post.excerpt || post.title);
+  const canonical = `${site}/blog/${post.slug}`;
+  const published = String(post.publishedAt || post.published_at || SEO_DATE).slice(0, 10);
+  const modified = String(post.updatedAt || post.updated_at || published).slice(0, 10);
+  const bodyHtml = markdownishToHtml(post.content || post.excerpt || post.title);
+  let html = shellPage(baseHtml, {
+    title,
+    description,
+    canonical,
+    h1: post.title,
+    path: `/blog/${post.slug}`,
+  });
+  html = injectSeoMain(
+    html,
+    `<main>
+          <article>
+            <h1>${escapeHtml(post.title)}</h1>
+            <p>${escapeHtml(post.excerpt || description)}</p>
+            <p><strong>Published:</strong> ${escapeHtml(published)} · <a href="/blog">African food blog</a></p>
+            ${bodyHtml}
+            <p><a href="/recipe-index">Browse recipes</a> · <a href="/countries">Country food guides</a></p>
+          </article>
+        </main>`
+  );
+  html = html.replace(/<meta\s+property="og:type"\s+content="[^"]*"\s*\/?>/i, `<meta property="og:type" content="article" />`);
+  html = injectJsonLd(html, {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    headline: post.title,
+    description,
+    datePublished: published,
+    dateModified: modified,
+        author: { "@type": "Organization", name: post.author_name || post.author || "LadhaQuest" },
+    publisher: { "@type": "Organization", name: "LadhaQuest", url: site },
+    mainEntityOfPage: canonical,
+    image: post.image_url || `${site}/og-image.jpg`,
+  });
+  publishHtml(`blog/${post.slug}`, html);
+}
+
+function publishSupportingShells() {
+  const blogPosts = readStaticBlog().sort((a, b) =>
+    String(a.title || a.slug).localeCompare(String(b.title || b.slug))
+  );
+  for (const post of blogPosts) publishBlogPost(post);
+  publishHtml(
+    "blog",
+    injectSeoMain(
+      shellPage(baseHtml, {
+        title: "African Food Blog | LadhaQuest",
+        description: HUB_META["/blog"].description,
+        canonical: `${site}/blog`,
+        h1: "African food blog",
+        path: "/blog",
+      }),
+      `<main>
+          <h1>African food blog</h1>
+          <p>${escapeHtml(HUB_META["/blog"].description)}</p>
+          <ul>${blogPosts
+            .map((p) => `<li><a href="/blog/${escapeHtml(p.slug)}">${escapeHtml(p.title || p.slug)}</a></li>`)
+            .join("")}</ul>
+          ${exploreListHtml(`${site}/blog`)}
+        </main>`
+    )
+  );
+
+  const lessons = readAcademyLessons();
+  publishHtml(
+    "academy",
+    injectSeoMain(
+      shellPage(baseHtml, {
+        title: HUB_META["/academy"].title,
+        description: HUB_META["/academy"].description,
+        canonical: `${site}/academy`,
+        h1: HUB_META["/academy"].h1,
+        path: "/academy",
+      }),
+      `<main>
+          <h1>Cooking Academy</h1>
+          <p>${escapeHtml(HUB_META["/academy"].description)}</p>
+          <ul>${lessons
+            .map((l) => `<li><a href="/academy/${escapeHtml(l.slug)}">${escapeHtml(l.title)}</a></li>`)
+            .join("")}</ul>
+          ${exploreListHtml(`${site}/academy`)}
+        </main>`
+    )
+  );
+  for (const lesson of lessons) {
+    const related = (lesson.related || [])
+      .map((l) => `<li><a href="${escapeHtml(l.href)}">${escapeHtml(l.label)}</a></li>`)
+      .join("");
+    let html = shellPage(baseHtml, {
+      title: `${lesson.title} | Academy | LadhaQuest`,
+      description: clipMeta(lesson.summary),
+      canonical: `${site}/academy/${lesson.slug}`,
+      h1: lesson.title,
+      path: `/academy/${lesson.slug}`,
+    });
+    html = injectSeoMain(
+      html,
+      `<main>
+          <article>
+            <h1>${escapeHtml(lesson.title)}</h1>
+            <p>${escapeHtml(lesson.summary)}</p>
+            ${lesson.body.map((p) => `<p>${escapeHtml(p)}</p>`).join("\n")}
+            <h2>Related guides</h2>
+            <ul>
+              <li><a href="/academy">Cooking Academy</a></li>
+              ${related}
+            </ul>
+          </article>
+        </main>`
+    );
+    html = injectJsonLd(html, {
+      "@context": "https://schema.org",
+      "@type": "LearningResource",
+      name: lesson.title,
+      description: lesson.summary,
+      dateModified: SEO_DATE,
+      url: `${site}/academy/${lesson.slug}`,
+    });
+    publishHtml(`academy/${lesson.slug}`, html);
+  }
+
+  const collections = extraCollectionLinks();
+  publishHtml(
+    "collections",
+    injectSeoMain(
+      shellPage(baseHtml, {
+        title: HUB_META["/collections"].title,
+        description: HUB_META["/collections"].description,
+        canonical: `${site}/collections`,
+        h1: HUB_META["/collections"].h1,
+        path: "/collections",
+      }),
+      `<main>
+          <h1>${escapeHtml(HUB_META["/collections"].h1)}</h1>
+          <p>${escapeHtml(HUB_META["/collections"].description)}</p>
+          <ul>${collections
+            .map(([slug, title]) => `<li><a href="/collections/${escapeHtml(slug)}">${escapeHtml(title)}</a></li>`)
+            .join("")}</ul>
+          <p><a href="/fuel-saving-cooking">Fuel-saving cooking</a></p>
+          ${exploreListHtml(`${site}/collections`)}
+        </main>`
+    )
+  );
+
+  let passport = shellPage(baseHtml, {
+    title: "Passport | LadhaQuest",
+    description: "Your LadhaQuest cooking passport is a signed-in progress page and is not indexed.",
+    canonical: `${site}/passport`,
+    h1: "Cooking passport",
+    path: "/passport",
+  });
+  passport = passport.replace(
+    /<meta\s+name="robots"\s+content="[^"]*"\s*\/?>/i,
+    `<meta name="robots" content="noindex, follow" />`
+  );
+  passport = injectSeoMain(
+    passport,
+    `<main>
+          <h1>Cooking passport</h1>
+          <p>This signed-in progress page is not part of the public recipe catalog.</p>
+          <p><a href="/">Back to LadhaQuest</a></p>
+        </main>`
+  );
+  publishHtml("passport", passport);
 }
 
 const baseHtml = readFileSync(indexHtmlPath, "utf8");
@@ -1056,8 +1475,8 @@ let hubCount = 0;
     h1: "LadhaQuest — Authentic African Recipes from 54 Countries",
     path: "/",
   });
-  writeFileSync(indexHtmlPath, homeHtml);
-  writeFileSync(resolve(publicDir, "index.html"), homeHtml);
+  writeFileRetry(indexHtmlPath, homeHtml);
+  writeFileRetry(resolve(publicDir, "index.html"), homeHtml);
   hubCount++;
 }
 
@@ -1113,29 +1532,8 @@ for (const guide of COMPARISON_GUIDES) {
   hubCount++;
 }
 
-for (const post of readStaticBlog()) {
-  let title = `${post.title} | LadhaQuest`;
-  if (title.length > 60) {
-    title = `${String(post.title || "").slice(0, 48).trim()}… | LadhaQuest`;
-  }
-  const description = clipMeta(
-    recipeSeoDescription({
-      name: post.title,
-      country: "Africa",
-      summary: post.excerpt || post.title,
-    })
-  );
-  publishHtml(
-    `blog/${post.slug}`,
-    shellPage(baseHtml, {
-      title,
-      description,
-      canonical: `${site}/blog/${post.slug}`,
-      h1: post.title,
-    })
-  );
-  hubCount++;
-}
+publishSupportingShells();
+hubCount += 1 + readStaticBlog().length + readAcademyLessons().length;
 
 let written = 0;
 let countryCount = 0;
@@ -1152,7 +1550,9 @@ if (!url || !key) {
       fetchRatingsByRecipeId(),
     ]);
     const recipeSlugSet = new Set(
-      recipes.flatMap((r) => [r.slug, canonicalRecipeSlug(r.slug)]).filter(Boolean)
+      recipes
+        .flatMap((r) => [r.slug, canonicalRecipeSlug(r.slug)])
+        .filter((slug) => slug && !HARD_NOT_FOUND_RECIPE_SLUGS.has(slug))
     );
     const dishRecipeIndexes = buildDishRecipeIndexes(recipes);
     /** @type {Map<string, { name: string, recipes: { slug: string, name: string }[] }>} */
@@ -1165,14 +1565,11 @@ if (!url || !key) {
       const publicSlug = canonicalRecipeSlug(recipe.slug);
       // Cookbook *-egypt-mina drafts/orphans stay off the public catalog.
       if (recipe.slug.endsWith("-egypt-mina")) continue;
-      const rating = ratingsById.get(recipe.id) || null;
-      if (rating) recipesWithRatings++;
-      if (buildRecipeNutrition(recipe)) recipesWithNutrition++;
-      publishHtml(
-        `recipe/${publicSlug}`,
-        injectMeta(baseHtml, { ...recipe, slug: publicSlug }, rating)
-      );
-      written++;
+      if (HARD_NOT_FOUND_RECIPE_SLUGS.has(publicSlug) || HARD_NOT_FOUND_RECIPE_SLUGS.has(recipe.slug)) {
+        continue;
+      }
+      const rights = String(recipe.content_rights_status || "").toLowerCase();
+      if (rights === "quarantined" || rights === "needs_review") continue;
       if (!catalogSeen.has(publicSlug)) {
         catalogSeen.add(publicSlug);
         catalog.push({
@@ -1196,10 +1593,49 @@ if (!url || !key) {
         });
       }
     }
+    for (const recipe of recipes) {
+      if (!recipe.slug) continue;
+      const publicSlug = canonicalRecipeSlug(recipe.slug);
+      if (recipe.slug.endsWith("-egypt-mina")) continue;
+      if (HARD_NOT_FOUND_RECIPE_SLUGS.has(publicSlug) || HARD_NOT_FOUND_RECIPE_SLUGS.has(recipe.slug)) {
+        continue;
+      }
+      const rights = String(recipe.content_rights_status || "").toLowerCase();
+      if (rights === "quarantined" || rights === "needs_review") continue;
+      const rating = ratingsById.get(recipe.id) || null;
+      if (rating) recipesWithRatings++;
+      if (buildRecipeNutrition(recipe)) recipesWithNutrition++;
+      const related = catalog
+        .filter(
+          (r) =>
+            r.slug !== publicSlug &&
+            String(r.country || "").toLowerCase() === String(recipe.country || "").toLowerCase()
+        )
+        .slice(0, 6);
+      publishHtml(
+        `recipe/${publicSlug}`,
+        injectMeta(baseHtml, { ...recipe, slug: publicSlug }, rating, related)
+      );
+      written++;
+    }
     for (const info of countries.values()) {
       info.recipes.sort((a, b) => a.name.localeCompare(b.name));
     }
     catalog.sort((a, b) => a.name.localeCompare(b.name));
+    for (const pillar of SEO_PILLARS) {
+      pillarFeaturedRecipeLinks.set(pillar.path, featuredRecipeLinksForPillar(pillar, catalog, countries));
+      const rel = pillar.path.replace(/^\//, "");
+      publishHtml(
+        rel,
+        shellPage(baseHtml, {
+          title: pillar.title,
+          description: pillar.description,
+          canonical: `${site}${pillar.path}`,
+          h1: pillar.h1,
+          path: pillar.path,
+        })
+      );
+    }
     for (const [slug, info] of countries) {
       const name = info.name;
       const guide = getCountryGuide(name);
@@ -1238,6 +1674,7 @@ if (!url || !key) {
         description,
         url: canonical,
         about: { "@type": "Country", name },
+        dateModified: SEO_DATE,
         isPartOf: { "@type": "WebSite", name: "LadhaQuest", url: site },
         mainEntity: {
           "@type": "ItemList",
@@ -1251,13 +1688,15 @@ if (!url || !key) {
           })),
         },
       };
-      let out = shellPage(baseHtml, {
-        title,
-        description,
-        canonical,
-        h1,
-        path: `/country/${slug}`,
-      });
+      let out = stripKeywords(
+        shellPage(baseHtml, {
+          title,
+          description,
+          canonical,
+          h1,
+          path: `/country/${slug}`,
+        })
+      );
       // Country-specific body (path must not fall through to homepage hub copy).
       out = injectSeoMain(
         out,
@@ -1277,6 +1716,9 @@ if (!url || !key) {
           </p>
           <h2>More ways to explore ${escapeHtml(name)} cooking</h2>
           <ul>
+            ${countryExploreHubLinks(slug)
+              .map((l) => `<li><a href="${escapeHtml(l.href)}">${escapeHtml(l.label)}</a></li>`)
+              .join("\n            ")}
             <li><a href="/recipe-index">Full recipe index</a></li>
             <li><a href="/countries">All African country guides</a></li>
             <li><a href="/atlas">African food atlas</a></li>
@@ -1355,24 +1797,12 @@ if (!url || !key) {
       String(a.title || a.slug).localeCompare(String(b.title || b.slug))
     );
     for (const post of blogPosts) {
-      let title = `${post.title} | LadhaQuest`;
-      if (title.length > 60) title = `${String(post.title || "").slice(0, 48).trim()}… | LadhaQuest`;
-      publishHtml(
-        `blog/${post.slug}`,
-        shellPage(baseHtml, {
-          title,
-          description: clipMeta(
-            recipeSeoDescription({
-              name: post.title,
-              country: "Africa",
-              summary: post.excerpt || post.title,
-            })
-          ),
-          canonical: `${site}/blog/${post.slug}`,
-          h1: post.title,
-          path: `/blog/${post.slug}`,
-        })
-      );
+      publishBlogPost({
+        ...post,
+        content: post.content || post.excerpt || post.title,
+        publishedAt: post.published_at || post.publishedAt,
+        updatedAt: post.updated_at || post.updatedAt,
+      });
     }
     publishHtml(
       "blog",
@@ -1407,21 +1837,19 @@ if (!url || !key) {
       "collections",
       injectSeoMain(
         shellPage(baseHtml, {
-          title: "Seasonal Collections | LadhaQuest",
+          title: HUB_META["/collections"].title,
           description: HUB_META["/collections"].description,
           canonical: `${site}/collections`,
-          h1: "Seasonal collections",
+          h1: HUB_META["/collections"].h1,
           path: "/collections",
         }),
         `<main>
-          <h1>Seasonal collections</h1>
-          <p>Holiday and seasonal African recipe collections for Ramadan, Eid, Christmas, and more.</p>
-          <ul>${collectionSlugs
+          <h1>${escapeHtml(HUB_META["/collections"].h1)}</h1>
+          <p>${escapeHtml(HUB_META["/collections"].description)}</p>
+          <ul>${extraCollectionLinks()
             .map(
-              (slug, i) =>
-                `<li><a href="/collections/${escapeHtml(slug)}">${escapeHtml(
-                  collectionTitles[i] || slug
-                )}</a></li>`
+              ([slug, title]) =>
+                `<li><a href="/collections/${escapeHtml(slug)}">${escapeHtml(title)}</a></li>`
             )
             .join("")}</ul>
           <p><a href="/fuel-saving-cooking">Fuel-saving cooking</a></p>
@@ -1470,35 +1898,8 @@ if (!url || !key) {
       )
     );
 
-    const academySrc = existsSync(resolve(root, "src/data/academyLessons.ts"))
-      ? readFileSync(resolve(root, "src/data/academyLessons.ts"), "utf8")
-      : "";
-    const academySlugs = [...academySrc.matchAll(/slug:\s*"([^"]+)"/g)].map((m) => m[1]);
-    const academyTitles = [...academySrc.matchAll(/title:\s*"([^"]+)"/g)].map((m) => m[1]);
-    const academySummaries = [...academySrc.matchAll(/summary:\s*"([^"]+)"/g)].map((m) => m[1]);
-    for (let i = 0; i < academySlugs.length; i++) {
-      const slug = academySlugs[i];
-      const title = academyTitles[i] || slug;
-      const summary = academySummaries[i] || title;
-      publishHtml(
-        `academy/${slug}`,
-        injectSeoMain(
-          shellPage(baseHtml, {
-            title: `${title} | Academy | LadhaQuest`,
-            description: summary,
-            canonical: `${site}/academy/${slug}`,
-            h1: title,
-            path: `/academy/${slug}`,
-          }),
-          `<main>
-          <h1>${escapeHtml(title)}</h1>
-          <p>${escapeHtml(summary)}</p>
-          <p><a href="/academy">Cooking Academy</a> · <a href="/recipe-index">Recipe index</a></p>
-          ${exploreListHtml(`${site}/academy/${slug}`)}
-        </main>`
-        )
-      );
-    }
+    // Full academy lesson HTML is written in publishSupportingShells().
+    // Do not overwrite those shells with summary-only copy.
 
     const seasonalSrc = existsSync(resolve(root, "src/data/seasonalCollections.ts"))
       ? readFileSync(resolve(root, "src/data/seasonalCollections.ts"), "utf8")
@@ -1510,7 +1911,11 @@ if (!url || !key) {
       const description = block[3];
       const recipeSlugs = [...block[4].matchAll(/"([^"]+)"/g)].map((m) => canonicalRecipeSlug(m[1]));
       const recipeLis = recipeSlugs
-        .filter((s) => recipeSlugSet.has(s) || existsSync(resolve(publicDir, "recipe", s, "index.html")))
+        .filter(
+          (s) =>
+            !HARD_NOT_FOUND_RECIPE_SLUGS.has(s) &&
+            (recipeSlugSet.has(s) || existsSync(resolve(publicDir, "recipe", s, "index.html")))
+        )
         .map((s) => `<li><a href="${escapeHtml(publicRecipeHref(s))}">${escapeHtml(s.replace(/-/g, " "))}</a></li>`)
         .join("");
       publishHtml(
@@ -1566,7 +1971,12 @@ if (!url || !key) {
               if (recRes.ok) recs.push(...(await recRes.json()));
             }
             recipeLis = recs
-              .filter((r) => r?.slug && r.noindex !== true)
+              .filter(
+                (r) =>
+                  r?.slug &&
+                  r.noindex !== true &&
+                  !HARD_NOT_FOUND_RECIPE_SLUGS.has(canonicalRecipeSlug(r.slug))
+              )
               .sort((a, b) => String(a.name || a.slug).localeCompare(String(b.name || b.slug)))
               .map((r) => {
                 const href = publicRecipeHref(r.slug);
@@ -1626,8 +2036,14 @@ if (!url || !key) {
         : null;
       let resolvedTarget = targetPath;
       if (recipeSlug?.endsWith("-egypt-mina") && canonicalRecipeSlug(recipeSlug) === recipeSlug) {
-        resolvedTarget = "/country/egypt";
-        recipeSlug = null;
+        const base = recipeSlug.slice(0, -"-egypt-mina".length);
+        if (recipeSlugSet.has(base) || existsSync(resolve(publicDir, "recipe", base, "index.html"))) {
+          resolvedTarget = `/recipe/${base}`;
+          recipeSlug = base;
+        } else {
+          resolvedTarget = "/country/egypt";
+          recipeSlug = null;
+        }
       }
       if (
         resolvedTarget &&
@@ -1639,7 +2055,7 @@ if (!url || !key) {
         for (const rootDir of [distDir, publicDir]) {
           const dir = resolve(rootDir, `dish/${dish.slug}`);
           mkdirSync(dir, { recursive: true });
-          writeFileSync(resolve(dir, "index.html"), dishRedirectHtml(resolvedTarget));
+          writeFileRetry(resolve(dir, "index.html"), dishRedirectHtml(resolvedTarget));
         }
         dishRedirectCount++;
         continue;
@@ -1660,7 +2076,7 @@ if (!url || !key) {
       for (const rootDir of [distDir, publicDir]) {
         const dir = resolve(rootDir, `dish/${recipe.slug}`);
         mkdirSync(dir, { recursive: true });
-        writeFileSync(resolve(dir, "index.html"), dishRedirectHtml(`/recipe/${recipeSlug}`));
+        writeFileRetry(resolve(dir, "index.html"), dishRedirectHtml(`/recipe/${recipeSlug}`));
       }
       dishRedirectCount++;
       redirected.add(dishPath);

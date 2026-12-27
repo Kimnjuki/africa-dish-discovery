@@ -168,6 +168,8 @@ function scrubCommittedSitemaps() {
     if (xml.length !== before) writeFileSync(recipesPath, xml);
   }
 
+  mergeStaticPagesIntoCommittedSitemap();
+
   const indexChildren = [
     "sitemap-pages.xml",
     "sitemap-recipes.xml",
@@ -178,6 +180,49 @@ function scrubCommittedSitemaps() {
   console.warn(
     `generate-sitemaps: scrubbed committed sitemaps (index children: ${indexChildren.join(", ")})`
   );
+}
+
+function mergeStaticPagesIntoCommittedSitemap() {
+  const pagesPath = resolve(publicDir, "sitemap-pages.xml");
+  if (!existsSync(pagesPath)) return;
+  let xml = readFileSync(pagesPath, "utf8");
+  const extras = [
+    ...listSeoPillarPaths(),
+    ...listComparisonGuidePaths(),
+    "/academy",
+    "/cooking-companion",
+    "/collections/ramadan-iftar",
+    "/collections/eid-celebration",
+    "/collections/christmas-african-feast",
+    "/collections/independence-day-cookout",
+    "/collections/back-to-school-meal-prep",
+    "/collections/cook-with-millet-fonio-sorghum",
+    "/collections/dishes-with-no-chilli",
+    "/collections/recipes-from-the-sahel",
+    "/collections/street-food-you-can-make-at-home",
+    "/collections/one-pot-dinners-under-30-minutes",
+    "/academy/mise-en-place-african-kitchen",
+    "/academy/know-your-heat-jiko-gas-electric",
+    "/academy/tempering-spices-and-pepper-bases",
+    "/academy/ugali-and-swallow-texture",
+    "/academy/safe-fermentation-basics",
+    "/academy/diaspora-grocery-strategy",
+  ];
+  let added = 0;
+  for (const path of extras) {
+    const loc = `${site}${path}`;
+    if (xml.includes(`<loc>${loc}</loc>`)) continue;
+    xml = xml.replace(
+      "</urlset>",
+      `  <url>\n    <loc>${loc}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.85</priority>\n  </url>\n</urlset>`
+    );
+    added += 1;
+  }
+  xml = xml.replace(/<lastmod>[^<]*<\/lastmod>/g, `<lastmod>${today}</lastmod>`);
+  writeFileSync(pagesPath, xml);
+  if (added) {
+    console.warn(`generate-sitemaps: added ${added} missing static URLs to sitemap-pages.xml`);
+  }
 }
 
 if (!url || !key) {
@@ -405,6 +450,11 @@ const staticPages = [
   { path: "/collections/christmas-african-feast", priority: "0.7", changefreq: "weekly" },
   { path: "/collections/independence-day-cookout", priority: "0.7", changefreq: "weekly" },
   { path: "/collections/back-to-school-meal-prep", priority: "0.7", changefreq: "weekly" },
+  { path: "/collections/cook-with-millet-fonio-sorghum", priority: "0.7", changefreq: "weekly" },
+  { path: "/collections/dishes-with-no-chilli", priority: "0.7", changefreq: "weekly" },
+  { path: "/collections/recipes-from-the-sahel", priority: "0.7", changefreq: "weekly" },
+  { path: "/collections/street-food-you-can-make-at-home", priority: "0.7", changefreq: "weekly" },
+  { path: "/collections/one-pot-dinners-under-30-minutes", priority: "0.7", changefreq: "weekly" },
   // Keyword pillars + comparison guides (cluster SEO)
   ...listSeoPillarPaths().map((path) => ({
     path,

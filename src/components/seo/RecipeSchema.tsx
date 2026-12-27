@@ -12,6 +12,7 @@ import {
   recipeSchemaName,
   schemaAggregateRating,
 } from "@/lib/recipeSchemaPolicy.mjs";
+import { ingredientToText } from "@/lib/recipeUnits";
 
 export interface RecipeSchemaRating {
   average: number;
@@ -69,15 +70,6 @@ interface RecipeSchemaProps {
   /** Only pass when real reviews exist — never invent ratings for SEO. */
   rating?: RecipeSchemaRating | null;
   siteOrigin?: string;
-}
-
-function ingredientText(ing: IngredientValue): string {
-  if (typeof ing === "string") return ing;
-  const qty = ing.quantity ?? ing.amount;
-  const unit = ing.unit ? ` ${ing.unit}` : "";
-  const name = ing.name || ing.ingredient || ing.item || "";
-  if (qty != null && name) return `${qty}${unit} ${name}`.trim();
-  return name || String(ing);
 }
 
 function stepText(step: StepValue): string {
@@ -164,7 +156,7 @@ export const RecipeSchema = ({
       cookTime: toIsoDuration(times.cook, { allowZero: times.cookIsZero }),
       totalTime: toIsoDuration(totalForSchema),
       recipeIngredient: Array.isArray(recipe.ingredients)
-        ? recipe.ingredients.map(ingredientText).filter(Boolean)
+        ? recipe.ingredients.map(ingredientToText).filter(Boolean)
         : [],
       recipeInstructions: Array.isArray(recipe.steps)
         ? recipe.steps.map((step, index) => {

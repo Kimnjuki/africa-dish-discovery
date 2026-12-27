@@ -20,7 +20,7 @@ import {
   countryDisplayName,
   countryPostgrestOr,
 } from "@/lib/countryCanonical";
-import { countryRecipePillar } from "@/lib/countryRecipePillars";
+import { countryRecipePillar, countryRegionHubs } from "@/lib/countryRecipePillars";
 import { cookMinutes, prepMinutes, totalMinutes } from "@/lib/recipe-time";
 import { canonicalRecipeSlug, recipeAliasRedirectTarget } from "@/lib/recipeSlugAliases.mjs";
 
@@ -300,15 +300,22 @@ const CountryRecipes = () => {
           <h1 className="text-4xl md:text-5xl font-bold flex items-center gap-3">
             <span className="text-5xl">{flag}</span> {country} Food Guide
           </h1>
-          {canonicalSlug && countryRecipePillar(canonicalSlug) && (
+          {canonicalSlug && (countryRecipePillar(canonicalSlug) || countryRegionHubs(canonicalSlug).length > 0) && (
             <p className="mt-3 text-sm text-muted-foreground">
               Looking for search-friendly recipe collections?{" "}
-              <Link
-                to={countryRecipePillar(canonicalSlug)!.path}
-                className="font-medium text-primary hover:underline"
-              >
-                {countryRecipePillar(canonicalSlug)!.label}
-              </Link>
+              {[
+                countryRecipePillar(canonicalSlug),
+                ...countryRegionHubs(canonicalSlug),
+              ]
+                .filter((hub): hub is { path: string; label: string } => Boolean(hub))
+                .map((hub, index) => (
+                  <span key={hub.path}>
+                    {index > 0 ? " · " : null}
+                    <Link to={hub.path} className="font-medium text-primary hover:underline">
+                      {hub.label}
+                    </Link>
+                  </span>
+                ))}
               {" · "}
               <Link to="/african-staple-foods" className="text-primary hover:underline">
                 African staple foods

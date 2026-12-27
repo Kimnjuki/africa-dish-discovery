@@ -166,7 +166,18 @@ for (const page of PAGES) {
   const file = resolve(dir, "index.html");
   const base = existsSync(file) ? readFileSync(file, "utf8") : template;
   const next = patchShell(base, page);
-  writeFileSync(file, next);
+  let lastErr;
+  for (let i = 0; i < 8; i++) {
+    try {
+      writeFileSync(file, next);
+      lastErr = null;
+      break;
+    } catch (err) {
+      lastErr = err;
+      Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 80 * (i + 1));
+    }
+  }
+  if (lastErr) throw lastErr;
   const words = next
     .replace(/<script[\s\S]*?<\/script>/gi, " ")
     .replace(/<style[\s\S]*?<\/style>/gi, " ")

@@ -1,0 +1,2498 @@
+{
+  "published": 1469,
+  "dupes": [
+    {
+      "slug": "achara-ng",
+      "duplicated": [
+        "carrot"
+      ]
+    },
+    {
+      "slug": "alicha-eritrea",
+      "duplicated": [
+        "carrot"
+      ]
+    },
+    {
+      "slug": "atakilt-wat-ethiopia",
+      "duplicated": [
+        "carrot"
+      ]
+    },
+    {
+      "slug": "banana-stew-great-lakes",
+      "duplicated": [
+        "carrot"
+      ]
+    },
+    {
+      "slug": "basbousa",
+      "duplicated": [
+        "sugar"
+      ]
+    },
+    {
+      "slug": "bastila-bahriya",
+      "duplicated": [
+        "butter",
+        "almond"
+      ]
+    },
+    {
+      "slug": "berkoukes",
+      "duplicated": [
+        "saffron"
+      ]
+    },
+    {
+      "slug": "berkoukes-m-hammer",
+      "duplicated": [
+        "butter",
+        "saffron"
+      ]
+    },
+    {
+      "slug": "beyaynetu-ethiopia",
+      "duplicated": [
+        "carrot"
+      ]
+    },
+    {
+      "slug": "bichak",
+      "duplicated": [
+        "butter"
+      ]
+    },
+    {
+      "slug": "biryani-yapwani-tanzania",
+      "duplicated": [
+        "salt"
+      ]
+    },
+    {
+      "slug": "bourek",
+      "duplicated": [
+        "parsley"
+      ]
+    },
+    {
+      "slug": "bsissa",
+      "duplicated": [
+        "honey"
+      ]
+    },
+    {
+      "slug": "cafe-touba-senegal",
+      "duplicated": [
+        "sugar"
+      ]
+    },
+    {
+      "slug": "chebakia-algerienne",
+      "duplicated": [
+        "honey",
+        "saffron"
+      ]
+    },
+    {
+      "slug": "chorba-frik",
+      "duplicated": [
+        "lamb",
+        "onion",
+        "cilantro"
+      ]
+    },
+    {
+      "slug": "couscous-au-poisson-tunisia",
+      "duplicated": [
+        "carrot",
+        "salt"
+      ]
+    },
+    {
+      "slug": "dolma",
+      "duplicated": [
+        "onion"
+      ]
+    },
+    {
+      "slug": "efo-riro-nigeria",
+      "duplicated": [
+        "salt"
+      ]
+    },
+    {
+      "slug": "eru-cameroon",
+      "duplicated": [
+        "salt"
+      ]
+    },
+    {
+      "slug": "foutou-de-banane-togo-togo",
+      "duplicated": [
+        "plantain"
+      ]
+    },
+    {
+      "slug": "frick",
+      "duplicated": [
+        "lamb",
+        "onion"
+      ]
+    },
+    {
+      "slug": "gazelle-horns",
+      "duplicated": [
+        "honey"
+      ]
+    },
+    {
+      "slug": "ghribia",
+      "duplicated": [
+        "semolina",
+        "butter",
+        "almond"
+      ]
+    },
+    {
+      "slug": "halwa-b-law",
+      "duplicated": [
+        "almond",
+        "sugar",
+        "butter"
+      ]
+    },
+    {
+      "slug": "harissa",
+      "duplicated": [
+        "salt"
+      ]
+    },
+    {
+      "slug": "igisafuliya-rwanda",
+      "duplicated": [
+        "carrot"
+      ]
+    },
+    {
+      "slug": "kaak-warka",
+      "duplicated": [
+        "almond",
+        "rose water",
+        "honey"
+      ]
+    },
+    {
+      "slug": "kalouche",
+      "duplicated": [
+        "semolina",
+        "egg",
+        "butter",
+        "honey"
+      ]
+    },
+    {
+      "slug": "kenyan-chai",
+      "duplicated": [
+        "sugar"
+      ]
+    },
+    {
+      "slug": "ktefa",
+      "duplicated": [
+        "almond",
+        "butter"
+      ]
+    },
+    {
+      "slug": "kunafah",
+      "duplicated": [
+        "butter",
+        "rose water"
+      ]
+    },
+    {
+      "slug": "mafe-senegal",
+      "duplicated": [
+        "carrot",
+        "salt"
+      ]
+    },
+    {
+      "slug": "makayabu-drc",
+      "duplicated": [
+        "carrot",
+        "salt"
+      ]
+    },
+    {
+      "slug": "makroud-el-louse",
+      "duplicated": [
+        "semolina",
+        "honey"
+      ]
+    },
+    {
+      "slug": "makroudh",
+      "duplicated": [
+        "semolina",
+        "honey"
+      ]
+    },
+    {
+      "slug": "malsouka",
+      "duplicated": [
+        "egg",
+        "parsley"
+      ]
+    },
+    {
+      "slug": "marqa",
+      "duplicated": [
+        "saffron",
+        "parsley"
+      ]
+    },
+    {
+      "slug": "matoke-uganda",
+      "duplicated": [
+        "salt"
+      ]
+    },
+    {
+      "slug": "mbakbka",
+      "duplicated": [
+        "lamb",
+        "onion",
+        "cumin"
+      ]
+    },
+    {
+      "slug": "mchemsho-tanzania",
+      "duplicated": [
+        "carrot"
+      ]
+    },
+    {
+      "slug": "mchuzi-wa-samaki-tanzania",
+      "duplicated": [
+        "salt"
+      ]
+    },
+    {
+      "slug": "mhadjeb",
+      "duplicated": [
+        "semolina",
+        "onion",
+        "pepper",
+        "cumin",
+        "paprika"
+      ]
+    },
+    {
+      "slug": "mkate-mayai",
+      "duplicated": [
+        "egg"
+      ]
+    },
+    {
+      "slug": "moambe-chicken-drc",
+      "duplicated": [
+        "salt"
+      ]
+    },
+    {
+      "slug": "moi-moi-nigeria",
+      "duplicated": [
+        "egg",
+        "salt"
+      ]
+    },
+    {
+      "slug": "mullah-sudan",
+      "duplicated": [
+        "salt"
+      ]
+    },
+    {
+      "slug": "papa-le-moroho-lesotho",
+      "duplicated": [
+        "salt"
+      ]
+    },
+    {
+      "slug": "pepper-soup-nigeria",
+      "duplicated": [
+        "salt"
+      ]
+    },
+    {
+      "slug": "pilipili-hoho-stew-kenya",
+      "duplicated": [
+        "salt"
+      ]
+    },
+    {
+      "slug": "plantain-stew-burundi",
+      "duplicated": [
+        "plantain",
+        "carrot"
+      ]
+    },
+    {
+      "slug": "potjiekos-south-africa",
+      "duplicated": [
+        "carrot"
+      ]
+    },
+    {
+      "slug": "poulet-dg-cameroon",
+      "duplicated": [
+        "plantain",
+        "carrot"
+      ]
+    },
+    {
+      "slug": "ras-el-hanout",
+      "duplicated": [
+        "cumin",
+        "ginger"
+      ]
+    },
+    {
+      "slug": "riz-gras-burkina-faso",
+      "duplicated": [
+        "carrot",
+        "salt"
+      ]
+    },
+    {
+      "slug": "rolex-uganda",
+      "duplicated": [
+        "egg",
+        "salt"
+      ]
+    },
+    {
+      "slug": "sambousak",
+      "duplicated": [
+        "onion",
+        "parsley",
+        "cumin",
+        "egg"
+      ]
+    },
+    {
+      "slug": "shahan-ful-eritrea",
+      "duplicated": [
+        "salt"
+      ]
+    },
+    {
+      "slug": "tajine-mtewem",
+      "duplicated": [
+        "lamb",
+        "honey",
+        "almond",
+        "onion",
+        "ginger",
+        "saffron"
+      ]
+    },
+    {
+      "slug": "torshi",
+      "duplicated": [
+        "turnip",
+        "carrot",
+        "salt"
+      ]
+    },
+    {
+      "slug": "usban",
+      "duplicated": [
+        "saffron"
+      ]
+    },
+    {
+      "slug": "waakye-ghana",
+      "duplicated": [
+        "salt"
+      ]
+    },
+    {
+      "slug": "zanzibar-pizza-tanzania",
+      "duplicated": [
+        "egg"
+      ]
+    },
+    {
+      "slug": "ziri-zouna-printaniere",
+      "duplicated": [
+        "lemon",
+        "parsley"
+      ]
+    }
+  ],
+  "thin": [
+    {
+      "slug": "abacha-ugba-ng",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "accra-plantain-cameroon-snack",
+      "ingredients": 6,
+      "steps": 2
+    },
+    {
+      "slug": "achara-ng",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "agira-aka-firinda-uganda",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "ahi-crudo-on-taameya",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "aiche-mauritania",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "aish-tanoor-libya",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "akpan-togo",
+      "ingredients": 3,
+      "steps": 5
+    },
+    {
+      "slug": "alexandria-steak-sandwiches",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "aloko-béninois-benin",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "amarula-cream-south-africa",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "amazi-south-africa",
+      "ingredients": 4,
+      "steps": 6
+    },
+    {
+      "slug": "amlou-morocco",
+      "ingredients": 4,
+      "steps": 5
+    },
+    {
+      "slug": "angú-de-banana-sao-tome-and-principe",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "areesh-cheese-with-nigella",
+      "ingredients": 6,
+      "steps": 2
+    },
+    {
+      "slug": "aseeda-dukhun-south-sudan",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "asida-eritrea",
+      "ingredients": 4,
+      "steps": 8
+    },
+    {
+      "slug": "asida-ya-durra-south-sudan",
+      "ingredients": 4,
+      "steps": 8
+    },
+    {
+      "slug": "ataya-mali",
+      "ingredients": 2,
+      "steps": 5
+    },
+    {
+      "slug": "ataya-senegal",
+      "ingredients": 3,
+      "steps": 5
+    },
+    {
+      "slug": "attieke-ci",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "ayib-ethiopia",
+      "ingredients": 3,
+      "steps": 9
+    },
+    {
+      "slug": "baharat",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "baharat-chicken-in-grape-leaves-with-tangerine-labne",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "baklava-napoleon",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "balangu-niger-niger",
+      "ingredients": 2,
+      "steps": 3
+    },
+    {
+      "slug": "bambara-groundnut-soup",
+      "ingredients": 4,
+      "steps": 5
+    },
+    {
+      "slug": "bamboo-sauce-uganda",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "banana-beer-uganda",
+      "ingredients": 4,
+      "steps": 10
+    },
+    {
+      "slug": "banana-wine-central-african-republic",
+      "ingredients": 3,
+      "steps": 5
+    },
+    {
+      "slug": "banane-pilee-gabon",
+      "ingredients": 3,
+      "steps": 4
+    },
+    {
+      "slug": "banfora-burkina-faso",
+      "ingredients": 3,
+      "steps": 5
+    },
+    {
+      "slug": "banga-soup-ng",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "banku-ghana",
+      "ingredients": 4,
+      "steps": 5
+    },
+    {
+      "slug": "baobab-juice-mauritania",
+      "ingredients": 2,
+      "steps": 5
+    },
+    {
+      "slug": "ben-saalga-burkina-faso",
+      "ingredients": 2,
+      "steps": 5
+    },
+    {
+      "slug": "bengfalle-burkina-faso",
+      "ingredients": 3,
+      "steps": 6
+    },
+    {
+      "slug": "benkida-burkina-faso",
+      "ingredients": 4,
+      "steps": 6
+    },
+    {
+      "slug": "bikalga-burkina-faso",
+      "ingredients": 1,
+      "steps": 8
+    },
+    {
+      "slug": "bili-bili-cameroon",
+      "ingredients": 3,
+      "steps": 4
+    },
+    {
+      "slug": "bili-bili-central-african-republic",
+      "ingredients": 3,
+      "steps": 4
+    },
+    {
+      "slug": "binch-akara-sierra-leone-sierra-leone",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "bissap-burkinabé-burkina-faso",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "bissap-gabon",
+      "ingredients": 3,
+      "steps": 5
+    },
+    {
+      "slug": "bissap-mali",
+      "ingredients": 4,
+      "steps": 5
+    },
+    {
+      "slug": "bissap-mauritania",
+      "ingredients": 3,
+      "steps": 5
+    },
+    {
+      "slug": "bissap-niger",
+      "ingredients": 3,
+      "steps": 5
+    },
+    {
+      "slug": "bissara-with-dried-mint",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "bitoke-democratic-republic-of-the-congo",
+      "ingredients": 4,
+      "steps": 5
+    },
+    {
+      "slug": "black-tahina",
+      "ingredients": 3,
+      "steps": 4
+    },
+    {
+      "slug": "bobolo-cameroon",
+      "ingredients": 4,
+      "steps": 9
+    },
+    {
+      "slug": "bobotie",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "bogobe-botswana",
+      "ingredients": 4,
+      "steps": 7
+    },
+    {
+      "slug": "boisson-gingembre-gabon",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "bokke-togo",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "boli-nigeria",
+      "ingredients": 3,
+      "steps": 3
+    },
+    {
+      "slug": "bonbon-coco-madagascar",
+      "ingredients": 4,
+      "steps": 5
+    },
+    {
+      "slug": "bourgeois-grillé-seychelles",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "braai-south-africa",
+      "ingredients": 3,
+      "steps": 6
+    },
+    {
+      "slug": "braised-matooke-or-katogo-meatless-version-uganda",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "brochettes-cameroon",
+      "ingredients": 2,
+      "steps": 4
+    },
+    {
+      "slug": "buganu-eswatini",
+      "ingredients": 4,
+      "steps": 5
+    },
+    {
+      "slug": "bunny-chow",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "burukutu-and-pito-nigeria",
+      "ingredients": 4,
+      "steps": 8
+    },
+    {
+      "slug": "cacharamba-sao-tome-and-principe",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "cachupa",
+      "ingredients": 3,
+      "steps": 5
+    },
+    {
+      "slug": "cafe-touba-senegal",
+      "ingredients": 4,
+      "steps": 5
+    },
+    {
+      "slug": "caldo-branco-guinea-bissau",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "calulu-de-peixe-angola-sao-tome",
+      "ingredients": 8,
+      "steps": 2
+    },
+    {
+      "slug": "cambuulo-djibouti",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "cambuulo-iyo-subag-somalia",
+      "ingredients": 3,
+      "steps": 8
+    },
+    {
+      "slug": "camel-with-dates-mauritania",
+      "ingredients": 4,
+      "steps": 6
+    },
+    {
+      "slug": "cardamom-candied-pistachios",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "cassava-fries-cd",
+      "ingredients": 3,
+      "steps": 3
+    },
+    {
+      "slug": "cassava-leaves-uganda",
+      "ingredients": 3,
+      "steps": 4
+    },
+    {
+      "slug": "catchupa-refogada-cape-verde",
+      "ingredients": 4,
+      "steps": 5
+    },
+    {
+      "slug": "chadian-kissar",
+      "ingredients": 4,
+      "steps": 5
+    },
+    {
+      "slug": "chambo-grilled-lake-malawi",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "chambo-malawi",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "chapati",
+      "ingredients": 4,
+      "steps": 6
+    },
+    {
+      "slug": "chapati-uganda",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "chapman-nigeria",
+      "ingredients": 3,
+      "steps": 5
+    },
+    {
+      "slug": "check-rice-liberia",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "chereh-gambia",
+      "ingredients": 4,
+      "steps": 5
+    },
+    {
+      "slug": "chiguinha-mozambique",
+      "ingredients": 3,
+      "steps": 6
+    },
+    {
+      "slug": "chigumu-malawi",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "chikanda-zambia",
+      "ingredients": 4,
+      "steps": 7
+    },
+    {
+      "slug": "chikwangue-republic-of-the-congo",
+      "ingredients": 3,
+      "steps": 3
+    },
+    {
+      "slug": "chile-oil",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "chimodzi-zimbabwe",
+      "ingredients": 3,
+      "steps": 7
+    },
+    {
+      "slug": "chimukuyu-zimbabwe",
+      "ingredients": 4,
+      "steps": 7
+    },
+    {
+      "slug": "chiponde-malawi",
+      "ingredients": 2,
+      "steps": 5
+    },
+    {
+      "slug": "chura-gerte-gambia",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "cocoyam-pottage-sl",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "combo-south-sudan",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "corn-fufu-cameroon",
+      "ingredients": 4,
+      "steps": 9
+    },
+    {
+      "slug": "couscous-mauritania",
+      "ingredients": 2,
+      "steps": 6
+    },
+    {
+      "slug": "couscous-royale",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "crab-sayadeya",
+      "ingredients": 2,
+      "steps": 3
+    },
+    {
+      "slug": "crispy-chickpeas",
+      "ingredients": 4,
+      "steps": 2
+    },
+    {
+      "slug": "crispy-onions",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "cucumber-honeydew-juice",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "cus-cus-de-milho-bissau-guinea-bissau",
+      "ingredients": 3,
+      "steps": 3
+    },
+    {
+      "slug": "dafu-tanzania",
+      "ingredients": 4,
+      "steps": 7
+    },
+    {
+      "slug": "dakhin-guinea-bissau",
+      "ingredients": 3,
+      "steps": 5
+    },
+    {
+      "slug": "degue-burkina-faso",
+      "ingredients": 4,
+      "steps": 5
+    },
+    {
+      "slug": "delelele-botswana",
+      "ingredients": 4,
+      "steps": 7
+    },
+    {
+      "slug": "deutsch-südwest-kaffee-namibia",
+      "ingredients": 2,
+      "steps": 6
+    },
+    {
+      "slug": "dikgobe-botswana-bean-corn",
+      "ingredients": 3,
+      "steps": 5
+    },
+    {
+      "slug": "ditakh-senegal",
+      "ingredients": 2,
+      "steps": 5
+    },
+    {
+      "slug": "djablani-mali",
+      "ingredients": 4,
+      "steps": 5
+    },
+    {
+      "slug": "djerma-millet-couscous-niger",
+      "ingredients": 3,
+      "steps": 3
+    },
+    {
+      "slug": "djouka-mali",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "doce-de-andu-sao-tome-and-principe",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "doce-de-coco-bissau-guinea-bissau",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "doce-de-ginguba-angola",
+      "ingredients": 4,
+      "steps": 7
+    },
+    {
+      "slug": "dod-benin",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "dodo-niger",
+      "ingredients": 3,
+      "steps": 4
+    },
+    {
+      "slug": "dolo-burkina-faso",
+      "ingredients": 2,
+      "steps": 4
+    },
+    {
+      "slug": "dukkah-flatbread",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "dukkah-nuts-eg",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "dukkah-spice",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "dumboy-liberia",
+      "ingredients": 3,
+      "steps": 5
+    },
+    {
+      "slug": "dundu-da-yaji-niger",
+      "ingredients": 3,
+      "steps": 3
+    },
+    {
+      "slug": "eboo-boo-uganda",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "eembe-namibia",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "egyptian-ahwa-coffee",
+      "ingredients": 3,
+      "steps": 3
+    },
+    {
+      "slug": "egyptian-goulash-sweet",
+      "ingredients": 3,
+      "steps": 3
+    },
+    {
+      "slug": "egyptian-lentil-dip",
+      "ingredients": 4,
+      "steps": 2
+    },
+    {
+      "slug": "egyptian-lentil-rice",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "egyptian-meat-bread",
+      "ingredients": 2,
+      "steps": 3
+    },
+    {
+      "slug": "egyptian-okra-soup-weka",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "egyptian-roasted-duck",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "egyptian-roasted-potatoes",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "egyptian-tarb",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "emahewu-eswatini",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "envuelto-de-yuca-equatorial-guinea",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "everyday-egyptian-rice",
+      "ingredients": 4,
+      "steps": 2
+    },
+    {
+      "slug": "fataya-senegal",
+      "ingredients": 3,
+      "steps": 5
+    },
+    {
+      "slug": "fatiit-batata-libya",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "feijoada-de-bijagós-guinea-bissau",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "fish-in-leaves-equatorial-guinea",
+      "ingredients": 3,
+      "steps": 5
+    },
+    {
+      "slug": "fouti-guinea",
+      "ingredients": 4,
+      "steps": 7
+    },
+    {
+      "slug": "foutou-banane-c-te-d-ivoire",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "freekeh-tabbouli",
+      "ingredients": 4,
+      "steps": 2
+    },
+    {
+      "slug": "fresh-fava-bean-bessara",
+      "ingredients": 5,
+      "steps": 2
+    },
+    {
+      "slug": "fried-cassava-balls-uganda",
+      "ingredients": 3,
+      "steps": 4
+    },
+    {
+      "slug": "fried-plantains-central-africa",
+      "ingredients": 3,
+      "steps": 9
+    },
+    {
+      "slug": "fruta-pão-assada-sao-tome-and-principe",
+      "ingredients": 3,
+      "steps": 3
+    },
+    {
+      "slug": "fufu-and-egusi-soup",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "fufu-de-manioc-car-central-african-republic",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "fufu-de-manioc-republic-of-the-congo",
+      "ingredients": 3,
+      "steps": 4
+    },
+    {
+      "slug": "fufu-drc",
+      "ingredients": 4,
+      "steps": 7
+    },
+    {
+      "slug": "fufu-ghana",
+      "ingredients": 4,
+      "steps": 5
+    },
+    {
+      "slug": "fufu-nigeria",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "fufu-sierra-leone-sierra-leone",
+      "ingredients": 3,
+      "steps": 5
+    },
+    {
+      "slug": "ful-bil-sujuk",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "ful-bil-tamatem",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "fura-da-nono-nigeria-niger",
+      "ingredients": 3,
+      "steps": 8
+    },
+    {
+      "slug": "gaat-eritrea",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "gafanhotos-de-palmeira-angola",
+      "ingredients": 2,
+      "steps": 7
+    },
+    {
+      "slug": "gala-chad",
+      "ingredients": 3,
+      "steps": 4
+    },
+    {
+      "slug": "gapalo-burkina-faso",
+      "ingredients": 3,
+      "steps": 5
+    },
+    {
+      "slug": "garri-nigeria",
+      "ingredients": 4,
+      "steps": 5
+    },
+    {
+      "slug": "gingembre-senegal",
+      "ingredients": 4,
+      "steps": 5
+    },
+    {
+      "slug": "ginger-beer-central-african-republic",
+      "ingredients": 4,
+      "steps": 5
+    },
+    {
+      "slug": "ginger-drink-equatorial-guinea",
+      "ingredients": 3,
+      "steps": 5
+    },
+    {
+      "slug": "ginger-juice-cameroon",
+      "ingredients": 4,
+      "steps": 5
+    },
+    {
+      "slug": "gonja-uganda",
+      "ingredients": 3,
+      "steps": 3
+    },
+    {
+      "slug": "gonre-burkina-faso",
+      "ingredients": 3,
+      "steps": 6
+    },
+    {
+      "slug": "gozo-car",
+      "ingredients": 3,
+      "steps": 6
+    },
+    {
+      "slug": "grilled-capitaine-central-african-republic",
+      "ingredients": 3,
+      "steps": 5
+    },
+    {
+      "slug": "grilled-lamb-kofta-with-chile-labne",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "grilled-octopus-with-ful-medames",
+      "ingredients": 3,
+      "steps": 3
+    },
+    {
+      "slug": "grilled-safou-sao-tome-and-principe",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "groundnut-cake-kulikuli-nigeria",
+      "ingredients": 4,
+      "steps": 5
+    },
+    {
+      "slug": "grüner-spargel-namibia",
+      "ingredients": 4,
+      "steps": 6
+    },
+    {
+      "slug": "guinea-fowl-paella-equatorial-guinea",
+      "ingredients": 4,
+      "steps": 6
+    },
+    {
+      "slug": "halloumi-and-watermelon-salad",
+      "ingredients": 3,
+      "steps": 2
+    },
+    {
+      "slug": "hibiscus-pomegranate-juice",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "how-to-make-dill-yogurt-espuma",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "ikivuguto-rwanda",
+      "ingredients": 2,
+      "steps": 5
+    },
+    {
+      "slug": "incwancwa-eswatini-fermented",
+      "ingredients": 4,
+      "steps": 5
+    },
+    {
+      "slug": "ishink-niger",
+      "ingredients": 3,
+      "steps": 6
+    },
+    {
+      "slug": "isidudu-south-africa",
+      "ingredients": 4,
+      "steps": 6
+    },
+    {
+      "slug": "jabana-coffee-sudan",
+      "ingredients": 2,
+      "steps": 5
+    },
+    {
+      "slug": "jus-de-weda-burkina-faso",
+      "ingredients": 1,
+      "steps": 3
+    },
+    {
+      "slug": "kaburu-botswana",
+      "ingredients": 1,
+      "steps": 7
+    },
+    {
+      "slug": "kachasu-malawi",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "kachumbari",
+      "ingredients": 4,
+      "steps": 5
+    },
+    {
+      "slug": "kaiings-south-africa",
+      "ingredients": 3,
+      "steps": 8
+    },
+    {
+      "slug": "kalo-uganda",
+      "ingredients": 4,
+      "steps": 8
+    },
+    {
+      "slug": "kanyanga-democratic-republic-of-the-congo",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "karkade-sudani-sudan",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "karkadeh-iced-hibiscus-tea",
+      "ingredients": 3,
+      "steps": 3
+    },
+    {
+      "slug": "karkanji-central-african-republic",
+      "ingredients": 4,
+      "steps": 5
+    },
+    {
+      "slug": "karkanji-republic-of-the-congo",
+      "ingredients": 3,
+      "steps": 5
+    },
+    {
+      "slug": "kataifi-wrapped-caramelized-bananas",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "kataifi-wrapped-shrimp",
+      "ingredients": 3,
+      "steps": 3
+    },
+    {
+      "slug": "kenkey-ghana",
+      "ingredients": 3,
+      "steps": 5
+    },
+    {
+      "slug": "kinche-ethiopia",
+      "ingredients": 4,
+      "steps": 8
+    },
+    {
+      "slug": "kini-mali",
+      "ingredients": 4,
+      "steps": 8
+    },
+    {
+      "slug": "kisra-sudan",
+      "ingredients": 4,
+      "steps": 5
+    },
+    {
+      "slug": "kissangua-angola",
+      "ingredients": 3,
+      "steps": 8
+    },
+    {
+      "slug": "kitfo-ethiopia",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "kittelly-liberia",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "koba-akondro-madagascar",
+      "ingredients": 4,
+      "steps": 5
+    },
+    {
+      "slug": "kofta-dawood-pasha",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "kofta-gillis",
+      "ingredients": 3,
+      "steps": 3
+    },
+    {
+      "slug": "kofta-seneya",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "koko-central-african-republic",
+      "ingredients": 3,
+      "steps": 6
+    },
+    {
+      "slug": "kokonté-togo",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "koliko-c-te-d-ivoire",
+      "ingredients": 4,
+      "steps": 5
+    },
+    {
+      "slug": "konafa-with-cream",
+      "ingredients": 2,
+      "steps": 3
+    },
+    {
+      "slug": "konkonte-groundnut-soup",
+      "ingredients": 4,
+      "steps": 5
+    },
+    {
+      "slug": "konkoye-guinea",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "kontonmire-cocoyam-fufu-ghana",
+      "ingredients": 3,
+      "steps": 5
+    },
+    {
+      "slug": "koose-gh",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "kooso-bf",
+      "ingredients": 3,
+      "steps": 3
+    },
+    {
+      "slug": "koshari",
+      "ingredients": 4,
+      "steps": 2
+    },
+    {
+      "slug": "kuli-kuli-béninois-benin",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "kunafa-sudan",
+      "ingredients": 3,
+      "steps": 6
+    },
+    {
+      "slug": "kunu-niger",
+      "ingredients": 4,
+      "steps": 5
+    },
+    {
+      "slug": "kwanga-drc",
+      "ingredients": 4,
+      "steps": 8
+    },
+    {
+      "slug": "la-boule-chad",
+      "ingredients": 3,
+      "steps": 9
+    },
+    {
+      "slug": "laakh-mali",
+      "ingredients": 3,
+      "steps": 6
+    },
+    {
+      "slug": "laban-niger",
+      "ingredients": 3,
+      "steps": 5
+    },
+    {
+      "slug": "labne",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "labne-frozen-yogurt-with-stone-fruit",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "lahoh-djiboutien-djibouti",
+      "ingredients": 4,
+      "steps": 10
+    },
+    {
+      "slug": "lben-morocco",
+      "ingredients": 3,
+      "steps": 5
+    },
+    {
+      "slug": "lemon-potatoes",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "lemoun-hari-niger",
+      "ingredients": 4,
+      "steps": 5
+    },
+    {
+      "slug": "lengangale-botswana",
+      "ingredients": 3,
+      "steps": 7
+    },
+    {
+      "slug": "letshotlho-botswana",
+      "ingredients": 4,
+      "steps": 8
+    },
+    {
+      "slug": "liboke-ya-malangwa-republic-of-the-congo",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "likhobe-lesotho",
+      "ingredients": 4,
+      "steps": 7
+    },
+    {
+      "slug": "lime-popsicles-with-mint-and-white-peach",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "limeade",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "logala-botswana",
+      "ingredients": 4,
+      "steps": 6
+    },
+    {
+      "slug": "lotoko-drc",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "lüderitz-oysters-namibia",
+      "ingredients": 2,
+      "steps": 5
+    },
+    {
+      "slug": "lumanda-zambia",
+      "ingredients": 4,
+      "steps": 8
+    },
+    {
+      "slug": "maafe-ml",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "maamoul",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "mabeba-mozambique",
+      "ingredients": 3,
+      "steps": 7
+    },
+    {
+      "slug": "macaroni-bechamel-with-mushroom-bolognese",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "madafu-kenya",
+      "ingredients": 2,
+      "steps": 4
+    },
+    {
+      "slug": "mahindi-choma-kenya",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "mahshi-kousa-w-bazenjan",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "makara-central-african-republic",
+      "ingredients": 4,
+      "steps": 5
+    },
+    {
+      "slug": "malamba-equatorial-guinea",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "malanga-frita-equatorial-guinea",
+      "ingredients": 3,
+      "steps": 3
+    },
+    {
+      "slug": "malewa-smoked-bamboo-uganda",
+      "ingredients": 4,
+      "steps": 8
+    },
+    {
+      "slug": "malva-pudding-za",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "mango-basbousa",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "mango-ketchup",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "manioc-gabon",
+      "ingredients": 4,
+      "steps": 5
+    },
+    {
+      "slug": "marrara-chad",
+      "ingredients": 4,
+      "steps": 6
+    },
+    {
+      "slug": "matoke-banana-stew-uganda",
+      "ingredients": 6,
+      "steps": 2
+    },
+    {
+      "slug": "mbinga-equatorial-guinea",
+      "ingredients": 4,
+      "steps": 6
+    },
+    {
+      "slug": "mesh-al-areesh",
+      "ingredients": 3,
+      "steps": 3
+    },
+    {
+      "slug": "mesh-al-old",
+      "ingredients": 2,
+      "steps": 2
+    },
+    {
+      "slug": "mhandire-zimbabwe",
+      "ingredients": 3,
+      "steps": 6
+    },
+    {
+      "slug": "michopo-zambia",
+      "ingredients": 3,
+      "steps": 7
+    },
+    {
+      "slug": "middle-eastern-waldorf",
+      "ingredients": 4,
+      "steps": 2
+    },
+    {
+      "slug": "millet-beer-burkina-faso",
+      "ingredients": 4,
+      "steps": 5
+    },
+    {
+      "slug": "minervas-fayesh",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "mint-tea-mauritania",
+      "ingredients": 3,
+      "steps": 5
+    },
+    {
+      "slug": "mixed-pickles",
+      "ingredients": 4,
+      "steps": 2
+    },
+    {
+      "slug": "moi-moi-ng",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "moroccan-fresh-orange-juice-morocco",
+      "ingredients": 3,
+      "steps": 4
+    },
+    {
+      "slug": "moroccan-mint-tea",
+      "ingredients": 4,
+      "steps": 5
+    },
+    {
+      "slug": "motoho-lesotho",
+      "ingredients": 4,
+      "steps": 8
+    },
+    {
+      "slug": "moul-south-sudan",
+      "ingredients": 3,
+      "steps": 8
+    },
+    {
+      "slug": "munkoyo-drink-zambia",
+      "ingredients": 3,
+      "steps": 7
+    },
+    {
+      "slug": "munkoyo-zambia",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "nasha-sudan",
+      "ingredients": 3,
+      "steps": 5
+    },
+    {
+      "slug": "ndagala-burundi",
+      "ingredients": 3,
+      "steps": 3
+    },
+    {
+      "slug": "ndiwa-zambia",
+      "ingredients": 4,
+      "steps": 6
+    },
+    {
+      "slug": "ndizi-kaanga-tanzania",
+      "ingredients": 3,
+      "steps": 3
+    },
+    {
+      "slug": "neri-senegal",
+      "ingredients": 3,
+      "steps": 4
+    },
+    {
+      "slug": "ngbako-central-african-republic",
+      "ingredients": 3,
+      "steps": 4
+    },
+    {
+      "slug": "ngoundja-central-african-republic",
+      "ingredients": 3,
+      "steps": 6
+    },
+    {
+      "slug": "nile-perch-singari",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "nkatenkwan-gh",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "nous-nous-morocco",
+      "ingredients": 3,
+      "steps": 4
+    },
+    {
+      "slug": "nshima-kapenta-zambia-zimbabwe",
+      "ingredients": 7,
+      "steps": 2
+    },
+    {
+      "slug": "nswa-uganda",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "ntedza-ndi-khwanya-malawi",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "odika-sauce-gabon",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "odontol-cameroon",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "ofada-rice-ng",
+      "ingredients": 3,
+      "steps": 4
+    },
+    {
+      "slug": "ogi-akamu-nigeria",
+      "ingredients": 4,
+      "steps": 5
+    },
+    {
+      "slug": "ogiri-nigeria",
+      "ingredients": 2,
+      "steps": 9
+    },
+    {
+      "slug": "okpeye-nigeria",
+      "ingredients": 3,
+      "steps": 9
+    },
+    {
+      "slug": "okra-with-shallots-and-chile",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "omajowa-namibia",
+      "ingredients": 3,
+      "steps": 6
+    },
+    {
+      "slug": "omugoyo-uganda",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "one-pot-toasted-orzo-with-duck-ragu",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "osang-tea-equatorial-guinea",
+      "ingredients": 4,
+      "steps": 5
+    },
+    {
+      "slug": "oshifima-namibia-pearl-millet",
+      "ingredients": 3,
+      "steps": 5
+    },
+    {
+      "slug": "oshikundu-namibia",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "oshingali-namibia",
+      "ingredients": 4,
+      "steps": 6
+    },
+    {
+      "slug": "ossame-sao-tome-and-principe",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "p-te-togo-togo",
+      "ingredients": 3,
+      "steps": 5
+    },
+    {
+      "slug": "palm-wine-central-africa",
+      "ingredients": 4,
+      "steps": 6
+    },
+    {
+      "slug": "pap-south-africa",
+      "ingredients": 4,
+      "steps": 7
+    },
+    {
+      "slug": "peanut-stew-equatorial-guinea",
+      "ingredients": 3,
+      "steps": 6
+    },
+    {
+      "slug": "pickled-eggplant",
+      "ingredients": 3,
+      "steps": 2
+    },
+    {
+      "slug": "plantain-chips-gh",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "plantain-gabon",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "poisson-a-l-etouffee-gabon",
+      "ingredients": 3,
+      "steps": 5
+    },
+    {
+      "slug": "ponche-sao-tome-and-principe",
+      "ingredients": 2,
+      "steps": 4
+    },
+    {
+      "slug": "posho-uganda",
+      "ingredients": 4,
+      "steps": 7
+    },
+    {
+      "slug": "poulet-moambe-muamba-angola-drc",
+      "ingredients": 7,
+      "steps": 2
+    },
+    {
+      "slug": "pounded-yam-nigeria",
+      "ingredients": 3,
+      "steps": 5
+    },
+    {
+      "slug": "poyo-sierra-leone",
+      "ingredients": 2,
+      "steps": 5
+    },
+    {
+      "slug": "preserved-lemons",
+      "ingredients": 4,
+      "steps": 5
+    },
+    {
+      "slug": "pumpkin-red-lentil-soup",
+      "ingredients": 2,
+      "steps": 3
+    },
+    {
+      "slug": "pumpkin-seed-tahina",
+      "ingredients": 3,
+      "steps": 2
+    },
+    {
+      "slug": "puré-de-plátano-verde-equatorial-guinea",
+      "ingredients": 4,
+      "steps": 10
+    },
+    {
+      "slug": "purr-south-sudan",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "ranonpango-madagascar",
+      "ingredients": 3,
+      "steps": 4
+    },
+    {
+      "slug": "raspberry-rose-water-granita",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "roasted-crab-kenya",
+      "ingredients": 3,
+      "steps": 7
+    },
+    {
+      "slug": "roasted-squash-steak-with-brussels-sprouts-and-onion-labne",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "roasted-white-sweet-potatoes-with-mixed-herbs",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "rolex-roll-kampala-street",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "sabaayad-djibouti",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "saffron-fingerling-potatoes",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "salata-baladi",
+      "ingredients": 5,
+      "steps": 2
+    },
+    {
+      "slug": "samak-chermoula",
+      "ingredients": 2,
+      "steps": 4
+    },
+    {
+      "slug": "sanga-cameroon",
+      "ingredients": 2,
+      "steps": 6
+    },
+    {
+      "slug": "sauce-d-arachide-central-african-republic",
+      "ingredients": 3,
+      "steps": 6
+    },
+    {
+      "slug": "sauce-kouka-burkina-faso",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "sephehlo-lesotho",
+      "ingredients": 3,
+      "steps": 5
+    },
+    {
+      "slug": "seswaa-botswana",
+      "ingredients": 4,
+      "steps": 8
+    },
+    {
+      "slug": "shieria-sudan",
+      "ingredients": 4,
+      "steps": 6
+    },
+    {
+      "slug": "sigá-guinea-bissau",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "simple-syrup",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "sishwala-eswatini",
+      "ingredients": 3,
+      "steps": 5
+    },
+    {
+      "slug": "sitjwala-eswatini",
+      "ingredients": 3,
+      "steps": 5
+    },
+    {
+      "slug": "skopo-south-africa",
+      "ingredients": 3,
+      "steps": 6
+    },
+    {
+      "slug": "smen",
+      "ingredients": 3,
+      "steps": 4
+    },
+    {
+      "slug": "smiley-namibia",
+      "ingredients": 3,
+      "steps": 6
+    },
+    {
+      "slug": "smoked-beet-cream",
+      "ingredients": 3,
+      "steps": 2
+    },
+    {
+      "slug": "smoked-dukkah",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "smoked-fish-republic-of-the-congo",
+      "ingredients": 2,
+      "steps": 6
+    },
+    {
+      "slug": "smoky-baba-ghanoush",
+      "ingredients": 5,
+      "steps": 2
+    },
+    {
+      "slug": "steak-fries-with-trio-of-dips",
+      "ingredients": 3,
+      "steps": 2
+    },
+    {
+      "slug": "steamed-matooke-uganda",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "stuffed-artichokes",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "stuffed-pigeon-hamam-mahshi",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "stuffed-squid-alexandrian",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "stuffed-tomatoes",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "sugarcane-juice-with-ginger-lime-kenya",
+      "ingredients": 4,
+      "steps": 6
+    },
+    {
+      "slug": "suya",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "suya-skewers-ng",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "swazi-emasi-etinkhobe",
+      "ingredients": 3,
+      "steps": 4
+    },
+    {
+      "slug": "sweet-potatoes-uganda",
+      "ingredients": 4,
+      "steps": 8
+    },
+    {
+      "slug": "tabaldi-sudan",
+      "ingredients": 3,
+      "steps": 5
+    },
+    {
+      "slug": "tamarind-juice-mali",
+      "ingredients": 3,
+      "steps": 5
+    },
+    {
+      "slug": "tangawisi-democratic-republic-of-the-congo",
+      "ingredients": 4,
+      "steps": 5
+    },
+    {
+      "slug": "tangerine-carrot-juice-with-aleppo-sugar",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "tattabara-niger",
+      "ingredients": 2,
+      "steps": 6
+    },
+    {
+      "slug": "tea-chad",
+      "ingredients": 2,
+      "steps": 5
+    },
+    {
+      "slug": "tea-republic-of-the-congo",
+      "ingredients": 2,
+      "steps": 5
+    },
+    {
+      "slug": "tedo-burkina-faso",
+      "ingredients": 2,
+      "steps": 3
+    },
+    {
+      "slug": "tej-ethiopia",
+      "ingredients": 3,
+      "steps": 5
+    },
+    {
+      "slug": "tente-zambia",
+      "ingredients": 4,
+      "steps": 7
+    },
+    {
+      "slug": "thobwa-malawi",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "ting-south-africa",
+      "ingredients": 3,
+      "steps": 6
+    },
+    {
+      "slug": "tinkhobe-eswatini",
+      "ingredients": 4,
+      "steps": 5
+    },
+    {
+      "slug": "tjimoli-botswana",
+      "ingredients": 3,
+      "steps": 7
+    },
+    {
+      "slug": "to-burkina-faso",
+      "ingredients": 4,
+      "steps": 7
+    },
+    {
+      "slug": "tuareg-tea-niger",
+      "ingredients": 3,
+      "steps": 5
+    },
+    {
+      "slug": "tuo-zaafi-ghana",
+      "ingredients": 4,
+      "steps": 5
+    },
+    {
+      "slug": "turkey-hawawshi",
+      "ingredients": 4,
+      "steps": 2
+    },
+    {
+      "slug": "tuwo-masara-niger",
+      "ingredients": 3,
+      "steps": 5
+    },
+    {
+      "slug": "tuwo-masara-nigeria",
+      "ingredients": 3,
+      "steps": 7
+    },
+    {
+      "slug": "tuwo-shinkafa-niger",
+      "ingredients": 2,
+      "steps": 5
+    },
+    {
+      "slug": "tzatziki",
+      "ingredients": 4,
+      "steps": 2
+    },
+    {
+      "slug": "ubugari-rwanda",
+      "ingredients": 3,
+      "steps": 8
+    },
+    {
+      "slug": "ugali-kenya",
+      "ingredients": 4,
+      "steps": 6
+    },
+    {
+      "slug": "ugali-tanzania",
+      "ingredients": 3,
+      "steps": 4
+    },
+    {
+      "slug": "ugali-wa-muhogo-burundi",
+      "ingredients": 3,
+      "steps": 8
+    },
+    {
+      "slug": "uji-tanzania",
+      "ingredients": 4,
+      "steps": 7
+    },
+    {
+      "slug": "umkhomo-south-africa",
+      "ingredients": 1,
+      "steps": 6
+    },
+    {
+      "slug": "umkhupha-eswatini",
+      "ingredients": 3,
+      "steps": 5
+    },
+    {
+      "slug": "umncweba-eswatini",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "umngcwamba-south-africa",
+      "ingredients": 2,
+      "steps": 6
+    },
+    {
+      "slug": "umutsima-rwanda",
+      "ingredients": 4,
+      "steps": 8
+    },
+    {
+      "slug": "umutsima-wa-amasaka-burundi",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "umutsima-wa-ibigori-burundi",
+      "ingredients": 4,
+      "steps": 6
+    },
+    {
+      "slug": "urwagwa-rwanda",
+      "ingredients": 3,
+      "steps": 9
+    },
+    {
+      "slug": "vanilla-roasted-figs",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "wali-wa-nazi-tanzania",
+      "ingredients": 4,
+      "steps": 9
+    },
+    {
+      "slug": "walwal-south-sudan",
+      "ingredients": 3,
+      "steps": 5
+    },
+    {
+      "slug": "waragi-uganda",
+      "ingredients": 4,
+      "steps": 8
+    },
+    {
+      "slug": "wesla-burkina-faso",
+      "ingredients": 1,
+      "steps": 3
+    },
+    {
+      "slug": "white-ants-uganda",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "white-bean-and-tomato-salad",
+      "ingredients": 8,
+      "steps": 2
+    },
+    {
+      "slug": "wonjo-gambia",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "xima-mozambique",
+      "ingredients": 4,
+      "steps": 7
+    },
+    {
+      "slug": "yamaccu-burkina-faso",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "zaatar-cured-salmon",
+      "ingredients": 4,
+      "steps": 2
+    },
+    {
+      "slug": "zabi-burkina-faso",
+      "ingredients": 4,
+      "steps": 6
+    },
+    {
+      "slug": "zambezi-bream-namibia",
+      "ingredients": 3,
+      "steps": 7
+    },
+    {
+      "slug": "zucchini-mahshi",
+      "ingredients": 4,
+      "steps": 4
+    },
+    {
+      "slug": "zumita-libya",
+      "ingredients": 4,
+      "steps": 3
+    },
+    {
+      "slug": "zvinyenze-zimbabwe",
+      "ingredients": 2,
+      "steps": 7
+    }
+  ]
+}

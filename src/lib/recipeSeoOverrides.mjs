@@ -38,7 +38,7 @@ export const RECIPE_SEO_OVERRIDES = {
       "How to make South African isijingi: pumpkin or butternut cooked with maize meal. Sweet-savory Zulu porridge, step by step.",
   },
   pilau: {
-    title: "Pilau Recipe — East African Spiced Rice",
+    title: "Tanzanian Beef Pilau Recipe — Spiced Rice",
     description:
       "How to cook Tanzanian pilau: fragrant spiced rice with meat, pilau masala, and Swahili coastal seasoning. Step-by-step method.",
   },
@@ -286,7 +286,7 @@ export const RECIPE_SEO_OVERRIDES = {
   "fufu-drc": {
     title: "How to Make Fufu (DRC) — Congolese Cassava",
     description:
-      "Congolese fufu from the DRC: how to make cassava swallow for soups and stews. Ingredients, dough method, and texture tips.",
+      "DRC fufu ingredients: cassava flour (or cassava and maize flour) and water. How to stir Congolese fufu smooth and serve it with pondu or fish stews.",
   },
   "attieke-ci": {
     title: "Attiéké Recipe — Ivorian Cassava Couscous",
@@ -412,11 +412,6 @@ export const RECIPE_SEO_OVERRIDES = {
     description:
       "Mauritian gateau piment: crispy split-pea fritters with chili. Main ingredients, frying method, and tea-time tips.",
   },
-  "sukuma-wiki-kenyan-collards": {
-    title: "How to Make Sukuma Wiki — Kenyan Collards",
-    description:
-      "Kenyan sukuma wiki (collard greens): sauté with onion and tomato. Step-by-step method and classic ugali pairing.",
-  },
   "fouti-guinea": {
     title: "Fouti Recipe — Guinean Cassava Leaf Dish",
     description:
@@ -494,15 +489,10 @@ export const RECIPE_SEO_OVERRIDES = {
     description:
       "How to make kwanga (chikwanga): fermented cassava bread wrapped and steamed in leaves. DRC method and tips.",
   },
-  "pepesup-gabon": {
-    title: "Pepesup Recipe — Central African Pepper Soup",
-    description:
-      "Central African pepesup pepper soup: spicy broth method with fish or meat for diaspora kitchens.",
-  },
   "kaak-warka": {
-    title: "Kaak Warka Recipe — North African Pastry",
+    title: "Kaak Warka Recipe — Tunisian Almond Ring Cookies",
     description:
-      "How to make kaak warka: North African pastry rounds. Ingredients, bake or fry method, and serving ideas.",
+      "Tunisian kaak warka (kaak warqa): ring cookies wrapped around perfumed almond paste, about 313 kcal per serving. Ingredients and baking method.",
   },
   zlabia: {
     title: "Zlabia Recipe — North African Syrup Fritters",
@@ -601,25 +591,20 @@ export const RECIPE_SEO_OVERRIDES = {
     description:
       "How to cook Kenyan githeri: maize and beans one-pot stew. Ingredients, simmer method, and everyday sides.",
   },
-  "ifisashi-peanut-greens-zambia": {
-    title: "Ifisashi Recipe — Zambian Peanut Greens",
+  "ifisashi-zambia": {
+    title: "Ifisashi Recipe — Zambian Greens in Peanut Sauce",
     description:
-      "Zambian ifisashi: leafy greens in groundnut sauce. Vegan relish method and how to serve with nshima.",
+      "Zambian ifisashi: leafy greens simmered in groundnut sauce, about 8 g protein per serving. Vegan relish method and how to serve it with nshima.",
   },
   "cachupa-rica-cape-verde": {
     title: "Cachupa Rica Recipe — Cape Verde Feast Stew",
     description:
       "Cape Verdean cachupa rica: corn, beans, and meat feast stew. Slow-cook method and how it differs from pobre.",
   },
-  "chambo-ya-kuuka-malawi": {
-    title: "Chambo ya Kuuka Recipe — Lake Malawi Fish",
-    description:
-      "Malawian chambo ya kuuka: Lake Malawi fish prepared traditionally. Ingredients, cook method, and nsima pairing.",
-  },
   "kajaik-sudani-sudan": {
-    title: "Kajaik Recipe — Sudanese Dried Nile Fish",
+    title: "Kajaik Recipe — Sudanese Dried Nile Fish Stew",
     description:
-      "Sudanese kajaik (كاجيك): dried Nile-fish stew. How to rehydrate, season, and serve with asida or kissra.",
+      "Sudanese kajaik (كاجيك): dried Nile-fish stew with onion and tomato. How to rehydrate the fish, season the stew, and serve it with asida or kissra.",
   },
   "kittelly-liberia": {
     title: "Kittelly Recipe — Liberian Sesame Cassava Cakes",
@@ -656,10 +641,10 @@ export const RECIPE_SEO_OVERRIDES = {
     description:
       "Sudanese shorbat adas: cumin red-lentil soup. Ingredients, blend-or-chunky method, and lemon finish.",
   },
-  "firfir-chechebsa-ethiopia-eritrea": {
-    title: "Firfir (Chechebsa) Recipe — Ethiopian Breakfast",
+  "firfir-ethiopia": {
+    title: "Firfir Recipe — Ethiopian Injera in Berbere Sauce",
     description:
-      "Ethiopian firfir / chechebsa: torn injera or bread in spiced butter sauce. Quick breakfast method and tips.",
+      "How to make Ethiopian firfir (fitfit): torn injera simmered in berbere and spiced butter sauce, with or without meat. Quick breakfast method and tips.",
   },
   "atanga-et-manioc-gabon": {
     title: "Atanga et Manioc Recipe — Gabon Safou Plum",
@@ -704,12 +689,7 @@ export const RECIPE_SEO_OVERRIDES = {
   "ingoho-luhya-chicken-kenya": {
     title: "Ingoho Recipe — Luhya Village Chicken Kenya",
     description:
-      "Kenyan Luhya ingoho: celebratory village chicken stew. Seasoning, simmer method, and ugali pairing.",
-  },
-  "kaimati-mahamri-breakfast-kenya-tanzania": {
-    title: "Kaimati & Mahamri Recipe — Coastal Breakfast",
-    description:
-      "East African kaimati and mahamri: sweet spiced fried dough for tea. Dough tips and coastal serving ideas.",
+      "How to cook Luhya ingoho: Kenyan free-range village chicken simmered with onion, tomato, and a splash of cream. Ingredients, method, and ugali pairing.",
   },
   "ravitoto-sy-henakisoa-madagascar": {
     title: "Ravitoto sy Henakisoa Recipe — Madagascar",
@@ -721,7 +701,7 @@ export const RECIPE_SEO_OVERRIDES = {
     description:
       "Liberian fufu with pepper soup: cassava swallow plus spicy broth. Dough tips and classic soup pairings.",
   },
-  sambos: {
+  "sambos-madagascar": {
     title: "Sambos Recipe — Malagasy Meat Samosas",
     description:
       "Malagasy sambos: crisp triangular meat pastries. Filling, fold method, and frying tips for parties.",
@@ -834,7 +814,7 @@ export const RECIPE_SEO_OVERRIDES = {
   "sukuma-wiki-kenya": {
     title: "Sukuma Wiki Recipe — Kenyan Collard Greens",
     description:
-      "How to cook sukuma wiki: Kenyan collard greens with onion and tomato. Everyday side for ugali.",
+      "How to make Kenyan sukuma wiki (collard greens): sauté with onion and tomato for a quick everyday side to ugali. Ingredients, method, and tips.",
   },
   "matoke-uganda": {
     title: "Matoke Recipe — Ugandan Steamed Plantain",
@@ -859,7 +839,7 @@ export const RECIPE_SEO_OVERRIDES = {
   koshari: {
     title: "Koshari Recipe — Egyptian Rice Lentil Plate",
     description:
-      "How to make koshari: Egyptian rice, lentils, pasta, chickpeas, and spicy tomato sauce. Layered street-food method.",
+      "How to make koshari (koshary): Egyptian rice, lentils, pasta, and chickpeas under spicy tomato sauce and crispy onions. Layered street-food method.",
   },
   "tibs-sizzling-ethiopian": {
     title: "Tibs Recipe — Ethiopian Sautéed Beef",
@@ -885,6 +865,290 @@ export const RECIPE_SEO_OVERRIDES = {
     title: "Eru Recipe — Cameroonian Forest Greens Stew",
     description:
       "How to make Cameroonian eru: wild spinach and waterleaf stew with palm oil and smoked fish.",
+  },
+
+  // --- Bing Webmaster Dec 27: AI-cited pages without curated snippets ---
+  "boo-stew-uganda": {
+    title: "Boo Stew Recipe — Acholi Cowpea Leaf Stew (Uganda)",
+    description:
+      "How to make Ugandan boo: Acholi cowpea leaves simmered in roasted groundnut paste until creamy. Ingredients, method, and millet bread pairing.",
+  },
+  "queen-cake-uganda": {
+    title: "Ugandan Queen Cake Recipe — Tea-Time Sponge Cakes",
+    description:
+      "How to bake Ugandan queen cakes: buttery lemon-vanilla sponge cakes sold in Kampala cafés and shops. Ingredients, oven method, and tea pairing.",
+  },
+  "caldo-de-cabrito-guinea-bissau": {
+    title: "Caldo de Cabrito Recipe — Guinea-Bissau Goat Soup",
+    description:
+      "Bissau-Guinean caldo de cabrito: goat broth with cassava, tomato, scotch bonnet, and bay leaf. A Portuguese-African comfort soup, step by step.",
+  },
+  "kitfo-leb-leb-ethiopia": {
+    title: "Kitfo Leb Leb Recipe — Lightly Cooked Ethiopian Kitfo",
+    description:
+      "Kitfo leb leb: Ethiopian minced beef warmed in niter kibbeh with mitmita instead of served raw. Ingredients, method, and ayib and gomen sides.",
+  },
+  "somali-biryani-somalia": {
+    title: "Somali Biryani Recipe — Bariis Iskukaris with Goat",
+    description:
+      "Do Somalis eat biryani? Yes: bariis iskukaris is Somalia's one-pot spiced rice with goat or lamb, raisins, and boiled eggs. Ingredients and method.",
+  },
+  hssoua: {
+    title: "Hssoua Recipe — Moroccan Semolina Milk Porridge",
+    description:
+      "Moroccan hssoua (حسوة): fine semolina or barley porridge cooked in milk and finished with butter, honey, or dates. Ingredients and 15-minute method.",
+  },
+
+  // --- Bing Webmaster Dec 27: query-matched titles (pos 1–10, 0% CTR) ---
+  sambusa: {
+    title: "Somali Sambusa Recipe — Beef or Lamb Samosas",
+    description:
+      "How to make Somali sambusa with ground beef or lamb: spiced filling, folding the triangles, and frying until crisp. A Ramadan iftar favourite.",
+  },
+  "tsebhi-derho-eritrea": {
+    title: "Tsebhi Derho Recipe — Eritrean Spicy Chicken Stew",
+    description:
+      "How to make Eritrean tsebhi derho (dorho tsebhi): chicken and boiled eggs in a berbere, tomato, and niter kibbeh sauce. Serve with injera.",
+  },
+  "sayadeya-rice": {
+    title: "Sayadeya Rice Recipe — Egyptian Fisherman's Rice",
+    description:
+      "How to cook Egyptian sayadeya rice: brown fisherman's rice with caramelised onions, cumin, and cardamom, served with fried or baked fish.",
+  },
+  "delelele-botswana": {
+    title: "Delelele Recipe — Botswana Okra Relish",
+    description:
+      "How to make Botswana delelele: a slippery okra relish from the northeast, eaten with bogobe (sorghum porridge). Ingredients, method, and tips.",
+  },
+  "bambucha-equatorial-guinea": {
+    title: "Bambucha Recipe — Equatorial Guinea Plantain Mash",
+    description:
+      "How to make bambucha (Guinea Ecuatorial): pounded plantains mixed with palm oil and dried fish. Ingredients, method, and how it is served.",
+  },
+  "brochettes-burkina-faso": {
+    title: "Brochettes Recipe — Burkina Faso Grilled Skewers",
+    description:
+      "How to make Burkinabè brochettes: spiced meat skewers grilled over charcoal with an onion and pepper dip, Ouagadougou street-food style.",
+  },
+  "bouillie-chad": {
+    title: "La Bouillie Recipe — Chadian Millet Porridge",
+    description:
+      "How to make Chadian bouillie: smooth millet or sorghum porridge, Chad's everyday breakfast and sustaining meal. Ingredients, method, and tips.",
+  },
+  "chigumu-malawi": {
+    title: "Chigumu Recipe — Malawian Maize and Banana Cake",
+    description:
+      "Malawian chigumu: fresh green maize and ripe banana steamed into a sweet cake, about 210 kcal per serving. Ingredients, steaming method, tips.",
+  },
+  "kop-south-sudan": {
+    title: "Kop Recipe — South Sudanese Fermented Sorghum Milk",
+    description:
+      "What kop is in South Sudan: a fermented sorghum milk drink. How to prepare it at home, how long to ferment it, and how it is served.",
+  },
+  "stuffed-pigeon-hamam-mahshi": {
+    title: "Hamam Mahshi Recipe — Egyptian Stuffed Squab",
+    description:
+      "Egyptian hamam mahshi: whole squab (pigeon) stuffed with spiced freekeh or rice, simmered, then roasted golden. Ingredients and method.",
+  },
+  "kunu-aya-nigeria": {
+    title: "Kunu Aya Recipe — Nigerian Tiger Nut Milk Drink",
+    description:
+      "How to make kunu aya (kunnu aya): Nigerian tiger nut milk blended with dates, coconut, and ginger. About 174 kcal per serving. Ingredients and method.",
+  },
+  "abala-nigeria": {
+    title: "Abala Recipe — Nigerian Steamed Cassava Pudding",
+    description:
+      "How to make Nigerian abala: fermented cassava pudding steamed in banana leaves, a coastal cousin of moi moi. Ingredients, wrapping, and steaming.",
+  },
+  "puff-puff-cm": {
+    title: "Cameroon Puff Puff Recipe — Sweet Fried Dough Balls",
+    description:
+      "How to make Cameroonian puff puff: sweet yeast dough fried into fluffy golden balls, a street snack across Central and West Africa. Method and tips.",
+  },
+  "kinche-ethiopia": {
+    title: "Kinche Recipe — Ethiopian Cracked Wheat Breakfast",
+    description:
+      "How to make Ethiopian kinche (qinche): cracked wheat or barley cooked soft and tossed with spiced niter kibbeh. Quick breakfast method and tips.",
+  },
+  "ugba-nigeria": {
+    title: "Ugba Recipe — Nigerian Fermented Oil Bean (Ukpaka)",
+    description:
+      "How to prepare ugba (ukpaka), the Igbo fermented oil bean, as a spicy palm-oil salad, appetizer, or abacha topping. Ingredients and method.",
+  },
+  "degue-mali": {
+    title: "Dégué Recipe — Malian Millet and Yogurt Dessert",
+    description:
+      "How to make Malian dégué (degue): millet pearls stirred into sweet yogurt with vanilla and nutmeg. Ingredients, method, and chilling tips.",
+  },
+  "ladob-banann-seychelles": {
+    title: "Ladob Banann Recipe — Seychelles Banana in Coconut",
+    description:
+      "Seychellois ladob banann: ripe bananas simmered in sweet coconut milk with vanilla and nutmeg. Ingredients, method, and serving tips.",
+  },
+  "egyptian-lentil-rice": {
+    title: "Koshari Asfar Recipe — Egyptian Yellow Lentil Rice",
+    description:
+      "How to make koshary asfar: Egyptian yellow split lentils cooked with rice, ghee, and cumin, often served with boiled eggs. Ingredients and method.",
+  },
+  "mullah-bamia-sudan": {
+    title: "Mullah Bamia Recipe — Sudanese Okra Stew with Lamb",
+    description:
+      "How to make Sudanese mullah bamia: a rich, thick okra and lamb stew served over asida or rice. Ingredients, simmer method, and serving tips.",
+  },
+  "kissangua-angola": {
+    title: "Kissangua Recipe — Angolan Fermented Corn Drink",
+    description:
+      "How to make Angolan kissangua: a lightly fermented, non-alcoholic corn drink (some versions use pineapple skins). Ingredients, ferment time, tips.",
+  },
+  "chibwabwa-zambia": {
+    title: "Chibwabwa Recipe — Zambian Pumpkin Leaves",
+    description:
+      "How to cook Zambian chibwabwa: pumpkin leaves simmered with groundnuts into a thick relish for nshima. Ingredients, method, and serving tips.",
+  },
+  "makayabu-drc": {
+    title: "Makayabu Recipe — Congolese Salted Fish (DRC)",
+    description:
+      "How to make Congolese makayabu: salted dried fish desalted and cooked in palm oil sauce with vegetables. Ingredients, method, and serving ideas.",
+  },
+  "walwal-south-sudan": {
+    title: "Walwal Recipe — South Sudanese Sorghum Beer",
+    description:
+      "What walwal is: South Sudan's milky, tangy fermented sorghum beer for celebrations. How it is brewed, the ingredients, and serving traditions.",
+  },
+  "lamb-shank-fatteh": {
+    title: "Lamb Shank Fatteh Recipe — Egyptian Feast Dish",
+    description:
+      "Egyptian lamb shank fatteh: braised lamb over toasted bread, buttery rice, and garlic-vinegar sauce. Ingredients, layering method, and tips.",
+  },
+  "plantain-porridge-nigeria": {
+    title: "Unripe Plantain Porridge Recipe — Nigeria",
+    description:
+      "Nigerian unripe plantain porridge: plantain cooked with palm oil, smoked fish, and greens, about 270 kcal per serving. Ingredients and method.",
+  },
+  "emahewu-eswatini": {
+    title: "Emahewu Recipe — Eswatini Fermented Maize Drink",
+    description:
+      "How to make Swazi emahewu: a thick, creamy fermented maize-meal drink enjoyed daily in Eswatini. Ingredients, fermentation time, and tips.",
+  },
+  "caril-de-caracois-mozambique": {
+    title: "Caril de Caracóis — Mozambican Snail Curry",
+    description:
+      "Mozambican caril de caracóis: sea snails cooked in a coconut milk curry with spices. Ingredients, cleaning tips, and simmer method.",
+  },
+  "shiro-wat-ethiopia": {
+    title: "Shiro Wat Recipe — Ethiopian Chickpea Stew",
+    description:
+      "How to make Ethiopian shiro wat (shiro wot): spiced chickpea flour stew with berbere, about 18 g protein per serving. Vegan method and injera pairing.",
+  },
+  "bouye-juice-senegal": {
+    title: "Bouye Juice Recipe — Senegalese Baobab Drink",
+    description:
+      "How to make bouye juice (jus de bouye): Senegal's thick, tangy baobab fruit drink, sweetened and served cold. Ingredients and step-by-step method.",
+  },
+  "catatos-angola": {
+    title: "Catatos Recipe — Angolan Fried Caterpillars",
+    description:
+      "What catatos taste like: Angolan caterpillars fried crisp with garlic and lemon, a protein-rich delicacy. Ingredients, cleaning, and frying method.",
+  },
+  "hodzeko-zimbabwe": {
+    title: "Hodzeko Recipe — Zimbabwe Chanterelle Mushroom Stew",
+    description:
+      "How to cook Zimbabwean hodzeko: wild chanterelle mushrooms stewed with onion, tomato, and peanut butter. Ingredients, method, and sadza pairing.",
+  },
+  "ewa-agoyin-nigeria": {
+    title: "Ewa Agoyin Recipe — Nigerian Beans and Pepper Sauce",
+    description:
+      "How to make ewa agoyin: soft mashed beans with dark agoyin pepper sauce, Lagos's favourite street breakfast. Ingredients, method, and serving tips.",
+  },
+  "okok-cameroon": {
+    title: "Okok Recipe — Cameroonian Gnetum Leaves and Peanuts",
+    description:
+      "How to cook Cameroonian okok: wild gnetum leaves with ground peanuts, crayfish, and palm oil. Ingredients, method, and cassava pairing.",
+  },
+  "zaatar-cured-salmon": {
+    title: "Za'atar-Cured Salmon with Tzatziki Recipe",
+    description:
+      "Za'atar-cured salmon: fillet cured with salt, sugar, lemon zest, and za'atar, then sliced thin over tzatziki. Ingredients, curing time, and serving.",
+  },
+  "bushera-uganda": {
+    title: "Bushera Recipe — Ugandan Fermented Millet Drink",
+    description:
+      "How to make Ugandan bushera: a thick, tangy fermented millet and sorghum drink. Ways it is prepared, ingredients, and step-by-step method.",
+  },
+  "cafe-touba-senegal": {
+    title: "Café Touba Recipe — Senegalese Spiced Coffee",
+    description:
+      "How to make café Touba: Senegalese coffee roasted with djar (selim pepper) and cloves. Spice ingredients, brewing method, and serving tips.",
+  },
+  "gomen-ethiopia": {
+    title: "Gomen Recipe — Ethiopian Collard Greens",
+    description:
+      "How to make Ethiopian gomen: collard greens braised with garlic, ginger, and spiced clarified butter. Ingredients, method, and injera pairing.",
+  },
+  "sabaayad-somalia": {
+    title: "Sabaayad Recipe — Flaky Somali Flatbread",
+    description:
+      "How to make Somali sabaayad: flaky pan-fried flatbread like paratha, about 300 kcal per serving. Ingredients, layering method, and frying tips.",
+  },
+  "futali-malawi": {
+    title: "Futali Recipe — Malawian Pumpkin with Groundnuts",
+    description:
+      "Authentic Malawian futali: pumpkin mashed with groundnut flour into a creamy, filling side dish. Ingredients, method, and serving tips.",
+  },
+  "egga-egyptian-frittata": {
+    title: "Eggah Recipe — Egyptian Herb Frittata",
+    description:
+      "Egyptian eggah (egga): a baked frittata packed with parsley, dill, onion, and cumin. Ingredients, oven method, and how to serve it.",
+  },
+  "ogi-nigeria": {
+    title: "Ogi (Pap) Recipe — Nigerian Fermented Corn Porridge",
+    description:
+      "How to make ogi (akamu / pap): Nigerian fermented cereal starch cooked into smooth porridge for breakfast, served with akara or moi moi.",
+  },
+  "miyan-kubewa-nigeria": {
+    title: "Miyan Kubewa Recipe — Hausa Okra and Dawadawa Soup",
+    description:
+      "How to make miyan kubewa: northern Nigerian okra soup with dawadawa, thinner and earthier than obe ila. Ingredients, method, and tuwo pairing.",
+  },
+  "kicha-fit-fit-eritrea": {
+    title: "Kicha Fit-Fit Recipe — Eritrean Berbere Breakfast",
+    description:
+      "How to make Eritrean kicha fit-fit: torn flatbread tossed in berbere and spiced butter, served with yogurt. Quick breakfast method and tips.",
+  },
+  "cabidela-de-galinha-angola": {
+    title: "Cabidela Recipe — Angolan Chicken Stew",
+    description:
+      "Angolan cabidela de galinha: chicken stewed in its own blood with vinegar, a dish of Portuguese origin. Ingredients, method, and funge pairing.",
+  },
+  "incwancwa-eswatini-fermented": {
+    title: "Incwancwa Recipe — Eswatini Sour Maize Porridge",
+    description:
+      "How to make Swazi incwancwa: tangy fermented maize porridge served thin as a refreshing side. Ingredients, fermentation time, and method.",
+  },
+  "xalwo-somalia": {
+    title: "Xalwo Recipe — Somali Halwa Sweet",
+    description:
+      "How to make Somali xalwo (halwa): a dense, chewy sweet of cornstarch, sugar, and cardamom served at weddings and Eid. Ingredients and method.",
+  },
+  "gaat-eritrea": {
+    title: "Ga'at Recipe — Eritrean Porridge with Berbere Butter",
+    description:
+      "How to make Eritrean ga'at (genfo): thick wheat porridge with a well of berbere butter in the centre. Ingredients, stirring method, and serving.",
+  },
+  "benachin-gambia": {
+    title: "Benachin Recipe — Gambian One-Pot Rice with Fish",
+    description:
+      "How to make Gambian benachin (benechin): one-pot rice with fish, vegetables, and tomato sauce, the national lunch dish. Ingredients and method.",
+  },
+  "cuscuz-de-milho-cape-verde": {
+    title: "Cuscuz Recipe — Cape Verdean Steamed Corn Couscous",
+    description:
+      "How to make Cape Verdean cuscuz: steamed corn couscous eaten sweet with milk and sugar or savoury with fish. Ingredients and steaming method.",
+  },
+  "mahshi-cromb-cairo-egypt": {
+    title: "Mahshi Kromb Recipe — Egyptian Stuffed Cabbage",
+    description:
+      "How to make Egyptian mahshi kromb (cromb): cabbage leaves rolled around herbed, spiced rice and simmered in broth. Ingredients and method.",
   },
 };
 

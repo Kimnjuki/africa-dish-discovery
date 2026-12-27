@@ -15,6 +15,7 @@ import {
 import { supabase } from "@/integrations/supabase/client";
 import NotFound from "@/pages/NotFound";
 import { canonicalRecipeSlug } from "@/lib/recipeSlugAliases.mjs";
+import { collectionSeoDescription } from "@/lib/collectionSeo.mjs";
 
 type RecipeRow = {
   id: string;
@@ -24,12 +25,49 @@ type RecipeRow = {
   country: string | null;
 };
 
+type DbCollection = {
+  slug: string;
+  title: string;
+  intro: string | null;
+  seo_description: string | null;
+};
+
 const SeasonalCollections = () => {
   const { slug } = useParams<{ slug?: string }>();
   const collection = slug ? getSeasonalCollection(slug) : null;
   const active = useMemo(() => getActiveSeasonalCollections(), []);
   const [recipes, setRecipes] = useState<RecipeRow[]>([]);
   const [loading, setLoading] = useState(Boolean(slug));
+  const [dbCollections, setDbCollections] = useState<DbCollection[]>([]);
+
+  useEffect(() => {
+    if (slug) return;
+    let cancelled = false;
+    (async () => {
+      type LooseDb = {
+        from: (table: string) => {
+          select: (cols: string) => {
+            eq: (col: string, val: boolean) => {
+              order: (
+                col: string,
+                opts: { ascending: boolean }
+              ) => Promise<{ data: DbCollection[] | null }>;
+            };
+          };
+        };
+      };
+      const db = supabase as unknown as LooseDb;
+      const { data } = await db
+        .from("collections")
+        .select("slug,title,intro,seo_description")
+        .eq("is_active", true)
+        .order("title", { ascending: true });
+      if (!cancelled) setDbCollections(data || []);
+    })();
+    return () => {
+      cancelled = true;
+    };
+  }, [slug]);
 
   useEffect(() => {
     if (!collection) return;
@@ -62,16 +100,16 @@ const SeasonalCollections = () => {
     return (
       <div className="min-h-screen bg-background">
         <PageMeta
-          title="Seasonal & Holiday African Recipe Collections | LadhaQuest"
-          description="Holiday and seasonal African recipe collections for Ramadan, Eid, Christmas, Independence Day cookouts, and back-to-school meal prep."
+          title="African Recipe Collections | LadhaQuest"
+          description="Holiday menus and curated African recipe collections, including Ramadan, Eid, Sahel cooking, millet staples, and mild dishes with no chilli."
           canonical="https://www.ladhaquest.com/collections"
         />
         <Navigation />
         <main className="container mx-auto max-w-4xl px-4 pb-16 pt-24 sm:px-6">
           <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Collections" }]} />
-          <h1 className="mb-3 text-3xl font-bold sm:text-4xl">Seasonal & holiday collections</h1>
+          <h1 className="mb-3 text-3xl font-bold sm:text-4xl">African recipe collections</h1>
           <p className="mb-8 text-muted-foreground">
-            Editor-curated menus that rotate with the calendar — evergreen URLs, updated each year.
+            Holiday menus and curated collections — evergreen URLs for seasonal cooking, Sahel staples, millet, and mild dishes.
           </p>
           {active.length > 0 && (
             <p className="mb-6 text-sm">
@@ -88,6 +126,19 @@ const SeasonalCollections = () => {
               >
                 <h2 className="mb-2 text-lg font-semibold">{c.title}</h2>
                 <p className="text-sm text-muted-foreground">{c.description}</p>
+              </Link>
+            ))}
+            {dbCollections.map((c) => (
+              <Link
+                key={c.slug}
+                to={`/collections/${c.slug}`}
+                className="rounded-lg border p-5 hover:border-primary/50"
+              >
+                <h2 className="mb-2 text-lg font-semibold">{c.title}</h2>
+                <p className="text-sm text-muted-foreground">
+                  {collectionSeoDescription(c.slug, c.seo_description || c.intro || "") ||
+                    "Curated African recipes from the LadhaQuest catalog."}
+                </p>
               </Link>
             ))}
           </div>

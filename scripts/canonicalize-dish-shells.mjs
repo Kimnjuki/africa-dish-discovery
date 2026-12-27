@@ -83,7 +83,18 @@ for (const base of ["public", "dist"]) {
       removed += 1;
       continue;
     }
-    writeFileSync(file, dishRedirectHtml(target));
+    let lastErr;
+    for (let i = 0; i < 8; i++) {
+      try {
+        writeFileSync(file, dishRedirectHtml(target));
+        lastErr = null;
+        break;
+      } catch (err) {
+        lastErr = err;
+        Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, 80 * (i + 1));
+      }
+    }
+    if (lastErr) throw lastErr;
     rewritten += 1;
     if (base === "public") pairs.push([`/dish/${slug}`, target]);
   }

@@ -20,6 +20,322 @@ import { canonicalizeInternalHref } from "./publicInternalHref.mjs";
 
 /** @type {Record<string, RecipeEnrichment>} */
 export const RECIPE_SEO_ENRICHMENT = {
+  // --- Bing AI citations + question queries (Bing Webmaster, Dec 27 2026) ---
+  "boo-stew-uganda": {
+    dishSlug: "boo-stew-uganda",
+    keyPhrases: ["boo stew recipe", "boo acholi dish", "Ugandan cowpea leaf stew", "Acholi boo"],
+    faqs: [
+      {
+        q: "What is boo stew?",
+        a: "Boo is the Acholi name for cowpea leaves. Boo stew is a northern Ugandan dish of chopped cowpea leaves simmered with roasted groundnut (peanut) paste, onion, and tomato until thick and creamy.",
+      },
+      {
+        q: "What is boo stew served with?",
+        a: "Traditionally millet bread (kalo) or posho made from maize meal. Tear off a piece of the starch and use it to scoop the stew.",
+      },
+      {
+        q: "Can I use frozen or dried cowpea leaves?",
+        a: "Yes. Thaw frozen leaves and squeeze out excess water. Soak dried leaves until soft, then simmer them a little longer until tender before adding the groundnut paste.",
+      },
+      {
+        q: "Is boo stew vegan and how nutritious is it?",
+        a: "As written it is vegan: leaves, groundnut paste, vegetables, and oil. LadhaQuest estimates about 450 kcal and 20 g protein per serving, mostly from the groundnut paste.",
+      },
+    ],
+    internalLinks: [
+      { href: "/country/uganda", label: "Ugandan recipes" },
+      { href: "/recipe/queen-cake-uganda", label: "Ugandan queen cake" },
+      { href: "/recipe/bean-stew-uganda", label: "Ugandan bean stew" },
+      { href: "/recipe/cassava-groundnut-uganda", label: "Cassava with groundnut paste" },
+      { href: "/recipe/ifisashi-zambia", label: "Ifisashi (Zambian peanut greens)" },
+      { href: "/east-african-recipes", label: "East African recipes" },
+    ],
+  },
+  "queen-cake-uganda": {
+    dishSlug: "queen-cake-uganda",
+    keyPhrases: ["ugandan queen cake", "queens cake uganda", "queen cakes recipe"],
+    faqs: [
+      {
+        q: "What is a Ugandan queen cake?",
+        a: "Queen cakes are small butter sponge cakes, similar to fairy cakes or plain cupcakes, flavoured with vanilla and often lemon zest. They are sold in Ugandan shops and cafés as a tea-time snack.",
+      },
+      {
+        q: "How are queen cakes different from cupcakes?",
+        a: "They are usually left unfrosted and baked in small tins or paper cases, so the buttery sponge itself is the treat.",
+      },
+      {
+        q: "What do Ugandans eat with queen cakes?",
+        a: "Most often a cup of tea (milky chai) or a soda, as a mid-morning or afternoon snack.",
+      },
+    ],
+    internalLinks: [
+      { href: "/country/uganda", label: "Ugandan recipes" },
+      { href: "/recipe/boo-stew-uganda", label: "Boo stew" },
+      { href: "/recipe/mandazi-ke", label: "Mandazi" },
+      { href: "/recipe/mahamri-kenya", label: "Mahamri" },
+      { href: "/east-african-recipes", label: "East African recipes" },
+    ],
+  },
+  "somali-biryani-somalia": {
+    dishSlug: "somali-biryani-somalia",
+    keyPhrases: ["somali biryani", "do somalis have biryani", "bariis iskukaris"],
+    faqs: [
+      {
+        q: "Do Somalis eat biryani?",
+        a: "Yes. Somali biryani, closely related to bariis iskukaris (\"mixed rice\"), is spiced rice cooked with goat or lamb and served at family meals, weddings, and Eid.",
+      },
+      {
+        q: "How is Somali biryani different from Indian biryani?",
+        a: "It is usually a more rustic one-pot dish rather than layered and sealed. The flavour comes from xawaash-style spices such as cumin, cardamom, cinnamon, cloves, and black pepper, with raisins and boiled eggs on top.",
+      },
+      {
+        q: "What do you serve with Somali biryani?",
+        a: "Many Somali families serve rice with a banana on the side and a hot green chili sauce (basbaas), plus a simple salad.",
+      },
+    ],
+    internalLinks: [
+      { href: "/country/somalia", label: "Somali recipes" },
+      { href: "/recipe/sambusa", label: "Somali sambusa" },
+      { href: "/recipe/baasto-somalia", label: "Somali baasto" },
+      { href: "/recipe/sabaayad-somalia", label: "Sabaayad flatbread" },
+      { href: "/recipe/xalwo-somalia", label: "Xalwo" },
+    ],
+  },
+  "ingoho-luhya-chicken-kenya": {
+    dishSlug: "ingoho-luhya-chicken-kenya",
+    keyPhrases: ["ingoho recipe", "ingoho chicken recipe kenya", "Luhya chicken"],
+    faqs: [
+      {
+        q: "What is ingoho?",
+        a: "Ingoho is the Luhya word for chicken. In western Kenya the dish is a free-range (kienyeji) chicken stew cooked for honoured guests and celebrations.",
+      },
+      {
+        q: "Can I use a store-bought chicken instead of kienyeji chicken?",
+        a: "Yes, but reduce the cooking time. Free-range village chicken is tougher and is usually boiled until tender before it is stewed; a broiler needs only a short simmer.",
+      },
+      {
+        q: "What is ingoho served with?",
+        a: "Ugali (obusuma in Luhya) and traditional greens are the classic partners.",
+      },
+    ],
+    internalLinks: [
+      { href: "/country/kenya", label: "Kenyan recipes" },
+      { href: "/recipe/sukuma-wiki-kenya", label: "Sukuma wiki" },
+      { href: "/recipe/chapati", label: "Kenyan chapati" },
+      { href: "/recipe/nyama-choma", label: "Nyama choma" },
+      { href: "/east-african-recipes", label: "East African recipes" },
+    ],
+  },
+  "kitfo-leb-leb-ethiopia": {
+    dishSlug: "kitfo-leb-leb-ethiopia",
+    keyPhrases: ["kitfo leb leb", "lightly cooked kitfo", "Ethiopian kitfo"],
+    faqs: [
+      {
+        q: "What does leb leb mean for kitfo?",
+        a: "Kitfo is ordered by doneness: tire (raw), leb leb (lightly warmed in spiced butter), or yebesele (fully cooked). Leb leb keeps the beef tender while taking the raw edge off.",
+      },
+      {
+        q: "What is served with kitfo leb leb?",
+        a: "Ayib (fresh Ethiopian cheese), gomen (collard greens), and injera or kocho, with extra mitmita on the side.",
+      },
+      {
+        q: "Is lightly cooked kitfo safe to eat?",
+        a: "Partly cooked beef carries some risk. Use very fresh beef from a trusted butcher, and cook it through (yebesele) for children, pregnant guests, or anyone with a weakened immune system.",
+      },
+    ],
+    internalLinks: [
+      { href: "/recipe/kitfo-ethiopia", label: "Classic kitfo" },
+      { href: "/recipe/gomen-ethiopia", label: "Gomen" },
+      { href: "/recipe/injera", label: "Injera" },
+      { href: "/country/ethiopia", label: "Ethiopian recipes" },
+      { href: "/ethiopian-recipes", label: "Ethiopian recipe hub" },
+    ],
+  },
+  "caldo-de-cabrito-guinea-bissau": {
+    dishSlug: "caldo-de-cabrito-guinea-bissau",
+    keyPhrases: ["caldo de cabrito", "Guinea-Bissau goat soup", "Bissau-Guinean food"],
+    faqs: [
+      {
+        q: "What is caldo de cabrito?",
+        a: "Caldo de cabrito means \"young goat broth\" in Portuguese. In Guinea-Bissau it is a goat soup with cassava, tomato, onion, garlic, scotch bonnet, and bay leaf.",
+      },
+      {
+        q: "What is caldo de cabrito served with?",
+        a: "Usually plain white rice, which soaks up the peppery broth.",
+      },
+      {
+        q: "Can I use lamb or mutton instead of goat?",
+        a: "Yes. Lamb shoulder or mutton works well; simmer until the meat is tender before adding the cassava so it does not turn to mush.",
+      },
+    ],
+    internalLinks: [
+      { href: "/country/guinea-bissau", label: "Guinea-Bissau recipes" },
+      { href: "/recipe/caldo-de-mancarra-guinea-bissau", label: "Caldo de mancarra" },
+      { href: "/recipe/caldo-branco-guinea-bissau", label: "Caldo branco" },
+      { href: "/recipe/cachupa", label: "Cape Verdean cachupa" },
+      { href: "/west-african-recipes", label: "West African recipes" },
+    ],
+  },
+  hssoua: {
+    dishSlug: "hssoua",
+    keyPhrases: ["hssoua", "Moroccan semolina porridge", "morocco porridge ingredients"],
+    faqs: [
+      {
+        q: "What is hssoua?",
+        a: "Hssoua (حسوة) is a Moroccan porridge-soup of fine semolina or barley grits cooked in milk or water, eaten for breakfast, on cold evenings, or at suhoor in Ramadan.",
+      },
+      {
+        q: "What are the ingredients in Moroccan hssoua?",
+        a: "The milk version needs fine semolina, whole milk, butter, honey, and a pinch of salt, with dates as an optional topping. Barley versions (hssoua belboula) use barley grits instead of semolina.",
+      },
+      {
+        q: "How do you avoid lumps in hssoua?",
+        a: "Heat the milk until steaming, then whisk the semolina in slowly and keep stirring on low heat for 10 to 15 minutes.",
+      },
+    ],
+    internalLinks: [
+      { href: "/country/morocco", label: "Moroccan recipes" },
+      { href: "/recipe/harira-soup", label: "Harira" },
+      { href: "/recipe/msemen-morocco", label: "Msemen" },
+      { href: "/recipe/baghrir", label: "Baghrir" },
+      { href: "/african-breakfast-recipes", label: "African breakfast recipes" },
+    ],
+  },
+  "shiro-wat-ethiopia": {
+    dishSlug: "shiro-wat-ethiopia",
+    keyPhrases: ["shiro wat", "shiro wot", "shiro wat protein"],
+    faqs: [
+      {
+        q: "Is shiro wat high in protein?",
+        a: "It is a good plant-protein dish. LadhaQuest estimates about 18 g protein per serving from the chickpea flour, which is why shiro is a staple on Ethiopian Orthodox fasting days.",
+      },
+      {
+        q: "What is shiro powder?",
+        a: "Roasted chickpea (or broad bean) flour, usually pre-seasoned with garlic, ginger, and berbere. It dissolves into a smooth, thick stew when whisked into simmering water.",
+      },
+      {
+        q: "Is shiro wat the same as shiro wot?",
+        a: "Yes. Wat and wot are two spellings of the Amharic word for stew.",
+      },
+    ],
+    internalLinks: [
+      { href: "/recipe/injera", label: "Injera" },
+      { href: "/recipe/misir-wat-ethiopia", label: "Misir wat" },
+      { href: "/recipe/gomen-ethiopia", label: "Gomen" },
+      { href: "/country/ethiopia", label: "Ethiopian recipes" },
+      { href: "/ethiopian-recipes", label: "Ethiopian recipe hub" },
+    ],
+  },
+  "ifisashi-zambia": {
+    dishSlug: "ifisashi-zambia",
+    keyPhrases: ["ifisashi", "is ifisashi rich in protein", "Zambian peanut greens"],
+    faqs: [
+      {
+        q: "Is ifisashi rich in protein?",
+        a: "Moderately. LadhaQuest estimates about 8 g protein per serving, mostly from the groundnuts. Serve it with nshima and beans or fish for a higher-protein meal.",
+      },
+      {
+        q: "Which greens are used for ifisashi?",
+        a: "Pumpkin leaves (chibwabwa), sweet potato leaves (kalembula), rape, or other leafy greens. Spinach or kale work outside Zambia.",
+      },
+      {
+        q: "Is ifisashi vegan?",
+        a: "Yes. It is greens, groundnuts or peanut butter, tomato, onion, and salt.",
+      },
+    ],
+    internalLinks: [
+      { href: "/country/zambia", label: "Zambian recipes" },
+      { href: "/recipe/chibwabwa-zambia", label: "Chibwabwa" },
+      { href: "/recipe/kalembula-zambia", label: "Kalembula" },
+      { href: "/recipe/katapa-zambia", label: "Katapa" },
+      { href: "/recipe/boo-stew-uganda", label: "Boo stew (Uganda)" },
+    ],
+  },
+  "chigumu-malawi": {
+    dishSlug: "chigumu-malawi",
+    keyPhrases: ["chigumu", "chigumu calories", "Malawian maize cake"],
+    faqs: [
+      {
+        q: "How many calories are in chigumu?",
+        a: "LadhaQuest estimates about 210 kcal per serving, mostly carbohydrate from the maize, banana, and sugar.",
+      },
+      {
+        q: "What is chigumu made from?",
+        a: "Fresh green maize grated off the cob, mashed ripe banana, a little sugar, and a pinch of salt, steamed into a firm, sweet cake.",
+      },
+    ],
+    internalLinks: [
+      { href: "/country/malawi", label: "Malawian recipes" },
+      { href: "/recipe/futali-malawi", label: "Futali" },
+      { href: "/recipe/chambo-malawi", label: "Chambo" },
+      { href: "/recipe/mbatata-sweet-potato-cookies-malawi", label: "Mbatata cookies" },
+    ],
+  },
+  "chakchouka-algeria": {
+    dishSlug: "chakchouka-algeria",
+    keyPhrases: ["chakchouka", "algeria chakcouta", "is chakchouka Algerian"],
+    faqs: [
+      {
+        q: "Is chakchouka from Algeria?",
+        a: "Chakchouka is a Maghrebi dish cooked across Algeria, Tunisia, and Libya. Algerian homes make it with peppers, tomatoes, onion, and eggs poached in the sauce.",
+      },
+      {
+        q: "Is chakchouka the same as shakshuka?",
+        a: "Yes, they are the same family of dish. Shakshuka is the spelling that spread internationally; chakchouka and chakcouta are North African spellings.",
+      },
+      {
+        q: "Is chakchouka the same as chakhchoukha?",
+        a: "No. Chakhchoukha is a different Algerian dish of torn flatbread soaked in a meat and vegetable stew.",
+      },
+    ],
+    internalLinks: [
+      { href: "/country/algeria", label: "Algerian recipes" },
+      { href: "/recipe/ziri-zouna", label: "Ziri zouna" },
+      { href: "/recipe/boulou", label: "Boulou" },
+      { href: "/north-african-recipes", label: "North African recipes" },
+    ],
+  },
+  sambusa: {
+    dishSlug: "sambusa",
+    keyPhrases: ["somali sambusa", "sambusa with ground beef or lamb", "Somali samosa"],
+    faqs: [
+      {
+        q: "Should Somali sambusa use beef or lamb?",
+        a: "Either works. Ground beef is the everyday choice; lamb is richer and common for festive batches. Lentil fillings make a vegetarian version.",
+      },
+      {
+        q: "How is sambusa different from a samosa?",
+        a: "They are related through Indian Ocean trade. Somali sambusa uses a thin wrapper folded into tight triangles and a cumin- and coriander-spiced filling, and it is a fixture of Ramadan iftar.",
+      },
+    ],
+    internalLinks: [
+      { href: "/country/somalia", label: "Somali recipes" },
+      { href: "/recipe/somali-biryani-somalia", label: "Somali biryani" },
+      { href: "/recipe/baasto-somalia", label: "Somali baasto" },
+      { href: "/collections/ramadan-iftar", label: "Ramadan iftar recipes" },
+    ],
+  },
+  "sayadeya-rice": {
+    dishSlug: "sayadeya-rice",
+    keyPhrases: ["sayadeya rice", "how to cook sayadeya rice", "Egyptian fisherman's rice"],
+    faqs: [
+      {
+        q: "Why is sayadeya rice brown?",
+        a: "The onions are cooked until deeply caramelised, and the rice simmers in that dark onion base, which gives it colour and a sweet, savoury depth.",
+      },
+      {
+        q: "What fish is served with sayadeya rice?",
+        a: "Fried or baked white fish, such as sea bream, sea bass, or mullet, the way it is served in Alexandria and other Egyptian coastal towns.",
+      },
+    ],
+    internalLinks: [
+      { href: "/country/egypt", label: "Egyptian recipes" },
+      { href: "/recipe/alexandria-fish-fry", label: "Alexandria fish fry" },
+      { href: "/recipe/samak-singari", label: "Samak singari" },
+      { href: "/recipe/koshari", label: "Koshari" },
+    ],
+  },
+
   // --- Bing AI citations + GSC Generative AI Features winners (Dec 2026) ---
   "chakery-senegal": {
     dishSlug: "chakery-senegal",

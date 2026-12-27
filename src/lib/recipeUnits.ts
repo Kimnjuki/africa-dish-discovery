@@ -105,14 +105,23 @@ export function convertIngredientUnits(text: string, system: UnitSystem): string
   return text;
 }
 
+function isPlaceholderPiece(quantity: unknown, unit: unknown): boolean {
+  const qty = String(quantity ?? "").trim();
+  const unitNorm = String(unit ?? "").trim().toLowerCase();
+  return (qty === "1" || qty === "1.0") && (unitNorm === "piece" || unitNorm === "pieces" || unitNorm === "unit");
+}
+
 /** Normalise an ingredient entry (string or object) into a readable line. */
 export function ingredientToText(ingredient: IngredientValue): string {
   if (typeof ingredient === "string") return ingredient;
   if (!ingredient || typeof ingredient !== "object") return "";
+  const display = String(ingredient.display || ingredient.display_text || ingredient.raw_text || "").trim();
+  if (display) return display;
   const name = ingredient.name || ingredient.ingredient || ingredient.item || "";
   const qty = ingredient.quantity ?? ingredient.amount ?? "";
   const unit = ingredient.unit || "";
   const notes = ingredient.notes ? ` (${ingredient.notes})` : "";
+  if (isPlaceholderPiece(qty, unit)) return `${name}${notes}`.trim();
   return [qty, unit, name].filter(Boolean).join(" ").trim() + notes;
 }
 

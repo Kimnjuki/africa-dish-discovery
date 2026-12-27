@@ -8,6 +8,9 @@ export interface LooseItem {
   amount?: string | number;
   unit?: string;
   notes?: string;
+  display?: string;
+  display_text?: string;
+  raw_text?: string;
   instruction?: string;
   text?: string;
   step?: string | number;

@@ -1,36 +1,41 @@
 {
-  "generatedAt": "2026-12-19",
+  "generatedAt": "2026-12-27",
   "methodology": "LadhaQuest rankings are cooking lists built from the published catalog. Dish lists favour landmark plates with country attribution, documented ingredients, and a full cookable method. Cuisine lists rank African countries by published recipe count on the coverage ledger. These are not TasteAtlas scores, not paid awards, and not a claim that one cuisine is universally better than another.",
   "rows": [
     {
       "slug": "egypt",
       "name": "Egypt",
-      "count": 96
+      "count": 161
     },
     {
       "slug": "nigeria",
       "name": "Nigeria",
-      "count": 87
+      "count": 92
     },
     {
       "slug": "morocco",
       "name": "Morocco",
-      "count": 85
+      "count": 87
+    },
+    {
+      "slug": "uganda",
+      "name": "Uganda",
+      "count": 57
     },
     {
       "slug": "south-africa",
       "name": "South Africa",
-      "count": 47
+      "count": 48
     },
     {
       "slug": "ghana",
       "name": "Ghana",
-      "count": 43
+      "count": 46
     },
     {
       "slug": "kenya",
       "name": "Kenya",
-      "count": 41
+      "count": 43
     },
     {
       "slug": "senegal",
@@ -40,12 +45,12 @@
     {
       "slug": "algeria",
       "name": "Algeria",
-      "count": 37
+      "count": 38
     },
     {
-      "slug": "uganda",
-      "name": "Uganda",
-      "count": 36
+      "slug": "burkina-faso",
+      "name": "Burkina Faso",
+      "count": 30
     },
     {
       "slug": "tanzania",
@@ -53,14 +58,19 @@
       "count": 30
     },
     {
-      "slug": "burkina-faso",
-      "name": "Burkina Faso",
-      "count": 29
-    },
-    {
       "slug": "zambia",
       "name": "Zambia",
       "count": 27
+    },
+    {
+      "slug": "zimbabwe",
+      "name": "Zimbabwe",
+      "count": 27
+    },
+    {
+      "slug": "cameroon",
+      "name": "Cameroon",
+      "count": 26
     },
     {
       "slug": "niger",
@@ -68,9 +78,14 @@
       "count": 25
     },
     {
-      "slug": "zimbabwe",
-      "name": "Zimbabwe",
-      "count": 25
+      "slug": "central-african-republic",
+      "name": "Central African Republic",
+      "count": 23
+    },
+    {
+      "slug": "democratic-republic-of-the-congo",
+      "name": "Democratic Republic of the Congo",
+      "count": 23
     },
     {
       "slug": "malawi",
@@ -88,13 +103,8 @@
       "count": 23
     },
     {
-      "slug": "cameroon",
-      "name": "Cameroon",
-      "count": 22
-    },
-    {
-      "slug": "ethiopia",
-      "name": "Ethiopia",
+      "slug": "equatorial-guinea",
+      "name": "Equatorial Guinea",
       "count": 22
     },
     {
@@ -103,8 +113,18 @@
       "count": 21
     },
     {
-      "slug": "central-african-republic",
-      "name": "Central African Republic",
+      "slug": "ethiopia",
+      "name": "Ethiopia",
+      "count": 21
+    },
+    {
+      "slug": "gabon",
+      "name": "Gabon",
+      "count": 21
+    },
+    {
+      "slug": "madagascar",
+      "name": "Madagascar",
       "count": 21
     },
     {
@@ -118,23 +138,18 @@
       "count": 21
     },
     {
-      "slug": "madagascar",
-      "name": "Madagascar",
-      "count": 20
-    },
-    {
       "slug": "republic-of-the-congo",
       "name": "Republic of the Congo",
+      "count": 21
+    },
+    {
+      "slug": "sao-tome-and-principe",
+      "name": "São Tomé and Príncipe",
       "count": 20
     },
     {
-      "slug": "democratic-republic-of-the-congo",
-      "name": "Democratic Republic of the Congo",
-      "count": 19
-    },
-    {
-      "slug": "gabon",
-      "name": "Gabon",
+      "slug": "botswana",
+      "name": "Botswana",
       "count": 19
     },
     {
@@ -143,28 +158,23 @@
       "count": 19
     },
     {
-      "slug": "botswana",
-      "name": "Botswana",
-      "count": 18
-    },
-    {
-      "slug": "equatorial-guinea",
-      "name": "Equatorial Guinea",
-      "count": 18
-    },
-    {
-      "slug": "somalia",
-      "name": "Somalia",
-      "count": 18
-    },
-    {
       "slug": "chad",
       "name": "Chad",
-      "count": 17
+      "count": 18
     },
     {
       "slug": "south-sudan",
       "name": "South Sudan",
+      "count": 18
+    },
+    {
+      "slug": "namibia",
+      "name": "Namibia",
+      "count": 17
+    },
+    {
+      "slug": "somalia",
+      "name": "Somalia",
       "count": 17
     },
     {
@@ -173,9 +183,19 @@
       "count": 16
     },
     {
+      "slug": "ivory-coast",
+      "name": "Ivory Coast",
+      "count": 16
+    },
+    {
       "slug": "rwanda",
       "name": "Rwanda",
       "count": 16
+    },
+    {
+      "slug": "benin",
+      "name": "Benin",
+      "count": 15
     },
     {
       "slug": "burundi",
@@ -183,8 +203,13 @@
       "count": 15
     },
     {
-      "slug": "eritrea",
-      "name": "Eritrea",
+      "slug": "djibouti",
+      "name": "Djibouti",
+      "count": 15
+    },
+    {
+      "slug": "eswatini",
+      "name": "Eswatini",
       "count": 15
     },
     {
@@ -193,18 +218,23 @@
       "count": 15
     },
     {
-      "slug": "ivory-coast",
-      "name": "Ivory Coast",
-      "count": 15
-    },
-    {
       "slug": "lesotho",
       "name": "Lesotho",
       "count": 15
     },
     {
-      "slug": "benin",
-      "name": "Benin",
+      "slug": "liberia",
+      "name": "Liberia",
+      "count": 15
+    },
+    {
+      "slug": "togo",
+      "name": "Togo",
+      "count": 15
+    },
+    {
+      "slug": "cape-verde",
+      "name": "Cape Verde",
       "count": 14
     },
     {
@@ -213,23 +243,13 @@
       "count": 14
     },
     {
-      "slug": "djibouti",
-      "name": "Djibouti",
-      "count": 14
-    },
-    {
-      "slug": "eswatini",
-      "name": "Eswatini",
+      "slug": "eritrea",
+      "name": "Eritrea",
       "count": 14
     },
     {
       "slug": "gambia",
       "name": "Gambia",
-      "count": 14
-    },
-    {
-      "slug": "liberia",
-      "name": "Liberia",
       "count": 14
     },
     {
@@ -243,16 +263,6 @@
       "count": 14
     },
     {
-      "slug": "namibia",
-      "name": "Namibia",
-      "count": 14
-    },
-    {
-      "slug": "sao-tome-and-principe",
-      "name": "São Tomé and Príncipe",
-      "count": 14
-    },
-    {
       "slug": "seychelles",
       "name": "Seychelles",
       "count": 14
@@ -261,16 +271,6 @@
       "slug": "sierra-leone",
       "name": "Sierra Leone",
       "count": 14
-    },
-    {
-      "slug": "togo",
-      "name": "Togo",
-      "count": 14
-    },
-    {
-      "slug": "cape-verde",
-      "name": "Cape Verde",
-      "count": 12
     }
   ]
 }

@@ -463,6 +463,18 @@ export const EXTRA_RECIPE_ALIAS_PAIRS = [
   ["algerian-couscous-royale-algeria", "algerian-couscous-royale"],
   ["maharage-ya-nazi-tanzania", "coconut-bean-soup-tanzania"],
   ["groundnut-stew-maafe-ml", "maafe-ml"],
+  // Bing AI-cited URLs (Dec 27) that returned 404 → closest live dish
+  ["t-burkina-faso", "to-burkina-faso"],
+  ["moroccan-roasted-chickpea-and-eggplant-salad", "zaalouk-morocco"],
+  // Bing query report Dec 27 — same-dish near-dupes splitting impressions
+  ["sambusa-so", "sambusa"],
+  ["dorho-tsebhi-eritrea", "tsebhi-derho-eritrea"],
+  ["nyembwe-gabonais-palm-chicken", "nyembwe-chicken-gabon"],
+  ["ifisashi-zambian-greens-peanut", "ifisashi-zambia"],
+  ["emahewu-emaswati-eswatini", "emahewu-eswatini"],
+  ["shiro-wot-ethiopia", "shiro-wat-ethiopia"],
+  ["sukuma-wiki-ke", "sukuma-wiki-kenya"],
+  ["mahshi-kromb", "mahshi-cromb-cairo-egypt"],
 ];
 
 /**

@@ -13,6 +13,7 @@ import { CITE_ANCHORS, CITE_BOILERPLATE, CITE_SEO, CITE_SNIPPETS } from "../src/
 import { COLLECTION_SEO, collectionSeoDescription } from "../src/lib/collectionSeo.mjs";
 import { HUB_META, HOME_DESCRIPTION, HOME_KEYWORDS } from "../src/lib/hubMeta.mjs";
 import { canonicalRecipeSlug } from "../src/lib/recipeSlugAliases.mjs";
+import { RECIPE_SEO_OVERRIDES } from "../src/lib/recipeSeoOverrides.mjs";
 import {
   META_DESC_MIN,
   cleanMetaText,
@@ -154,6 +155,11 @@ function exploreHtml(canonical) {
             <li><a href="/collections">Seasonal collections</a></li>
             <li><a href="/fuel-saving-cooking">Fuel-saving cooking</a></li>
             <li><a href="/guides">Cooking guides</a></li>
+            <li><a href="/east-african-recipes">East African recipes</a></li>
+            <li><a href="/sahel-recipes">Sahel recipes</a></li>
+            <li><a href="/african-street-food">African street food</a></li>
+            <li><a href="/academy">Cooking Academy</a></li>
+            <li><a href="/cooking-companion">Cooking companion</a></li>
             <li><a href="${canonical}">Canonical page</a></li>
           </ul>`;
 }
@@ -199,11 +205,13 @@ function describePage(path, html) {
     return collectionSeoDescription(slug, readMeta(html, "description"));
   }
   if (path.startsWith("/recipe/")) {
-    const title = readTitle(html);
+    const slug = path.slice("/recipe/".length);
+    const override = RECIPE_SEO_OVERRIDES[slug] || RECIPE_SEO_OVERRIDES[canonicalRecipeSlug(slug)];
+    if (override?.description) return override.description;
     const current = readMeta(html, "description");
-    const name = title.replace(/\s+Recipe.*$/i, "").replace(/\s+\|.*$/, "").trim();
-    const countryMatch = title.match(/Recipe — ([^|]+)/i) || title.match(/— ([^|]+)\|/);
-    const country = countryMatch ? countryMatch[1].trim() : "Africa";
+    const h1 = decodeHtml((html.match(/<article[^>]*>\s*<h1>([^<]*)<\/h1>/i) || [])[1] || "");
+    const name = h1 || readTitle(html).replace(/\s+Recipe.*$/i, "").replace(/\s+\|.*$/, "").trim();
+    const country = decodeHtml((html.match(/<strong>Country:<\/strong>\s*([^<·]+)/i) || [])[1] || "").trim();
     return recipeSeoDescription({ name: name || current, country, summary: current });
   }
   const current = readMeta(html, "description");
