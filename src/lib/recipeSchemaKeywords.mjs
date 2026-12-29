@@ -4,6 +4,7 @@
  */
 
 import { asNameList, collectAlternateNames } from "./localDishNames.mjs";
+import { withoutWrongDietLabels } from "./dietTagCheck.mjs";
 
 /**
  * @param {{
@@ -12,6 +13,7 @@ import { asNameList, collectAlternateNames } from "./localDishNames.mjs";
  *   ethnic_group?: string|null,
  *   tags?: unknown,
  *   dietary_tags?: unknown,
+ *   ingredients?: unknown,
  *   occasion_tags?: unknown,
  *   local_names?: unknown,
  *   original_name_native?: string|null,
@@ -23,8 +25,8 @@ export function buildRecipeKeywords(recipe) {
   const alternates = collectAlternateNames(recipe);
 
   const parts = [
-    ...asStrings(recipe?.tags),
-    ...asStrings(recipe?.dietary_tags),
+    ...withoutWrongDietLabels(asStrings(recipe?.tags), recipe),
+    ...withoutWrongDietLabels(asStrings(recipe?.dietary_tags), recipe),
     ...asStrings(recipe?.occasion_tags),
     ...alternates,
     ...alternates.map((n) => `${n} recipe`),

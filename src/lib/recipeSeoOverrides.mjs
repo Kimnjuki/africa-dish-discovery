@@ -1069,7 +1069,7 @@ export const RECIPE_SEO_OVERRIDES = {
   "shiro-wat-ethiopia": {
     title: "Shiro Wat Recipe — Ethiopian Chickpea Stew",
     description:
-      "How to make Ethiopian shiro wat (shiro wot): spiced chickpea flour stew with berbere, about 18 g protein per serving. Vegan method and injera pairing.",
+      "How to make Ethiopian shiro wat (shiro wot): spiced chickpea flour stew with berbere, about 18 g protein per serving. Use oil in place of niter kibbeh for vegan.",
   },
   "bouye-juice-senegal": {
     title: "Bouye Juice Recipe — Senegalese Baobab Drink",

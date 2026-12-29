@@ -1,0 +1,5487 @@
+[
+ {
+  "id": "00379790-1b8e-4849-9ddc-75bcd5e01b84",
+  "slug": "groundnut-soup-nigeria",
+  "noindex": false,
+  "removed": {
+   "nut-free": "Groundnut Soup"
+  },
+  "before": {
+   "tags": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  },
+  "after": {
+   "tags": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal"
+   ]
+  }
+ },
+ {
+  "id": "023cbb80-5d2d-4d5c-85d6-e7ff3271d52e",
+  "slug": "plantain-chips-gh",
+  "noindex": false,
+  "removed": {
+   "nut-free": "4 Vegetable oil For deep frying, such as groundnut or palm oil"
+  },
+  "before": {
+   "tags": [
+    "side",
+    "ghanaian",
+    "fried",
+    "snack",
+    "crispy"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "gluten-free",
+    "dairy-free",
+    "halal",
+    "nut-free"
+   ]
+  },
+  "after": {
+   "tags": [
+    "side",
+    "ghanaian",
+    "fried",
+    "snack",
+    "crispy"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "gluten-free",
+    "dairy-free",
+    "halal"
+   ]
+  }
+ },
+ {
+  "id": "03b6b098-4213-4b63-883b-3694d385e609",
+  "slug": "egyptian-fattah",
+  "noindex": false,
+  "removed": {
+   "dairy-free": "method",
+   "gluten-free": "method",
+   "vegan": "2 Lamb lamb shanks or shoulder",
+   "vegetarian": "2 Lamb lamb shanks or shoulder"
+  },
+  "before": {
+   "tags": [
+    "Main Stews",
+    "Egypt",
+    "Egyptian"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "Main Stews",
+    "Egypt",
+    "Egyptian"
+   ],
+   "dietary_tags": [
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "06a3bc2a-a6d0-47b0-9f8a-1284356669d6",
+  "slug": "liboke-ya-malangwa-republic-of-the-congo",
+  "noindex": false,
+  "removed": {
+   "vegan": "method",
+   "vegetarian": "method"
+  },
+  "before": {
+   "tags": [
+    "seafood",
+    "heritage"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "seafood",
+    "heritage"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "0870432d-d05f-4399-a71b-e3f08439e7bc",
+  "slug": "feuilles-de-manioc-gabon-gabon",
+  "noindex": false,
+  "removed": {
+   "nut-free": "peanut butter",
+   "vegan": "smoked fish",
+   "vegetarian": "smoked fish"
+  },
+  "before": {
+   "tags": [
+    "stew"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "stew"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal"
+   ]
+  }
+ },
+ {
+  "id": "0953f4b7-8b7f-4d09-aebe-976adbbb80b0",
+  "slug": "pir-o-cape-verde",
+  "noindex": false,
+  "removed": {
+   "vegan": "method",
+   "vegetarian": "method"
+  },
+  "before": {
+   "tags": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "0acd4962-4d8d-4524-b10c-f4b36e151f70",
+  "slug": "pepper-bird-sierra-leone",
+  "noindex": false,
+  "removed": {
+   "vegan": "guinea fowl or chicken guinea fowl (or chicken)",
+   "vegetarian": "guinea fowl or chicken guinea fowl (or chicken)"
+  },
+  "before": {
+   "tags": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "0f13efd5-798c-4c75-a41a-336c877c2b0a",
+  "slug": "sopa-de-pescado-bata-equatorial-guinea",
+  "noindex": false,
+  "removed": {
+   "nut-free": "1 Groundnut peanut butter",
+   "vegan": "500 white fish 500g white fish",
+   "vegetarian": "500 white fish 500g white fish"
+  },
+  "before": {
+   "tags": [
+    "seafood",
+    "stew"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "seafood",
+    "stew"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal"
+   ]
+  }
+ },
+ {
+  "id": "11b1c077-9e20-4abb-be3e-74191e6d1360",
+  "slug": "crab-sayadeya",
+  "noindex": false,
+  "removed": {
+   "vegan": "Crab Sayadeya (Kaboria Sayadeya)",
+   "vegetarian": "Crab Sayadeya (Kaboria Sayadeya)"
+  },
+  "before": {
+   "tags": [
+    "Seafood",
+    "Egypt",
+    "Egyptian"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "Seafood",
+    "Egypt",
+    "Egyptian"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "18238d41-134f-4cdf-b9a2-b32ea2beb457",
+  "slug": "asida-ya-durra-south-sudan",
+  "noindex": false,
+  "removed": {
+   "dairy-free": "2 Ghee Ghee (Samna) for serving, or spiced oil"
+  },
+  "before": {
+   "tags": [
+    "east-africa",
+    "south-sudan",
+    "african"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free"
+   ]
+  },
+  "after": {
+   "tags": [
+    "east-africa",
+    "south-sudan",
+    "african"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free"
+   ]
+  }
+ },
+ {
+  "id": "19d11025-596f-4597-8394-49bb78bb44c9",
+  "slug": "fumbwa-drc",
+  "noindex": false,
+  "removed": {
+   "nut-free": "peanut paste peanut paste"
+  },
+  "before": {
+   "tags": [
+    "drc",
+    "fumbwa",
+    "afang",
+    "greens",
+    "central-africa"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  },
+  "after": {
+   "tags": [
+    "drc",
+    "fumbwa",
+    "afang",
+    "greens",
+    "central-africa"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal"
+   ]
+  }
+ },
+ {
+  "id": "19edff11-bca8-475a-96d4-9bff9f5bd264",
+  "slug": "sambusa",
+  "noindex": false,
+  "removed": {
+   "gluten-free": "20 sambusa wrappers 20 sambusa wrappers, or spring roll or phyllo sheets cut into strips",
+   "vegan": "1 ground beef 1 lb ground beef (or lamb)",
+   "vegetarian": "1 ground beef 1 lb ground beef (or lamb)"
+  },
+  "before": {
+   "tags": [
+    "appetizer",
+    "snack",
+    "fried"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "appetizer",
+    "snack",
+    "fried"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "1d1ec44c-c57e-4a5f-bec5-6a2559b19771",
+  "slug": "poulet-à-la-vanille-comorien-comoros",
+  "noindex": false,
+  "removed": {
+   "vegan": "1 Chicken 1 chicken",
+   "vegetarian": "1 Chicken 1 chicken"
+  },
+  "before": {
+   "tags": [
+    "heritage",
+    "protein"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "heritage",
+    "protein"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "1d76a384-876d-4a80-8892-332146e7fd7a",
+  "slug": "thi-bou-gu-nar-gambia-gambia",
+  "noindex": false,
+  "removed": {
+   "vegan": "1 Chicken chicken",
+   "vegetarian": "1 Chicken chicken"
+  },
+  "before": {
+   "tags": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "1df8b356-a192-4716-8b59-84e859459673",
+  "slug": "stuffed-tomatoes",
+  "noindex": false,
+  "removed": {
+   "dairy-free": "ghee 1 tablespoon ghee",
+   "vegan": "ghee 1 tablespoon ghee"
+  },
+  "before": {
+   "tags": [
+    "Vegetarian Main / Sides",
+    "Egypt",
+    "Egyptian"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "Vegetarian Main / Sides",
+    "Egypt",
+    "Egyptian"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegetarian"
+   ]
+  }
+ },
+ {
+  "id": "1e5cbae7-8c89-491e-98b0-4c56cd7202db",
+  "slug": "muufo-somalia",
+  "noindex": false,
+  "removed": {
+   "dairy-free": "0.25 Ghee (subyo) melted for serving"
+  },
+  "before": {
+   "tags": [
+    "east-africa",
+    "somalia",
+    "african"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "halal",
+    "nut-free"
+   ]
+  },
+  "after": {
+   "tags": [
+    "east-africa",
+    "somalia",
+    "african"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "216f1989-890f-4510-8ebc-ac467766fe62",
+  "slug": "benachin-gambia",
+  "noindex": false,
+  "removed": {
+   "vegan": "1 whole fish 1 large Whole fish (grouper or snapper) large; alt: grouper / snapper",
+   "vegetarian": "1 whole fish 1 large Whole fish (grouper or snapper) large; alt: grouper / snapper"
+  },
+  "before": {
+   "tags": [
+    "lunch",
+    "gambian",
+    "rice",
+    "fish",
+    "one-pot"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "lunch",
+    "gambian",
+    "rice",
+    "fish",
+    "one-pot"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "24247ac9-7064-4119-ac77-2f7a1f80d4e2",
+  "slug": "umngqusho-samp-beans-south-africa",
+  "noindex": false,
+  "removed": {
+   "vegetarian": "method",
+   "dairy-free": "1 Butter butter"
+  },
+  "before": {
+   "tags": [
+    "south-africa",
+    "umngqusho",
+    "samp",
+    "beans",
+    "pap",
+    "southern-africa"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "gluten-free",
+    "halal"
+   ]
+  },
+  "after": {
+   "tags": [
+    "south-africa",
+    "umngqusho",
+    "samp",
+    "beans",
+    "pap",
+    "southern-africa"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "halal"
+   ]
+  }
+ },
+ {
+  "id": "261ea660-734f-497b-8c3d-5b033bd09b29",
+  "slug": "arroz-con-coco-guineano-equatorial-guinea",
+  "noindex": false,
+  "removed": {
+   "vegan": "300g prawns",
+   "vegetarian": "300g prawns"
+  },
+  "before": {
+   "tags": [
+    "seafood",
+    "rice"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "seafood",
+    "rice"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "2708b228-25b6-4ad7-944e-7173f9982fb3",
+  "slug": "nile-perch-singari",
+  "noindex": false,
+  "removed": {
+   "vegan": "Nile Perch Singari (Samak Singari)",
+   "vegetarian": "Nile Perch Singari (Samak Singari)"
+  },
+  "before": {
+   "tags": [
+    "Seafood",
+    "Egypt",
+    "Egyptian"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "Seafood",
+    "Egypt",
+    "Egyptian"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "2e01fcf2-83f7-46eb-a9da-87ed070ae2ba",
+  "slug": "skilpadjies-south-africa",
+  "noindex": false,
+  "removed": {
+   "gluten-free": "method"
+  },
+  "before": {
+   "tags": [
+    "south-africa",
+    "skilpadjies",
+    "liver",
+    "braai",
+    "snack",
+    "southern-africa"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "halal"
+   ]
+  },
+  "after": {
+   "tags": [
+    "south-africa",
+    "skilpadjies",
+    "liver",
+    "braai",
+    "snack",
+    "southern-africa"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "halal"
+   ]
+  }
+ },
+ {
+  "id": "2e432476-3162-4993-8a5d-ebd461ed0b45",
+  "slug": "djouka-mali",
+  "noindex": false,
+  "removed": {
+   "nut-free": "peanut butter"
+  },
+  "before": {
+   "tags": [
+    "vegan",
+    "comfort"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "vegan",
+    "comfort"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "vegan",
+    "vegetarian"
+   ]
+  }
+ },
+ {
+  "id": "2e9aa655-395b-4fe0-b2e7-a9ecc8e50958",
+  "slug": "boli-nigeria",
+  "noindex": false,
+  "removed": {
+   "nut-free": "Peanut Butter roasted groundnuts"
+  },
+  "before": {
+   "tags": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "vegan",
+    "vegetarian"
+   ]
+  }
+ },
+ {
+  "id": "2f53299d-b026-462b-a366-d1937459765c",
+  "slug": "ndole-cameroon",
+  "noindex": false,
+  "removed": {
+   "nut-free": "peanuts"
+  },
+  "before": {
+   "tags": [
+    "cameroon",
+    "ndole",
+    "bitterleaf",
+    "peanut",
+    "stew",
+    "central-africa"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  },
+  "after": {
+   "tags": [
+    "cameroon",
+    "ndole",
+    "bitterleaf",
+    "peanut",
+    "stew",
+    "central-africa"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal"
+   ]
+  }
+ },
+ {
+  "id": "2f704ed2-cd6b-4bb8-898c-c23493c30378",
+  "slug": "sambousak",
+  "noindex": true,
+  "removed": {
+   "dairy-free": "method",
+   "gluten-free": "method",
+   "vegan": "1 egg eggs",
+   "vegetarian": "method"
+  },
+  "before": {
+   "tags": [
+    "Egypt",
+    "North Africa",
+    "African",
+    "Appetiser"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "Egypt",
+    "North Africa",
+    "African",
+    "Appetiser"
+   ],
+   "dietary_tags": [
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "33010eab-4e14-4da0-ae52-bc2c44f17b60",
+  "slug": "beyaynetu-ethiopia",
+  "noindex": false,
+  "removed": {
+   "vegan": "method",
+   "dairy-free": "method"
+  },
+  "before": {
+   "tags": [
+    "east-africa",
+    "ethiopia",
+    "african"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "gluten-free",
+    "halal",
+    "dairy-free"
+   ]
+  },
+  "after": {
+   "tags": [
+    "east-africa",
+    "ethiopia",
+    "african"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "halal"
+   ]
+  }
+ },
+ {
+  "id": "3402776a-9e88-49ec-a90a-40ecbfa2cb1f",
+  "slug": "okpa-nigeria",
+  "noindex": false,
+  "removed": {
+   "vegan": "crayfish",
+   "vegetarian": "crayfish"
+  },
+  "before": {
+   "tags": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "3642d0c0-23d5-4aee-aa09-c1f4d83157c2",
+  "slug": "falafel-bites-eg",
+  "noindex": false,
+  "removed": {
+   "gluten-free": "2 flour"
+  },
+  "before": {
+   "tags": [
+    "appetizer",
+    "middle eastern",
+    "vegan",
+    "gluten-free option"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "appetizer",
+    "middle eastern",
+    "vegan",
+    "gluten-free option"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "halal",
+    "vegan",
+    "vegetarian"
+   ]
+  }
+ },
+ {
+  "id": "37627858-7620-465a-84db-b245c99432fd",
+  "slug": "kofta-dawood-pasha",
+  "noindex": false,
+  "removed": {
+   "dairy-free": "method"
+  },
+  "before": {
+   "tags": [
+    "Main Stews",
+    "Egypt",
+    "Egyptian"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  },
+  "after": {
+   "tags": [
+    "Main Stews",
+    "Egypt",
+    "Egyptian"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "3b7ab59a-4d8e-4887-9089-d2e33f85dca6",
+  "slug": "molokhia-bouillabaisse",
+  "noindex": false,
+  "removed": {
+   "dairy-free": "method"
+  },
+  "before": {
+   "tags": [
+    "Seafood",
+    "Egypt",
+    "Egyptian"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  },
+  "after": {
+   "tags": [
+    "Seafood",
+    "Egypt",
+    "Egyptian"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "3c38ad5d-05ae-41f2-b3d5-fd791a2bccf8",
+  "slug": "puré-de-plátano-verde-equatorial-guinea",
+  "noindex": false,
+  "removed": {
+   "vegan": "method"
+  },
+  "before": {
+   "tags": [
+    "vegan",
+    "staple"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "nut-free",
+    "gluten-free"
+   ]
+  },
+  "after": {
+   "tags": [
+    "staple"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "nut-free",
+    "gluten-free"
+   ]
+  }
+ },
+ {
+  "id": "3d04a548-ec13-4b07-a01c-2c549a83ad5a",
+  "slug": "kisra-mullah-okra-sudan",
+  "noindex": false,
+  "removed": {
+   "vegan": "method",
+   "vegetarian": "method"
+  },
+  "before": {
+   "tags": [
+    "sudan",
+    "kisra",
+    "okra",
+    "stew",
+    "sorghum",
+    "north-africa"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "sudan",
+    "kisra",
+    "okra",
+    "stew",
+    "sorghum",
+    "north-africa"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal"
+   ]
+  }
+ },
+ {
+  "id": "3e4c9009-29ca-45f5-a6dd-e7cfc19fc721",
+  "slug": "fufu-and-soup-liberian-liberia",
+  "noindex": false,
+  "removed": {
+   "vegan": "400g goat",
+   "vegetarian": "400g goat"
+  },
+  "before": {
+   "tags": [
+    "heritage"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "heritage"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "429cd9a9-8d55-42a2-bfed-a2fa3bac305b",
+  "slug": "matata-mozambique",
+  "noindex": false,
+  "removed": {
+   "vegan": "1kg fresh clams, in shell",
+   "vegetarian": "1kg fresh clams, in shell"
+  },
+  "before": {
+   "tags": [
+    "clams",
+    "seafood",
+    "peanut sauce",
+    "pumpkin leaves",
+    "stew",
+    "coastal"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "clams",
+    "seafood",
+    "peanut sauce",
+    "pumpkin leaves",
+    "stew",
+    "coastal"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal"
+   ]
+  }
+ },
+ {
+  "id": "4427a61f-b2b2-4d72-9554-af82ca41fbb8",
+  "slug": "mafe-senegal",
+  "noindex": false,
+  "removed": {
+   "nut-free": "1 Peanut Butter Natural peanut butter",
+   "vegan": "1 Beef Beef cubed",
+   "vegetarian": "1 Beef Beef cubed"
+  },
+  "before": {
+   "tags": [
+    "lunch",
+    "senegalese",
+    "peanut",
+    "beef",
+    "stew"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "lunch",
+    "senegalese",
+    "peanut",
+    "beef",
+    "stew"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal"
+   ]
+  }
+ },
+ {
+  "id": "4ac2565c-e7af-4631-9445-db7336fbf054",
+  "slug": "thieboudienne-au-mouton-mauritania",
+  "noindex": false,
+  "removed": {
+   "vegan": "lamb shoulder",
+   "vegetarian": "lamb shoulder"
+  },
+  "before": {
+   "tags": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "4bada9bf-932b-413b-a6e8-f1d4d860d237",
+  "slug": "mullah-roab-sudan",
+  "noindex": false,
+  "removed": {
+   "dairy-free": "500g yogurt"
+  },
+  "before": {
+   "tags": [
+    "stew"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal"
+   ]
+  },
+  "after": {
+   "tags": [
+    "stew"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "halal"
+   ]
+  }
+ },
+ {
+  "id": "4d275fe2-b27d-4120-9568-94158d6fa0fd",
+  "slug": "check-rice-liberia",
+  "noindex": false,
+  "removed": {
+   "vegan": "1 Smoked Fish dried fish",
+   "vegetarian": "1 Smoked Fish dried fish"
+  },
+  "before": {
+   "tags": [
+    "rice",
+    "stew"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "rice",
+    "stew"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "4d7b29a7-195c-442d-96b6-f1b6b766e85d",
+  "slug": "falafel-balls-eg",
+  "noindex": false,
+  "removed": {
+   "gluten-free": "2 flour"
+  },
+  "before": {
+   "tags": [
+    "appetizer",
+    "egyptian",
+    "vegan",
+    "fried"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "appetizer",
+    "egyptian",
+    "vegan",
+    "fried"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  }
+ },
+ {
+  "id": "4f07fbca-29af-4107-bfdb-f481d96f0e89",
+  "slug": "choco-c-te-d-ivoire",
+  "noindex": false,
+  "removed": {
+   "gluten-free": "flour"
+  },
+  "before": {
+   "tags": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  },
+  "after": {
+   "tags": null,
+   "dietary_tags": [
+    "dairy-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "4f59bbd8-b06a-4210-a65b-a7ec6b131250",
+  "slug": "liboke-de-poisson-liberia",
+  "noindex": false,
+  "removed": {
+   "vegan": "Liboke de Poisson",
+   "vegetarian": "Liboke de Poisson"
+  },
+  "before": {
+   "tags": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "513e4f6d-4b90-4c26-bebc-1e6956c6cbeb",
+  "slug": "bouillon-brèdes-mauritius",
+  "noindex": false,
+  "removed": {
+   "vegan": "1 Chicken stock"
+  },
+  "before": {
+   "tags": [
+    "soup",
+    "greens",
+    "comfort"
+   ],
+   "dietary_tags": [
+    "vegan"
+   ]
+  },
+  "after": {
+   "tags": [
+    "soup",
+    "greens",
+    "comfort"
+   ],
+   "dietary_tags": []
+  }
+ },
+ {
+  "id": "5619ef72-58ba-46eb-896c-49be0f09e02e",
+  "slug": "lamb-shank-fatteh",
+  "noindex": false,
+  "removed": {
+   "gluten-free": "method"
+  },
+  "before": {
+   "tags": [
+    "Main Stews",
+    "Egypt",
+    "Egyptian"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  },
+  "after": {
+   "tags": [
+    "Main Stews",
+    "Egypt",
+    "Egyptian"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "57cceab4-09d2-42ce-955a-a42395f4f58b",
+  "slug": "caril-de-bacalhau-cape-verde",
+  "noindex": false,
+  "removed": {
+   "vegan": "salt cod (desalted 24 hours)",
+   "vegetarian": "salt cod (desalted 24 hours)"
+  },
+  "before": {
+   "tags": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "58c7f280-e4ee-4fc3-94fe-6fa1e431d9ce",
+  "slug": "egyptian-spinach-stew",
+  "noindex": false,
+  "removed": {
+   "dairy-free": "method",
+   "vegan": "method"
+  },
+  "before": {
+   "tags": [
+    "Main Stews",
+    "Egypt",
+    "Egyptian"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "Main Stews",
+    "Egypt",
+    "Egyptian"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegetarian"
+   ]
+  }
+ },
+ {
+  "id": "5a6ac7fd-4772-4ca2-8144-69435cd7f775",
+  "slug": "cambuulo-iyo-subag-somalia",
+  "noindex": false,
+  "removed": {
+   "dairy-free": "1 Ghee ghee"
+  },
+  "before": {
+   "tags": [
+    "somalia",
+    "cambuulo",
+    "beans",
+    "sweet",
+    "breakfast",
+    "horn-of-africa"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "gluten-free",
+    "halal"
+   ]
+  },
+  "after": {
+   "tags": [
+    "somalia",
+    "cambuulo",
+    "beans",
+    "sweet",
+    "breakfast",
+    "horn-of-africa"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "halal"
+   ]
+  }
+ },
+ {
+  "id": "5c0742a7-423a-4768-bed3-ed6c4e45ddf2",
+  "slug": "bariis-iskukaris-somalia",
+  "noindex": false,
+  "removed": {
+   "dairy-free": "method"
+  },
+  "before": {
+   "tags": [
+    "somalia",
+    "bariis",
+    "rice",
+    "festive",
+    "horn-of-africa"
+   ],
+   "dietary_tags": [
+    "halal",
+    "dairy-free"
+   ]
+  },
+  "after": {
+   "tags": [
+    "somalia",
+    "bariis",
+    "rice",
+    "festive",
+    "horn-of-africa"
+   ],
+   "dietary_tags": [
+    "halal"
+   ]
+  }
+ },
+ {
+  "id": "5dd7010c-0bf5-4c3f-a330-126ae78c3970",
+  "slug": "plasas-gambian-gambia",
+  "noindex": false,
+  "removed": {
+   "vegan": "1 Smoked Fish smoked fish",
+   "vegetarian": "1 Smoked Fish smoked fish"
+  },
+  "before": {
+   "tags": [
+    "stew"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "stew"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "5e3b5eab-8179-4c31-8470-9a941365c388",
+  "slug": "ngoana-lesotho",
+  "noindex": false,
+  "removed": {
+   "vegan": "125 Milk optional, for serving",
+   "dairy-free": "125 Milk optional, for serving"
+  },
+  "before": {
+   "tags": [
+    "sorghum",
+    "porridge",
+    "sotho",
+    "traditional",
+    "breakfast"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "vegan",
+    "gluten-free",
+    "dairy-free"
+   ]
+  },
+  "after": {
+   "tags": [
+    "sorghum",
+    "porridge",
+    "sotho",
+    "traditional",
+    "breakfast"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free"
+   ]
+  }
+ },
+ {
+  "id": "5eb89e61-2076-492c-a003-241e6f99442f",
+  "slug": "egyptian-lentil-soup",
+  "noindex": false,
+  "removed": {
+   "dairy-free": "method",
+   "vegan": "method"
+  },
+  "before": {
+   "tags": [
+    "Soups",
+    "Egypt",
+    "Egyptian"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "Soups",
+    "Egypt",
+    "Egyptian"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegetarian"
+   ]
+  }
+ },
+ {
+  "id": "6168736a-e6ea-4439-a44e-629791259929",
+  "slug": "koshari",
+  "noindex": false,
+  "removed": {
+   "gluten-free": "method"
+  },
+  "before": {
+   "tags": [
+    "Egyptian",
+    "Vegetarian"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "Egyptian",
+    "Vegetarian"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  }
+ },
+ {
+  "id": "672a6f5b-0ee2-4584-ba73-17b125b220d4",
+  "slug": "ingoho-luhya-chicken-kenya",
+  "noindex": false,
+  "removed": {
+   "dairy-free": "1 milk milk/cream"
+  },
+  "before": {
+   "tags": [
+    "kenya",
+    "ingoho",
+    "chicken",
+    "luhya",
+    "ugali",
+    "east-africa"
+   ],
+   "dietary_tags": [
+    "halal",
+    "dairy-free",
+    "gluten-free"
+   ]
+  },
+  "after": {
+   "tags": [
+    "kenya",
+    "ingoho",
+    "chicken",
+    "luhya",
+    "ugali",
+    "east-africa"
+   ],
+   "dietary_tags": [
+    "halal",
+    "gluten-free"
+   ]
+  }
+ },
+ {
+  "id": "677e3047-1365-460f-8b2e-ad6c53a37069",
+  "slug": "shiro-wat-ethiopia",
+  "noindex": false,
+  "removed": {
+   "vegan": "3 Niter Kibbeh 3 tbsp niter kibbeh or vegetable oil",
+   "dairy-free": "3 Niter Kibbeh 3 tbsp niter kibbeh or vegetable oil"
+  },
+  "before": {
+   "tags": [
+    "ethiopia",
+    "shiro",
+    "wat",
+    "vegan",
+    "injera",
+    "east-africa"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "gluten-free",
+    "dairy-free"
+   ]
+  },
+  "after": {
+   "tags": [
+    "ethiopia",
+    "shiro",
+    "wat",
+    "injera",
+    "east-africa"
+   ],
+   "dietary_tags": [
+    "gluten-free"
+   ]
+  }
+ },
+ {
+  "id": "68b7fb6c-84ed-438d-ad66-d94b899f7ade",
+  "slug": "country-rice-freetown-sierra-leone",
+  "noindex": false,
+  "removed": {
+   "vegan": "300 meat 300g meat",
+   "vegetarian": "300 meat 300g meat"
+  },
+  "before": {
+   "tags": [
+    "rice"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "rice"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "6900889b-7ab7-4bec-abd4-d4c4a6df20c1",
+  "slug": "atanga-et-manioc-gabon",
+  "noindex": false,
+  "removed": {
+   "vegan": "250 Smoked Fish Smoked fish (e.g., Mackerel) Cleaned, bones removed, flaked",
+   "pescatarian": "250 Smoked Fish Smoked fish (e.g., Mackerel) Cleaned, bones removed, flaked"
+  },
+  "before": {
+   "tags": [
+    "heritage",
+    "vegan"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "halal",
+    "pescatarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "heritage"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "halal"
+   ]
+  }
+ },
+ {
+  "id": "6aff82a0-4ff8-4d85-a9e3-afb1f73ffa0b",
+  "slug": "poisson-braisé-conakry-guinea",
+  "noindex": false,
+  "removed": {
+   "vegan": "1 whole fish 1kg whole fish",
+   "vegetarian": "1 whole fish 1kg whole fish"
+  },
+  "before": {
+   "tags": [
+    "seafood",
+    "grill"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "seafood",
+    "grill"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "6bafd2e0-fde3-454f-81b6-601439857319",
+  "slug": "alexandrian-seafood-rice",
+  "noindex": false,
+  "removed": {
+   "vegan": "8 Prawns shrimp",
+   "vegetarian": "8 Prawns shrimp"
+  },
+  "before": {
+   "tags": [
+    "Rice, Grains, and Pasta",
+    "Egypt",
+    "Egyptian"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "Rice, Grains, and Pasta",
+    "Egypt",
+    "Egyptian"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "6d0c8e06-1b3e-4d5c-bfb3-9eade034f093",
+  "slug": "boule-sauce-gombo-chad",
+  "noindex": false,
+  "removed": {
+   "nut-free": "2 tbsp groundnut oil"
+  },
+  "before": {
+   "tags": [
+    "Chad",
+    "Central Africa",
+    "Millet",
+    "Okra"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  },
+  "after": {
+   "tags": [
+    "Chad",
+    "Central Africa",
+    "Millet",
+    "Okra"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal"
+   ]
+  }
+ },
+ {
+  "id": "6d5ac8a4-3db1-45cc-9699-c5587765dff8",
+  "slug": "umxhanxa-zimbabwe",
+  "noindex": false,
+  "removed": {
+   "vegan": "1 Butter 2 tablespoons unsalted butter or 1 tablespoon cooking oil (optional, for richness)"
+  },
+  "before": {
+   "tags": [
+    "dish",
+    "main course",
+    "zimbabwe",
+    "southern africa"
+   ],
+   "dietary_tags": [
+    "vegan"
+   ]
+  },
+  "after": {
+   "tags": [
+    "dish",
+    "main course",
+    "zimbabwe",
+    "southern africa"
+   ],
+   "dietary_tags": []
+  }
+ },
+ {
+  "id": "70d09f6c-d834-4a58-bb6c-cdbf5e612c37",
+  "slug": "mullah-sudan",
+  "noindex": false,
+  "removed": {
+   "nut-free": "1 Groundnut Peanut butter",
+   "vegan": "1 Lamb Lamb or beef cubed",
+   "vegetarian": "1 Lamb Lamb or beef cubed"
+  },
+  "before": {
+   "tags": [
+    "dinner",
+    "sudanese",
+    "stew",
+    "okra",
+    "peanut"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "dinner",
+    "sudanese",
+    "stew",
+    "okra",
+    "peanut"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal"
+   ]
+  }
+ },
+ {
+  "id": "740d9eca-5beb-4f3c-ae95-029e3a2ead9b",
+  "slug": "kari-bernik-seychelles",
+  "noindex": false,
+  "removed": {
+   "vegan": "method",
+   "vegetarian": "method"
+  },
+  "before": {
+   "tags": [
+    "seafood",
+    "creole",
+    "curry"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "seafood",
+    "creole",
+    "curry"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "7444b422-c7e6-4021-afd7-af44f1f200ad",
+  "slug": "ti-boudienne-b-nin-style-benin",
+  "noindex": false,
+  "removed": {
+   "vegan": "1 crab crab claws",
+   "vegetarian": "1 crab crab claws"
+  },
+  "before": {
+   "tags": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "746d7248-7e96-472f-a739-275bfd77c83e",
+  "slug": "kilishi-niger",
+  "noindex": false,
+  "removed": {
+   "nut-free": "1 cup roasted groundnut paste",
+   "vegan": "1 kg lean beef (topside), sliced paper-thin",
+   "vegetarian": "1 kg lean beef (topside), sliced paper-thin"
+  },
+  "before": {
+   "tags": [
+    "Niger",
+    "Nigeria",
+    "West Africa",
+    "Dried Meat",
+    "Snack"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "Niger",
+    "Nigeria",
+    "West Africa",
+    "Dried Meat",
+    "Snack"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal"
+   ]
+  }
+ },
+ {
+  "id": "75333fff-57c2-4ed5-bc17-c5d1c3e30ee1",
+  "slug": "egusi-fried-rice-nigeria",
+  "noindex": false,
+  "removed": {
+   "gluten-free": "1 soy sauce soy sauce"
+  },
+  "before": {
+   "tags": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  },
+  "after": {
+   "tags": null,
+   "dietary_tags": [
+    "dairy-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "783f0fe0-48a1-4cf4-82e9-8067bc0cd6df",
+  "slug": "bean-and-plantain-stew",
+  "noindex": false,
+  "removed": {
+   "vegetarian": "50 Smoked fish such as mboto or mackerel, flaked (optional)",
+   "vegan": "50 Smoked fish such as mboto or mackerel, flaked (optional)"
+  },
+  "before": {
+   "tags": [
+    "central-africa",
+    "congo",
+    "african"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "vegan",
+    "dairy-free",
+    "halal"
+   ]
+  },
+  "after": {
+   "tags": [
+    "central-africa",
+    "congo",
+    "african"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "halal"
+   ]
+  }
+ },
+ {
+  "id": "7902f466-d419-4f04-907c-b14a5210fe6b",
+  "slug": "ugba-nigeria",
+  "noindex": false,
+  "removed": {
+   "vegan": "1 Smoked Fish 200g smoked fish (mackerel or stockfish), shredded (optional, for Ugba salad)"
+  },
+  "before": {
+   "tags": [
+    "dish",
+    "main course",
+    "nigeria",
+    "west africa"
+   ],
+   "dietary_tags": [
+    "fermented",
+    "vegan"
+   ]
+  },
+  "after": {
+   "tags": [
+    "dish",
+    "main course",
+    "nigeria",
+    "west africa"
+   ],
+   "dietary_tags": [
+    "fermented"
+   ]
+  }
+ },
+ {
+  "id": "79167fce-66a2-47f2-9f66-9a417dbde16a",
+  "slug": "sayadeya-rice",
+  "noindex": false,
+  "removed": {
+   "vegan": "water 2.25 cups water or fish stock",
+   "vegetarian": "water 2.25 cups water or fish stock"
+  },
+  "before": {
+   "tags": [
+    "Rice, Grains, and Pasta",
+    "Egypt",
+    "Egyptian"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "Rice, Grains, and Pasta",
+    "Egypt",
+    "Egyptian"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "793090fa-a957-43c8-805d-4221314879be",
+  "slug": "maafe-senegal",
+  "noindex": false,
+  "removed": {
+   "nut-free": "peanut butter"
+  },
+  "before": {
+   "tags": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  },
+  "after": {
+   "tags": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal"
+   ]
+  }
+ },
+ {
+  "id": "79641380-7c2c-4ac2-819e-802375557199",
+  "slug": "egyptian-okra-soup-weka",
+  "noindex": false,
+  "removed": {
+   "dairy-free": "method"
+  },
+  "before": {
+   "tags": [
+    "Soups",
+    "Egypt",
+    "Egyptian"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  },
+  "after": {
+   "tags": [
+    "Soups",
+    "Egypt",
+    "Egyptian"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "7bc6d98f-b4c7-472b-9b12-c638a93efdfb",
+  "slug": "bunny-chow",
+  "noindex": false,
+  "removed": {
+   "gluten-free": "method"
+  },
+  "before": {
+   "tags": [
+    "street food",
+    "spicy",
+    "casual"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  },
+  "after": {
+   "tags": [
+    "street food",
+    "spicy",
+    "casual"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "7c809f4b-cca1-4a10-aabf-36a1278b6d00",
+  "slug": "poulet-à-la-moambé-centrafricain-central-african-republic",
+  "noindex": false,
+  "removed": {
+   "vegan": "1 Chicken 1 chicken",
+   "vegetarian": "1 Chicken 1 chicken"
+  },
+  "before": {
+   "tags": [
+    "protein",
+    "stew"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "protein",
+    "stew"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "7d351ee9-566e-412b-87a4-181d02f40947",
+  "slug": "ubunyobwa-burundi",
+  "noindex": false,
+  "removed": {
+   "vegan": "1 Butter or vegetable oil, for greasing",
+   "dairy-free": "1 Butter or vegetable oil, for greasing"
+  },
+  "before": {
+   "tags": [
+    "dessert",
+    "vegan"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "gluten-free"
+   ]
+  },
+  "after": {
+   "tags": [
+    "dessert"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free"
+   ]
+  }
+ },
+ {
+  "id": "7e6216ec-efb2-4133-8a76-5fbc39ee81fa",
+  "slug": "egyptian-lentil-rice",
+  "noindex": false,
+  "removed": {
+   "dairy-free": "ghee 2 tablespoons ghee",
+   "vegan": "ghee 2 tablespoons ghee"
+  },
+  "before": {
+   "tags": [
+    "Rice, Grains, and Pasta",
+    "Egypt",
+    "Egyptian"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "Rice, Grains, and Pasta",
+    "Egypt",
+    "Egyptian"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegetarian"
+   ]
+  }
+ },
+ {
+  "id": "80c741a2-c386-48c8-b0ce-35411e2e383e",
+  "slug": "egusi-soup-nigeria",
+  "noindex": false,
+  "removed": {
+   "vegan": "1 Crayfish crayfish",
+   "vegetarian": "1 Crayfish crayfish"
+  },
+  "before": {
+   "tags": [
+    "nigeria",
+    "egusi",
+    "soup",
+    "west-africa",
+    "fufu",
+    "palm-oil"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "nigeria",
+    "egusi",
+    "soup",
+    "west-africa",
+    "fufu",
+    "palm-oil"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "80dc854e-0fa0-4276-91fb-c99f29b133c7",
+  "slug": "rfissa-trid-chicken-morocco",
+  "noindex": false,
+  "removed": {
+   "dairy-free": "smen or butter smen or butter",
+   "gluten-free": "method",
+   "vegan": "1 Chicken chicken",
+   "vegetarian": "1 Chicken chicken"
+  },
+  "before": {
+   "tags": [
+    "morocco",
+    "chicken",
+    "lentils",
+    "festive",
+    "rfissa",
+    "trid",
+    "north-africa"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "morocco",
+    "chicken",
+    "lentils",
+    "festive",
+    "rfissa",
+    "trid",
+    "north-africa"
+   ],
+   "dietary_tags": [
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "80f0d431-ca5e-4cc9-9b19-8565cb346968",
+  "slug": "somali-bariis-iskukaris-somalia",
+  "noindex": false,
+  "removed": {
+   "dairy-free": "1 Vegetable Oil 100ml vegetable oil or ghee"
+  },
+  "before": {
+   "tags": [
+    "dish",
+    "main course",
+    "somalia",
+    "east africa"
+   ],
+   "dietary_tags": [
+    "Dairy-free"
+   ]
+  },
+  "after": {
+   "tags": [
+    "dish",
+    "main course",
+    "somalia",
+    "east africa"
+   ],
+   "dietary_tags": []
+  }
+ },
+ {
+  "id": "81fdbdb2-e0ad-4971-ad49-5cc5fc52de24",
+  "slug": "nshima-kapenta-zambia-zimbabwe",
+  "noindex": false,
+  "removed": {
+   "vegan": "Nshima with Kapenta",
+   "vegetarian": "Nshima with Kapenta"
+  },
+  "before": {
+   "tags": [
+    "zambia",
+    "zimbabwe",
+    "nshima",
+    "kapenta",
+    "fish",
+    "porridge",
+    "southern-africa"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "zambia",
+    "zimbabwe",
+    "nshima",
+    "kapenta",
+    "fish",
+    "porridge",
+    "southern-africa"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "826de8a6-3aea-43ee-8a3e-4b4a6160ff4c",
+  "slug": "mopane-worms-zimbabwe",
+  "noindex": false,
+  "removed": {
+   "nut-free": "2 Groundnut Peanut butter smooth, unsweetened"
+  },
+  "before": {
+   "tags": [
+    "east-africa",
+    "zimbabwe",
+    "african"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "nut-free"
+   ]
+  },
+  "after": {
+   "tags": [
+    "east-africa",
+    "zimbabwe",
+    "african"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free"
+   ]
+  }
+ },
+ {
+  "id": "8292e551-10c7-4dc0-9b3c-19d7dd59874f",
+  "slug": "fattah-egypt",
+  "noindex": false,
+  "removed": {
+   "dairy-free": "1 Butter ghee/butter",
+   "gluten-free": "method"
+  },
+  "before": {
+   "tags": [
+    "egypt",
+    "fattah",
+    "eid",
+    "rice",
+    "flatbread",
+    "north-africa"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  },
+  "after": {
+   "tags": [
+    "egypt",
+    "fattah",
+    "eid",
+    "rice",
+    "flatbread",
+    "north-africa"
+   ],
+   "dietary_tags": [
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "841a62c4-3526-4941-bcf8-bad3bb1308b5",
+  "slug": "thieboudienne",
+  "noindex": false,
+  "removed": {
+   "vegan": "1 whole fish 1 whole fish",
+   "vegetarian": "1 whole fish 1 whole fish"
+  },
+  "before": {
+   "tags": [
+    "traditional",
+    "communal",
+    "main dish"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "traditional",
+    "communal",
+    "main dish"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "868a8f35-7b03-4baa-adab-9b97055cccb0",
+  "slug": "kanda-ti-nyma-central-african-republic",
+  "noindex": false,
+  "removed": {
+   "vegan": "400g beef",
+   "vegetarian": "400g beef"
+  },
+  "before": {
+   "tags": [
+    "heritage",
+    "protein"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "heritage",
+    "protein"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "88f863a6-80d6-4838-b809-a0e908ead6e8",
+  "slug": "sauce-kouka-burkina-faso",
+  "noindex": false,
+  "removed": {
+   "nut-free": "1 Groundnut peanut butter",
+   "vegan": "1 Smoked Fish dried fish",
+   "vegetarian": "1 Smoked Fish dried fish"
+  },
+  "before": {
+   "tags": [
+    "stew",
+    "heritage"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "stew",
+    "heritage"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal"
+   ]
+  }
+ },
+ {
+  "id": "89d4507d-5f04-42a9-a2ca-a834ab89da61",
+  "slug": "maamoul-morocco",
+  "noindex": false,
+  "removed": {
+   "vegan": "1 Butter 250g unsalted butter, melted and cooled slightly"
+  },
+  "before": {
+   "tags": [
+    "dessert",
+    "morocco",
+    "north africa"
+   ],
+   "dietary_tags": [
+    "vegan"
+   ]
+  },
+  "after": {
+   "tags": [
+    "dessert",
+    "morocco",
+    "north africa"
+   ],
+   "dietary_tags": []
+  }
+ },
+ {
+  "id": "8a6d3462-8fa6-45ad-87b6-51c8b4bb7562",
+  "slug": "ravitoto-sy-henakisoa-madagascar",
+  "noindex": false,
+  "removed": {
+   "halal": "pork",
+   "vegan": "pork",
+   "vegetarian": "pork"
+  },
+  "before": {
+   "tags": [
+    "madagascar",
+    "ravitoto",
+    "pork",
+    "greens",
+    "island-nations"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "madagascar",
+    "ravitoto",
+    "pork",
+    "greens",
+    "island-nations"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "8aa83a3f-10a5-4ae4-8123-b346e514a4d8",
+  "slug": "tinkhobe-eswatini",
+  "noindex": false,
+  "removed": {
+   "vegan": "sour milk to serve"
+  },
+  "before": {
+   "tags": [
+    "staple",
+    "maize"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "staple",
+    "maize"
+   ],
+   "dietary_tags": [
+    "vegetarian"
+   ]
+  }
+ },
+ {
+  "id": "8b37f532-96de-4598-967f-cab6cc8cb351",
+  "slug": "bilá-equatorial-guinea",
+  "noindex": false,
+  "removed": {
+   "nut-free": "300g peanut butter",
+   "vegan": "400g chicken",
+   "vegetarian": "400g chicken"
+  },
+  "before": {
+   "tags": [
+    "stew",
+    "heritage"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "stew",
+    "heritage"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal"
+   ]
+  }
+ },
+ {
+  "id": "8bde8bb6-af81-4562-93e2-c986ebad0344",
+  "slug": "kilishi-spiced-jerky",
+  "noindex": false,
+  "removed": {
+   "nut-free": "Groundnut paste",
+   "vegan": "Beef",
+   "vegetarian": "Beef"
+  },
+  "before": {
+   "tags": [
+    "snack",
+    "protein",
+    "preserved"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "snack",
+    "protein",
+    "preserved"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal"
+   ]
+  }
+ },
+ {
+  "id": "8f16accb-d521-4a24-89d9-652ad6315dd1",
+  "slug": "bichak",
+  "noindex": true,
+  "removed": {
+   "gluten-free": "method",
+   "vegetarian": "method"
+  },
+  "before": {
+   "tags": [
+    "Algeria",
+    "North Africa",
+    "African",
+    "Pastry"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "Algeria",
+    "North Africa",
+    "African",
+    "Pastry"
+   ],
+   "dietary_tags": [
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "8f992162-d0fb-4986-aa7b-db1fdce1f8ce",
+  "slug": "groundnut-stew-ghana",
+  "noindex": false,
+  "removed": {
+   "nut-free": "1 cup smooth peanut butter"
+  },
+  "before": {
+   "tags": [
+    "West African",
+    "Ghanaian",
+    "Stew",
+    "Peanut",
+    "Comfort Food"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  },
+  "after": {
+   "tags": [
+    "West African",
+    "Ghanaian",
+    "Stew",
+    "Peanut",
+    "Comfort Food"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal"
+   ]
+  }
+ },
+ {
+  "id": "90ffcce4-2d30-46d7-a4d6-5330355e3373",
+  "slug": "bouyon-bred-seychelles",
+  "noindex": false,
+  "removed": {
+   "vegan": "1 Chicken stock"
+  },
+  "before": {
+   "tags": [
+    "soup",
+    "greens"
+   ],
+   "dietary_tags": [
+    "vegan"
+   ]
+  },
+  "after": {
+   "tags": [
+    "soup",
+    "greens"
+   ],
+   "dietary_tags": []
+  }
+ },
+ {
+  "id": "95f25e38-7d43-45c6-bf86-5e8105a3f365",
+  "slug": "blablá-sao-tome-and-principe",
+  "noindex": false,
+  "removed": {
+   "vegan": "500 white fish fillets 500g white fish fillets",
+   "vegetarian": "500 white fish fillets 500g white fish fillets"
+  },
+  "before": {
+   "tags": [
+    "seafood",
+    "stew",
+    "gluten-free"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "seafood",
+    "stew",
+    "gluten-free"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "9651958d-8103-4630-928f-65b99e8511de",
+  "slug": "egusi-soup-ghana-v2-ghana",
+  "noindex": false,
+  "removed": {
+   "halal": "Palm Wine palm wine"
+  },
+  "before": {
+   "tags": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  },
+  "after": {
+   "tags": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "9aed6287-2907-4444-b4e5-748420521cfb",
+  "slug": "sidvudvu-eswatini",
+  "noindex": false,
+  "removed": {
+   "dairy-free": "milk"
+  },
+  "before": {
+   "tags": [
+    "eswatini",
+    "sidvudvu",
+    "pumpkin",
+    "porridge",
+    "dessert",
+    "southern-africa"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free"
+   ]
+  },
+  "after": {
+   "tags": [
+    "eswatini",
+    "sidvudvu",
+    "pumpkin",
+    "porridge",
+    "dessert",
+    "southern-africa"
+   ],
+   "dietary_tags": [
+    "vegetarian"
+   ]
+  }
+ },
+ {
+  "id": "9bec1244-de05-421e-b77d-8107424082a1",
+  "slug": "achu-yellow-soup-cameroon",
+  "noindex": false,
+  "removed": {
+   "vegan": "method",
+   "vegetarian": "method"
+  },
+  "before": {
+   "tags": [
+    "cameroon",
+    "achu",
+    "yellow-soup",
+    "fufu",
+    "central-africa"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "cameroon",
+    "achu",
+    "yellow-soup",
+    "fufu",
+    "central-africa"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "9c731789-f05d-4976-9cc4-b70537d5474a",
+  "slug": "katogo-uganda",
+  "noindex": false,
+  "removed": {
+   "nut-free": "1 Groundnut groundnuts (opt)"
+  },
+  "before": {
+   "tags": [
+    "uganda",
+    "katogo",
+    "breakfast",
+    "matoke",
+    "east-africa"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "halal",
+    "nut-free"
+   ]
+  },
+  "after": {
+   "tags": [
+    "uganda",
+    "katogo",
+    "breakfast",
+    "matoke",
+    "east-africa"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "halal"
+   ]
+  }
+ },
+ {
+  "id": "9d425802-923c-4cc1-abfa-c27280e8006a",
+  "slug": "mishkaki-tanzania",
+  "noindex": false,
+  "removed": {
+   "dairy-free": "2 yogurt Plain yogurt"
+  },
+  "before": {
+   "tags": [
+    "east-africa",
+    "tanzania",
+    "african"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "halal",
+    "nut-free"
+   ]
+  },
+  "after": {
+   "tags": [
+    "east-africa",
+    "tanzania",
+    "african"
+   ],
+   "dietary_tags": [
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "9e34546a-8ae2-463f-a08d-8879bd6c9a33",
+  "slug": "shito-ghana",
+  "noindex": false,
+  "removed": {
+   "vegan": "dried herrings dried herrings",
+   "vegetarian": "dried herrings dried herrings"
+  },
+  "before": {
+   "tags": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "9f1e196c-ef3f-4ad2-bbdb-6b7f01ee96f0",
+  "slug": "catchupa-refogada-cape-verde",
+  "noindex": false,
+  "removed": {
+   "halal": "method",
+   "vegan": "1 egg eggs",
+   "vegetarian": "method"
+  },
+  "before": {
+   "tags": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "9f7f9b36-da9f-4678-9e80-53f42f24d30a",
+  "slug": "likahare-lesotho",
+  "noindex": false,
+  "removed": {
+   "vegan": "method",
+   "vegetarian": "method"
+  },
+  "before": {
+   "tags": [
+    "traditional",
+    "offal",
+    "ceremonial"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "traditional",
+    "offal",
+    "ceremonial"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "a03ad3a3-edd1-4a2c-afc9-fbbb4bd4cdf3",
+  "slug": "fatta-sudaniyya-sudan",
+  "noindex": false,
+  "removed": {
+   "dairy-free": "1 yogurt 500g yogurt",
+   "gluten-free": "method"
+  },
+  "before": {
+   "tags": [
+    "stew",
+    "heritage"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  },
+  "after": {
+   "tags": [
+    "stew",
+    "heritage"
+   ],
+   "dietary_tags": [
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "a12e4103-11d3-4a06-8127-ea5edc3ed44c",
+  "slug": "halim-mauricien-mauritius",
+  "noindex": false,
+  "removed": {
+   "gluten-free": "1 cracked wheat 1 cup cracked wheat"
+  },
+  "before": {
+   "tags": [
+    "ramadan",
+    "wheat",
+    "slow"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  },
+  "after": {
+   "tags": [
+    "ramadan",
+    "wheat",
+    "slow"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "a1440ec2-ec1b-4c21-bb56-ba61a5496947",
+  "slug": "ladob-sale-seychelles",
+  "noindex": false,
+  "removed": {
+   "vegan": "300 salted fish 300g salted fish",
+   "vegetarian": "300 salted fish 300g salted fish"
+  },
+  "before": {
+   "tags": [
+    "seafood",
+    "stew"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "seafood",
+    "stew"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "a2575a0e-96aa-4e0f-8bfb-401940932d1f",
+  "slug": "karantika",
+  "noindex": false,
+  "removed": {
+   "gluten-free": "harissa Harissa and baguette, to serve"
+  },
+  "before": {
+   "tags": [
+    "Algeria",
+    "North Africa",
+    "African",
+    "Street Food"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "gluten-free",
+    "nut-free",
+    "halal"
+   ]
+  },
+  "after": {
+   "tags": [
+    "Algeria",
+    "North Africa",
+    "African",
+    "Street Food"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "nut-free",
+    "halal"
+   ]
+  }
+ },
+ {
+  "id": "a2d5a370-070f-42cc-9270-ab3d65111a7f",
+  "slug": "ful-bil-sujuk",
+  "noindex": false,
+  "removed": {
+   "vegan": "Egyptian beef sujuk sliced 0.5 pound Egyptian beef sujuk sliced",
+   "vegetarian": "Egyptian beef sujuk sliced 0.5 pound Egyptian beef sujuk sliced"
+  },
+  "before": {
+   "tags": [
+    "Breakfast / Street Food",
+    "Egypt",
+    "Egyptian"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "Breakfast / Street Food",
+    "Egypt",
+    "Egyptian"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "a3a8720f-1e2b-4332-a6a7-dc928a5f2f6d",
+  "slug": "asida-eritrea",
+  "noindex": false,
+  "removed": {
+   "vegan": "2 Niter Kibbeh 2 tablespoons Niter Kibbeh",
+   "dairy-free": "2 Niter Kibbeh 2 tablespoons Niter Kibbeh"
+  },
+  "before": {
+   "tags": [
+    "east-africa",
+    "eritrea",
+    "african"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "gluten-free",
+    "dairy-free"
+   ]
+  },
+  "after": {
+   "tags": [
+    "east-africa",
+    "eritrea",
+    "african"
+   ],
+   "dietary_tags": [
+    "gluten-free"
+   ]
+  }
+ },
+ {
+  "id": "a82873e0-0178-41b0-aec9-34f5a154ccff",
+  "slug": "torbojee-liberia",
+  "noindex": false,
+  "removed": {
+   "vegan": "400g beef",
+   "vegetarian": "400g beef"
+  },
+  "before": {
+   "tags": [
+    "stew",
+    "heritage"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "stew",
+    "heritage"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "a9fdde44-d8e4-4358-998a-e80aee711324",
+  "slug": "pondu-saka-saka-drc-congo",
+  "noindex": false,
+  "removed": {
+   "nut-free": "peanut paste peanut paste"
+  },
+  "before": {
+   "tags": [
+    "drc",
+    "congo",
+    "pondu",
+    "saka-saka",
+    "greens",
+    "central-africa"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  },
+  "after": {
+   "tags": [
+    "drc",
+    "congo",
+    "pondu",
+    "saka-saka",
+    "greens",
+    "central-africa"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal"
+   ]
+  }
+ },
+ {
+  "id": "ab52b4ba-7755-4c9d-b6e2-fbe98612b318",
+  "slug": "thieré-mauritanien-mauritania",
+  "noindex": false,
+  "removed": {
+   "vegan": "method",
+   "vegetarian": "method"
+  },
+  "before": {
+   "tags": [
+    "heritage",
+    "protein"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "heritage",
+    "protein"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "acb221d4-b7a7-4306-b540-87e3fc80625b",
+  "slug": "ngunza-car-central-african-republic",
+  "noindex": false,
+  "removed": {
+   "nut-free": "peanut butter",
+   "vegan": "smoked fish",
+   "vegetarian": "smoked fish"
+  },
+  "before": {
+   "tags": [
+    "stew"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "stew"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal"
+   ]
+  }
+ },
+ {
+  "id": "acdadb0d-b2c5-4f21-8b04-0c38f0337ac1",
+  "slug": "pondu-na-ngulu-republic-of-the-congo",
+  "noindex": false,
+  "removed": {
+   "halal": "400g pork",
+   "vegan": "400g pork",
+   "vegetarian": "400g pork"
+  },
+  "before": {
+   "tags": [
+    "stew"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "stew"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "af245725-eee7-42d7-9dd6-d4baff71dd7b",
+  "slug": "succotash-pescado-eq-guinea",
+  "noindex": false,
+  "removed": {
+   "vegan": "Succotash de Pescado",
+   "vegetarian": "Succotash de Pescado"
+  },
+  "before": {
+   "tags": [
+    "Equatorial Guinea",
+    "Central Africa",
+    "Fish",
+    "Plantain"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "Equatorial Guinea",
+    "Central Africa",
+    "Fish",
+    "Plantain"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "b3771ae6-6e45-47ed-b3e5-99c3bdd32365",
+  "slug": "ossame-sao-tome-and-principe",
+  "noindex": false,
+  "removed": {
+   "vegan": "1 Smoked Fish 200g smoked fish",
+   "vegetarian": "1 Smoked Fish 200g smoked fish"
+  },
+  "before": {
+   "tags": [
+    "stew",
+    "heritage"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "stew",
+    "heritage"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "b46758ea-baf5-4fb7-af1c-c6dd4f65a734",
+  "slug": "poulet-moambe-congo",
+  "noindex": false,
+  "removed": {
+   "vegetarian": "1 whole chicken, cut into pieces"
+  },
+  "before": {
+   "tags": [
+    "Republic of the Congo",
+    "Central Africa",
+    "Chicken",
+    "Palm Butter"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "Republic of the Congo",
+    "Central Africa",
+    "Chicken",
+    "Palm Butter"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "b712f87d-2565-424f-9042-dfc9cffcfc03",
+  "slug": "dambou-nigeria",
+  "noindex": false,
+  "removed": {
+   "vegan": "1 Dried Shrimp 1 teaspoon ground dried shrimp (optional, for umami)"
+  },
+  "before": {
+   "tags": [
+    "dish",
+    "main course",
+    "nigeria",
+    "west africa"
+   ],
+   "dietary_tags": [
+    "vegan"
+   ]
+  },
+  "after": {
+   "tags": [
+    "dish",
+    "main course",
+    "nigeria",
+    "west africa"
+   ],
+   "dietary_tags": []
+  }
+ },
+ {
+  "id": "b7d45f81-b229-414a-8b6f-c5cf1f3ff9c5",
+  "slug": "djerma-peanut-soup-niger",
+  "noindex": false,
+  "removed": {
+   "nut-free": "1 Groundnut peanut butter",
+   "vegan": "1 Smoked Fish dried fish",
+   "vegetarian": "1 Smoked Fish dried fish"
+  },
+  "before": {
+   "tags": [
+    "stew"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "stew"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal"
+   ]
+  }
+ },
+ {
+  "id": "b842694d-4b9a-4fcb-96be-b3116762b3e0",
+  "slug": "frango-à-cabidela-santomense-sao-tome-and-principe",
+  "noindex": false,
+  "removed": {
+   "vegan": "1 Chicken 1 whole chicken",
+   "vegetarian": "1 Chicken 1 whole chicken"
+  },
+  "before": {
+   "tags": [
+    "heritage",
+    "protein"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "heritage",
+    "protein"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "bbe545e8-7f4e-4194-a383-46a8fcc84b6a",
+  "slug": "sauce-feuille-guinée-guinea",
+  "noindex": false,
+  "removed": {
+   "vegan": "smoked fish",
+   "vegetarian": "smoked fish"
+  },
+  "before": {
+   "tags": [
+    "stew"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "stew"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "bdbfc18c-36b8-4293-a040-464cf5826f6f",
+  "slug": "capitaine-frit-guinea",
+  "noindex": false,
+  "removed": {
+   "vegan": "Nile perch (capitaine) Nile perch (capitaine)",
+   "vegetarian": "Nile perch (capitaine) Nile perch (capitaine)"
+  },
+  "before": {
+   "tags": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "be981be1-275d-437e-8f67-381fe9fdf996",
+  "slug": "plasas-leafy-greens-stew-sierra-leone",
+  "noindex": false,
+  "removed": {
+   "nut-free": "peanut butter"
+  },
+  "before": {
+   "tags": [
+    "sierra-leone",
+    "plasas",
+    "greens",
+    "stew",
+    "palm-oil",
+    "west-africa"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  },
+  "after": {
+   "tags": [
+    "sierra-leone",
+    "plasas",
+    "greens",
+    "stew",
+    "palm-oil",
+    "west-africa"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal"
+   ]
+  }
+ },
+ {
+  "id": "bfa004ec-2cb1-4723-8314-0cc78b42f5ed",
+  "slug": "tchep-bou-dien",
+  "noindex": false,
+  "removed": {
+   "vegan": "2 whole fish 2 lbs Whole fish",
+   "vegetarian": "2 whole fish 2 lbs Whole fish"
+  },
+  "before": {
+   "tags": [
+    "main course",
+    "fish",
+    "rice"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "main course",
+    "fish",
+    "rice"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "c04118e1-0c37-407b-8ab3-6ef816887bac",
+  "slug": "everyday-egyptian-rice",
+  "noindex": false,
+  "removed": {
+   "gluten-free": "vermicelli pasta 1 cup vermicelli pasta"
+  },
+  "before": {
+   "tags": [
+    "Rice, Grains, and Pasta",
+    "Egypt",
+    "Egyptian"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  },
+  "after": {
+   "tags": [
+    "Rice, Grains, and Pasta",
+    "Egypt",
+    "Egyptian"
+   ],
+   "dietary_tags": [
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "c04e4e9e-b13c-42ce-90a4-fde8ba5baefb",
+  "slug": "pepe-soup-nigeria",
+  "noindex": false,
+  "removed": {
+   "vegan": "1 Goat 2 lbs goat meat, cut into pieces",
+   "vegetarian": "1 Goat 2 lbs goat meat, cut into pieces"
+  },
+  "before": {
+   "tags": [
+    "Nigerian",
+    "West African",
+    "Soup",
+    "Spicy",
+    "Traditional"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "Nigerian",
+    "West African",
+    "Soup",
+    "Spicy",
+    "Traditional"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "c06053b2-b004-42e5-9e2d-faebe50075cf",
+  "slug": "to-okra-sauce-mali",
+  "noindex": false,
+  "removed": {
+   "vegan": "200g Smoked fish",
+   "vegetarian": "200g Smoked fish"
+  },
+  "before": {
+   "tags": [
+    "dinner",
+    "malian",
+    "millet",
+    "okra",
+    "staple"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "dinner",
+    "malian",
+    "millet",
+    "okra",
+    "staple"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "c2b623fe-ebec-438f-a099-3ddccf6ec84d",
+  "slug": "suya",
+  "noindex": false,
+  "removed": {
+   "nut-free": "1/2 cup Ground peanuts"
+  },
+  "before": {
+   "tags": [
+    "Nigerian",
+    "Grilled"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  },
+  "after": {
+   "tags": [
+    "Nigerian",
+    "Grilled"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal"
+   ]
+  }
+ },
+ {
+  "id": "c41fa3a3-4ae8-436c-8580-267cecaf626f",
+  "slug": "sambos-madagascar",
+  "noindex": false,
+  "removed": {
+   "gluten-free": "method"
+  },
+  "before": {
+   "tags": [
+    "snack",
+    "street",
+    "fried"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  },
+  "after": {
+   "tags": [
+    "snack",
+    "street",
+    "fried"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "c4237923-414b-480e-a405-bb9dc842b084",
+  "slug": "waakye-ghana",
+  "noindex": false,
+  "removed": {
+   "gluten-free": "200 spaghetti 200g Spaghetti"
+  },
+  "before": {
+   "tags": [
+    "lunch",
+    "ghanaian",
+    "rice",
+    "beans",
+    "one-pot"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "lunch",
+    "ghanaian",
+    "rice",
+    "beans",
+    "one-pot"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "halal",
+    "nut-free",
+    "vegetarian"
+   ]
+  }
+ },
+ {
+  "id": "c43f4f48-e73e-4b70-ba05-e1ebfe965c23",
+  "slug": "ndole-national-douala",
+  "noindex": false,
+  "removed": {
+   "nut-free": "Groundnut paste"
+  },
+  "before": {
+   "tags": [
+    "Cameroon",
+    "Central Africa",
+    "National Dish"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  },
+  "after": {
+   "tags": [
+    "Cameroon",
+    "Central Africa",
+    "National Dish"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal"
+   ]
+  }
+ },
+ {
+  "id": "c8cccc9f-1b3b-4c9b-99f6-b2e598a2a361",
+  "slug": "chatini-reken-seychelles",
+  "noindex": false,
+  "removed": {
+   "vegan": "method",
+   "vegetarian": "method"
+  },
+  "before": {
+   "tags": [
+    "seafood",
+    "heritage"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "seafood",
+    "heritage"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "c9686c91-0b78-4f87-80c4-26de6e7c2a5c",
+  "slug": "nkisi-nigeria",
+  "noindex": false,
+  "removed": {
+   "vegan": "1 Crayfish crayfish",
+   "vegetarian": "1 Crayfish crayfish"
+  },
+  "before": {
+   "tags": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "c97c5acb-cb0e-4fec-abf9-f6f650b2f30f",
+  "slug": "djerma-rice-niger",
+  "noindex": false,
+  "removed": {
+   "vegan": "400g lamb",
+   "vegetarian": "400g lamb"
+  },
+  "before": {
+   "tags": [
+    "heritage",
+    "protein"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "heritage",
+    "protein"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "c9af4f3e-8aba-475b-b03e-85b3253075f2",
+  "slug": "fonio-porridge",
+  "noindex": false,
+  "removed": {
+   "vegan": "Honey"
+  },
+  "before": {
+   "tags": [
+    "breakfast",
+    "vegan",
+    "superfood"
+   ],
+   "dietary_tags": []
+  },
+  "after": {
+   "tags": [
+    "breakfast",
+    "superfood"
+   ],
+   "dietary_tags": []
+  }
+ },
+ {
+  "id": "cb8ab39b-b6c0-4209-9b19-d4d45ed21d3d",
+  "slug": "vary-aminanana-madagascar",
+  "noindex": false,
+  "removed": {
+   "halal": "1 pork 300 g pork shoulder, cubed",
+   "vegan": "1 pork 300 g pork shoulder, cubed",
+   "vegetarian": "1 pork 300 g pork shoulder, cubed"
+  },
+  "before": {
+   "tags": [
+    "soup",
+    "rice",
+    "breakfast"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "soup",
+    "rice",
+    "breakfast"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "cc63875f-65da-4094-875c-ae9e1456f65b",
+  "slug": "molokhia-egyptian-green-soup",
+  "noindex": false,
+  "removed": {
+   "dairy-free": "2 tbsp ghee",
+   "vegetarian": "Chicken stock"
+  },
+  "before": {
+   "tags": [
+    "Egypt",
+    "North Africa",
+    "Soup",
+    "Greens"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "Egypt",
+    "North Africa",
+    "Soup",
+    "Greens"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "cd45cc1a-bf8e-4d0b-a968-9c26bbb3e694",
+  "slug": "caldo-de-cabrito-guinea-bissau",
+  "noindex": false,
+  "removed": {
+   "vegan": "goat shoulder",
+   "vegetarian": "goat shoulder"
+  },
+  "before": {
+   "tags": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "cdd0d212-ac84-4b77-a797-9fa2e8566245",
+  "slug": "bôbô-de-camarão-sao-tome-and-principe",
+  "noindex": false,
+  "removed": {
+   "vegan": "400g prawns",
+   "vegetarian": "400g prawns"
+  },
+  "before": {
+   "tags": [
+    "seafood",
+    "stew"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "seafood",
+    "stew"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "cf758b9c-42a6-4c31-a944-ece96760db2b",
+  "slug": "plasas-sierra-leone-cassava-leaf",
+  "noindex": false,
+  "removed": {
+   "nut-free": "Ground peanuts"
+  },
+  "before": {
+   "tags": [
+    "Sierra Leone",
+    "West Africa",
+    "National Dish"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  },
+  "after": {
+   "tags": [
+    "Sierra Leone",
+    "West Africa",
+    "National Dish"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal"
+   ]
+  }
+ },
+ {
+  "id": "d4ad6e8e-3550-454b-ab38-e0167e24c398",
+  "slug": "camarao-grelhado-mozambique",
+  "noindex": false,
+  "removed": {
+   "dairy-free": "4 Butter unsalted"
+  },
+  "before": {
+   "tags": [
+    "east-africa",
+    "mozambique",
+    "african"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "pescatarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "east-africa",
+    "mozambique",
+    "african"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "pescatarian"
+   ]
+  }
+ },
+ {
+  "id": "d4cc5f25-f992-4bed-a57f-067f64afcd78",
+  "slug": "ogi-nigeria",
+  "noindex": false,
+  "removed": {
+   "vegan": "1 sugar Sugar or honey (optional, to taste)"
+  },
+  "before": {
+   "tags": [
+    "porridge",
+    "breakfast",
+    "nigeria",
+    "west africa"
+   ],
+   "dietary_tags": [
+    "fermented",
+    "vegan"
+   ]
+  },
+  "after": {
+   "tags": [
+    "porridge",
+    "breakfast",
+    "nigeria",
+    "west africa"
+   ],
+   "dietary_tags": [
+    "fermented"
+   ]
+  }
+ },
+ {
+  "id": "d7ce846a-d238-43ad-aa79-65d650c8669e",
+  "slug": "sigá-guinea-bissau",
+  "noindex": false,
+  "removed": {
+   "vegan": "method",
+   "vegetarian": "method"
+  },
+  "before": {
+   "tags": [
+    "seafood",
+    "rice"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "seafood",
+    "rice"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "d9176d44-1e24-4cff-a74b-4a7e0fdbd956",
+  "slug": "romazava-madagascar",
+  "noindex": false,
+  "removed": {
+   "halal": "method"
+  },
+  "before": {
+   "tags": [
+    "madagascar",
+    "romazava",
+    "zebu",
+    "greens",
+    "stew",
+    "island-nations"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "halal"
+   ]
+  },
+  "after": {
+   "tags": [
+    "madagascar",
+    "romazava",
+    "zebu",
+    "greens",
+    "stew",
+    "island-nations"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free"
+   ]
+  }
+ },
+ {
+  "id": "db2475f6-d38a-41c6-b5c8-6486198ba323",
+  "slug": "hausa-koko-ghana",
+  "noindex": false,
+  "removed": {
+   "dairy-free": "optional Evaporated milk",
+   "vegan": "optional Evaporated milk"
+  },
+  "before": {
+   "tags": [
+    "breakfast",
+    "ghanaian",
+    "porridge",
+    "millet",
+    "spiced"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "breakfast",
+    "ghanaian",
+    "porridge",
+    "millet",
+    "spiced"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegetarian"
+   ]
+  }
+ },
+ {
+  "id": "dd9af3c5-8099-43e8-9fba-a3c870ce704c",
+  "slug": "calulu-de-peixe-angola-sao-tome",
+  "noindex": false,
+  "removed": {
+   "vegan": "fresh fish fresh fish",
+   "vegetarian": "fresh fish fresh fish"
+  },
+  "before": {
+   "tags": [
+    "angola",
+    "sao-tome",
+    "calulu",
+    "fish",
+    "stew",
+    "central-africa"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "angola",
+    "sao-tome",
+    "calulu",
+    "fish",
+    "stew",
+    "central-africa"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "dee77638-2a20-402f-8e43-8ba752d8f69f",
+  "slug": "isombe-rya-burundi-burundi",
+  "noindex": false,
+  "removed": {
+   "nut-free": "2 tbsp peanut butter",
+   "vegan": "dried fish",
+   "vegetarian": "dried fish"
+  },
+  "before": {
+   "tags": [
+    "stew",
+    "vegetarian-option"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "stew",
+    "vegetarian-option"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal"
+   ]
+  }
+ },
+ {
+  "id": "e49a6842-3f0a-4e56-a543-9ba317ea0763",
+  "slug": "white-ants-uganda",
+  "noindex": true,
+  "removed": {
+   "vegan": "White Ants White Ants",
+   "vegetarian": "White Ants White Ants"
+  },
+  "before": {
+   "tags": [
+    "Uganda",
+    "cookbook-sourced"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "Uganda",
+    "cookbook-sourced"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "e5f28a10-392b-44e6-888c-75aac4747b39",
+  "slug": "riz-au-poisson-comorien-comoros",
+  "noindex": false,
+  "removed": {
+   "vegan": "400g fish",
+   "vegetarian": "400g fish"
+  },
+  "before": {
+   "tags": [
+    "seafood",
+    "rice"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "seafood",
+    "rice"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "e6122fea-91e9-4d1e-aaa5-cfc84567ad03",
+  "slug": "country-chop-liberia",
+  "noindex": false,
+  "removed": {
+   "vegan": "300 meat 300g meat",
+   "vegetarian": "300 meat 300g meat"
+  },
+  "before": {
+   "tags": [
+    "rice",
+    "protein"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "rice",
+    "protein"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "e65b1875-3aa5-487e-aee3-7bbffa46f490",
+  "slug": "samosa-kenyan-spiced-meat",
+  "noindex": false,
+  "removed": {
+   "gluten-free": "Flour",
+   "vegan": "Minced beef",
+   "vegetarian": "Minced beef"
+  },
+  "before": {
+   "tags": [
+    "Kenya",
+    "East Africa",
+    "Samosa"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "Kenya",
+    "East Africa",
+    "Samosa"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "e7a1ebf7-d8b4-4259-90b5-f00ce6c4221c",
+  "slug": "rfissa-marocaine-lentil",
+  "noindex": false,
+  "removed": {
+   "dairy-free": "1 Butter Butter",
+   "vegetarian": "1 Chicken 500g chicken"
+  },
+  "before": {
+   "tags": [
+    "Morocco",
+    "North Africa",
+    "Lentils",
+    "Celebration"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "Morocco",
+    "North Africa",
+    "Lentils",
+    "Celebration"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "e86b998b-4e31-41f2-bc7d-c4831c476b6d",
+  "slug": "maf-lamb-mali",
+  "noindex": false,
+  "removed": {
+   "nut-free": "1 Groundnut peanut butter",
+   "vegan": "1 Lamb lamb shoulder",
+   "vegetarian": "1 Lamb lamb shoulder"
+  },
+  "before": {
+   "tags": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal"
+   ]
+  }
+ },
+ {
+  "id": "ea8e3b40-ab69-4639-8d4a-8bdb54fea7f5",
+  "slug": "sweet-potatoes-uganda",
+  "noindex": false,
+  "removed": {
+   "dairy-free": "2 Butter or Ghee optional, for richness"
+  },
+  "before": {
+   "tags": [
+    "east-africa",
+    "uganda",
+    "african"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free",
+    "dairy-free"
+   ]
+  },
+  "after": {
+   "tags": [
+    "east-africa",
+    "uganda",
+    "african"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free"
+   ]
+  }
+ },
+ {
+  "id": "eb4af77d-2a01-475f-bb3a-1aa3c0e14be8",
+  "slug": "trida-handmade-pasta-chicken-algeria",
+  "noindex": false,
+  "removed": {
+   "gluten-free": "Trida (Handmade Pasta with Chicken)"
+  },
+  "before": {
+   "tags": [
+    "algeria",
+    "trida",
+    "pasta",
+    "chicken",
+    "stew",
+    "handmade",
+    "north-africa"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  },
+  "after": {
+   "tags": [
+    "algeria",
+    "trida",
+    "pasta",
+    "chicken",
+    "stew",
+    "handmade",
+    "north-africa"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "eda2d499-6b43-482d-a707-2f826ff40e6e",
+  "slug": "stuffed-squid-alexandrian",
+  "noindex": false,
+  "removed": {
+   "vegan": "whole cleaned squid tubes 4 whole whole cleaned squid tubes",
+   "vegetarian": "whole cleaned squid tubes 4 whole whole cleaned squid tubes"
+  },
+  "before": {
+   "tags": [
+    "Seafood",
+    "Egypt",
+    "Egyptian"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "Seafood",
+    "Egypt",
+    "Egyptian"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "f3d60b88-26ba-45eb-988f-1d375e51b355",
+  "slug": "okra-soup-sierra-leone-sierra-leone",
+  "noindex": false,
+  "removed": {
+   "vegan": "300g fish",
+   "vegetarian": "300g fish"
+  },
+  "before": {
+   "tags": [
+    "seafood",
+    "stew"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "seafood",
+    "stew"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "f9a8a150-ab02-4438-8063-5a51204e1950",
+  "slug": "hilib-ari-somalia",
+  "noindex": false,
+  "removed": {
+   "dairy-free": "3 Ghee Ghee or vegetable oil"
+  },
+  "before": {
+   "tags": [
+    "east-africa",
+    "somalia",
+    "african"
+   ],
+   "dietary_tags": [
+    "halal",
+    "gluten-free",
+    "dairy-free"
+   ]
+  },
+  "after": {
+   "tags": [
+    "east-africa",
+    "somalia",
+    "african"
+   ],
+   "dietary_tags": [
+    "halal",
+    "gluten-free"
+   ]
+  }
+ },
+ {
+  "id": "fa9e4606-6b1d-4be4-89b5-70e08c1fc6d2",
+  "slug": "cabidela-de-galinha-angola",
+  "noindex": false,
+  "removed": {
+   "halal": "1 white wine 1/2 cup white wine"
+  },
+  "before": {
+   "tags": [
+    "chicken",
+    "blood stew",
+    "portuguese-influence",
+    "delicacy",
+    "traditional"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  },
+  "after": {
+   "tags": [
+    "chicken",
+    "blood stew",
+    "portuguese-influence",
+    "delicacy",
+    "traditional"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "faacf938-6d59-4b5e-bf66-08f031ffe825",
+  "slug": "dalo-togo",
+  "noindex": false,
+  "removed": {
+   "vegan": "method",
+   "vegetarian": "method"
+  },
+  "before": {
+   "tags": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "fb75b703-f0e5-40d3-824e-bd5927ceb843",
+  "slug": "chabéu-guinea-bissau",
+  "noindex": false,
+  "removed": {
+   "vegan": "1 Tilapia 400g fish",
+   "vegetarian": "1 Tilapia 400g fish"
+  },
+  "before": {
+   "tags": [
+    "seafood",
+    "stew"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "seafood",
+    "stew"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "fc3dcde6-0790-4d85-8030-ad416f50acfb",
+  "slug": "umkhomo-south-africa",
+  "noindex": false,
+  "removed": {
+   "vegan": "method",
+   "vegetarian": "method"
+  },
+  "before": {
+   "tags": [
+    "historical",
+    "whale meat",
+    "zulu",
+    "ceremonial",
+    "coastal"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "historical",
+    "whale meat",
+    "zulu",
+    "ceremonial",
+    "coastal"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "fddb293d-ae31-4a65-85cc-e8f2363ade6d",
+  "slug": "saka-saka-congo",
+  "noindex": false,
+  "removed": {
+   "nut-free": "1/2 cup peanut butter",
+   "vegan": "200g smoked fish",
+   "vegetarian": "200g smoked fish"
+  },
+  "before": {
+   "tags": [
+    "Republic of the Congo",
+    "Central Africa",
+    "Cassava Leaves",
+    "Palm Oil"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegan",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "Republic of the Congo",
+    "Central Africa",
+    "Cassava Leaves",
+    "Palm Oil"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal"
+   ]
+  }
+ },
+ {
+  "id": "fffb6616-b684-4fe6-8314-9ea290ab9eed",
+  "slug": "taro-soup-guinea",
+  "noindex": false,
+  "removed": {
+   "nut-free": "peanut paste peanut paste"
+  },
+  "before": {
+   "tags": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  },
+  "after": {
+   "tags": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal"
+   ]
+  }
+ }
+]

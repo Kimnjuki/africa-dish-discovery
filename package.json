@@ -21,6 +21,7 @@
     "test:import": "node --experimental-strip-types scripts/test-recipe-import.ts",
     "test:pantry-cookability": "node --experimental-strip-types scripts/test-pantry-cookability.ts",
     "test:diet-claims": "node --experimental-strip-types scripts/test-diet-claims.ts",
+    "test:diet-tags": "node scripts/test-diet-tags.mjs",
     "test:countries": "node --experimental-strip-types scripts/test-countries.ts",
     "test:ingredient-parser": "node --experimental-strip-types scripts/test-ingredient-parser.ts",
     "test:step-parser": "node --experimental-strip-types scripts/test-step-parser.ts",

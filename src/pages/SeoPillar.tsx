@@ -14,6 +14,7 @@ import { getSeoPillar } from "@/lib/seoPillars";
 import { countryPostgrestOr } from "@/lib/countryCanonical";
 import NotFound from "@/pages/NotFound";
 import { canonicalRecipeSlug } from "@/lib/recipeSlugAliases.mjs";
+import { dietLabelConflict } from "@/lib/dietTagCheck.mjs";
 
 type RecipeRow = {
   id: string;
@@ -99,13 +100,16 @@ const SeoPillar = () => {
         const { data } = await applyPublicRecipeGate(
           supabase
             .from("recipes")
-            .select("id,name,slug,image_url,brief_description,country,category,dietary_tags")
+            .select("id,name,slug,image_url,brief_description,country,category,dietary_tags,ingredients")
             .contains("dietary_tags", [pillar.dietTag])
             .or("is_african.eq.true,continent.eq.Africa")
         )
           .order("name")
-          .limit(24);
-        const extra = ((data as RecipeRow[]) || []).filter((r) => !rows.some((x) => x.id === r.id));
+          .limit(48);
+        // The label alone is not proof: skip recipes whose ingredients contradict it.
+        const extra = ((data as RecipeRow[]) || []).filter(
+          (r) => !rows.some((x) => x.id === r.id) && !dietLabelConflict(pillar.dietTag, r)
+        );
         rows = [...rows, ...extra].slice(0, 24);
       } else if (rows.length < 8) {
         const { data } = await applyPublicRecipeGate(
