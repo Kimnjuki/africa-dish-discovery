@@ -439,16 +439,17 @@ const RecipeDetail = () => {
     slug: publicSlug || slug,
     name: title,
     country,
-    summary: dishCooking?.hero.summary || recipe?.summary,
+    summary: recipe?.summary || dishCooking?.hero.summary,
     briefDescription: recipe?.brief_description,
     localName: localNamesEnriched[0] || null,
     localNames: localNamesEnriched,
+    recipe,
   });
+  // Description always comes from resolveRecipeSeo so the rendered page matches the prerendered shell.
   const seo = dishCooking?.seo
     ? {
         ...seoBase,
         title: dishCooking.seo.title || seoBase.title,
-        description: dishCooking.seo.meta_description || seoBase.description,
       }
     : seoBase;
   const enrichment = getRecipeSeoEnrichment(storageSlug || slug);
@@ -472,7 +473,8 @@ const RecipeDetail = () => {
 
   return (
     <div className="min-h-screen">
-      <PageMeta
+      {/* Until the recipe loads, keep the shell's own meta rather than a generic placeholder. */}
+      {!loading && <PageMeta
         title={missing ? "Recipe Not Found | LadhaQuest" : seo.title}
         description={
           missing
@@ -508,7 +510,7 @@ const RecipeDetail = () => {
           isEgyptMinaSlug(slug) ||
           shouldNoIndexRecipe(recipe)
         }
-      />
+      />}
       {recipe && isCookbookDerived(recipe) && (
         <div className="border-b border-amber-500/40 bg-amber-500/10 px-4 py-3 text-center text-sm text-amber-950 dark:text-amber-100">
           This recipe is under content-rights review and is not indexed. We are rewriting or
@@ -521,7 +523,7 @@ const RecipeDetail = () => {
             name: recipe.name,
             image_url: recipe.image_url,
             video_url: recipe.video_url,
-            summary: recipe.summary,
+            summary: seo.description,
             brief_description: recipe.brief_description,
             country: recipe.country,
             cuisine_type: recipe.cuisine_type,

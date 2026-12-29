@@ -8,6 +8,7 @@ import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { resolve, dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { RECIPE_SEO_OVERRIDES } from "../src/lib/recipeSeoOverrides.mjs";
+import { completeRecipeDescription, recipeFactsFromShell } from "../src/lib/seoDescription.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -79,7 +80,14 @@ for (const [slug, seo] of Object.entries(RECIPE_SEO_OVERRIDES)) {
       continue;
     }
     const before = readFileSync(file, "utf8");
-    const after = patchHtml(before, seo.title, seo.description);
+    const description = completeRecipeDescription({
+      text: seo.description,
+      facts: recipeFactsFromShell(before),
+      name: (before.match(/<article[^>]*>\s*<h1>([^<]*)<\/h1>/i) || [])[1],
+      country: (before.match(/<strong>Country:<\/strong>\s*([^<·]+)/i) || [])[1],
+      curated: true,
+    });
+    const after = patchHtml(before, seo.title, description);
     if (after !== before) {
       let lastErr;
       for (let i = 0; i < 8; i++) {

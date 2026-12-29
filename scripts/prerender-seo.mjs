@@ -45,7 +45,7 @@ import {
 } from "../src/lib/recipeSchemaPolicy.mjs";
 import { HUB_META, HOME_DESCRIPTION } from "../src/lib/hubMeta.mjs";
 import { collectionSeoDescription } from "../src/lib/collectionSeo.mjs";
-import { clipSeoDescription, recipeSeoDescription } from "../src/lib/seoDescription.mjs";
+import { RECIPE_DESC_MAX, clipSeoDescription, recipeSeoDescription } from "../src/lib/seoDescription.mjs";
 
 /** Soft-404 / encyclopedia dish paths that must never ship as indexable 200 shells. */
 const SOFT404_DISH_TO_RECIPE = new Map(
@@ -492,17 +492,10 @@ function injectMeta(html, recipeRaw, rating = null, relatedRecipes = []) {
     briefDescription: recipe.brief_description,
     localName,
     localNames: recipe.local_names,
+    recipe,
   });
   const title = clipMeta(seo.title, 60);
-  const description = clipMeta(
-    seo.overridden
-      ? seo.description
-      : recipeSeoDescription({
-          name: recipe.name,
-          country: recipe.country,
-          summary: recipe.summary || recipe.brief_description || "",
-        })
-  );
+  const description = clipMeta(seo.description, RECIPE_DESC_MAX);
   // Always self-canonical the ASCII/alias winner — never bake loser slugs into shells
   // (GSC: "Duplicate, Google chose different canonical than user").
   const publicSlug = canonicalRecipeSlug(recipe.slug);

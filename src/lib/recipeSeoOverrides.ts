@@ -23,6 +23,8 @@ export function resolveRecipeSeo(input: {
   briefDescription?: string | null;
   localName?: string | null;
   localNames?: string[] | null;
+  /** Source of time, servings, and calorie facts used to fill short descriptions. */
+  recipe?: object | null;
 }): { title: string; description: string; overridden: boolean } {
   return resolveRecipeSeoJs(input);
 }

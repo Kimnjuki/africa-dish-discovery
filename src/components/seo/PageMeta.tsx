@@ -45,7 +45,7 @@ export const PageMeta = ({
 }: PageMetaProps) => {
   useEffect(() => {
     const safeTitle = clipText(title, 60);
-    const safeDescription = clipText(description, 155);
+    const safeDescription = clipText(description, 160);
     const safeCanonical = canonical ? toCanonicalUrl(canonical) : undefined;
     // Set title
     document.title = safeTitle;

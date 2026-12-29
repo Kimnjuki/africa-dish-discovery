@@ -19,7 +19,8 @@ import {
   cleanMetaText,
   clipSeoDescription,
   ensureSeoDescription,
-  recipeSeoDescription,
+  completeRecipeDescription,
+  recipeFactsFromShell,
 } from "../src/lib/seoDescription.mjs";
 import { countryDisplayName, INDEXABLE_AFRICAN_COUNTRY_SLUGS } from "../src/lib/countryCanonical.mjs";
 
@@ -207,12 +208,17 @@ function describePage(path, html) {
   if (path.startsWith("/recipe/")) {
     const slug = path.slice("/recipe/".length);
     const override = RECIPE_SEO_OVERRIDES[slug] || RECIPE_SEO_OVERRIDES[canonicalRecipeSlug(slug)];
-    if (override?.description) return override.description;
     const current = readMeta(html, "description");
     const h1 = decodeHtml((html.match(/<article[^>]*>\s*<h1>([^<]*)<\/h1>/i) || [])[1] || "");
     const name = h1 || readTitle(html).replace(/\s+Recipe.*$/i, "").replace(/\s+\|.*$/, "").trim();
     const country = decodeHtml((html.match(/<strong>Country:<\/strong>\s*([^<·]+)/i) || [])[1] || "").trim();
-    return recipeSeoDescription({ name: name || current, country, summary: current });
+    return completeRecipeDescription({
+      text: override?.description || current,
+      name: name || current,
+      country,
+      facts: recipeFactsFromShell(html),
+      curated: Boolean(override?.description),
+    });
   }
   const current = readMeta(html, "description");
   if (current.length >= META_DESC_MIN) return clipSeoDescription(current);

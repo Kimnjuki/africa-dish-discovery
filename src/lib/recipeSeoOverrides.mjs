@@ -12,6 +12,42 @@ import { SEO_TITLE_WAVE2_SLUGS, isSeoTitleTreatment } from "./seoTitleExperiment
 
 /** @type {Record<string, SeoOverride>} */
 export const RECIPE_SEO_OVERRIDES = {
+  // --- Bing "meta description too short" report, Dec 29 ---
+  "biltong-south-africa": {
+    title: "Biltong Recipe — South Africa | LadhaQuest",
+    description:
+      "How to make South African biltong at home: beef silverside cured with vinegar, salt, and toasted coriander, then air-dried 4–7 days. Spice mix and drying tips.",
+  },
+  "cassava-leaves-uganda": {
+    title: "Cassava Leaves Recipe — Uganda | LadhaQuest",
+    description:
+      "How cassava leaves are cooked in Uganda: a home-style recipe with ingredients, step-by-step method, and serving notes. Prep 15 min, cook 65 min. Serves 4.",
+  },
+  "slaai-eswatini": {
+    title: "Slaai Recipe — Eswatini | LadhaQuest",
+    description:
+      "How to make slaai, Eswatini's everyday cabbage and carrot relish: steamed with fried onion and tomato, then served beside sishwala. Ready in 25 min, serves 4.",
+  },
+  "sweet-potatoes-uganda": {
+    title: "Mashed Sweet Potatoes (Batata) Recipe — Uganda | LadhaQuest",
+    description:
+      "How to make Ugandan mashed sweet potatoes (kumala): boiled until tender, mashed smooth, and served with groundnut sauce or beans. Ingredients and easy method.",
+  },
+  "abula-nigeria": {
+    title: "Abula Recipe — Gbegiri, Ewedu and Amala",
+    description:
+      "How to make Yoruba abula: smooth amala served in one bowl with gbegiri (bean soup) and ewedu (jute leaf soup). Ingredients and method for all three parts.",
+  },
+  "boerewors-south-africa": {
+    title: "Boerewors Recipe — South Africa | LadhaQuest",
+    description:
+      "How to make South African boerewors: coiled beef and pork sausage with toasted coriander, nutmeg, and vinegar. Mincing, stuffing, and braai grilling steps.",
+  },
+  "chin-chin-nigeria": {
+    title: "Chin Chin Recipe — Nigeria | LadhaQuest",
+    description:
+      "How to make crunchy Nigerian chin chin: nutmeg and coconut dough rolled thin, cut into small pieces, and deep-fried until golden. Ingredients and easy steps.",
+  },
   "egyptian-tarb": {
     title: "Tarb Recipe — Egyptian Food in Caul Fat",
     description:
@@ -804,7 +840,7 @@ export const RECIPE_SEO_OVERRIDES = {
   chapati: {
     title: "Chapati Recipe — Kenyan Soft Flatbread",
     description:
-      "How to make Kenyan chapati: layered, flaky flatbread for stew, beans, or tea. Step-by-step home method.",
+      "How to make soft, layered Kenyan chapati: knead, rest, coil, and roll the dough, then cook on a hot griddle. Serve with stew, beans, or tea. Makes 8 servings.",
   },
   "nyama-choma": {
     title: "Nyama Choma Recipe — Kenyan Grilled Meat",
@@ -819,7 +855,7 @@ export const RECIPE_SEO_OVERRIDES = {
   "matoke-uganda": {
     title: "Matoke Recipe — Ugandan Steamed Plantain",
     description:
-      "How to cook Ugandan matoke: steamed green bananas mashed or served in stew. Ingredients and method.",
+      "How to cook Ugandan matoke: green bananas steamed in banana leaves, mashed until smooth, and served with peanut and tomato sauce. Ingredients and full method.",
   },
   "mandazi-ke": {
     title: "Mandazi Recipe — East African Fried Dough",
@@ -1083,7 +1119,7 @@ export const RECIPE_SEO_OVERRIDES = {
   "gomen-ethiopia": {
     title: "Gomen Recipe — Ethiopian Collard Greens",
     description:
-      "How to make Ethiopian gomen: collard greens braised with garlic, ginger, and spiced clarified butter. Ingredients, method, and injera pairing.",
+      "How to make Ethiopian gomen: collard greens braised until tender with onion, garlic, ginger, and niter kibbeh. Ingredients, method, and serving with injera.",
   },
   "sabaayad-somalia": {
     title: "Sabaayad Recipe — Flaky Somali Flatbread",
@@ -1244,6 +1280,7 @@ export const DISH_SEO_OVERRIDES = {
 
 import { titleWithLocalName } from "./localDishNames.mjs";
 import { canonicalRecipeSlug, recipeStorageSlug } from "./recipeSlugAliases.mjs";
+import { completeRecipeDescription, recipeDescriptionFacts } from "./seoDescription.mjs";
 
 /**
  * @param {string} slug
@@ -1268,6 +1305,7 @@ function lookupOverride(slug, table) {
  */
 export function resolveRecipeSeo(input) {
   const slug = String(input?.slug || "");
+  const facts = input?.facts || recipeDescriptionFacts(input?.recipe);
   const override = lookupOverride(slug, RECIPE_SEO_OVERRIDES);
 
   // Wave-2 holdout: registered wave-2 slugs keep the default title ~50% of the time
@@ -1279,7 +1317,17 @@ export function resolveRecipeSeo(input) {
     !isSeoTitleTreatment(slug);
 
   if (override && !wave2Holdout) {
-    return { title: override.title, description: override.description, overridden: true };
+    return {
+      title: override.title,
+      description: completeRecipeDescription({
+        text: override.description,
+        name: input?.name,
+        country: input?.country,
+        facts,
+        curated: true,
+      }),
+      overridden: true,
+    };
   }
   const name = input?.name || "Recipe";
   const country = input?.country || "";
@@ -1287,12 +1335,12 @@ export function resolveRecipeSeo(input) {
     String(input?.localName || "").trim() ||
     (Array.isArray(input?.localNames) ? String(input.localNames[0] || "").trim() : "");
   const title = titleWithLocalName({ name, country, localName });
-  const description =
-    input?.summary ||
-    input?.briefDescription ||
-    `How to make ${name}${localName && localName !== name ? ` (${localName})` : ""}${
-      country ? ` from ${country}` : ""
-    }: local names, ingredients, step-by-step method, and diaspora-friendly tips.`;
+  const description = completeRecipeDescription({
+    text: input?.summary || input?.briefDescription || "",
+    name,
+    country,
+    facts,
+  });
   return { title, description, overridden: false };
 }
 
