@@ -21,7 +21,7 @@ export const RECIPE_SEO_OVERRIDES = {
   "cassava-leaves-uganda": {
     title: "Cassava Leaves Recipe — Uganda | LadhaQuest",
     description:
-      "How cassava leaves are cooked in Uganda: a home-style recipe with ingredients, step-by-step method, and serving notes. Prep 15 min, cook 65 min. Serves 4.",
+      "How to cook Ugandan cassava leaves (sombe) safely: pounded leaves boiled uncovered for an hour, drained, then simmered in groundnut sauce. Serves 6, vegan.",
   },
   "slaai-eswatini": {
     title: "Slaai Recipe — Eswatini | LadhaQuest",
@@ -416,7 +416,7 @@ export const RECIPE_SEO_OVERRIDES = {
   sfinz: {
     title: "Sfinz Recipe — Libyan Fried Dough Breakfast",
     description:
-      "How to make sfinz (Libyan fried dough): light yeasted fritters for breakfast with honey or eggs. Method and tips.",
+      "How to make sfinz, Libya's fried breakfast dough: a soft yeasted dough stretched thin by hand, fried until crisp, then served with honey or an egg. Serves 8.",
   },
   "eba-nigeria": {
     title: "Eba Recipe — Nigerian Garri Swallow",
@@ -503,7 +503,7 @@ export const RECIPE_SEO_OVERRIDES = {
   mbesses: {
     title: "Mbesses Recipe — Algerian Semolina Cake",
     description:
-      "How to make Algerian mbesses: syrup-soaked semolina cake. Ingredients, bake method, and tea-time serving ideas.",
+      "How to make Algerian mbesses (mtekba): semolina rubbed with butter, pressed into diamonds, browned on a griddle and served with orange blossom honey. Serves 8.",
   },
   "fufu-ghana": {
     title: "Ghanaian Fufu Recipe — Cassava Swallow",
@@ -528,12 +528,12 @@ export const RECIPE_SEO_OVERRIDES = {
   "kaak-warka": {
     title: "Kaak Warka Recipe — Tunisian Almond Ring Cookies",
     description:
-      "Tunisian kaak warka (kaak warqa): ring cookies wrapped around perfumed almond paste, about 313 kcal per serving. Ingredients and baking method.",
+      "Tunisian kaak warka (kaak warqa): thin pastry rings filled with rose-scented almond paste, about 250 kcal for two. Ingredients, shaping and baking method.",
   },
   zlabia: {
     title: "Zlabia Recipe — North African Syrup Fritters",
     description:
-      "Zlabia (zlabiya) syrup fritters: batter, frying, and honey syrup. Maghrebi dessert method step by step.",
+      "How to make zlabia (zlabiya), the Algerian and Tunisian syrup fritter: a fermented saffron batter piped in spirals, fried crisp, then dipped in honey syrup.",
   },
   "karkade-egypt": {
     title: "Karkade Recipe — Egyptian Hibiscus Tea",
@@ -631,11 +631,6 @@ export const RECIPE_SEO_OVERRIDES = {
     title: "Ifisashi Recipe — Zambian Greens in Peanut Sauce",
     description:
       "Zambian ifisashi: leafy greens simmered in groundnut sauce, about 8 g protein per serving. Vegan relish method and how to serve it with nshima.",
-  },
-  "cachupa-rica-cape-verde": {
-    title: "Cachupa Rica Recipe — Cape Verde Feast Stew",
-    description:
-      "Cape Verdean cachupa rica: corn, beans, and meat feast stew. Slow-cook method and how it differs from pobre.",
   },
   "kajaik-sudani-sudan": {
     title: "Kajaik Recipe — Sudanese Dried Nile Fish Stew",

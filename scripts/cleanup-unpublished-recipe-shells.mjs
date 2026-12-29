@@ -1,5 +1,6 @@
 /**
- * Drop prerendered /recipe shells that are not published + indexable.
+ * Drop prerendered /recipe shells whose recipe is not published.
+ * Published noindex recipes keep their shell: the page must load, just not rank.
  * nginx serves /recipe/* only from seo-root files, so leftover draft HTML
  * would otherwise stay HTTP 200 after a recipe is unpublished.
  *
@@ -47,7 +48,7 @@ let from = 0;
 const pageSize = 1000;
 while (true) {
   const res = await fetch(
-    `${url}/rest/v1/recipes?select=slug,status,noindex&slug=not.is.null&status=eq.published&noindex=eq.false&offset=${from}&limit=${pageSize}`,
+    `${url}/rest/v1/recipes?select=slug,status,noindex&slug=not.is.null&status=eq.published&order=slug.asc&offset=${from}&limit=${pageSize}`,
     {
       headers: {
         apikey: key,

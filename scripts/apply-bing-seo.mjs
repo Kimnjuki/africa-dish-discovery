@@ -116,8 +116,9 @@ function setKeywords(html, keywords) {
 }
 
 function recipeExists(slug) {
-  const canonical = canonicalRecipeSlug(slug);
-  return existsSync(resolve(publicDir, "recipe", canonical, "index.html"));
+  const file = resolve(publicDir, "recipe", canonicalRecipeSlug(slug), "index.html");
+  // Published noindex recipes keep a shell but must not be promoted in lists.
+  return existsSync(file) && !/<meta name="robots" content="noindex/i.test(readFileSync(file, "utf8"));
 }
 
 function publishedDishes(list) {

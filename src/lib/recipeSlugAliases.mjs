@@ -475,6 +475,14 @@ export const EXTRA_RECIPE_ALIAS_PAIRS = [
   ["shiro-wot-ethiopia", "shiro-wat-ethiopia"],
   ["sukuma-wiki-ke", "sukuma-wiki-kenya"],
   ["mahshi-kromb", "mahshi-cromb-cairo-egypt"],
+  // Placeholder-step recipes (Dec 29) that duplicate a properly written dish
+  ["eboo-boo-uganda", "boo-stew-uganda"],
+  ["cowpea-leaves-in-groundnut-uganda", "boo-stew-uganda"],
+  ["bamboo-sauce-uganda", "malewa-smoked-bamboo-uganda"],
+  ["dressed-chicken-luwombo-uganda", "luwombo-uganda"],
+  ["steamed-matooke-uganda", "matoke-uganda"],
+  ["skoudehkaris-djibouti", "skoudehkaris-djiboutien-spiced"],
+  ["cachupa-rica-cape-verde", "cachupa"],
 ];
 
 /**

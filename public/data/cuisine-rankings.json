@@ -5,7 +5,7 @@
     {
       "slug": "egypt",
       "name": "Egypt",
-      "count": 161
+      "count": 94
     },
     {
       "slug": "nigeria",
@@ -15,12 +15,7 @@
     {
       "slug": "morocco",
       "name": "Morocco",
-      "count": 87
-    },
-    {
-      "slug": "uganda",
-      "name": "Uganda",
-      "count": 57
+      "count": 69
     },
     {
       "slug": "south-africa",
@@ -40,17 +35,12 @@
     {
       "slug": "senegal",
       "name": "Senegal",
-      "count": 39
+      "count": 37
     },
     {
-      "slug": "algeria",
-      "name": "Algeria",
-      "count": 38
-    },
-    {
-      "slug": "burkina-faso",
-      "name": "Burkina Faso",
-      "count": 30
+      "slug": "uganda",
+      "name": "Uganda",
+      "count": 37
     },
     {
       "slug": "tanzania",
@@ -65,26 +55,16 @@
     {
       "slug": "zimbabwe",
       "name": "Zimbabwe",
-      "count": 27
+      "count": 26
+    },
+    {
+      "slug": "burkina-faso",
+      "name": "Burkina Faso",
+      "count": 24
     },
     {
       "slug": "cameroon",
       "name": "Cameroon",
-      "count": 26
-    },
-    {
-      "slug": "niger",
-      "name": "Niger",
-      "count": 25
-    },
-    {
-      "slug": "central-african-republic",
-      "name": "Central African Republic",
-      "count": 23
-    },
-    {
-      "slug": "democratic-republic-of-the-congo",
-      "name": "Democratic Republic of the Congo",
       "count": 23
     },
     {
@@ -98,13 +78,8 @@
       "count": 23
     },
     {
-      "slug": "sudan",
-      "name": "Sudan",
-      "count": 23
-    },
-    {
-      "slug": "equatorial-guinea",
-      "name": "Equatorial Guinea",
+      "slug": "democratic-republic-of-the-congo",
+      "name": "Democratic Republic of the Congo",
       "count": 22
     },
     {
@@ -128,19 +103,14 @@
       "count": 21
     },
     {
-      "slug": "mali",
-      "name": "Mali",
-      "count": 21
-    },
-    {
-      "slug": "mauritania",
-      "name": "Mauritania",
-      "count": 21
+      "slug": "niger",
+      "name": "Niger",
+      "count": 20
     },
     {
       "slug": "republic-of-the-congo",
       "name": "Republic of the Congo",
-      "count": 21
+      "count": 20
     },
     {
       "slug": "sao-tome-and-principe",
@@ -153,19 +123,29 @@
       "count": 19
     },
     {
-      "slug": "tunisia",
-      "name": "Tunisia",
-      "count": 19
+      "slug": "central-african-republic",
+      "name": "Central African Republic",
+      "count": 18
     },
     {
-      "slug": "chad",
-      "name": "Chad",
+      "slug": "equatorial-guinea",
+      "name": "Equatorial Guinea",
+      "count": 18
+    },
+    {
+      "slug": "mali",
+      "name": "Mali",
       "count": 18
     },
     {
       "slug": "south-sudan",
       "name": "South Sudan",
       "count": 18
+    },
+    {
+      "slug": "chad",
+      "name": "Chad",
+      "count": 17
     },
     {
       "slug": "namibia",
@@ -183,13 +163,13 @@
       "count": 16
     },
     {
-      "slug": "ivory-coast",
-      "name": "Ivory Coast",
+      "slug": "rwanda",
+      "name": "Rwanda",
       "count": 16
     },
     {
-      "slug": "rwanda",
-      "name": "Rwanda",
+      "slug": "sudan",
+      "name": "Sudan",
       "count": 16
     },
     {
@@ -203,11 +183,6 @@
       "count": 15
     },
     {
-      "slug": "djibouti",
-      "name": "Djibouti",
-      "count": 15
-    },
-    {
       "slug": "eswatini",
       "name": "Eswatini",
       "count": 15
@@ -215,6 +190,11 @@
     {
       "slug": "guinea-bissau",
       "name": "Guinea-Bissau",
+      "count": 15
+    },
+    {
+      "slug": "ivory-coast",
+      "name": "Ivory Coast",
       "count": 15
     },
     {
@@ -228,18 +208,23 @@
       "count": 15
     },
     {
+      "slug": "mauritania",
+      "name": "Mauritania",
+      "count": 15
+    },
+    {
       "slug": "togo",
       "name": "Togo",
       "count": 15
     },
     {
-      "slug": "cape-verde",
-      "name": "Cape Verde",
+      "slug": "comoros",
+      "name": "Comoros",
       "count": 14
     },
     {
-      "slug": "comoros",
-      "name": "Comoros",
+      "slug": "djibouti",
+      "name": "Djibouti",
       "count": 14
     },
     {
@@ -250,11 +235,6 @@
     {
       "slug": "gambia",
       "name": "Gambia",
-      "count": 14
-    },
-    {
-      "slug": "libya",
-      "name": "Libya",
       "count": 14
     },
     {
@@ -271,6 +251,26 @@
       "slug": "sierra-leone",
       "name": "Sierra Leone",
       "count": 14
+    },
+    {
+      "slug": "cape-verde",
+      "name": "Cape Verde",
+      "count": 13
+    },
+    {
+      "slug": "algeria",
+      "name": "Algeria",
+      "count": 11
+    },
+    {
+      "slug": "libya",
+      "name": "Libya",
+      "count": 10
+    },
+    {
+      "slug": "tunisia",
+      "name": "Tunisia",
+      "count": 6
     }
   ]
 }

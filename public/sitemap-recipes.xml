@@ -199,28 +199,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/agira-aka-firinda-uganda</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/upload/wikipedia/commons/d/d9/Veduta_panoramica_del_paese_di_Agira.jpg</image:loc>
-      <image:title>Agira aka Firinda</image:title>
-      <image:caption>Agira aka Firinda — Uganda — Agira aka Firinda from Uganda: ingredients, method, and serving notes for this traditional preparation.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/ahi-crudo-on-taameya</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://live.staticflickr.com/6016/5999655234_e9d142b9f7_b.jpg</image:loc>
-      <image:title>Ahi Crudo on Ta’ameya</image:title>
-      <image:caption>Ahi Crudo on Ta’ameya — Egypt — Ahi Crudo on Ta’ameya from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/ahriche-algeria</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -383,28 +361,6 @@
       <image:loc>https://images.unsplash.com/photo-1631292784640-2b24be784d5d?w=1200&amp;q=85&amp;auto=format&amp;fit=crop&amp;dish=akpiti-ghana</image:loc>
       <image:title>Akpiti</image:title>
       <image:caption>Akpiti — Ghana — Thick fermented corn pudding fried in palm oil — the Ga community&apos;s festival corn cake.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/alexandria-fish-fry</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P112.jpeg</image:loc>
-      <image:title>Alexandria Fish Fry</image:title>
-      <image:caption>Alexandria Fish Fry — Egypt — Alexandria Fish Fry from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/alexandria-steak-sandwiches</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P131.jpeg</image:loc>
-      <image:title>Alexandria Steak Sandwiches</image:title>
-      <image:caption>Alexandria Steak Sandwiches — Egypt — Alexandria Steak Sandwiches from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
     </image:image>
   </url>
   <url>
@@ -606,28 +562,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/arajira-niger</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/sahel-gap/arajira-niger.jpg</image:loc>
-      <image:title>Arajira</image:title>
-      <image:caption>Arajira — Niger — Millet and milk dish, sometimes with dates or cheese.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/araz-bil-khodra-mauritania</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/sahel-gap/araz-bil-khodra-mauritania.jpg</image:loc>
-      <image:title>Araz Bil Khodra</image:title>
-      <image:caption>Araz Bil Khodra — Mauritania — Rice with mixed vegetables and optional meat.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/areesh-cheese-with-nigella</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
@@ -746,17 +680,6 @@
       <image:loc>https://images.unsplash.com/photo-1518779578993-ec3579fee39f?w=800&amp;q=80&amp;auto=format</image:loc>
       <image:title>Asida ya Durra</image:title>
       <image:caption>Asida ya Durra — South Sudan — Thick sorghum porridge served with stew or spiced oil.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/assidat-zgougou</loc>
-    <lastmod>2026-12-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/relevance/assidat-zgougou.jpg</image:loc>
-      <image:title>Assidat Zgougou</image:title>
-      <image:caption>Assidat Zgougou — Tunisia — A black pudding made from the seeds of Aleppo pine trees — one of the most unusual and distinctly Tunisian desserts in existence. Eaten on Mouloud (the Prophet&apos;s Birthday)…</image:caption>
     </image:image>
   </url>
   <url>
@@ -925,50 +848,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/baharat</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P179.jpeg</image:loc>
-      <image:title>Baharat</image:title>
-      <image:caption>Baharat — Egypt — Baharat from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/baharat-chicken-in-grape-leaves-with-tangerine-labne</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P127.jpeg</image:loc>
-      <image:title>Baharat Chicken In Grape Leaves With Tangerine Labne</image:title>
-      <image:caption>Baharat Chicken In Grape Leaves With Tangerine Labne — Egypt — Baharat Chicken In Grape Leaves With Tangerine Labne from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/baklava-napoleon</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P173.jpeg</image:loc>
-      <image:title>Baklava Napoleon</image:title>
-      <image:caption>Baklava Napoleon — Egypt — Baklava Napoleon from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/baklawa</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/b/bf/Algerian_Food_%281%29_%D8%A8%D9%8A%D8%AA%D8%B2%D8%A7.jpg/1280px-Algerian_Food_%281%29_%D8%A8%D9%8A%D8%AA%D8%B2%D8%A7.jpg</image:loc>
-      <image:title>Baklawa</image:title>
-      <image:caption>Baklawa — Algeria — Algeria&apos;s version of baklava is markedly different from its Turkish or Lebanese cousins — thicker, less sweet, more aromatic with orange blossom and anise. Introduced during the O…</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/bakoula-morocco</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -1002,17 +881,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/bambalouni</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/relevance/bambalouni.jpg</image:loc>
-      <image:title>Bambalouni</image:title>
-      <image:caption>Bambalouni — Tunisia — Tunisia&apos;s beloved fried dough ring — a larger, chewier cousin of Morocco&apos;s sfenj. Bambalouni vendors are synonymous with Tunisian beach culture and summer evenings. Eaten hot f…</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/bambara-groundnut-soup</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -1032,17 +900,6 @@
       <image:loc>https://live.staticflickr.com/65535/51984957951_8634bf56e6_b.jpg</image:loc>
       <image:title>Bambara</image:title>
       <image:caption>Bambara — Mali — Central African Rice &amp; Peanut Porridge. A favorite comfort food in CAR, often served as a sustaining breakfast or snack for laborers.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/bamboo-sauce-uganda</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/f/fb/Soba-choko_%28noodle_sauce_cup%29_with_a_design_in_blue_underglaze_of_bamboo_and_fishermen_with_straw_rain_cape_and_two_bamboo_shoots_-_Vanderbilt_Fine_Arts_Gallery_-_1994.010.tif/lossy-page1-1280px-thumbnail.tif.jpg</image:loc>
-      <image:title>Bamboo Sauce</image:title>
-      <image:caption>Bamboo Sauce — Uganda — Bamboo Sauce from Uganda: ingredients, method, and serving notes for this traditional preparation.</image:caption>
     </image:image>
   </url>
   <url>
@@ -1131,17 +988,6 @@
       <image:loc>https://www.ladhaquest.com/media/wm/upload/wikipedia/commons/8/86/Mega_racimos_de_guineos.jpg</image:loc>
       <image:title>Banana Stew / Urukoma</image:title>
       <image:caption>Banana Stew / Urukoma — Rwanda — Rwandan Specialty. A traditional Great Lakes-style stew representing the staple use of green bananas in the region’s daily diet.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/banana-wine-central-african-republic</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/sahel-gap/banana-wine-central-african-republic.jpg</image:loc>
-      <image:title>Banana Wine</image:title>
-      <image:caption>Banana Wine — Central African Republic — Fermented banana drink.</image:caption>
     </image:image>
   </url>
   <url>
@@ -1244,17 +1090,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/baobab-juice-mauritania</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/sahel-gap/baobab-juice-mauritania.jpg</image:loc>
-      <image:title>Baobab Juice</image:title>
-      <image:caption>Baobab Juice — Mauritania — Baobab-fruit drink.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/barafu-uganda</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
@@ -1288,17 +1123,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/basbousa</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/f/f4/Egyptian_Olives.jpg/1280px-Egyptian_Olives.jpg</image:loc>
-      <image:title>Basbousa</image:title>
-      <image:caption>Basbousa — Egypt — A semolina cake soaked in rose-water syrup — one of the ancient Levantine and North African sweet families. Egypt&apos;s version uses yogurt for extra moisture and is cut in diamond sha…</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/base-nyebbe-gambia</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -1307,17 +1131,6 @@
       <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/fixed/base-nyebbe-gambia.jpg</image:loc>
       <image:title>Base Nyebbe</image:title>
       <image:caption>Base Nyebbe — Gambia — Rice with beans and peanuts.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/bastila-bahriya</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/5/53/Courdas_of_Morocco.jpg/1280px-Courdas_of_Morocco.jpg</image:loc>
-      <image:title>Bastila Bahriya</image:title>
-      <image:caption>Bastila Bahriya — Morocco — The seafood version of Morocco&apos;s great pastilla — a spectacular demonstration of how the Atlantic and Mediterranean coasts transformed an inland Fèssi tradition. Coastal c…</image:caption>
     </image:image>
   </url>
   <url>
@@ -1340,17 +1153,6 @@
       <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/relevance/bazeen-libya.jpg</image:loc>
       <image:title>Bazeen</image:title>
       <image:caption>Bazeen — Libya — Traditional Libyan dumpling dome.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/bazin</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/upload/wikipedia/commons/0/04/Marcel_bazin_1999_01.jpg</image:loc>
-      <image:title>Bazin</image:title>
-      <image:caption>Bazin — Libya — Libya&apos;s most ancient and revered dish — a stiff barley dough moulded into a dome, served over lamb broth with hard-boiled eggs and meat. Bazin predates the Arab conquest of Libya; the…</image:caption>
     </image:image>
   </url>
   <url>
@@ -1384,17 +1186,6 @@
       <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/relevance/beef-stew-ugali-kenya.jpg</image:loc>
       <image:title>Beef Stew with Ugali</image:title>
       <image:caption>Beef Stew with Ugali — Kenya — Slow-simmered beef with potatoes and tomatoes, served over maize staple.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/beef-tenderloin-kebabs-with-egyptian-pepper-sauce</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/og-image.jpg</image:loc>
-      <image:title>Beef Tenderloin Kebabs with Egyptian Pepper Sauce</image:title>
-      <image:caption>Beef Tenderloin Kebabs with Egyptian Pepper Sauce — Egypt — Beef Tenderloin Kebabs with Egyptian Pepper Sauce from Egypt: ingredients, method, and serving notes.</image:caption>
     </image:image>
   </url>
   <url>
@@ -1453,28 +1244,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/bengfalle-burkina-faso</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/sahel-gap/bengfalle-burkina-faso.jpg</image:loc>
-      <image:title>Bengfalle</image:title>
-      <image:caption>Bengfalle — Burkina Faso — Millet couscous served with leaf or okra sauce.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/benkida-burkina-faso</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/sahel-gap/benkida-burkina-faso.jpg</image:loc>
-      <image:title>Benkida</image:title>
-      <image:caption>Benkida — Burkina Faso — Fermented millet porridge, sometimes with milk.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/beringela-recheada-angola</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
@@ -1483,28 +1252,6 @@
       <image:loc>https://images.unsplash.com/photo-1559054663-e8d23213f55c?auto=format&amp;fit=crop&amp;w=800&amp;q=80&amp;sig=90</image:loc>
       <image:title>Beringela Recheada</image:title>
       <image:caption>Beringela Recheada — Angola — Stuffed eggplant, typically filled with a savory mixture of ground meat, onions, and herbs, then baked.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/berkoukes</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://live.staticflickr.com/65535/53524006232_42f8d9c52d_b.jpg</image:loc>
-      <image:title>Berkoukes</image:title>
-      <image:caption>Berkoukes — Morocco — Large hand-rolled pasta pearls similar to Lebanese maftoul, berkoukes is a hearty mountain dish from the Berber highlands of Morocco. Each pearl is rolled by hand from semolina…</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/berkoukes-m-hammer</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/upload/wikipedia/commons/9/9b/Cuisine_oranaise.jpg</image:loc>
-      <image:title>Berkoukes M&apos;Hammer</image:title>
-      <image:caption>Berkoukes M&apos;Hammer — Algeria — A richer, butter-basted version of berkoukes in which the lamb is m&apos;hammer (reddened) — browned in butter and paprika before the pasta is added. Found in both Algerian…</image:caption>
     </image:image>
   </url>
   <url>
@@ -1527,17 +1274,6 @@
       <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/relevance/beyaynetu-ethiopia.jpg</image:loc>
       <image:title>Beyaynetu</image:title>
       <image:caption>Beyaynetu — Ethiopia — Fasting platter of multiple vegetarian stews and injera.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/bichak</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://live.staticflickr.com/65535/53378103070_3079d15af9_b.jpg</image:loc>
-      <image:title>Bichak</image:title>
-      <image:caption>Bichak — Algeria — Algerian baked phyllo parcels — related to Algerian bourek but baked rather than fried, and rectangular. Bichak shows the Ottoman culinary influence most directly: the word likely…</image:caption>
     </image:image>
   </url>
   <url>
@@ -1761,36 +1497,14 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/black-harissa-lamb-chops-with-fava-beans-peas-mint-and-dried-lime-yogurt</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P138.jpeg</image:loc>
-      <image:title>Black Harissa Lamb Chops With Fava Beans, Peas, Mint, And Dried Lime Yogurt</image:title>
-      <image:caption>Black Harissa Lamb Chops With Fava Beans, Peas, Mint, And Dried Lime Yogurt — Egypt — Black Harissa Lamb Chops With Fava Beans, Peas, Mint, And Dried Lime Yogurt from Egypt: ingredients, method, and…</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/black-tahina</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P10.jpeg</image:loc>
       <image:title>Black Tahina</image:title>
-      <image:caption>Black Tahina — Egypt — Deep, smoky sesame dip made from ground toasted black sesame seeds.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/blistered-cherry-tomatoes</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P185.jpeg</image:loc>
-      <image:title>Blistered Cherry Tomatoes</image:title>
-      <image:caption>Blistered Cherry Tomatoes — Egypt — Blistered Cherry Tomatoes from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
+      <image:caption>Black Tahina — Egypt — Black tahina is a dark version of Egypt&apos;s tahina sauce: toasted black sesame ground to a paste, then whisked with lemon, garlic, cumin and ice water.</image:caption>
     </image:image>
   </url>
   <url>
@@ -1912,17 +1626,6 @@
       <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/relevance/bohobe-ba-poone-lesotho.jpg</image:loc>
       <image:title>Bohobe ba poone</image:title>
       <image:caption>Bohobe ba poone — Lesotho — A traditional Basotho steamed maize bread, made from fresh green mealies (corn), wheat flour, and sugar.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/boiled-groundnuts-in-their-pods-uganda</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://live.staticflickr.com/65535/52117017798_8a65471cd0_b.jpg</image:loc>
-      <image:title>Boiled Groundnuts in their Pods</image:title>
-      <image:caption>Boiled Groundnuts in their Pods — Uganda — Boiled Groundnuts in their Pods from Uganda: ingredients, method, and serving notes for this traditional preparation.</image:caption>
     </image:image>
   </url>
   <url>
@@ -2179,28 +1882,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/boulou</loc>
-    <lastmod>2026-12-19</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/relevance/boulou.jpg</image:loc>
-      <image:title>Boulou</image:title>
-      <image:caption>Boulou — Algeria — Algeria&apos;s comforting semolina porridge — the breakfast of children, the elderly, and the convalescing. Made with milk rather than water, boulou is richer than Morocco&apos;s asida and s…</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/bourek</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/9/91/Algerian_food_2.jpg/1280px-Algerian_food_2.jpg</image:loc>
-      <image:title>Bourek</image:title>
-      <image:caption>Bourek — Algeria — Algeria&apos;s most popular festive appetiser — crispy cigar-shaped or half-moon rolls of brick pastry filled with spiced meat, cheese, or both. The word derives from the Turkish börek,…</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/bourgeois-grille-seychelles</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
@@ -2242,28 +1923,6 @@
       <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/relevance/braai-south-africa.jpg</image:loc>
       <image:title>Braai</image:title>
       <image:caption>Braai — South Africa — South African open-fire barbecue of boerewors, lamb and steak with pap and chakalaka.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/braised-matooke-or-katogo-meatless-version-uganda</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/c/cf/A_sample_of_food_items_in_Uganda_%2813833%29.jpg/1280px-A_sample_of_food_items_in_Uganda_%2813833%29.jpg</image:loc>
-      <image:title>Braised Matooke Or Katogo (Meatless Version)</image:title>
-      <image:caption>Braised Matooke Or Katogo (Meatless Version) — Uganda — Braised Matooke Or Katogo (Meatless Version) from Uganda: ingredients, method, and serving notes for this traditional preparation.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/braised-oxtails-with-potatoes-and-shaved-carrots</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/og-image.jpg</image:loc>
-      <image:title>Braised Oxtails with Potatoes and Shaved Carrots</image:title>
-      <image:caption>Braised Oxtails with Potatoes and Shaved Carrots — Egypt — Braised Oxtails with Potatoes and Shaved Carrots from Egypt: ingredients, method, and serving notes.</image:caption>
     </image:image>
   </url>
   <url>
@@ -2388,17 +2047,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/bsissa</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/4/49/Dar_Essghir_museum_in_Mahdia%2C_Sorbeti%C3%A8re_2.jpg/1280px-Dar_Essghir_museum_in_Mahdia%2C_Sorbeti%C3%A8re_2.jpg</image:loc>
-      <image:title>Bsissa</image:title>
-      <image:caption>Bsissa — Tunisia — A dry paste of roasted barley mixed with olive oil and honey — ancient Berber trail food, sustained Saharan caravans and Tunisian farmers for millennia. Bsissa requires no cooking,…</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/buganu-eswatini</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -2506,17 +2154,6 @@
       <image:loc>https://www.ladhaquest.com/media/wm/upload/wikipedia/commons/f/f2/LG%26CD_-_CaboVerde_Milho.jpg</image:loc>
       <image:title>Cachupa</image:title>
       <image:caption>Cachupa — Cape Verde — Slow-cooked corn and bean stew with vegetables and meat. Cape Verdean national dish.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/cachupa-rica-cape-verde</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/2/23/Pil%C3%A3o_%26_moinho.jpg/1280px-Pil%C3%A3o_%26_moinho.jpg</image:loc>
-      <image:title>Cachupa Rica</image:title>
-      <image:caption>Cachupa Rica — Cape Verde — Soulful island stew.</image:caption>
     </image:image>
   </url>
   <url>
@@ -2707,17 +2344,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/camel-with-dates-mauritania</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/sahel-gap/camel-with-dates-mauritania.jpg</image:loc>
-      <image:title>Camel with Dates</image:title>
-      <image:caption>Camel with Dates — Mauritania — Slow-cooked camel meat with dates and desert spices.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/canja-de-galinha-cape-verde</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
@@ -2770,17 +2396,6 @@
       <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/fixed/capitaine-frit-guinea.jpg</image:loc>
       <image:title>Capitaine Frit</image:title>
       <image:caption>Capitaine Frit — Guinea — Whole fried Nile perch seasoned with herbs and served with onion sauce — Guinea&apos;s riverside classic.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/cardamom-candied-pistachios</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P151.jpeg</image:loc>
-      <image:title>Cardamom Candied Pistachios</image:title>
-      <image:caption>Cardamom Candied Pistachios — Egypt — Cardamom Candied Pistachios from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
     </image:image>
   </url>
   <url>
@@ -2839,17 +2454,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/carob-ice-cream</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/og-image.jpg</image:loc>
-      <image:title>Carob Ice Cream</image:title>
-      <image:caption>Carob Ice Cream — Egypt — Carob Ice Cream from Egypt: ingredients, method, and serving notes.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/cassava-fries-cd</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -2884,24 +2488,13 @@
   </url>
   <url>
     <loc>https://www.ladhaquest.com/recipe/cassava-leaves-uganda</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/c/ce/Tray_of_Ugandan_cuisine.jpg/1280px-Tray_of_Ugandan_cuisine.jpg</image:loc>
       <image:title>Cassava Leaves</image:title>
-      <image:caption>Cassava Leaves — Uganda — Cassava Leaves from Uganda: ingredients, method, and serving notes for this traditional preparation.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/casse-croute-tunisien</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/4/4a/North_African_cuisine_banner_Tunisian_dish.jpg/1280px-North_African_cuisine_banner_Tunisian_dish.jpg</image:loc>
-      <image:title>Casse-Croûte Tunisien</image:title>
-      <image:caption>Casse-Croûte Tunisien — Tunisia — Tunisia&apos;s iconic sandwich — a crusty French-influenced baguette crammed with canned tuna, sliced potato, egg, olives, capers, and a fierce smear of harissa. The Fren…</image:caption>
+      <image:caption>Cassava Leaves — Uganda — Cassava leaves, or sombe, are a western Ugandan dish of pounded leaves boiled uncovered for an hour, drained, then simmered with groundnut paste and tomato.</image:caption>
     </image:image>
   </url>
   <url>
@@ -3114,17 +2707,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/chebakia-algerienne</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://live.staticflickr.com/65535/53377656401_1c30f5d4c5_b.jpg</image:loc>
-      <image:title>Chebakia Algerienne</image:title>
-      <image:caption>Chebakia Algerienne — Algeria — Algeria&apos;s version of the sesame-honey pastry shares its roots with Morocco&apos;s chebakia but takes a slightly different shape — more open and flatter in some regions, tig…</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/chebakia-mauritanien-mauritania</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -3191,17 +2773,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/chicken-stock</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P183c.jpeg</image:loc>
-      <image:title>Chicken Stock</image:title>
-      <image:caption>Chicken Stock — Egypt — Chicken Stock from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/chicken-turkey-almonds-onions-morocco</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -3265,17 +2836,6 @@
       <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/fixed/chikwangue-republic-of-the-congo.jpg</image:loc>
       <image:title>Chikwangue</image:title>
       <image:caption>Chikwangue — Republic of the Congo — Fermented cassava loaf.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/chile-oil</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P190d.jpeg</image:loc>
-      <image:title>Chile Oil</image:title>
-      <image:caption>Chile Oil — Egypt — Chile Oil from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
     </image:image>
   </url>
   <url>
@@ -3364,17 +2924,6 @@
       <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/relevance/choco-frito-angola.jpg</image:loc>
       <image:title>Choco Frito</image:title>
       <image:caption>Choco Frito — Angola — Fried cuttlefish, a popular coastal snack and appetizer, often served with a squeeze of lemon.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/chorba-frik</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/fixed/chorba-frik.jpg</image:loc>
-      <image:title>Chorba Frik</image:title>
-      <image:caption>Chorba Frik — Algeria — The quintessential Ramadan soup of Algeria, chorba frik breaks the fast every evening across the country. Freekeh — young green wheat roasted over fire — gives the broth a smo…</image:caption>
     </image:image>
   </url>
   <url>
@@ -3543,17 +3092,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/couscous-mauritania</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/sahel-gap/couscous-mauritania.jpg</image:loc>
-      <image:title>Couscous</image:title>
-      <image:caption>Couscous — Mauritania — Steamed semolina served with meat or vegetable sauce.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/couscous-morocco</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -3576,17 +3114,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/cowpea-leaves-in-groundnut-uganda</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/9/98/Uganda_Traditional_Dance_Performances_at_Ndere_Centre_17.jpg/1280px-Uganda_Traditional_Dance_Performances_at_Ndere_Centre_17.jpg</image:loc>
-      <image:title>Cowpea Leaves in Groundnut</image:title>
-      <image:caption>Cowpea Leaves in Groundnut — Uganda — Cowpea Leaves in Groundnut from Uganda: ingredients, method, and serving notes for this traditional preparation.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/crab-sayadeya</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
@@ -3606,28 +3133,6 @@
       <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P29.jpeg</image:loc>
       <image:title>Crispy Chickpeas</image:title>
       <image:caption>Crispy Chickpeas — Egypt — Pan-fried chickpeas seasoned with sumac, cumin, onion powder, and garlic.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/crispy-onions</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P190b.jpeg</image:loc>
-      <image:title>Crispy Onions</image:title>
-      <image:caption>Crispy Onions — Egypt — Crispy Onions from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/cucumber-honeydew-juice</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P6.jpeg</image:loc>
-      <image:title>Cucumber Honeydew Juice</image:title>
-      <image:caption>Cucumber Honeydew Juice — Egypt — Cucumber Honeydew Juice from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
     </image:image>
   </url>
   <url>
@@ -3752,17 +3257,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/date-chutney</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/og-image.jpg</image:loc>
-      <image:title>Date Chutney</image:title>
-      <image:caption>Date Chutney — Egypt — Date Chutney from Egypt: ingredients, method, and serving notes.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/daube-banane-seychelles</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
@@ -3771,17 +3265,6 @@
       <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/fixed/daube-banane-seychelles.jpg</image:loc>
       <image:title>Daube Banane</image:title>
       <image:caption>Daube Banane — Seychelles — Ripe plantain stewed in cinnamon caramel.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/degue-burkina-faso</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/sahel-gap/degue-burkina-faso.jpg</image:loc>
-      <image:title>Degue</image:title>
-      <image:caption>Degue — Burkina Faso — Millet couscous in sweetened yogurt.</image:caption>
     </image:image>
   </url>
   <url>
@@ -3884,17 +3367,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/ditakh-senegal</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/sahel-gap/ditakh-senegal.jpg</image:loc>
-      <image:title>Ditakh</image:title>
-      <image:caption>Ditakh — Senegal — Tart green fruit juice with sugar.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/djablani-mali</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
@@ -3914,28 +3386,6 @@
       <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/backfill/djagacida-cape-verde-auth-v1.jpg</image:loc>
       <image:title>Djagacida</image:title>
       <image:caption>Djagacida — Cape Verde — Chicken-rice one-pot.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/djaj-mqualli</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/backfill/djaj-mqualli.jpg</image:loc>
-      <image:title>Djaj Mqualli</image:title>
-      <image:caption>Djaj Mqualli — Morocco — The most internationally recognisable Moroccan dish — chicken with preserved lemons and olives is the signature of Fès&apos;s refined urban cuisine. The preserved lemon is irrepla…</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/djej-besla</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://live.staticflickr.com/65535/53486971493_60bf84f5aa_b.jpg</image:loc>
-      <image:title>Djej Besla</image:title>
-      <image:caption>Djej Besla — Morocco — A golden chicken and caramelised onion tagine with saffron and ginger — the flavour profile that defines classical Moroccan cookery. The long, slow cooking transforms onions in…</image:caption>
     </image:image>
   </url>
   <url>
@@ -4071,28 +3521,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/dolma</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/7/75/Dolma_felfel_ou_karaa.JPG/1280px-Dolma_felfel_ou_karaa.JPG</image:loc>
-      <image:title>Dolma</image:title>
-      <image:caption>Dolma — Algeria — Shared across Ottoman-influenced cuisines from Algeria to Turkey, Algerian dolma uses vine leaves grown wild in the Tell Atlas mountains. Stuffed grape leaves appear in texts from B…</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/dolma-libyan</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/upload/wikipedia/commons/2/26/%D8%B1%D8%B4%D8%AF%D8%A9_%D9%85%D8%B3%D9%82%D9%8A%D8%A9.jpg</image:loc>
-      <image:title>Dolma (Libyan)</image:title>
-      <image:caption>Dolma (Libyan) — Libya — Libya&apos;s version of stuffed vine leaves and vegetables carries the Ottoman culinary influence of three centuries of Tripolitanian rule (1551–1911). Each household stuffs diffe…</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/dolo-burkina-faso</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
@@ -4148,17 +3576,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/doubara</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/6/67/Liat_Portal_for_Foodie_Disorder_-_Algerian_Couscous_with_Vegetables.jpg/1280px-Liat_Portal_for_Foodie_Disorder_-_Algerian_Couscous_with_Vegetables.jpg</image:loc>
-      <image:title>Doubara</image:title>
-      <image:caption>Doubara — Algeria — A robust bean stew from Biskra in the Algerian south, doubara is the dish of the Saharan oasis towns. Sustained desert travellers and date farmers alike for centuries. Served in a…</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/dovi-zimbabwe-peanut-stew</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
@@ -4167,17 +3584,6 @@
       <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/a/a8/Nyemba_and_mupunga.jpg/1280px-Nyemba_and_mupunga.jpg</image:loc>
       <image:title>Dovi</image:title>
       <image:caption>Dovi — Zimbabwe — Zimbabwean peanut butter stew with chicken and greens — hearty, creamy, and deeply satisfying.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/dressed-chicken-luwombo-uganda</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://live.staticflickr.com/65535/52117018008_3bee8aa118_b.jpg</image:loc>
-      <image:title>Dressed Chicken Luwombo</image:title>
-      <image:caption>Dressed Chicken Luwombo — Uganda — Dressed Chicken Luwombo from Uganda: ingredients, method, and serving notes for this traditional preparation.</image:caption>
     </image:image>
   </url>
   <url>
@@ -4200,17 +3606,6 @@
       <image:loc>https://www.ladhaquest.com/media/wm/upload/wikipedia/commons/d/dd/Egyptian_fatta.gif</image:loc>
       <image:title>Dukkah-Spiced Nuts</image:title>
       <image:caption>Dukkah-Spiced Nuts — Egypt — Egyptian nut and spice blend served with bread and oil.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/dukkah-spice</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P181.jpeg</image:loc>
-      <image:title>“Dukkah” Spice</image:title>
-      <image:caption>“Dukkah” Spice — Egypt — “Dukkah” Spice from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
     </image:image>
   </url>
   <url>
@@ -4266,17 +3661,6 @@
       <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/fixed/ebiripo-nigeria.png</image:loc>
       <image:title>Ebiripo</image:title>
       <image:caption>Ebiripo — Nigeria — Cocoyam porridge with palm oil, smoked fish, and ekpang — an Efik and Ibibio heritage dish.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/eboo-boo-uganda</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://live.staticflickr.com/65535/52115953777_80d1330661_b.jpg</image:loc>
-      <image:title>Eboo/Boo</image:title>
-      <image:caption>Eboo/Boo — Uganda — Eboo/Boo from Uganda: ingredients, method, and serving notes for this traditional preparation.</image:caption>
     </image:image>
   </url>
   <url>
@@ -4808,17 +4192,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/feta-brined-spatchcock-chicken-with-mint-and-green-onions</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P128.jpeg</image:loc>
-      <image:title>Feta-Brined Spatchcock Chicken With Mint And Green Onions</image:title>
-      <image:caption>Feta-Brined Spatchcock Chicken With Mint And Green Onions — Egypt — Feta-Brined Spatchcock Chicken With Mint And Green Onions from Egypt: ingredients, method, and serving notes for this traditional p…</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/feteer-with-ishta</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -4871,17 +4244,6 @@
       <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/backfill/fish-chermoula-morocco.jpg</image:loc>
       <image:title>Fish with Chermoula (Hout bi Chermoula)</image:title>
       <image:caption>Fish with Chermoula (Hout bi Chermoula) — Morocco — Fish marinated in a coriander, garlic, cumin, paprika and lemon chermoula, then baked, grilled or fried.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/fish-in-leaves-equatorial-guinea</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/sahel-gap/fish-in-leaves-equatorial-guinea.jpg</image:loc>
-      <image:title>Fish in Leaves</image:title>
-      <image:caption>Fish in Leaves — Equatorial Guinea — Grilled fish with pumpkin seeds, wrapped in leaves.</image:caption>
     </image:image>
   </url>
   <url>
@@ -5025,50 +4387,6 @@
       <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P23.jpeg</image:loc>
       <image:title>Fresh Fava Bean Bessara</image:title>
       <image:caption>Fresh Fava Bean Bessara — Egypt — Vibrant green dip made from blanched fresh fava beans, garlic, cilantro, parsley, and tahini.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/frick</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://images.immediate.co.uk/production/volatile/sites/2/2022/07/Shorbat-frik-7bcb945.jpg</image:loc>
-      <image:title>Frick</image:title>
-      <image:caption>Frick — Tunisia — Tunisia&apos;s freekeh-based stew — smoky green wheat slow-cooked with lamb and heavy with coriander and caraway. Caraway (tabel) is Tunisia&apos;s most distinctive spice, almost absent from…</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/fried-cassava-balls-uganda</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://live.staticflickr.com/65535/52115953922_f7248b690d_b.jpg</image:loc>
-      <image:title>Fried Cassava Balls</image:title>
-      <image:caption>Fried Cassava Balls — Uganda — Fried Cassava Balls from Uganda: ingredients, method, and serving notes for this traditional preparation.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/fried-grasshoppers-uganda</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/c/c9/Fried_chicked.jpg/1280px-Fried_chicked.jpg</image:loc>
-      <image:title>Fried Grasshoppers</image:title>
-      <image:caption>Fried Grasshoppers — Uganda — Fried Grasshoppers from Uganda: ingredients, method, and serving notes for this traditional preparation.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/fried-maize-uganda</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/upload/wikipedia/commons/a/ad/Waina_In_Northern_Nigeria_6.jpg</image:loc>
-      <image:title>Fried Maize</image:title>
-      <image:caption>Fried Maize — Uganda — Fried Maize from Uganda: ingredients, method, and serving notes for this traditional preparation.</image:caption>
     </image:image>
   </url>
   <url>
@@ -5270,17 +4588,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/ful-medames-sudan</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/sahel-gap/ful-medames-sudan.jpg</image:loc>
-      <image:title>Ful Medames</image:title>
-      <image:caption>Ful Medames — Sudan — Mashed fava beans with sesame oil, cheese, egg and chilli.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/ful-sudani-south-south-sudan</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -5435,17 +4742,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/gapalo-burkina-faso</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/sahel-gap/gapalo-burkina-faso.jpg</image:loc>
-      <image:title>Gapalo</image:title>
-      <image:caption>Gapalo — Burkina Faso — Soured milk with millet grains.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/garba-c-te-d-ivoire</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
@@ -5509,17 +4805,6 @@
       <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/relevance/gateau-piment-mauritius.jpg</image:loc>
       <image:title>Gateau Piment</image:title>
       <image:caption>Gateau Piment — Mauritius — Split-pea and chilli fritters.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/gazelle-horns</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/upload/wikipedia/commons/4/4f/Traditional_moroccan_meal.png</image:loc>
-      <image:title>Gazelle Horns</image:title>
-      <image:caption>Gazelle Horns — Morocco — Among the most refined pastries in the Arab-Mediterranean world, ka&apos;b el ghazal (gazelle ankles) are crescent-shaped pastries of paper-thin warqa dough filled with sweet alm…</image:caption>
     </image:image>
   </url>
   <url>
@@ -5644,17 +4929,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/ghribia</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/d/db/Tadjine_et_couscous_kabyle.jpg/1280px-Tadjine_et_couscous_kabyle.jpg</image:loc>
-      <image:title>Ghribia</image:title>
-      <image:caption>Ghribia — Algeria — A crumbly, melt-in-the-mouth semolina shortbread that is the workhorse of North African tea tables. Ghribia appears across the entire Maghreb with slight variations — some add ses…</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/gingembre-senegal</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
@@ -5754,17 +5028,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/gonre-burkina-faso</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/sahel-gap/gonre-burkina-faso.jpg</image:loc>
-      <image:title>Gonre</image:title>
-      <image:caption>Gonre — Burkina Faso — Sorghum or millet dish with leafy sauce.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/gored-gored-ethiopia</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
@@ -5809,17 +5072,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/grilled-capitaine-central-african-republic</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/sahel-gap/grilled-capitaine-central-african-republic.jpg</image:loc>
-      <image:title>Grilled Capitaine</image:title>
-      <image:caption>Grilled Capitaine — Central African Republic — Nile perch grilled with chilli and lime.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/grilled-chicken-shish-taouk</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -5839,28 +5091,6 @@
       <image:loc>https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=800&amp;q=80&amp;auto=format</image:loc>
       <image:title>Grilled Yemeni-Style Fish</image:title>
       <image:caption>Grilled Yemeni-Style Fish — Djibouti — Whole fish grilled with Yemeni spices and served with flatbread and salad.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/grilled-fish-mauritania</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/sahel-gap/grilled-fish-mauritania.jpg</image:loc>
-      <image:title>Grilled Fish</image:title>
-      <image:caption>Grilled Fish — Mauritania — Coastal grilled fish with lemon and chilli.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/grilled-lamb-kofta-with-chile-labne</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P135.jpeg</image:loc>
-      <image:title>Grilled Lamb Kofta With Chile Labne</image:title>
-      <image:caption>Grilled Lamb Kofta With Chile Labne — Egypt — Grilled Lamb Kofta With Chile Labne from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
     </image:image>
   </url>
   <url>
@@ -5894,28 +5124,6 @@
       <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/fixed/grilled-sardines-cape-verde.jpg</image:loc>
       <image:title>Grilled Sardines</image:title>
       <image:caption>Grilled Sardines — Cape Verde — Simply grilled Atlantic sardines with garlic, salt, and lemon — the purest Cape Verde taste.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/grilled-sesame-quail-with-black-tahina</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P123.jpeg</image:loc>
-      <image:title>Grilled Sesame Quail With Black Tahina</image:title>
-      <image:caption>Grilled Sesame Quail With Black Tahina — Egypt — Grilled Sesame Quail With Black Tahina from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/grilled-swordfish-with-nigella-seeds-preserved-lemon-and-green-onions</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P109.jpeg</image:loc>
-      <image:title>Grilled Swordfish With Nigella Seeds, Preserved Lemon, And Green Onions</image:title>
-      <image:caption>Grilled Swordfish With Nigella Seeds, Preserved Lemon, And Green Onions — Egypt — Grilled Swordfish With Nigella Seeds, Preserved Lemon, And Green Onions from Egypt: ingredients, method, and serving…</image:caption>
     </image:image>
   </url>
   <url>
@@ -5971,17 +5179,6 @@
       <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/fixed/groundnut-cake-kulikuli-nigeria.jpg</image:loc>
       <image:title>Groundnut Cake (Kulikuli)</image:title>
       <image:caption>Groundnut Cake (Kulikuli) — Nigeria — Pressed, fried peanut cakes — crunchy, protein-rich street snack eaten with kunu or fura da nono.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/groundnut-sauce-with-yam-leaves-uganda</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/2/2d/A_sample_of_food_items_in_Uganda_%2854020%29.jpg/1280px-A_sample_of_food_items_in_Uganda_%2854020%29.jpg</image:loc>
-      <image:title>Groundnut Sauce with Yam Leaves</image:title>
-      <image:caption>Groundnut Sauce with Yam Leaves — Uganda — Groundnut Sauce with Yam Leaves from Uganda: ingredients, method, and serving notes for this traditional preparation.</image:caption>
     </image:image>
   </url>
   <url>
@@ -6073,17 +5270,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/guinea-fowl-paella-equatorial-guinea</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/sahel-gap/guinea-fowl-paella-equatorial-guinea.jpg</image:loc>
-      <image:title>Guinea Fowl Paella</image:title>
-      <image:caption>Guinea Fowl Paella — Equatorial Guinea — Rice dish with guinea fowl and vegetables.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/guinea-fowl-stew-guinea</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
@@ -6139,17 +5325,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/halwa-b-law</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/backfill/halwa-b-law.jpg</image:loc>
-      <image:title>Halwa B&apos;Law</image:title>
-      <image:caption>Halwa B&apos;Law — Morocco — Almond nougat and praline confections of Moroccan pâtisserie — the word b&apos;law refers to the almonds that form their core. These sweets represent the Spanish-Moorish almond con…</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/hamli-eritrea</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
@@ -6194,39 +5369,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/harissa</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/d/d5/Malfouf_preparation-_Sidi_Bou_Said%2C_Tunis_Governorate%2C_Tunisia_2024.jpg/1280px-Malfouf_preparation-_Sidi_Bou_Said%2C_Tunis_Governorate%2C_Tunisia_2024.jpg</image:loc>
-      <image:title>Harissa</image:title>
-      <image:caption>Harissa — Tunisia — North Africa&apos;s most important condiment — a blazing red chili paste that is as fundamental to Tunisian identity as the flag itself. Harissa was inscribed on UNESCO&apos;s Intangible Cu…</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/harissa-ratatouille</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/og-image.jpg</image:loc>
-      <image:title>Harissa Ratatouille</image:title>
-      <image:caption>Harissa Ratatouille — Egypt — Harissa Ratatouille from Egypt: ingredients, method, and serving notes.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/harqma</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://live.staticflickr.com/65535/52746597512_656259d806_b.jpg</image:loc>
-      <image:title>Harqma</image:title>
-      <image:caption>Harqma — Algeria — A slow-cooked lamb&apos;s trotter stew from western Algeria, harqma embodies the Maghrebi philosophy of nose-to-tail cooking. The gelatin-rich trotters melt into a velvety broth over ho…</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/hausa-koko-ghana</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -6268,17 +5410,6 @@
       <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/relevance/hertzoggie-south-africa.jpg</image:loc>
       <image:title>Hertzoggie</image:title>
       <image:caption>Hertzoggie — South Africa — A small tartlet with an apricot jam-filled pastry base and a desiccated coconut meringue topping.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/hibiscus-pomegranate-juice</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P5.jpeg</image:loc>
-      <image:title>Hibiscus Pomegranate Juice</image:title>
-      <image:caption>Hibiscus Pomegranate Juice — Egypt — Hibiscus Pomegranate Juice from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
     </image:image>
   </url>
   <url>
@@ -6337,17 +5468,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/how-to-make-dill-yogurt-espuma</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P119.jpeg</image:loc>
-      <image:title>How To Make Dill Yogurt Espuma</image:title>
-      <image:caption>How To Make Dill Yogurt Espuma — Egypt — How To Make Dill Yogurt Espuma from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/hssoua</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -6356,28 +5476,6 @@
       <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/7/7e/Courdas_from_Morocco.jpg/1280px-Courdas_from_Morocco.jpg</image:loc>
       <image:title>Hssoua</image:title>
       <image:caption>Hssoua — Morocco — Warm porridge of fine semolina or barley flour cooked in milk and finished with butter, honey or dates.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/hummus-egypt</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P14.jpeg</image:loc>
-      <image:title>Hummus</image:title>
-      <image:caption>Hummus — Egypt — Hummus from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/hummus-with-cauliflower-pomegranate-and-foie-gras</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P67.jpeg</image:loc>
-      <image:title>Hummus With Cauliflower, Pomegranate, And Foie Gras</image:title>
-      <image:caption>Hummus With Cauliflower, Pomegranate, And Foie Gras — Egypt — Hummus With Cauliflower, Pomegranate, And Foie Gras from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
     </image:image>
   </url>
   <url>
@@ -6579,17 +5677,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/ishink-niger</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/sahel-gap/ishink-niger.jpg</image:loc>
-      <image:title>Ishink</image:title>
-      <image:caption>Ishink — Niger — Sorghum, rice or millet with green-leaf, vegetable or meat sauce.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/isidudu-south-africa</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
@@ -6645,17 +5732,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/jabana-coffee-sudan</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/sahel-gap/jabana-coffee-sudan.jpg</image:loc>
-      <image:title>Jabana Coffee</image:title>
-      <image:caption>Jabana Coffee — Sudan — Strong coffee brewed in a clay jabana pot.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/jarret-de-boeuf-chad</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
@@ -6664,17 +5740,6 @@
       <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/fixed/jarret-de-boeuf-chad.jpg</image:loc>
       <image:title>Jarret de Boeuf</image:title>
       <image:caption>Jarret de Boeuf — Chad — Slow-braised beef shin with spices and vegetables, a Chadian celebration dish.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/jobyo-in-simsim-uganda</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/f/f5/A_sample_of_food_items_in_Uganda_%2884069%29.jpg/1280px-A_sample_of_food_items_in_Uganda_%2884069%29.jpg</image:loc>
-      <image:title>Jobyo in Simsim</image:title>
-      <image:caption>Jobyo in Simsim — Uganda — Jobyo in Simsim from Uganda: ingredients, method, and serving notes for this traditional preparation.</image:caption>
     </image:image>
   </url>
   <url>
@@ -6745,13 +5810,13 @@
   </url>
   <url>
     <loc>https://www.ladhaquest.com/recipe/kaak-warka</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://www.ladhaquest.com/og-image.jpg</image:loc>
       <image:title>Kaak Warka</image:title>
-      <image:caption>Kaak Warka — Tunisia — Tunisian phyllo-wrapped almond cookies — the pastry crumbles to reveal a perfumed almond paste within. Kaak (ring-shaped cookies) appear across the entire Arab world; Tunisia&apos;s…</image:caption>
+      <image:caption>Kaak Warka — Tunisia — Kaak warka is a Tunisian ring biscuit from Zaghouan: a rope of rose-scented almond paste rolled in very thin butter dough and baked pale for weddings and Eid.</image:caption>
     </image:image>
   </url>
   <url>
@@ -6920,28 +5985,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/kalouche</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/0/0e/Liat_Portal_for_Foodie_Disorder_-_Algerian_couscous_with_seasonal_vegetables.jpg/1280px-Liat_Portal_for_Foodie_Disorder_-_Algerian_couscous_with_seasonal_vegetables.jpg</image:loc>
-      <image:title>Kalouche</image:title>
-      <image:caption>Kalouche — Algeria — A semolina and date cake from Algeria&apos;s southern oasis towns, kalouche is the confection of the Saharan date-farming communities. Dates — the sacred fruit of the Quran, symbolisi…</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/kamounia</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://live.staticflickr.com/65535/52760438565_0ae472c257_b.jpg</image:loc>
-      <image:title>Kamounia</image:title>
-      <image:caption>Kamounia — Tunisia — A robust offal stew where cumin dominates so completely that the dish is named for it (kamoun = cumin). Offal cookery in Tunisia has ancient roots — Arab geographers of the 10th…</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/kanda-car</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -7038,17 +6081,6 @@
       <image:loc>https://images.unsplash.com/photo-1559314809-0d155014e29e?w=800&amp;q=80&amp;auto=format&amp;fit=crop</image:loc>
       <image:title>Kapenta</image:title>
       <image:caption>Kapenta — Zambia — Small dried or fresh sardines from Lake Tanganyika, fried or stewed with tomatoes.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/karantika</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/7/7b/Algerian_food_4.jpg/1280px-Algerian_food_4.jpg</image:loc>
-      <image:title>Karantika</image:title>
-      <image:caption>Karantika — Algeria — Oran&apos;s most beloved street food, karantika is a baked chickpea custard with ancient Roman and Andalusian roots. Moorish refugees expelled from Spain in 1492 and 1609 brought chi…</image:caption>
     </image:image>
   </url>
   <url>
@@ -7151,17 +6183,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/kataifi-wrapped-caramelized-bananas</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P160.jpeg</image:loc>
-      <image:title>Kataifi-Wrapped Caramelized Bananas</image:title>
-      <image:caption>Kataifi-Wrapped Caramelized Bananas — Egypt — Kataifi-Wrapped Caramelized Bananas from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/kataifi-wrapped-shrimp</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
@@ -7206,17 +6227,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/kedjenou-de-poulet-ivory-coast</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/8/8f/Cuisine_%C3%A0_l%27ivoirienne_1.jpg/1280px-Cuisine_%C3%A0_l%27ivoirienne_1.jpg</image:loc>
-      <image:title>Kedjenou de Poulet</image:title>
-      <image:caption>Kedjenou de Poulet — Ivory Coast — Concentrated flavors; minimal effort.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/kefta-mkaouara-morocco</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -7225,17 +6235,6 @@
       <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/backfill/kefta-mkaouara-morocco.jpg</image:loc>
       <image:title>Kefta Mkaouara (Meatballs in Tomato Sauce with Eggs)</image:title>
       <image:caption>Kefta Mkaouara (Meatballs in Tomato Sauce with Eggs) — Morocco — Spiced beef or lamb meatballs simmered in a cumin and paprika tomato sauce, often finished with eggs poached on top.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/kefta-tagine</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/9/96/Lemon_and_saffron_roasted_chicken_on_pilaf_rice_with_sesame_yoghurt_and_peach_relish_-_Cafe_Mint_AUD24.90_main_%283697197879%29.jpg/1280px-Lemon_and_saffron_roasted_chicken_on_pilaf_rice_with_sesame_yoghurt_and_peach_relish_-_Cafe_Mint_AUD24.90_main_%283697197879%29.jpg</image:loc>
-      <image:title>Kefta Tagine</image:title>
-      <image:caption>Kefta Tagine — Morocco — Perhaps Morocco&apos;s most accessible tagine, kefta mkaouara is beloved nationwide. Spiced meatballs simmered in fresh tomato sauce, finished with eggs broken directly into the c…</image:caption>
     </image:image>
   </url>
   <url>
@@ -7558,17 +6557,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/koko-central-african-republic</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/sahel-gap/koko-central-african-republic.jpg</image:loc>
-      <image:title>Koko</image:title>
-      <image:caption>Koko — Central African Republic — Wild gnetum leaves with peanut and smoked fish.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/koko-millet-porridge-ghana</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
@@ -7778,17 +6766,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/kossam-cameroon</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/sahel-gap/kossam-cameroon.jpg</image:loc>
-      <image:title>Kossam</image:title>
-      <image:caption>Kossam — Cameroon — Soured milk of Fulani herders.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/koulikouli-tchadien-chad</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
@@ -7819,17 +6796,6 @@
       <image:loc>https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7?w=1200&amp;q=85&amp;auto=format&amp;fit=crop&amp;dish=kpomo-stew-nigeria</image:loc>
       <image:title>Kpomo Stew</image:title>
       <image:caption>Kpomo Stew — Nigeria — Cow skin cooked until gelatinous in tomato stew — a beloved Nigerian street-food delicacy.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/ktefa</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://live.staticflickr.com/65535/53457228196_c7c7832520_b.jpg</image:loc>
-      <image:title>Ktefa</image:title>
-      <image:caption>Ktefa — Morocco — A Moroccan dessert of warqa pastry layers interleaved with milk custard and ground almonds — something between Napoleon pastry and a Moroccan pudding. Ktefa is the dessert of urban…</image:caption>
     </image:image>
   </url>
   <url>
@@ -7866,28 +6832,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/kunafa-sudan</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/sahel-gap/kunafa-sudan.jpg</image:loc>
-      <image:title>Kunafa</image:title>
-      <image:caption>Kunafa — Sudan — Sweet shredded-pastry dessert with syrup or cheese.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/kunafah</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/8/8c/Moroccan_Kourdas.jpg/1280px-Moroccan_Kourdas.jpg</image:loc>
-      <image:title>Kunāfah</image:title>
-      <image:caption>Kunāfah — Morocco — Kunāfah — shredded wheat dough baked over a bed of melting cheese, drenched in rose-water syrup — is one of the great confections of the Arab world. While most associated with Pal…</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/kunu-aya-nigeria</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -7896,17 +6840,6 @@
       <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/b/b7/Kunu_Bej_being_felicitated_during_25th_Odisha_State_Film_Awards%2C_Bhubaneswar%2C_Odisha.JPG/1280px-Kunu_Bej_being_felicitated_during_25th_Odisha_State_Film_Awards%2C_Bhubaneswar%2C_Odisha.JPG</image:loc>
       <image:title>Kunu Aya</image:title>
       <image:caption>Kunu Aya — Nigeria — Creamy, naturally sweet tiger nut milk blended with dates and coconut - a nutritious Nigerian dairy-free beverage.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/kunu-niger</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/sahel-gap/kunu-niger.jpg</image:loc>
-      <image:title>Kunu</image:title>
-      <image:caption>Kunu — Niger — Spiced millet or sorghum drink with ginger and cloves.</image:caption>
     </image:image>
   </url>
   <url>
@@ -7943,28 +6876,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/laakh-mali</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/sahel-gap/laakh-mali.jpg</image:loc>
-      <image:title>Laakh</image:title>
-      <image:caption>Laakh — Mali — Millet porridge with milk and sugar.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/laban-niger</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/sahel-gap/laban-niger.jpg</image:loc>
-      <image:title>Laban</image:title>
-      <image:caption>Laban — Niger — Frozen or chilled fermented-milk drink.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/lablabi-tunisia</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
@@ -7973,28 +6884,6 @@
       <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/e/e9/Vegetables_cooked_in_the_kanoun.jpg/1280px-Vegetables_cooked_in_the_kanoun.jpg</image:loc>
       <image:title>Lablabi</image:title>
       <image:caption>Lablabi — Tunisia — Warming street breakfast.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/labne</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P189.jpeg</image:loc>
-      <image:title>Labne</image:title>
-      <image:caption>Labne — Egypt — Labne from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/labne-frozen-yogurt-with-stone-fruit</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P157.jpeg</image:loc>
-      <image:title>Labne Frozen Yogurt With Stone Fruit</image:title>
-      <image:caption>Labne Frozen Yogurt With Stone Fruit — Egypt — Labne Frozen Yogurt With Stone Fruit from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
     </image:image>
   </url>
   <url>
@@ -8119,17 +7008,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/lamb-meatballs-with-ricotta-dumplings-and-date-chutney</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P102.jpeg</image:loc>
-      <image:title>Lamb Meatballs With Ricotta Dumplings And Date Chutney</image:title>
-      <image:caption>Lamb Meatballs With Ricotta Dumplings And Date Chutney — Egypt — Lamb Meatballs With Ricotta Dumplings And Date Chutney from Egypt: ingredients, method, and serving notes for this traditional prepara…</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/lamb-prunes-almonds-tagine-morocco</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -8240,28 +7118,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/lemon-potatoes</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P82.jpeg</image:loc>
-      <image:title>Lemon Potatoes</image:title>
-      <image:caption>Lemon Potatoes — Egypt — Lemon Potatoes from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/lemon-saffron-couscous</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/og-image.jpg</image:loc>
-      <image:title>Lemon Saffron Couscous</image:title>
-      <image:caption>Lemon Saffron Couscous — Egypt — Lemon Saffron Couscous from Egypt: ingredients, method, and serving notes.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/lemoun-hari-niger</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
@@ -8314,17 +7170,6 @@
       <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/fixed/letshotlho-botswana.jpg</image:loc>
       <image:title>Letshotlho</image:title>
       <image:caption>Letshotlho — Botswana — Pounded or shredded meat, typically goat or beef, a simpler version of the more famous &apos;seswaa&apos;.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/lham-lahlou</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/e/e9/Travels_in_the_Atlas_and_Southern_Morocco%2C_a_narrative_of_exploration_%281889%29_%2814774376954%29.jpg/1280px-Travels_in_the_Atlas_and_Southern_Morocco%2C_a_narrative_of_exploration_%281889%29_%2814774376954%29.jpg</image:loc>
-      <image:title>Lham Lahlou</image:title>
-      <image:caption>Lham Lahlou — Morocco — A celebratory sweet lamb stew prepared for Ramadan, weddings, and the Prophet&apos;s Birthday. &apos;Lham lahlou&apos; means &apos;sweet meat&apos; — a Moroccan paradox of culture where meat is enrich…</image:caption>
     </image:image>
   </url>
   <url>
@@ -8427,28 +7272,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/lime-popsicles-with-mint-and-white-peach</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P149.jpeg</image:loc>
-      <image:title>Lime Popsicles With Mint And White Peach</image:title>
-      <image:caption>Lime Popsicles With Mint And White Peach — Egypt — Lime Popsicles With Mint And White Peach from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/limeade</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P2.jpeg</image:loc>
-      <image:title>Limeade</image:title>
-      <image:caption>Limeade — Egypt — Limeade from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/lobster-mango-salad</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -8479,17 +7302,6 @@
       <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/fixed/loso-na-madesu-republic-of-the-congo.jpg</image:loc>
       <image:title>Loso na Madesu</image:title>
       <image:caption>Loso na Madesu — Republic of the Congo — Rice and beans.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/lotoko-drc</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/og-image.jpg</image:loc>
-      <image:title>Lotoko</image:title>
-      <image:caption>Lotoko — Democratic Republic of the Congo — Lotoko from Democratic Republic of the Congo: ingredients, method, and serving notes for this traditional preparation.</image:caption>
     </image:image>
   </url>
   <url>
@@ -8581,28 +7393,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/maakouda</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/2/21/Maakouda.jpg/1280px-Maakouda.jpg</image:loc>
-      <image:title>Maakouda</image:title>
-      <image:caption>Maakouda — Tunisia — Fried potato and egg cakes — Tunisia&apos;s most democratic street food. Served inside a baguette with harissa, maakouda is the Tunisian working lunch. The word derives from Arabic &apos;a…</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/maamoul</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P171.jpeg</image:loc>
-      <image:title>Ma’Amoul</image:title>
-      <image:caption>Ma’Amoul — Egypt — Ma’Amoul from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/maamoul-morocco</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
@@ -8644,17 +7434,6 @@
       <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/2/21/Pastitsio.jpg/1280px-Pastitsio.jpg</image:loc>
       <image:title>Macarona Bechamel</image:title>
       <image:caption>Macarona Bechamel — Egypt — Classic Egyptian baked pasta casserole layered with spiced minced beef and topped with a creamy bechamel sauce.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/macaroni-bechamel-with-mushroom-bolognese</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P105.jpeg</image:loc>
-      <image:title>Macaroni BéChamel With Mushroom Bolognese</image:title>
-      <image:caption>Macaroni BéChamel With Mushroom Bolognese — Egypt — Macaroni BéChamel With Mushroom Bolognese from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
     </image:image>
   </url>
   <url>
@@ -8724,17 +7503,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/mafrum</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://live.staticflickr.com/65535/53377832818_be6c3841d0_b.jpg</image:loc>
-      <image:title>Mafrum</image:title>
-      <image:caption>Mafrum — Algeria — A Libyan-origin dish deeply embedded in Algerian Jewish and Muslim households alike. The name means &apos;stuffed&apos; in Arabic. Traditionally prepared for Shabbat by Algerian Jews, mafrum…</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/magwinya-botswana</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -8801,17 +7569,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/mahjouba</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/upload/wikipedia/commons/3/32/Mhadjeb_d%27alg%C3%A9rie_10.jpg</image:loc>
-      <image:title>Mahjouba</image:title>
-      <image:caption>Mahjouba — Algeria — A Tlemcen speciality of Moorish-Andalusian heritage, mahjouba is a stuffed flatbread crimped shut and griddle-cooked. The filling of caramelised onions and peppers is deceptively…</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/mahshi-cromb-cairo-egypt</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
@@ -8842,17 +7599,6 @@
       <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/f/f2/Hamam_mahshi.jpg/1280px-Hamam_mahshi.jpg</image:loc>
       <image:title>Mahshi Potato (Batates Mahshiya)</image:title>
       <image:caption>Mahshi Potato (Batates Mahshiya) — Egypt — Hollowed small potatoes filled with spiced ground beef and pine nuts, baked in garlic-infused tomato sauce.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/maize-with-beans-uganda</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/upload/wikipedia/commons/8/8f/Maize_Plant.jpg</image:loc>
-      <image:title>Maize with Beans</image:title>
-      <image:caption>Maize with Beans — Uganda — Maize with Beans from Uganda: ingredients, method, and serving notes for this traditional preparation.</image:caption>
     </image:image>
   </url>
   <url>
@@ -8897,39 +7643,6 @@
       <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/relevance/makayabu-republic-of-the-congo.jpg</image:loc>
       <image:title>Makayabu</image:title>
       <image:caption>Makayabu — Republic of the Congo — Salted cod or dried fish simmered with tomato, onion, and palm oil.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/makroud-el-assel</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://live.staticflickr.com/65535/52746597797_45283af3fb_b.jpg</image:loc>
-      <image:title>Makroud El Assel</image:title>
-      <image:caption>Makroud El Assel — Algeria — Algeria&apos;s honey-soaked almond and semolina diamonds — similar to Tunisian makroudh but using almonds rather than dates as filling. The Constantine version is considered t…</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/makroud-el-louse</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/b/b0/Algerian_food.jpg/1280px-Algerian_food.jpg</image:loc>
-      <image:title>Makroud el Louse</image:title>
-      <image:caption>Makroud el Louse — Algeria — Almond-stuffed semolina diamonds soaked in honey — one of Algeria&apos;s most celebrated pastry forms. Variations exist from Oran to Annaba, but Constantine&apos;s version, baked r…</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/makroudh</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://res.cloudinary.com/dxocatyhb/image/upload/ar_16:9,c_fit,w_2000/v1731167739/makroudh.webp</image:loc>
-      <image:title>Makroudh</image:title>
-      <image:caption>Makroudh — Tunisia — Date-filled semolina diamonds — perhaps the most iconic Tunisian sweet. Kairouan, the holy city and Tunisia&apos;s spiritual capital, is the undisputed home of makroudh, and Kairouane…</image:caption>
     </image:image>
   </url>
   <url>
@@ -8999,17 +7712,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/malsouka</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/5/5c/%C3%87oban_kavurma_and_yufka_ekme%C4%9Fi.jpg/1280px-%C3%87oban_kavurma_and_yufka_ekme%C4%9Fi.jpg</image:loc>
-      <image:title>Malsouka</image:title>
-      <image:caption>Malsouka — Tunisia — Tunisia&apos;s signature pastry parcel — brick pastry (a Tunisian invention of paper-thin dough predating French filo) wrapped around tuna, egg, and capers, then fried to a shattering…</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/malva-pudding-za</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -9076,28 +7778,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/mango-basbousa</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P176.jpeg</image:loc>
-      <image:title>Mango Basbousa</image:title>
-      <image:caption>Mango Basbousa — Egypt — Mango Basbousa from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/mango-ketchup</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P51.jpeg</image:loc>
-      <image:title>Mango Ketchup</image:title>
-      <image:caption>Mango Ketchup — Egypt — Mango Ketchup from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/manioc-gabon</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
@@ -9142,28 +7822,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/marqa</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://live.staticflickr.com/65535/52747372684_4ba2cd8f5f_b.jpg</image:loc>
-      <image:title>Marqa</image:title>
-      <image:caption>Marqa — Algeria — A broad term for slow-cooked Maghrebi vegetable and meat stews, marqa is the everyday cooking pot of North Africa. Unlike the festive tagine or the elaborate couscous, marqa is Tues…</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/marrara-chad</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/sahel-gap/marrara-chad.jpg</image:loc>
-      <image:title>Marrara</image:title>
-      <image:caption>Marrara — Chad — Festive goat-offal stew with vegetables.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/masa-nigeria</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -9172,17 +7830,6 @@
       <image:loc>https://images.unsplash.com/photo-1626844131082-256783844137?w=1200&amp;q=85&amp;auto=format&amp;fit=crop&amp;dish=masa-nigeria</image:loc>
       <image:title>Masa</image:title>
       <image:caption>Masa — Nigeria — Fermented rice cakes fried in special pan — northern Nigeria&apos;s breakfast bread.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/mashed-dukkah-cauliflower</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/og-image.jpg</image:loc>
-      <image:title>Mashed Dukkah Cauliflower</image:title>
-      <image:caption>Mashed Dukkah Cauliflower — Egypt — Mashed Dukkah Cauliflower from Egypt: ingredients, method, and serving notes.</image:caption>
     </image:image>
   </url>
   <url>
@@ -9297,13 +7944,13 @@
   </url>
   <url>
     <loc>https://www.ladhaquest.com/recipe/mbakbka</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/e/ee/Bazin.jpg/1280px-Bazin.jpg</image:loc>
       <image:title>Mbakbka</image:title>
-      <image:caption>Mbakbka — Libya — A Libyan pasta and lamb stew that is a direct expression of Italian colonial culinary legacy. After forty years of Italian occupation, pasta became fully absorbed into Libyan cuisin…</image:caption>
+      <image:caption>Mbakbka — Libya — Mbakbka is Libya&apos;s one-pot pasta: lamb and chickpeas simmered in a spiced tomato broth, with the pasta cooked straight in the sauce and served slightly soupy.</image:caption>
     </image:image>
   </url>
   <url>
@@ -9330,13 +7977,13 @@
   </url>
   <url>
     <loc>https://www.ladhaquest.com/recipe/mbesses</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://cdn.tasteatlas.com/images/dishes/d3f55bf93b724052a0e2c3fb73892b09.jpg?w=600</image:loc>
       <image:title>Mbesses</image:title>
-      <image:caption>Mbesses — Morocco — A compressed semolina and almond sweet from Morocco&apos;s Atlantic coast cities — Rabat and Casablanca. Mbesses are formed into decorative moulds pressed with traditional patterns. Th…</image:caption>
+      <image:caption>Mbesses — Algeria — Mbesses, also called mtekba, is an Algerian semolina cake: buttery semolina pressed flat, cut into diamonds, browned on a griddle and eaten with warm honey.</image:caption>
     </image:image>
   </url>
   <url>
@@ -9348,17 +7995,6 @@
       <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/relevance/mbika-republic-of-the-congo.jpg</image:loc>
       <image:title>Mbika</image:title>
       <image:caption>Mbika — Republic of the Congo — Pumpkin-seed sauce cooked with meat or fish.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/mbinga-equatorial-guinea</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/sahel-gap/mbinga-equatorial-guinea.jpg</image:loc>
-      <image:title>Mbinga</image:title>
-      <image:caption>Mbinga — Equatorial Guinea — Okra, palm-oil and meat or fish stew.</image:caption>
     </image:image>
   </url>
   <url>
@@ -9450,17 +8086,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/mechoui-mraoued</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/9/90/Liat_Portal_for_Foodie_Disorder_-_Turmeric_Chicken_with_Rice_and_Vegetables.jpg/1280px-Liat_Portal_for_Foodie_Disorder_-_Turmeric_Chicken_with_Rice_and_Vegetables.jpg</image:loc>
-      <image:title>Mechoui Mraoued</image:title>
-      <image:caption>Mechoui Mraoued — Algeria — Algeria&apos;s version of whole-roasted lamb — traditionally cooked in a pit dug in the earth, lined with hot stones, a technique called mraoued. The underground oven created e…</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/melktert-south-africa</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
@@ -9469,17 +8094,6 @@
       <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/fixed/melktert-south-africa.jpg</image:loc>
       <image:title>Melktert</image:title>
       <image:caption>Melktert — South Africa — Cape Dutch silky cinnamon-dusted milk-and-egg custard tart.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/melwi</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/1/1f/Liat_Portal_for_Foodie_Disorder_-_Moroccan_Fish_with_Chickpeas_and_Potatoes.jpg/1280px-Liat_Portal_for_Foodie_Disorder_-_Moroccan_Fish_with_Chickpeas_and_Potatoes.jpg</image:loc>
-      <image:title>Melwi</image:title>
-      <image:caption>Melwi — Morocco — Layered spiral flatbreads, similar to msemmen but rolled into a coil shape. Melwi is the flatbread of rural Morocco — made fresh each morning and eaten with argan oil, olive oil, or…</image:caption>
     </image:image>
   </url>
   <url>
@@ -9527,28 +8141,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/mhadjeb</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/6/6f/Eid_m.jpg/1280px-Eid_m.jpg</image:loc>
-      <image:title>Mhadjeb</image:title>
-      <image:caption>Mhadjeb — Algeria — A filled flatbread from the Constantine region, mhadjeb is semolina dough stretched paper-thin and filled with a sautéed mixture of meat and vegetables. The skill lies in the stre…</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/mhamer</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://live.staticflickr.com/65535/53524976286_453824968a_b.jpg</image:loc>
-      <image:title>Mhamer</image:title>
-      <image:caption>Mhamer — Morocco — A Moroccan braised-then-roasted lamb dish where the meat is first slow-cooked in spiced butter until tender, then crisped in a hot oven. The double cooking creates extraordinary co…</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/mhancha-morocco</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
@@ -9579,17 +8171,6 @@
       <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/fixed/michopo-zambia.jpg</image:loc>
       <image:title>Michopo</image:title>
       <image:caption>Michopo — Zambia — Grilled or roasted goat meat, a popular street food and celebratory dish, often seasoned simply with salt and chili.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/middle-eastern-vegetable-stock</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P183a.jpeg</image:loc>
-      <image:title>Middle Eastern Vegetable Stock</image:title>
-      <image:caption>Middle Eastern Vegetable Stock — Egypt — Middle Eastern Vegetable Stock from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
     </image:image>
   </url>
   <url>
@@ -9670,17 +8251,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/minervas-fayesh</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P147.jpeg</image:loc>
-      <image:title>Minerva’S Fayesh</image:title>
-      <image:caption>Minerva’S Fayesh — Egypt — Minerva’S Fayesh from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/mint-tea-mauritania</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
@@ -9689,17 +8259,6 @@
       <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/sahel-gap/mint-tea-mauritania.jpg</image:loc>
       <image:title>Mint Tea</image:title>
       <image:caption>Mint Tea — Mauritania — Green tea with fresh mint and sugar, served in three glasses.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/miondo-cameroon</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/sahel-gap/miondo-cameroon.jpg</image:loc>
-      <image:title>Miondo</image:title>
-      <image:caption>Miondo — Cameroon — Short fermented cassava leaf-wrapped sticks.</image:caption>
     </image:image>
   </url>
   <url>
@@ -9835,17 +8394,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/mloukhia</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://live.staticflickr.com/65535/52759490802_8693d7cc89_b.jpg</image:loc>
-      <image:title>Mloukhia</image:title>
-      <image:caption>Mloukhia — Tunisia — Tunisia&apos;s version of the molokhia dish is unique — made with dried, powdered leaves slow-cooked for hours into an almost black, intensely flavoured stew. This dish has ancient Eg…</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/moamba-de-galinha-sao-tome</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
@@ -9869,13 +8417,13 @@
   </url>
   <url>
     <loc>https://www.ladhaquest.com/recipe/mofletta</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/0/06/PikiWiki_Israel_49806_mimouna_celebrations.jpg/1280px-PikiWiki_Israel_49806_mimouna_celebrations.jpg</image:loc>
       <image:title>Mofletta</image:title>
-      <image:caption>Mofletta — Morocco — Thin crepe-like flatbreads eaten during Mimouna — the festive celebration held by Moroccan Jews the night after Passover ends. Mofletta is the food of joyful return to leavened b…</image:caption>
+      <image:caption>Mofletta — Morocco — Mofletta is a paper-thin Moroccan Jewish pancake for Mimouna, the night Passover ends. The rounds cook in one growing stack and are eaten with butter and honey.</image:caption>
     </image:image>
   </url>
   <url>
@@ -10242,17 +8790,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/mrouzia</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/5/54/Moroccan_tea_1.jpg/1280px-Moroccan_tea_1.jpg</image:loc>
-      <image:title>Mrouzia</image:title>
-      <image:caption>Mrouzia — Morocco — One of Morocco&apos;s most ancient preserved dishes, mrouzia is made for the Eid al-Adha sacrifice and can keep for weeks without refrigeration — honey, fat, and spices acting as natur…</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/msemen-morocco</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -10272,17 +8809,6 @@
       <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/backfill/msemen-sandwiches-morocco.jpg</image:loc>
       <image:title>Msemen Sandwiches (Savory Filled Msemen)</image:title>
       <image:caption>Msemen Sandwiches (Savory Filled Msemen) — Morocco — Warm msemen folded around fillings like tuna, cheese, egg, olives or spiced meat.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/msemmen</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://live.staticflickr.com/65535/53377969854_f19d5739db_b.jpg</image:loc>
-      <image:title>Msemmen</image:title>
-      <image:caption>Msemmen — Algeria — A Maghrebi flatbread of extraordinary versatility, msemmen is folded and stretched in a ritual of patience. Its layered, flaky crumb comes from multiple folds of butter and semoli…</image:caption>
     </image:image>
   </url>
   <url>
@@ -10528,17 +9054,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/mushroom-stock</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P183b.jpeg</image:loc>
-      <image:title>Mushroom Stock</image:title>
-      <image:caption>Mushroom Stock — Egypt — Mushroom Stock from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/mutakura-zimbabwe</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -10591,17 +9106,6 @@
       <image:loc>https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&amp;fit=crop&amp;w=800&amp;q=80&amp;sig=109</image:loc>
       <image:title>Nama ya Podi</image:title>
       <image:caption>Nama ya Podi — Botswana — A simple, hearty goat meat stew, a staple dish in Botswana, slow-cooked until the meat is tender.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/nasha-sudan</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/sahel-gap/nasha-sudan.jpg</image:loc>
-      <image:title>Nasha</image:title>
-      <image:caption>Nasha — Sudan — Fermented sorghum drink served warm or cold.</image:caption>
     </image:image>
   </url>
   <url>
@@ -10726,17 +9230,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/ngalakh-senegal</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/sahel-gap/ngalakh-senegal.jpg</image:loc>
-      <image:title>Ngalakh</image:title>
-      <image:caption>Ngalakh — Senegal — Easter millet-and-peanut porridge with baobab fruit.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/ngbako-central-african-republic</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
@@ -10756,17 +9249,6 @@
       <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/relevance/ngoana-lesotho.jpg</image:loc>
       <image:title>Ngoana</image:title>
       <image:caption>Ngoana — Lesotho — A less common but traditional porridge made from pounded sorghum, known for its coarser texture.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/ngoundja-central-african-republic</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/sahel-gap/ngoundja-central-african-republic.jpg</image:loc>
-      <image:title>Ngoundja</image:title>
-      <image:caption>Ngoundja — Central African Republic — Pounded cassava leaves with peanut paste and palm oil.</image:caption>
     </image:image>
   </url>
   <url>
@@ -11342,17 +9824,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/okra-with-shallots-and-chile</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P75.jpeg</image:loc>
-      <image:title>Okra With Shallots And Chile</image:title>
-      <image:caption>Okra With Shallots And Chile — Egypt — Okra With Shallots And Chile from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/om-ali</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -11397,17 +9868,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/omugoyo-uganda</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/0/0f/Uganda_Traditional_Dance_Performances_at_Ndere_Centre_11.jpg/1280px-Uganda_Traditional_Dance_Performances_at_Ndere_Centre_11.jpg</image:loc>
-      <image:title>Omugoyo</image:title>
-      <image:caption>Omugoyo — Uganda — Omugoyo from Uganda: ingredients, method, and serving notes for this traditional preparation.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/ondjuhwa-namibia</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -11416,17 +9876,6 @@
       <image:loc>https://images.unsplash.com/photo-1574894709920-11b28e7367e3?auto=format&amp;fit=crop&amp;w=800&amp;q=80&amp;sig=101</image:loc>
       <image:title>Ondjuhwa</image:title>
       <image:caption>Ondjuhwa — Namibia — Traditionally raised, free-range chicken, prized for its firm texture and deep flavor, usually stewed or grilled.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/one-pot-toasted-orzo-with-duck-ragu</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P103.jpeg</image:loc>
-      <image:title>One-Pot Toasted Orzo With Duck Ragù</image:title>
-      <image:caption>One-Pot Toasted Orzo With Duck Ragù — Egypt — One-Pot Toasted Orzo With Duck Ragù from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
     </image:image>
   </url>
   <url>
@@ -11449,17 +9898,6 @@
       <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/sahel-gap/osang-tea-equatorial-guinea.jpg</image:loc>
       <image:title>Osang Tea</image:title>
       <image:caption>Osang Tea — Equatorial Guinea — Herbal tea from dried local leaves.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/osbane</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/a/ab/%D9%85%D8%B3%D9%81%D9%88%D9%81_%D8%AA%D9%88%D9%86%D8%B3%D9%8A_%D8%A8%D8%A7%D9%84%D8%B1%D9%85%D8%A7%D9%86_%D9%88%D8%A7%D9%84%D8%B2%D8%A8%D9%8A%D8%A8.jpg/1280px-%D9%85%D8%B3%D9%81%D9%88%D9%81_%D8%AA%D9%88%D9%86%D8%B3%D9%8A_%D8%A8%D8%A7%D9%84%D8%B1%D9%85%D8%A7%D9%86_%D9%88%D8%A7%D9%84%D8%B2%D8%A8%D9%8A%D8%A8.jpg</image:loc>
-      <image:title>Osbane</image:title>
-      <image:caption>Osbane — Tunisia — A stuffed lamb sausage of elaborate construction — the casing filled with a mixture of rice, liver, and greens, then tied and slow-cooked in broth. Osbane is the centrepiece of Tun…</image:caption>
     </image:image>
   </url>
   <url>
@@ -11650,17 +10088,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/pan-fried-groundnuts-uganda</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/1/1a/Uganda_Traditional_Dance_Performances_at_Ndere_Centre_22.jpg/1280px-Uganda_Traditional_Dance_Performances_at_Ndere_Centre_22.jpg</image:loc>
-      <image:title>Pan Fried Groundnuts</image:title>
-      <image:caption>Pan Fried Groundnuts — Uganda — Pan Fried Groundnuts from Uganda: ingredients, method, and serving notes for this traditional preparation.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/paozinho-mozambique</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -11749,17 +10176,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/peanut-stew-equatorial-guinea</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/sahel-gap/peanut-stew-equatorial-guinea.jpg</image:loc>
-      <image:title>Peanut Stew</image:title>
-      <image:caption>Peanut Stew — Equatorial Guinea — Creamy peanut stew with chicken or vegetables.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/peixe-grelhado-mozambique</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
@@ -11834,17 +10250,6 @@
       <image:loc>https://images.unsplash.com/photo-1632789395770-20e6f63be806?auto=format&amp;fit=crop&amp;w=800&amp;q=80&amp;sig=22</image:loc>
       <image:title>Perlemoen</image:title>
       <image:caption>Perlemoen — South Africa — South African abalone, a prized seafood delicacy, often simply pan-fried with garlic butter.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/phyllo-crusted-sole-with-dukkah-beurre-blanc-and-golden-raisins</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P120.jpeg</image:loc>
-      <image:title>Phyllo-Crusted Sole With Dukkah Beurre Blanc And Golden Raisins</image:title>
-      <image:caption>Phyllo-Crusted Sole With Dukkah Beurre Blanc And Golden Raisins — Egypt — Phyllo-Crusted Sole With Dukkah Beurre Blanc And Golden Raisins from Egypt: ingredients, method, and serving notes for this t…</image:caption>
     </image:image>
   </url>
   <url>
@@ -12519,28 +10924,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/ras-el-hanout</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/1/11/Kaab_El_Ghazal_the_famous_traditional_moroccan_cookies.jpg/1280px-Kaab_El_Ghazal_the_famous_traditional_moroccan_cookies.jpg</image:loc>
-      <image:title>Ras El Hanout</image:title>
-      <image:caption>Ras El Hanout — Morocco — The &apos;head of the shop&apos; — Morocco&apos;s supreme spice blend, assembled by spice merchants (attars) from up to 30 ingredients. No two attars produce identical blends; the formula…</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/raspberry-rose-water-granita</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P155.jpeg</image:loc>
-      <image:title>Raspberry Rose Water Granita</image:title>
-      <image:caption>Raspberry Rose Water Granita — Egypt — Raspberry Rose Water Granita from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/ravitoto-mitsivalana-madagascar</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
@@ -12673,17 +11056,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/rice-pudding-with-figs</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P166.jpeg</image:loc>
-      <image:title>Rice Pudding With Figs</image:title>
-      <image:caption>Rice Pudding With Figs — Egypt — Rice Pudding With Figs from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/rishta-libiya-libya</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -12692,17 +11064,6 @@
       <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/fixed/rishta-libiya-libya.jpg</image:loc>
       <image:title>Rishta Libiya</image:title>
       <image:caption>Rishta Libiya — Libya — Chickpea noodle soup.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/riz-au-gras-mali</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/sahel-gap/riz-au-gras-mali.jpg</image:loc>
-      <image:title>Riz au Gras</image:title>
-      <image:caption>Riz au Gras — Mali — Tomato rice with meat and vegetables.</image:caption>
     </image:image>
   </url>
   <url>
@@ -12761,28 +11122,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/roadrunner-chicken-zimbabwe</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/upload/wikipedia/commons/9/92/Traditional_cake_baking.jpg</image:loc>
-      <image:title>Roadrunner Chicken (Free-Range)</image:title>
-      <image:caption>Roadrunner Chicken (Free-Range) — Zimbabwe — Serve with sadza.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/roast-simsim-in-a-frying-pan-uganda</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/7/7b/A_sample_of_food_items_in_Uganda_%2847719%29.jpg/1280px-A_sample_of_food_items_in_Uganda_%2847719%29.jpg</image:loc>
-      <image:title>Roast Simsim in a Frying Pan</image:title>
-      <image:caption>Roast Simsim in a Frying Pan — Uganda — Roast Simsim in a Frying Pan from Uganda: ingredients, method, and serving notes for this traditional preparation.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/roasted-crab-kenya</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
@@ -12791,50 +11130,6 @@
       <image:loc>https://www.ladhaquest.com/media/wm/upload/wikipedia/commons/e/e4/Crab_Roast.jpg</image:loc>
       <image:title>Roasted Crab</image:title>
       <image:caption>Roasted Crab — Kenya — Kenyan Coast. A simple, natural &quot;bush feast&quot; prepared by fishermen on the Kenyan coast using fresh catches.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/roasted-squab-with-farro-and-rice</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P124.jpeg</image:loc>
-      <image:title>Roasted Squab With Farro And Rice</image:title>
-      <image:caption>Roasted Squab With Farro And Rice — Egypt — Roasted Squab With Farro And Rice from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/roasted-squash-steak-with-brussels-sprouts-and-onion-labne</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P90.jpeg</image:loc>
-      <image:title>Roasted Squash Steak With Brussels Sprouts And Onion Labne</image:title>
-      <image:caption>Roasted Squash Steak With Brussels Sprouts And Onion Labne — Egypt — Roasted Squash Steak With Brussels Sprouts And Onion Labne from Egypt: ingredients, method, and serving notes for this traditional…</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/roasted-tomatoes-with-smoked-dukkah</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P183d.jpeg</image:loc>
-      <image:title>Roasted Tomatoes With Smoked Dukkah</image:title>
-      <image:caption>Roasted Tomatoes With Smoked Dukkah — Egypt — Roasted Tomatoes With Smoked Dukkah from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/roasted-white-sweet-potatoes-with-mixed-herbs</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P86.jpeg</image:loc>
-      <image:title>Roasted White Sweet Potatoes With Mixed Herbs</image:title>
-      <image:caption>Roasted White Sweet Potatoes With Mixed Herbs — Egypt — Roasted White Sweet Potatoes With Mixed Herbs from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
     </image:image>
   </url>
   <url>
@@ -12959,17 +11254,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/saffron-fingerling-potatoes</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P83.jpeg</image:loc>
-      <image:title>Saffron Fingerling Potatoes</image:title>
-      <image:caption>Saffron Fingerling Potatoes — Egypt — Saffron Fingerling Potatoes from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/sahlab</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -13080,50 +11364,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/salt-baked-whole-fish-with-zucchini-and-lemon</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P116.jpeg</image:loc>
-      <image:title>Salt-Baked Whole Fish With Zucchini And Lemon</image:title>
-      <image:caption>Salt-Baked Whole Fish With Zucchini And Lemon — Egypt — Salt-Baked Whole Fish With Zucchini And Lemon from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/samak-chermoula</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://live.staticflickr.com/65535/53525077566_3e0e8a1ce6.jpg</image:loc>
-      <image:title>Samak Chermoula</image:title>
-      <image:caption>Samak Chermoula — Morocco — Chermoula-marinated and baked or grilled fish — the defining preparation of North African coastal seafood cookery. Chermoula is to Maghrebi fish cookery what sofrito is to…</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/samak-mutabal-mauritania</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/sahel-gap/samak-mutabal-mauritania.jpg</image:loc>
-      <image:title>Samak Mutabal</image:title>
-      <image:caption>Samak Mutabal — Mauritania — Spiced fish dish with herbs and chilli.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/samak-singari</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/og-image.jpg</image:loc>
-      <image:title>Samak Singari</image:title>
-      <image:caption>Samak Singari — Egypt — Samak Singari from Egypt: ingredients, method, and serving notes.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/sambos-madagascar</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
@@ -13132,17 +11372,6 @@
       <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/relevance/sambos-madagascar.jpg</image:loc>
       <image:title>Sambos</image:title>
       <image:caption>Sambos — Madagascar — Crisp triangular meat samosas.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/sambousak</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/upload/wikipedia/commons/5/54/PikiWiki_Israel_18628_People_of_Israel.jpg</image:loc>
-      <image:title>Sambousak</image:title>
-      <image:caption>Sambousak — Egypt — Half-moon pastries filled with cheese or spiced meat, sambousak are one of the most ancient preparations of the Arab culinary world. They appear in 13th-century Arabic cookbooks s…</image:caption>
     </image:image>
   </url>
   <url>
@@ -13190,17 +11419,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/sanga-cameroon</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/sahel-gap/sanga-cameroon.jpg</image:loc>
-      <image:title>Sanga</image:title>
-      <image:caption>Sanga — Cameroon — Maize and greens cooked in palm-nut juice.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/satini-reken-seychelles</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
@@ -13242,17 +11460,6 @@
       <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/fixed/sauce-claire-c-te-d-ivoire.jpg</image:loc>
       <image:title>Sauce Claire</image:title>
       <image:caption>Sauce Claire — Ivory Coast — Light clear tomato and onion sauce — the base sauce of Ivorian daily cooking.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/sauce-d-arachide-central-african-republic</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/sahel-gap/sauce-d-arachide-central-african-republic.jpg</image:loc>
-      <image:title>Sauce d Arachide</image:title>
-      <image:caption>Sauce d Arachide — Central African Republic — Peanut sauce with chicken or beef over rice or gozo.</image:caption>
     </image:image>
   </url>
   <url>
@@ -13466,13 +11673,13 @@
   </url>
   <url>
     <loc>https://www.ladhaquest.com/recipe/sfinz</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/3/3c/Algerian_food_3.jpg/1280px-Algerian_food_3.jpg</image:loc>
       <image:title>Sfinz</image:title>
-      <image:caption>Sfinz — Algeria — Algeria&apos;s take on the North African doughnut, sfinz (also sfenj) is a staple of Ramadan and wedding mornings. Deep-fried to a golden ring, it is sold on street corners by vendors wh…</image:caption>
+      <image:caption>Sfinz — Libya — Sfinz is Libya&apos;s fried breakfast dough: a very soft yeasted dough, stretched thin by hand and fried until crisp at the edges, with honey, date syrup or an egg.</image:caption>
     </image:image>
   </url>
   <url>
@@ -13509,17 +11716,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/shieria-sudan</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/sahel-gap/shieria-sudan.jpg</image:loc>
-      <image:title>Shieria</image:title>
-      <image:caption>Shieria — Sudan — Sweetened vermicelli pasta with milk and nuts.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/shiro-eritrean-chickpea</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
@@ -13550,28 +11746,6 @@
       <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/fixed/shito-ghana.jpg</image:loc>
       <image:title>Shito</image:title>
       <image:caption>Shito — Ghana — Ghana&apos;s iconic black pepper sauce — ground prawns, herrings, ginger, and 27+ spices in darkened palm oil.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/shorba-baida</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/7/7e/Kwaret_-_of_Mostaganem.jpg/1280px-Kwaret_-_of_Mostaganem.jpg</image:loc>
-      <image:title>Shorba Baida</image:title>
-      <image:caption>Shorba Baida — Algeria — Algeria&apos;s &apos;white soup&apos; — a pale, refined chicken and vermicelli broth delicately spiced with white pepper and finished with cream. Shorba baida is the Ramadan soup of Algiers…</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/shorba-libiya</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/upload/wikipedia/commons/0/07/Bean_soup_with_tomatoes_and_red_peppers.jpeg</image:loc>
-      <image:title>Shorba Libiya</image:title>
-      <image:caption>Shorba Libiya — Libya — Libya&apos;s national soup — a rich, tomato-forward lamb broth with vermicelli and chickpeas, spiced with turmeric and harissa. Like Algerian chorba frik, it is the Ramadan soup pa…</image:caption>
     </image:image>
   </url>
   <url>
@@ -13608,28 +11782,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/simple-syrup</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P8.jpeg</image:loc>
-      <image:title>Simple Syrup</image:title>
-      <image:caption>Simple Syrup — Egypt — Simple Syrup from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/simsim-balls-uganda</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://live.staticflickr.com/65535/52117018103_f73ddfbef6_b.jpg</image:loc>
-      <image:title>Simsim Balls</image:title>
-      <image:caption>Simsim Balls — Uganda — Simsim Balls from Uganda: ingredients, method, and serving notes for this traditional preparation.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/sishwala-eswatini</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -13663,17 +11815,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/sizzling-prawns</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P106.jpeg</image:loc>
-      <image:title>Sizzling Prawns</image:title>
-      <image:caption>Sizzling Prawns — Egypt — Sizzling Prawns from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/skilpadjies-south-africa</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
@@ -13693,17 +11834,6 @@
       <image:loc>https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&amp;fit=crop&amp;w=800&amp;q=80&amp;sig=4</image:loc>
       <image:title>Skopo</image:title>
       <image:caption>Skopo — South Africa — A boiled sheep&apos;s, goat&apos;s or cow&apos;s head, considered a delicacy and often sold by township street vendors.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/skoudehkaris-djibouti</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/upload/wikipedia/commons/a/a2/Best_Fish_in_Djibouti.jpg</image:loc>
-      <image:title>Skoudehkaris</image:title>
-      <image:caption>Skoudehkaris — Djibouti — Fragrant, simple rice dish.</image:caption>
     </image:image>
   </url>
   <url>
@@ -13729,17 +11859,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/smen</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/c/c5/Mareca_penelope_s3.jpg/1280px-Mareca_penelope_s3.jpg</image:loc>
-      <image:title>Smen</image:title>
-      <image:caption>Smen — Morocco — Aged, fermented butter — North Africa&apos;s answer to France&apos;s aged cheese and India&apos;s ghee. Smen is packed in clay pots and buried or stored for months or years, developing a pungent, c…</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/smiley-namibia</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -13759,28 +11878,6 @@
       <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/a/a3/Through_unknown_African_countries%3B_the_first_expedition_from_Somaliland_to_Lake_Lamu_%281897%29_%2814592523588%29.jpg/1280px-Through_unknown_African_countries%3B_the_first_expedition_from_Somaliland_to_Lake_Lamu_%281897%29_%2814592523588%29.jpg</image:loc>
       <image:title>Smoked Beet Cream</image:title>
       <image:caption>Smoked Beet Cream — Egypt — Earthy red beets roasted and wood-smoked, then simmered in cream and vinegar before puréeing.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/smoked-dukkah</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P182.jpeg</image:loc>
-      <image:title>Smoked Dukkah</image:title>
-      <image:caption>Smoked Dukkah — Egypt — Smoked Dukkah from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/smoked-fish-republic-of-the-congo</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/sahel-gap/smoked-fish-republic-of-the-congo.jpg</image:loc>
-      <image:title>Smoked Fish</image:title>
-      <image:caption>Smoked Fish — Republic of the Congo — Smoked river fish served with cassava or plantain.</image:caption>
     </image:image>
   </url>
   <url>
@@ -13971,17 +12068,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/sour-milk-groundnut-paste-uganda</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/b/b5/Uganda_Traditional_Dance_Performances_at_Ndere_Centre_01.jpg/1280px-Uganda_Traditional_Dance_Performances_at_Ndere_Centre_01.jpg</image:loc>
-      <image:title>Sour Milk &amp; Groundnut Paste</image:title>
-      <image:caption>Sour Milk &amp; Groundnut Paste — Uganda — Sour Milk &amp; Groundnut Paste from Uganda: ingredients, method, and serving notes for this traditional preparation.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/souskluitjies-south-africa</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
@@ -14026,17 +12112,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/spiced-tomato-braised-lamb-shanks</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/og-image.jpg</image:loc>
-      <image:title>Spiced Tomato Braised Lamb Shanks</image:title>
-      <image:caption>Spiced Tomato Braised Lamb Shanks — Egypt — Spiced Tomato Braised Lamb Shanks from Egypt: ingredients, method, and serving notes.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/stampmielies-met-vleis-south-africa</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
@@ -14056,17 +12131,6 @@
       <image:loc>https://www.ladhaquest.com/media/wm/upload/wikipedia/commons/f/f4/Steak_with_shitaki_mushrooms.jpg</image:loc>
       <image:title>Steak Fries with a Trio of Dips</image:title>
       <image:caption>Steak Fries with a Trio of Dips — Egypt — Fluffy, triple-cooked steak fries served with three distinct Middle Eastern dips: bessara, onion labne, and mango ketchup.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/steamed-matooke-uganda</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/4/4c/Chicken_Luwombo.JPG/1280px-Chicken_Luwombo.JPG</image:loc>
-      <image:title>Steamed Matooke</image:title>
-      <image:caption>Steamed Matooke — Uganda — Steamed Matooke from Uganda: ingredients, method, and serving notes for this traditional preparation.</image:caption>
     </image:image>
   </url>
   <url>
@@ -14345,17 +12409,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/t-fina</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://live.staticflickr.com/65535/53377656551_cd730c9b96_b.jpg</image:loc>
-      <image:title>T&apos;fina</image:title>
-      <image:caption>T&apos;fina — Algeria — Also called bou&apos;zellouf in some regions, t&apos;fina is the great slow-cooked Shabbat dish of Algerian Jewish cuisine. Left in a low oven overnight from Friday to Saturday, it is a Jewi…</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/t-lib-l-guinea-bissau</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
@@ -14364,17 +12417,6 @@
       <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/fixed/t-lib-l-guinea-bissau.jpg</image:loc>
       <image:title>Télibélé</image:title>
       <image:caption>Télibélé — Guinea-Bissau — Dried oyster stew with palm oil and hot peppers — a coastal Guinea-Bissau speciality.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/tabaldi-sudan</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/sahel-gap/tabaldi-sudan.jpg</image:loc>
-      <image:title>Tabaldi</image:title>
-      <image:caption>Tabaldi — Sudan — Baobab-fruit juice.</image:caption>
     </image:image>
   </url>
   <url>
@@ -14389,17 +12431,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/tahina</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/3/39/Tahina.JPG/1280px-Tahina.JPG</image:loc>
-      <image:title>Tahina</image:title>
-      <image:caption>Tahina — Egypt — Ubiquitous sesame seed condiment whisked with ice water, lemon juice, garlic, and salt.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/tajine-el-hout-nouadhibou-mauritania</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
@@ -14408,17 +12439,6 @@
       <image:loc>https://www.ahlanwasahlan.co.uk/wp-content/uploads/2024/05/fish-tagine.jpg.webp</image:loc>
       <image:title>Tajine el Hout Nouadhibou</image:title>
       <image:caption>Tajine el Hout Nouadhibou — Mauritania — Coastal fish tajine.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/tajine-lham</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/4/42/Plat_traditionel.jpg/1280px-Plat_traditionel.jpg</image:loc>
-      <image:title>Tajine Lham</image:title>
-      <image:caption>Tajine Lham — Algeria — Algeria&apos;s everyday lamb tagine — slower than a stew, cooked in the traditional clay tagine vessel whose conical lid condenses steam back into the dish. The Algerian tagine is…</image:caption>
     </image:image>
   </url>
   <url>
@@ -14433,28 +12453,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/tajine-mtewem</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://live.staticflickr.com/65535/53377832698_c6f34edb5f_b.jpg</image:loc>
-      <image:title>Tajine Mtewem</image:title>
-      <image:caption>Tajine Mtewem — Algeria — A sweet-savoury lamb and quince tagine typical of Algerian Moorish cuisine. Quinces, prized in medieval Arab cooking, appear in al-Warraq&apos;s 10th-century Baghdad cookbook. Th…</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/tajine-zitoun</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://live.staticflickr.com/65535/53377832743_1a2b38559c_b.jpg</image:loc>
-      <image:title>Tajine Zitoun</image:title>
-      <image:caption>Tajine Zitoun — Algeria — A classic of Algerian Moorish-Andalusian cuisine, this olive tagine marries the green brine of Algerian olives with the salt-and-citrus punch of preserved lemons. The dish e…</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/taktouka-morocco</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -14466,17 +12464,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/tamarind-juice-mali</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/sahel-gap/tamarind-juice-mali.jpg</image:loc>
-      <image:title>Tamarind Juice</image:title>
-      <image:caption>Tamarind Juice — Mali — Sweet-sour tamarind infusion.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/tamatiesmoor-south-africa</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
@@ -14485,17 +12472,6 @@
       <image:loc>https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&amp;fit=crop&amp;w=800&amp;q=80&amp;sig=26</image:loc>
       <image:title>Tamatiesmoor</image:title>
       <image:caption>Tamatiesmoor — South Africa — A simple and versatile South African tomato and onion relish or sauce, often served with pap or boerewors.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/tamiya-sudan</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/sahel-gap/tamiya-sudan.jpg</image:loc>
-      <image:title>Tamiya</image:title>
-      <image:caption>Tamiya — Sudan — Fried fava-bean patties with herbs and spices.</image:caption>
     </image:image>
   </url>
   <url>
@@ -14521,17 +12497,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/tangerine-carrot-juice-with-aleppo-sugar</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P4.jpeg</image:loc>
-      <image:title>Tangerine Carrot Juice With Aleppo Sugar</image:title>
-      <image:caption>Tangerine Carrot Juice With Aleppo Sugar — Egypt — Tangerine Carrot Juice With Aleppo Sugar from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/tanjia</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -14551,17 +12516,6 @@
       <image:loc>https://images.unsplash.com/photo-1644361566696-3d442b5b482a?w=1200&amp;q=85&amp;auto=format&amp;fit=crop&amp;dish=taro-soup-guinea</image:loc>
       <image:title>Taro Soup</image:title>
       <image:caption>Taro Soup — Guinea — Taro corm soup with peanut paste and palm oil — a hearty Highland Guinea preparation.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/tattabara-niger</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/sahel-gap/tattabara-niger.jpg</image:loc>
-      <image:title>Tattabara</image:title>
-      <image:caption>Tattabara — Niger — Flame-grilled flattened pigeon.</image:caption>
     </image:image>
   </url>
   <url>
@@ -14994,17 +12948,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/tomato-braised-fennel</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P186.jpeg</image:loc>
-      <image:title>Tomato-Braised Fennel</image:title>
-      <image:caption>Tomato-Braised Fennel — Egypt — Tomato-Braised Fennel from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/tomato-bredie-south-africa</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
@@ -15013,17 +12956,6 @@
       <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/relevance/tomato-bredie-south-africa.jpg</image:loc>
       <image:title>Tomato Bredie</image:title>
       <image:caption>Tomato Bredie — South Africa — A rich, slow-cooked lamb and tomato stew, seasoned with cinnamon, cloves, and chili.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/tomato-ginger-glazed-salmon</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P117.jpeg</image:loc>
-      <image:title>Tomato-Ginger Glazed Salmon</image:title>
-      <image:caption>Tomato-Ginger Glazed Salmon — Egypt — Tomato-Ginger Glazed Salmon from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
     </image:image>
   </url>
   <url>
@@ -15057,17 +12989,6 @@
       <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/f/f0/Brehm%27s_Life_of_animals_-_a_complete_natural_history_for_popular_home_instruction_and_for_the_use_of_schools_%281895%29_%2820418853131%29.jpg/1280px-Brehm%27s_Life_of_animals_-_a_complete_natural_history_for_popular_home_instruction_and_for_the_use_of_schools_%281895%29_%2820418853131%29.jpg</image:loc>
       <image:title>Torly Vegetables with Beef</image:title>
       <image:caption>Torly Vegetables with Beef — Egypt — Mixed vegetable clay-pot stew featuring potatoes, zucchini, carrots, and beef baked in tomato sauce.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/torshi</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/upload/wikipedia/commons/4/47/Libyan_Cuscous.jpg</image:loc>
-      <image:title>Torshi</image:title>
-      <image:caption>Torshi — Libya — North Africa&apos;s vibrant pickled vegetable tradition — torshi is placed on every Libyan and Egyptian table as a mandatory accompaniment. Beets turn the turnips a magnificent magenta. T…</image:caption>
     </image:image>
   </url>
   <url>
@@ -15500,28 +13421,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/usban</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/upload/wikipedia/commons/1/16/%D9%85%D9%83%D8%B1%D9%88%D9%86%D8%A9_%D9%85%D8%A8%D9%83%D8%A8%D9%83%D8%A9_%D8%AD%D8%A7%D8%B1%D8%A9.png</image:loc>
-      <image:title>Usban</image:title>
-      <image:caption>Usban — Libya — Libya&apos;s version of the stuffed sausage — rice, liver, and herbs packed into lamb intestine casing and slow-cooked until the grains absorb all the meat juices. Usban is the Libyan twin…</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/vanilla-roasted-figs</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P190a.jpeg</image:loc>
-      <image:title>Vanilla-Roasted Figs</image:title>
-      <image:caption>Vanilla-Roasted Figs — Egypt — Vanilla-Roasted Figs from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/vary-aminanana-madagascar</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
@@ -15742,17 +13641,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/white-ants-uganda</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/upload/wikipedia/commons/d/d2/%22Traditional_food_display_at_cultural_event_in_Uganda%22.jpg</image:loc>
-      <image:title>White Ants</image:title>
-      <image:caption>White Ants — Uganda — White Ants from Uganda: ingredients, method, and serving notes for this traditional preparation.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/white-bean-and-tomato-salad</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
@@ -15951,17 +13839,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/zabi-burkina-faso</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/sahel-gap/zabi-burkina-faso.jpg</image:loc>
-      <image:title>Zabi</image:title>
-      <image:caption>Zabi — Burkina Faso — Festive millet dish served with sauce.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/zalabia</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
@@ -16017,36 +13894,14 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/ziri-zouna</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://bigseventravel.com/wp-content/uploads/2020/07/Screenshot-2020-07-29-at-09.33.41.png</image:loc>
-      <image:title>Ziri Zouna</image:title>
-      <image:caption>Ziri Zouna — Algeria — A spring lamb stew from the Kabylie mountains, named after the Ziri dynasty of 10th-century Berber kings. Artichokes and fava beans — both ancient crops in the Maghreb — burst…</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/ziri-zouna-printaniere</loc>
-    <lastmod>2026-12-13</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://live.staticflickr.com/65535/53377969869_03ddd458c6_b.jpg</image:loc>
-      <image:title>Ziri Zouna Printanière</image:title>
-      <image:caption>Ziri Zouna Printanière — Algeria — The spring version of the Ziri Zouna stew, prepared specifically when fava beans are fresh and artichokes are young and tender. Spring is celebrated in Berber North…</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/zlabia</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/8/81/Moroccan_food-07.jpg/1280px-Moroccan_food-07.jpg</image:loc>
       <image:title>Zlabia</image:title>
-      <image:caption>Zlabia — Morocco — Intricately piped spirals of fried batter soaked in honey and saffron syrup — one of the most spectacular street-made sweets of North Africa. The batter is piped in complex lacy sp…</image:caption>
+      <image:caption>Zlabia — Algeria — Zlabia is a syrup-soaked fritter loved in Algeria and Tunisia during Ramadan: fermented saffron batter piped in spirals, fried crisp and dipped in honey syrup.</image:caption>
     </image:image>
   </url>
   <url>
@@ -16091,28 +13946,6 @@
       <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/f/f2/Fumage_des_poissons_sur_la_c%C3%B4te_s%C3%A9n%C3%A9galaise_%28Ifremer_00562-67449_-_42253%29.jpg/1280px-Fumage_des_poissons_sur_la_c%C3%B4te_s%C3%A9n%C3%A9galaise_%28Ifremer_00562-67449_-_42253%29.jpg</image:loc>
       <image:title>Zrig</image:title>
       <image:caption>Zrig — Mauritania — A traditional Mauritanian fermented milk drink, sweetened and spiced — the refreshing beverage of the Saharan nomads.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/zrir</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://images.unsplash.com/photo-1517673400267-0251440c45dc?w=800</image:loc>
-      <image:title>Zrir</image:title>
-      <image:caption>Zrir — Tunisia — A rich sesame and nut paste given to women post-childbirth — a tradition of nutritional medicine rooted in centuries of Tunisian Sufi and Berber healing practice. Sesame, high in cal…</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/zucchini-mahshi</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/cookbooks/egypt/Art_P89.jpeg</image:loc>
-      <image:title>Zucchini Mahshi</image:title>
-      <image:caption>Zucchini Mahshi — Egypt — Zucchini Mahshi from Egypt: ingredients, method, and serving notes for this traditional preparation.</image:caption>
     </image:image>
   </url>
   <url>

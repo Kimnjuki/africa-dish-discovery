@@ -108,8 +108,9 @@ export function isLikelyNoCook(texts) {
  * @returns {{ prep: number|null, cook: number|null, total: number|null, cookIsZero: boolean }}
  */
 export function resolveRecipeTimes(recipe) {
-  const prepRaw = Number(recipe?.prep_time ?? recipe?.prep_time_minutes ?? 0);
-  const cookRaw = Number(recipe?.cook_time ?? recipe?.cook_time_minutes ?? 0);
+  // *_minutes are canonical (T12); prep_time / cook_time are write-blocked and go stale.
+  const prepRaw = Number(recipe?.prep_time_minutes ?? recipe?.prep_time ?? 0);
+  const cookRaw = Number(recipe?.cook_time_minutes ?? recipe?.cook_time ?? 0);
   const prep = Number.isFinite(prepRaw) && prepRaw > 0 ? Math.round(prepRaw) : null;
 
   let cook = Number.isFinite(cookRaw) && cookRaw > 0 ? Math.round(cookRaw) : null;

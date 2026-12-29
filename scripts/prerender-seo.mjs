@@ -280,6 +280,10 @@ const hubs = [
   ["open-data", HUB_META["/open-data"].title, HUB_META["/open-data"].description, HUB_META["/open-data"].h1],
 ];
 
+/**
+ * Every published recipe, including noindex ones. A noindex recipe still needs a shell
+ * (nginx 404s /recipe/* without one); it is kept off hubs, related links and sitemaps instead.
+ */
 async function fetchAfricanRecipes() {
   const pageSize = 1000;
   let from = 0;
@@ -287,7 +291,7 @@ async function fetchAfricanRecipes() {
   while (true) {
     const res = await fetch(
       // Native/local names live on dishes — embed so prerender titles + schema get alternateName.
-      `${url}/rest/v1/recipes?select=id,slug,name,dish_id,summary,brief_description,history,difficulty,safety_notes,country,image_url,prep_time,prep_time_minutes,cook_time,cook_time_minutes,servings,ingredients,steps,cuisine_type,category,calories,protein,carbs,fats,tags,dietary_tags,occasion_tags,updated_at,created_at,is_african,continent,status,noindex,content_rights_status,dishes(original_name_native,phonetic_spelling,primary_tribe_ethnicity)&or=(is_african.eq.true,continent.eq.Africa)&slug=not.is.null&status=eq.published&noindex=eq.false&order=slug.asc&offset=${from}&limit=${pageSize}`,
+      `${url}/rest/v1/recipes?select=id,slug,name,dish_id,summary,brief_description,history,difficulty,safety_notes,country,image_url,prep_time,prep_time_minutes,cook_time,cook_time_minutes,servings,ingredients,steps,cuisine_type,category,calories,protein,carbs,fats,tags,dietary_tags,occasion_tags,updated_at,created_at,is_african,continent,status,noindex,content_rights_status,dishes(original_name_native,phonetic_spelling,primary_tribe_ethnicity)&or=(is_african.eq.true,continent.eq.Africa)&slug=not.is.null&status=eq.published&order=slug.asc&offset=${from}&limit=${pageSize}`,
       {
         headers: {
           apikey: key,
@@ -694,7 +698,9 @@ function injectMeta(html, recipeRaw, rating = null, relatedRecipes = []) {
   );
   out = out.replace(
     /<meta\s+name="robots"\s+content="[^"]*"\s*\/?>/i,
-    `<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />`
+    recipe.noindex === true
+      ? `<meta name="robots" content="noindex, follow" />`
+      : `<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />`
   );
   out = out.replace(
     /<link\s+rel="canonical"\s+href="[^"]*"\s*\/?>/i,
@@ -1554,7 +1560,7 @@ if (!url || !key) {
     const catalog = [];
     const catalogSeen = new Set();
     for (const recipe of recipes) {
-      if (!recipe.slug) continue;
+      if (!recipe.slug || recipe.noindex === true) continue;
       const publicSlug = canonicalRecipeSlug(recipe.slug);
       // Cookbook *-egypt-mina drafts/orphans stay off the public catalog.
       if (recipe.slug.endsWith("-egypt-mina")) continue;
