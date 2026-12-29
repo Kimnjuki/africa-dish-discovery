@@ -15,6 +15,7 @@ import { recipeSchemaImageList, toAbsoluteImageUrl } from "../src/lib/recipeSche
 import { buildRecipeKeywords } from "../src/lib/recipeSchemaKeywords.mjs";
 import { buildRecipeNutrition } from "../src/lib/recipeSchemaNutrition.mjs";
 import { resolveRecipeTimes, toIsoDuration } from "../src/lib/recipeSchemaTimes.mjs";
+import { recipePhotoCredit } from "../src/lib/recipePhotoCredits.mjs";
 import { buildRecipeVideoObject } from "../src/lib/recipeSchemaVideo.mjs";
 import { getHubSeoContent } from "../src/lib/hubSeoContent.mjs";
 import { SEO_PILLARS } from "../src/lib/seoPillars.mjs";
@@ -513,6 +514,7 @@ function injectMeta(html, recipeRaw, rating = null, relatedRecipes = []) {
   const cookTime = toIsoDuration(times.cook, { allowZero: times.cookIsZero });
   const totalTime = toIsoDuration(times.total);
   const alternateName = collectAlternateNames(recipe);
+  const photoCredit = recipePhotoCredit(recipe);
 
   const schema = {
     "@context": "https://schema.org/",
@@ -656,6 +658,11 @@ function injectMeta(html, recipeRaw, rating = null, relatedRecipes = []) {
     ${
       recipe.safety_notes
         ? `<h2>Kitchen notes</h2><p>${escapeHtml(stripHtml(recipe.safety_notes))}</p>`
+        : ""
+    }
+    ${
+      photoCredit
+        ? `<p>Photo: <a href="${escapeHtml(photoCredit.source)}">${escapeHtml(photoCredit.author)}</a>, <a href="${escapeHtml(photoCredit.licenseUrl)}">${escapeHtml(photoCredit.license)}</a>, via Wikimedia Commons (resized)</p>`
         : ""
     }
     ${faqBlock}

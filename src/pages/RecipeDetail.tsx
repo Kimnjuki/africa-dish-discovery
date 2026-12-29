@@ -59,6 +59,7 @@ import {
   recipeStorageSlug,
 } from "@/lib/recipeSlugAliases.mjs";
 import { canonicalizeInternalHref } from "@/lib/publicInternalHref.mjs";
+import { recipePhotoCredit } from "@/lib/recipePhotoCredits.mjs";
 import { RecipeSeoEnrichmentBlock } from "@/components/seo/RecipeSeoEnrichment";
 import { RecipeDirectAnswer } from "@/components/recipe/RecipeDirectAnswer";
 import { RecipeSubstitutionsSummary } from "@/components/recipe/RecipeSubstitutionsSummary";
@@ -428,6 +429,7 @@ const RecipeDetail = () => {
 
   const title = dishCooking?.hero.name || recipe?.name || "Recipe";
   const country = dishCooking?.hero.country || recipe?.country || "";
+  const photoCredit = recipePhotoCredit(recipe);
   const localHeading = preferLocal && localNamesEnriched[0] ? localNamesEnriched[0] : title;
   const nameGloss =
     preferLocal && localNamesEnriched[0]
@@ -572,16 +574,25 @@ const RecipeDetail = () => {
           ) : (
             <>
               <header className="grid lg:grid-cols-5 gap-8 mb-10">
-                <div className="lg:col-span-3 rounded-lg overflow-hidden h-64 lg:h-96">
-                  <RecipeImagePlaceholder
-                    name={title}
-                    country={country}
-                    imageUrl={recipe.image_url}
-                    className="h-full min-h-64 w-full !aspect-auto"
-                    width={1200}
-                    height={900}
-                    priority
-                  />
+                <div className="lg:col-span-3">
+                  <div className="rounded-lg overflow-hidden h-64 lg:h-96">
+                    <RecipeImagePlaceholder
+                      name={title}
+                      country={country}
+                      imageUrl={recipe.image_url}
+                      className="h-full min-h-64 w-full !aspect-auto"
+                      width={1200}
+                      height={900}
+                      priority
+                    />
+                  </div>
+                  {photoCredit && (
+                    <p className="mt-2 text-xs text-muted-foreground">
+                      Photo:{" "}
+                      <a href={photoCredit.source} target="_blank" rel="noopener noreferrer" className="underline">{photoCredit.author}</a>,{" "}
+                      <a href={photoCredit.licenseUrl} target="_blank" rel="noopener noreferrer" className="underline">{photoCredit.license}</a>, via Wikimedia Commons (resized)
+                    </p>
+                  )}
                 </div>
                 <div className="lg:col-span-2">
                   <h1 className="mb-3 text-3xl font-bold leading-tight sm:text-4xl">{localHeading}</h1>

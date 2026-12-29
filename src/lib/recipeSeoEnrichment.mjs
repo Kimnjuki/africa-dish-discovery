@@ -290,8 +290,8 @@ export const RECIPE_SEO_ENRICHMENT = {
     ],
     internalLinks: [
       { href: "/country/algeria", label: "Algerian recipes" },
-      { href: "/recipe/ziri-zouna", label: "Ziri zouna" },
-      { href: "/recipe/boulou", label: "Boulou" },
+      { href: "/recipe/mhadjeb", label: "Mhadjeb" },
+      { href: "/recipe/karantika", label: "Karantika" },
       { href: "/north-african-recipes", label: "North African recipes" },
     ],
   },

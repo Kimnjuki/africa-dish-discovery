@@ -43,6 +43,11 @@
       "count": 37
     },
     {
+      "slug": "algeria",
+      "name": "Algeria",
+      "count": 32
+    },
+    {
       "slug": "tanzania",
       "name": "Tanzania",
       "count": 30
@@ -115,6 +120,11 @@
     {
       "slug": "sao-tome-and-principe",
       "name": "São Tomé and Príncipe",
+      "count": 20
+    },
+    {
+      "slug": "tunisia",
+      "name": "Tunisia",
       "count": 20
     },
     {
@@ -258,19 +268,9 @@
       "count": 13
     },
     {
-      "slug": "algeria",
-      "name": "Algeria",
-      "count": 11
-    },
-    {
       "slug": "libya",
       "name": "Libya",
-      "count": 10
-    },
-    {
-      "slug": "tunisia",
-      "name": "Tunisia",
-      "count": 6
+      "count": 11
     }
   ]
 }

@@ -483,6 +483,7 @@ export const EXTRA_RECIPE_ALIAS_PAIRS = [
   ["steamed-matooke-uganda", "matoke-uganda"],
   ["skoudehkaris-djibouti", "skoudehkaris-djiboutien-spiced"],
   ["cachupa-rica-cape-verde", "cachupa"],
+  ["mahjouba", "mhadjeb"],
 ];
 
 /**

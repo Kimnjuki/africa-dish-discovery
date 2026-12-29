@@ -377,9 +377,9 @@ export const RECIPE_SEO_OVERRIDES = {
       "Kabyle ziri zouna: lamb with artichokes and fava beans. Spring stew ingredients, simmer method, and bread pairing.",
   },
   boulou: {
-    title: "Boulou Recipe — Algerian Semolina Porridge",
+    title: "Boulou Recipe — Tunisian Jewish Sweet Bread",
     description:
-      "How to make Algerian boulou: milk-and-semolina porridge. Stove method, sweetness tips, and when families serve it.",
+      "Boulou is a Tunisian Jewish sweet loaf with raisins, almonds, orange zest and fennel seed. See the ingredients, baking time and when families serve it.",
   },
 
   // --- Bing Webmaster long-tail pack (impressions, 0% CTR; Dec 2026) ---
