@@ -47,7 +47,6 @@ const SKIP_PEERS = {
   "firfir-chechebsa-ethiopia-eritrea": "firfir-ethiopia",
   "millet-porridge-horn-africa": "genfo-ethiopia",
   "kaimati-mahamri-breakfast-kenya-tanzania": "mahamri-kenya",
-  "matapa-mozambique": "matata-mozambique",
   "xima-mozambique-staple": "xima-mozambique",
   "chimodho-zimbabwe": "chimodzi-zimbabwe",
   "muriwo-unedovi-zimbabwe": "muriwo-une-dovi-zimbabwe",

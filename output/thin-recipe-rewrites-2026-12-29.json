@@ -53988,5 +53988,570 @@
   "summary": "Plantain-beef stew.",
   "brief_description": null,
   "safety_notes": null
+ },
+ "matapa-mozambique": {
+  "id": "90ab1823-e337-4263-a07a-7c7b7426a7aa",
+  "noindex": false,
+  "servings": 4,
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 150,
+  "passive_time_minutes": null,
+  "ingredients": [
+   {
+    "name": "cassava leaves"
+   },
+   {
+    "name": "coconut milk"
+   },
+   {
+    "name": "peanuts or cashews"
+   },
+   {
+    "name": "garlic"
+   },
+   {
+    "name": "prawns (optional)"
+   },
+   {
+    "name": "oil"
+   },
+   {
+    "name": "salt"
+   }
+  ],
+  "steps": [
+   "Wash cassava leaves thoroughly and pound them using a mortar and pestle (or finely pulse in a food processor) until they form a coarse paste. This breaks down fibers and reduces bitterness. Set aside.",
+   "In a dry pan, lightly toast the raw peanuts over medium heat until fragrant, then grind them into a coarse paste. Set aside.",
+   "In a large pot, combine the pounded cassava leaves with 1 cup of water. Bring to a boil and simmer for at least 1-2 hours, stirring occasionally, adding more water if it becomes too dry. This long cooking process is crucial to remove any lingering bitterness.",
+   "Drain any excess water from the cassava leaves. Add the chopped onion, minced garlic, and the grounded peanut paste to the pot with the cassava leaves. Mix well.",
+   "Pour in the coconut milk and add the dried shrimp (if using) and salt. Bring the mixture to a gentle boil, then reduce heat to low.",
+   "Simmer for another 30-45 minutes, stirring frequently to prevent sticking, until the matapa thickens and the flavors meld. The final consistency should be creamy."
+  ],
+  "allergen_tags": [
+   "peanut",
+   "shellfish"
+  ],
+  "category": null,
+  "summary": "Creamy coastal greens.",
+  "brief_description": null,
+  "safety_notes": null,
+  "calories": 450,
+  "protein": 18,
+  "carbs": 35,
+  "fats": 30,
+  "updated_at": "2026-12-12T23:51:36.767034+00:00"
+ },
+ "kanya-sierra-leone": {
+  "id": "2076686c-06e5-439c-807d-73f9fd67b36f",
+  "noindex": true,
+  "servings": 8,
+  "prep_time_minutes": 25,
+  "cook_time_minutes": 20,
+  "passive_time_minutes": null,
+  "ingredients": [
+   {
+    "name": "raw peanuts",
+    "unit": "g",
+    "group": null,
+    "display": "300 g raw peanuts, shelled",
+    "optional": false,
+    "quantity": 300,
+    "preparation_note": "shelled"
+   },
+   {
+    "name": "white rice",
+    "unit": "g",
+    "group": null,
+    "display": "100 g white rice",
+    "optional": false,
+    "quantity": 100,
+    "preparation_note": null
+   },
+   {
+    "name": "sugar",
+    "unit": "g",
+    "group": null,
+    "display": "150 g sugar",
+    "optional": false,
+    "quantity": 150,
+    "preparation_note": null
+   },
+   {
+    "name": "salt",
+    "unit": "pinch",
+    "group": null,
+    "display": "1 pinch salt",
+    "optional": false,
+    "quantity": 1,
+    "preparation_note": null
+   },
+   {
+    "name": "water",
+    "unit": "tbsp",
+    "group": null,
+    "display": "2 tbsp water",
+    "optional": false,
+    "quantity": 2,
+    "preparation_note": null
+   }
+  ],
+  "steps": [
+   {
+    "step": 1,
+    "instruction": "Toast the rice in a dry pan over medium heat for 8 minutes, stirring all the time, until it is pale gold and smells like popcorn. Tip it out to cool."
+   },
+   {
+    "step": 2,
+    "instruction": "Roast the peanuts in the same pan for 10 to 12 minutes, until the skins loosen and the nuts are lightly browned."
+   },
+   {
+    "step": 3,
+    "instruction": "Rub the peanuts in a cloth and blow or pick away the skins."
+   },
+   {
+    "step": 4,
+    "instruction": "Grind the cooled rice to a fine powder and sieve it, because any coarse bits will feel gritty."
+   },
+   {
+    "step": 5,
+    "instruction": "Grind the peanuts with the sugar and salt until oily and clumping. Work in the rice powder, then sprinkle on just enough of the water to make a mixture that holds when squeezed."
+   },
+   {
+    "step": 6,
+    "instruction": "Press firmly into a lined 20 cm tin, to a depth of about 2 cm. Leave for 30 minutes to set."
+   },
+   {
+    "step": 7,
+    "instruction": "Cut into small diamonds and store in an airtight tin for up to 4 days."
+   }
+  ],
+  "allergen_tags": [],
+  "category": "Dessert",
+  "summary": "Peanut-rice fudge.",
+  "brief_description": null,
+  "safety_notes": null,
+  "calories": null,
+  "protein": null,
+  "carbs": null,
+  "fats": null,
+  "updated_at": "2026-12-29T21:00:06.731814+00:00"
+ },
+ "kittley-torborgee-liberia": {
+  "id": "b51d8f04-e344-4b46-a8b0-b9e98a839871",
+  "noindex": true,
+  "servings": 8,
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 25,
+  "passive_time_minutes": null,
+  "ingredients": [
+   {
+    "name": "cassava flour",
+    "unit": "g",
+    "group": null,
+    "display": "300 g cassava flour",
+    "optional": false,
+    "quantity": 300,
+    "preparation_note": null
+   },
+   {
+    "name": "sesame seeds",
+    "unit": "g",
+    "group": null,
+    "display": "80 g sesame seeds",
+    "optional": false,
+    "quantity": 80,
+    "preparation_note": null
+   },
+   {
+    "name": "sugar",
+    "unit": "g",
+    "group": null,
+    "display": "100 g sugar",
+    "optional": false,
+    "quantity": 100,
+    "preparation_note": null
+   },
+   {
+    "name": "butter",
+    "unit": "g",
+    "group": null,
+    "display": "120 g butter, softened",
+    "optional": false,
+    "quantity": 120,
+    "preparation_note": "softened"
+   },
+   {
+    "name": "salt",
+    "unit": "tsp",
+    "group": null,
+    "display": "0.25 tsp salt",
+    "optional": false,
+    "quantity": 0.25,
+    "preparation_note": null
+   },
+   {
+    "name": "water",
+    "unit": "ml",
+    "group": null,
+    "display": "110 ml water",
+    "optional": false,
+    "quantity": 110,
+    "preparation_note": null
+   }
+  ],
+  "steps": [
+   {
+    "step": 1,
+    "instruction": "Heat the oven to 180°C and line a baking tray with paper."
+   },
+   {
+    "step": 2,
+    "instruction": "Toast the sesame seeds in a dry frying pan over medium heat for about 4 minutes. Shake the pan often and tip them out as soon as they turn pale gold."
+   },
+   {
+    "step": 3,
+    "instruction": "Pound or grind half of the seeds to a coarse meal. Leave the others whole for crunch."
+   },
+   {
+    "step": 4,
+    "instruction": "Beat the butter and sugar for 2 minutes, until creamy. Mix in all the sesame, the cassava flour and the salt."
+   },
+   {
+    "step": 5,
+    "instruction": "Add the water gradually until the dough holds when squeezed. Cassava flour has no gluten, so it will feel crumbly rather than stretchy."
+   },
+   {
+    "step": 6,
+    "instruction": "Press into 16 small cakes, about 1 cm thick, and smooth any cracks with a damp finger."
+   },
+   {
+    "step": 7,
+    "instruction": "Bake for 20 minutes, until firm and lightly coloured underneath. Cool on the tray, because they are fragile while hot."
+   }
+  ],
+  "allergen_tags": [],
+  "category": "Dessert",
+  "summary": "Sesame-cassava cakes.",
+  "brief_description": null,
+  "safety_notes": null,
+  "calories": null,
+  "protein": null,
+  "carbs": null,
+  "fats": null,
+  "updated_at": "2026-12-29T21:00:07.979627+00:00"
+ },
+ "torborgee-liberia": {
+  "id": "9b717b50-b5f4-4c23-9a6b-1c8d8fd7b21a",
+  "noindex": true,
+  "servings": 4,
+  "prep_time_minutes": 25,
+  "cook_time_minutes": 100,
+  "passive_time_minutes": null,
+  "ingredients": [
+   {
+    "name": "stewing beef",
+    "unit": "g",
+    "group": null,
+    "display": "400 g stewing beef, cubed",
+    "optional": false,
+    "quantity": 400,
+    "preparation_note": "cubed"
+   },
+   {
+    "name": "cassava leaves",
+    "unit": "g",
+    "group": null,
+    "display": "500 g cassava leaves, finely ground",
+    "optional": false,
+    "quantity": 500,
+    "preparation_note": "finely ground"
+   },
+   {
+    "name": "palm oil",
+    "unit": "tbsp",
+    "group": null,
+    "display": "5 tbsp palm oil",
+    "optional": false,
+    "quantity": 5,
+    "preparation_note": null
+   },
+   {
+    "name": "onion",
+    "unit": null,
+    "group": null,
+    "display": "1 onion, chopped",
+    "optional": false,
+    "quantity": 1,
+    "preparation_note": "chopped"
+   },
+   {
+    "name": "hot chillies",
+    "unit": null,
+    "group": null,
+    "display": "2 hot chillies, pounded",
+    "optional": false,
+    "quantity": 2,
+    "preparation_note": "pounded"
+   },
+   {
+    "name": "bicarbonate of soda",
+    "unit": "tsp",
+    "group": null,
+    "display": "0.25 tsp bicarbonate of soda",
+    "optional": false,
+    "quantity": 0.25,
+    "preparation_note": null
+   },
+   {
+    "name": "salt",
+    "unit": "tsp",
+    "group": null,
+    "display": "1 tsp salt",
+    "optional": false,
+    "quantity": 1,
+    "preparation_note": null
+   },
+   {
+    "name": "water",
+    "unit": "litres",
+    "group": null,
+    "display": "2 litres water",
+    "optional": false,
+    "quantity": 2,
+    "preparation_note": null
+   }
+  ],
+  "steps": [
+   {
+    "step": 1,
+    "instruction": "Boil the cassava leaves in 1.4 litres of the water for 1 hour with the lid off. Strain through a sieve, press out the liquid and discard it."
+   },
+   {
+    "step": 2,
+    "instruction": "While the leaves boil, brown the beef in 2 tablespoons of the palm oil for 10 minutes over fairly high heat."
+   },
+   {
+    "step": 3,
+    "instruction": "Add the onion, chillies and salt to the beef and fry for 5 minutes. Pour in the last 600 ml of water and simmer, covered, for 45 minutes."
+   },
+   {
+    "step": 4,
+    "instruction": "Stir the bicarbonate of soda into the beef. It stands in for the country soda used in Liberia, and it will fizz briefly."
+   },
+   {
+    "step": 5,
+    "instruction": "Mix in the boiled leaves and the remaining palm oil."
+   },
+   {
+    "step": 6,
+    "instruction": "Cook on low for 40 minutes, stirring often. Add a splash of water if it catches before the beef is tender."
+   },
+   {
+    "step": 7,
+    "instruction": "Serve when the stew is dark, soft and slick with oil, alongside fufu or rice."
+   }
+  ],
+  "allergen_tags": [],
+  "category": "Stew",
+  "summary": "Beef and cassava-leaf stew.",
+  "brief_description": null,
+  "safety_notes": null,
+  "calories": null,
+  "protein": null,
+  "carbs": null,
+  "fats": null,
+  "updated_at": "2026-12-29T21:00:08.794355+00:00"
+ },
+ "benachin-meat-senegal": {
+  "id": "d3ab5ca0-7503-4434-a066-a4b9a6b2d1a8",
+  "noindex": true,
+  "servings": 4,
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 100,
+  "passive_time_minutes": null,
+  "ingredients": [
+   {
+    "name": "stewing lamb or beef",
+    "unit": "g",
+    "group": null,
+    "display": "600 g stewing lamb or beef, cubed",
+    "optional": false,
+    "quantity": 600,
+    "preparation_note": "cubed"
+   },
+   {
+    "name": "palm oil",
+    "unit": "ml",
+    "group": null,
+    "display": "70 ml palm oil",
+    "optional": false,
+    "quantity": 70,
+    "preparation_note": null
+   },
+   {
+    "name": "onions",
+    "unit": null,
+    "group": null,
+    "display": "2 onions, chopped",
+    "optional": false,
+    "quantity": 2,
+    "preparation_note": "chopped"
+   },
+   {
+    "name": "garlic",
+    "unit": "cloves",
+    "group": null,
+    "display": "4 cloves garlic, crushed",
+    "optional": false,
+    "quantity": 4,
+    "preparation_note": "crushed"
+   },
+   {
+    "name": "tomato paste",
+    "unit": "g",
+    "group": null,
+    "display": "80 g tomato paste",
+    "optional": false,
+    "quantity": 80,
+    "preparation_note": null
+   },
+   {
+    "name": "dried fish",
+    "unit": "g",
+    "group": null,
+    "display": "60 g dried fish, rinsed and boned",
+    "optional": false,
+    "quantity": 60,
+    "preparation_note": "rinsed and boned"
+   },
+   {
+    "name": "fermented sea snail",
+    "unit": "g",
+    "group": null,
+    "display": "20 g fermented sea snail (yeet), rinsed",
+    "optional": false,
+    "quantity": 20,
+    "preparation_note": "rinsed"
+   },
+   {
+    "name": "salt",
+    "unit": "tsp",
+    "group": null,
+    "display": "1 tsp salt",
+    "optional": false,
+    "quantity": 1,
+    "preparation_note": null
+   },
+   {
+    "name": "water",
+    "unit": "litres",
+    "group": null,
+    "display": "1.4 litres water",
+    "optional": false,
+    "quantity": 1.4,
+    "preparation_note": null
+   },
+   {
+    "name": "sweet cassava",
+    "unit": "g",
+    "group": null,
+    "display": "300 g sweet cassava, peeled, cored and cut into chunks",
+    "optional": false,
+    "quantity": 300,
+    "preparation_note": "peeled, cored and cut into chunks"
+   },
+   {
+    "name": "carrots",
+    "unit": null,
+    "group": null,
+    "display": "2 carrots, halved",
+    "optional": false,
+    "quantity": 2,
+    "preparation_note": "halved"
+   },
+   {
+    "name": "small eggplant",
+    "unit": null,
+    "group": null,
+    "display": "1 small eggplant, quartered (about 250 g)",
+    "optional": false,
+    "quantity": 1,
+    "preparation_note": "quartered (about 250 g)"
+   },
+   {
+    "name": "scotch bonnet",
+    "unit": null,
+    "group": null,
+    "display": "1 scotch bonnet, left whole",
+    "optional": false,
+    "quantity": 1,
+    "preparation_note": "left whole"
+   },
+   {
+    "name": "tamarind paste",
+    "unit": "tbsp",
+    "group": null,
+    "display": "1 tbsp tamarind paste",
+    "optional": false,
+    "quantity": 1,
+    "preparation_note": null
+   },
+   {
+    "name": "broken rice",
+    "unit": "g",
+    "group": null,
+    "display": "350 g broken rice, rinsed",
+    "optional": false,
+    "quantity": 350,
+    "preparation_note": "rinsed"
+   }
+  ],
+  "steps": [
+   {
+    "step": 1,
+    "instruction": "Heat the palm oil in a large, heavy pot. Brown the lamb or beef on all sides for 10 minutes."
+   },
+   {
+    "step": 2,
+    "instruction": "Add the onions and garlic and cook for 5 minutes. Stir in the tomato paste and fry for 5 minutes, until it darkens."
+   },
+   {
+    "step": 3,
+    "instruction": "Add the dried fish, fermented sea snail, salt and water. Cover and simmer for 40 minutes, until the meat is almost tender."
+   },
+   {
+    "step": 4,
+    "instruction": "Meanwhile, boil the cassava in its own pan of water for 10 minutes. Drain and discard that water."
+   },
+   {
+    "step": 5,
+    "instruction": "Put the cassava, carrots, eggplant, scotch bonnet and tamarind in the stew. Cook for 15 minutes, then lift out the vegetables once they are soft and keep them warm."
+   },
+   {
+    "step": 6,
+    "instruction": "Measure the broth left in the pot. You need about 700 ml, so top up with water or boil it down. Tip in the broken rice."
+   },
+   {
+    "step": 7,
+    "instruction": "Cover tightly and cook on very low heat for 20 to 25 minutes, stirring once, until dry and tender. A brown crust underneath is prized."
+   },
+   {
+    "step": 8,
+    "instruction": "Heap the rice and meat on a platter and lay the vegetables over the top."
+   }
+  ],
+  "allergen_tags": [
+   "shellfish",
+   "fish"
+  ],
+  "category": "Main Course",
+  "summary": "Landward version of thiéboudienne using meat from the interior — adapted for Senegal's Sahel communities.",
+  "brief_description": null,
+  "calories": null,
+  "protein": null,
+  "carbs": null,
+  "fats": null,
+  "updated_at": "2026-12-29T21:00:09.576453+00:00",
+  "safety_notes": null
  }
 }

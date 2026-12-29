@@ -197,6 +197,7 @@ export const COUNTRIES = [
     name: "United States",
     aliases: ["USA", "Usa", "US", "Us", "United States of America"],
   },
+  { slug: "barbados", name: "Barbados", aliases: ["BB", "Bb"] },
   { slug: "venezuela", name: "Venezuela", aliases: ["VE", "Ve"] },
   { slug: "vietnam", name: "Vietnam", aliases: ["VN", "Vn"] },
 ];

@@ -1239,17 +1239,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/benachin-fish-senegal</loc>
-    <lastmod>2026-12-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1200&amp;q=85&amp;auto=format&amp;fit=crop&amp;dish=benachin-fish-senegal</image:loc>
-      <image:title>Benachin (Fish)</image:title>
-      <image:caption>Benachin (Fish) — Senegal — Landward version of thiéboudienne using meat from the interior — adapted for Senegal&apos;s Sahel communities.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/benachin-gambia</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
@@ -1258,6 +1247,17 @@
       <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/6/60/Fumage_des_poissons_sur_la_c%C3%B4te_s%C3%A9n%C3%A9galaise_%28Ifremer_00562-67449_-_42252%29.jpg/1280px-Fumage_des_poissons_sur_la_c%C3%B4te_s%C3%A9n%C3%A9galaise_%28Ifremer_00562-67449_-_42252%29.jpg</image:loc>
       <image:title>Benachin</image:title>
       <image:caption>Benachin — Gambia — Gambian one-pot rice with fish, vegetables, and tomato sauce - the country&apos;s national lunch dish.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://www.ladhaquest.com/recipe/benachin-meat-senegal</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/commons/benachin-meat-senegal.jpg</image:loc>
+      <image:title>Benachin with Meat</image:title>
+      <image:caption>Benachin with Meat — Senegal — Senegalese one-pot rice with lamb or beef, vegetables and a little dried fish for depth.</image:caption>
     </image:image>
   </url>
   <url>
@@ -3134,17 +3134,6 @@
       <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/fixed/combo-south-sudan.jpg</image:loc>
       <image:title>Combo</image:title>
       <image:caption>Combo — South Sudan — Green-leaf peanut stew.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/conkies-ghana</loc>
-    <lastmod>2026-12-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/relevance/conkies-ghana.jpg</image:loc>
-      <image:title>Conkies</image:title>
-      <image:caption>Conkies — Ghana — Sweet cornmeal, pumpkin and coconut parcels steamed in banana leaf, best known from Barbados.</image:caption>
     </image:image>
   </url>
   <url>
@@ -5993,17 +5982,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/kafteji-alexandrian-style</loc>
-    <lastmod>2026-12-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/commons/kafteji-alexandrian-style.jpg</image:loc>
-      <image:title>Kafteji Alexandrian Style</image:title>
-      <image:caption>Kafteji Alexandrian Style — Egypt — Fried eggplants, peppers, tomatoes, and potatoes coarsely chopped together and topped with fried eggs.</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://www.ladhaquest.com/recipe/kafteji-tunisia</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
@@ -6114,15 +6092,10 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/kanya-chad</loc>
+    <loc>https://www.ladhaquest.com/recipe/kanya-sierra-leone</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/fixed/kanya-chad.jpg</image:loc>
-      <image:title>Kanya</image:title>
-      <image:caption>Kanya — Chad — Peanut-rice fudge.</image:caption>
-    </image:image>
   </url>
   <url>
     <loc>https://www.ladhaquest.com/recipe/kanyanga-democratic-republic-of-the-congo</loc>
@@ -6571,14 +6544,14 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/kittelly-liberia</loc>
+    <loc>https://www.ladhaquest.com/recipe/kittley-torborgee-liberia</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/fixed/kittelly-liberia.jpg</image:loc>
-      <image:title>Kittelly</image:title>
-      <image:caption>Kittelly — Liberia — Sesame-cassava cakes.</image:caption>
+      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/commons/kittley-torborgee-liberia.jpg</image:loc>
+      <image:title>Kittley Torborgee</image:title>
+      <image:caption>Kittley Torborgee — Liberia — Liberian stew of small bitter eggplants (kittley), meat and smoked fish in red palm oil, finished with soda.</image:caption>
     </image:image>
   </url>
   <url>
@@ -8020,14 +7993,14 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/matapa-guinea-bissau</loc>
+    <loc>https://www.ladhaquest.com/recipe/matapa-mozambique</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/relevance/matapa-guinea-bissau.jpg</image:loc>
+      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/commons/matapa-mozambique.jpg</image:loc>
       <image:title>Matapa</image:title>
-      <image:caption>Matapa — Guinea-Bissau — Cassava leaves in coconut milk with clams or shrimp — a dish that crosses from Mozambique to Guinea-Bissau.</image:caption>
+      <image:caption>Matapa — Mozambique — Mozambican cassava leaves simmered with ground peanuts and coconut milk, finished here with prawns.</image:caption>
     </image:image>
   </url>
   <url>
@@ -13178,14 +13151,14 @@
     </image:image>
   </url>
   <url>
-    <loc>https://www.ladhaquest.com/recipe/torbojee-liberia</loc>
+    <loc>https://www.ladhaquest.com/recipe/torborgee-liberia</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <image:image>
-      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/fixed/torbojee-liberia.jpg</image:loc>
-      <image:title>Torbojee</image:title>
-      <image:caption>Torbojee — Liberia — Beef and cassava-leaf stew.</image:caption>
+      <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/commons/torborgee-liberia.jpg</image:loc>
+      <image:title>Torborgee</image:title>
+      <image:caption>Torborgee — Liberia — Liberian torborgee made with cassava leaves and beef in palm oil, with soda stirred in at the end.</image:caption>
     </image:image>
   </url>
   <url>
@@ -13324,17 +13297,6 @@
       <image:loc>https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/recipe-images/sahel-gap/tuwo-shinkafa-niger.jpg</image:loc>
       <image:title>Tuwo Shinkafa</image:title>
       <image:caption>Tuwo Shinkafa — Niger — Dense pounded-rice balls served with stew.</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://www.ladhaquest.com/recipe/tzatziki</loc>
-    <lastmod>2026-12-29</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/5/53/Tzatziki_IMGP1411.jpg/1280px-Tzatziki_IMGP1411.jpg</image:loc>
-      <image:title>Tzatziki</image:title>
-      <image:caption>Tzatziki — Egypt — Cooling yogurt and cucumber dip infused with garlic, olive oil, and mint.</image:caption>
     </image:image>
   </url>
   <url>

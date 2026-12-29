@@ -299,7 +299,7 @@ async function fetchAfricanRecipes() {
   while (true) {
     const res = await fetch(
       // Native/local names live on dishes — embed so prerender titles + schema get alternateName.
-      `${url}/rest/v1/recipes?select=${INITIAL_RECIPE_COLUMNS.join(",")},${INITIAL_RECIPE_JOINS}&or=(is_african.eq.true,continent.eq.Africa)&slug=not.is.null&status=eq.published&order=slug.asc&offset=${from}&limit=${pageSize}`,
+      `${url}/rest/v1/recipes?select=${INITIAL_RECIPE_COLUMNS.join(",")},${INITIAL_RECIPE_JOINS}&or=(is_african.eq.true,continent.eq.Africa,noindex.eq.true)&slug=not.is.null&status=eq.published&order=slug.asc&offset=${from}&limit=${pageSize}`,
       {
         headers: {
           apikey: key,
@@ -315,7 +315,9 @@ async function fetchAfricanRecipes() {
     if (batch.length < pageSize) break;
     from += pageSize;
   }
-  return rows;
+  // A renamed recipe's old row must not overwrite the page at the new address.
+  const slugs = new Set(rows.map((r) => r.slug));
+  return rows.filter((r) => canonicalRecipeSlug(r.slug) === r.slug || !slugs.has(canonicalRecipeSlug(r.slug)));
 }
 
 /** Map recipe_id → { average, count } from real community ratings only. */

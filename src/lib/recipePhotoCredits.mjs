@@ -3,6 +3,10 @@
  * to be shown with the photo. Files live in recipe-images/commons/ and were resized for the web.
  */
 const CREDITS = {
+  "benachin-meat-senegal": {"author":"Oxeane","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Tiep_(beef).jpg"},
+  "torborgee-liberia": {"author":"blk24ga","license":"CC BY 3.0","licenseUrl":"https://creativecommons.org/licenses/by/3.0/","source":"https://commons.wikimedia.org/wiki/File:Cassave_leaf_and_Fried_Plantains_-_panoramio.jpg"},
+  "matapa-mozambique": {"author":"PrestigiousSwazi","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Matapa.jpg"},
+  "kittley-torborgee-liberia": {"author":"Foundation Digital Schools Liberia","license":"CC0","licenseUrl":"https://creativecommons.org/publicdomain/zero/1.0/","source":"https://commons.wikimedia.org/wiki/File:Liberian_Cuisine-Torborgee.jpg"},
   "baklawa": {"author":"Slothtysloth","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Algerian_Baklawa.jpg"},
   "berkoukes-m-hammer": {"author":"Indif","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0/","source":"https://commons.wikimedia.org/wiki/File:Berkoukes.jpg"},
   "bourek": {"author":"Slothtysloth","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Bourekalgerien.jpg"},

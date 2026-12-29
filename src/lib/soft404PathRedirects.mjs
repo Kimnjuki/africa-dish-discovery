@@ -1144,9 +1144,8 @@ export const SOFT404_PATH_REDIRECTS = [
   ["/dish/malewa-uganda", "/recipe/malewa-smoked-bamboo-uganda"],
   ["/story/malewa-uganda", "/recipe/malewa-smoked-bamboo-uganda"],
   ["/recipe/malewa-uganda", "/recipe/malewa-smoked-bamboo-uganda"],
-  ["/dish/matapa-mozambique", "/recipe/matata-mozambique"],
-  ["/story/matapa-mozambique", "/recipe/matata-mozambique"],
-  ["/recipe/matapa-mozambique", "/recipe/matata-mozambique"],
+  ["/dish/matapa-mozambique", "/recipe/matapa-mozambique"],
+  ["/story/matapa-mozambique", "/recipe/matapa-mozambique"],
   ["/dish/matoke-ugandan-banana-stew-uganda", "/recipe/matoke-banana-stew-uganda"],
   ["/story/matoke-ugandan-banana-stew-uganda", "/recipe/matoke-banana-stew-uganda"],
   ["/recipe/matoke-ugandan-banana-stew-uganda", "/recipe/matoke-banana-stew-uganda"],
@@ -1416,6 +1415,19 @@ export const SOFT404_PATH_REDIRECTS = [
   ["/story/samak-singari-egypt-mina", "/recipe/samak-singari"],
   ["/dish/zaatar-cured-salmon-with-tzatziki-and-salmon-roe-egypt-mina", "/recipe/zaatar-cured-salmon"],
   ["/story/zaatar-cured-salmon-with-tzatziki-and-salmon-roe-egypt-mina", "/recipe/zaatar-cured-salmon"],
+  // Recipes moved to the right country or name (see EXTRA_RECIPE_ALIAS_PAIRS).
+  ["/dish/kanya-chad", "/recipe/kanya-sierra-leone"],
+  ["/story/kanya-chad", "/recipe/kanya-sierra-leone"],
+  ["/dish/kittelly-liberia", "/recipe/kittley-torborgee-liberia"],
+  ["/story/kittelly-liberia", "/recipe/kittley-torborgee-liberia"],
+  ["/dish/torbojee-liberia", "/recipe/torborgee-liberia"],
+  ["/story/torbojee-liberia", "/recipe/torborgee-liberia"],
+  ["/dish/benachin-fish-senegal", "/recipe/benachin-meat-senegal"],
+  ["/story/benachin-fish-senegal", "/recipe/benachin-meat-senegal"],
+  ["/dish/matapa-guinea-bissau", "/recipe/matapa-mozambique"],
+  ["/story/matapa-guinea-bissau", "/recipe/matapa-mozambique"],
+  ["/dish/kafteji-alexandrian-style", "/recipe/kafteji-tunisia"],
+  ["/story/kafteji-alexandrian-style", "/recipe/kafteji-tunisia"],
 ];
 
 /**

@@ -766,27 +766,6 @@ serves 6 | prep 20 | cook 115 | rest 600 | category Stew
 7. Serve with rice once the stew is thick and brick red.
 note: Never cook dried kidney beans from raw in a slow cooker, because it does not get hot enough to make them safe.
 
-# matapa-guinea-bissau
-serves 4 | prep 20 | cook 75 | category Stew
-- 600 g cassava leaves, finely pounded
-- 400 ml coconut milk
-- 300 g raw shrimp, peeled and deveined
-- 1 onion, chopped
-- 3 cloves garlic, crushed
-- 1 scotch bonnet chilli, whole
-- 0.5 tsp salt
-- 1 vegetable stock cube
-- 3 tbsp red palm oil
-- 1.5 litres water
-1. Bring the water to a rolling boil. Add the cassava leaves and cook without a lid for 45 minutes, until they lose their raw, grassy smell.
-2. Drain through a fine sieve and discard the liquid.
-3. Melt the palm oil in a clean pot over medium heat. Fry the onion for 5 minutes and the garlic for 1 minute.
-4. Add the leaves, coconut milk, vegetable stock cube, salt and whole scotch bonnet. Stir until the cube breaks down.
-5. Simmer over low heat for 15 to 18 minutes, stirring often, until creamy and dark green.
-6. Stir in the shrimp and cook for 4 to 5 minutes, just until pink and firm. Adding them late keeps them from toughening.
-7. Lift out the scotch bonnet and serve with rice.
-note: Cassava leaves are poisonous raw. Pound them finely and boil them uncovered for the full 45 minutes.
-
 # molho-de-palmares-guinea-bissau
 serves 6 | prep 10 | cook 25 | category Sauce
 - 100 ml red palm oil

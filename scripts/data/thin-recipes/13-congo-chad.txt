@@ -347,23 +347,6 @@ serves 6 | prep 15 | cook 20 | rest 60
 7. Break one open to check there is no wet batter in the centre. The sugar in banana browns quickly, so turn the heat down if needed.
 8. Drain on paper and eat warm.
 
-# kittelly-liberia
-serves 8 | prep 20 | cook 25 | category Dessert
-- 300 g cassava flour
-- 80 g sesame seeds
-- 100 g sugar
-- 120 g butter, softened
-- 0.25 tsp salt
-- 110 ml water
-1. Heat the oven to 180°C and line a baking tray with paper.
-2. Toast the sesame seeds in a dry frying pan over medium heat for about 4 minutes. Shake the pan often and tip them out as soon as they turn pale gold.
-3. Pound or grind half of the seeds to a coarse meal. Leave the others whole for crunch.
-4. Beat the butter and sugar for 2 minutes, until creamy. Mix in all the sesame, the cassava flour and the salt.
-5. Add the water gradually until the dough holds when squeezed. Cassava flour has no gluten, so it will feel crumbly rather than stretchy.
-6. Press into 16 small cakes, about 1 cm thick, and smooth any cracks with a damp finger.
-7. Bake for 20 minutes, until firm and lightly coloured underneath. Cool on the tray, because they are fragile while hot.
-note: Use shop-bought cassava flour sold for cooking. Do not make it from untreated raw cassava.
-
 # liboke-de-poisson-liberia
 serves 4 | prep 25 | cook 35 | category Main Course
 - 1 whole white fish, such as snapper or tilapia (about 1.2 kg), scaled and gutted
@@ -420,25 +403,6 @@ serves 4 | prep 15 | cook 100
 5. Add the whole Scotch bonnet, country pepper, thyme, salt and crumbled beef stock cube.
 6. Cook for a further 40 minutes, until the goat is soft enough to cut with a spoon.
 7. Taste a small spoonful before adding more salt, as the heat builds. Fish out the Scotch bonnet and serve steaming with cassava bread or rice.
-
-# torbojee-liberia
-serves 4 | prep 25 | cook 100
-- 400 g stewing beef, cubed
-- 500 g cassava leaves, finely ground
-- 5 tbsp palm oil
-- 1 onion, chopped
-- 2 hot chillies, pounded
-- 0.25 tsp bicarbonate of soda
-- 1 tsp salt
-- 2 litres water
-1. Boil the cassava leaves in 1.4 litres of the water for 1 hour with the lid off. Strain through a sieve, press out the liquid and discard it.
-2. While the leaves boil, brown the beef in 2 tablespoons of the palm oil for 10 minutes over fairly high heat.
-3. Add the onion, chillies and salt to the beef and fry for 5 minutes. Pour in the last 600 ml of water and simmer, covered, for 45 minutes.
-4. Stir the bicarbonate of soda into the beef. It stands in for the country soda used in Liberia, and it will fizz briefly.
-5. Mix in the boiled leaves and the remaining palm oil.
-6. Cook on low for 40 minutes, stirring often. Add a splash of water if it catches before the beef is tender.
-7. Serve when the stew is dark, soft and slick with oil, alongside fufu or rice.
-note: Cassava leaves are unsafe raw or lightly cooked. Give them the full hour of boiling and never use the first water.
 
 # ggobe-uganda
 serves 4 | prep 15 | cook 75 | rest 240 | category Stew

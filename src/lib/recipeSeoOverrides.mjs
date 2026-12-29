@@ -637,10 +637,10 @@ export const RECIPE_SEO_OVERRIDES = {
     description:
       "Sudanese kajaik (كاجيك): dried Nile-fish stew with onion and tomato. How to rehydrate the fish, season the stew, and serve it with asida or kissra.",
   },
-  "kittelly-liberia": {
-    title: "Kittelly Recipe — Liberian Sesame Cassava Cakes",
+  "kittley-torborgee-liberia": {
+    title: "Kittley Torborgee Recipe | Liberian Bitter Eggplant Stew",
     description:
-      "Liberian kittelly: sesame and cassava cakes. Ingredients, shaping tips, and when families serve them.",
+      "How to make Liberian kittley torborgee: small bitter eggplants, beef and smoked fish in red palm oil, finished with soda. Ingredients and full method.",
   },
   "romazava-madagascar": {
     title: "Romazava Recipe — Malagasy Greens Broth",
@@ -712,10 +712,10 @@ export const RECIPE_SEO_OVERRIDES = {
     description:
       "Malawian mkhuto (mkhwani): beans with pumpkin leaves. Ingredients, simmer method, and nsima pairing.",
   },
-  "torbojee-liberia": {
-    title: "Torbojee Recipe — Liberian Cassava-Leaf Stew",
+  "torborgee-liberia": {
+    title: "Torborgee Recipe | Liberian Cassava-Leaf Stew",
     description:
-      "Liberian torbojee: beef and cassava-leaf stew. Ingredients, cook time, and how to serve with rice.",
+      "How to make Liberian torborgee with cassava leaves, beef and palm oil, and when to stir in the soda. Ingredients, cooking times and what to serve with it.",
   },
   "ingoho-luhya-chicken-kenya": {
     title: "Ingoho Recipe — Luhya Village Chicken Kenya",

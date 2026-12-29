@@ -5,7 +5,7 @@
     {
       "slug": "egypt",
       "name": "Egypt",
-      "count": 94
+      "count": 92
     },
     {
       "slug": "nigeria",
@@ -25,7 +25,7 @@
     {
       "slug": "ghana",
       "name": "Ghana",
-      "count": 46
+      "count": 45
     },
     {
       "slug": "kenya",
@@ -68,6 +68,11 @@
       "count": 24
     },
     {
+      "slug": "mozambique",
+      "name": "Mozambique",
+      "count": 24
+    },
+    {
       "slug": "cameroon",
       "name": "Cameroon",
       "count": 23
@@ -75,11 +80,6 @@
     {
       "slug": "malawi",
       "name": "Malawi",
-      "count": 23
-    },
-    {
-      "slug": "mozambique",
-      "name": "Mozambique",
       "count": 23
     },
     {
@@ -153,11 +153,6 @@
       "count": 18
     },
     {
-      "slug": "chad",
-      "name": "Chad",
-      "count": 17
-    },
-    {
       "slug": "namibia",
       "name": "Namibia",
       "count": 17
@@ -166,6 +161,11 @@
       "slug": "somalia",
       "name": "Somalia",
       "count": 17
+    },
+    {
+      "slug": "chad",
+      "name": "Chad",
+      "count": 16
     },
     {
       "slug": "guinea",
@@ -198,11 +198,6 @@
       "count": 15
     },
     {
-      "slug": "guinea-bissau",
-      "name": "Guinea-Bissau",
-      "count": 15
-    },
-    {
       "slug": "ivory-coast",
       "name": "Ivory Coast",
       "count": 15
@@ -220,6 +215,11 @@
     {
       "slug": "mauritania",
       "name": "Mauritania",
+      "count": 15
+    },
+    {
+      "slug": "sierra-leone",
+      "name": "Sierra Leone",
       "count": 15
     },
     {
@@ -248,6 +248,11 @@
       "count": 14
     },
     {
+      "slug": "guinea-bissau",
+      "name": "Guinea-Bissau",
+      "count": 14
+    },
+    {
       "slug": "mauritius",
       "name": "Mauritius",
       "count": 14
@@ -255,11 +260,6 @@
     {
       "slug": "seychelles",
       "name": "Seychelles",
-      "count": 14
-    },
-    {
-      "slug": "sierra-leone",
-      "name": "Sierra Leone",
       "count": 14
     },
     {

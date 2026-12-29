@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T20:26:15.434Z",
+  "generatedAt": "2026-12-29T21:22:46.987Z",
   "site": "https://www.ladhaquest.com",
   "submitInBing": "https://www.ladhaquest.com/sitemap.xml",
   "submitInGsc": "https://www.ladhaquest.com/sitemap.xml",
@@ -17,10 +17,10 @@
   "counts": {
     "pages": 88,
     "t36Collections": 3,
-    "recipes": 1304,
-    "recipeImages": 1271,
+    "recipes": 1301,
+    "recipeImages": 1267,
     "countries": 54,
     "blog": 12,
-    "totalUrls": 1458
+    "totalUrls": 1455
   }
 }

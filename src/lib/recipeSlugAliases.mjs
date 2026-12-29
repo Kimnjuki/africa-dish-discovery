@@ -298,6 +298,13 @@ export const NON_ASCII_ALIAS_PAIRS = [
 ];
 
 export const EXTRA_RECIPE_ALIAS_PAIRS = [
+  // Listed under the wrong country, or named after the wrong dish.
+  ["kanya-chad", "kanya-sierra-leone"],
+  ["kittelly-liberia", "kittley-torborgee-liberia"],
+  ["torbojee-liberia", "torborgee-liberia"],
+  ["benachin-fish-senegal", "benachin-meat-senegal"],
+  ["matapa-guinea-bissau", "matapa-mozambique"],
+  ["kafteji-alexandrian-style", "kafteji-tunisia"],
   ["ethiopian-injera", "injera"],
   // Country-suffixed duplicate of the indexable lemonade recipe (GSC alternate/canonical).
   ["algerian-lemonade-algeria", "algerian-lemonade"],
