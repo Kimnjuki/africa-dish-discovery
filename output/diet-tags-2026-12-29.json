@@ -5483,5 +5483,197 @@
     "halal"
    ]
   }
+ },
+ {
+  "id": "18238d41-134f-4cdf-b9a2-b32ea2beb457",
+  "slug": "asida-ya-durra-south-sudan",
+  "noindex": false,
+  "removed": {
+   "vegetarian": "2 Meat stew 2 cups Meat stew"
+  },
+  "before": {
+   "tags": [
+    "east-africa",
+    "south-sudan",
+    "african"
+   ],
+   "dietary_tags": [
+    "vegetarian",
+    "gluten-free"
+   ]
+  },
+  "after": {
+   "tags": [
+    "east-africa",
+    "south-sudan",
+    "african"
+   ],
+   "dietary_tags": [
+    "gluten-free"
+   ]
+  }
+ },
+ {
+  "id": "7b1fde31-7090-4569-98f0-4ffae512f047",
+  "slug": "foutou-de-banane-togo-togo",
+  "noindex": false,
+  "removed": {
+   "vegan": "1 Grilled fish 1 whole Grilled fish (Tchêkoun)"
+  },
+  "before": {
+   "tags": [
+    "vegan",
+    "staple"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "gluten-free",
+    "dairy-free"
+   ]
+  },
+  "after": {
+   "tags": [
+    "staple"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free"
+   ]
+  }
+ },
+ {
+  "id": "7be9342d-4902-46e7-8d62-e954d65c8cc6",
+  "slug": "ful-sudani-south-sudan",
+  "noindex": false,
+  "removed": {
+   "dairy-free": "Fresh cheese Fresh cheese (gibna) for serving"
+  },
+  "before": {
+   "tags": [
+    "South Sudan",
+    "East Africa",
+    "Beans",
+    "Breakfast"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegetarian"
+   ]
+  },
+  "after": {
+   "tags": [
+    "South Sudan",
+    "East Africa",
+    "Beans",
+    "Breakfast"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "halal",
+    "nut-free",
+    "vegetarian"
+   ]
+  }
+ },
+ {
+  "id": "b604eaaf-ea2f-428b-8012-c8b593a02372",
+  "slug": "akpeteshie-chicken-ghana",
+  "noindex": false,
+  "removed": {
+   "halal": "akpeteshie akpeteshie (palm wine gin)"
+  },
+  "before": {
+   "tags": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  },
+  "after": {
+   "tags": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "nut-free"
+   ]
+  }
+ },
+ {
+  "id": "c76af2c2-1e3e-4d9b-b7aa-59ecad8c3d56",
+  "slug": "fruta-pão-assada-sao-tome-and-principe",
+  "noindex": false,
+  "removed": {
+   "vegan": "as much as desired Fresh fish stew as much as desired Fresh fish stew"
+  },
+  "before": {
+   "tags": [
+    "vegan",
+    "staple"
+   ],
+   "dietary_tags": [
+    "vegan",
+    "gluten-free",
+    "dairy-free",
+    "halal",
+    "kosher"
+   ]
+  },
+  "after": {
+   "tags": [
+    "staple"
+   ],
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "halal",
+    "kosher"
+   ]
+  }
+ },
+ {
+  "id": "d21f1581-647d-48d4-8456-d267afe2843e",
+  "slug": "chakhchoukha-biskra-algeria",
+  "noindex": false,
+  "removed": {
+   "gluten-free": "rougag flatbreads rougag flatbreads"
+  },
+  "before": {
+   "tags": [
+    "algeria",
+    "chakhchoukha",
+    "lamb",
+    "flatbread",
+    "spicy",
+    "biskra",
+    "north-africa"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  },
+  "after": {
+   "tags": [
+    "algeria",
+    "chakhchoukha",
+    "lamb",
+    "flatbread",
+    "spicy",
+    "biskra",
+    "north-africa"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "halal",
+    "nut-free"
+   ]
+  }
  }
 ]

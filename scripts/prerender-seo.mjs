@@ -46,6 +46,7 @@ import { getCountryGuide } from "../src/data/countryGuides.mjs";
 import { collectAlternateNames } from "../src/lib/localDishNames.mjs";
 import {
   howToStepName,
+  recipeCategoryValue,
   recipeCuisineValues,
   recipeSchemaName,
   schemaAggregateRating,
@@ -529,7 +530,7 @@ function injectMeta(html, recipeRaw, rating = null, relatedRecipes = []) {
     description,
     image: images,
     recipeCuisine: recipeCuisineValues(recipe),
-    recipeCategory: recipe.category || "Main Course",
+    recipeCategory: recipeCategoryValue(recipe.category),
     recipeYield: `${recipe.servings || 4} servings`,
     ...(prepTime ? { prepTime } : {}),
     ...(cookTime ? { cookTime } : {}),

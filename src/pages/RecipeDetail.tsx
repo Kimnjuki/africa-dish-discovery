@@ -102,6 +102,7 @@ type RecipeRow = CookableRecipe & {
   local_names?: string[] | null;
   ethnic_group?: string | null;
   occasion_tags?: string[] | null;
+  diet_claims_verified?: boolean | null;
   dishes?: DishProvenance | DishProvenance[] | null;
   regions?: RegionJoin | RegionJoin[] | null;
 };
@@ -556,6 +557,9 @@ const RecipeDetail = () => {
             category: recipe.category,
             prep_time: prepMinutes(recipe),
             cook_time: cookMinutes(recipe),
+            prep_time_minutes: recipe.prep_time_minutes,
+            cook_time_minutes: recipe.cook_time_minutes,
+            diet_claims_verified: recipe.diet_claims_verified,
             servings: recipe.servings,
             difficulty: recipe.difficulty,
             ingredients: recipe.ingredients,

@@ -7,6 +7,8 @@ export function buildRecipeKeywords(recipe: {
   tags?: unknown;
   dietary_tags?: unknown;
   ingredients?: unknown;
+  category?: string | null;
+  diet_claims_verified?: boolean | null;
   occasion_tags?: unknown;
   local_names?: unknown;
   original_name_native?: string | null;

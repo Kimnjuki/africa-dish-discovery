@@ -41,6 +41,12 @@ for (const [label, item] of fine) assert.equal(dietLabelConflict(label, { ingred
 const mafe = { name: "Mafe", tags: ["stew", "Vegan"], dietary_tags: ["vegetarian", "halal"], ingredients: [{ display: "beef, cubed" }] };
 assert.deepEqual(withoutWrongDietLabels(mafe.tags, mafe), ["stew"]);
 assert.doesNotMatch(buildRecipeKeywords(mafe), /vegan|vegetarian/);
-assert.match(buildRecipeKeywords(mafe), /halal/);
+assert.doesNotMatch(buildRecipeKeywords(mafe), /halal/, "unverified safety labels stay out");
+assert.match(buildRecipeKeywords({ ...mafe, diet_claims_verified: true }), /halal/);
 assert.ok(dietLabelConflict("vegetarian", { name: "Crab Sayadeya", ingredients: [] }), "the name counts too");
+const says = (label, line) => dietLabelConflict(label, { name: "x", ingredients: [{ display: line }] });
+assert.ok(says("gluten-free", "rougag flatbreads"));
+assert.equal(says("gluten-free", "4 pieces Kisra (sorghum flatbread)"), null);
+assert.equal(says("gluten-free", "1 roll kitchen twine"), null);
+assert.equal(says("vegan", "400ml heavy coconut milk (second extract, or cream)"), null);
 console.log("diet tag checks passed");

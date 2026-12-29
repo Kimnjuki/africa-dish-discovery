@@ -8,6 +8,7 @@ import { resolveRecipeTimes, toIsoDuration } from "@/lib/recipeSchemaTimes";
 import { buildRecipeVideoObject } from "@/lib/recipeSchemaVideo";
 import {
   howToStepName,
+  recipeCategoryValue,
   recipeCuisineValues,
   recipeSchemaName,
   schemaAggregateRating,
@@ -41,6 +42,7 @@ interface RecipeSchemaProps {
     prep_time_minutes?: number | null;
     cook_time?: number | null;
     cook_time_minutes?: number | null;
+    diet_claims_verified?: boolean | null;
     total_time_minutes?: number | null;
     servings?: number | null;
     difficulty?: string | null;
@@ -148,7 +150,7 @@ export const RecipeSchema = ({
         recipe.brief_description ||
         `Authentic ${recipe.country || "African"} recipe for ${resolvedName}`,
       recipeCuisine: recipeCuisineValues(recipe),
-      recipeCategory: recipe.category || "Main Course",
+      recipeCategory: recipeCategoryValue(recipe.category),
       keywords: buildRecipeKeywords(recipe),
       ...(alternateName.length ? { alternateName } : {}),
       recipeYield: `${recipe.servings || 4} servings`,

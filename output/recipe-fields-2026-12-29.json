@@ -1,0 +1,9059 @@
+[
+ {
+  "id": "003ffba6-8db2-4506-98f6-3e7a23451cb3",
+  "slug": "domoda-peanut-stew-gambia",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "01d91c0e-c5b6-4828-837f-71772540da7a",
+  "slug": "chebakia",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 439,
+   "protein": 7,
+   "carbs": 62,
+   "fats": 20
+  }
+ },
+ {
+  "id": "023cbb80-5d2d-4d5c-85d6-e7ff3271d52e",
+  "slug": "plantain-chips-gh",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Snack"
+  }
+ },
+ {
+  "id": "027fb112-faf0-41fe-be78-3cc86f51ce6b",
+  "slug": "moroccan-mint-tea",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 59,
+   "protein": 0,
+   "carbs": 15,
+   "fats": 0
+  }
+ },
+ {
+  "id": "03aca415-887e-4775-b5c9-f95f52c1a5dd",
+  "slug": "red-red-bean-stew",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "03e12447-2c71-4f05-9ce5-15241cf15ab8",
+  "slug": "rfalfouza-almond-orange-cake-morocco",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Dessert"
+  }
+ },
+ {
+  "id": "04a59e3e-1098-49aa-9df0-e69e6c32e8fc",
+  "slug": "kari-zourit-seychelles",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "04be5c16-c966-48c8-a1ae-d9186362ed3a",
+  "slug": "malewa-smoked-bamboo-uganda",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "058b087e-e5da-45ed-a5cd-838098e1bb01",
+  "slug": "tajine-el-hout-nouadhibou-mauritania",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "063d2469-e78f-4c69-890b-cd614aa91f74",
+  "slug": "puff-puff-cm",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Snack"
+  }
+ },
+ {
+  "id": "06a3bc2a-a6d0-47b0-9f8a-1284356669d6",
+  "slug": "liboke-ya-malangwa-republic-of-the-congo",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "06c34fbf-0761-476b-a8ba-395dbeb1efcc",
+  "slug": "miyan-kuka-baobab-soup-nigeria",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Soup"
+  }
+ },
+ {
+  "id": "06c7b757-0cb0-4da0-bf30-246e02e04303",
+  "slug": "kokonté-togo",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Side"
+  }
+ },
+ {
+  "id": "0870432d-d05f-4399-a71b-e3f08439e7bc",
+  "slug": "feuilles-de-manioc-gabon-gabon",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "08e2b331-b059-4d17-a1e4-769b0fa81715",
+  "slug": "puff-puff",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Snack"
+  }
+ },
+ {
+  "id": "08fefe51-d75f-463a-a5b9-08a8cd4ec360",
+  "slug": "mbika-republic-of-the-congo",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 670,
+   "protein": 46,
+   "carbs": 11,
+   "fats": 52
+  }
+ },
+ {
+  "id": "0a9717c6-3e13-4ca2-b676-dd7edc973f3c",
+  "slug": "pweza-wa-nazi-octopus-zanzibar",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "0bc531c7-9019-47c6-845b-9636a95454ee",
+  "slug": "mataba-comoros",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "0bcddc25-7bc7-4924-bdb9-558e7eb6d092",
+  "slug": "chapati",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Bread"
+  }
+ },
+ {
+  "id": "0c6a7fa8-7cc3-412e-8c9e-53e7426749fb",
+  "slug": "ambrevades-au-curry-comoros",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "0dcfa0db-3d80-4a37-a740-9006f82bd7fa",
+  "slug": "batbout",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 182,
+   "protein": 6,
+   "carbs": 38,
+   "fats": 1
+  }
+ },
+ {
+  "id": "0e3ffe09-b914-449b-9cef-95e269ef4860",
+  "slug": "ofe-oha-leaf-soup-nigeria",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Soup"
+  }
+ },
+ {
+  "id": "0f04fd62-5c82-4e51-8042-1e94611ccf3c",
+  "slug": "mahshi-cromb-cairo-egypt",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "0f08012c-95c0-4656-af79-db9441f6dc93",
+  "slug": "baghrir",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 292,
+   "protein": 6,
+   "carbs": 47,
+   "fats": 9
+  }
+ },
+ {
+  "id": "0f13efd5-798c-4c75-a41a-336c877c2b0a",
+  "slug": "sopa-de-pescado-bata-equatorial-guinea",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Soup"
+  }
+ },
+ {
+  "id": "0f19f460-e87c-4401-8954-4541a05c1e79",
+  "slug": "sauce-darachide-fon-benin",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "1049b6c7-aad1-46c6-9fc2-81e178aeae68",
+  "slug": "mlaoui-morocco",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 477,
+   "protein": 9,
+   "carbs": 62,
+   "fats": 21
+  }
+ },
+ {
+  "id": "10828fdf-13b8-4624-9093-0996712becfe",
+  "slug": "biriyani-ya-pwani-kenya-coast",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "109b46cf-022c-416c-b65a-b44345ea3c09",
+  "slug": "mbongo-tchobi-cameroon",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "11639987-0165-4e09-bd9a-772a47e4ae4a",
+  "slug": "waakye-shito-ghana",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "11746dc7-ee84-4976-b971-93687c119a1b",
+  "slug": "tchoutchouka-morocco",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 247,
+   "protein": 9,
+   "carbs": 17,
+   "fats": 17
+  }
+ },
+ {
+  "id": "11ffd627-2616-4033-ab56-2ea6cd918cbd",
+  "slug": "lahoh-djiboutien-djibouti",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Bread"
+  }
+ },
+ {
+  "id": "14a92e1d-707b-45d7-9fa1-b0799ad377d8",
+  "slug": "bobotie",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "1536361b-6bdc-4694-98d5-0c865273683c",
+  "slug": "salatat-aswad-sudan",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Salad"
+  }
+ },
+ {
+  "id": "158e4b2a-8320-46b7-a6b4-96204d543e0e",
+  "slug": "umm-ali-sudani-sudan",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Dessert"
+  }
+ },
+ {
+  "id": "16049916-5166-4b92-b4da-9aa691fe6881",
+  "slug": "superkanja",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Soup"
+  }
+ },
+ {
+  "id": "16266b41-b462-42e2-89e6-643be921d0ed",
+  "slug": "bamiya-bil-lahma-sudani-sudan",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "162d7719-ed08-48f2-8dff-35abb496ac4f",
+  "slug": "middle-eastern-waldorf",
+  "before": {
+   "ingredients": [
+    {
+     "name": "Bibb lettuce",
+     "unit": "head",
+     "group": null,
+     "display": "1 head Bibb lettuce",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "green apple",
+     "unit": "large",
+     "group": null,
+     "display": "1 large green apple",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "red grapes",
+     "unit": "cup",
+     "group": null,
+     "display": "1/4 cup red grapes",
+     "optional": false,
+     "quantity": 0.25,
+     "preparation_note": null
+    },
+    {
+     "name": "Greek yogurt",
+     "unit": "cup",
+     "group": null,
+     "display": "1/2 cup Greek yogurt",
+     "optional": false,
+     "quantity": 0.5,
+     "preparation_note": null
+    },
+    {
+     "name": "Smoked Dukkah",
+     "unit": "tablespoons",
+     "group": null,
+     "display": "2 tablespoons Smoked Dukkah",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    }
+   ]
+  },
+  "after": {
+   "ingredients": [
+    {
+     "name": "Bibb lettuce",
+     "unit": "head",
+     "group": null,
+     "display": "1 head Bibb lettuce",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "green apple",
+     "unit": "large",
+     "group": null,
+     "display": "1 large green apple",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "red grapes",
+     "unit": "cup",
+     "group": null,
+     "display": "1/4 cup red grapes",
+     "optional": false,
+     "quantity": 0.25,
+     "preparation_note": null
+    },
+    {
+     "name": "Greek yogurt",
+     "unit": "cup",
+     "group": null,
+     "display": "1/2 cup Greek yogurt",
+     "optional": false,
+     "quantity": 0.5,
+     "preparation_note": null
+    },
+    {
+     "name": "Smoked Dukkah",
+     "unit": "tablespoons",
+     "group": null,
+     "display": "2 tablespoons Smoked Dukkah",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    },
+    {
+     "name": "lettuce leaves",
+     "display": "lettuce leaves",
+     "quantity": null,
+     "unit": null,
+     "group": null,
+     "optional": false,
+     "preparation_note": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "179fd5c9-c8c4-4eab-ba24-5c602eda1bc9",
+  "slug": "xalwo-djibouti-djibouti",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Dessert"
+  }
+ },
+ {
+  "id": "185491d4-618a-474b-9c85-da030c9c7d00",
+  "slug": "hssoua",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 309,
+   "protein": 9,
+   "carbs": 41,
+   "fats": 13
+  }
+ },
+ {
+  "id": "19792ec2-be81-4a6b-9619-1595c21a3383",
+  "slug": "sugarcane-juice-with-ginger-lime-kenya",
+  "before": {
+   "ingredients": [
+    {
+     "name": "sugarcane stalks",
+     "unit": "large",
+     "group": null,
+     "display": "2 large sugarcane stalks (approx. 1.5 - 2 kg total)",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    },
+    {
+     "name": "fresh ginger root",
+     "unit": null,
+     "group": null,
+     "display": "50-70g fresh ginger root, peeled",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "limes",
+     "unit": null,
+     "group": null,
+     "display": "3-4 medium limes, juiced (approx. 60-80 ml)",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "chilled filtered water",
+     "unit": "ml",
+     "group": null,
+     "display": "500 ml chilled filtered water (optional, for dilution)",
+     "optional": true,
+     "quantity": 500,
+     "preparation_note": null
+    },
+    {
+     "name": "Ice cubes",
+     "unit": null,
+     "group": null,
+     "display": "Ice cubes, for serving",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "of sea salt",
+     "unit": null,
+     "group": null,
+     "display": "Pinch of sea salt (optional, to enhance flavor)",
+     "optional": true,
+     "quantity": null,
+     "preparation_note": null
+    }
+   ]
+  },
+  "after": {
+   "ingredients": [
+    {
+     "name": "sugarcane stalks",
+     "unit": "large",
+     "group": null,
+     "display": "2 large sugarcane stalks (approx. 1.5 - 2 kg total)",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    },
+    {
+     "name": "fresh ginger root",
+     "unit": null,
+     "group": null,
+     "display": "50-70g fresh ginger root, peeled",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "limes",
+     "unit": null,
+     "group": null,
+     "display": "3-4 medium limes, juiced (approx. 60-80 ml)",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "chilled filtered water",
+     "unit": "ml",
+     "group": null,
+     "display": "500 ml chilled filtered water (optional, for dilution)",
+     "optional": true,
+     "quantity": 500,
+     "preparation_note": null
+    },
+    {
+     "name": "Ice cubes",
+     "unit": null,
+     "group": null,
+     "display": "Ice cubes, for serving",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "sea salt",
+     "unit": null,
+     "group": null,
+     "display": "Pinch of sea salt (optional, to enhance flavor)",
+     "optional": true,
+     "quantity": null,
+     "preparation_note": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "19d11025-596f-4597-8394-49bb78bb44c9",
+  "slug": "fumbwa-drc",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "19edff11-bca8-475a-96d4-9bff9f5bd264",
+  "slug": "sambusa",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Snack"
+  }
+ },
+ {
+  "id": "1a49677d-70ab-42be-9a0f-9daf8fee2b40",
+  "slug": "moroccan-bocadillo-sandwiches-morocco",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 1018,
+   "protein": 37,
+   "carbs": 104,
+   "fats": 51
+  }
+ },
+ {
+  "id": "1a4d1abd-a382-462d-bee0-2dae68fc58c6",
+  "slug": "makrout-morocco",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 224,
+   "protein": 3,
+   "carbs": 33,
+   "fats": 9
+  }
+ },
+ {
+  "id": "1aaabd10-fd1e-4fcd-806d-c3b33bd3ae91",
+  "slug": "karkade-sudani-sudan",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Drink"
+  }
+ },
+ {
+  "id": "1c205e4e-f7fb-4758-98b3-9c0d3911c0ac",
+  "slug": "moroccan-avocado-juice-morocco",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 522,
+   "protein": 14,
+   "carbs": 42,
+   "fats": 36
+  }
+ },
+ {
+  "id": "1d1ec44c-c57e-4a5f-bec5-6a2559b19771",
+  "slug": "poulet-à-la-vanille-comorien-comoros",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "1d55ae32-2626-4d17-bbb3-78b96bb4e745",
+  "slug": "brochettes-morocco",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 462,
+   "protein": 27,
+   "carbs": 4,
+   "fats": 38
+  }
+ },
+ {
+  "id": "1dd0edc1-69f0-47fb-98e5-a7d81166abd5",
+  "slug": "ndizi-kaanga-tanzania",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 348,
+   "protein": 2,
+   "carbs": 58,
+   "fats": 15
+  }
+ },
+ {
+  "id": "1e245328-949a-4f03-81bd-db8fd5864b96",
+  "slug": "lamb-prunes-almonds-tagine-morocco",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 693,
+   "protein": 34,
+   "carbs": 49,
+   "fats": 42
+  }
+ },
+ {
+  "id": "1ec96959-2922-46bd-a6e4-258072a2b35b",
+  "slug": "githeri-kenya",
+  "before": {
+   "ingredients": [
+    {
+     "name": "maize (boiled)"
+    },
+    {
+     "name": "beans (boiled)"
+    },
+    {
+     "name": "onions"
+    },
+    {
+     "name": "tomatoes"
+    },
+    {
+     "name": "carrots"
+    },
+    {
+     "name": "curry powder"
+    },
+    {
+     "name": "oil"
+    },
+    {
+     "name": "salt"
+    }
+   ],
+   "category": null
+  },
+  "after": {
+   "ingredients": [
+    {
+     "name": "maize (boiled)"
+    },
+    {
+     "name": "beans (boiled)"
+    },
+    {
+     "name": "onions"
+    },
+    {
+     "name": "tomatoes"
+    },
+    {
+     "name": "carrots"
+    },
+    {
+     "name": "curry powder"
+    },
+    {
+     "name": "oil"
+    },
+    {
+     "name": "salt"
+    },
+    {
+     "name": "potatoes",
+     "display": "potatoes, quartered",
+     "quantity": null,
+     "unit": null,
+     "group": null,
+     "optional": false,
+     "preparation_note": null
+    }
+   ],
+   "category": "Main"
+  }
+ },
+ {
+  "id": "1efb66ed-085d-41f5-8876-b3fd7d1165a1",
+  "slug": "zoom-koom-burkina-faso",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Drink"
+  }
+ },
+ {
+  "id": "1f466031-8861-4557-ae7e-0acf1fcfe8bb",
+  "slug": "fufu-de-manioc-car-central-african-republic",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Side"
+  }
+ },
+ {
+  "id": "1fb755e6-5d5f-4f1f-87b7-902e9e851bb4",
+  "slug": "kapana-namibia",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "1fba1b28-05af-488e-b88f-50dbe1763a9b",
+  "slug": "sabaayad-djibouti",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Bread"
+  }
+ },
+ {
+  "id": "1fc85723-9d92-440f-b0a1-3bd549473d5f",
+  "slug": "sadza-ne-nyama-zimbabwe",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "1fded088-8884-42bb-af91-0e5a4e4f4e39",
+  "slug": "malva-pudding-za",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Dessert"
+  }
+ },
+ {
+  "id": "20a1feed-b074-42ff-b36e-be6a34a3d910",
+  "slug": "mahindi-choma-kenya",
+  "before": {
+   "prep_time_minutes": 0
+  },
+  "after": {
+   "prep_time_minutes": 5
+  }
+ },
+ {
+  "id": "20efdae0-effb-426e-9ef4-24d9df4bea82",
+  "slug": "bolinhos-de-feijão-guinea-bissau",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Snack"
+  }
+ },
+ {
+  "id": "22ed2a61-55a2-4188-90dd-b3ca0e10bf02",
+  "slug": "harira-soup",
+  "before": {
+   "prep_time_minutes": 0
+  },
+  "after": {
+   "prep_time_minutes": 15
+  }
+ },
+ {
+  "id": "23a8ae24-efc0-48c3-b790-6ab5cd31b420",
+  "slug": "poulet-braise-republic-of-the-congo",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 591,
+   "protein": 44,
+   "carbs": 6,
+   "fats": 42
+  }
+ },
+ {
+  "id": "23da5033-7d0a-4a27-af2e-d19df51b96f7",
+  "slug": "banane-pilee-gabon",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 329,
+   "protein": 4,
+   "carbs": 86,
+   "fats": 1
+  }
+ },
+ {
+  "id": "24247ac9-7064-4119-ac77-2f7a1f80d4e2",
+  "slug": "umngqusho-samp-beans-south-africa",
+  "before": {
+   "ingredients": [
+    {
+     "name": "samp",
+     "unit": null,
+     "group": null,
+     "display": "samp (cracked maize)",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "sugar beans",
+     "unit": null,
+     "group": null,
+     "display": "sugar beans",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "onions",
+     "unit": null,
+     "group": null,
+     "display": "onions",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "tomatoes",
+     "unit": null,
+     "group": null,
+     "display": "tomatoes",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "bay leaves",
+     "unit": null,
+     "group": null,
+     "display": "bay leaves",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "butter",
+     "unit": null,
+     "group": null,
+     "display": "butter",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "salt",
+     "unit": null,
+     "group": null,
+     "display": "salt",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    }
+   ],
+   "category": null
+  },
+  "after": {
+   "ingredients": [
+    {
+     "name": "samp",
+     "unit": null,
+     "group": null,
+     "display": "samp (cracked maize)",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "sugar beans",
+     "unit": null,
+     "group": null,
+     "display": "sugar beans",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "onions",
+     "unit": null,
+     "group": null,
+     "display": "onions",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "tomatoes",
+     "unit": null,
+     "group": null,
+     "display": "tomatoes",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "bay leaves",
+     "unit": null,
+     "group": null,
+     "display": "bay leaves",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "butter",
+     "unit": null,
+     "group": null,
+     "display": "butter",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "salt",
+     "unit": null,
+     "group": null,
+     "display": "salt",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "beef stock",
+     "display": "beef stock",
+     "quantity": null,
+     "unit": null,
+     "group": null,
+     "optional": false,
+     "preparation_note": null
+    }
+   ],
+   "category": "Main"
+  }
+ },
+ {
+  "id": "24dc5fb5-c29a-41d2-ab0d-7c55abca9270",
+  "slug": "bissara-morocco",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 401,
+   "protein": 20,
+   "carbs": 46,
+   "fats": 16
+  }
+ },
+ {
+  "id": "2583013c-03b3-4afa-a578-b1c606186a8f",
+  "slug": "djagacida-cape-verde",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "2614d6df-46fc-442c-81b4-d478067356dc",
+  "slug": "chicken-turkey-almonds-onions-morocco",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 621,
+   "protein": 36,
+   "carbs": 34,
+   "fats": 38
+  }
+ },
+ {
+  "id": "261ea660-734f-497b-8c3d-5b033bd09b29",
+  "slug": "arroz-con-coco-guineano-equatorial-guinea",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "26301e1a-b5c1-4f51-8d96-596f2342943e",
+  "slug": "banfora-burkina-faso",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 243,
+   "protein": 8,
+   "carbs": 47,
+   "fats": 2
+  }
+ },
+ {
+  "id": "268718d3-e14b-4410-ab63-1097a6556249",
+  "slug": "lakh-mauritania",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Porridge"
+  }
+ },
+ {
+  "id": "28a215b3-afb6-4211-85e2-22a6d9b7a89b",
+  "slug": "beignets-de-banane-central-african-republic",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Snack"
+  }
+ },
+ {
+  "id": "28eccf3b-9da6-4185-999d-cb9fe7f72014",
+  "slug": "gaat-eritrea",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Porridge"
+  }
+ },
+ {
+  "id": "292c183a-73a3-4ddf-9de6-7d2c2dedae29",
+  "slug": "konkoye-guinea",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Porridge"
+  }
+ },
+ {
+  "id": "2bc98c46-a8da-4429-8e07-3b0b204cf784",
+  "slug": "preserved-lemons",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 15,
+   "protein": 0,
+   "carbs": 5,
+   "fats": 0
+  }
+ },
+ {
+  "id": "2c0e505a-d087-46cf-9bd7-2758c59c186c",
+  "slug": "yam-pottage",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "2cf2dd11-69f7-4d7c-aab4-92250acff16f",
+  "slug": "rghaif-morocco",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 358,
+   "protein": 7,
+   "carbs": 47,
+   "fats": 16
+  }
+ },
+ {
+  "id": "2def8dc6-c907-417e-a015-9e291e963cd3",
+  "slug": "jollof-rice-nigeria",
+  "before": {
+   "ingredients": [
+    {
+     "name": "Rice",
+     "unit": "cups",
+     "group": null,
+     "display": "long-grain rice",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "tomato",
+     "unit": "medium",
+     "group": null,
+     "display": "tomatoes (fresh or canned)",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "red bell pepper",
+     "unit": "large",
+     "group": null,
+     "display": "red bell peppers",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "Onion",
+     "unit": "large",
+     "group": null,
+     "display": "onions",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "Scotch Bonnet",
+     "unit": "piece",
+     "group": null,
+     "display": "scotch bonnet pepper",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "Vegetable Oil",
+     "unit": "cup",
+     "group": null,
+     "display": "vegetable oil",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "Seasoning cubes",
+     "unit": "piece",
+     "group": null,
+     "display": "pieces seasoning cubes",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "salt",
+     "unit": "tsp",
+     "group": null,
+     "display": "salt",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    }
+   ],
+   "category": null
+  },
+  "after": {
+   "ingredients": [
+    {
+     "name": "Rice",
+     "unit": "cups",
+     "group": null,
+     "display": "long-grain rice",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "tomato",
+     "unit": "medium",
+     "group": null,
+     "display": "tomatoes (fresh or canned)",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "red bell pepper",
+     "unit": "large",
+     "group": null,
+     "display": "red bell peppers",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "Onion",
+     "unit": "large",
+     "group": null,
+     "display": "onions",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "Scotch Bonnet",
+     "unit": "piece",
+     "group": null,
+     "display": "scotch bonnet pepper",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "Vegetable Oil",
+     "unit": "cup",
+     "group": null,
+     "display": "vegetable oil",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "Seasoning cubes",
+     "unit": "piece",
+     "group": null,
+     "display": "vegetable seasoning cubes",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "salt",
+     "unit": "tsp",
+     "group": null,
+     "display": "salt",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    }
+   ],
+   "category": "Main"
+  }
+ },
+ {
+  "id": "2e01fcf2-83f7-46eb-a9da-87ed070ae2ba",
+  "slug": "skilpadjies-south-africa",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "2e432476-3162-4993-8a5d-ebd461ed0b45",
+  "slug": "djouka-mali",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "2f53299d-b026-462b-a366-d1937459765c",
+  "slug": "ndole-cameroon",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "2f5e0115-2dba-4125-8e56-69122e48046b",
+  "slug": "cambuulo-djibouti",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "2ff12c12-76e8-45d2-8676-addf8109c6df",
+  "slug": "poulet-à-larachide-tchadien-chad",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "30931b4b-e0e6-458f-af84-371098bde0d8",
+  "slug": "mtori-tanzania",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 489,
+   "protein": 28,
+   "carbs": 61,
+   "fats": 17
+  }
+ },
+ {
+  "id": "310c6c17-071b-479c-9fc3-79347afeade6",
+  "slug": "ful-sudani-south-south-sudan",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "31106bec-0fbf-40a0-93a7-01d8eab829a1",
+  "slug": "suya-spiced-noodles",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "320525df-dd71-49ae-b133-11b6765340ba",
+  "slug": "egusi-soup-ghana-ghana",
+  "before": {
+   "ingredients": [
+    {
+     "name": "Egusi",
+     "unit": "piece",
+     "group": null,
+     "display": "ground egusi (agushie)",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "Palm Oil",
+     "unit": "piece",
+     "group": null,
+     "display": "palm oil",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "smoked herrings",
+     "unit": null,
+     "group": null,
+     "display": "smoked herrings",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "tomato",
+     "unit": "piece",
+     "group": null,
+     "display": "tomatoes",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "Onion",
+     "unit": "piece",
+     "group": null,
+     "display": "onion",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "Scotch Bonnet",
+     "unit": "piece",
+     "group": null,
+     "display": "scotch bonnet",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "salt",
+     "unit": "piece",
+     "group": null,
+     "display": "salt",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "Maggi",
+     "unit": "piece",
+     "group": null,
+     "display": "stock cube",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "Spinach",
+     "unit": "piece",
+     "group": null,
+     "display": "spinach",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    }
+   ]
+  },
+  "after": {
+   "ingredients": [
+    {
+     "name": "Egusi",
+     "unit": "piece",
+     "group": null,
+     "display": "ground egusi (agushie)",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "Palm Oil",
+     "unit": "piece",
+     "group": null,
+     "display": "palm oil",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "smoked herrings",
+     "unit": null,
+     "group": null,
+     "display": "smoked herrings",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "tomato",
+     "unit": "piece",
+     "group": null,
+     "display": "tomatoes",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "Onion",
+     "unit": "piece",
+     "group": null,
+     "display": "onion",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "Scotch Bonnet",
+     "unit": "piece",
+     "group": null,
+     "display": "scotch bonnet",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "salt",
+     "unit": "piece",
+     "group": null,
+     "display": "salt",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "Maggi",
+     "unit": "piece",
+     "group": null,
+     "display": "stock cube",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "Spinach",
+     "unit": "piece",
+     "group": null,
+     "display": "spinach",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "smoked fish",
+     "display": "smoked fish",
+     "quantity": null,
+     "unit": null,
+     "group": null,
+     "optional": false,
+     "preparation_note": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "33128eba-1650-4992-8ab6-3aa24e53da6f",
+  "slug": "feijoada-tropical-sao-tome-and-principe",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "339e10ff-0b61-4744-9372-c564c2cd74e2",
+  "slug": "kittelly-liberia",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "343d4e9e-7043-4270-a3e1-fabc8e691d30",
+  "slug": "makayabu-republic-of-the-congo",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 209,
+   "protein": 26,
+   "carbs": 7,
+   "fats": 9
+  }
+ },
+ {
+  "id": "353c0a0e-0d8a-4779-83b3-7c262877769f",
+  "slug": "mahshi-kousa-w-bazenjan",
+  "before": {
+   "ingredients": [
+    {
+     "name": "zucchini",
+     "unit": "medium",
+     "group": null,
+     "display": "6 medium zucchini",
+     "optional": false,
+     "quantity": 6,
+     "preparation_note": null
+    },
+    {
+     "name": "black eggplants",
+     "unit": "small",
+     "group": null,
+     "display": "6 small small black eggplants",
+     "optional": false,
+     "quantity": 6,
+     "preparation_note": null
+    },
+    {
+     "name": "short-grain rice",
+     "unit": "cups",
+     "group": null,
+     "display": "1 1/2 cups short-grain rice",
+     "optional": false,
+     "quantity": 1.5,
+     "preparation_note": null
+    },
+    {
+     "name": "fresh dill and parsley",
+     "unit": "cup",
+     "group": null,
+     "display": "1 cup fresh dill and parsley",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "tomato puree",
+     "unit": "cups",
+     "group": null,
+     "display": "1 1/2 cups tomato puree",
+     "optional": false,
+     "quantity": 1.5,
+     "preparation_note": null
+    }
+   ],
+   "steps": [
+    "Hollow out zucchini and eggplants with a corer.",
+    "Fill loosely with seasoned rice, onion, herb, and tomato mixture.",
+    "Stand upright in a pot, submerge halfway with stock, cover and simmer until soft."
+   ]
+  },
+  "after": {
+   "ingredients": [
+    {
+     "name": "zucchini",
+     "unit": "medium",
+     "group": null,
+     "display": "6 medium zucchini",
+     "optional": false,
+     "quantity": 6,
+     "preparation_note": null
+    },
+    {
+     "name": "black eggplants",
+     "unit": "small",
+     "group": null,
+     "display": "6 small small black eggplants",
+     "optional": false,
+     "quantity": 6,
+     "preparation_note": null
+    },
+    {
+     "name": "short-grain rice",
+     "unit": "cups",
+     "group": null,
+     "display": "1 1/2 cups short-grain rice",
+     "optional": false,
+     "quantity": 1.5,
+     "preparation_note": null
+    },
+    {
+     "name": "fresh dill and parsley",
+     "unit": "cup",
+     "group": null,
+     "display": "1 cup fresh dill and parsley",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "tomato puree",
+     "unit": "cups",
+     "group": null,
+     "display": "1 1/2 cups tomato puree",
+     "optional": false,
+     "quantity": 1.5,
+     "preparation_note": null
+    },
+    {
+     "name": "vegetable stock",
+     "display": "vegetable stock",
+     "quantity": null,
+     "unit": null,
+     "group": null,
+     "optional": false,
+     "preparation_note": null
+    }
+   ],
+   "steps": [
+    "Hollow out zucchini and eggplants with a corer.",
+    "Fill loosely with seasoned rice, onion, herb, and tomato mixture.",
+    "Stand upright in a pot, submerge halfway with vegetable stock, cover and simmer until soft."
+   ]
+  }
+ },
+ {
+  "id": "36003bdc-915c-45e1-ab4a-5d29d61e20a9",
+  "slug": "binch-akara-sierra-leone-sierra-leone",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Snack"
+  }
+ },
+ {
+  "id": "3642d0c0-23d5-4aee-aa09-c1f4d83157c2",
+  "slug": "falafel-bites-eg",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Snack"
+  }
+ },
+ {
+  "id": "36dd876a-5cde-468a-87fb-8c7499ab754b",
+  "slug": "koulikouli-tchadien-chad",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Snack"
+  }
+ },
+ {
+  "id": "37751918-ca8f-4856-8100-d27a8fe9821b",
+  "slug": "sellou",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 483,
+   "protein": 10,
+   "carbs": 61,
+   "fats": 23
+  }
+ },
+ {
+  "id": "3808c334-23d7-4b46-a32d-d6f2805d1803",
+  "slug": "balangu-niger-niger",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "38d87e26-8143-4d40-ac4a-05d8539a4b16",
+  "slug": "ngai-ngai-republic-of-the-congo",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 247,
+   "protein": 26,
+   "carbs": 8,
+   "fats": 12
+  }
+ },
+ {
+  "id": "38e5e2bc-28bf-47fc-87ce-a7fc98d672e7",
+  "slug": "tuo-zaafi-ayoyo-soup",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "3a06cd1a-cb15-4627-9424-40f2de8f47d0",
+  "slug": "mchuzi-wa-samaki-fish-kenya-tanzania",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "3a187369-19a7-4647-a735-6f3e70dc60ba",
+  "slug": "cus-cus-de-milho-bissau-guinea-bissau",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Side"
+  }
+ },
+ {
+  "id": "3aba79d6-22a7-45aa-bedc-5c39b68d5bae",
+  "slug": "poulet-kedjenou-guinée-guinea",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "3ac93093-d1ae-4482-8c33-e79fd7a4c079",
+  "slug": "kafteji-tunisia",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "3b4084f7-96bf-4127-b691-12f7f34c6fc0",
+  "slug": "aseeda-sudan",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Side"
+  }
+ },
+ {
+  "id": "3bdae451-f850-42ab-9aa9-4bf7c7957a14",
+  "slug": "fish-chermoula-morocco",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 338,
+   "protein": 37,
+   "carbs": 5,
+   "fats": 19
+  }
+ },
+ {
+  "id": "3c322806-aebc-49b7-ba42-aef2fcaec76d",
+  "slug": "gonja-uganda",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 293,
+   "protein": 5,
+   "carbs": 60,
+   "fats": 7
+  }
+ },
+ {
+  "id": "3c38ad5d-05ae-41f2-b3d5-fd791a2bccf8",
+  "slug": "puré-de-plátano-verde-equatorial-guinea",
+  "before": {
+   "ingredients": [
+    "6 green plantains",
+    "garlic",
+    "palm oil",
+    "salt"
+   ],
+   "category": null
+  },
+  "after": {
+   "ingredients": [
+    "6 green plantains",
+    "garlic",
+    "palm oil",
+    "salt",
+    {
+     "name": "chicken broth",
+     "display": "chicken broth",
+     "quantity": null,
+     "unit": null,
+     "group": null,
+     "optional": false,
+     "preparation_note": null
+    }
+   ],
+   "category": "Side"
+  }
+ },
+ {
+  "id": "3cccd7b3-0608-4e56-b5c9-7332891fe666",
+  "slug": "fatiit-batata-libya",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "3d04a548-ec13-4b07-a01c-2c549a83ad5a",
+  "slug": "kisra-mullah-okra-sudan",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "3d4563f3-d744-4c4b-98fe-c9c9b5d1725e",
+  "slug": "bouillon-de-poisson-gabon",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 256,
+   "protein": 33,
+   "carbs": 7,
+   "fats": 11
+  }
+ },
+ {
+  "id": "3d5dba1a-11b0-4107-913c-5e9c087e0af7",
+  "slug": "suya-niger-niger",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Snack"
+  }
+ },
+ {
+  "id": "3dbedef8-59a1-45cc-bac8-de3425cb2406",
+  "slug": "matoke-banana-stew-uganda",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "3e25ad93-ea44-43d9-bf4d-f9e8d14ec254",
+  "slug": "chura-gerte-gambia",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Porridge"
+  }
+ },
+ {
+  "id": "3e4c9009-29ca-45f5-a6dd-e7cfc19fc721",
+  "slug": "fufu-and-soup-liberian-liberia",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Soup"
+  }
+ },
+ {
+  "id": "3e74fe01-8842-476c-be34-7f77437904b3",
+  "slug": "fritter-de-néré-benin",
+  "before": {
+   "ingredients": [
+    "300g flour",
+    "fermented locust beans",
+    "onion",
+    "chili",
+    "oil"
+   ],
+   "category": null
+  },
+  "after": {
+   "ingredients": [
+    "300g flour",
+    "fermented locust beans",
+    "onion",
+    "chili",
+    "oil",
+    {
+     "name": "rice flour",
+     "display": "rice flour",
+     "quantity": null,
+     "unit": null,
+     "group": null,
+     "optional": false,
+     "preparation_note": null
+    }
+   ],
+   "category": "Snack"
+  }
+ },
+ {
+  "id": "3f9cad22-8f0f-4ed9-b8e0-77768b852987",
+  "slug": "mahfe-mauritanien-mauritania",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "3fbcf5be-1d14-40d4-bf04-029cb61c6f1d",
+  "slug": "seswaa-botswana",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "4000d488-2cfd-4021-ad16-0db71021836d",
+  "slug": "vegetable-tagine-morocco",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 352,
+   "protein": 8,
+   "carbs": 39,
+   "fats": 19
+  }
+ },
+ {
+  "id": "405b4127-0a93-4fde-9c2f-cb1aa830b7f4",
+  "slug": "chapati-with-kidney-bean-stew",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "409caa4e-3879-43cd-b957-720e8989816b",
+  "slug": "egusi-ramen-fusion",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "41a0dea5-2e3a-4044-89af-cb1bde02fbea",
+  "slug": "feseekh-egypt",
+  "before": {
+   "ingredients": [
+    {
+     "name": "grey mullets",
+     "unit": "large",
+     "group": null,
+     "display": "2 large whole grey mullets (Bouri) or tiger fish, approximately 1.5-2 kg each",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    },
+    {
+     "name": "-750g coarse sea salt",
+     "unit": "g",
+     "group": null,
+     "display": "500g-750g coarse sea salt (non-iodized), depending on fish size",
+     "optional": false,
+     "quantity": 500,
+     "preparation_note": null
+    },
+    {
+     "name": "fine salt",
+     "unit": "g",
+     "group": null,
+     "display": "100g fine salt",
+     "optional": false,
+     "quantity": 100,
+     "preparation_note": null
+    },
+    {
+     "name": "high-quality olive oil",
+     "unit": "ml",
+     "group": null,
+     "display": "50ml high-quality olive oil",
+     "optional": false,
+     "quantity": 50,
+     "preparation_note": null
+    },
+    {
+     "name": "lemons",
+     "unit": null,
+     "group": null,
+     "display": "1-2 lemons, for serving",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "red onion",
+     "unit": "small",
+     "group": null,
+     "display": "1 small red onion, thinly sliced, for serving",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "A handful of fresh parsley",
+     "unit": null,
+     "group": null,
+     "display": "A handful of fresh parsley, chopped, for serving",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "A few green bell peppers",
+     "unit": null,
+     "group": null,
+     "display": "A few green bell peppers, sliced (optional, for serving)",
+     "optional": true,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "of cumin powder",
+     "unit": null,
+     "group": null,
+     "display": "Pinch of cumin powder (optional, for serving)",
+     "optional": true,
+     "quantity": null,
+     "preparation_note": null
+    }
+   ]
+  },
+  "after": {
+   "ingredients": [
+    {
+     "name": "grey mullets",
+     "unit": "large",
+     "group": null,
+     "display": "2 large whole grey mullets (Bouri) or tiger fish, approximately 1.5-2 kg each",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    },
+    {
+     "name": "-750g coarse sea salt",
+     "unit": "g",
+     "group": null,
+     "display": "500g-750g coarse sea salt (non-iodized), depending on fish size",
+     "optional": false,
+     "quantity": 500,
+     "preparation_note": null
+    },
+    {
+     "name": "fine salt",
+     "unit": "g",
+     "group": null,
+     "display": "100g fine salt",
+     "optional": false,
+     "quantity": 100,
+     "preparation_note": null
+    },
+    {
+     "name": "high-quality olive oil",
+     "unit": "ml",
+     "group": null,
+     "display": "50ml high-quality olive oil",
+     "optional": false,
+     "quantity": 50,
+     "preparation_note": null
+    },
+    {
+     "name": "lemons",
+     "unit": null,
+     "group": null,
+     "display": "1-2 lemons, for serving",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "red onion",
+     "unit": "small",
+     "group": null,
+     "display": "1 small red onion, thinly sliced, for serving",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "A handful of fresh parsley",
+     "unit": null,
+     "group": null,
+     "display": "A handful of fresh parsley, chopped, for serving",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "A few green bell peppers",
+     "unit": null,
+     "group": null,
+     "display": "A few green bell peppers, sliced (optional, for serving)",
+     "optional": true,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "cumin powder",
+     "unit": null,
+     "group": null,
+     "display": "Pinch of cumin powder (optional, for serving)",
+     "optional": true,
+     "quantity": null,
+     "preparation_note": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "42741eab-0f64-4ef3-9da3-ef8d32f2bf43",
+  "slug": "maraq-fahfah-somalia-coast",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Soup"
+  }
+ },
+ {
+  "id": "42ae3eb2-c7c5-49e1-abfb-04e278630f0f",
+  "slug": "merguez-morocco",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 359,
+   "protein": 16,
+   "carbs": 4,
+   "fats": 31
+  }
+ },
+ {
+  "id": "43a0482f-309f-4978-a531-56ca50b06f2e",
+  "slug": "envuelto-de-yuca-equatorial-guinea",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Side"
+  }
+ },
+ {
+  "id": "43f147f4-f874-4417-9ed2-ea132f072afe",
+  "slug": "moroccan-fresh-orange-juice-morocco",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 207,
+   "protein": 4,
+   "carbs": 53,
+   "fats": 0
+  }
+ },
+ {
+  "id": "43fad1d8-5330-4709-b0ab-838f9ffff2ab",
+  "slug": "molho-de-palmares-guinea-bissau",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Sauce"
+  }
+ },
+ {
+  "id": "45066f45-490a-467c-ba6e-1d07f751fe65",
+  "slug": "chebakia-mauritanien-mauritania",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Dessert"
+  }
+ },
+ {
+  "id": "45b9950e-1baf-468d-8575-7dc9f297b579",
+  "slug": "marinated-olives-morocco",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 110,
+   "protein": 1,
+   "carbs": 3,
+   "fats": 11
+  }
+ },
+ {
+  "id": "45d0dbc7-e403-4466-860e-6bb620d14b7b",
+  "slug": "sfenj-morocco",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 341,
+   "protein": 7,
+   "carbs": 54,
+   "fats": 11
+  }
+ },
+ {
+  "id": "47b266e7-e860-4513-b378-566d67f195bd",
+  "slug": "cassava-fries-cd",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Snack"
+  }
+ },
+ {
+  "id": "4817ee22-de7c-4b31-950e-df946c659f4f",
+  "slug": "supu-ya-nyama-tanzania",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 398,
+   "protein": 33,
+   "carbs": 22,
+   "fats": 20
+  }
+ },
+ {
+  "id": "491d20d0-e3a3-4161-972f-c65084e75611",
+  "slug": "ladu-comorien-comoros",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Dessert"
+  }
+ },
+ {
+  "id": "491f200f-6be3-4ace-ac3f-c5cc19a4d20b",
+  "slug": "kaab-el-ghzal-morocco",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 164,
+   "protein": 4,
+   "carbs": 17,
+   "fats": 10
+  }
+ },
+ {
+  "id": "4955479a-a114-4238-bf54-80e16227af6a",
+  "slug": "algerian-couscous-royale",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "4a5dc430-0eb1-436c-83c5-75a3d4f602a4",
+  "slug": "injera-pizza-ethiopian",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "4b466943-d8b6-4b5c-95ca-bde9ae2a821f",
+  "slug": "wild-spinach-and-peanut-botswana",
+  "before": {
+   "ingredients": [
+    {
+     "name": "of wild greens",
+     "unit": "large",
+     "group": null,
+     "display": "1 large bunch of wild greens (or spinach/rape)",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "onion",
+     "unit": null,
+     "group": null,
+     "display": "1 onion, chopped",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "tomatoes",
+     "unit": null,
+     "group": null,
+     "display": "2 tomatoes, chopped",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    },
+    {
+     "name": "peanut butter or ground peanuts",
+     "unit": "tbsp",
+     "group": null,
+     "display": "3 tbsp peanut butter or ground peanuts",
+     "optional": false,
+     "quantity": 3,
+     "preparation_note": null
+    },
+    {
+     "name": "water",
+     "unit": "cup",
+     "group": null,
+     "display": "1/2 cup water",
+     "optional": false,
+     "quantity": 0.5,
+     "preparation_note": null
+    },
+    {
+     "name": "salt",
+     "unit": null,
+     "group": null,
+     "display": "salt",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    }
+   ]
+  },
+  "after": {
+   "ingredients": [
+    {
+     "name": "wild greens",
+     "unit": "large",
+     "group": null,
+     "display": "1 large bunch of wild greens (or spinach/rape)",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "onion",
+     "unit": null,
+     "group": null,
+     "display": "1 onion, chopped",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "tomatoes",
+     "unit": null,
+     "group": null,
+     "display": "2 tomatoes, chopped",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    },
+    {
+     "name": "peanut butter or ground peanuts",
+     "unit": "tbsp",
+     "group": null,
+     "display": "3 tbsp peanut butter or ground peanuts",
+     "optional": false,
+     "quantity": 3,
+     "preparation_note": null
+    },
+    {
+     "name": "water",
+     "unit": "cup",
+     "group": null,
+     "display": "1/2 cup water",
+     "optional": false,
+     "quantity": 0.5,
+     "preparation_note": null
+    },
+    {
+     "name": "salt",
+     "unit": null,
+     "group": null,
+     "display": "salt",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "4bada9bf-932b-413b-a6e8-f1d4d860d237",
+  "slug": "mullah-roab-sudan",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "4cbff896-179d-45da-9eb6-5d1387a25a6d",
+  "slug": "miyan-geda-groundnut-soup-nigeria-north",
+  "before": {
+   "ingredients": [
+    {
+     "name": "peanut paste",
+     "unit": null,
+     "group": null,
+     "display": "peanut paste",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "tomato",
+     "unit": "piece",
+     "group": null,
+     "display": "tomatoes",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "Onion",
+     "unit": "piece",
+     "group": null,
+     "display": "onions",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "Cayenne Pepper",
+     "unit": "piece",
+     "group": null,
+     "display": "chili",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "Beef",
+     "unit": "piece",
+     "group": null,
+     "display": "beef",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "spices",
+     "unit": null,
+     "group": null,
+     "display": "spices",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "salt",
+     "unit": "piece",
+     "group": null,
+     "display": "salt",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    }
+   ],
+   "category": null
+  },
+  "after": {
+   "ingredients": [
+    {
+     "name": "peanut paste",
+     "unit": null,
+     "group": null,
+     "display": "peanut paste",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "tomato",
+     "unit": "piece",
+     "group": null,
+     "display": "tomatoes",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "Onion",
+     "unit": "piece",
+     "group": null,
+     "display": "onions",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "Cayenne Pepper",
+     "unit": "piece",
+     "group": null,
+     "display": "chili",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "Beef",
+     "unit": "piece",
+     "group": null,
+     "display": "beef",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "spices",
+     "unit": null,
+     "group": null,
+     "display": "spices",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "salt",
+     "unit": "piece",
+     "group": null,
+     "display": "salt",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "crayfish powder",
+     "display": "crayfish powder",
+     "quantity": null,
+     "unit": null,
+     "group": null,
+     "optional": false,
+     "preparation_note": null
+    },
+    {
+     "name": "dawadawa",
+     "display": "dawadawa",
+     "quantity": null,
+     "unit": null,
+     "group": null,
+     "optional": false,
+     "preparation_note": null
+    },
+    {
+     "name": "palm oil",
+     "display": "palm oil",
+     "quantity": null,
+     "unit": null,
+     "group": null,
+     "optional": false,
+     "preparation_note": null
+    }
+   ],
+   "category": "Soup"
+  }
+ },
+ {
+  "id": "4d275fe2-b27d-4120-9568-94158d6fa0fd",
+  "slug": "check-rice-liberia",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "4d6ddb28-c938-4189-88b1-21c124e29f65",
+  "slug": "aloko-béninois-benin",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Side"
+  }
+ },
+ {
+  "id": "4d7b29a7-195c-442d-96b6-f1b6b766e85d",
+  "slug": "falafel-balls-eg",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Snack"
+  }
+ },
+ {
+  "id": "4db19721-da96-476a-9847-d1e5a0578d7e",
+  "slug": "gurasa-sudan",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Bread"
+  }
+ },
+ {
+  "id": "4f337db0-6707-4aac-81a4-71d374706b07",
+  "slug": "suya-skewers-ng",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Snack"
+  }
+ },
+ {
+  "id": "50539809-32d8-4a38-86af-e7f01dd83a57",
+  "slug": "loso-na-madesu-republic-of-the-congo",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "508f42e5-41c5-4bca-b434-1477530d5afe",
+  "slug": "derere-zimbabwe",
+  "before": {
+   "ingredients": [
+    {
+     "name": "Okra",
+     "unit": "piece",
+     "group": null,
+     "display": "500g fresh okra, sliced",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "tomato",
+     "unit": "piece",
+     "group": null,
+     "display": "1 large tomato, chopped",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "Onion",
+     "unit": "piece",
+     "group": null,
+     "display": "1 onion, chopped",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "Vegetable Oil",
+     "unit": "piece",
+     "group": null,
+     "display": "2 tbsp cooking oil",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "Water",
+     "unit": "piece",
+     "group": null,
+     "display": "1/2 cup water",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "salt",
+     "unit": "piece",
+     "group": null,
+     "display": "salt to taste",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "of bicarbonate of soda",
+     "unit": "pinch",
+     "group": null,
+     "display": "pinch of bicarbonate of soda (optional)",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": "optional"
+    }
+   ]
+  },
+  "after": {
+   "ingredients": [
+    {
+     "name": "Okra",
+     "unit": "piece",
+     "group": null,
+     "display": "500g fresh okra, sliced",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "tomato",
+     "unit": "piece",
+     "group": null,
+     "display": "1 large tomato, chopped",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "Onion",
+     "unit": "piece",
+     "group": null,
+     "display": "1 onion, chopped",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "Vegetable Oil",
+     "unit": "piece",
+     "group": null,
+     "display": "2 tbsp cooking oil",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "Water",
+     "unit": "piece",
+     "group": null,
+     "display": "1/2 cup water",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "salt",
+     "unit": "piece",
+     "group": null,
+     "display": "salt to taste",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "bicarbonate of soda",
+     "unit": "pinch",
+     "group": null,
+     "display": "pinch of bicarbonate of soda (optional)",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": "optional"
+    }
+   ]
+  }
+ },
+ {
+  "id": "51e6edca-3d9f-40e6-b7d6-2ca293ec4129",
+  "slug": "chorba-morocco",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 235,
+   "protein": 8,
+   "carbs": 30,
+   "fats": 9
+  }
+ },
+ {
+  "id": "520d0314-8cf2-4844-836a-59e68f3ae51c",
+  "slug": "doce-de-coco-bissau-guinea-bissau",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Dessert"
+  }
+ },
+ {
+  "id": "5450c3ef-17c4-4513-861e-f25c7b1c4dad",
+  "slug": "fonio-aux-arachides-guinea",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "5492bfbd-496b-42d0-a319-52f9ea9cec5d",
+  "slug": "moroccan-herbal-infusions-morocco",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 20,
+   "protein": 0,
+   "carbs": 5,
+   "fats": 0
+  }
+ },
+ {
+  "id": "5619ef72-58ba-46eb-896c-49be0f09e02e",
+  "slug": "lamb-shank-fatteh",
+  "before": {
+   "ingredients": [
+    {
+     "name": "lamb shanks",
+     "unit": "whole",
+     "group": null,
+     "display": "2 whole lamb shanks",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    },
+    {
+     "name": "crispy pita pieces",
+     "unit": "cups",
+     "group": null,
+     "display": "3 cups crispy pita pieces",
+     "optional": false,
+     "quantity": 3,
+     "preparation_note": null
+    },
+    {
+     "name": "white rice",
+     "unit": "cups",
+     "group": null,
+     "display": "2 cups white rice",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    },
+    {
+     "name": "garlic cloves",
+     "unit": null,
+     "group": null,
+     "display": "10 garlic cloves, minced",
+     "optional": false,
+     "quantity": 10,
+     "preparation_note": null
+    },
+    {
+     "name": "white vinegar",
+     "unit": "cup",
+     "group": null,
+     "display": "1/2 cup white vinegar",
+     "optional": false,
+     "quantity": 0.5,
+     "preparation_note": null
+    }
+   ]
+  },
+  "after": {
+   "ingredients": [
+    {
+     "name": "lamb shanks",
+     "unit": "whole",
+     "group": null,
+     "display": "2 whole lamb shanks",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    },
+    {
+     "name": "crispy pita pieces",
+     "unit": "cups",
+     "group": null,
+     "display": "3 cups crispy pita pieces",
+     "optional": false,
+     "quantity": 3,
+     "preparation_note": null
+    },
+    {
+     "name": "white rice",
+     "unit": "cups",
+     "group": null,
+     "display": "2 cups white rice",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    },
+    {
+     "name": "garlic cloves",
+     "unit": null,
+     "group": null,
+     "display": "10 garlic cloves, minced",
+     "optional": false,
+     "quantity": 10,
+     "preparation_note": null
+    },
+    {
+     "name": "white vinegar",
+     "unit": "cup",
+     "group": null,
+     "display": "1/2 cup white vinegar",
+     "optional": false,
+     "quantity": 0.5,
+     "preparation_note": null
+    },
+    {
+     "name": "bread",
+     "display": "bread, toasted",
+     "quantity": null,
+     "unit": null,
+     "group": null,
+     "optional": false,
+     "preparation_note": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "57ae7f65-e203-4106-a6d5-d8111234c5ca",
+  "slug": "tajine-libiyya-libya",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "5854e845-b305-4008-8235-dcc4f47b05e5",
+  "slug": "mkate-mayai",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Snack"
+  }
+ },
+ {
+  "id": "58c7f280-e4ee-4fc3-94fe-6fa1e431d9ce",
+  "slug": "egyptian-spinach-stew",
+  "before": {
+   "ingredients": [
+    {
+     "name": "chopped fresh spinach",
+     "text": "1.5 pounds chopped fresh spinach",
+     "unit": "pounds",
+     "notes": "",
+     "amount": "1.5"
+    },
+    {
+     "name": "tomato puree",
+     "text": "2 cups tomato puree",
+     "unit": "cups",
+     "notes": "",
+     "amount": "2"
+    },
+    {
+     "name": "cooked chickpeas",
+     "text": "0.5 cup cooked chickpeas",
+     "unit": "cup",
+     "notes": "",
+     "amount": "0.5"
+    },
+    {
+     "name": "garlic cloves minced",
+     "text": "6 cloves garlic cloves minced",
+     "unit": "cloves",
+     "notes": "",
+     "amount": "6"
+    },
+    {
+     "name": "ground coriander",
+     "text": "1 tablespoon ground coriander",
+     "unit": "tablespoon",
+     "notes": "",
+     "amount": "1"
+    }
+   ],
+   "steps": [
+    "Cook tomato sauce with onions and broth until slightly reduced.",
+    "Add spinach and chickpeas, simmering until greens wilt completely.",
+    "Sauté garlic and coriander in ghee and pour into the spinach stew."
+   ],
+   "summary": "Fresh spinach leaves simmered with chickpeas or beef in tomato sauce, finished with garlic-coriander tasha."
+  },
+  "after": {
+   "ingredients": [
+    {
+     "name": "chopped fresh spinach",
+     "text": "1.5 pounds chopped fresh spinach",
+     "unit": "pounds",
+     "notes": "",
+     "amount": "1.5"
+    },
+    {
+     "name": "tomato puree",
+     "text": "2 cups tomato puree",
+     "unit": "cups",
+     "notes": "",
+     "amount": "2"
+    },
+    {
+     "name": "cooked chickpeas",
+     "text": "0.5 cup cooked chickpeas",
+     "unit": "cup",
+     "notes": "",
+     "amount": "0.5"
+    },
+    {
+     "name": "garlic cloves minced",
+     "text": "6 cloves garlic cloves minced",
+     "unit": "cloves",
+     "notes": "",
+     "amount": "6"
+    },
+    {
+     "name": "ground coriander",
+     "text": "1 tablespoon ground coriander",
+     "unit": "tablespoon",
+     "notes": "",
+     "amount": "1"
+    },
+    {
+     "name": "vegetable broth",
+     "display": "vegetable broth",
+     "quantity": null,
+     "unit": null,
+     "group": null,
+     "optional": false,
+     "preparation_note": null
+    },
+    {
+     "name": "onions",
+     "display": "onions",
+     "quantity": null,
+     "unit": null,
+     "group": null,
+     "optional": false,
+     "preparation_note": null
+    },
+    {
+     "name": "ghee",
+     "display": "ghee",
+     "quantity": null,
+     "unit": null,
+     "group": null,
+     "optional": false,
+     "preparation_note": null
+    }
+   ],
+   "steps": [
+    "Cook tomato sauce with onions and vegetable broth until slightly reduced.",
+    "Add spinach and chickpeas, simmering until greens wilt completely.",
+    "Sauté garlic and coriander in ghee and pour into the spinach stew."
+   ],
+   "summary": "Fresh spinach leaves simmered with chickpeas in tomato sauce, finished with garlic-coriander tasha."
+  }
+ },
+ {
+  "id": "5903eb59-e808-4ce7-947a-2acec269257a",
+  "slug": "bambara-groundnut-soup",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Soup"
+  }
+ },
+ {
+  "id": "59e88524-3d93-45c6-bd12-75fd02036a9f",
+  "slug": "kini-mali",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Side"
+  }
+ },
+ {
+  "id": "5a5842ab-6fb1-4d9e-9c3f-c880c19057e4",
+  "slug": "aseeda-dukhun-south-sudan",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Side"
+  }
+ },
+ {
+  "id": "5a6ac7fd-4772-4ca2-8144-69435cd7f775",
+  "slug": "cambuulo-iyo-subag-somalia",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "5a9f9c08-744d-48c0-92a8-95b73a935ce9",
+  "slug": "thiebou-yapp-senegal",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "5ad39e70-2c7f-4a83-bb93-16ae2e6dc134",
+  "slug": "hura-da-gurasa-niger",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "5b0abd4a-8410-4775-af29-60c2a0244938",
+  "slug": "boulettes-de-poisson-séché-chad",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "5c0742a7-423a-4768-bed3-ed6c4e45ddf2",
+  "slug": "bariis-iskukaris-somalia",
+  "before": {
+   "ingredients": [
+    {
+     "name": "basmati rice",
+     "unit": null,
+     "group": null,
+     "display": "basmati rice",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "xawaash spice",
+     "unit": null,
+     "group": null,
+     "display": "xawaash spice",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "onions",
+     "unit": null,
+     "group": null,
+     "display": "onions",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "tomatoes",
+     "unit": null,
+     "group": null,
+     "display": "tomatoes",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "raisins",
+     "unit": null,
+     "group": null,
+     "display": "raisins",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "stock",
+     "unit": null,
+     "group": null,
+     "display": "stock",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "oil",
+     "unit": null,
+     "group": null,
+     "display": "oil",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "salt",
+     "unit": null,
+     "group": null,
+     "display": "salt",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    }
+   ],
+   "category": null
+  },
+  "after": {
+   "ingredients": [
+    {
+     "name": "basmati rice",
+     "unit": null,
+     "group": null,
+     "display": "basmati rice",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "xawaash spice",
+     "unit": null,
+     "group": null,
+     "display": "xawaash spice",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "onions",
+     "unit": null,
+     "group": null,
+     "display": "onions",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "tomatoes",
+     "unit": null,
+     "group": null,
+     "display": "tomatoes",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "raisins",
+     "unit": null,
+     "group": null,
+     "display": "raisins",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "stock",
+     "unit": null,
+     "group": null,
+     "display": "stock",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "oil",
+     "unit": null,
+     "group": null,
+     "display": "oil",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "salt",
+     "unit": null,
+     "group": null,
+     "display": "salt",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "meat",
+     "display": "meat, cut into pieces",
+     "quantity": null,
+     "unit": null,
+     "group": null,
+     "optional": false,
+     "preparation_note": null
+    }
+   ],
+   "category": "Main"
+  }
+ },
+ {
+  "id": "5c69a0dc-dd3e-4326-9eb1-7bf1c4b5d0e5",
+  "slug": "boko-boko-harees-burundi",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "5d070028-d85e-4066-8b23-4fdc0b4a67cd",
+  "slug": "moi-moi-ng",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Side"
+  }
+ },
+ {
+  "id": "5d672a41-4f49-4eae-9110-62dcc125a0ab",
+  "slug": "tagine",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 499,
+   "protein": 29,
+   "carbs": 9,
+   "fats": 39
+  }
+ },
+ {
+  "id": "5d79b474-e22d-4bfb-be7e-2d44f7a38d59",
+  "slug": "daraba-chad",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "5dd7010c-0bf5-4c3f-a330-126ae78c3970",
+  "slug": "plasas-gambian-gambia",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "5e716fcc-58dd-4e8a-ab2c-ff1a89fe0f9e",
+  "slug": "bouillie-de-mais-guinée-guinea",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Porridge"
+  }
+ },
+ {
+  "id": "5fe7bf20-f5c3-4fe9-b4db-089dd6aafb7c",
+  "slug": "kalembula-zambia",
+  "before": {
+   "ingredients": [
+    {
+     "name": "of sweet potato leaves",
+     "unit": "large",
+     "group": null,
+     "display": "1 large bunch of sweet potato leaves",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "onion",
+     "unit": null,
+     "group": null,
+     "display": "1 onion, chopped",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "tomatoes",
+     "unit": null,
+     "group": null,
+     "display": "2 tomatoes, chopped",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    },
+    {
+     "name": "powdered groundnuts",
+     "unit": "tbsp",
+     "group": null,
+     "display": "3 tbsp powdered groundnuts (peanut flour)",
+     "optional": false,
+     "quantity": 3,
+     "preparation_note": null
+    },
+    {
+     "name": "water",
+     "unit": "cup",
+     "group": null,
+     "display": "1/2 cup water",
+     "optional": false,
+     "quantity": 0.5,
+     "preparation_note": null
+    },
+    {
+     "name": "salt to taste",
+     "unit": null,
+     "group": null,
+     "display": "salt to taste",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    }
+   ]
+  },
+  "after": {
+   "ingredients": [
+    {
+     "name": "sweet potato leaves",
+     "unit": "large",
+     "group": null,
+     "display": "1 large bunch of sweet potato leaves",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "onion",
+     "unit": null,
+     "group": null,
+     "display": "1 onion, chopped",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "tomatoes",
+     "unit": null,
+     "group": null,
+     "display": "2 tomatoes, chopped",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    },
+    {
+     "name": "powdered groundnuts",
+     "unit": "tbsp",
+     "group": null,
+     "display": "3 tbsp powdered groundnuts (peanut flour)",
+     "optional": false,
+     "quantity": 3,
+     "preparation_note": null
+    },
+    {
+     "name": "water",
+     "unit": "cup",
+     "group": null,
+     "display": "1/2 cup water",
+     "optional": false,
+     "quantity": 0.5,
+     "preparation_note": null
+    },
+    {
+     "name": "salt to taste",
+     "unit": null,
+     "group": null,
+     "display": "salt to taste",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "62f44824-36c5-47bc-9a94-b0f6c75c7ee3",
+  "slug": "abacha-african-salad-nigeria",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Salad"
+  }
+ },
+ {
+  "id": "63937346-27d1-48dc-8ee0-e70c3e37a4c1",
+  "slug": "loubia",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 411,
+   "protein": 18,
+   "carbs": 51,
+   "fats": 16
+  }
+ },
+ {
+  "id": "63a0811b-04cf-4a8e-9bb2-b08940a57899",
+  "slug": "banga-soup-ng",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Soup"
+  }
+ },
+ {
+  "id": "651989f9-822c-44bb-9b92-2fde9a2c269e",
+  "slug": "chikwangue-republic-of-the-congo",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Side"
+  }
+ },
+ {
+  "id": "66a942be-2676-4e62-81a0-1149bbb2def5",
+  "slug": "fah-fah-bil-riz-djibouti",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "672a6f5b-0ee2-4584-ba73-17b125b220d4",
+  "slug": "ingoho-luhya-chicken-kenya",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "677e3047-1365-460f-8b2e-ad6c53a37069",
+  "slug": "shiro-wat-ethiopia",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "68b7fb6c-84ed-438d-ad66-d94b899f7ade",
+  "slug": "country-rice-freetown-sierra-leone",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "68c1327e-1568-45f1-b05c-6df5a528af35",
+  "slug": "muqmad-djibouti",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Snack"
+  }
+ },
+ {
+  "id": "6900889b-7ab7-4bec-abd4-d4c4a6df20c1",
+  "slug": "atanga-et-manioc-gabon",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "6968290c-5020-49eb-ae42-2c004cc04b7b",
+  "slug": "tsebhi-derho-eritrea",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "6a83a7ef-81b1-42c4-b63a-ad34da67e5c4",
+  "slug": "msemen-morocco",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 360,
+   "protein": 7,
+   "carbs": 47,
+   "fats": 16
+  }
+ },
+ {
+  "id": "6ae4ffba-b34e-4a09-b6e3-6d766ea890ac",
+  "slug": "cachupa",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "6aff82a0-4ff8-4d85-a9e3-afb1f73ffa0b",
+  "slug": "poisson-braisé-conakry-guinea",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "6b0c46b8-7725-4c89-9231-da3c622d1e04",
+  "slug": "ebbeh-gambia",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Soup"
+  }
+ },
+ {
+  "id": "6cbc4ef5-a9c8-4259-948e-d309e4d13c57",
+  "slug": "mhancha-morocco",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 444,
+   "protein": 10,
+   "carbs": 37,
+   "fats": 30
+  }
+ },
+ {
+  "id": "6eb82a24-17c5-49f7-a1c0-fb9b103c08c6",
+  "slug": "madesu-drc",
+  "before": {
+   "ingredients": [
+    {
+     "item": "Dry black-eyed peas (Madesu)",
+     "unit": "cups",
+     "notes": "soaked overnight",
+     "quantity": "2"
+    },
+    {
+     "item": "Red palm oil (Malaï)",
+     "unit": "cup",
+     "notes": "",
+     "quantity": "0.25"
+    },
+    {
+     "item": "Onion",
+     "unit": "large",
+     "notes": "finely chopped",
+     "quantity": "1"
+    },
+    {
+     "item": "Garlic",
+     "unit": "cloves",
+     "notes": "minced",
+     "quantity": "3"
+    },
+    {
+     "item": "Tomato paste",
+     "unit": "tablespoons",
+     "notes": "",
+     "quantity": "2"
+    },
+    {
+     "item": "Fresh tomatoes",
+     "unit": "medium",
+     "notes": "diced",
+     "quantity": "2"
+    },
+    {
+     "item": "Scotch bonnet pepper",
+     "unit": "whole",
+     "notes": "or to taste, left whole for mild heat",
+     "quantity": "1"
+    },
+    {
+     "item": "Maggi cube (or similar bouillon)",
+     "unit": "cube",
+     "notes": "crumbled",
+     "quantity": "1"
+    },
+    {
+     "item": "Salt",
+     "unit": "teaspoon",
+     "notes": "or to taste",
+     "quantity": "1"
+    },
+    {
+     "item": "Water",
+     "unit": "cups",
+     "notes": "",
+     "quantity": "5"
+    }
+   ],
+   "steps": [
+    "Rinse the soaked black-eyed peas thoroughly and place them in a large pot.",
+    "Add 5 cups of fresh water to the pot with the black-eyed peas and bring to a boil. Reduce heat and simmer for 40-50 minutes, or until partially tender.",
+    "While the peas are simmering, heat the red palm oil in a separate large pot or Dutch oven over medium heat.",
+    "Add the chopped onion to the hot palm oil and sauté until translucent, about 5-7 minutes.",
+    "Stir in the minced garlic and cook for another minute until fragrant.",
+    "Add the tomato paste and diced fresh tomatoes to the pot, stirring well. Cook for 5-8 minutes, allowing the tomatoes to break down and the sauce to thicken slightly.",
+    "Carefully transfer the partially cooked black-eyed peas and their cooking liquid into the pot with the tomato mixture.",
+    "Add the whole Scotch bonnet pepper and the crumbled Maggi cube to the stew. Season with salt.",
+    "Bring the stew to a gentle simmer, then cover the pot and cook for another 30-45 minutes, or until the black-eyed peas are very tender and the stew has thickened to your desired consistency.",
+    "Remove the whole Scotch bonnet pepper if you prefer less heat before serving."
+   ]
+  },
+  "after": {
+   "ingredients": [
+    {
+     "item": "Dry black-eyed peas (Madesu)",
+     "unit": "cups",
+     "notes": "soaked overnight",
+     "quantity": "2"
+    },
+    {
+     "item": "Red palm oil (Malaï)",
+     "unit": "cup",
+     "notes": "",
+     "quantity": "0.25"
+    },
+    {
+     "item": "Onion",
+     "unit": "large",
+     "notes": "finely chopped",
+     "quantity": "1"
+    },
+    {
+     "item": "Garlic",
+     "unit": "cloves",
+     "notes": "minced",
+     "quantity": "3"
+    },
+    {
+     "item": "Tomato paste",
+     "unit": "tablespoons",
+     "notes": "",
+     "quantity": "2"
+    },
+    {
+     "item": "Fresh tomatoes",
+     "unit": "medium",
+     "notes": "diced",
+     "quantity": "2"
+    },
+    {
+     "item": "Scotch bonnet pepper",
+     "unit": "whole",
+     "notes": "or to taste, left whole for mild heat",
+     "quantity": "1"
+    },
+    {
+     "item": "Vegetable stock cube",
+     "unit": "cube",
+     "notes": "crumbled",
+     "quantity": "1"
+    },
+    {
+     "item": "Salt",
+     "unit": "teaspoon",
+     "notes": "or to taste",
+     "quantity": "1"
+    },
+    {
+     "item": "Water",
+     "unit": "cups",
+     "notes": "",
+     "quantity": "5"
+    }
+   ],
+   "steps": [
+    "Rinse the soaked black-eyed peas thoroughly and place them in a large pot.",
+    "Add 5 cups of fresh water to the pot with the black-eyed peas and bring to a boil. Reduce heat and simmer for 40-50 minutes, or until partially tender.",
+    "While the peas are simmering, heat the red palm oil in a separate large pot or Dutch oven over medium heat.",
+    "Add the chopped onion to the hot palm oil and sauté until translucent, about 5-7 minutes.",
+    "Stir in the minced garlic and cook for another minute until fragrant.",
+    "Add the tomato paste and diced fresh tomatoes to the pot, stirring well. Cook for 5-8 minutes, allowing the tomatoes to break down and the sauce to thicken slightly.",
+    "Carefully transfer the partially cooked black-eyed peas and their cooking liquid into the pot with the tomato mixture.",
+    "Add the whole Scotch bonnet pepper and the crumbled vegetable stock cube to the stew. Season with salt.",
+    "Bring the stew to a gentle simmer, then cover the pot and cook for another 30-45 minutes, or until the black-eyed peas are very tender and the stew has thickened to your desired consistency.",
+    "Remove the whole Scotch bonnet pepper if you prefer less heat before serving."
+   ]
+  }
+ },
+ {
+  "id": "6f672d0a-a2a5-4035-9630-fa817064f9be",
+  "slug": "bocado-de-coco-equatorial-guinea",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Dessert"
+  }
+ },
+ {
+  "id": "6fab7f25-3a40-4633-b38f-ed16c27433c5",
+  "slug": "yassa-béninois-benin",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "73998c4b-1694-43f2-bf3f-fbbe88e806b9",
+  "slug": "achara-ng",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Condiment"
+  }
+ },
+ {
+  "id": "741da350-1738-46fb-baf7-794777461706",
+  "slug": "burukutu-nigeria",
+  "before": {
+   "ingredients": [
+    {
+     "name": "sorghum grains",
+     "unit": "kg",
+     "group": null,
+     "display": "2 kg sorghum grains (red or white)",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    },
+    {
+     "name": "millet grains",
+     "unit": "g",
+     "group": null,
+     "display": "500 g millet grains (optional, for flavor variation)",
+     "optional": true,
+     "quantity": 500,
+     "preparation_note": null
+    },
+    {
+     "name": "water",
+     "unit": "liters",
+     "group": null,
+     "display": "5 liters water, for steeping",
+     "optional": false,
+     "quantity": 5,
+     "preparation_note": null
+    },
+    {
+     "name": "water",
+     "unit": "liters",
+     "group": null,
+     "display": "10 liters water, for boiling and fermentation",
+     "optional": false,
+     "quantity": 10,
+     "preparation_note": null
+    },
+    {
+     "name": "baobab fruit pulp",
+     "unit": "g",
+     "group": null,
+     "display": "150 g baobab fruit pulp (for acidification, optional but traditional)",
+     "optional": true,
+     "quantity": 150,
+     "preparation_note": null
+    },
+    {
+     "name": "dried ginger root",
+     "unit": "g",
+     "group": null,
+     "display": "50 g dried ginger root (for flavor, optional)",
+     "optional": true,
+     "quantity": 50,
+     "preparation_note": null
+    },
+    {
+     "name": "of active starter culture",
+     "unit": "small",
+     "group": null,
+     "display": "1 small piece of active starter culture (from previous batch or wild yeast source)",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    }
+   ]
+  },
+  "after": {
+   "ingredients": [
+    {
+     "name": "sorghum grains",
+     "unit": "kg",
+     "group": null,
+     "display": "2 kg sorghum grains (red or white)",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    },
+    {
+     "name": "millet grains",
+     "unit": "g",
+     "group": null,
+     "display": "500 g millet grains (optional, for flavor variation)",
+     "optional": true,
+     "quantity": 500,
+     "preparation_note": null
+    },
+    {
+     "name": "water",
+     "unit": "liters",
+     "group": null,
+     "display": "5 liters water, for steeping",
+     "optional": false,
+     "quantity": 5,
+     "preparation_note": null
+    },
+    {
+     "name": "water",
+     "unit": "liters",
+     "group": null,
+     "display": "10 liters water, for boiling and fermentation",
+     "optional": false,
+     "quantity": 10,
+     "preparation_note": null
+    },
+    {
+     "name": "baobab fruit pulp",
+     "unit": "g",
+     "group": null,
+     "display": "150 g baobab fruit pulp (for acidification, optional but traditional)",
+     "optional": true,
+     "quantity": 150,
+     "preparation_note": null
+    },
+    {
+     "name": "dried ginger root",
+     "unit": "g",
+     "group": null,
+     "display": "50 g dried ginger root (for flavor, optional)",
+     "optional": true,
+     "quantity": 50,
+     "preparation_note": null
+    },
+    {
+     "name": "active starter culture",
+     "unit": "small",
+     "group": null,
+     "display": "1 small piece of active starter culture (from previous batch or wild yeast source)",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "749cf3c7-0a4e-41e7-a236-7c3b36cda596",
+  "slug": "stuffed-pigeon-hamam-mahshi",
+  "before": {
+   "ingredients": [
+    {
+     "name": "squabs",
+     "unit": "whole",
+     "group": null,
+     "display": "2 whole squabs (pigeons)",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    },
+    {
+     "name": "cracked freekeh",
+     "unit": "cup",
+     "group": null,
+     "display": "1 cup cracked freekeh",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "yellow onion",
+     "unit": "medium",
+     "group": null,
+     "display": "1 medium yellow onion",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "ghee",
+     "unit": "tablespoons",
+     "group": null,
+     "display": "3 tablespoons ghee",
+     "optional": false,
+     "quantity": 3,
+     "preparation_note": null
+    },
+    {
+     "name": "cinnamon",
+     "unit": "teaspoon",
+     "group": null,
+     "display": "1/2 teaspoon cinnamon",
+     "optional": false,
+     "quantity": 0.5,
+     "preparation_note": null
+    }
+   ]
+  },
+  "after": {
+   "ingredients": [
+    {
+     "name": "squabs",
+     "unit": "whole",
+     "group": null,
+     "display": "2 whole squabs (pigeons)",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    },
+    {
+     "name": "cracked freekeh",
+     "unit": "cup",
+     "group": null,
+     "display": "1 cup cracked freekeh",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "yellow onion",
+     "unit": "medium",
+     "group": null,
+     "display": "1 medium yellow onion",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "ghee",
+     "unit": "tablespoons",
+     "group": null,
+     "display": "3 tablespoons ghee",
+     "optional": false,
+     "quantity": 3,
+     "preparation_note": null
+    },
+    {
+     "name": "cinnamon",
+     "unit": "teaspoon",
+     "group": null,
+     "display": "1/2 teaspoon cinnamon",
+     "optional": false,
+     "quantity": 0.5,
+     "preparation_note": null
+    },
+    {
+     "name": "liver",
+     "display": "liver",
+     "quantity": null,
+     "unit": null,
+     "group": null,
+     "optional": false,
+     "preparation_note": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "74c67a2b-c5e0-4bc4-97d5-e17cf1d5fbbf",
+  "slug": "aish-tanoor-libya",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Bread"
+  }
+ },
+ {
+  "id": "76f05699-6174-498d-8f38-a92d46069c73",
+  "slug": "sauce-arachide-gabon",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 601,
+   "protein": 35,
+   "carbs": 14,
+   "fats": 46
+  }
+ },
+ {
+  "id": "76f43870-1ef0-4d8b-9cb2-396ef90a46ff",
+  "slug": "molho-de-piri-piri-santomense-sao-tome-and-principe",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Sauce"
+  }
+ },
+ {
+  "id": "77109e83-5843-4acb-a022-15d9c2eb293b",
+  "slug": "moroccan-cooked-vegetable-salads-morocco",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 188,
+   "protein": 3,
+   "carbs": 23,
+   "fats": 10
+  }
+ },
+ {
+  "id": "778f1178-1165-40f3-bf93-ced3e3beed31",
+  "slug": "pastilla-morocco",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 611,
+   "protein": 31,
+   "carbs": 34,
+   "fats": 40
+  }
+ },
+ {
+  "id": "780ce5ae-463a-472b-acab-9186068e5a54",
+  "slug": "boisson-gingembre-gabon",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Drink"
+  }
+ },
+ {
+  "id": "78f545c7-8b35-414e-b905-ee139f578c9d",
+  "slug": "sauce-gombo-gabon",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 309,
+   "protein": 33,
+   "carbs": 13,
+   "fats": 14
+  }
+ },
+ {
+  "id": "797ba5d5-7d19-4278-86e9-27f1444b8435",
+  "slug": "poulet-à-la-nyembwe-congo-republic-of-the-congo",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "79fde72c-f7e4-4df6-84be-ac9b061d20a4",
+  "slug": "doro-wat-ethiopia",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "7b01b2ef-d1c7-4f6c-8c1f-ca00cbec0d41",
+  "slug": "yassa-poisson-senegal",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "7b1fde31-7090-4569-98f0-4ffae512f047",
+  "slug": "foutou-de-banane-togo-togo",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Side"
+  }
+ },
+ {
+  "id": "7bc6d98f-b4c7-472b-9b12-c638a93efdfb",
+  "slug": "bunny-chow",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "7c09807c-50c1-418f-a7f9-4121f4e18ea9",
+  "slug": "mukeke-wa-tanganyika-burundi",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "7c809f4b-cca1-4a10-aabf-36a1278b6d00",
+  "slug": "poulet-à-la-moambé-centrafricain-central-african-republic",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "7d351ee9-566e-412b-87a4-181d02f40947",
+  "slug": "ubunyobwa-burundi",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Sauce"
+  }
+ },
+ {
+  "id": "7df19071-b0bc-4b9b-be2e-23b1ad580bb7",
+  "slug": "amlou-morocco",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 287,
+   "protein": 7,
+   "carbs": 11,
+   "fats": 26
+  }
+ },
+ {
+  "id": "7fcf884d-fbd9-4d65-bbd2-50200db317e3",
+  "slug": "wonjo-gambia",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Drink"
+  }
+ },
+ {
+  "id": "80c741a2-c386-48c8-b0ce-35411e2e383e",
+  "slug": "egusi-soup-nigeria",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Soup"
+  }
+ },
+ {
+  "id": "80dc854e-0fa0-4276-91fb-c99f29b133c7",
+  "slug": "rfissa-trid-chicken-morocco",
+  "before": {
+   "ingredients": [
+    {
+     "name": "chicken",
+     "unit": null,
+     "group": null,
+     "display": "chicken",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "onions",
+     "unit": null,
+     "group": null,
+     "display": "onions",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "fenugreek",
+     "unit": null,
+     "group": null,
+     "display": "fenugreek",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "ras el hanout",
+     "unit": null,
+     "group": null,
+     "display": "ras el hanout",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "saffron",
+     "unit": null,
+     "group": null,
+     "display": "saffron",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "smen or butter",
+     "unit": null,
+     "group": null,
+     "display": "smen or butter",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "lentils",
+     "unit": null,
+     "group": null,
+     "display": "lentils",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "msemen or trid",
+     "unit": null,
+     "group": null,
+     "display": "msemen or trid",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "oil",
+     "unit": null,
+     "group": null,
+     "display": "oil",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "salt",
+     "unit": null,
+     "group": null,
+     "display": "salt",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "pepper",
+     "unit": null,
+     "group": null,
+     "display": "pepper",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    }
+   ],
+   "category": null
+  },
+  "after": {
+   "ingredients": [
+    {
+     "name": "chicken",
+     "unit": null,
+     "group": null,
+     "display": "chicken",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "onions",
+     "unit": null,
+     "group": null,
+     "display": "onions",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "fenugreek",
+     "unit": null,
+     "group": null,
+     "display": "fenugreek",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "ras el hanout",
+     "unit": null,
+     "group": null,
+     "display": "ras el hanout",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "saffron",
+     "unit": null,
+     "group": null,
+     "display": "saffron",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "smen or butter",
+     "unit": null,
+     "group": null,
+     "display": "smen or butter",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "lentils",
+     "unit": null,
+     "group": null,
+     "display": "lentils",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "msemen or trid",
+     "unit": null,
+     "group": null,
+     "display": "msemen or trid",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "oil",
+     "unit": null,
+     "group": null,
+     "display": "oil",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "salt",
+     "unit": null,
+     "group": null,
+     "display": "salt",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "pepper",
+     "unit": null,
+     "group": null,
+     "display": "pepper",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "bread",
+     "display": "bread",
+     "quantity": null,
+     "unit": null,
+     "group": null,
+     "optional": false,
+     "preparation_note": null
+    }
+   ],
+   "category": "Main"
+  }
+ },
+ {
+  "id": "80eae0d6-a3e1-4b43-b7ea-c89ca1362ba3",
+  "slug": "renga-renga-burundi",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Side"
+  }
+ },
+ {
+  "id": "81944577-a933-4091-a24d-46ea136a96ae",
+  "slug": "sauce-gumbo-okra-stew-benin-togo",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "81fdbdb2-e0ad-4971-ad49-5cc5fc52de24",
+  "slug": "nshima-kapenta-zambia-zimbabwe",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "8292e551-10c7-4dc0-9b3c-19d7dd59874f",
+  "slug": "fattah-egypt",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "8418fa9b-9950-4324-869b-17941fccb001",
+  "slug": "fura-niger",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Porridge"
+  }
+ },
+ {
+  "id": "841a62c4-3526-4941-bcf8-bad3bb1308b5",
+  "slug": "thieboudienne",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "8622efe3-fbe5-4ada-b391-819729d250dc",
+  "slug": "ofam-plantain-loaf-ghana",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Side"
+  }
+ },
+ {
+  "id": "868a8f35-7b03-4baa-adab-9b97055cccb0",
+  "slug": "kanda-ti-nyma-central-african-republic",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "868fcf57-99e9-4480-bba8-21d52b8d3f18",
+  "slug": "soumbala-burkina-faso",
+  "before": {
+   "ingredients": [
+    {
+     "name": "dried African locust beans",
+     "unit": "kg",
+     "group": null,
+     "display": "2 kg dried African locust beans (Parkia biglobosa)",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    },
+    {
+     "name": "water",
+     "unit": "liters",
+     "group": null,
+     "display": "5 liters water (for initial boiling and subsequent rinses)",
+     "optional": false,
+     "quantity": 5,
+     "preparation_note": null
+    },
+    {
+     "name": "wood ash",
+     "unit": "grams",
+     "group": null,
+     "display": "200 grams wood ash (for de-hulling, traditionally from shea or millet stalks)",
+     "optional": false,
+     "quantity": 200,
+     "preparation_note": null
+    },
+    {
+     "name": "clean water",
+     "unit": "liter",
+     "group": null,
+     "display": "1 liter clean water (for ash solution)",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": ", clean leaves",
+     "unit": null,
+     "group": null,
+     "display": "Large, clean leaves (e.g., from hibiscus, banana, or baobab, for wrapping during fermentation)",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "100 grams millet flour",
+     "unit": null,
+     "group": null,
+     "display": "Optional: 100 grams millet flour (for binding if shaping into balls, though not always traditional for bulk fermentation)",
+     "optional": true,
+     "quantity": null,
+     "preparation_note": null
+    }
+   ]
+  },
+  "after": {
+   "ingredients": [
+    {
+     "name": "dried African locust beans",
+     "unit": "kg",
+     "group": null,
+     "display": "2 kg dried African locust beans (Parkia biglobosa)",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    },
+    {
+     "name": "water",
+     "unit": "liters",
+     "group": null,
+     "display": "5 liters water (for initial boiling and subsequent rinses)",
+     "optional": false,
+     "quantity": 5,
+     "preparation_note": null
+    },
+    {
+     "name": "wood ash",
+     "unit": "grams",
+     "group": null,
+     "display": "200 grams wood ash (for de-hulling, traditionally from shea or millet stalks)",
+     "optional": false,
+     "quantity": 200,
+     "preparation_note": null
+    },
+    {
+     "name": "clean water",
+     "unit": "liter",
+     "group": null,
+     "display": "1 liter clean water (for ash solution)",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "clean leaves",
+     "unit": null,
+     "group": null,
+     "display": "Large, clean leaves (e.g., from hibiscus, banana, or baobab, for wrapping during fermentation)",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "100 grams millet flour",
+     "unit": null,
+     "group": null,
+     "display": "Optional: 100 grams millet flour (for binding if shaping into balls, though not always traditional for bulk fermentation)",
+     "optional": true,
+     "quantity": null,
+     "preparation_note": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "8742edf3-c91f-47b5-889d-ef0468ed3c1a",
+  "slug": "ofe-nsala-white-soup-nigeria",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Soup"
+  }
+ },
+ {
+  "id": "88f863a6-80d6-4838-b809-a0e908ead6e8",
+  "slug": "sauce-kouka-burkina-faso",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "89d4507d-5f04-42a9-a2ca-a834ab89da61",
+  "slug": "maamoul-morocco",
+  "before": {
+   "ingredients": [
+    {
+     "name": "fine semolina",
+     "unit": "g",
+     "group": null,
+     "display": "500g fine semolina",
+     "optional": false,
+     "quantity": 500,
+     "preparation_note": null
+    },
+    {
+     "name": "all-purpose flour",
+     "unit": "g",
+     "group": null,
+     "display": "250g all-purpose flour",
+     "optional": false,
+     "quantity": 250,
+     "preparation_note": null
+    },
+    {
+     "name": "unsalted butter",
+     "unit": "g",
+     "group": null,
+     "display": "250g unsalted butter, melted and cooled slightly",
+     "optional": false,
+     "quantity": 250,
+     "preparation_note": null
+    },
+    {
+     "name": "orange blossom water",
+     "unit": "ml",
+     "group": null,
+     "display": "120ml orange blossom water",
+     "optional": false,
+     "quantity": 120,
+     "preparation_note": null
+    },
+    {
+     "name": "rose water",
+     "unit": "ml",
+     "group": null,
+     "display": "60ml rose water",
+     "optional": false,
+     "quantity": 60,
+     "preparation_note": null
+    },
+    {
+     "name": "mahlab",
+     "unit": "teaspoon",
+     "group": null,
+     "display": "1/2 teaspoon mahlab (optional, for authentic aroma)",
+     "optional": true,
+     "quantity": 0.5,
+     "preparation_note": null
+    },
+    {
+     "name": "of salt",
+     "unit": null,
+     "group": null,
+     "display": "Pinch of salt",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "date paste",
+     "unit": "g",
+     "group": null,
+     "display": "300g date paste (for filling)",
+     "optional": false,
+     "quantity": 300,
+     "preparation_note": null
+    },
+    {
+     "name": "olive oil",
+     "unit": "tablespoons",
+     "group": null,
+     "display": "2 tablespoons olive oil (for date paste)",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    },
+    {
+     "name": "ground cinnamon",
+     "unit": "teaspoon",
+     "group": null,
+     "display": "1 teaspoon ground cinnamon (for date paste)",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "chopped walnuts or almonds",
+     "unit": "g",
+     "group": null,
+     "display": "150g chopped walnuts or almonds (optional filling)",
+     "optional": true,
+     "quantity": 150,
+     "preparation_note": null
+    },
+    {
+     "name": "Powdered sugar",
+     "unit": null,
+     "group": null,
+     "display": "Powdered sugar, for dusting",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    }
+   ]
+  },
+  "after": {
+   "ingredients": [
+    {
+     "name": "fine semolina",
+     "unit": "g",
+     "group": null,
+     "display": "500g fine semolina",
+     "optional": false,
+     "quantity": 500,
+     "preparation_note": null
+    },
+    {
+     "name": "all-purpose flour",
+     "unit": "g",
+     "group": null,
+     "display": "250g all-purpose flour",
+     "optional": false,
+     "quantity": 250,
+     "preparation_note": null
+    },
+    {
+     "name": "unsalted butter",
+     "unit": "g",
+     "group": null,
+     "display": "250g unsalted butter, melted and cooled slightly",
+     "optional": false,
+     "quantity": 250,
+     "preparation_note": null
+    },
+    {
+     "name": "orange blossom water",
+     "unit": "ml",
+     "group": null,
+     "display": "120ml orange blossom water",
+     "optional": false,
+     "quantity": 120,
+     "preparation_note": null
+    },
+    {
+     "name": "rose water",
+     "unit": "ml",
+     "group": null,
+     "display": "60ml rose water",
+     "optional": false,
+     "quantity": 60,
+     "preparation_note": null
+    },
+    {
+     "name": "mahlab",
+     "unit": "teaspoon",
+     "group": null,
+     "display": "1/2 teaspoon mahlab (optional, for authentic aroma)",
+     "optional": true,
+     "quantity": 0.5,
+     "preparation_note": null
+    },
+    {
+     "name": "salt",
+     "unit": null,
+     "group": null,
+     "display": "Pinch of salt",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "date paste",
+     "unit": "g",
+     "group": null,
+     "display": "300g date paste (for filling)",
+     "optional": false,
+     "quantity": 300,
+     "preparation_note": null
+    },
+    {
+     "name": "olive oil",
+     "unit": "tablespoons",
+     "group": null,
+     "display": "2 tablespoons olive oil (for date paste)",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    },
+    {
+     "name": "ground cinnamon",
+     "unit": "teaspoon",
+     "group": null,
+     "display": "1 teaspoon ground cinnamon (for date paste)",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "chopped walnuts or almonds",
+     "unit": "g",
+     "group": null,
+     "display": "150g chopped walnuts or almonds (optional filling)",
+     "optional": true,
+     "quantity": 150,
+     "preparation_note": null
+    },
+    {
+     "name": "Powdered sugar",
+     "unit": null,
+     "group": null,
+     "display": "Powdered sugar, for dusting",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "8a332dc7-f235-4872-b960-a1a05da3b840",
+  "slug": "matoke-with-beef-stew",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "8a6d3462-8fa6-45ad-87b6-51c8b4bb7562",
+  "slug": "ravitoto-sy-henakisoa-madagascar",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "8b37f532-96de-4598-967f-cab6cc8cb351",
+  "slug": "bilá-equatorial-guinea",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "8b7bed7a-f435-48e0-9182-344fc2535875",
+  "slug": "moroccan-tagine",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "8b91c2ad-e68d-47f5-9470-63fcec2c4949",
+  "slug": "amashaza-namateke-burundi",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "8bde8bb6-af81-4562-93e2-c986ebad0344",
+  "slug": "kilishi-spiced-jerky",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Snack"
+  }
+ },
+ {
+  "id": "8c02b61e-d861-495d-8c0c-ecdcbdd45842",
+  "slug": "ukwaju-kenya",
+  "before": {
+   "ingredients": [
+    {
+     "name": "fresh tamarind pods",
+     "unit": "grams",
+     "group": null,
+     "display": "500 grams fresh tamarind pods (or 250g concentrated tamarind pulp)",
+     "optional": false,
+     "quantity": 500,
+     "preparation_note": null
+    },
+    {
+     "name": "warm water",
+     "unit": "liters",
+     "group": null,
+     "display": "1 1/2 liters warm water (for soaking/diluting)",
+     "optional": false,
+     "quantity": 1.5,
+     "preparation_note": null
+    },
+    {
+     "name": "granulated sugar",
+     "unit": null,
+     "group": null,
+     "display": "200-300 grams granulated sugar (to taste)",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "cm piece fresh ginger",
+     "unit": null,
+     "group": null,
+     "display": "5 cm piece fresh ginger, peeled and thinly sliced (optional, for subtle spice)",
+     "optional": true,
+     "quantity": 5,
+     "preparation_note": null
+    },
+    {
+     "name": "Juice of 1-2 limes",
+     "unit": null,
+     "group": null,
+     "display": "Juice of 1-2 limes (optional, for extra zest)",
+     "optional": true,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "of salt",
+     "unit": null,
+     "group": null,
+     "display": "Pinch of salt (optional, to balance sweetness)",
+     "optional": true,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "Ice cubes",
+     "unit": null,
+     "group": null,
+     "display": "Ice cubes (for serving)",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    }
+   ]
+  },
+  "after": {
+   "ingredients": [
+    {
+     "name": "fresh tamarind pods",
+     "unit": "grams",
+     "group": null,
+     "display": "500 grams fresh tamarind pods (or 250g concentrated tamarind pulp)",
+     "optional": false,
+     "quantity": 500,
+     "preparation_note": null
+    },
+    {
+     "name": "warm water",
+     "unit": "liters",
+     "group": null,
+     "display": "1 1/2 liters warm water (for soaking/diluting)",
+     "optional": false,
+     "quantity": 1.5,
+     "preparation_note": null
+    },
+    {
+     "name": "granulated sugar",
+     "unit": null,
+     "group": null,
+     "display": "200-300 grams granulated sugar (to taste)",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "cm piece fresh ginger",
+     "unit": null,
+     "group": null,
+     "display": "5 cm piece fresh ginger, peeled and thinly sliced (optional, for subtle spice)",
+     "optional": true,
+     "quantity": 5,
+     "preparation_note": null
+    },
+    {
+     "name": "Juice of 1-2 limes",
+     "unit": null,
+     "group": null,
+     "display": "Juice of 1-2 limes (optional, for extra zest)",
+     "optional": true,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "salt",
+     "unit": null,
+     "group": null,
+     "display": "Pinch of salt (optional, to balance sweetness)",
+     "optional": true,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "Ice cubes",
+     "unit": null,
+     "group": null,
+     "display": "Ice cubes (for serving)",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "8c7d6428-4bd4-48ed-8447-a087d7fb1b99",
+  "slug": "calulu-de-peixe-santomense-sao-tome-and-principe",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "8cb957ea-bee5-4a20-95b1-2769bb65866e",
+  "slug": "koki-black-eyed-pea-pudding-cameroon",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Snack"
+  }
+ },
+ {
+  "id": "8df64f00-2f9a-4c1c-a045-5e8e99181748",
+  "slug": "dombolo-steamed-south-africa",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Bread"
+  }
+ },
+ {
+  "id": "8e2c53b9-b6e1-4865-aa6f-4e835a3c89d4",
+  "slug": "ibiharage-vya-kirundi-burundi",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "8e495fa4-1b20-4156-b333-ffd9ad76ec42",
+  "slug": "palm-butter-soup-liberia-liberia",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Soup"
+  }
+ },
+ {
+  "id": "8e92bca9-7163-44c7-8023-19151b413581",
+  "slug": "poisson-à-la-sauce-coco-comoros",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "90438d54-9974-436f-a8ab-d4f6729c569d",
+  "slug": "sopa-de-peixe-da-ilha-sao-tome-and-principe",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Soup"
+  }
+ },
+ {
+  "id": "919e1816-42c1-4ed8-b274-1263218c6a5c",
+  "slug": "kokonte-groundnut-soup-ghana-togo",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Soup"
+  }
+ },
+ {
+  "id": "91ed6240-64f8-40b8-ba79-89404972f865",
+  "slug": "estofado-de-antelope-equatorial-guinea",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "9217f666-8fc2-49c8-84b8-8380e9895717",
+  "slug": "yam-abunu-abunu-ghana",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "92fea45b-108f-4591-bfb2-bdafd9ee4d9d",
+  "slug": "motoho-lesotho",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Porridge"
+  }
+ },
+ {
+  "id": "9419ba87-fb2a-4794-a4d6-c0fb5b69c5a4",
+  "slug": "kooso-bf",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Snack"
+  }
+ },
+ {
+  "id": "942f421e-703b-4972-9b1a-d6aa12c033af",
+  "slug": "nyebbeh-gambia",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "95f25e38-7d43-45c6-bf86-5e8105a3f365",
+  "slug": "blablá-sao-tome-and-principe",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "9706d272-9a48-4460-b7b9-633a7eb4887f",
+  "slug": "omena-fry-silver-cyprinid-kenya-luo",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Snack"
+  }
+ },
+ {
+  "id": "982e35f5-709b-4951-aa9c-18932f4f4921",
+  "slug": "attieke-grilled-fish-peppe-ivory-coast",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "984dda73-5437-4e1d-ae22-a6b02d752f16",
+  "slug": "stuffed-sardines-morocco",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 577,
+   "protein": 37,
+   "carbs": 15,
+   "fats": 41
+  }
+ },
+ {
+  "id": "995dfd94-b3e2-480a-b142-d800365f6cd2",
+  "slug": "basbaas-cagaar-djibouti",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Condiment"
+  }
+ },
+ {
+  "id": "9aa40579-9570-4e32-8816-e1e14e363438",
+  "slug": "moroccan-spiced-lamb-koftas",
+  "before": {
+   "prep_time_minutes": 0
+  },
+  "after": {
+   "prep_time_minutes": 15
+  }
+ },
+ {
+  "id": "9aed6287-2907-4444-b4e5-748420521cfb",
+  "slug": "sidvudvu-eswatini",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Porridge"
+  }
+ },
+ {
+  "id": "9b388b15-7cc0-432a-a395-da7206a451db",
+  "slug": "bourgeois-grillé-seychelles",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "9b43c348-04c1-47fc-9ac6-842d4117e5bf",
+  "slug": "harcha",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 321,
+   "protein": 7,
+   "carbs": 40,
+   "fats": 15
+  }
+ },
+ {
+  "id": "9bec1244-de05-421e-b77d-8107424082a1",
+  "slug": "achu-yellow-soup-cameroon",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Soup"
+  }
+ },
+ {
+  "id": "9c106580-b885-44a2-9055-7b542e825c82",
+  "slug": "kabalagala-uganda",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 384,
+   "protein": 5,
+   "carbs": 62,
+   "fats": 15
+  }
+ },
+ {
+  "id": "9c731789-f05d-4976-9cc4-b70537d5474a",
+  "slug": "katogo-uganda",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "9cba7f1f-7904-47fb-b6d8-6ead01b9c289",
+  "slug": "aprapransa-ghana",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "9d2d09f8-3aef-4abf-9809-2f07f022fa7d",
+  "slug": "seffa",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 774,
+   "protein": 37,
+   "carbs": 65,
+   "fats": 40
+  }
+ },
+ {
+  "id": "9f3348ac-fa9c-4a70-a9ac-9d3e6115529e",
+  "slug": "dundu-da-yaji-niger",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Snack"
+  }
+ },
+ {
+  "id": "a035bff4-7988-4464-9616-7d1ebfe66062",
+  "slug": "bofrot",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Snack"
+  }
+ },
+ {
+  "id": "a03ad3a3-edd1-4a2c-afc9-fbbb4bd4cdf3",
+  "slug": "fatta-sudaniyya-sudan",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "a1440ec2-ec1b-4c21-bb56-ba61a5496947",
+  "slug": "ladob-sale-seychelles",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "a146991b-41e5-46d2-a259-02b40270b12f",
+  "slug": "ayamase-ofada-green-stew-nigeria",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "a167697f-b471-41ad-99e4-40d4f65cce66",
+  "slug": "salsa-piri-piri-guineana-equatorial-guinea",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Sauce"
+  }
+ },
+ {
+  "id": "a18a3256-4a81-4bfd-a7a0-768f4bda3248",
+  "slug": "abacha-ugba-ng",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Salad"
+  }
+ },
+ {
+  "id": "a207809b-4360-4084-a357-abbd57d287bb",
+  "slug": "morogo-amaranth-greens-botswana-sa",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Side"
+  }
+ },
+ {
+  "id": "a24a2e81-f7db-4017-b70c-4fe32641dbed",
+  "slug": "koose-gh",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Snack"
+  }
+ },
+ {
+  "id": "a3690f54-0eab-4060-8804-b27856e74cdb",
+  "slug": "pilau",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "a3f6e97e-fcc3-4ad4-845f-c39120c459e8",
+  "slug": "nyembwe-chicken-gabon",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "a4409abf-1f23-4e52-ab29-fa2ca1785193",
+  "slug": "dukkah-nuts-eg",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Condiment"
+  }
+ },
+ {
+  "id": "a5f9e96c-21dc-4588-b54b-73c952e576f9",
+  "slug": "maafe-ml",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "a69221c9-9043-479f-b9db-4c4de65ffc6f",
+  "slug": "swazi-emasi-etinkhobe",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Porridge"
+  }
+ },
+ {
+  "id": "a7163739-d418-4a38-8d2b-a90a53764438",
+  "slug": "moroccan-almond-milk-morocco",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 334,
+   "protein": 11,
+   "carbs": 21,
+   "fats": 25
+  }
+ },
+ {
+  "id": "a766a479-f351-484b-8d2e-5b69daf4aa21",
+  "slug": "turkey-hawawshi",
+  "before": {
+   "ingredients": [
+    {
+     "name": "whole wheat pita bread",
+     "text": "4 pieces whole wheat pita bread",
+     "unit": "pieces",
+     "notes": "",
+     "amount": "4"
+    },
+    {
+     "name": "ground turkey",
+     "text": "1.5 pounds ground turkey",
+     "unit": "pounds",
+     "notes": "",
+     "amount": "1.5"
+    },
+    {
+     "name": "dried apricot",
+     "text": "0.25 cup dried apricot",
+     "unit": "cup",
+     "notes": "",
+     "amount": "0.25"
+    },
+    {
+     "name": "harissa paste",
+     "text": "3 tablespoons harissa paste",
+     "unit": "tablespoons",
+     "notes": "",
+     "amount": "3"
+    }
+   ]
+  },
+  "after": {
+   "ingredients": [
+    {
+     "name": "whole wheat pita bread",
+     "text": "4 pieces whole wheat pita bread",
+     "unit": "pieces",
+     "notes": "",
+     "amount": "4"
+    },
+    {
+     "name": "ground turkey",
+     "text": "1.5 pounds ground turkey",
+     "unit": "pounds",
+     "notes": "",
+     "amount": "1.5"
+    },
+    {
+     "name": "dried apricot",
+     "text": "0.25 cup dried apricot",
+     "unit": "cup",
+     "notes": "",
+     "amount": "0.25"
+    },
+    {
+     "name": "harissa paste",
+     "text": "3 tablespoons harissa paste",
+     "unit": "tablespoons",
+     "notes": "",
+     "amount": "3"
+    },
+    {
+     "name": "egg",
+     "display": "egg",
+     "quantity": null,
+     "unit": null,
+     "group": null,
+     "optional": false,
+     "preparation_note": null
+    },
+    {
+     "name": "breadcrumbs",
+     "display": "breadcrumbs",
+     "quantity": null,
+     "unit": null,
+     "group": null,
+     "optional": false,
+     "preparation_note": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "a82873e0-0178-41b0-aec9-34f5a154ccff",
+  "slug": "torbojee-liberia",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "a82a10fa-d302-420f-8d33-ac0ddd202e4a",
+  "slug": "galinha-a-zambeziana-mozambique",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "a840f6b6-66ad-4a21-b247-ae074bf8a610",
+  "slug": "jollof-arancini-fusion",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Snack"
+  }
+ },
+ {
+  "id": "a95ae15f-b7d0-4c19-b96e-aa32649c12f7",
+  "slug": "briouat-morocco",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 333,
+   "protein": 13,
+   "carbs": 22,
+   "fats": 21
+  }
+ },
+ {
+  "id": "a9a01900-e928-4dfa-8e89-41c950f92881",
+  "slug": "mchicha-wa-nazi-tanzania",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 197,
+   "protein": 6,
+   "carbs": 11,
+   "fats": 16
+  }
+ },
+ {
+  "id": "a9fdde44-d8e4-4358-998a-e80aee711324",
+  "slug": "pondu-saka-saka-drc-congo",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "aa036647-1aa4-4e40-9bcb-42a459045673",
+  "slug": "capitaine-braise-gabon",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 267,
+   "protein": 32,
+   "carbs": 12,
+   "fats": 11
+  }
+ },
+ {
+  "id": "aa268673-da74-4ae5-ac7a-f1a2c209193b",
+  "slug": "fura-da-nono-nigeria-niger",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Porridge"
+  }
+ },
+ {
+  "id": "aa3f3ffa-ad31-45d1-91a1-3177b11457b0",
+  "slug": "bouillon-de-poisson-republic-of-the-congo",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 256,
+   "protein": 33,
+   "carbs": 7,
+   "fats": 11
+  }
+ },
+ {
+  "id": "aa8ea146-1726-4286-813a-e184ae1e9745",
+  "slug": "poisson-salé-aux-bananes-gabon",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "ab52b4ba-7755-4c9d-b6e2-fbe98612b318",
+  "slug": "thieré-mauritanien-mauritania",
+  "before": {
+   "ingredients": [
+    {
+     "name": "millet flour",
+     "unit": "g",
+     "group": null,
+     "display": "400g millet flour",
+     "optional": false,
+     "quantity": 400,
+     "preparation_note": null
+    },
+    {
+     "name": "dried camel",
+     "unit": "g",
+     "group": null,
+     "display": "200g dried camel",
+     "optional": false,
+     "quantity": 200,
+     "preparation_note": null
+    },
+    {
+     "name": "onion",
+     "unit": null,
+     "group": null,
+     "display": "onion",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "tomato",
+     "unit": null,
+     "group": null,
+     "display": "tomato",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "chili",
+     "unit": null,
+     "group": null,
+     "display": "chili",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "oil",
+     "unit": null,
+     "group": null,
+     "display": "oil",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    }
+   ],
+   "category": null
+  },
+  "after": {
+   "ingredients": [
+    {
+     "name": "millet flour",
+     "unit": "g",
+     "group": null,
+     "display": "400g millet flour",
+     "optional": false,
+     "quantity": 400,
+     "preparation_note": null
+    },
+    {
+     "name": "dried camel",
+     "unit": "g",
+     "group": null,
+     "display": "200g dried camel",
+     "optional": false,
+     "quantity": 200,
+     "preparation_note": null
+    },
+    {
+     "name": "onion",
+     "unit": null,
+     "group": null,
+     "display": "onion",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "tomato",
+     "unit": null,
+     "group": null,
+     "display": "tomato",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "chili",
+     "unit": null,
+     "group": null,
+     "display": "chili",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "oil",
+     "unit": null,
+     "group": null,
+     "display": "oil",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "dried meat",
+     "display": "dried meat",
+     "quantity": null,
+     "unit": null,
+     "group": null,
+     "optional": false,
+     "preparation_note": null
+    }
+   ],
+   "category": "Main"
+  }
+ },
+ {
+  "id": "ab7ea014-83d6-4ed8-8882-d79928395c56",
+  "slug": "briouat-aux-amandes-morocco",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 712,
+   "protein": 12,
+   "carbs": 82,
+   "fats": 40
+  }
+ },
+ {
+  "id": "acb221d4-b7a7-4306-b540-87e3fc80625b",
+  "slug": "ngunza-car-central-african-republic",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "acdadb0d-b2c5-4f21-8b04-0c38f0337ac1",
+  "slug": "pondu-na-ngulu-republic-of-the-congo",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "ad3fcf49-f70c-454a-979c-d1bf16af65e8",
+  "slug": "mandazi-ke",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Snack"
+  }
+ },
+ {
+  "id": "ad4e4bce-a7a4-46cb-b987-eb12b7e94dfe",
+  "slug": "walkie-talkies-chicken-feet-south-africa",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Snack"
+  }
+ },
+ {
+  "id": "adaae59f-b322-4baf-8ca7-b65aea0429b8",
+  "slug": "kapenta-nemuriwo-zimbabwe",
+  "before": {
+   "ingredients": [
+    {
+     "name": "dried sardines",
+     "unit": "cups",
+     "group": null,
+     "display": "2 cups dried sardines ('kapenta' or 'matemba')",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    },
+    {
+     "name": "of rape or collard greens",
+     "unit": "large",
+     "group": null,
+     "display": "1 large bunch of rape or collard greens, chopped",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "onion",
+     "unit": null,
+     "group": null,
+     "display": "1 onion, chopped",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "tomatoes",
+     "unit": null,
+     "group": null,
+     "display": "2 tomatoes, chopped",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    },
+    {
+     "name": "cooking oil",
+     "unit": "tbsp",
+     "group": null,
+     "display": "2 tbsp cooking oil",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    },
+    {
+     "name": "chili",
+     "unit": null,
+     "group": null,
+     "display": "1 chili, chopped (optional)",
+     "optional": true,
+     "quantity": 1,
+     "preparation_note": null
+    }
+   ]
+  },
+  "after": {
+   "ingredients": [
+    {
+     "name": "dried sardines",
+     "unit": "cups",
+     "group": null,
+     "display": "2 cups dried sardines ('kapenta' or 'matemba')",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    },
+    {
+     "name": "rape or collard greens",
+     "unit": "large",
+     "group": null,
+     "display": "1 large bunch of rape or collard greens, chopped",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "onion",
+     "unit": null,
+     "group": null,
+     "display": "1 onion, chopped",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "tomatoes",
+     "unit": null,
+     "group": null,
+     "display": "2 tomatoes, chopped",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    },
+    {
+     "name": "cooking oil",
+     "unit": "tbsp",
+     "group": null,
+     "display": "2 tbsp cooking oil",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    },
+    {
+     "name": "chili",
+     "unit": null,
+     "group": null,
+     "display": "1 chili, chopped (optional)",
+     "optional": true,
+     "quantity": 1,
+     "preparation_note": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "ae70edd1-2c4d-4457-9628-0e3c9ddcd614",
+  "slug": "kicha-fit-fit-eritrea",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "aee3cc1d-43c0-4d05-ae77-cb5e23f79744",
+  "slug": "kop-south-sudan",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Soup"
+  }
+ },
+ {
+  "id": "af1e18d6-5af4-43cf-8812-b9eb6c2f2a20",
+  "slug": "ofada-rice-ng",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "af45c3e6-09a8-4dd0-b905-7f3eba89bb7a",
+  "slug": "msemen-sandwiches-morocco",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 504,
+   "protein": 31,
+   "carbs": 43,
+   "fats": 23
+  }
+ },
+ {
+  "id": "afb7882e-e9eb-4852-b3b1-49f46bd91b0b",
+  "slug": "mukimo-kenya-kikuyu",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Side"
+  }
+ },
+ {
+  "id": "b14b5da8-fe98-4968-92c4-907eb0f2b194",
+  "slug": "mulembwe-zambia",
+  "before": {
+   "ingredients": [
+    {
+     "name": "mulembwe leaves",
+     "unit": "bunch",
+     "group": null,
+     "display": "1 bunch of mulembwe leaves, chopped",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "tomato",
+     "unit": null,
+     "group": null,
+     "display": "1 tomato, chopped",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "onion",
+     "unit": null,
+     "group": null,
+     "display": "1 onion, chopped",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "of bicarbonate of soda",
+     "unit": null,
+     "group": null,
+     "display": "pinch of bicarbonate of soda (cikwela)",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "cooking oil",
+     "unit": "tbsp",
+     "group": null,
+     "display": "1 tbsp cooking oil",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "salt to taste",
+     "unit": null,
+     "group": null,
+     "display": "salt to taste",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    }
+   ]
+  },
+  "after": {
+   "ingredients": [
+    {
+     "name": "mulembwe leaves",
+     "unit": "bunch",
+     "group": null,
+     "display": "1 bunch of mulembwe leaves, chopped",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "tomato",
+     "unit": null,
+     "group": null,
+     "display": "1 tomato, chopped",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "onion",
+     "unit": null,
+     "group": null,
+     "display": "1 onion, chopped",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "bicarbonate of soda",
+     "unit": null,
+     "group": null,
+     "display": "pinch of bicarbonate of soda (cikwela)",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "cooking oil",
+     "unit": "tbsp",
+     "group": null,
+     "display": "1 tbsp cooking oil",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "salt to taste",
+     "unit": null,
+     "group": null,
+     "display": "salt to taste",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "b1faeb6c-61ab-493a-be7e-65c38bc51b35",
+  "slug": "delelele-botswana",
+  "before": {
+   "ingredients": [
+    {
+     "name": "dried okra powder",
+     "unit": "cup",
+     "group": null,
+     "display": "1/2 cup dried okra powder",
+     "optional": false,
+     "quantity": 0.5,
+     "preparation_note": null
+    },
+    {
+     "name": "water",
+     "unit": "cups",
+     "group": null,
+     "display": "2 cups water",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    },
+    {
+     "name": "of bicarbonate of soda",
+     "unit": null,
+     "group": null,
+     "display": "pinch of bicarbonate of soda",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "salt to taste",
+     "unit": null,
+     "group": null,
+     "display": "salt to taste",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "tomato",
+     "unit": null,
+     "group": null,
+     "display": "1 tomato, chopped (optional)",
+     "optional": true,
+     "quantity": 1,
+     "preparation_note": null
+    }
+   ]
+  },
+  "after": {
+   "ingredients": [
+    {
+     "name": "dried okra powder",
+     "unit": "cup",
+     "group": null,
+     "display": "1/2 cup dried okra powder",
+     "optional": false,
+     "quantity": 0.5,
+     "preparation_note": null
+    },
+    {
+     "name": "water",
+     "unit": "cups",
+     "group": null,
+     "display": "2 cups water",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    },
+    {
+     "name": "bicarbonate of soda",
+     "unit": null,
+     "group": null,
+     "display": "pinch of bicarbonate of soda",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "salt to taste",
+     "unit": null,
+     "group": null,
+     "display": "salt to taste",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "tomato",
+     "unit": null,
+     "group": null,
+     "display": "1 tomato, chopped (optional)",
+     "optional": true,
+     "quantity": 1,
+     "preparation_note": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "b30b1645-decb-45cf-9c64-1b384a535ba5",
+  "slug": "ndagala-burundi",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "b3771ae6-6e45-47ed-b3e5-99c3bdd32365",
+  "slug": "ossame-sao-tome-and-principe",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "b431d478-0114-4159-aed3-86077ecea9e7",
+  "slug": "attieke-ci",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Side"
+  }
+ },
+ {
+  "id": "b4416077-90f9-40e3-8790-49c2f04c1d69",
+  "slug": "alloco",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Side"
+  }
+ },
+ {
+  "id": "b49d5b74-f8d7-473b-94d1-fa1fce31945c",
+  "slug": "bangui-grillé-central-african-republic",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "b4deb183-ef11-4ce8-a7bd-798830708d19",
+  "slug": "mikate-ya-congo-republic-of-the-congo",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Snack"
+  }
+ },
+ {
+  "id": "b791f899-8983-43c5-aaec-8873c50dc8d6",
+  "slug": "bobotie-stuffed-sweet-potatoes",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "b7d45f81-b229-414a-8b6f-c5cf1f3ff9c5",
+  "slug": "djerma-peanut-soup-niger",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Soup"
+  }
+ },
+ {
+  "id": "b820c866-0689-444f-9f7a-3a5cc03e5a0c",
+  "slug": "injera-doro-wat",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "b842694d-4b9a-4fcb-96be-b3116762b3e0",
+  "slug": "frango-à-cabidela-santomense-sao-tome-and-principe",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "b931c5af-9019-466b-b35e-9c6845ad687e",
+  "slug": "suwa-eritrea",
+  "before": {
+   "prep_time_minutes": 60,
+   "cook_time_minutes": 0
+  },
+  "after": {
+   "prep_time_minutes": 30,
+   "cook_time_minutes": 30
+  }
+ },
+ {
+  "id": "baeebe3d-132c-41d1-b034-b0f3d2ccc27d",
+  "slug": "nkatenkwan-gh",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Soup"
+  }
+ },
+ {
+  "id": "bbe545e8-7f4e-4194-a383-46a8fcc84b6a",
+  "slug": "sauce-feuille-guinée-guinea",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "bc4e49c4-fa4a-4f9e-b125-fe9c34c69d62",
+  "slug": "doce-de-andu-sao-tome-and-principe",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Dessert"
+  }
+ },
+ {
+  "id": "bdceb003-072a-4609-a07b-5db3c8b44e59",
+  "slug": "yassa-guinar-chicken-senegal-gambia",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "be01d160-2e1b-4ead-97f4-3377dda961d9",
+  "slug": "sauce-gombo-centrafrique-central-african-republic",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "be981be1-275d-437e-8f67-381fe9fdf996",
+  "slug": "plasas-leafy-greens-stew-sierra-leone",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "bf14caa2-5b00-42db-abe3-eb0edb418f82",
+  "slug": "lasary-voatabia-madagascar",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Salad"
+  }
+ },
+ {
+  "id": "bfa004ec-2cb1-4723-8314-0cc78b42f5ed",
+  "slug": "tchep-bou-dien",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "bfdc1613-d506-44c9-ae05-9664d30535d2",
+  "slug": "kanya-chad",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Dessert"
+  }
+ },
+ {
+  "id": "c03bc87f-3413-4eeb-a9a2-0a60301f9f80",
+  "slug": "odika-sauce-gabon",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Sauce"
+  }
+ },
+ {
+  "id": "c088bc14-2240-4a04-adeb-67f67b0a4d2c",
+  "slug": "cassava-leaves-uganda",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "c1206140-711b-4b65-bca1-ad56651762f2",
+  "slug": "brochettes-de-boeuf-gabon",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 453,
+   "protein": 36,
+   "carbs": 8,
+   "fats": 30
+  }
+ },
+ {
+  "id": "c321fd5e-1442-42ab-8bc1-a48df103d199",
+  "slug": "bakoula-morocco",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 245,
+   "protein": 8,
+   "carbs": 15,
+   "fats": 19
+  }
+ },
+ {
+  "id": "c3b195be-eae0-4828-80a0-002a9748eb76",
+  "slug": "ggobe-uganda",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 341,
+   "protein": 17,
+   "carbs": 51,
+   "fats": 8
+  }
+ },
+ {
+  "id": "c57217d2-61ae-42e2-91e2-568dda9715cb",
+  "slug": "raib-morocco",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 157,
+   "protein": 8,
+   "carbs": 12,
+   "fats": 8
+  }
+ },
+ {
+  "id": "c76af2c2-1e3e-4d9b-b7aa-59ecad8c3d56",
+  "slug": "fruta-pão-assada-sao-tome-and-principe",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Side"
+  }
+ },
+ {
+  "id": "c7810e52-08d3-482e-aadf-9478a2b81b71",
+  "slug": "zerdya-mauritania",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Dessert"
+  }
+ },
+ {
+  "id": "c8cccc9f-1b3b-4c9b-99f6-b2e598a2a361",
+  "slug": "chatini-reken-seychelles",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Side"
+  }
+ },
+ {
+  "id": "c97c5acb-cb0e-4fec-abf9-f6f650b2f30f",
+  "slug": "djerma-rice-niger",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "c9af4f3e-8aba-475b-b03e-85b3253075f2",
+  "slug": "fonio-porridge",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Porridge"
+  }
+ },
+ {
+  "id": "ca12ba34-bd20-49b1-a879-1954d8ae86e7",
+  "slug": "brochettes-cameroon",
+  "before": {
+   "ingredients": [
+    {
+     "name": "Groundnut",
+     "unit": null,
+     "group": null,
+     "display": "peanut",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "Ginger",
+     "unit": null,
+     "group": null,
+     "display": "ginger",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    }
+   ]
+  },
+  "after": {
+   "ingredients": [
+    {
+     "name": "Groundnut",
+     "unit": null,
+     "group": null,
+     "display": "peanut",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "Ginger",
+     "unit": null,
+     "group": null,
+     "display": "ginger",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "beef or goat",
+     "display": "beef or goat, cubed",
+     "quantity": null,
+     "unit": null,
+     "group": null,
+     "optional": false,
+     "preparation_note": null
+    },
+    {
+     "name": "chili",
+     "display": "chili",
+     "quantity": null,
+     "unit": null,
+     "group": null,
+     "optional": false,
+     "preparation_note": null
+    },
+    {
+     "name": "raw onion",
+     "display": "raw onion, for serving",
+     "quantity": null,
+     "unit": null,
+     "group": null,
+     "optional": false,
+     "preparation_note": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "ca90098e-5ec8-4e6f-90f6-7848b8789f12",
+  "slug": "nswa-uganda",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 342,
+   "protein": 19,
+   "carbs": 7,
+   "fats": 26
+  }
+ },
+ {
+  "id": "cb625ecb-e198-4566-863d-e6eee29a9f6e",
+  "slug": "purr-south-sudan",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Porridge"
+  }
+ },
+ {
+  "id": "cb736eb3-47c1-4b79-addf-8600eec8d0ee",
+  "slug": "djerma-millet-couscous-niger",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Side"
+  }
+ },
+ {
+  "id": "cc050c35-1ff2-4489-880b-30f5d4216b08",
+  "slug": "muriwo-une-dovi-zimbabwe",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Side"
+  }
+ },
+ {
+  "id": "cc8da2dc-56b8-47b2-a6ed-ac404023adea",
+  "slug": "tanjia",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 597,
+   "protein": 35,
+   "carbs": 4,
+   "fats": 49
+  }
+ },
+ {
+  "id": "cdd0d212-ac84-4b77-a797-9fa2e8566245",
+  "slug": "bôbô-de-camarão-sao-tome-and-principe",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "cde094d2-ada3-4ba2-92f4-0c768e1fbb33",
+  "slug": "yassa-de-frango-bissau-guinea-bissau",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "ced3394e-5c4c-40c3-875b-9d32b9eda2d0",
+  "slug": "kefta-mkaouara-morocco",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 540,
+   "protein": 31,
+   "carbs": 12,
+   "fats": 42
+  }
+ },
+ {
+  "id": "d1a380ea-3506-401b-aafc-04741995cd9b",
+  "slug": "base-nyebbe-gambia",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "d1c58a3c-ac7b-4497-89c3-a2a1a849eaa7",
+  "slug": "moroccan-pickled-vegetables-morocco",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 20,
+   "protein": 1,
+   "carbs": 4,
+   "fats": 0
+  }
+ },
+ {
+  "id": "d1e55b54-6fe4-46d3-b332-0a4f01b7d8ff",
+  "slug": "mukene-uganda",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 250,
+   "protein": 31,
+   "carbs": 5,
+   "fats": 12
+  }
+ },
+ {
+  "id": "d1ece385-997b-4ad8-93c1-dab53298d0b8",
+  "slug": "mechoui",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 697,
+   "protein": 43,
+   "carbs": 3,
+   "fats": 57
+  }
+ },
+ {
+  "id": "d21f1581-647d-48d4-8456-d267afe2843e",
+  "slug": "chakhchoukha-biskra-algeria",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "d314ebd8-7a37-427c-9ad0-24ef07ec1709",
+  "slug": "egga-egyptian-frittata",
+  "before": {
+   "ingredients": [
+    {
+     "name": "large eggs",
+     "text": "6 whole large eggs",
+     "unit": "whole",
+     "notes": "",
+     "amount": "6"
+    },
+    {
+     "name": "chopped parsley",
+     "text": "1 cup chopped parsley",
+     "unit": "cup",
+     "notes": "",
+     "amount": "1"
+    },
+    {
+     "name": "chopped dill",
+     "text": "0.5 cup chopped dill",
+     "unit": "cup",
+     "notes": "",
+     "amount": "0.5"
+    },
+    {
+     "name": "yellow onion diced",
+     "text": "1 large yellow onion diced",
+     "unit": "large",
+     "notes": "",
+     "amount": "1"
+    },
+    {
+     "name": "baking powder",
+     "text": "0.5 teaspoon baking powder",
+     "unit": "teaspoon",
+     "notes": "",
+     "amount": "0.5"
+    }
+   ]
+  },
+  "after": {
+   "ingredients": [
+    {
+     "name": "large eggs",
+     "text": "6 whole large eggs",
+     "unit": "whole",
+     "notes": "",
+     "amount": "6"
+    },
+    {
+     "name": "chopped parsley",
+     "text": "1 cup chopped parsley",
+     "unit": "cup",
+     "notes": "",
+     "amount": "1"
+    },
+    {
+     "name": "chopped dill",
+     "text": "0.5 cup chopped dill",
+     "unit": "cup",
+     "notes": "",
+     "amount": "0.5"
+    },
+    {
+     "name": "yellow onion diced",
+     "text": "1 large yellow onion diced",
+     "unit": "large",
+     "notes": "",
+     "amount": "1"
+    },
+    {
+     "name": "baking powder",
+     "text": "0.5 teaspoon baking powder",
+     "unit": "teaspoon",
+     "notes": "",
+     "amount": "0.5"
+    },
+    {
+     "name": "flour",
+     "display": "flour",
+     "quantity": null,
+     "unit": null,
+     "group": null,
+     "optional": false,
+     "preparation_note": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "d33ced75-09af-4083-a05e-32bf7d7b4205",
+  "slug": "tuwo-shinkafa-miyan-taushe-nigeria",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "d38da7b0-8a0f-4213-bd2a-8255da972b61",
+  "slug": "fufu-and-egusi-soup",
+  "before": {
+   "ingredients": [
+    {
+     "item": "Egusi seeds",
+     "quantity": "1 cup"
+    },
+    {
+     "item": "Palm oil",
+     "quantity": "2 tbsp"
+    },
+    {
+     "item": "Spinach",
+     "quantity": "2 cups"
+    },
+    {
+     "item": "Fufu",
+     "quantity": "as needed"
+    }
+   ],
+   "steps": [
+    "Roast and grind egusi.",
+    "Cook in palm oil and broth.",
+    "Add greens.",
+    "Serve with fufu."
+   ],
+   "category": null
+  },
+  "after": {
+   "ingredients": [
+    {
+     "item": "Egusi seeds",
+     "quantity": "1 cup"
+    },
+    {
+     "item": "Palm oil",
+     "quantity": "2 tbsp"
+    },
+    {
+     "item": "Spinach",
+     "quantity": "2 cups"
+    },
+    {
+     "item": "Fufu",
+     "quantity": "as needed"
+    },
+    {
+     "name": "vegetable broth",
+     "display": "vegetable broth",
+     "quantity": null,
+     "unit": null,
+     "group": null,
+     "optional": false,
+     "preparation_note": null
+    }
+   ],
+   "steps": [
+    "Roast and grind egusi.",
+    "Cook in palm oil and vegetable broth.",
+    "Add greens.",
+    "Serve with fufu."
+   ],
+   "category": "Soup"
+  }
+ },
+ {
+  "id": "d3a00921-ee76-45d5-988c-3e923f346df7",
+  "slug": "djenkoumé-togo-togo",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Side"
+  }
+ },
+ {
+  "id": "d4444a27-4766-43a1-a07a-8effdd8c2269",
+  "slug": "agatogo-rwanda",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "d4cc5f25-f992-4bed-a57f-067f64afcd78",
+  "slug": "ogi-nigeria",
+  "before": {
+   "ingredients": [
+    {
+     "name": "dried maize grains",
+     "unit": "g",
+     "group": null,
+     "display": "500g dried maize grains (or millet, or sorghum)",
+     "optional": false,
+     "quantity": 500,
+     "preparation_note": null
+    },
+    {
+     "name": "cold water",
+     "unit": "liters",
+     "group": null,
+     "display": "2 liters cold water (for soaking and grinding)",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    },
+    {
+     "name": "hot water",
+     "unit": "liter",
+     "group": null,
+     "display": "1 liter hot water (for cooking porridge)",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "of salt",
+     "unit": null,
+     "group": null,
+     "display": "Pinch of salt (optional, for taste)",
+     "optional": true,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "Sugar or honey",
+     "unit": null,
+     "group": null,
+     "display": "Sugar or honey (optional, to taste)",
+     "optional": true,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "Evaporated milk or fresh milk",
+     "unit": null,
+     "group": null,
+     "display": "Evaporated milk or fresh milk (optional, for serving)",
+     "optional": true,
+     "quantity": null,
+     "preparation_note": null
+    }
+   ]
+  },
+  "after": {
+   "ingredients": [
+    {
+     "name": "dried maize grains",
+     "unit": "g",
+     "group": null,
+     "display": "500g dried maize grains (or millet, or sorghum)",
+     "optional": false,
+     "quantity": 500,
+     "preparation_note": null
+    },
+    {
+     "name": "cold water",
+     "unit": "liters",
+     "group": null,
+     "display": "2 liters cold water (for soaking and grinding)",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    },
+    {
+     "name": "hot water",
+     "unit": "liter",
+     "group": null,
+     "display": "1 liter hot water (for cooking porridge)",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "salt",
+     "unit": null,
+     "group": null,
+     "display": "Pinch of salt (optional, for taste)",
+     "optional": true,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "Sugar or honey",
+     "unit": null,
+     "group": null,
+     "display": "Sugar or honey (optional, to taste)",
+     "optional": true,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "Evaporated milk or fresh milk",
+     "unit": null,
+     "group": null,
+     "display": "Evaporated milk or fresh milk (optional, for serving)",
+     "optional": true,
+     "quantity": null,
+     "preparation_note": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "d5dc7c22-262c-499c-8445-7f074ab5244f",
+  "slug": "cocoyam-pottage-sl",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Side"
+  }
+ },
+ {
+  "id": "d627719c-4311-45ac-9d20-e274c9ba5daa",
+  "slug": "white-bean-and-tomato-salad",
+  "before": {
+   "prep_time_minutes": 0
+  },
+  "after": {
+   "prep_time_minutes": 10
+  }
+ },
+ {
+  "id": "d666731e-c186-4480-bab8-5544d1aa37ce",
+  "slug": "caldo-de-mancarra-guinea-bissau",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Soup"
+  }
+ },
+ {
+  "id": "d6c48aba-d23f-4a97-af1e-8915f08f3fe8",
+  "slug": "couscous-morocco",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 762,
+   "protein": 36,
+   "carbs": 102,
+   "fats": 24
+  }
+ },
+ {
+  "id": "d72c6105-3c03-4b39-aa08-3dc8d32a3bb4",
+  "slug": "fufu-de-manioc-republic-of-the-congo",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 340,
+   "protein": 2,
+   "carbs": 83,
+   "fats": 1
+  }
+ },
+ {
+  "id": "d737a02f-dfd0-4aab-a352-5311a39378d1",
+  "slug": "chicken-preserved-lemon-olives-tagine-morocco",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 733,
+   "protein": 48,
+   "carbs": 12,
+   "fats": 54
+  }
+ },
+ {
+  "id": "d7ce846a-d238-43ad-aa79-65d650c8669e",
+  "slug": "sigá-guinea-bissau",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "d8096191-9365-41e6-8546-e44b27a617ff",
+  "slug": "kuli-kuli-béninois-benin",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Snack"
+  }
+ },
+ {
+  "id": "d8936b3f-2b8e-4eef-a23a-e3ffec053de8",
+  "slug": "ugali-tanzania",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 360,
+   "protein": 8,
+   "carbs": 76,
+   "fats": 4
+  }
+ },
+ {
+  "id": "d90c9530-ea39-4fd5-be9d-6f779ef04acb",
+  "slug": "adas-lentil-stew-morocco",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 355,
+   "protein": 17,
+   "carbs": 47,
+   "fats": 12
+  }
+ },
+ {
+  "id": "d9176d44-1e24-4cff-a74b-4a7e0fdbd956",
+  "slug": "romazava-madagascar",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "dc5019dd-dd1a-4c75-ba39-fe5424d618bf",
+  "slug": "bazeen-libya",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "dc5ba071-6f0a-41a1-bffd-c5205dcf1b72",
+  "slug": "malawah-djibouti",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Bread"
+  }
+ },
+ {
+  "id": "dcf16ef1-97fd-4dc2-a825-eae66b6d9342",
+  "slug": "saka-madesu-republic-of-the-congo",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "dd9af3c5-8099-43e8-9fba-a3c870ce704c",
+  "slug": "calulu-de-peixe-angola-sao-tome",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "ddc4e5bf-ba8a-437b-a97b-a076ce17c5c5",
+  "slug": "soupou-kandja",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Soup"
+  }
+ },
+ {
+  "id": "de36461a-3aed-47b7-b404-144e660d61b7",
+  "slug": "dagaa-wa-nazi-tanzania",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 381,
+   "protein": 33,
+   "carbs": 8,
+   "fats": 25
+  }
+ },
+ {
+  "id": "de7317c5-1660-4334-948e-a1a4ff53365b",
+  "slug": "bouillon-tec-tec-seychelles",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Soup"
+  }
+ },
+ {
+  "id": "de841090-124f-4873-a9cd-2dbe8373a665",
+  "slug": "konkonte-groundnut-soup",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Soup"
+  }
+ },
+ {
+  "id": "de9559e4-2928-402b-805e-ef7fdbb2b131",
+  "slug": "kachumbari-stuffed-eggs-kenya",
+  "before": {
+   "ingredients": [
+    {
+     "name": "eggs",
+     "unit": "large",
+     "group": null,
+     "display": "6 large eggs",
+     "optional": false,
+     "quantity": 6,
+     "preparation_note": null
+    },
+    {
+     "name": "ripe red tomatoes",
+     "unit": null,
+     "group": null,
+     "display": "2 ripe red tomatoes, finely diced (about 250g)",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    },
+    {
+     "name": "red onion",
+     "unit": "small",
+     "group": null,
+     "display": "1 small red onion, finely diced (about 100g)",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "bird's eye chilies",
+     "unit": null,
+     "group": null,
+     "display": "1-2 bird's eye chilies (pili pili), deseeded and finely minced, or to taste",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "fresh cilantro",
+     "unit": "cup",
+     "group": null,
+     "display": "1/4 cup fresh cilantro (dhania), finely chopped",
+     "optional": false,
+     "quantity": 0.25,
+     "preparation_note": null
+    },
+    {
+     "name": "fresh lime juice",
+     "unit": "tablespoon",
+     "group": null,
+     "display": "1 tablespoon fresh lime juice",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "salt",
+     "unit": "teaspoon",
+     "group": null,
+     "display": "1/2 teaspoon salt, or to taste",
+     "optional": false,
+     "quantity": 0.5,
+     "preparation_note": null
+    },
+    {
+     "name": "of black pepper",
+     "unit": null,
+     "group": null,
+     "display": "Pinch of black pepper (optional)",
+     "optional": true,
+     "quantity": null,
+     "preparation_note": null
+    }
+   ]
+  },
+  "after": {
+   "ingredients": [
+    {
+     "name": "eggs",
+     "unit": "large",
+     "group": null,
+     "display": "6 large eggs",
+     "optional": false,
+     "quantity": 6,
+     "preparation_note": null
+    },
+    {
+     "name": "ripe red tomatoes",
+     "unit": null,
+     "group": null,
+     "display": "2 ripe red tomatoes, finely diced (about 250g)",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    },
+    {
+     "name": "red onion",
+     "unit": "small",
+     "group": null,
+     "display": "1 small red onion, finely diced (about 100g)",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "bird's eye chilies",
+     "unit": null,
+     "group": null,
+     "display": "1-2 bird's eye chilies (pili pili), deseeded and finely minced, or to taste",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "fresh cilantro",
+     "unit": "cup",
+     "group": null,
+     "display": "1/4 cup fresh cilantro (dhania), finely chopped",
+     "optional": false,
+     "quantity": 0.25,
+     "preparation_note": null
+    },
+    {
+     "name": "fresh lime juice",
+     "unit": "tablespoon",
+     "group": null,
+     "display": "1 tablespoon fresh lime juice",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "salt",
+     "unit": "teaspoon",
+     "group": null,
+     "display": "1/2 teaspoon salt, or to taste",
+     "optional": false,
+     "quantity": 0.5,
+     "preparation_note": null
+    },
+    {
+     "name": "black pepper",
+     "unit": null,
+     "group": null,
+     "display": "Pinch of black pepper (optional)",
+     "optional": true,
+     "quantity": null,
+     "preparation_note": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "dee77638-2a20-402f-8e43-8ba752d8f69f",
+  "slug": "isombe-rya-burundi-burundi",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "df7faf53-138d-4f45-893a-8a656155194f",
+  "slug": "shorbat-adas-sudani-sudan",
+  "before": {
+   "ingredients": [
+    "300g red lentils",
+    "1 onion",
+    "2 tomatoes",
+    "1 tsp cumin",
+    "1 tsp turmeric",
+    "1L stock",
+    "lemon"
+   ],
+   "steps": [
+    "Sauté onion, spices",
+    "Add tomato, lentils, stock",
+    "Simmer 30 min",
+    "Blend, finish with lemon"
+   ],
+   "category": null
+  },
+  "after": {
+   "ingredients": [
+    "300g red lentils",
+    "1 onion",
+    "2 tomatoes",
+    "1 tsp cumin",
+    "1 tsp turmeric",
+    "1L vegetable stock",
+    "lemon"
+   ],
+   "steps": [
+    "Sauté onion, spices",
+    "Add tomato, lentils, vegetable stock",
+    "Simmer 30 min",
+    "Blend, finish with lemon"
+   ],
+   "category": "Soup"
+  }
+ },
+ {
+  "id": "e1a74a41-e946-4927-981c-b7555a3147d3",
+  "slug": "lablabi-tunisia",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Soup"
+  }
+ },
+ {
+  "id": "e1e7f21a-c02c-4b70-8c29-982c7f882751",
+  "slug": "akotonshi",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Appetizer"
+  }
+ },
+ {
+  "id": "e27b06d0-745d-43e5-8d5e-71867a5324b2",
+  "slug": "riz-aux-arachides-car-central-african-republic",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "e296d6c4-5f89-4915-a72a-7d8b6dc5ad01",
+  "slug": "caldo-branco-guinea-bissau",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Soup"
+  }
+ },
+ {
+  "id": "e54b6284-d956-4db3-9b38-7c69605f9b0e",
+  "slug": "spaghetti-au-soumbala-burkina-faso",
+  "before": {
+   "ingredients": [
+    {
+     "name": "Onion",
+     "unit": null,
+     "group": null,
+     "display": "2 onion",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    },
+    {
+     "name": "Garlic",
+     "unit": "clove",
+     "group": null,
+     "display": "4 cloves garlic",
+     "optional": false,
+     "quantity": 4,
+     "preparation_note": null
+    },
+    {
+     "name": "piece",
+     "unit": null,
+     "group": null,
+     "display": "small piece, pounded (optional) dried fish",
+     "optional": true,
+     "quantity": null,
+     "preparation_note": "small; optional; pounded dried fish"
+    },
+    {
+     "name": "Parsley",
+     "unit": "handful",
+     "group": null,
+     "display": "handful parsley",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "to taste salt and pepper",
+     "unit": null,
+     "group": null,
+     "display": "to taste salt and pepper",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    }
+   ]
+  },
+  "after": {
+   "ingredients": [
+    {
+     "name": "Onion",
+     "unit": null,
+     "group": null,
+     "display": "2 onion",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    },
+    {
+     "name": "Garlic",
+     "unit": "clove",
+     "group": null,
+     "display": "4 cloves garlic",
+     "optional": false,
+     "quantity": 4,
+     "preparation_note": null
+    },
+    {
+     "name": "piece",
+     "unit": null,
+     "group": null,
+     "display": "small piece, pounded (optional) dried fish",
+     "optional": true,
+     "quantity": null,
+     "preparation_note": "small; optional; pounded dried fish"
+    },
+    {
+     "name": "Parsley",
+     "unit": "handful",
+     "group": null,
+     "display": "handful parsley",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "to taste salt and pepper",
+     "unit": null,
+     "group": null,
+     "display": "to taste salt and pepper",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "chicken",
+     "display": "chicken",
+     "quantity": null,
+     "unit": null,
+     "group": null,
+     "optional": false,
+     "preparation_note": null
+    },
+    {
+     "name": "spaghetti",
+     "display": "spaghetti",
+     "quantity": null,
+     "unit": null,
+     "group": null,
+     "optional": false,
+     "preparation_note": null
+    },
+    {
+     "name": "soumbala",
+     "display": "soumbala, crumbled",
+     "quantity": null,
+     "unit": null,
+     "group": null,
+     "optional": false,
+     "preparation_note": null
+    },
+    {
+     "name": "oil",
+     "display": "oil",
+     "quantity": null,
+     "unit": null,
+     "group": null,
+     "optional": false,
+     "preparation_note": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "e5ae6155-d355-4adb-ab74-ec770f8a351c",
+  "slug": "moroccan-carrot-ma",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Salad"
+  }
+ },
+ {
+  "id": "e5f28a10-392b-44e6-888c-75aac4747b39",
+  "slug": "riz-au-poisson-comorien-comoros",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "e6122fea-91e9-4d1e-aaa5-cfc84567ad03",
+  "slug": "country-chop-liberia",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "e6148389-5e3d-4a14-a72b-f62720ddc51a",
+  "slug": "combo-south-sudan",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "e62e6f24-eed4-46f7-9599-93da2d771146",
+  "slug": "khobz",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 592,
+   "protein": 16,
+   "carbs": 116,
+   "fats": 6
+  }
+ },
+ {
+  "id": "e6be0f79-02a0-44e5-b472-089d16a780d5",
+  "slug": "ragout-digname-tchad-chad",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "e715d11f-bc4a-454f-9b7b-7e2de73d5f4f",
+  "slug": "taktouka-morocco",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 176,
+   "protein": 3,
+   "carbs": 17,
+   "fats": 12
+  }
+ },
+ {
+  "id": "e71b5ad8-b396-4ed0-9e33-630c6f552936",
+  "slug": "moroccan-harira-soup",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 264,
+   "protein": 14,
+   "carbs": 31,
+   "fats": 10
+  }
+ },
+ {
+  "id": "e7912994-eee1-472c-8e14-e4567142037c",
+  "slug": "mbatata-sweet-potato-cookies-malawi",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Dessert"
+  }
+ },
+ {
+  "id": "e81270ae-177f-42e6-b0cb-76eccb6ef95b",
+  "slug": "kelewele-spicy-plantains",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Snack"
+  }
+ },
+ {
+  "id": "e9dc825a-5408-41b9-af3c-9f29eea712a7",
+  "slug": "mutsine-zimbabwe",
+  "before": {
+   "ingredients": [
+    {
+     "name": "of mutsine",
+     "unit": "large",
+     "group": null,
+     "display": "1 large bunch of mutsine (blackjack leaves)",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "onion",
+     "unit": null,
+     "group": null,
+     "display": "1 onion, chopped",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "tomatoes",
+     "unit": null,
+     "group": null,
+     "display": "2 tomatoes, chopped",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    },
+    {
+     "name": "cooking oil",
+     "unit": "tbsp",
+     "group": null,
+     "display": "2 tbsp cooking oil",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    },
+    {
+     "name": "salt to taste",
+     "unit": null,
+     "group": null,
+     "display": "salt to taste",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "water",
+     "unit": "cup",
+     "group": null,
+     "display": "1/2 cup water",
+     "optional": false,
+     "quantity": 0.5,
+     "preparation_note": null
+    }
+   ]
+  },
+  "after": {
+   "ingredients": [
+    {
+     "name": "mutsine",
+     "unit": "large",
+     "group": null,
+     "display": "1 large bunch of mutsine (blackjack leaves)",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "onion",
+     "unit": null,
+     "group": null,
+     "display": "1 onion, chopped",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "tomatoes",
+     "unit": null,
+     "group": null,
+     "display": "2 tomatoes, chopped",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    },
+    {
+     "name": "cooking oil",
+     "unit": "tbsp",
+     "group": null,
+     "display": "2 tbsp cooking oil",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    },
+    {
+     "name": "salt to taste",
+     "unit": null,
+     "group": null,
+     "display": "salt to taste",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "water",
+     "unit": "cup",
+     "group": null,
+     "display": "1/2 cup water",
+     "optional": false,
+     "quantity": 0.5,
+     "preparation_note": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "e9f91e17-6eb6-47cb-9f27-57fc1c9f03dd",
+  "slug": "ghriba-morocco",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 251,
+   "protein": 5,
+   "carbs": 27,
+   "fats": 14
+  }
+ },
+ {
+  "id": "eb4af77d-2a01-475f-bb3a-1aa3c0e14be8",
+  "slug": "trida-handmade-pasta-chicken-algeria",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "ecaa3ce3-93bf-4aef-ab41-ff82a73ca4c8",
+  "slug": "angú-de-banana-sao-tome-and-principe",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Side"
+  }
+ },
+ {
+  "id": "ed2b0e5a-daf6-4007-afe9-5625a2b8acb9",
+  "slug": "riz-palme-guinea",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "ee0d927b-c648-4d36-bb60-81ff15ca1fd2",
+  "slug": "sauce-egusi-togo-togo",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "ee74c399-b014-4ed9-b8cd-f59f4483bee8",
+  "slug": "bissap-burkinabé-burkina-faso",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Drink"
+  }
+ },
+ {
+  "id": "eef29a74-d381-4b73-8dbf-d16113a14465",
+  "slug": "umutsima-wa-amasaka-burundi",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Side"
+  }
+ },
+ {
+  "id": "effc1457-48fe-40de-9031-dfd9a17915bc",
+  "slug": "mandazi-uganda",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 364,
+   "protein": 8,
+   "carbs": 59,
+   "fats": 10
+  }
+ },
+ {
+  "id": "f0f62cc8-5a7d-494d-812f-1ebe9470b5d6",
+  "slug": "chakalaka-south-africa",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Side"
+  }
+ },
+ {
+  "id": "f10fcba6-32e6-44d4-9754-dfb042e69b56",
+  "slug": "thieboudienne-rouge-ceebu-jen-senegal",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "f11d0ddb-b36c-4e6b-9590-f5f4a3cf2693",
+  "slug": "nyama-choma",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "f1477cc7-c970-48a4-a08a-4fcd77809c4c",
+  "slug": "chadian-kissar",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Bread"
+  }
+ },
+ {
+  "id": "f1fa710b-75bb-495b-ae44-b9c0ca3e25af",
+  "slug": "feijoada-de-bijagós-guinea-bissau",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "f228d4be-7315-47f3-80bf-53d95268ebef",
+  "slug": "poisson-a-l-etouffee-gabon",
+  "before": {
+   "noindex": false
+  },
+  "after": {
+   "noindex": true
+  }
+ },
+ {
+  "id": "f28321e6-c281-4323-a46b-986cb90c6ff0",
+  "slug": "zaalouk-morocco",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 216,
+   "protein": 4,
+   "carbs": 19,
+   "fats": 16
+  }
+ },
+ {
+  "id": "f2ce0f4e-159b-41a3-bf9e-2c24ca1475b0",
+  "slug": "ayimolou-togo",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "f3d60b88-26ba-45eb-988f-1d375e51b355",
+  "slug": "okra-soup-sierra-leone-sierra-leone",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Soup"
+  }
+ },
+ {
+  "id": "f3e3241b-264e-49ed-ae46-c49febf9c181",
+  "slug": "trid",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 912,
+   "protein": 45,
+   "carbs": 82,
+   "fats": 44
+  }
+ },
+ {
+  "id": "f4dd4867-b847-4b9c-8baa-bd6896f29418",
+  "slug": "kapenta-sadza-zambia",
+  "before": {
+   "ingredients": [
+    {
+     "name": "dried kapenta",
+     "unit": "g",
+     "group": null,
+     "display": "200 g dried kapenta (small sardines)",
+     "optional": false,
+     "quantity": 200,
+     "preparation_note": null
+    },
+    {
+     "name": "tomatoes",
+     "unit": null,
+     "group": null,
+     "display": "2 tomatoes, chopped",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    },
+    {
+     "name": "onions",
+     "unit": null,
+     "group": null,
+     "display": "2 onions, sliced",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    },
+    {
+     "name": "garlic cloves",
+     "unit": null,
+     "group": null,
+     "display": "4 garlic cloves",
+     "optional": false,
+     "quantity": 4,
+     "preparation_note": null
+    },
+    {
+     "name": "paprika",
+     "unit": "tsp",
+     "group": null,
+     "display": "1 tsp paprika",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "vegetable oil",
+     "unit": "tbsp",
+     "group": null,
+     "display": "2 tbsp vegetable oil",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    },
+    {
+     "name": "Salt",
+     "unit": null,
+     "group": null,
+     "display": "Salt",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "SADZA: 3 cups maize meal",
+     "unit": null,
+     "group": null,
+     "display": "SADZA: 3 cups maize meal (mealie-meal)",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "water",
+     "unit": "cups",
+     "group": null,
+     "display": "4 cups water",
+     "optional": false,
+     "quantity": 4,
+     "preparation_note": null
+    },
+    {
+     "name": "of salt",
+     "unit": null,
+     "group": null,
+     "display": "Pinch of salt",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    }
+   ]
+  },
+  "after": {
+   "ingredients": [
+    {
+     "name": "dried kapenta",
+     "unit": "g",
+     "group": null,
+     "display": "200 g dried kapenta (small sardines)",
+     "optional": false,
+     "quantity": 200,
+     "preparation_note": null
+    },
+    {
+     "name": "tomatoes",
+     "unit": null,
+     "group": null,
+     "display": "2 tomatoes, chopped",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    },
+    {
+     "name": "onions",
+     "unit": null,
+     "group": null,
+     "display": "2 onions, sliced",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    },
+    {
+     "name": "garlic cloves",
+     "unit": null,
+     "group": null,
+     "display": "4 garlic cloves",
+     "optional": false,
+     "quantity": 4,
+     "preparation_note": null
+    },
+    {
+     "name": "paprika",
+     "unit": "tsp",
+     "group": null,
+     "display": "1 tsp paprika",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "vegetable oil",
+     "unit": "tbsp",
+     "group": null,
+     "display": "2 tbsp vegetable oil",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    },
+    {
+     "name": "Salt",
+     "unit": null,
+     "group": null,
+     "display": "Salt",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "SADZA: 3 cups maize meal",
+     "unit": null,
+     "group": null,
+     "display": "SADZA: 3 cups maize meal (mealie-meal)",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    },
+    {
+     "name": "water",
+     "unit": "cups",
+     "group": null,
+     "display": "4 cups water",
+     "optional": false,
+     "quantity": 4,
+     "preparation_note": null
+    },
+    {
+     "name": "salt",
+     "unit": null,
+     "group": null,
+     "display": "Pinch of salt",
+     "optional": false,
+     "quantity": null,
+     "preparation_note": null
+    }
+   ]
+  }
+ },
+ {
+  "id": "f5b5d788-504b-4cca-b1cf-32f59d433b28",
+  "slug": "bicycle-chicken-ouaga-burkina-faso",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "f5d4792f-fa3a-4932-9bbb-e8c2e08a30c7",
+  "slug": "liboke-de-poisson-drc",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "f681ef18-6f51-4c7f-9016-916c533d61b1",
+  "slug": "mandazi-tanzania",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 414,
+   "protein": 8,
+   "carbs": 59,
+   "fats": 17
+  }
+ },
+ {
+  "id": "f7dbfe2d-36d6-4448-9347-06bcd7c90010",
+  "slug": "malanga-frita-equatorial-guinea",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Side"
+  }
+ },
+ {
+  "id": "f8d1cd58-8660-4419-a677-0a95212ae85b",
+  "slug": "rishta-libiya-libya",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Main"
+  }
+ },
+ {
+  "id": "f8dc1e9e-7239-4604-abc1-63bd7c0ba57e",
+  "slug": "nous-nous-morocco",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 59,
+   "protein": 2,
+   "carbs": 8,
+   "fats": 2
+  }
+ },
+ {
+  "id": "f9694524-b068-464a-8b1a-d9aac494120e",
+  "slug": "chapati-uganda",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 494,
+   "protein": 11,
+   "carbs": 75,
+   "fats": 16
+  }
+ },
+ {
+  "id": "f9db1d12-6767-475e-9be6-8f9a7b3c88ae",
+  "slug": "aiche-mauritania",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Side"
+  }
+ },
+ {
+  "id": "fa097e59-4ccf-44e4-8756-fd14cf991814",
+  "slug": "kajaik-sudani-sudan",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "fa9c3fe9-b444-4a88-9f28-345418a65a4a",
+  "slug": "poulet-moambe-muamba-angola-drc",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "fb2435ad-bdd8-4497-9be6-1f5aaeb6b120",
+  "slug": "zumita-libya",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Porridge"
+  }
+ },
+ {
+  "id": "fb75b703-f0e5-40d3-824e-bd5927ceb843",
+  "slug": "chabéu-guinea-bissau",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Stew"
+  }
+ },
+ {
+  "id": "fbe4f5e6-f9dc-4464-8b00-47235dca822c",
+  "slug": "lben-morocco",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 153,
+   "protein": 8,
+   "carbs": 12,
+   "fats": 8
+  }
+ },
+ {
+  "id": "fc55b374-f62c-4b03-a8c8-c8f5eeb8d47d",
+  "slug": "makande-tanzania",
+  "before": {
+   "calories": null,
+   "protein": null,
+   "carbs": null,
+   "fats": null
+  },
+  "after": {
+   "calories": 429,
+   "protein": 15,
+   "carbs": 66,
+   "fats": 13
+  }
+ },
+ {
+  "id": "fdeaa1bb-eeb7-4ade-abeb-12672e8a6e18",
+  "slug": "kachumbari",
+  "before": {
+   "category": null
+  },
+  "after": {
+   "category": "Salad"
+  }
+ }
+]

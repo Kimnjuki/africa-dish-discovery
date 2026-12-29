@@ -121,7 +121,7 @@ export function resolveRecipeTimes(recipe) {
     const estimated = estimateCookMinutesFromSteps(texts);
     if (estimated > 0) {
       cook = estimated;
-    } else if (isLikelyNoCook(texts)) {
+    } else if (isLikelyNoCook(texts) || (recipe?.cook_time_minutes === 0 && !COOK_VERBS.test(texts.join(" ").replace(/\b(less|more|extra|milder) heat\b/gi, "")))) {
       cook = 0;
       cookIsZero = true;
     }

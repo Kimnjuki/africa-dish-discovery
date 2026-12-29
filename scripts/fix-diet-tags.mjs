@@ -111,6 +111,7 @@ console.log(`${recipes.length} published recipes, ${changes.length} with wrong l
 const unknown = Object.keys(METHOD_CONTRADICTS).filter((slug) => !recipes.some((r) => r.slug === slug));
 if (unknown.length) console.log("not found:", unknown.join(", "));
 
+if (process.argv.includes("--show")) for (const c of changes) console.log(`  ${c.slug}:`, c.removed);
 if (!apply) {
   console.log("Report only. Add --apply to write.");
 } else if (changes.length) {

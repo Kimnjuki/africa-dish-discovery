@@ -56,6 +56,36 @@ export function recipeCuisineValues(recipe) {
   return values;
 }
 
+const CATEGORY_RULES = [
+  [/\bmain\b(?!.*stew)/i, "Main Course"],
+  [/drink|beverage|dairy/i, "Drink"],
+  [/porridge/i, "Porridge"],
+  [/soup/i, "Soup"],
+  [/stew/i, "Stew"],
+  [/dessert|confection|sweet/i, "Dessert"],
+  [/bread/i, "Bread"],
+  [/salad/i, "Salad"],
+  [/sauce/i, "Sauce"],
+  [/condiment/i, "Condiment"],
+  [/appeti[sz]er|light bites/i, "Appetizer"],
+  [/breakfast/i, "Breakfast"],
+  [/snack|street food/i, "Snack"],
+  [/setting the table/i, "Appetizer"],
+  [/\bsides?\b|staple|grain/i, "Side Dish"],
+  [/pastry/i, "Pastry"],
+];
+
+/**
+ * Site categories come from several imports ("Main Stews", "Snack / Street", "Setting the Table").
+ * Search engines get one plain meal type instead.
+ * @param {unknown} category
+ * @returns {string}
+ */
+export function recipeCategoryValue(category) {
+  const value = String(category || "").trim();
+  return CATEGORY_RULES.find(([re]) => re.test(value))?.[1] || "Main Course";
+}
+
 /**
  * @param {{ average?: number, count?: number }|null|undefined} rating
  * @returns {Record<string, unknown>|null}
