@@ -54,6 +54,10 @@ export default defineConfig({
         ]
       },
       workbox: {
+        // The plugin only sets these when it injects the registration itself. Without them a
+        // new version waits until every tab is closed, so returning visitors keep the old site.
+        skipWaiting: true,
+        clientsClaim: true,
         // App shell only. Never glob HTML: public/ holds 4,000+ prerendered pages, and
         // precaching them made every first visit download about 22 MB in the background.
         globPatterns: ['index.html', '**/*.{js,css,ico,svg,webp}'],
