@@ -7,6 +7,167 @@ const F = (kcal, protein, carbs, fat, piece = 0, edible = 1) => ({ v: [kcal, pro
 
 // First match wins, so specific names come before general ones. piece = grams for "1 onion".
 const FOODS = [
+  [/cassava flour|manioc flour|farinha|lafun|kokont[eé] flour/, F(340, 1.5, 83, 0.5)],
+  [/coconut milk/, F(197, 2, 3, 21)],
+  [/amarula|cream liqueur/, F(327, 3, 25, 13)],
+  [/ice cream/, F(207, 3.5, 24, 11)],
+  [/poppy seeds/, F(525, 18, 28, 42)],
+  [/hearts? of palm/, F(28, 2.5, 4.6, 0.6)],
+  [/oyster sauce/, F(51, 1.4, 11, 0.3)],
+  [/wonton|dim sum|gyoza/, F(290, 9, 58, 1.5, 8)],
+  [/white wine|red wine/, F(83, 0.1, 2.7, 0)],
+  [/chutney/, F(190, 0.5, 47, 0.2)],
+  [/custard\b(?! powder)/, F(110, 3.5, 15, 4)],
+  [/kanwa/, F(0, 0, 0, 0)],
+  [/\bspirit\b|\brum\b|aguardente|brandy|akpeteshie|waragi/, F(231, 0, 0, 0)],
+  [/sugar ?cane juice/, F(60, 0, 15, 0)],
+  [/sugar ?cane/, F(60, 0, 15, 0, 0, 0.5)],
+  [/safou|african pears/, F(243, 4.6, 9, 22, 60, 0.6)],
+  // --- names that a more general rule below would misread ---
+  [/banana leaves|plantain leaves|leaves for wrapping|leaves, for wrapping|baking paper|foil|skewers|toothpicks|twine|charcoal|bitter bark|cocktail sticks/, F(0, 0, 0, 0)],
+  [/stock cube|bouillon cube|seasoning cube|maggi|stock powder|bouillon powder/, F(200, 10, 20, 9, 10)],
+  [/hibiscus|bissap flowers|tea bags?|loose (black|green)|black tea|rooibos|kinkeliba|lemongrass|osang|dried thyme|fresh thyme|\bthyme\b|rosemary|basil|scent leaves|oregano|dill\b|vanilla|food colou?ring|potash|kaun|star anise|asafoetida|gum arabic|citric acid|annatto|mastic|mahlab|curry leaves|makrut|nutmeg|cloves\b(?! (of )?garlic)(?!, (crushed|minced|chopped|peeled))/, F(0, 0, 0, 0)],
+  [/salt cod|salted cod|bacalhau|saltfish|salt fish|stockfish/, F(290, 63, 0, 2.4)],
+  [/palm ?nut (cream|concentrate|pulp|soup base|sauce)/, F(330, 3, 8, 32)],
+  [/palm ?nuts|palm fruits?/, F(540, 2, 13, 53, 6, 0.35)],
+  [/cassava leaves|saka[- ]?saka|pondu|ravitoto/, F(60, 7, 9, 1)],
+  [/sweet potato leaves|pumpkin leaves|bean leaves|cocoyam leaves|taro leaves|bitter ?leaf|jute|molokhia|mulukhiyah|ewedu|moringa|amaranth|collard|kale|sukuma|callaloo|ugu\b|waterleaf|eru\b|okazi|gnetum|chard|mustard greens|african greens|leafy greens|mixed greens|\bgreens\b|rocket|lettuce|baobab leaves|sorrel|nightshade|morogo|imifino|managu|terere|mfumbwa|fumbwa|watercress|purslane|\bleaves\b/, F(35, 3.3, 5, 0.6)],
+  [/coconut cream/, F(330, 3.6, 6.6, 35)],
+  [/desiccated coconut|dried coconut/, F(660, 7, 24, 65)],
+  [/coconut water/, F(19, 0.7, 3.7, 0.2)],
+  [/coconut oil/, F(890, 0, 0, 99)],
+  [/\bcoconuts?\b/, F(354, 3.3, 15, 33, 400)],
+  [/condensed milk/, F(321, 8, 54, 9)],
+  [/evaporated milk/, F(134, 7, 10, 7.6)],
+  [/milk powder|powdered milk/, F(496, 26, 38, 27)],
+  [/double cream|whipping cream|heavy cream|\bcream\b(?! cheese)/, F(340, 2.5, 3, 35)],
+  [/cream cheese/, F(340, 6, 4, 34)],
+  [/buttermilk|laban|rayeb|soured milk|sour milk|amasi|kefir/, F(55, 3.3, 4.8, 2.5)],
+  [/peanut oil|sesame oil|shea butter|margarine|\blard\b/, F(800, 0, 0, 90)],
+  [/tahini/, F(595, 17, 21, 54)],
+  [/crayfish|dried (shrimps?|prawns?)/, F(320, 65, 2, 4)],
+  [/shrimps?|prawns?|langoustines?/, F(85, 20, 0.2, 0.6, 15, 0.75)],
+  [/lobsters?|crabs?\b/, F(87, 18, 0, 1.1, 400, 0.35)],
+  [/octopus|squid|calamari|cuttlefish/, F(85, 15, 2.5, 1.1, 0, 0.9)],
+  [/mussels|clams|oysters|cockles|whelks|limpets|periwinkles/, F(80, 12, 4, 2, 12, 0.3)],
+  [/snails?/, F(90, 16, 2, 1.4, 40, 0.8)],
+  [/(tinned|canned) (sardines|mackerel|pilchards)/, F(200, 22, 0, 12)],
+  [/(tinned|canned) tuna/, F(116, 26, 0, 1)],
+  [/dried anchov|dried fish|kapenta|omena|usipa|dried sardines|guedj|k[eé]tiakh|momoni|koobi|yeet|dried catfish/, F(320, 60, 0, 8, 25)],
+  [/smoked (fish|mackerel|catfish|tilapia|tuna|herring|haddock|barracuda)|bonga/, F(180, 30, 0, 6, 150, 0.8)],
+  [/mackerel|herrings?|salmon|\beel\b/, F(200, 19, 0, 13.5, 300, 0.7)],
+  [/tilapia|snapper|sea ?bass|sea ?bream|catfish|barracuda|grouper|kingfish|\bhake\b|\bcod\b|\bsole\b|mullet|carp\b|trout|swordfish|emperor|thiof|\bcarangue\b|jackfish|nile perch|\bperch\b|parrotfish|whole fish|monkfish|shark|bream|haddock|bouri|chambo/, F(105, 20, 0, 2.5, 500, 0.6)],
+  [/peanut flour|groundnut powder|ground peanuts|ground groundnuts/, F(580, 25, 20, 48)],
+  [/cashews?/, F(553, 18, 30, 44)],
+  [/walnuts?|hazelnuts?|pistachios?|mixed nuts|pecans?|macadamias?|pine nuts/, F(620, 16, 18, 57)],
+  [/egusi|melon seeds/, F(560, 28, 15, 46)],
+  [/ogbono|dika/, F(660, 9, 16, 62)],
+  [/dawadawa|iru\b|soumbala|sumbala|locust beans?|n[eé]t[eé]tou|ogiri|sumbara/, F(430, 35, 25, 22, 10)],
+  [/tiger nuts/, F(450, 5, 60, 22)],
+  [/sesame paste/, F(595, 17, 21, 54)],
+  [/cocoa powder/, F(300, 20, 50, 14)],
+  [/dark chocolate|\bchocolate\b/, F(540, 6, 58, 32)],
+  [/instant coffee|ground coffee|coffee beans|\bcoffee\b/, F(2, 0, 0, 0)],
+  [/molasses|treacle|golden syrup|date syrup|date molasses|jaggery|syrup|grenadine/, F(310, 0, 78, 0)],
+  [/\bjam\b|marmalade/, F(260, 0.4, 65, 0)],
+  [/tamarind/, F(239, 2.8, 62, 0.6)],
+  [/baobab (powder|fruit|pulp)/, F(250, 2.5, 80, 0.5)],
+  [/gari\b|garri|attieke|atti[eé]k[eé]|tapioca|cassava starch|potato starch|cornflour|cornstarch|starch/, F(355, 1, 86, 0.4)],
+  [/cassava (dough|paste)|agbelima|baton de manioc|chikwangue|bobolo|miondo/, F(160, 1.4, 38, 0.3, 200)],
+  [/\bcassava\b|\bmanioc\b|\byuca\b/, F(160, 1.4, 38, 0.3, 400, 0.8)],
+  [/yam flour|elubo|plantain flour|banana flour|fufu flour|cocoyam flour/, F(345, 3.5, 80, 0.7)],
+  [/pounded yam|\byams?\b/, F(118, 1.5, 28, 0.2, 1000, 0.85)],
+  [/sweet potato/, F(86, 1.6, 20, 0.1, 200, 0.87)],
+  [/cocoyam|\btaro\b|eddoe|malanga|songe|madumbe|amadumbe/, F(112, 1.5, 26, 0.2, 200, 0.85)],
+  [/breadfruit/, F(103, 1.1, 27, 0.2, 1200, 0.75)],
+  [/popcorn|dried maize|dried corn|hominy|samp\b|white maize kernels|mealie rice|maize grits|corn grits|maize rice|cracked maize/, F(362, 9, 75, 4)],
+  [/maize meal|corn ?meal|maize flour|mealie meal|corn flour|ogi\b|corn dough|maize dough|kenkey dough/, F(360, 8, 76, 3.5)],
+  [/corn on the cob|ears? of (corn|maize)|corn cobs?|cobs?\b|fresh (corn|maize)|sweetcorn|sweet corn|green (corn|maize)|corn kernels|maize kernels/, F(96, 3.4, 21, 1.5, 150)],
+  [/millet|sorghum|fonio|teff|quinoa|freekeh|bulgur|barley|pearl(ed)? (barley|wheat)|wheat berries|cracked wheat|wheat grains?|whole wheat grain|hulled wheat|\boats\b/, F(365, 11, 73, 3.5)],
+  [/cooked (white |basmati |long-grain )?rice|leftover rice/, F(130, 2.7, 28, 0.3)],
+  [/\brice\b(?! (vinegar|wine))/, F(360, 7, 79, 0.7)],
+  [/cooked (spaghetti|pasta|macaroni)/, F(158, 6, 31, 1)],
+  [/spaghetti|macaroni|\bpasta\b|penne|noodles|orzo|lasagne|fettuccine|elbow/, F(371, 13, 75, 1.5)],
+  [/breadcrumbs/, F(395, 13, 72, 5)],
+  [/puff pastry|shortcrust|\bpastry\b/, F(450, 6, 42, 29)],
+  [/phyllo|filo|kunafa|kataifi|spring roll wrappers|samosa (wrappers|sheets|pastry)|goulash sheets/, F(300, 8, 58, 3, 20)],
+  [/flat ?breads?|pita|aish|naan|chapati|injera|tortillas?|baladi|laxoox|lahoh/, F(275, 9, 55, 2, 80)],
+  [/bread rolls?|\bbuns?\b|\brolls?\b|bread|\bloaf\b|toast/, F(265, 9, 50, 3, 40)],
+  [/biscuits?|crackers|\bcake\b|rusks|ladyfingers/, F(440, 7, 70, 15, 8)],
+  [/(tinned|canned|cooked) (kidney |black-eyed |white |butter |red |brown |cannellini |haricot |fava |broad |pigeon )?(beans|peas|lentils|cowpeas|chickpeas|ful)/, F(115, 7.5, 20, 0.6)],
+  [/fresh (broad|fava|butter|cowpeas|borlotti)|green (pigeon )?peas|frozen peas/, F(88, 7, 15, 0.6)],
+  [/green beans|french beans|runner beans|mangetout|string beans/, F(31, 1.8, 7, 0.1)],
+  [/\bsoya?\b(?! sauce)|soybeans?|soya chunks/, F(430, 36, 30, 19)],
+  [/soy sauce|worcestershire|fish sauce|hot sauce|chilli sauce|chili sauce|piri[- ]piri sauce|ketchup|tomato ketchup/, F(80, 4, 14, 0.5)],
+  [/pigeon peas|split peas|bambara|cowpeas|black-eyed|mung|kidney beans|haricot|butter beans|lima beans|borlotti|cannellini|dried beans|red beans|brown beans|honey beans|sugar beans|dried broad|\bful\b|split beans|dal\b/, F(340, 22, 61, 1.3)],
+  [/tofu/, F(120, 13, 2, 7)],
+  [/corned beef/, F(230, 25, 0, 14)],
+  [/sausages?|merguez|chouri[cç]o|chorizo|boerewors|sujuk|mortadella|frankfurters|hot dogs/, F(300, 15, 3, 26, 80)],
+  [/bacon|\bham\b|pancetta/, F(350, 16, 1, 32, 25)],
+  [/dried (beef|meat)|biltong|kilishi|dried lamb|gueddid|smoked (beef|meat)/, F(300, 55, 2, 7)],
+  [/liver|kidneys?\b|heart\b/, F(135, 20, 4, 4)],
+  [/tripe|intestines|offal|shaki/, F(90, 13, 1, 3.7)],
+  [/gizzards?/, F(94, 18, 0, 2)],
+  [/oxtail|short ribs|\bribs\b/, F(290, 18, 0, 24, 0, 0.6)],
+  [/cow ?foot|cow'?s? feet|trotters|ponmo|kpomo|cow skin|sheep'?s? head|goat'?s? head|cow leg|calf'?s? feet/, F(200, 22, 0, 12, 0, 0.5)],
+  [/pork/, F(230, 18, 0, 17, 0, 0.9)],
+  [/rabbit/, F(136, 20, 0, 5.6, 1200, 0.75)],
+  [/pigeons?\b|squab|quails?\b/, F(230, 19, 0, 16, 250, 0.65)],
+  [/duck|goose/, F(300, 13, 0, 28, 2000, 0.6)],
+  [/turkey/, F(150, 20, 0, 7, 0, 0.8)],
+  [/guinea ?fowl/, F(158, 23, 0, 6.5, 1200, 0.65)],
+  [/chicken (breasts?|fillets?)|boneless chicken/, F(130, 22, 0, 4, 170)],
+  [/chicken (wings|drumsticks|legs|quarters)/, F(205, 17, 0, 14.5, 110, 0.65)],
+  [/(chicken|beef|lamb|fish|goat|vegetable|meat|bone|veal|prawn) (stock|broth)|\bbroth\b/, F(12, 1, 1, 0.4)],
+  [/minced (beef|lamb|meat|goat)|beef mince|lamb mince|\bmince\b/, F(230, 18, 0, 17)],
+  [/goat|mutton chops|antelope|venison|kudu|ostrich|springbok|game meat|camel meat|\bcamel\b/, F(125, 21, 0, 4, 0, 0.8)],
+  [/lamb|mutton/, F(230, 17.5, 0, 17.5, 0, 0.78)],
+  [/veal/, F(150, 20, 0, 8)],
+  [/stewing beef|braising|shin|chuck|brisket|sirloin|steak|stewing meat|\bmeat\b/, F(200, 20, 0, 13)],
+  [/egg whites?/, F(52, 11, 0.7, 0.2, 33)],
+  [/mozzarella|halloumi|feta|parmesan|cheddar/, F(310, 22, 2, 24)],
+  [/capers|gherkins|pickles|pickled/, F(20, 1, 3, 0.4)],
+  [/black olives|\bolives\b/, F(145, 1, 4, 15, 5)],
+  [/sun-dried tomato/, F(258, 14, 56, 3)],
+  [/tomato (sauce|passata|pur[eé]e)|passata/, F(35, 1.6, 7, 0.3)],
+  [/(tinned|canned|chopped) tomatoes/, F(22, 1.1, 4, 0.2)],
+  [/shallots?|spring onions?|scallions?|leeks?/, F(40, 1.8, 8, 0.2, 20)],
+  [/cucumber/, F(15, 0.7, 3.6, 0.1, 300)],
+  [/courgettes?|marrow\b|bottle gourd|chayote|chouchou|christophine|cristophine|squash|calabash|luffa/, F(20, 1, 4, 0.2, 250)],
+  [/butternut/, F(45, 1, 12, 0.1, 1000, 0.8)],
+  [/aubergines?|garden eggs?|african eggplants?|jil[oó]/, F(25, 1, 6, 0.2, 250)],
+  [/mushrooms?/, F(25, 3, 3, 0.3, 15)],
+  [/cauliflower|broccoli/, F(28, 2.3, 5, 0.3, 600)],
+  [/radish(es)?|kohlrabi/, F(18, 0.7, 3.6, 0.1, 15)],
+  [/artichokes?/, F(47, 3.3, 10.5, 0.2, 130, 0.5)],
+  [/bean sprouts/, F(30, 3, 6, 0.2)],
+  [/avocados?/, F(160, 2, 8.5, 14.7, 140)],
+  [/mango(es)?/, F(60, 0.8, 15, 0.4, 330, 0.7)],
+  [/pineapple (peel|skin)/, F(5, 0, 1, 0)],
+  [/pineapple/, F(50, 0.5, 13, 0.1, 1200, 0.6)],
+  [/papaya|pawpaw/, F(43, 0.5, 11, 0.3, 700, 0.7)],
+  [/watermelon|melon/, F(32, 0.7, 8, 0.2, 2000, 0.65)],
+  [/guavas?/, F(68, 2.6, 14, 1, 90)],
+  [/passion ?fruits?/, F(97, 2.2, 23, 0.7, 35, 0.55)],
+  [/apples?|pears?|quinces?/, F(54, 0.3, 14, 0.2, 170, 0.9)],
+  [/jackfruit/, F(95, 1.7, 23, 0.6)],
+  [/soursop|custard apple/, F(66, 1, 17, 0.3)],
+  [/dried apricots?/, F(241, 3.4, 63, 0.5)],
+  [/\bfigs?\b/, F(74, 0.8, 19, 0.3, 50)],
+  [/pomegranate/, F(83, 1.7, 19, 1.2, 250, 0.5)],
+  [/strawberr|berries/, F(33, 0.7, 8, 0.3)],
+  [/grapes/, F(69, 0.7, 18, 0.2)],
+  [/clementines?|mandarins?|tangerines?|grapefruits?/, F(47, 0.8, 12, 0.3, 90)],
+  [/lime juice/, F(25, 0.4, 8, 0.1)],
+  [/\blimes?\b/, F(30, 0.7, 10, 0.2, 45)],
+  [/lemon (peel|zest)|orange (peel|zest)|lime (peel|zest)|strip of|strips? lemon/, F(0, 0, 0, 0)],
+  [/bottled .*spirit|\brum\b|aguardente|brandy|\bgin\b|akpeteshie|waragi/, F(231, 0, 0, 0)],
+  [/fanta|sprite|\bcola\b|lemonade|soda water|ginger ale|fizzy/, F(41, 0, 10.5, 0)],
+  [/curry powder|garam masala|baharat|allspice|spice mix|five-spice|suya spice|yaji|mitmita|dukkah|fenugreek|caraway|nigella|sumac|curry paste|ajwain|korarima|grains of (selim|paradise)|alligator pepper|uziza|ehuru|calabash nutmeg|djar|dried chil|chil(l)?i flakes|chil(l)?i powder|suya|mixed spice|herbes|mustard (seeds|powder)|za'?atar|bitters/, F(330, 13, 50, 13, 2)],
+  [/(red|green|yellow|sweet|bell|romano|tatashe|capsicum) (bell )?peppers?\b|capsicums?|tatashe/, F(26, 1, 6, 0.3, 150)],
+  [/scotch bonnets?|habanero|bird'?s[- ]eye|hot peppers?|piri[- ]piri|jalape[nñ]os?|chil(l)?ies/, F(40, 2, 9, 0.4, 10)],
+  [/mint leaves|coriander leaves|fresh coriander/, F(30, 3, 5, 0.6, 10)],
+  // --- general names ---
   [/orange blossom|rose water|baking (powder|soda)|bicarbonate|saffron|\bsalt\b|yeast|vinegar|bay lea|\bice\b|casings|green tea|spearmint|\bmint\b|verbena|\bsage\b|wormwood|\bwater\b/, F(0, 0, 0, 0)],
   [/cinnamon|cumin|paprika|cayenne|turmeric|black pepper|white pepper|anise|coriander seeds?|\bcoriander$|cardamom|ras el hanout|fennel seeds|ground ginger|chil(l)?i powder|berbere/, F(330, 13, 55, 13, 3)],
   [/cilantro|parsley|fresh coriander/, F(30, 3, 5, 0.6, 10)],
@@ -73,9 +234,9 @@ const FOODS = [
   [/lemon/, F(29, 1, 9, 0.3, 60)],
   [/orange/, F(47, 0.9, 12, 0.1, 140)],
   [/avocado/, F(160, 2, 8.5, 14.7, 140)],
-  [/plantain|gonja/, F(122, 1.3, 32, 0.4, 180)],
-  [/cooking bananas/, F(120, 1.3, 31, 0.3, 120)],
-  [/banana/, F(89, 1.1, 23, 0.3, 110)],
+  [/plantain|gonja/, F(122, 1.3, 32, 0.4, 250, 0.68)],
+  [/(cooking|green) bananas/, F(120, 1.3, 31, 0.3, 160, 0.68)],
+  [/banana/, F(89, 1.1, 23, 0.3, 160, 0.68)],
   [/baobab/, F(250, 2.5, 80, 0.5)],
   [/harissa|mustard|tomato paste/, F(80, 4, 14, 2)],
   [/fresh ginger/, F(80, 2, 18, 0.8)],
@@ -98,7 +259,7 @@ const FOODS = [
   [/spinach|mallow|sorrel|mchicha/, F(25, 2.8, 4, 0.4)],
 ];
 const UNIT_G = { g: 1, gram: 1, grams: 1, kg: 1000, ml: 1, l: 1000, litre: 1000, liter: 1000, litres: 1000, tbsp: 15, tsp: 5, cup: 240, cups: 240, pinch: 0.3, bunch: 60 };
-const DRY_SPOON = /cinnamon|cumin|paprika|turmeric|pepper|anise|ginger|cardamom|coriander|flour|tea|sage|verbena|semolina|sesame/; // lighter than water
+const DRY_SPOON = /cinnamon|cumin|paprika|turmeric|pepper|anise|ginger|cardamom|coriander|flour|tea|sage|verbena|semolina|sesame|crayfish|shrimp|milk powder|cocoa|coffee|masala|curry powder|spice|gar+i\b|berbere|breadcrumbs|coconut\b|meal\b|cumin|allspice|baharat|chil(l)?i (powder|flakes)/; // lighter than water
 const FREE = /\bto taste\b|^pinch|optional pinch|\bsalt\b|water|garnish|\bice\b/;
 
 /** @returns {{ calories: number, protein: number, carbs: number, fats: number } | { missing: string }} */
@@ -108,8 +269,10 @@ export function nutritionFromIngredients(lines, servings) {
   let batter = 0;
   for (const raw of lines) {
     const line = raw.toLowerCase().trim();
-    if (/oil for frying|for frying\)|^[3-9]\d\d ml vegetable oil/.test(line)) { frying = true; continue; }
-    if (/^(to taste|pinch|optional)/.test(line) && !/sugar|honey/.test(line)) continue;
+    // Fermentation and straining change these too much to calculate.
+    if (/\bmalt\b|palm (sap|wine)|cashew apple|munkoyo/.test(line)) return { missing: raw };
+    if (/oil,? for (deep[- ])?frying|for frying\)|for deep[- ]frying|^[3-9]\d\d ml vegetable oil/.test(line)) { frying = true; continue; }
+    if ((/^(to taste|pinch|a pinch|optional)/.test(line) || (/(to taste|for (garnish|serving|dusting|greasing|brushing)|to serve|optional)/.test(line) && !/^\d/.test(line))) && !/sugar|honey/.test(line)) continue;
     const m = line.match(/^(\d+(?:\.\d+)?)\s*(.*)$/);
     const food = FOODS.find(([re]) => re.test(line))?.[1];
     if (!m) {
@@ -122,14 +285,22 @@ export function nutritionFromIngredients(lines, servings) {
     let grams;
     if (UNIT_G[unit]) grams = Number(m[1]) * UNIT_G[unit] * (/^t(b)?sp/.test(unit) && DRY_SPOON.test(m[2]) ? 0.5 : 1);
     else grams = Number(m[1]) * food.piece;
+    // "2 plantains (about 500 g)": the stated weight beats an average piece.
+    const stated = line.match(/\((?:about |roughly )?(\d+(?:\.\d+)?) ?(g|kg|ml)\b(?! each)/);
+    if (stated) grams = Number(stated[1]) * UNIT_G[stated[2]];
+    const each = line.match(/\((?:about )?(\d+(?:\.\d+)?) ?g each\)/);
+    if (each) grams = Number(m[1]) * Number(each[1]);
+    if (/^cups?$/.test(unit || "")) grams *= /flour|leaves|greens|breadcrumbs/.test(m[2]) ? 0.5 : 0.8;
     if (!grams && food.v[0] > 0) return { missing: raw };
-    batter += grams;
+    if (food.v[0] > 0) batter += grams;
     food.v.forEach((x, i) => { total[i] += (x * grams * food.edible) / 100; });
   }
   if (frying) {
     // Fried food keeps roughly 8% of its own weight in oil.
-    total[0] += batter * 0.08 * 8.9;
-    total[3] += batter * 0.08;
+    // Capped, because sauces and stews in the same recipe are not fried.
+    const oil = Math.min(batter * 0.08, 18 * servings);
+    total[0] += oil * 8.9;
+    total[3] += oil;
   }
   const [calories, protein, carbs, fats] = total.map((x) => Math.round(x / servings));
   return { calories, protein, carbs, fats };

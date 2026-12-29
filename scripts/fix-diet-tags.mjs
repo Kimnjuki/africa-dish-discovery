@@ -14,6 +14,7 @@ const MEAT_FREE = ["vegetarian", "vegan"];
 const DAIRY = ["vegan", "dairy-free"];
 /** Read by hand on Dec 29 2026: the ingredient list leaves the food out, but the method uses it. */
 const METHOD_CONTRADICTS = {
+  "frango-à-cabidela-santomense-sao-tome-and-principe": ["halal"], // blood
   "liboke-ya-malangwa-republic-of-the-congo": MEAT_FREE, // fish
   "pir-o-cape-verde": MEAT_FREE, // fish broth
   "umngqusho-samp-beans-south-africa": MEAT_FREE, // beef stock

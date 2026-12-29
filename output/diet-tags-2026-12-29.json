@@ -5675,5 +5675,36 @@
     "nut-free"
    ]
   }
+ },
+ {
+  "id": "b842694d-4b9a-4fcb-96be-b3116762b3e0",
+  "slug": "frango-à-cabidela-santomense-sao-tome-and-principe",
+  "noindex": false,
+  "removed": {
+   "halal": "method"
+  },
+  "before": {
+   "tags": [
+    "heritage",
+    "protein"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ]
+  },
+  "after": {
+   "tags": [
+    "heritage",
+    "protein"
+   ],
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "nut-free"
+   ]
+  }
  }
 ]
