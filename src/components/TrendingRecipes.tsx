@@ -46,7 +46,11 @@ const TrendingRecipes = () => {
         .from("recipes")
         .select(
           "id, name, slug, country, summary, prep_time, cook_time, difficulty, image_url, category, continent, tags, is_african"
-        );
+        )
+        // Public recipes only: hidden ones and drafts must not reach the homepage.
+        .eq("status", "published")
+        .eq("noindex", false)
+        .not("image_url", "is", null);
 
       switch (tab) {
         case "trending":

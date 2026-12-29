@@ -10,7 +10,7 @@
     {
       "slug": "nigeria",
       "name": "Nigeria",
-      "count": 92
+      "count": 91
     },
     {
       "slug": "morocco",
@@ -33,14 +33,14 @@
       "count": 43
     },
     {
-      "slug": "senegal",
-      "name": "Senegal",
-      "count": 37
-    },
-    {
       "slug": "uganda",
       "name": "Uganda",
       "count": 37
+    },
+    {
+      "slug": "senegal",
+      "name": "Senegal",
+      "count": 36
     },
     {
       "slug": "algeria",

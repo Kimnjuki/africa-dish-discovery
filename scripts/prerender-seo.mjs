@@ -669,7 +669,7 @@ function injectMeta(html, recipeRaw, rating = null, relatedRecipes = []) {
     }
     ${
       photoCredit
-        ? `<p>Photo: <a href="${escapeHtml(photoCredit.source)}">${escapeHtml(photoCredit.author)}</a>, <a href="${escapeHtml(photoCredit.licenseUrl)}">${escapeHtml(photoCredit.license)}</a>, via Wikimedia Commons (resized)</p>`
+        ? `<p>Photo: <a href="${escapeHtml(photoCredit.source)}">${escapeHtml(photoCredit.author)}</a>, <a href="${escapeHtml(photoCredit.licenseUrl)}">${escapeHtml(photoCredit.license)}</a>, via ${escapeHtml(photoCredit.via)} (resized)</p>`
         : ""
     }
     ${faqBlock}

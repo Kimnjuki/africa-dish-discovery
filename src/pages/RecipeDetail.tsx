@@ -618,7 +618,7 @@ const RecipeDetail = () => {
                     <p className="mt-2 text-xs text-muted-foreground">
                       Photo:{" "}
                       <a href={photoCredit.source} target="_blank" rel="noopener noreferrer" className="underline">{photoCredit.author}</a>,{" "}
-                      <a href={photoCredit.licenseUrl} target="_blank" rel="noopener noreferrer" className="underline">{photoCredit.license}</a>, via Wikimedia Commons (resized)
+                      <a href={photoCredit.licenseUrl} target="_blank" rel="noopener noreferrer" className="underline">{photoCredit.license}</a>, via {photoCredit.via} (resized)
                     </p>
                   )}
                 </div>

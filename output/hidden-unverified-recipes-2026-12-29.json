@@ -1,0 +1,269 @@
+[
+  {
+    "id": "389dd7e3-dfae-4ad1-a19d-008aa8b942a5",
+    "name": "Neri",
+    "country": "Senegal",
+    "region_id": null,
+    "summary": "Couscous made from baobab seeds — an ancient food of Serer and Fula communities.",
+    "ingredients": [
+      {
+        "name": "baobab seeds or pulp",
+        "unit": null,
+        "group": null,
+        "display": "baobab seeds or pulp",
+        "optional": false,
+        "quantity": null,
+        "preparation_note": null
+      },
+      {
+        "name": "yogurt",
+        "unit": null,
+        "group": null,
+        "display": "yogurt",
+        "optional": false,
+        "quantity": null,
+        "preparation_note": null
+      },
+      {
+        "name": "sugar",
+        "unit": null,
+        "group": null,
+        "display": "sugar",
+        "optional": false,
+        "quantity": null,
+        "preparation_note": null
+      },
+      {
+        "name": "water",
+        "unit": null,
+        "group": null,
+        "display": "water",
+        "optional": false,
+        "quantity": null,
+        "preparation_note": null
+      }
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "instruction": "Crush baobab seeds. Sieve."
+      },
+      {
+        "step": 2,
+        "instruction": "Mix with water to form couscous granules."
+      },
+      {
+        "step": 3,
+        "instruction": "Steam 20 min, fluff, steam again."
+      },
+      {
+        "step": 4,
+        "instruction": "Serve in bowls with cold yogurt and sugar."
+      }
+    ],
+    "prep_time": 15,
+    "cook_time": 45,
+    "servings": 4,
+    "difficulty": "Hard",
+    "tags": null,
+    "image_url": "https://images.unsplash.com/photo-1525755662778-989d0524087e?w=1200&q=85&auto=format&fit=crop&dish=neri-senegal",
+    "slug": "neri-senegal",
+    "is_african": true,
+    "created_at": "2026-06-05T18:57:15.247028+00:00",
+    "updated_at": "2026-12-29T16:26:03.927218+00:00",
+    "created_by": null,
+    "continent": "Africa",
+    "dish_id": "16a4cf50-b979-453b-8cc4-d1bbea7e2f46",
+    "brief_description": "Couscous made from baobab seeds — an ancient food of Serer and Fula communities.",
+    "history": "Baobab (Adansonia digitata) has fed West African communities for thousands of years. Every part is edible — fruit pulp, leaves, seeds, and bark. Neri (baobab seed couscous) is one of the most ancient food preparations in Senegal, documented in Serer oral traditions as a sacred ancestor food. As jollof rice and wheat bread spread, neri has become rare, but food heritage organizations in Senegal are working to preserve it.",
+    "cook_time_minutes": 45,
+    "cuisine_type": "Senegal",
+    "prep_time_minutes": 15,
+    "category": "Ancient Grain",
+    "calories": 180,
+    "protein": null,
+    "carbs": null,
+    "fats": null,
+    "variant_type": "Modern_City",
+    "heat_level": null,
+    "heat_profile": null,
+    "is_verified_authentic": false,
+    "world_equivalent_dish": null,
+    "global_rank_taste_atlas": null,
+    "cultural_heritage_status": "None",
+    "umami_level": null,
+    "carbon_footprint_score": null,
+    "dietary_tags": [],
+    "occasion_tags": [],
+    "allergen_tags": [],
+    "history_sources": [],
+    "item_type": null,
+    "safety_notes": null,
+    "verification_status": null,
+    "content_rights_status": "legacy_unreviewed",
+    "rights_notes": null,
+    "diet_claims_verified": false,
+    "diet_claims_verified_by": null,
+    "diet_claims_verified_at": null,
+    "country_id": "bcb3a9a2-a0af-4ec9-a25b-8ebe20928973",
+    "geo_scope": "country",
+    "status": "published",
+    "published_at": "2026-12-12T23:45:23.963749+00:00",
+    "noindex": false,
+    "passive_time_minutes": null,
+    "total_time_minutes": 60,
+    "avg_rating": null,
+    "rating_count": 0,
+    "trust_badge": "community"
+  },
+  {
+    "id": "c55b928c-2127-4690-861b-ed158e6d1727",
+    "name": "Oha Seed Sauce",
+    "country": "Nigeria",
+    "region_id": null,
+    "summary": "Palm kernel oil-based sauce with bitter seeds — an ancient Igbo ritual sauce for new yam festival.",
+    "ingredients": [
+      {
+        "name": "palm kernel oil",
+        "unit": null,
+        "group": null,
+        "display": "palm kernel oil",
+        "optional": false,
+        "quantity": null,
+        "preparation_note": null
+      },
+      {
+        "name": "ugba",
+        "unit": null,
+        "group": null,
+        "display": "ugba",
+        "optional": false,
+        "quantity": null,
+        "preparation_note": null
+      },
+      {
+        "name": "oha seeds",
+        "unit": null,
+        "group": null,
+        "display": "oha seeds",
+        "optional": false,
+        "quantity": null,
+        "preparation_note": null
+      },
+      {
+        "name": "crayfish",
+        "unit": null,
+        "group": null,
+        "display": "crayfish",
+        "optional": false,
+        "quantity": null,
+        "preparation_note": null
+      },
+      {
+        "name": "dried fish",
+        "unit": null,
+        "group": null,
+        "display": "dried fish",
+        "optional": false,
+        "quantity": null,
+        "preparation_note": null
+      },
+      {
+        "name": "onion",
+        "unit": null,
+        "group": null,
+        "display": "onion",
+        "optional": false,
+        "quantity": null,
+        "preparation_note": null
+      },
+      {
+        "name": "salt",
+        "unit": null,
+        "group": null,
+        "display": "salt",
+        "optional": false,
+        "quantity": null,
+        "preparation_note": null
+      }
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "instruction": "Warm palm kernel oil."
+      },
+      {
+        "step": 2,
+        "instruction": "Add dried fish and crayfish."
+      },
+      {
+        "step": 3,
+        "instruction": "Add oha seeds. Cook 10 min."
+      },
+      {
+        "step": 4,
+        "instruction": "Add ugba. Season."
+      },
+      {
+        "step": 5,
+        "instruction": "Serve over yam as ritual food."
+      }
+    ],
+    "prep_time": 15,
+    "cook_time": 20,
+    "servings": 4,
+    "difficulty": "Easy",
+    "tags": null,
+    "image_url": "https://images.unsplash.com/photo-1606756790138-261d2b21cd75?w=1200&q=85&auto=format&fit=crop&dish=oha-seed-sauce-nigeria",
+    "slug": "oha-seed-sauce-nigeria",
+    "is_african": true,
+    "created_at": "2026-06-05T18:58:39.047612+00:00",
+    "updated_at": "2026-12-29T16:27:38.163666+00:00",
+    "created_by": null,
+    "continent": "Africa",
+    "dish_id": "4ce3232c-4197-41c1-8a26-43ffd29efa39",
+    "brief_description": "Palm kernel oil-based sauce with bitter seeds — an ancient Igbo ritual sauce for new yam festival.",
+    "history": "Oha seed sauce is one of the most sacred foods in Igbo culture, prepared during the New Yam Festival (Onwa). The New Yam Festival is one of the most important annual celebrations in Igboland — new yam cannot be eaten until the festival ceremony has been performed. The sauce made with oha seeds (slightly different from oha leaves) is distinctly ritual and its preparation follows traditional protocols that have been maintained for centuries.",
+    "cook_time_minutes": 20,
+    "cuisine_type": "Nigeria",
+    "prep_time_minutes": 15,
+    "category": "Ritual Food",
+    "calories": 250,
+    "protein": null,
+    "carbs": null,
+    "fats": null,
+    "variant_type": "Modern_City",
+    "heat_level": null,
+    "heat_profile": null,
+    "is_verified_authentic": false,
+    "world_equivalent_dish": null,
+    "global_rank_taste_atlas": null,
+    "cultural_heritage_status": "None",
+    "umami_level": null,
+    "carbon_footprint_score": null,
+    "dietary_tags": [],
+    "occasion_tags": [],
+    "allergen_tags": [
+      "shellfish"
+    ],
+    "history_sources": [],
+    "item_type": null,
+    "safety_notes": null,
+    "verification_status": null,
+    "content_rights_status": "legacy_unreviewed",
+    "rights_notes": null,
+    "diet_claims_verified": false,
+    "diet_claims_verified_by": null,
+    "diet_claims_verified_at": null,
+    "country_id": "80164cec-b6dc-4b60-8c2b-938055c3c757",
+    "geo_scope": "country",
+    "status": "published",
+    "published_at": "2026-12-12T23:45:23.963749+00:00",
+    "noindex": false,
+    "passive_time_minutes": null,
+    "total_time_minutes": 35,
+    "avg_rating": null,
+    "rating_count": 0,
+    "trust_badge": "community"
+  }
+]

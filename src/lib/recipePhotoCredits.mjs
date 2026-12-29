@@ -1,5 +1,5 @@
 /**
- * Credits for Wikimedia Commons photos we host. The licences require author, licence and source
+ * Credits for freely licensed photos (Wikimedia Commons, Flickr) we host. The licences require author, licence and source
  * to be shown with the photo. Files live in recipe-images/commons/ and were resized for the web.
  */
 const CREDITS = {
@@ -27,14 +27,77 @@ const CREDITS = {
   "tajine-mtewem": {"author":"Slothtysloth","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Mtewemalgerois.jpg"},
   "tajine-zitoun": {"author":"Slothtysloth","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Tajine-zitoune-dzairi.jpg"},
   "frick": {"author":"IssamBarhoumi","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Chorba_Frik.jpg"},
+  "classic-beef-hawawshi": {"author":"Omranic","license":"CC BY-SA 2.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/2.0/","source":"https://www.flickr.com/photos/94928947@N03/10654069625"},
+  "hawawshi-cairo-meat-pita": {"author":"Mkevy","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Egyptian_meatloaf.jpg"},
+  "classic-chicken-molokhia": {"author":"Yosi I","license":"CC BY 2.5","licenseUrl":"https://creativecommons.org/licenses/by/2.5/","source":"https://commons.wikimedia.org/wiki/File:Molokheya_hi_res.JPG"},
+  "dukkah-nuts-eg": {"author":"Abissada","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Du%27ah_(dukkah)_-_Egyptian_spice_mix.JPG"},
+  "egga-egyptian-frittata": {"author":"Unknown author","license":"CC0","licenseUrl":"https://creativecommons.org/publicdomain/zero/1.0/","source":"https://commons.wikimedia.org/wiki/File:Ojjeh.jpg"},
+  "egyptian-ahwa-coffee": {"author":"Elprinceemad","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:%D9%81%D9%86%D8%AC%D8%A7%D9%86_%D9%82%D9%87%D9%88%D8%A9_%D9%85%D8%B5%D8%B1%D9%8A.jpg"},
+  "egyptian-fattah": {"author":"Oh127","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Egyptian_Fattah.jpg"},
+  "lamb-shank-fatteh": {"author":"David Berkowitz","license":"CC BY 2.0","licenseUrl":"https://creativecommons.org/licenses/by/2.0/","source":"https://commons.wikimedia.org/wiki/File:Fattah_at_Felfela_Restaurant_-_Cairo_Egypt_October_2009.jpg"},
+  "egyptian-roasted-duck": {"author":"Phr","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0/","source":"https://commons.wikimedia.org/wiki/File:Duck-roasted.jpg"},
+  "everyday-egyptian-rice": {"author":"El Mono Español","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Lebanese_style_rice.jpg"},
+  "falafel-bites-eg": {"author":"Popo le Chien","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0/","source":"https://commons.wikimedia.org/wiki/File:Falafels_2.jpg"},
+  "taameya": {"author":"Tour d'Afrique","license":"CC BY 2.0","licenseUrl":"https://creativecommons.org/licenses/by/2.0/","source":"https://commons.wikimedia.org/wiki/File:Falafels_frying_in_egypt.jpg"},
+  "feteer-with-ishta": {"author":"Mohamed Ouda","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Egyptian-food-16.jpg"},
+  "ful-medames": {"author":"Zachbe at en.wikipedia","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0/","source":"https://commons.wikimedia.org/wiki/File:Ful_medames.jpg"},
+  "grilled-chicken-shish-taouk": {"author":"Basel15 (English Wikipedia)","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0/","source":"https://commons.wikimedia.org/wiki/File:Shish_taouk.jpg"},
+  "grilled-octopus-with-ful-medames": {"author":"Iannis Karakatsanes from Athens, Greece","license":"CC BY-SA 2.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/2.0/","source":"https://commons.wikimedia.org/wiki/File:Grilled_octopus2.jpg"},
+  "kafteji-alexandrian-style": {"author":"Touzrimounir","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Kafteji_1.jpg"},
+  "karkade-egypt": {"author":"MRG90","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Chai_torsh_-_Hibiscus_tea.png"},
+  "kofta-kebab": {"author":"Daderot","license":"CC0","licenseUrl":"https://creativecommons.org/publicdomain/zero/1.0/","source":"https://commons.wikimedia.org/wiki/File:Kafta_shish_kebab_and_grilled_vegetables_on_salad_-_Cambridge,_MA.jpg"},
+  "koshari": {"author":"Dina Said","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Egyptian_food_Koshary.jpg"},
+  "mesh-al-old": {"author":"Reem Al-Kashif","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Mesh.jpg"},
+  "middle-eastern-waldorf": {"author":"Nillerdk","license":"CC BY 3.0","licenseUrl":"https://creativecommons.org/licenses/by/3.0/","source":"https://commons.wikimedia.org/wiki/File:Waldorfsalat.jpg"},
+  "pickled-eggplant": {"author":"Tamorlan","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0/","source":"https://commons.wikimedia.org/wiki/File:Pickled_Eggplant_-_Spain.JPG"},
+  "pumpkin-red-lentil-soup": {"author":"Superbass","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:2018-11-01-K%C3%BCrbissuppe-1128.jpg"},
+  "black-tahina": {"author":"bryan... from Taipei, Taiwan","license":"CC BY-SA 2.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/2.0/","source":"https://commons.wikimedia.org/wiki/File:Black_sesame_paste.jpg"},
+  "roz-bel-laban": {"author":"Slastic","license":"Public domain","licenseUrl":"https://commons.wikimedia.org/wiki/File:Arros_amb_llet.jpg","source":"https://commons.wikimedia.org/wiki/File:Arros_amb_llet.jpg"},
+  "sayadeya-rice": {"author":"young shanahan","license":"CC BY 2.0","licenseUrl":"https://creativecommons.org/licenses/by/2.0/","source":"https://commons.wikimedia.org/wiki/File:Fish_Sayadieh.jpg"},
+  "smoky-baba-ghanoush": {"author":"Charles Haynes from Hobart, Australia","license":"CC BY-SA 2.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/2.0/","source":"https://commons.wikimedia.org/wiki/File:Baba_Ganouj_(4009288211).jpg"},
+  "sobia-drink": {"author":"موسى","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0/","source":"https://commons.wikimedia.org/wiki/File:%D9%83%D8%A3%D8%B3_%D8%B3%D9%88%D8%A8%D9%8A%D8%A7.jpg"},
+  "bissara-with-dried-mint": {"author":"Ruby Josephine Smith","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Bissara_Moroccan_split_pea_and_fava_bean_soup.jpg"},
+  "besara": {"author":"Ruby Josephine Smith","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Bissara_Moroccan_split_pea_and_fava_bean_soup.jpg"},
+  "baladi-bread": {"author":"Cairocamels B. Simpson","license":"Public domain","licenseUrl":"https://commons.wikimedia.org/wiki/File:Baladi_bread.JPG","source":"https://commons.wikimedia.org/wiki/File:Baladi_bread.JPG"},
+  "mahshi-cromb-cairo-egypt": {"author":"Lockesdonkey","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Mahshi_koromb.jpg"},
+  "kofta-dawood-pasha": {"author":"Mkevy","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Egyptian_kofta.jpg"},
+  "alexandrian-seafood-rice": {"author":"Wael Nawara","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:EgyptianRiceTagenWithShrimp_PhotoByWaelNawara.jpg"},
+  "mixed-pickles": {"author":"Roland Unger","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0/","source":"https://commons.wikimedia.org/wiki/File:EgFoodMixedPickles.jpg"},
+  "stuffed-pigeon-hamam-mahshi": {"author":"medea_material","license":"CC BY 2.0","licenseUrl":"https://creativecommons.org/licenses/by/2.0/","source":"https://commons.wikimedia.org/wiki/File:Hamam_mahshi.jpg"},
+  "stuffed-squid-alexandrian": {"author":"E4024","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Kalamar_dolmas%C4%B1.jpg"},
+  "stuffed-zucchini-with-milk": {"author":"Rotana Nawwaf Al Hasanat","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:%D8%B4%D9%8A%D8%AE_%D9%85%D8%AD%D8%B4%D9%8A.jpg"},
+  "goulash-with-ground-beef": {"author":"Smilebocy","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:%D8%AC%D9%8F%D9%84%D8%A7%D8%B4_%D8%A8%D8%A7%D9%84%D9%84%D8%AD%D9%85%D8%A9_%D8%A7%D9%84%D9%85%D9%81%D8%B1%D9%88%D9%85%D8%A9.jpg"},
+  "torly-vegetables-with-beef": {"author":"E4024","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Etli_t%C3%BCrl%C3%BC.jpg"},
+  "white-bean-and-tomato-salad": {"author":"Miansari66","license":"CC0","licenseUrl":"https://creativecommons.org/publicdomain/zero/1.0/","source":"https://commons.wikimedia.org/wiki/File:Piyaz.JPG"},
+  "zaatar-cured-salmon": {"author":"Chris Olszewski","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Gravlax,_Christmas_Eve_dinner_in_Brisbane,_Australia,_2024.jpg"},
+  "zalabia": {"author":"Ranbar","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Awame.jpg"},
+  "mahshi-potato": {"author":"Bearas","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Stuffed_potatoes.jpg"},
+  "alexandrian-liver": {"author":"Dalia fathallah","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Kebda_Iskandarani(_Alexandria_Liver)_sandowichs.jpg"},
+  "om-ali": {"author":"Mkevy","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Om_ali.jpg"},
+  "macarona-bechamel": {"author":"Zebi2424","license":"CC0","licenseUrl":"https://creativecommons.org/publicdomain/zero/1.0/","source":"https://commons.wikimedia.org/wiki/File:Macarona_bechamel.jpg"},
+  "sujuk-alexandrian-style": {"author":"gaynm","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:%D8%B3%D8%AC%D9%82_%D9%85%D8%AD%D9%85%D8%B1_-_%D8%A7%D9%84%D8%A8%D8%B1%D9%86%D8%B3.JPG"},
+  "kofta-gillis": {"author":"Turnopoems","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Koftet-el-hati.jpg"},
+  "sahlab": {"author":"Emna Mizouni","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:%D8%B3%D8%AD%D9%84%D8%A8.jpg"},
+  "egyptian-kahk": {"author":"Michelle Sym","license":"CC BY 2.0","licenseUrl":"https://creativecommons.org/licenses/by/2.0/","source":"https://commons.wikimedia.org/wiki/File:Kahk.jpg"},
+  "bamia-with-lamb": {"author":"Smilebocy","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:%D8%B7%D8%A7%D8%AC%D9%86_%D8%A8%D8%A7%D9%85%D9%8A%D8%A9_%D8%A8%D8%A7%D9%84%D9%84%D8%AD%D9%85%D8%A9_01.jpg"},
+  "mahshi-kousa-w-bazenjan": {"author":"E4024","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Kabak_ve_patl%C4%B1can_dolma.jpg"},
+  "basbousa": {"author":"Ovva olfa","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:%D8%A8%D8%B3%D8%A8%D9%88%D8%B3%D8%A9.JPG"},
+  "spiced-tomato-braised-lamb-shanks": {"author":"E4024","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Kuzu_kapama_(Turkish_lamb_dish).jpg"},
+  "braised-oxtails-with-potatoes-and-shaved-carrots": {"author":"shu tu","license":"CC BY-SA 2.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/2.0/","source":"https://commons.wikimedia.org/wiki/File:Coda_alla_vaccinara-01.jpg"},
+  "mashed-dukkah-cauliflower": {"author":"DC Central Kitchen","license":"CC BY 2.0","licenseUrl":"https://creativecommons.org/licenses/by/2.0/","source":"https://commons.wikimedia.org/wiki/File:Mashed_Cauliflower-628.jpg"},
+  "beef-tenderloin-kebabs-with-egyptian-pepper-sauce": {"author":"E4024","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:%C5%9Ei%C5%9F_kebap_and_pilav.jpg"},
+  "harissa-ratatouille": {"author":"André Loconte","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:20170329_ratatouille-fin-cuisson.jpg"},
+  "vanilla-roasted-figs": {"author":"cyclonebill from Copenhagen, Denmark","license":"CC BY-SA 2.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/2.0/","source":"https://commons.wikimedia.org/wiki/File:Bagt_figen_med_lavendelhonning_(4983868866).jpg"},
+  "feta-brined-spatchcock-chicken-with-mint-and-green-onions": {"author":"Chris Olszewski","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Osteria_Epoca_Cafe_Bar,_Yeronga,_Queensland,_grilled_spatchcock_dish.jpg"},
 };
 
 /**
  * Credit for the photo currently on a recipe. Null when the recipe has since moved to another photo.
  * @param {{ slug?: string|null, image_url?: string|null }|null|undefined} recipe
- * @returns {{ author: string, license: string, licenseUrl: string, source: string }|null}
+ * @returns {{ author: string, license: string, licenseUrl: string, source: string, via: string }|null}
  */
 export function recipePhotoCredit(recipe) {
   if (!recipe?.slug || !String(recipe.image_url || "").includes("/recipe-images/commons/")) return null;
-  return CREDITS[recipe.slug] || null;
+  const credit = CREDITS[recipe.slug];
+  return credit ? { ...credit, via: credit.source.includes("flickr.com") ? "Flickr" : "Wikimedia Commons" } : null;
 }
