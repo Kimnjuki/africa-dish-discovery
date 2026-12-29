@@ -3,6 +3,7 @@ import { ArrowLeft, Clock, User, Calendar, Share2, Bookmark, Tag } from "lucide-
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { PageMeta } from "@/components/seo/PageMeta";
+import { seoTitle } from "@/lib/seoTitle.mjs";
 import { BlogSchema } from "@/components/blog/BlogSchema";
 import { BlogImagePlaceholder } from "@/components/blog/BlogImagePlaceholder";
 import { Button } from "@/components/ui/button";
@@ -183,7 +184,7 @@ const BlogArticle = () => {
   return (
     <div className="min-h-screen">
       <PageMeta
-        title={`${post.title} | LadhaQuest`}
+        title={seoTitle(post.title)}
         description={post.excerpt}
         keywords={post.tags.join(", ")}
         canonical={`https://www.ladhaquest.com/blog/${post.slug}`}

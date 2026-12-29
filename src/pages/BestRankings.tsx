@@ -161,6 +161,21 @@ const BestRankings = () => {
           </div>
         )}
 
+        {list && (
+          <section className="mt-10">
+            <h2 className="mb-3 text-lg font-semibold">More rankings</h2>
+            <ul className="space-y-2">
+              {BEST_LISTS.filter((other) => other.path !== list.path).map((other) => (
+                <li key={other.path}>
+                  <Link to={other.path} className="text-primary hover:underline">
+                    {other.h1}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+
         <p className="mt-10 text-sm text-muted-foreground">
           <Link to="/atlas" className="text-primary hover:underline">
             African Food Atlas

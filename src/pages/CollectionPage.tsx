@@ -9,6 +9,8 @@ import { getSeasonalCollection } from "@/data/seasonalCollections";
 import SeasonalCollections from "@/pages/SeasonalCollections";
 import { canonicalRecipeSlug } from "@/lib/recipeSlugAliases.mjs";
 import { collectionSeoDescription } from "@/lib/collectionSeo.mjs";
+import { moreCollections } from "@/lib/collectionLinks.mjs";
+import { seoTitle } from "@/lib/seoTitle.mjs";
 
 interface CollectionRow {
   id: string;
@@ -128,7 +130,7 @@ export default function CollectionPage() {
 
   return (
     <div className="min-h-screen flex flex-col">
-      <PageMeta title={title} description={description} noIndex={thin} />
+      <PageMeta title={collection ? seoTitle(title, "Collections") : "Recipe Collections | LadhaQuest"} description={description} noIndex={thin} />
       <Navigation />
       <main className="container mx-auto max-w-5xl flex-1 px-4 py-10">
         {loading ? (
@@ -173,6 +175,18 @@ export default function CollectionPage() {
                 </li>
               ))}
             </ul>
+            <section className="mt-10">
+              <h2 className="mb-3 text-lg font-semibold">More collections</h2>
+              <ul className="space-y-2">
+                {moreCollections(slug || "").map((c) => (
+                  <li key={c.slug}>
+                    <Link to={c.href} className="text-primary hover:underline">
+                      {c.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </section>
           </>
         )}
       </main>

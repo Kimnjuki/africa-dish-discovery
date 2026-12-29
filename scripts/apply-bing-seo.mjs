@@ -328,6 +328,10 @@ function writeBestAndCite(template) {
           <p>${escapeHtml(list.blurb)}</p>
           <p>${escapeHtml(BEST_METHODOLOGY)}</p>
           ${body}
+          <h2>More rankings</h2>
+          <ul>${BEST_LISTS.filter((other) => other.path !== list.path)
+            .map((other) => `<li><a href="${other.path}">${escapeHtml(other.h1)}</a></li>`)
+            .join("")}</ul>
           <p><a href="/best">All LadhaQuest rankings</a> · <a href="/cite">Cite these lists</a> · <a href="/atlas">African Food Atlas</a></p>
           ${exploreHtml(`${site}${list.path}`)}
         </main>`,

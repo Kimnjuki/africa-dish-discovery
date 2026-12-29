@@ -112,6 +112,19 @@ function firstJoin<T>(value: T | T[] | null | undefined): T | null {
   return Array.isArray(value) ? value[0] ?? null : value;
 }
 
+const RELATED_COUNT = 6;
+
+/** Public recipes from one country, by name. */
+const sameCountryRecipes = (country: string, exceptId: string) =>
+  supabase
+    .from("recipes")
+    .select("id,name,slug,country,image_url,category")
+    .eq("country", country)
+    .neq("id", exceptId)
+    // Same gate as applyPublicRecipeGate, whose generic is too deep for tsc here.
+    .match({ status: "published", noindex: false })
+    .order("name");
+
 const RecipeDetail = () => {
   const { slug } = useParams();
   const aliasTarget = slug ? recipeAliasRedirectTarget(slug) : null;
@@ -287,14 +300,8 @@ const RecipeDetail = () => {
           .eq("recipe_id", parsed.id)
           .maybeSingle(),
         rec?.country
-          ? supabase
-              .from("recipes")
-              .select("id,name,slug,country,image_url,category")
-              .eq("country", rec.country)
-              .neq("id", rec.id)
-              // Same gate as applyPublicRecipeGate, whose generic is too deep for tsc here.
-              .match({ status: "published", noindex: false })
-              .limit(6)
+          ? // By name after this one, so each recipe leads on to the next, not always the same six.
+            sameCountryRecipes(rec.country, rec.id).gt("name", rec.name).limit(RELATED_COUNT)
           : Promise.resolve({ data: null as { id: string; name: string; slug?: string; country?: string; image_url?: string; category?: string }[] | null }),
         fetchRecipeSteps(parsed.id),
       ]);
@@ -315,7 +322,14 @@ const RecipeDetail = () => {
         setRatingSummary(null);
       }
 
-      const relatedRows = relatedRes.data || [];
+      let relatedRows = relatedRes.data || [];
+      if (rec?.country && relatedRows.length < RELATED_COUNT) {
+        // Near the end of the alphabet: carry on from the start.
+        const { data: first } = await sameCountryRecipes(rec.country, rec.id).limit(RELATED_COUNT);
+        if (cancelled) return;
+        const have = new Set(relatedRows.map((r) => r.id));
+        relatedRows = [...relatedRows, ...(first || []).filter((r) => !have.has(r.id))].slice(0, RELATED_COUNT);
+      }
       setRelated(dataSaver ? relatedRows.map((r) => ({ ...r, image_url: null })) : relatedRows);
 
       // Optional per-step media for cook mode (graceful if table empty / RLS blocks).

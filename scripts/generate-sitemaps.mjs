@@ -21,6 +21,7 @@ import {
   listCanonicalRedirects,
   toCountrySlug as canonicalToCountrySlug,
 } from "../src/lib/countryCanonical.mjs";
+import { recipeModifiedDate } from "../src/lib/recipeModifiedDate.mjs";
 import { listSeoPillarPaths } from "../src/lib/seoPillars.mjs";
 import { listComparisonGuidePaths } from "../src/lib/comparisonGuides.mjs";
 import {
@@ -609,7 +610,7 @@ const recipesFile = writeUrlset(
   [...uniqueRecipes.values()].map((r) =>
     urlEntry({
       loc: `/recipe/${r.slug}`,
-      lastmod: r.updated_at || r.created_at,
+      lastmod: recipeModifiedDate(r),
       changefreq: "weekly",
       priority: "0.8",
       image: r.image_url

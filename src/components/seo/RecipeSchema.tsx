@@ -13,6 +13,7 @@ import {
   recipeSchemaName,
   schemaAggregateRating,
 } from "@/lib/recipeSchemaPolicy.mjs";
+import { recipeModifiedDate } from "@/lib/recipeModifiedDate.mjs";
 import { ingredientToText } from "@/lib/recipeUnits";
 
 export interface RecipeSchemaRating {
@@ -144,7 +145,7 @@ export const RecipeSchema = ({
         url: siteOrigin,
       },
       datePublished: recipe.created_at || undefined,
-      dateModified: recipe.updated_at || recipe.created_at || undefined,
+      dateModified: recipeModifiedDate(recipe),
       description:
         recipe.summary ||
         recipe.brief_description ||
@@ -256,6 +257,10 @@ export const RecipeSchema = ({
       document.getElementById(scriptId)?.remove();
     };
   }, [recipe, authorName, authorUrl, rating, siteOrigin]);
+
+  // The prerendered Article node describes this recipe only, so drop it on the way to another page.
+  const pageSlug = recipe.slug;
+  useEffect(() => () => document.getElementById("article-schema")?.remove(), [pageSlug]);
 
   return null;
 };

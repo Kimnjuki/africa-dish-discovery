@@ -816,6 +816,10 @@ export const SEO_PILLARS = [
       { href: "/african-diaspora-recipes", label: "All diaspora cooking" },
       { href: "/african-ingredients", label: "Ingredients & swaps" },
       { href: "/nigerian-recipes", label: "Nigerian recipes" },
+      { href: "/african-recipes-canada", label: "Canada diaspora kitchen" },
+      { href: "/african-recipes-australia", label: "Australia diaspora kitchen" },
+      { href: "/african-recipes-germany", label: "Germany diaspora kitchen" },
+      { href: "/african-recipes-sweden", label: "Sweden diaspora kitchen" },
     ],
   },
   {
@@ -854,6 +858,10 @@ export const SEO_PILLARS = [
     relatedPillars: [
       { href: "/african-diaspora-recipes", label: "All diaspora cooking" },
       { href: "/african-ingredients", label: "Ingredients & swaps" },
+      { href: "/african-recipes-uk", label: "UK diaspora kitchen" },
+      { href: "/african-recipes-australia", label: "Australia diaspora kitchen" },
+      { href: "/african-recipes-germany", label: "Germany diaspora kitchen" },
+      { href: "/african-recipes-sweden", label: "Sweden diaspora kitchen" },
     ],
   },
   {
@@ -886,6 +894,10 @@ export const SEO_PILLARS = [
     relatedPillars: [
       { href: "/african-diaspora-recipes", label: "All diaspora cooking" },
       { href: "/south-african-recipes", label: "South African recipes" },
+      { href: "/african-recipes-uk", label: "UK diaspora kitchen" },
+      { href: "/african-recipes-canada", label: "Canada diaspora kitchen" },
+      { href: "/african-recipes-germany", label: "Germany diaspora kitchen" },
+      { href: "/african-recipes-sweden", label: "Sweden diaspora kitchen" },
     ],
   },
   {
@@ -918,6 +930,10 @@ export const SEO_PILLARS = [
     relatedPillars: [
       { href: "/african-diaspora-recipes", label: "All diaspora cooking" },
       { href: "/west-african-recipes", label: "West African recipes" },
+      { href: "/african-recipes-uk", label: "UK diaspora kitchen" },
+      { href: "/african-recipes-canada", label: "Canada diaspora kitchen" },
+      { href: "/african-recipes-australia", label: "Australia diaspora kitchen" },
+      { href: "/african-recipes-sweden", label: "Sweden diaspora kitchen" },
     ],
   },
   {
@@ -950,6 +966,10 @@ export const SEO_PILLARS = [
     relatedPillars: [
       { href: "/african-diaspora-recipes", label: "All diaspora cooking" },
       { href: "/ethiopian-recipes", label: "Ethiopian recipes" },
+      { href: "/african-recipes-uk", label: "UK diaspora kitchen" },
+      { href: "/african-recipes-canada", label: "Canada diaspora kitchen" },
+      { href: "/african-recipes-australia", label: "Australia diaspora kitchen" },
+      { href: "/african-recipes-germany", label: "Germany diaspora kitchen" },
     ],
   },
   ...KEYWORD_SEO_PILLARS,

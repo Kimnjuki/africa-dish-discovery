@@ -93,6 +93,23 @@ const CREDITS = {
   "harissa-ratatouille": {"author":"André Loconte","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:20170329_ratatouille-fin-cuisson.jpg"},
   "vanilla-roasted-figs": {"author":"cyclonebill from Copenhagen, Denmark","license":"CC BY-SA 2.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/2.0/","source":"https://commons.wikimedia.org/wiki/File:Bagt_figen_med_lavendelhonning_(4983868866).jpg"},
   "feta-brined-spatchcock-chicken-with-mint-and-green-onions": {"author":"Chris Olszewski","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Osteria_Epoca_Cafe_Bar,_Yeronga,_Queensland,_grilled_spatchcock_dish.jpg"},
+  "crispy-chickpeas": {"author":"A Healthier Michigan from Detroit, United States","license":"CC BY-SA 2.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/2.0/","source":"https://commons.wikimedia.org/wiki/File:Eating_Healthy_on_the_Run_Protein_Bites,_Roasted_Chickpeas_(35527731653).jpg"},
+  "egyptian-lentil-rice": {"author":"白と赤茶","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Mujaddara_Safra_with_red_lentils.jpg"},
+  "turkey-hawawshi": {"author":"Mkevy","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Egyptian_meatloaf_1.jpg"},
+  "steak-fries-with-trio-of-dips": {"author":"Luca Hammer from Paderborn, Germany","license":"CC BY 2.0","licenseUrl":"https://creativecommons.org/licenses/by/2.0/","source":"https://commons.wikimedia.org/wiki/File:Potato_wedges_at_Mensa_Paderborn_(11956794164).jpg"},
+  "koshari-sauce-daqqa": {"author":"Turnopoems","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Zooba-koshari.jpg"},
+  "egyptian-lentil-dip": {"author":"Yannismarou","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0/","source":"https://commons.wikimedia.org/wiki/File:Greek_fava.jpg"},
+  "egyptian-goulash-sweet": {"author":"TorbeyCharbel","license":"CC0","licenseUrl":"https://creativecommons.org/publicdomain/zero/1.0/","source":"https://commons.wikimedia.org/wiki/File:A_tray_of_baklava.jpg"},
+  "fattah-egypt": {"author":"Fatima exceptional","license":"CC0","licenseUrl":"https://creativecommons.org/publicdomain/zero/1.0/","source":"https://commons.wikimedia.org/wiki/File:%D9%81%D8%AA%D8%A9_%D8%B3%D8%AE%D9%8A%D9%86%D9%87.jpg"},
+  "feseekh-egypt": {"author":"Faris knight","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Fesikh-Desouk.JPG"},
+  "ful-bil-tamatem": {"author":"H. Hakan Atik","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Breakfast_in_Cairo.jpg"},
+  "karkadeh-iced-hibiscus-tea": {"author":"Justwiki","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:%D8%B9%D8%B5%D9%8A%D8%B1_%D8%A7%D9%84%D9%83%D8%B1%D9%83%D8%AF%D9%8A%D9%87.jpg"},
+  "konafa-with-cream": {"author":"elif ayse","license":"CC BY 2.0","licenseUrl":"https://creativecommons.org/licenses/by/2.0/","source":"https://commons.wikimedia.org/wiki/File:K%C3%BCnefe.jpg"},
+  "molokhia-bouillabaisse": {"author":"Showshow777","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Molokhia.JPG"},
+  "molokhia-egyptian-green-soup": {"author":"Osps7","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Mulukhiyah_palestine.jpg"},
+  "qatayef-with-nuts": {"author":"Ahmadfahed17","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Amazing_syrian_sweet_qadifa_pistachio.jpg"},
+  "salata-baladi": {"author":"أحمد ناجي","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Salata_baladi.jpg"},
+  "stuffed-tomatoes": {"author":"MrArifnajafov","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","source":"https://commons.wikimedia.org/wiki/File:Pomidor_dolmas%C4%B1_Azerbaijani_cuisine.jpg"},
 };
 
 /**

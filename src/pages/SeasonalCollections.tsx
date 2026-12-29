@@ -3,6 +3,8 @@ import { Link, useParams } from "react-router-dom";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { PageMeta } from "@/components/seo/PageMeta";
+import { moreCollections } from "@/lib/collectionLinks.mjs";
+import { seoTitle } from "@/lib/seoTitle.mjs";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { Badge } from "@/components/ui/badge";
 import { Skeleton } from "@/components/ui/skeleton";
@@ -151,7 +153,7 @@ const SeasonalCollections = () => {
   return (
     <div className="min-h-screen bg-background">
       <PageMeta
-        title={`${collection!.title} | Collections | LadhaQuest`}
+        title={seoTitle(collection!.title, "Collections")}
         description={collection!.description}
         canonical={`https://www.ladhaquest.com/collections/${collection!.slug}`}
       />
@@ -209,6 +211,18 @@ const SeasonalCollections = () => {
             </li>
           ))}
         </ul>
+        <section className="mt-10">
+          <h2 className="mb-3 text-lg font-semibold">More collections</h2>
+          <ul className="space-y-2">
+            {moreCollections(collection!.slug).map((c) => (
+              <li key={c.slug}>
+                <Link to={c.href} className="text-primary hover:underline">
+                  {c.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
       </main>
       <Footer />
     </div>

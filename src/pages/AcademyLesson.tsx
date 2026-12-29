@@ -3,7 +3,8 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { PageMeta } from "@/components/seo/PageMeta";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
-import { getAcademyLesson } from "@/data/academyLessons";
+import { ACADEMY_LESSONS, getAcademyLesson } from "@/data/academyLessons";
+import { nextInRotation, seoTitle } from "@/lib/seoTitle.mjs";
 import NotFound from "@/pages/NotFound";
 
 const AcademyLesson = () => {
@@ -14,7 +15,7 @@ const AcademyLesson = () => {
   return (
     <div className="min-h-screen bg-background">
       <PageMeta
-        title={`${lesson.title} | Academy | LadhaQuest`}
+        title={seoTitle(lesson.title, "Academy")}
         description={lesson.summary}
         canonical={`https://www.ladhaquest.com/academy/${lesson.slug}`}
       />
@@ -41,6 +42,18 @@ const AcademyLesson = () => {
               <li key={l.href}>
                 <Link to={l.href} className="text-primary hover:underline">
                   {l.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+        <section className="mt-10">
+          <h2 className="mb-3 text-lg font-semibold">More lessons</h2>
+          <ul className="space-y-2">
+            {nextInRotation(ACADEMY_LESSONS, ACADEMY_LESSONS.indexOf(lesson), 3).map((l) => (
+              <li key={l.slug}>
+                <Link to={`/academy/${l.slug}`} className="text-primary hover:underline">
+                  {l.title}
                 </Link>
               </li>
             ))}
