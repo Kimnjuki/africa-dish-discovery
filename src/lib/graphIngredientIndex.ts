@@ -8,7 +8,8 @@ import { normalizeSearchText } from "@/lib/recipeSearch";
 
 type JoinRow = {
   recipe_id: string;
-  ingredient_id: string;
+  ingredient_id: string | null;
+  ingredient_name: string | null;
   ingredients: {
     name: string | null;
     slug: string | null;
@@ -22,7 +23,8 @@ type AliasRow = {
   alias_normalized: string | null;
 };
 
-async function fetchPaged<T>(
+/** Reads every row of a query; the API returns at most 1,000 per request. Order the query by id. */
+export async function fetchPaged<T>(
   build: (from: number, to: number) => PromiseLike<{ data: T[] | null; error: { message: string } | null }>
 ): Promise<T[]> {
   const page = 1000;
@@ -47,7 +49,8 @@ export async function loadRecipeGraphIngredientText(): Promise<Map<string, strin
       fetchPaged<JoinRow>((from, to) =>
         supabase
           .from("recipe_ingredients")
-          .select("recipe_id,ingredient_id,ingredients(name,slug,canonical_name)")
+          .select("recipe_id,ingredient_id,ingredient_name,ingredients(name,slug,canonical_name)")
+          .order("id")
           .range(from, to)
       ),
       fetchPaged<AliasRow>((from, to) =>
@@ -55,6 +58,7 @@ export async function loadRecipeGraphIngredientText(): Promise<Map<string, strin
           .from("ingredient_aliases")
           .select("ingredient_id,alias,alias_normalized")
           .neq("review_status", "rejected")
+          .order("id")
           .range(from, to)
       ),
     ]);
@@ -72,13 +76,12 @@ export async function loadRecipeGraphIngredientText(): Promise<Map<string, strin
     for (const row of joins) {
       const set = tokensByRecipe.get(row.recipe_id) || new Set<string>();
       const ing = row.ingredients;
-      if (ing) {
-        for (const t of [ing.name, ing.slug, ing.canonical_name]) {
-          const n = normalizeSearchText(t || "");
-          if (n) set.add(n);
-        }
+      // The recipe's own wording too: it is all we have for a line with no registry match.
+      for (const t of [row.ingredient_name, ing?.name, ing?.slug, ing?.canonical_name]) {
+        const n = normalizeSearchText(t || "");
+        if (n) set.add(n);
       }
-      for (const alias of aliasByIngredient.get(row.ingredient_id) || []) {
+      for (const alias of (row.ingredient_id && aliasByIngredient.get(row.ingredient_id)) || []) {
         const n = normalizeSearchText(alias);
         if (n) set.add(n);
       }

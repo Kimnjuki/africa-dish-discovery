@@ -5,6 +5,7 @@
 
 import { supabase } from "@/integrations/supabase/client";
 import { normalizeAlias } from "@/lib/aliasResolver";
+import { fetchPaged } from "@/lib/graphIngredientIndex";
 import { getSubstituteNames } from "@/lib/substitutionGraph";
 import type { MatchResult } from "@/utils/recipeMatching";
 
@@ -127,20 +128,19 @@ export async function matchPantryViaIngredientGraph(
 
   const ownedList = [...ownedIngredientIds];
   // PostgREST .in() batches
-  const joinRows: Array<{ recipe_id: string; ingredient_id: string; display_text: string | null }> = [];
+  const joinRows: Array<{ recipe_id: string; ingredient_id: string }> = [];
   for (let i = 0; i < ownedList.length; i += 80) {
     const batch = ownedList.slice(i, i + 80);
-    const { data, error } = await supabase
-      .from("recipe_ingredients")
-      .select("recipe_id,ingredient_id,display_text")
-      .in("ingredient_id", batch);
-    if (error) throw error;
-    for (const row of data || []) {
-      joinRows.push({
-        recipe_id: row.recipe_id,
-        ingredient_id: row.ingredient_id,
-        display_text: (row as { display_text?: string | null }).display_text ?? null,
-      });
+    const rows = await fetchPaged<{ recipe_id: string; ingredient_id: string | null }>((from, to) =>
+      supabase
+        .from("recipe_ingredients")
+        .select("recipe_id,ingredient_id")
+        .in("ingredient_id", batch)
+        .order("id")
+        .range(from, to)
+    );
+    for (const row of rows) {
+      if (row.ingredient_id) joinRows.push({ recipe_id: row.recipe_id, ingredient_id: row.ingredient_id });
     }
   }
 
@@ -157,24 +157,38 @@ export async function matchPantryViaIngredientGraph(
 
   // Total ingredient counts for candidate recipes
   const recipeIds = [...byRecipe.keys()];
-  const totals = new Map<string, number>();
-  const allNames = new Map<string, Map<string, string>>(); // recipe → ingredientId → label
+  // recipe → ingredient → label. A line with no registry match is keyed by its own row id, so it
+  // still counts towards the total and shows as missing. A repeated ingredient counts once.
+  const allNames = new Map<string, Map<string, string>>();
 
   for (let i = 0; i < recipeIds.length; i += 80) {
     const batch = recipeIds.slice(i, i + 80);
-    const { data, error } = await supabase
-      .from("recipe_ingredients")
-      .select("recipe_id,ingredient_id,display_text")
-      .in("recipe_id", batch);
-    if (error) throw error;
-    for (const row of data || []) {
-      totals.set(row.recipe_id, (totals.get(row.recipe_id) || 0) + 1);
+    const rows = await fetchPaged<{
+      id: string;
+      recipe_id: string;
+      ingredient_id: string | null;
+      ingredient_name: string | null;
+      display_text: string | null;
+    }>((from, to) =>
+      supabase
+        .from("recipe_ingredients")
+        .select("id,recipe_id,ingredient_id,ingredient_name,display_text")
+        .in("recipe_id", batch)
+        .order("id")
+        .range(from, to)
+    );
+    for (const row of rows) {
       if (!allNames.has(row.recipe_id)) allNames.set(row.recipe_id, new Map());
-      const label =
-        (row as { display_text?: string | null }).display_text ||
-        ingredientIdToName.get(row.ingredient_id) ||
-        "ingredient";
-      allNames.get(row.recipe_id)!.set(row.ingredient_id, label);
+      const names = allNames.get(row.recipe_id)!;
+      const key = row.ingredient_id || row.id;
+      if (names.has(key)) continue;
+      names.set(
+        key,
+        row.display_text ||
+          row.ingredient_name ||
+          (row.ingredient_id && ingredientIdToName.get(row.ingredient_id)) ||
+          "ingredient"
+      );
     }
   }
 
@@ -188,7 +202,7 @@ export async function matchPantryViaIngredientGraph(
 
   const scored: Scored[] = [];
   for (const [recipeId, matched] of byRecipe) {
-    const total = totals.get(recipeId) || matched.size;
+    const total = allNames.get(recipeId)?.size || matched.size;
     if (total === 0) continue;
     const score = matched.size / total;
     if (score < 0.25 && matched.size < 2) continue;

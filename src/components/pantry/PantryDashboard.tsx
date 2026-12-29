@@ -155,7 +155,7 @@ const PantryDashboard = () => {
               name: rec.name,
               slug: rec.slug,
               coverage: m.coverage,
-              missingCount: m.missingIds.length,
+              missingCount: m.missingCount,
             };
           })
           .filter(Boolean) as {

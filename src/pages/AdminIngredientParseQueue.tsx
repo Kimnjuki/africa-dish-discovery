@@ -82,35 +82,12 @@ export default function AdminIngredientParseQueue() {
   const resolveRow = async (row: QueueRow, ingredientId: string) => {
     setBusyId(row.id);
     try {
-      const parsed = row.parsed || {};
-      const { data: auth } = await supabase.auth.getUser();
-      const { error: insErr } = await supabase.from("recipe_ingredients").insert({
-        recipe_id: row.recipe_id,
-        ingredient_id: ingredientId,
-        quantity:
-          parsed.quantity_numeric != null ? String(parsed.quantity_numeric) : null,
-        unit: parsed.unit_normalized || null,
-        quantity_numeric: parsed.quantity_numeric ?? null,
-        unit_normalized: parsed.unit_normalized || null,
-        raw_text: row.raw_text,
-        display_text: row.raw_text,
-        preparation_note: parsed.preparation_note || null,
-        sort_order: row.line_no,
-        parse_confidence: 1,
-        resolution_status: "resolved",
-        source: "t13-admin-queue",
-        review_status: "approved",
+      // The line is already in recipe_ingredients; this links it to the registry ingredient.
+      const { error } = await supabase.rpc("resolve_recipe_ingredient_line", {
+        p_queue_id: row.id,
+        p_ingredient_id: ingredientId,
       });
-      if (insErr) throw insErr;
-
-      const { error: upErr } = await supabase
-        .from("recipe_ingredient_parse_queue")
-        .update({
-          status: "resolved",
-          resolved_by: auth.user?.id || null,
-        })
-        .eq("id", row.id);
-      if (upErr) throw upErr;
+      if (error) throw new Error(error.message);
 
       toast({ title: "Line resolved", description: row.raw_text });
       await load();
@@ -128,15 +105,12 @@ export default function AdminIngredientParseQueue() {
   const rejectRow = async (row: QueueRow) => {
     setBusyId(row.id);
     try {
-      const { data: auth } = await supabase.auth.getUser();
-      const { error } = await supabase
-        .from("recipe_ingredient_parse_queue")
-        .update({
-          status: "rejected",
-          resolved_by: auth.user?.id || null,
-        })
-        .eq("id", row.id);
-      if (error) throw error;
+      // No ingredient: the line stays on the recipe, just without a registry match.
+      const { error } = await supabase.rpc("resolve_recipe_ingredient_line", {
+        p_queue_id: row.id,
+        p_ingredient_id: null,
+      });
+      if (error) throw new Error(error.message);
       await load();
     } catch (e) {
       toast({
@@ -158,7 +132,8 @@ export default function AdminIngredientParseQueue() {
           <div>
             <h1 className="font-display text-3xl tracking-tight">Ingredient parse queue</h1>
             <p className="mt-1 text-sm text-muted-foreground">
-              Unresolved recipe ingredient lines from the T13 parser. Pick a registry match or reject.
+              Recipe lines with no matching ingredient yet. Pick a match, or reject to leave the line
+              as written. Neither choice changes the recipe text.
             </p>
           </div>
           <Button variant="outline" size="sm" onClick={() => void load()} disabled={loading}>

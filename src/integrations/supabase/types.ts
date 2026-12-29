@@ -1482,7 +1482,8 @@ export type Database = {
           grams_estimate: number | null
           group_label: string | null
           id: string
-          ingredient_id: string
+          ingredient_id: string | null
+          ingredient_name: string | null
           is_optional: boolean | null
           parse_confidence: number | null
           preparation_note: string | null
@@ -1504,7 +1505,8 @@ export type Database = {
           grams_estimate?: number | null
           group_label?: string | null
           id?: string
-          ingredient_id: string
+          ingredient_id?: string | null
+          ingredient_name?: string | null
           is_optional?: boolean | null
           parse_confidence?: number | null
           preparation_note?: string | null
@@ -1526,7 +1528,8 @@ export type Database = {
           grams_estimate?: number | null
           group_label?: string | null
           id?: string
-          ingredient_id?: string
+          ingredient_id?: string | null
+          ingredient_name?: string | null
           is_optional?: boolean | null
           parse_confidence?: number | null
           preparation_note?: string | null
@@ -2904,9 +2907,25 @@ export type Database = {
         Args: Record<PropertyKey, never>
         Returns: undefined
       }
+      match_recipes_for_ingredients: {
+        Args: {
+          p_ingredient_ids: string[]
+          p_limit?: number
+          p_min_coverage?: number
+        }
+        Returns: {
+          coverage: number
+          missing_count: number
+          recipe_id: string
+        }[]
+      }
       regenerate_household_invite_code: {
         Args: { p_household_id: string }
         Returns: string
+      }
+      resolve_recipe_ingredient_line: {
+        Args: { p_ingredient_id: string | null; p_queue_id: string }
+        Returns: undefined
       }
       shares_household_with: {
         Args: { p_other_user_id: string }
