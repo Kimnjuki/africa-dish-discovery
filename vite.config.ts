@@ -2,9 +2,15 @@ import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react-swc";
 import path from "path";
 import { VitePWA } from "vite-plugin-pwa";
+import { listSeoPillarPaths } from "./src/lib/seoPillars.mjs";
 
 // https://vitejs.dev/config/
 export default defineConfig({
+  define: {
+    // The router only needs the paths; importing the module would put all pillar copy
+    // (about 68 KB) into the main bundle of every page.
+    __SEO_PILLAR_PATHS__: JSON.stringify(listSeoPillarPaths()),
+  },
   server: {
     host: "::",
     port: 8080,
@@ -48,15 +54,32 @@ export default defineConfig({
         ]
       },
       workbox: {
-        // App shell only — recipe catalog stays out of the precache
-        globPatterns: ['**/*.{js,css,html,ico,svg,webp}'],
-        // This SEO shell is served from the separate nginx seo-root. Exclude it
-        // from Workbox precaching so an edge/origin 404 cannot abort SW install.
-        globIgnores: ['recipes/index.html'],
+        // App shell only. Never glob HTML: public/ holds 4,000+ prerendered pages, and
+        // precaching them made every first visit download about 22 MB in the background.
+        globPatterns: ['index.html', '**/*.{js,css,ico,svg,webp}'],
         maximumFileSizeToCacheInBytes: 2 * 1024 * 1024, // 2 MB — skip huge JPGs
         navigateFallback: '/index.html',
-        navigateFallbackDenylist: [/^\/api/, /^\/auth/],
+        // Recipe pages carry their own data, so they are handled by the first rule below.
+        navigateFallbackDenylist: [/^\/api/, /^\/auth/, /^\/recipe\//],
         runtimeCaching: [
+          {
+            // Real recipe page first; saved copy, then the app shell, when offline or very slow.
+            urlPattern: ({ request, url }) =>
+              request.mode === 'navigate' && url.pathname.startsWith('/recipe/'),
+            handler: 'NetworkFirst',
+            options: {
+              cacheName: 'recipe-pages-v1',
+              networkTimeoutSeconds: 5,
+              precacheFallback: { fallbackURL: '/index.html' },
+              expiration: {
+                maxEntries: 40,
+                maxAgeSeconds: 60 * 60 * 24 * 7 // 7 days
+              },
+              cacheableResponse: {
+                statuses: [200]
+              }
+            }
+          },
           {
             // Recipe REST (capped). App-level offlineStore holds pantry/plan snapshots —
             // do not precache the full catalog.
@@ -127,6 +150,8 @@ export default defineConfig({
           "vendor-react": ["react", "react-dom", "react-router-dom"],
           "vendor-supabase": ["@supabase/supabase-js"],
           "vendor-query": ["@tanstack/react-query"],
+          // One file for icons instead of a tiny file (and round trip) per icon.
+          "vendor-icons": ["lucide-react"],
         },
       },
     },

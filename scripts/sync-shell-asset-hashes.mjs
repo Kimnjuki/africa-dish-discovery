@@ -15,7 +15,7 @@ import {
   readdirSync,
   statSync,
 } from "node:fs";
-import { join, resolve, dirname } from "node:path";
+import { join, relative, resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
@@ -56,6 +56,38 @@ function walkHtmlFiles(dir, out = []) {
   return out;
 }
 
+/**
+ * Preload tags for the page chunk a shell opens with, plus the chunks it imports.
+ * Without them the browser only discovers that code after running the main bundle.
+ */
+const assetsDir = resolve(root, "dist", "assets");
+const assetNames = existsSync(assetsDir) ? readdirSync(assetsDir) : [];
+const ROUTE_PRELOAD_RE = /\s*<link rel="modulepreload" data-lq-route[^>]*>/g;
+
+function routePreloads(page) {
+  const alreadyLoaded = new Set([...scriptSrcs, ...modulePreloads].map((s) => s.split("/").pop()));
+  const isPage = (name) => name.startsWith(`${page}-`) && name.endsWith(".js");
+  // Two chunks can share a prefix (index-*.js, Index-*.js on case-insensitive disks): take the one main imports.
+  const main = primaryJs ? readFileSync(join(assetsDir, primaryJs.split("/").pop()), "utf8") : "";
+  const entry = assetNames.find((name) => isPage(name) && main.includes(name));
+  if (!entry) return "";
+  const found = new Set([entry]);
+  for (const name of found) {
+    const code = readFileSync(join(assetsDir, name), "utf8");
+    for (const [, dep] of code.matchAll(/(?:from|import)\s*"\.\/([^"]+\.js)"/g)) {
+      if (!alreadyLoaded.has(dep)) found.add(dep);
+    }
+  }
+  return [...found]
+    .map((name) => `\n    <link rel="modulepreload" data-lq-route crossorigin href="/assets/${name}">`)
+    .join("");
+}
+const recipePreloads = routePreloads("RecipeDetail");
+const homePreloads = routePreloads("Index");
+if (!recipePreloads || !homePreloads) {
+  console.warn("sync-shell-asset-hashes: page chunk not found — shells ship without route preloads");
+}
+
 const roots = [resolve(root, "public"), resolve(root, "dist")];
 
 const files = roots.flatMap((d) => walkHtmlFiles(d));
@@ -78,6 +110,11 @@ for (const file of files) {
     const re = new RegExp(`/assets/${m[1]}-[A-Za-z0-9_-]+\\.js`, "g");
     html = html.replace(re, href);
   }
+
+  const rel = relative(roots.find((r) => file.startsWith(r)), file).replace(/\\/g, "/");
+  const preloads = rel === "index.html" ? homePreloads : rel.startsWith("recipe/") ? recipePreloads : "";
+  html = html.replace(ROUTE_PRELOAD_RE, "");
+  if (preloads) html = html.replace(/<\/head>/i, () => `${preloads.trimStart()}\n  </head>`);
 
   if (html !== before) {
     writeFileSync(file, html);

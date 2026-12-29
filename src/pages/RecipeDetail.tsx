@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState, useCallback } from "react";
+import { useEffect, useMemo, useRef, useState, useCallback } from "react";
 import { Link, Navigate, useParams } from "react-router-dom";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
@@ -60,6 +60,7 @@ import {
 } from "@/lib/recipeSlugAliases.mjs";
 import { canonicalizeInternalHref } from "@/lib/publicInternalHref.mjs";
 import { recipePhotoCredit } from "@/lib/recipePhotoCredits.mjs";
+import { readInitialRecipe } from "@/lib/initialRecipe.mjs";
 import { RecipeSeoEnrichmentBlock } from "@/components/seo/RecipeSeoEnrichment";
 import { RecipeDirectAnswer } from "@/components/recipe/RecipeDirectAnswer";
 import { RecipeSubstitutionsSummary } from "@/components/recipe/RecipeSubstitutionsSummary";
@@ -115,10 +116,24 @@ const RecipeDetail = () => {
   const aliasTarget = slug ? recipeAliasRedirectTarget(slug) : null;
   const storageSlug = slug ? recipeStorageSlug(slug) : "";
   const publicSlug = slug ? canonicalRecipeSlug(slug) : "";
-  const [loading, setLoading] = useState(true);
-  const [recipe, setRecipe] = useState<RecipeRow | null>(null);
+  // Recipe data embedded in the prerendered page: render it now, refresh it in the background.
+  const [initial] = useState(() => {
+    const found = readInitialRecipe(slug);
+    return found
+      ? {
+          recipe: withParsedRecipeFields(found.recipe as unknown as RecipeRow) as RecipeRow,
+          rating: found.rating as { average: number; count: number } | null,
+        }
+      : null;
+  });
+  /** Slug and default servings of the recipe on screen, so a refresh never blanks it or undoes scaling. */
+  const shown = useRef<{ slug: string; servings: number } | null>(
+    initial && slug ? { slug, servings: initial.recipe.servings || 4 } : null
+  );
+  const [loading, setLoading] = useState(!initial);
+  const [recipe, setRecipe] = useState<RecipeRow | null>(initial?.recipe ?? null);
   const [related, setRelated] = useState<CookableRecipe[]>([]);
-  const [servings, setServings] = useState(4);
+  const [servings, setServings] = useState(initial?.recipe.servings || 4);
   const [cooking, setCooking] = useState(false);
   const [cookMode, setCookMode] = useState(false);
   const [rateAfterCook, setRateAfterCook] = useState(false);
@@ -128,7 +143,7 @@ const RecipeDetail = () => {
   const { preferLocal, toggle: toggleLocalNames } = usePreferLocalNames();
   const { t } = useUiLocale();
   const [ratingSummary, setRatingSummary] = useState<{ average: number; count: number } | null>(
-    null
+    initial?.rating ?? null
   );
   const { dataSaver } = useDataSaver();
 
@@ -142,10 +157,15 @@ const RecipeDetail = () => {
     if (!slug) return;
     let cancelled = false;
     (async () => {
-      setLoading(true);
-      setRecipeStepRows(null);
+      const refreshing = shown.current?.slug === slug ? shown.current : null;
+      if (!refreshing) {
+        shown.current = null;
+        setLoading(true);
+        setRecipeStepRows(null);
+      }
 
       if (isBrowserOffline()) {
+        if (refreshing) return;
         const cached = getCachedRecipes().find(
           (r) => r.slug === slug || r.slug === storageSlug || r.slug === publicSlug
         );
@@ -173,11 +193,13 @@ const RecipeDetail = () => {
       let rec: RecipeRow | null = null;
       {
         const lookupSlug = storageSlug || slug;
-        const { data } = await supabase
+        const { data, error } = await supabase
           .from("recipes")
           .select(selectCols)
           .eq("slug", lookupSlug)
           .maybeSingle();
+        // A failed refresh must not replace a recipe that is already on screen with "not found".
+        if (error && refreshing) return;
         rec = (data as unknown as RecipeRow | null) ?? null;
       }
       if (!rec && storageSlug && storageSlug !== slug) {
@@ -203,8 +225,12 @@ const RecipeDetail = () => {
       if (cancelled) return;
 
       const parsed = rec ? (withParsedRecipeFields(rec) as RecipeRow) : null;
+      const defaultServings = rec?.servings || 4;
       setRecipe(parsed);
-      setServings(rec?.servings || 4);
+      setServings((current) =>
+        refreshing && current !== refreshing.servings ? current : defaultServings
+      );
+      shown.current = parsed ? { slug, servings: defaultServings } : null;
       // Unblock first paint before secondary queries finish
       setLoading(false);
 
@@ -260,16 +286,14 @@ const RecipeDetail = () => {
           .eq("recipe_id", parsed.id)
           .maybeSingle(),
         rec?.country
-          ? (async () => {
-              const { applyPublicRecipeGate } = await import("@/lib/recipe-lifecycle");
-              return applyPublicRecipeGate(
-                supabase
-                  .from("recipes")
-                  .select("id,name,slug,country,image_url,category")
-                  .eq("country", rec.country)
-                  .neq("id", rec.id)
-              ).limit(6);
-            })()
+          ? supabase
+              .from("recipes")
+              .select("id,name,slug,country,image_url,category")
+              .eq("country", rec.country)
+              .neq("id", rec.id)
+              // Same gate as applyPublicRecipeGate, whose generic is too deep for tsc here.
+              .match({ status: "published", noindex: false })
+              .limit(6)
           : Promise.resolve({ data: null as { id: string; name: string; slug?: string; country?: string; image_url?: string; category?: string }[] | null }),
         fetchRecipeSteps(parsed.id),
       ]);

@@ -3,15 +3,20 @@
  * - Unsplash: width/quality params
  * - Supabase storage: keep /object/public URLs (Image Transformation is not enabled → /render/image returns 403)
  * - Falls back to original URL on any parse failure
+ *
+ * Shared by the app and prerender-seo.mjs: a preloaded hero image must have exactly
+ * the URL the page then renders.
  */
 
-const PLACEHOLDER = "/placeholder.svg";
+export const IMAGE_PLACEHOLDER = "/placeholder.svg";
 
-export function optimizeImageUrl(
-  url: string | null | undefined,
-  opts?: { width?: number; quality?: number; dataSaver?: boolean }
-): string | null {
-  if (!url || url === PLACEHOLDER) return url || null;
+/**
+ * @param {string | null | undefined} url
+ * @param {{ width?: number; quality?: number; dataSaver?: boolean }} [opts]
+ * @returns {string | null}
+ */
+export function optimizeImageUrl(url, opts) {
+  if (!url || url === IMAGE_PLACEHOLDER) return url || null;
   const width = opts?.width ?? (opts?.dataSaver ? 480 : 800);
   const quality = opts?.quality ?? (opts?.dataSaver ? 55 : 72);
 
@@ -46,10 +51,22 @@ export function optimizeImageUrl(
   }
 }
 
-export function imageSrcSet(
-  url: string | null | undefined,
-  widths: number[] = [320, 640, 960]
-): string | undefined {
+/**
+ * Recipe image at the size RecipeImagePlaceholder requests it.
+ * @param {string | null | undefined} url
+ * @param {number} [width]
+ * @returns {string | null}
+ */
+export function recipeImageUrl(url, width = 1200) {
+  return optimizeImageUrl(url, { width: Math.min(width, 1200), quality: 72 });
+}
+
+/**
+ * @param {string | null | undefined} url
+ * @param {number[]} [widths]
+ * @returns {string | undefined}
+ */
+export function imageSrcSet(url, widths = [320, 640, 960]) {
   if (!url) return undefined;
   if (!url.includes("unsplash.com")) return undefined;
   try {
@@ -64,5 +81,3 @@ export function imageSrcSet(
     return undefined;
   }
 }
-
-export { PLACEHOLDER as IMAGE_PLACEHOLDER };

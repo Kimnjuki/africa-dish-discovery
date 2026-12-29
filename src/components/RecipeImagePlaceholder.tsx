@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { ChefHat } from "lucide-react";
-import { optimizeImageUrl } from "@/lib/imageUrl";
+import { recipeImageUrl } from "@/lib/imageUrl.mjs";
 
 interface RecipeImagePlaceholderProps {
   name?: string;
@@ -24,9 +24,7 @@ const RecipeImagePlaceholder = ({
   priority = false,
 }: RecipeImagePlaceholderProps) => {
   const [failed, setFailed] = useState(false);
-  const optimized = !failed
-    ? optimizeImageUrl(imageUrl, { width: Math.min(width, 1200), quality: 72 })
-    : null;
+  const optimized = !failed ? recipeImageUrl(imageUrl, width) : null;
 
   // Get gradient based on country/region for visual variety
   const getGradient = () => {

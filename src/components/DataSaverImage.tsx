@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { lighterImageUrl } from "@/lib/offlineStore";
-import { imageSrcSet, optimizeImageUrl, IMAGE_PLACEHOLDER } from "@/lib/imageUrl";
+import { imageSrcSet, optimizeImageUrl, IMAGE_PLACEHOLDER } from "@/lib/imageUrl.mjs";
 import { useDataSaver } from "@/hooks/useDataSaver";
 import { cn } from "@/lib/utils";
 

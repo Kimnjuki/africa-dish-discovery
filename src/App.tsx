@@ -13,11 +13,24 @@ import { RequireAuth } from "@/components/RequireAuth";
 import { AuthUrlErrorRedirect } from "@/components/AuthUrlErrorRedirect";
 import { CanonicalPathRedirect } from "@/components/seo/CanonicalPathRedirect";
 import { OrganizationSchema } from "@/components/seo/OrganizationSchema";
+import { preloadablePage } from "@/lib/preloadablePage";
 
-// Eager load only the most critical pages
-import Index from "./pages/Index";
 import NotFound from "./pages/NotFound";
-import { listSeoPillarPaths } from "@/lib/seoPillars";
+
+// Landing pages: loaded before the first render when they are the entry URL (see main.tsx),
+// so the prerendered HTML stays on screen instead of a spinner.
+const { Page: Index, preload: preloadIndex } = preloadablePage(() => import("./pages/Index"));
+const { Page: RecipeDetail, preload: preloadRecipeDetail } = preloadablePage(() => import("./pages/RecipeDetail"));
+
+/** Load the code for the page being opened. Never rejects; the route retries on its own. */
+export async function preloadEntryPage(pathname: string): Promise<void> {
+  try {
+    if (pathname === "/") await preloadIndex();
+    else if (pathname.startsWith("/recipe/")) await preloadRecipeDetail();
+  } catch {
+    /* lazy() loads it again and ErrorBoundary reports a real failure */
+  }
+}
 
 // Lazy load all other pages for code-splitting
 const Continents = lazy(() => import("./pages/Continents"));
@@ -64,7 +77,6 @@ const AdminImports = lazy(() => import("./pages/AdminImports"));
 const AdminDishDedup = lazy(() => import("./pages/AdminDishDedup"));
 const AdminExternalImages = lazy(() => import("./pages/AdminExternalImages"));
 const CollectionPage = lazy(() => import("./pages/CollectionPage"));
-const RecipeDetail = lazy(() => import("./pages/RecipeDetail"));
 const MyList = lazy(() => import("./pages/MyList"));
 const Household = lazy(() => import("./pages/Household"));
 const CuisineMap = lazy(() => import("./pages/CuisineMap"));
@@ -179,7 +191,7 @@ const App = () => (
               <Route path="/recipe/:slug" element={<RecipeDetail />} />
               <Route path="/cuisine-map" element={<CuisineMap />} />
               {/* Keyword pillars (cluster landing pages, including regional demand hubs) */}
-              {listSeoPillarPaths().map((path) => (
+              {__SEO_PILLAR_PATHS__.map((path) => (
                 <Route key={path} path={path} element={<SeoPillar />} />
               ))}
               <Route path="/guides" element={<GuidesIndex />} />

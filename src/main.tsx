@@ -1,6 +1,6 @@
 import { createRoot } from 'react-dom/client'
 import { registerSW } from 'virtual:pwa-register'
-import App from './App.tsx'
+import App, { preloadEntryPage } from './App.tsx'
 import './index.css'
 
 // Drop runtime caches from pre-fix SW builds (render/image 403s, bad selects).
@@ -44,4 +44,7 @@ registerSW({
   },
 })
 
-createRoot(document.getElementById("root")!).render(<App />);
+// Keep the prerendered HTML on screen until the page that replaces it is ready.
+void preloadEntryPage(window.location.pathname).then(() => {
+  createRoot(document.getElementById("root")!).render(<App />);
+});

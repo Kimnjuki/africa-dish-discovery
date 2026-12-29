@@ -16,6 +16,12 @@ import { buildRecipeKeywords } from "../src/lib/recipeSchemaKeywords.mjs";
 import { buildRecipeNutrition } from "../src/lib/recipeSchemaNutrition.mjs";
 import { resolveRecipeTimes, toIsoDuration } from "../src/lib/recipeSchemaTimes.mjs";
 import { recipePhotoCredit } from "../src/lib/recipePhotoCredits.mjs";
+import { recipeImageUrl } from "../src/lib/imageUrl.mjs";
+import {
+  INITIAL_RECIPE_COLUMNS,
+  INITIAL_RECIPE_JOINS,
+  initialRecipeScript,
+} from "../src/lib/initialRecipe.mjs";
 import { buildRecipeVideoObject } from "../src/lib/recipeSchemaVideo.mjs";
 import { getHubSeoContent } from "../src/lib/hubSeoContent.mjs";
 import { SEO_PILLARS } from "../src/lib/seoPillars.mjs";
@@ -292,7 +298,7 @@ async function fetchAfricanRecipes() {
   while (true) {
     const res = await fetch(
       // Native/local names live on dishes — embed so prerender titles + schema get alternateName.
-      `${url}/rest/v1/recipes?select=id,slug,name,dish_id,summary,brief_description,history,difficulty,safety_notes,country,image_url,prep_time,prep_time_minutes,cook_time,cook_time_minutes,servings,ingredients,steps,cuisine_type,category,calories,protein,carbs,fats,tags,dietary_tags,occasion_tags,updated_at,created_at,is_african,continent,status,noindex,content_rights_status,dishes(original_name_native,phonetic_spelling,primary_tribe_ethnicity)&or=(is_african.eq.true,continent.eq.Africa)&slug=not.is.null&status=eq.published&order=slug.asc&offset=${from}&limit=${pageSize}`,
+      `${url}/rest/v1/recipes?select=${INITIAL_RECIPE_COLUMNS.join(",")},${INITIAL_RECIPE_JOINS}&or=(is_african.eq.true,continent.eq.Africa)&slug=not.is.null&status=eq.published&order=slug.asc&offset=${from}&limit=${pageSize}`,
       {
         headers: {
           apikey: key,
@@ -769,8 +775,18 @@ function injectMeta(html, recipeRaw, rating = null, relatedRecipes = []) {
     .join("\n");
   out = out.replace("</head>", `${schemaScripts}\n</head>`);
 
+  const heroUrl = recipeImageUrl(recipe.image_url);
+  if (heroUrl) {
+    out = out.replace(
+      "</title>",
+      () => `</title>\n    <link rel="preload" as="image" href="${escapeHtml(heroUrl)}" fetchpriority="high" />`
+    );
+  }
+
   // Always replace homepage hub <main> with the recipe article (visible to Googlebot).
   out = injectSeoMain(out, recipeMain);
+  // The app renders from this at once instead of re-fetching the recipe behind a skeleton.
+  out = out.replace(/<\/body>/i, () => `${initialRecipeScript(recipeRaw, rating)}\n  </body>`);
 
   return out;
 }
