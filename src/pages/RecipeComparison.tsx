@@ -9,6 +9,7 @@ import { Badge } from "@/components/ui/badge";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Scale, Clock, Users, TrendingUp, Award, Activity, Globe, Flame, Heart, Sparkles, ChefHat, Leaf } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
+import { CULTURAL_NOTE_SLUG_FILTER } from "@/lib/culturalNotePages.mjs";
 import { FlavorRadarChart } from "@/components/comparison/FlavorRadarChart";
 import { CulinaryPrestigeScore } from "@/components/comparison/CulinaryPrestigeScore";
 import { VitalityScore } from "@/components/comparison/VitalityScore";
@@ -120,6 +121,7 @@ const RecipeComparison = () => {
       const { data, error } = await supabase
         .from('recipes')
         .select('*')
+        .not('slug', 'in', CULTURAL_NOTE_SLUG_FILTER)
         .order('name');
 
       if (error) throw error;

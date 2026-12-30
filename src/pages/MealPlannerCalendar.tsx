@@ -12,6 +12,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Calendar, Plus, Trash2, ChefHat, GripVertical } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
+import { CULTURAL_NOTE_SLUG_FILTER } from "@/lib/culturalNotePages.mjs";
 import { toast } from "sonner";
 import { Textarea } from "@/components/ui/textarea";
 import { Badge } from "@/components/ui/badge";
@@ -192,6 +193,7 @@ const MealPlannerCalendar = () => {
       const { data, error } = await supabase
         .from('recipes')
         .select('*')
+        .not('slug', 'in', CULTURAL_NOTE_SLUG_FILTER)
         .order('name');
 
       if (error) throw error;

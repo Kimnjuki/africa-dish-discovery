@@ -10,6 +10,7 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Input } from "@/components/ui/input";
 import { Beef, Fish, Wheat, Apple, Carrot, Search } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
+import { CULTURAL_NOTE_SLUG_FILTER } from "@/lib/culturalNotePages.mjs";
 import { toast } from "sonner";
 import ingredientsHero from "@/assets/ingredients-hero.jpg";
 import { CookMode } from "@/components/recipe/CookMode";
@@ -91,6 +92,7 @@ const Ingredients = () => {
       const { data, error } = await supabase
         .from('recipes')
         .select('*')
+        .not('slug', 'in', CULTURAL_NOTE_SLUG_FILTER)
         .order('created_at', { ascending: false });
 
       if (error) throw error;

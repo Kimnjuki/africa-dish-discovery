@@ -56,6 +56,7 @@ import { collectionSeoDescription } from "../src/lib/collectionSeo.mjs";
 import { COLLECTION_LINKS, moreCollections } from "../src/lib/collectionLinks.mjs";
 import { nextInRotation, seoTitle } from "../src/lib/seoTitle.mjs";
 import { recipeModifiedDate } from "../src/lib/recipeModifiedDate.mjs";
+import { CULTURAL_NOTE_SAFETY, culturalNoteMeta, isCulturalNote } from "../src/lib/culturalNotePages.mjs";
 import { RECIPE_DESC_MAX, clipSeoDescription, recipeSeoDescription } from "../src/lib/seoDescription.mjs";
 
 /** Soft-404 / encyclopedia dish paths that must never ship as indexable 200 shells. */
@@ -531,7 +532,40 @@ function withLocalNames(recipe) {
   };
 }
 
+/** Cultural description only: noindex, no method, no Recipe markup, no ad script. */
+function culturalNoteShell(html, recipe) {
+  const { title, description } = culturalNoteMeta(recipe);
+  const path = `/recipe/${recipe.slug}`;
+  const hub = countryHubSlug(recipe.country);
+  const credit = recipePhotoCredit(recipe);
+  const sources = (Array.isArray(recipe.history_sources) ? recipe.history_sources : []).filter(
+    (s) => s?.title && isHttpUrl(s.url)
+  );
+  let out = shellPage(html, { title, description, canonical: toCanonicalUrl(path), h1: recipe.name, path });
+  out = out.replace(/<meta\s+name="robots"\s+content="[^"]*"\s*\/?>/i, `<meta name="robots" content="noindex, follow" />`);
+  out = out.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/gi, "");
+  out = out.replace(/\s*(<!--[^>]*AdSense[^>]*-->\s*)?<script[^>]*adsbygoogle\.js[^>]*><\/script>/i, "");
+  out = injectSeoMain(
+    out,
+    `<main>
+          <article data-lq-cultural-note>
+            <h1>${escapeHtml(recipe.name)}</h1>
+            <p>${escapeHtml(description)}</p>
+            <p><strong>Country:</strong> ${escapeHtml(recipe.country || "Africa")}</p>
+            <h2>Safety</h2><p>${escapeHtml(recipe.safety_notes || CULTURAL_NOTE_SAFETY)}</p>
+            ${recipe.history ? `<h2>Cultural context</h2><p>${escapeHtml(stripHtml(recipe.history))}</p>` : ""}
+            ${sources.length ? `<h2>Sources</h2><ul>${sources.map((s) => `<li><a href="${escapeHtml(s.url)}" rel="nofollow">${escapeHtml(s.title)}</a>${s.publisher ? `, ${escapeHtml(s.publisher)}` : ""}</li>`).join("")}</ul>` : ""}
+            ${credit ? `<p>Photo: <a href="${escapeHtml(credit.source)}">${escapeHtml(credit.author)}</a>, <a href="${escapeHtml(credit.licenseUrl)}">${escapeHtml(credit.license)}</a>, via ${escapeHtml(credit.via)} (resized)</p>` : ""}
+            ${hub ? `<p><a href="/country/${escapeHtml(hub)}">Browse ${escapeHtml(recipe.country)} recipes</a></p>` : ""}
+          </article>
+        </main>`
+  );
+  const row = { ...recipe, ingredients: [], steps: [], noindex: true };
+  return out.replace(/<\/body>/i, () => `${initialRecipeScript(row)}\n  </body>`);
+}
+
 function injectMeta(html, recipeRaw, rating = null, relatedRecipes = []) {
+  if (isCulturalNote(recipeRaw)) return culturalNoteShell(html, recipeRaw);
   const recipe = withLocalNames(recipeRaw);
   const localName = Array.isArray(recipe.local_names) ? recipe.local_names[0] : "";
   const seo = resolveRecipeSeo({
@@ -1625,7 +1659,7 @@ if (!url || !key) {
     const catalog = [];
     const catalogSeen = new Set();
     for (const recipe of recipes) {
-      if (!recipe.slug || recipe.noindex === true) continue;
+      if (!recipe.slug || recipe.noindex === true || isCulturalNote(recipe)) continue;
       const publicSlug = canonicalRecipeSlug(recipe.slug);
       // Cookbook *-egypt-mina drafts/orphans stay off the public catalog.
       if (recipe.slug.endsWith("-egypt-mina")) continue;

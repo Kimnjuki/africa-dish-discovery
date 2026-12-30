@@ -5,6 +5,8 @@
  * - Without marketing consent we request non-personalized ads (NPA).
  */
 
+import { isCulturalNotePath } from "@/lib/culturalNotePages.mjs";
+
 const COOKIE_PREFERENCES_KEY = "ladhaquest_cookie_preferences";
 const SCRIPT_ID = "lq-adsense-script";
 
@@ -52,6 +54,7 @@ export function isAdBlockedPath(pathname: string): boolean {
   if (blocked.includes(p)) return true;
   if (p.startsWith("/admin/")) return true;
   if (p.startsWith("/auth/")) return true;
+  if (isCulturalNotePath(p)) return true;
   return false;
 }
 
@@ -75,6 +78,7 @@ function ensureAdSenseScript(client: string): void {
 export function syncAdSenseConsent(marketingEnabled: boolean): void {
   const client = getAdSenseClient();
   if (!client) return;
+  if (isCulturalNotePath(window.location.pathname)) return;
   ensureAdSenseScript(client);
   try {
     // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -85,6 +89,26 @@ export function syncAdSenseConsent(marketingEnabled: boolean): void {
   } catch {
     /* ignore */
   }
+}
+
+/** Pause and hide Auto ads when the AdSense script was already loaded before this page opened. */
+export function suppressAds(): () => void {
+  const w = window as unknown as { adsbygoogle?: { pauseAdRequests?: number } };
+  const style = document.createElement("style");
+  style.textContent = "ins.adsbygoogle,.google-auto-placed{display:none!important}";
+  document.head.appendChild(style);
+  const set = (v: number) => {
+    try {
+      if (w.adsbygoogle) w.adsbygoogle.pauseAdRequests = v;
+    } catch {
+      /* ignore */
+    }
+  };
+  set(1);
+  return () => {
+    style.remove();
+    set(0);
+  };
 }
 
 export function pushAdSlot(): void {

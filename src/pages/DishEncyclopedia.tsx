@@ -10,6 +10,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
 import { supabase } from "@/integrations/supabase/client";
+import { CULTURAL_NOTE_SLUG_FILTER } from "@/lib/culturalNotePages.mjs";
 import { CookMode } from "@/components/recipe/CookMode";
 import RecipeImagePlaceholder from "@/components/RecipeImagePlaceholder";
 import { getCountryFlag } from "@/utils/countryFlags";
@@ -138,6 +139,7 @@ const DishEncyclopedia = () => {
         const { data } = await supabase
           .from("recipes")
           .select("id,name,slug,country,image_url,summary,category")
+          .not("slug", "in", CULTURAL_NOTE_SLUG_FILTER)
           .eq("country", country)
           .neq("id", rec?.id || "00000000-0000-0000-0000-000000000000")
           .limit(6);

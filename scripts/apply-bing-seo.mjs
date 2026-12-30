@@ -239,6 +239,8 @@ function patchPublicHtml() {
     if (path === "/pantry") continue;
     if (path.startsWith("/dish/") || path.startsWith("/story/")) continue;
     let html = readFileSync(file, "utf8");
+    // Cultural notes are not recipes: padding their description would promise a method.
+    if (html.includes("data-lq-cultural-note")) continue;
     const current = readMeta(html, "description");
     if (current && current.length < META_DESC_MIN) shortBefore += 1;
     const next = describePage(path, html);
@@ -515,7 +517,9 @@ for (const file of walkHtml(publicDir)) {
   const path = pathFromFile(file);
   if (path === "/pantry") continue;
   if (path.startsWith("/dish/") || path.startsWith("/story/")) continue;
-  const desc = readMeta(readFileSync(file, "utf8"), "description");
+  const html = readFileSync(file, "utf8");
+  if (html.includes("data-lq-cultural-note")) continue;
+  const desc = readMeta(html, "description");
   if (desc.length < META_DESC_MIN) {
     stillShort += 1;
     if (shortSamples.length < 12) shortSamples.push(`${path} (${desc.length}) ${desc}`);

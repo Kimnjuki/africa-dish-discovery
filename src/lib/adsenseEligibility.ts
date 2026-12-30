@@ -3,6 +3,7 @@ import { shouldNoIndexRecipe } from "@/lib/recipe-lifecycle";
 import { isEgyptMinaSlug } from "@/lib/recipeSlugAliases.mjs";
 import { isCookbookDerived } from "@/lib/content-rights";
 import { isAdBlockedPath } from "@/lib/adsense";
+import { isCulturalNote } from "@/lib/culturalNotePages.mjs";
 
 type RecipeLike = {
   name?: string | null;
@@ -45,6 +46,7 @@ export function recipeAllowsAds(
   if (opts?.pathname && isAdBlockedPath(opts.pathname)) return false;
   if (isEgyptMinaSlug(slug)) return false;
   if (shouldNoIndexRecipe(recipe)) return false;
+  if (isCulturalNote({ ...recipe, slug })) return false;
   if (isCookbookDerived(recipe)) return false;
   if (!isAfricanRecipe(recipe)) return false;
 

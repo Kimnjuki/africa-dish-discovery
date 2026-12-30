@@ -26,6 +26,7 @@ import {
 } from "lucide-react";
 import { Link } from "react-router-dom";
 import { supabase } from "@/integrations/supabase/client";
+import { CULTURAL_NOTE_SLUG_FILTER } from "@/lib/culturalNotePages.mjs";
 import { toast } from "sonner";
 import {
   fetchMyHousehold,
@@ -587,6 +588,7 @@ const PantryDashboard = () => {
             .select(
               "id,name,slug,country,summary,prep_time,cook_time,servings,difficulty,image_url,tags,ingredients,cuisine_type,category,allergen_tags,dietary_tags"
             )
+            .not("slug", "in", CULTURAL_NOTE_SLUG_FILTER)
             .not("ingredients", "is", null)
             .order("name")
             .range(from, from + pageSize - 1);

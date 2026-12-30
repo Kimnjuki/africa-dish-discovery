@@ -5,6 +5,7 @@ import { Badge } from "@/components/ui/badge";
 import RecipeImagePlaceholder from "@/components/RecipeImagePlaceholder";
 import { Sparkles, Star, TrendingUp, Clock } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
+import { CULTURAL_NOTE_SLUG_FILTER } from "@/lib/culturalNotePages.mjs";
 import { toast } from "sonner";
 import { asIngredientList, withParsedRecipeFields, type IngredientValue } from "@/types/content";
 import type { User } from "@supabase/supabase-js";
@@ -76,6 +77,7 @@ export const SmartRecommendations = ({ onRecipeSelect }: SmartRecommendationsPro
       const { data: recipes, error } = await supabase
         .from('recipes')
         .select('*')
+        .not('slug', 'in', CULTURAL_NOTE_SLUG_FILTER)
         .limit(50);
 
       if (error) throw error;
@@ -142,6 +144,7 @@ export const SmartRecommendations = ({ onRecipeSelect }: SmartRecommendationsPro
       const { data: recipes, error } = await supabase
         .from('recipes')
         .select('*')
+        .not('slug', 'in', CULTURAL_NOTE_SLUG_FILTER)
         .order('created_at', { ascending: false })
         .limit(6);
 

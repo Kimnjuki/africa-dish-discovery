@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { supabase } from "@/integrations/supabase/client";
+import { CULTURAL_NOTE_SLUG_FILTER } from "@/lib/culturalNotePages.mjs";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { PageMeta } from "@/components/seo/PageMeta";
@@ -39,6 +40,7 @@ async function fetchPublishedRecipesByIds(ids: string[]): Promise<RecipeCard[]> 
     const { data, error } = await supabase
       .from("recipes")
       .select("id,slug,name,summary,image_url")
+      .not("slug", "in", CULTURAL_NOTE_SLUG_FILTER)
       .in("id", chunk)
       .eq("status", "published");
     if (error) throw error;

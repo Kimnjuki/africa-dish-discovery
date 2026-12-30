@@ -16,6 +16,7 @@ import {
   Lock
 } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
+import { CULTURAL_NOTE_SLUG_FILTER } from "@/lib/culturalNotePages.mjs";
 import { toast } from "sonner";
 import CookingPopup from "./CookingPopup";
 import RecipeImagePlaceholder from "./RecipeImagePlaceholder";
@@ -267,6 +268,7 @@ const WorldMapRecipes = () => {
       const { data, error } = await supabase
         .from('recipes')
         .select('*')
+        .not('slug', 'in', CULTURAL_NOTE_SLUG_FILTER)
         .or(countryFilters)
         .limit(20);
 

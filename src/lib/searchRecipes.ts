@@ -9,6 +9,7 @@
  */
 
 import { supabase } from "@/integrations/supabase/client";
+import { CULTURAL_NOTE_SLUG_FILTER } from "@/lib/culturalNotePages.mjs";
 
 export interface SearchParams {
   query: string;
@@ -83,6 +84,7 @@ async function ilikeFallback(params: SearchParams): Promise<SearchResultRow[]> {
   const { data, error } = await supabase
     .from("recipes")
     .select("id, name")
+    .not("slug", "in", CULTURAL_NOTE_SLUG_FILTER)
     .eq("status", "published")
     .ilike("name", `%${q}%`)
     .order("name")

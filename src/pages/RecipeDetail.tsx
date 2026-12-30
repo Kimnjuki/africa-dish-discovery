@@ -61,6 +61,8 @@ import {
 import { canonicalizeInternalHref } from "@/lib/publicInternalHref.mjs";
 import { ILLUSTRATION_LABEL, isRecipeIllustration, recipePhotoCredit } from "@/lib/recipePhotoCredits.mjs";
 import { readInitialRecipe } from "@/lib/initialRecipe.mjs";
+import { isCulturalNote } from "@/lib/culturalNotePages.mjs";
+import { CulturalNotePage } from "@/components/recipe/CulturalNotePage";
 import { RecipeSeoEnrichmentBlock } from "@/components/seo/RecipeSeoEnrichment";
 import { RecipeDirectAnswer } from "@/components/recipe/RecipeDirectAnswer";
 import { RecipeSubstitutionsSummary } from "@/components/recipe/RecipeSubstitutionsSummary";
@@ -255,7 +257,7 @@ const RecipeDetail = () => {
       }
 
       const canonicalSlug = canonicalRecipeSlug(parsed.slug || slug || "");
-      if (isAfricanRecipe(parsed)) {
+      if (isAfricanRecipe(parsed) && !isCulturalNote(parsed)) {
         cacheRecipe({
           id: parsed.id!,
           name: parsed.name,
@@ -510,6 +512,9 @@ const RecipeDetail = () => {
   }
   if (aliasTarget) {
     return <Navigate to={`/recipe/${aliasTarget}`} replace />;
+  }
+  if (recipe && isCulturalNote(recipe)) {
+    return <CulturalNotePage recipe={recipe} slug={publicSlug || slug || ""} />;
   }
 
   return (
