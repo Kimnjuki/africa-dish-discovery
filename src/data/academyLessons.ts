@@ -1,6 +1,8 @@
 export type AcademyLesson = {
   slug: string;
   title: string;
+  /** Optional hand-written search title, at most 60 characters. */
+  seoTitle?: string;
   category: "fundamentals" | "heat" | "flavors" | "doughs" | "safety";
   summary: string;
   body: string[];

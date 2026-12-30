@@ -9,7 +9,7 @@ import { Loader2 } from "lucide-react";
 import { getSeasonalCollection } from "@/data/seasonalCollections";
 import SeasonalCollections from "@/pages/SeasonalCollections";
 import { canonicalRecipeSlug } from "@/lib/recipeSlugAliases.mjs";
-import { collectionSeoDescription } from "@/lib/collectionSeo.mjs";
+import { collectionSeoDescription, collectionSeoTitle } from "@/lib/collectionSeo.mjs";
 import { moreCollections } from "@/lib/collectionLinks.mjs";
 import { seoTitle } from "@/lib/seoTitle.mjs";
 
@@ -124,7 +124,6 @@ export default function CollectionPage() {
 
   if (seasonal) return <SeasonalCollections />;
 
-  const title = collection?.seo_title || collection?.title || "Collection";
   const description = collectionSeoDescription(
     slug || "",
     collection?.seo_description || collection?.intro || ""
@@ -132,7 +131,7 @@ export default function CollectionPage() {
 
   return (
     <div className="min-h-screen flex flex-col">
-      <PageMeta title={collection ? seoTitle(title, "Collections") : "Recipe Collections | LadhaQuest"} description={description} noIndex={thin} />
+      <PageMeta title={collection ? seoTitle(collection.title, collectionSeoTitle(slug, collection.seo_title)) : "Recipe Collections | LadhaQuest"} description={description} noIndex={thin} />
       <Navigation />
       <main className="container mx-auto max-w-5xl flex-1 px-4 py-10">
         {loading ? (

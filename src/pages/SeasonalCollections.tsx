@@ -153,7 +153,7 @@ const SeasonalCollections = () => {
   return (
     <div className="min-h-screen bg-background">
       <PageMeta
-        title={seoTitle(collection!.title, "Collections")}
+        title={seoTitle(collection!.title, collection!.seoTitle)}
         description={collection!.description}
         canonical={`https://www.ladhaquest.com/collections/${collection!.slug}`}
       />

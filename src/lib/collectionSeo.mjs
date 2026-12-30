@@ -58,6 +58,18 @@ export const COLLECTION_SEO = {
 };
 
 /**
+ * Hand-written title for a collection stored in the database.
+ * @param {string} slug
+ * @param {string|null} [stored]
+ * @returns {string}
+ */
+export function collectionSeoTitle(slug, stored = "") {
+  if (stored) return stored;
+  const mapped = COLLECTION_SEO[slug]?.title;
+  return mapped ? `${mapped} | LadhaQuest` : "";
+}
+
+/**
  * @param {string} slug
  * @param {string} [current]
  * @returns {string}

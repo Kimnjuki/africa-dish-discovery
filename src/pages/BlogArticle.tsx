@@ -184,7 +184,7 @@ const BlogArticle = () => {
   return (
     <div className="min-h-screen">
       <PageMeta
-        title={seoTitle(post.title)}
+        title={seoTitle(post.title, post.seoTitle)}
         description={post.excerpt}
         keywords={post.tags.join(", ")}
         canonical={`https://www.ladhaquest.com/blog/${post.slug}`}

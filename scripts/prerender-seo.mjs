@@ -52,7 +52,8 @@ import {
   schemaAggregateRating,
 } from "../src/lib/recipeSchemaPolicy.mjs";
 import { HUB_META, HOME_DESCRIPTION } from "../src/lib/hubMeta.mjs";
-import { collectionSeoDescription } from "../src/lib/collectionSeo.mjs";
+import { collectionSeoDescription, collectionSeoTitle } from "../src/lib/collectionSeo.mjs";
+import { loadTs } from "./lib-load-ts.mjs";
 import { COLLECTION_LINKS, moreCollections } from "../src/lib/collectionLinks.mjs";
 import { nextInRotation, seoTitle } from "../src/lib/seoTitle.mjs";
 import { recipeModifiedDate } from "../src/lib/recipeModifiedDate.mjs";
@@ -1345,51 +1346,29 @@ function markdownishToHtml(text) {
     .join("\n");
 }
 
+const { blogPosts: STATIC_BLOG_POSTS } = await loadTs("src/data/blogPosts.ts");
+const { ACADEMY_LESSONS } = await loadTs("src/data/academyLessons.ts");
+const { SEASONAL_COLLECTIONS } = await loadTs("src/data/seasonalCollections.ts");
+
 function readStaticBlog() {
-  const path = resolve(root, "src/data/blogPosts.ts");
-  if (!existsSync(path)) return [];
-  const src = readFileSync(path, "utf8");
-  const titles = [...src.matchAll(/title:\s*"([^"]+)"/g)].map((m) => m[1]);
-  const slugs = [...src.matchAll(/slug:\s*"([^"]+)"/g)].map((m) => m[1]);
-  const excerpts = [...src.matchAll(/excerpt:\s*"([^"]+)"/g)].map((m) => m[1]);
-  const contents = [...src.matchAll(/content:\s*`([\s\S]*?)`/g)].map((m) => m[1]);
-  const published = [...src.matchAll(/publishedAt:\s*"([^"]+)"/g)].map((m) => m[1]);
-  const authors = [...src.matchAll(/author:\s*"([^"]+)"/g)].map((m) => m[1]);
-  return slugs.map((slug, i) => ({
-    slug,
-    title: titles[i] || slug,
-    excerpt: excerpts[i] || "",
-    content: contents[i] || excerpts[i] || "",
-    publishedAt: published[i] || SEO_DATE,
-    updatedAt: published[i] || SEO_DATE,
-    author: authors[i] || "LadhaQuest Team",
+  return STATIC_BLOG_POSTS.map((post) => ({
+    slug: post.slug,
+    title: post.title,
+    seoTitle: post.seoTitle,
+    excerpt: post.excerpt || "",
+    content: post.content || post.excerpt || "",
+    publishedAt: post.publishedAt || SEO_DATE,
+    updatedAt: post.publishedAt || SEO_DATE,
+    author: post.author || "LadhaQuest Team",
   }));
 }
 
 function readAcademyLessons() {
-  const path = resolve(root, "src/data/academyLessons.ts");
-  if (!existsSync(path)) return [];
-  const src = readFileSync(path, "utf8");
-  return src
-    .split(/slug:\s*"/)
-    .slice(1)
-    .map((chunk) => {
-      const slug = chunk.match(/^([^"]+)/)?.[1] || "";
-      const title = chunk.match(/title:\s*"([^"]+)"/)?.[1] || slug;
-      const summary = chunk.match(/summary:\s*"([^"]+)"/)?.[1] || title;
-      const bodyBlock = chunk.match(/body:\s*\[([\s\S]*?)\]/)?.[1] || "";
-      const body = [...bodyBlock.matchAll(/"([^"]+)"/g)].map((m) => m[1]);
-      const relatedBlock = chunk.match(/relatedPaths:\s*\[([\s\S]*?)\]/)?.[1] || "";
-      const related = [...relatedBlock.matchAll(/href:\s*"([^"]+)",\s*label:\s*"([^"]+)"/g)].map(
-        (m) => ({ href: m[1], label: m[2] })
-      );
-      return { slug, title, summary, body, related };
-    })
-    .filter((lesson) => lesson.slug);
+  return ACADEMY_LESSONS.map((l) => ({ slug: l.slug, title: l.title, seoTitle: l.seoTitle, summary: l.summary || l.title, body: l.body, related: l.relatedPaths }));
 }
 
 function publishBlogPost(post, morePosts = []) {
-  const title = seoTitle(post.title);
+  const title = seoTitle(post.title, post.seoTitle);
   const description = clipMeta(post.excerpt || post.title);
   const canonical = `${site}/blog/${post.slug}`;
   const published = String(post.publishedAt || post.published_at || SEO_DATE).slice(0, 10);
@@ -1483,7 +1462,7 @@ function publishSupportingShells() {
       .map((l) => `<li><a href="${escapeHtml(l.href)}">${escapeHtml(l.label)}</a></li>`)
       .join("");
     let html = shellPage(baseHtml, {
-      title: seoTitle(lesson.title, "Academy"),
+      title: seoTitle(lesson.title, lesson.seoTitle),
       description: clipMeta(lesson.summary),
       canonical: `${site}/academy/${lesson.slug}`,
       h1: lesson.title,
@@ -1960,11 +1939,6 @@ if (!url || !key) {
       )
     );
 
-    const collectionSrc = existsSync(resolve(root, "src/data/seasonalCollections.ts"))
-      ? readFileSync(resolve(root, "src/data/seasonalCollections.ts"), "utf8")
-      : "";
-    const collectionSlugs = [...collectionSrc.matchAll(/slug:\s*"([^"]+)"/g)].map((m) => m[1]);
-    const collectionTitles = [...collectionSrc.matchAll(/title:\s*"([^"]+)"/g)].map((m) => m[1]);
     publishHtml(
       "collections",
       injectSeoMain(
@@ -2029,15 +2003,8 @@ if (!url || !key) {
     // Full academy lesson HTML is written in publishSupportingShells().
     // Do not overwrite those shells with summary-only copy.
 
-    const seasonalSrc = existsSync(resolve(root, "src/data/seasonalCollections.ts"))
-      ? readFileSync(resolve(root, "src/data/seasonalCollections.ts"), "utf8")
-      : "";
-    const seasonalBlocks = [...seasonalSrc.matchAll(/slug:\s*"([^"]+)"[\s\S]*?title:\s*"([^"]+)"[\s\S]*?description:\s*"([^"]+)"[\s\S]*?recipeSlugs:\s*\[([\s\S]*?)\]/g)];
-    for (const block of seasonalBlocks) {
-      const slug = block[1];
-      const title = block[2];
-      const description = block[3];
-      const recipeSlugs = [...block[4].matchAll(/"([^"]+)"/g)].map((m) => canonicalRecipeSlug(m[1]));
+    for (const { slug, title, seoTitle: customTitle, description, recipeSlugs: slugs } of SEASONAL_COLLECTIONS) {
+      const recipeSlugs = slugs.map((s) => canonicalRecipeSlug(s));
       const recipeLis = recipeSlugs
         .filter(
           (s) =>
@@ -2050,7 +2017,7 @@ if (!url || !key) {
         `collections/${slug}`,
         injectSeoMain(
           shellPage(baseHtml, {
-            title: seoTitle(title, "Collections"),
+            title: seoTitle(title, customTitle),
             description: collectionSeoDescription(slug, description),
             canonical: `${site}/collections/${slug}`,
             h1: title,
@@ -2123,7 +2090,7 @@ if (!url || !key) {
             `collections/${col.slug}`,
             injectSeoMain(
               shellPage(baseHtml, {
-                title: seoTitle(title, "Collections"),
+                title: seoTitle(col.title || col.slug, collectionSeoTitle(col.slug, col.seo_title)),
                 description,
                 canonical: `${site}/collections/${col.slug}`,
                 h1: col.title || title,

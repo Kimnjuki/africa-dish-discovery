@@ -2,33 +2,38 @@
 export const SEO_TITLE_MAX = 60;
 
 const SITE_SUFFIX = "LadhaQuest";
+const tidy = (s) => String(s || "").replace(/\s+/g, " ").trim();
+
+function cutAtWord(text) {
+  const sliced = text.slice(0, SEO_TITLE_MAX + 1);
+  const space = sliced.lastIndexOf(" ");
+  let out = space > 0 ? sliced.slice(0, space) : text.slice(0, SEO_TITLE_MAX);
+  for (let prev = ""; prev !== out; ) {
+    prev = out;
+    out = out
+      .replace(/[\s,:;.!?&|/(\u2013\u2014-]+$/, "")
+      .replace(/\s+(and|or|with|the|a|an|to|for|of|in|on|from)$/i, "");
+  }
+  return out;
+}
 
 /**
- * Longest title that fits: "Name | Section | LadhaQuest", then "Name | LadhaQuest", then the name alone.
- * A name that is too long on its own is cut between words, never inside one.
+ * Page title shared by the prerendered shells and the app.
+ * Order: the hand-written title, "Name | LadhaQuest", the name alone, then the name cut between words.
  *
  * @param {string} name
- * @param {string} [section]
+ * @param {string|null} [custom] Hand-written title of at most 60 characters.
  * @returns {string}
  */
-export function seoTitle(name, section = "") {
-  const clean = String(name || "").replace(/\s+/g, " ").replace(/\s*\|\s*LadhaQuest\s*$/i, "").trim();
+export function seoTitle(name, custom = "") {
+  const own = tidy(custom);
+  if (own && own.length <= SEO_TITLE_MAX) return own;
+  const clean = tidy(own || name).replace(/\s*\|\s*LadhaQuest\s*$/i, "").trim();
   if (!clean) return SITE_SUFFIX;
-  const options = [
-    ...(section ? [`${clean} | ${section} | ${SITE_SUFFIX}`] : []),
-    `${clean} | ${SITE_SUFFIX}`,
-    clean,
-  ];
-  const fit = options.find((title) => title.length <= SEO_TITLE_MAX);
-  if (fit) return fit;
-  // Prefer the part before a colon or dash when it still says what the page is about.
-  const lead = clean.split(/:\s|\s[–—-]\s/)[0].trim();
-  if (lead.length >= 20 && lead.length < clean.length) return seoTitle(lead, section);
-  const sliced = clean.slice(0, SEO_TITLE_MAX + 1);
-  return sliced
-    .slice(0, sliced.lastIndexOf(" "))
-    .replace(/[\s,:;–—-]+$/g, "")
-    .replace(/\s+(and|or|with|the|a|an|to|for|of|in|from)$/i, "");
+  const branded = `${clean} | ${SITE_SUFFIX}`;
+  if (branded.length <= SEO_TITLE_MAX) return branded;
+  if (clean.length <= SEO_TITLE_MAX) return clean;
+  return cutAtWord(clean);
 }
 
 /**

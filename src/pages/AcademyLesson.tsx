@@ -15,7 +15,7 @@ const AcademyLesson = () => {
   return (
     <div className="min-h-screen bg-background">
       <PageMeta
-        title={seoTitle(lesson.title, "Academy")}
+        title={seoTitle(lesson.title, lesson.seoTitle)}
         description={lesson.summary}
         canonical={`https://www.ladhaquest.com/academy/${lesson.slug}`}
       />

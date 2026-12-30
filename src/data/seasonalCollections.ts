@@ -1,6 +1,8 @@
 export type SeasonalCollection = {
   slug: string;
   title: string;
+  /** Optional hand-written search title, at most 60 characters. */
+  seoTitle?: string;
   description: string;
   /** Month numbers 1-12 when this collection is featured on home/hub */
   activeMonths: number[];
@@ -72,6 +74,7 @@ export const SEASONAL_COLLECTIONS: SeasonalCollection[] = [
   {
     slug: "back-to-school-meal-prep",
     title: "Back-to-school meal prep",
+    seoTitle: "Back-to-School African Meal Prep | LadhaQuest",
     description:
       "Batch-cook African meal prep for busy school weeks: stews, bean pots, and freezer-friendly dinners that reheat with rice, chapati, or quick ugali.",
     activeMonths: [8, 9],

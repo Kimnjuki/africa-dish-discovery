@@ -2,6 +2,8 @@
 export interface BlogPost {
   id: number;
   title: string;
+  /** Optional hand-written search title, at most 60 characters. */
+  seoTitle?: string;
   slug: string;
   excerpt: string;
   content: string;
@@ -19,6 +21,7 @@ export const blogPosts: BlogPost[] = [
   {
     id: 1,
     title: "How to Make Authentic Jollof Rice: The Complete West African Guide",
+    seoTitle: "How to Make Authentic Jollof Rice | LadhaQuest",
     slug: "authentic-jollof-rice-recipe",
     excerpt: "Master the art of making perfect Jollof rice with our step-by-step guide. Learn the secrets behind Nigeria and Ghana's most beloved dish.",
     content: `Jollof rice is arguably the most celebrated dish in West African cuisine, inspiring passionate debates about whether Nigerian or Ghanaian jollof reigns supreme. This one-pot wonder has captured hearts across the globe with its rich tomato base, aromatic spices, and that coveted smoky bottom layer known as "party jollof."
@@ -338,6 +341,7 @@ This dish proves that the most beloved recipes often emerge from cultural fusion
   {
     id: 6,
     title: "Senegalese Thieboudienne: Master Africa's Original Rice and Fish Dish",
+    seoTitle: "Senegalese Thieboudienne: Rice and Fish Dish | LadhaQuest",
     slug: "senegalese-thieboudienne-recipe",
     excerpt: "Learn to prepare Senegal's national dish, the ancestor of jollof rice. This flavorful one-pot fish and rice dish is coastal West Africa's ultimate comfort food.",
     content: `Thieboudienne (pronounced cheb-oo-jen) is Senegal's culinary treasure, a magnificent one-pot dish of fish and rice that many food historians consider the ancestor of jollof rice. UNESCO recognized this dish in 2021 as an Intangible Cultural Heritage of Humanity, honoring its central role in Senegalese culture and identity.
@@ -694,6 +698,7 @@ This dish proves that culinary greatness often emerges from humble ingredients c
   {
     id: 10,
     title: "Congolese Moambe Chicken: Central Africa's Palm Butter Masterpiece",
+    seoTitle: "Congolese Moambe Chicken in Palm Butter | LadhaQuest",
     slug: "congolese-moambe-chicken-recipe",
     excerpt: "Discover the rich, nutty flavors of Moambe chicken - the national dish of both the Democratic Republic of Congo and Republic of Congo.",
     content: `Moambe chicken (poulet moambé) reigns as the national dish of both Congos, showcasing the culinary sophistication of Central African cuisine. This rich, creamy stew features chicken simmered in moambe sauce made from palm nut pulp, creating a dish that's simultaneously exotic and deeply comforting.
