@@ -1,0 +1,8 @@
+shells=4107 indexable=1455 sitemap=1452
+indexable_not_in_sitemap           3
+recipe_distilling_instructions     1
+recipe_no_breadcrumb_jsonld        1302
+recipe_no_img_in_html              1302
+recipe_under_4_ingredients         86
+recipe_under_4_steps               8
+sitemap_duplicate                  3
