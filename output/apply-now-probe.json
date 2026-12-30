@@ -1,0 +1,765 @@
+{
+  "existing": [],
+  "nameHits": [
+    {
+      "slug": "chapati-tanzania",
+      "name": "Chapati",
+      "country": "Tanzania",
+      "status": "published",
+      "noindex": false
+    }
+  ],
+  "dishRequired": [
+    {
+      "column_name": "id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()"
+    },
+    {
+      "column_name": "name",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "column_name": "cultural_sources",
+      "data_type": "jsonb",
+      "is_nullable": "NO",
+      "column_default": "'[]'::jsonb"
+    },
+    {
+      "column_name": "content_quality",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "column_default": "'draft'::text"
+    },
+    {
+      "column_name": "noindex",
+      "data_type": "boolean",
+      "is_nullable": "NO",
+      "column_default": "false"
+    }
+  ],
+  "dishCols": [
+    "id",
+    "name",
+    "region",
+    "country",
+    "continent",
+    "summary",
+    "created_at",
+    "updated_at",
+    "original_name_native",
+    "audio_pronunciation_url",
+    "phonetic_spelling",
+    "cultural_significance",
+    "primary_tribe_ethnicity",
+    "slug",
+    "cultural_sources",
+    "country_id",
+    "content_quality",
+    "noindex"
+  ],
+  "unresolved": [
+    {
+      "country": "GA",
+      "name": "sorrel",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "GA",
+      "name": "termite",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "GA",
+      "name": "ngai ngai",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "GA",
+      "name": "ngai-ngai",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "GA",
+      "name": "oseille",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "GA",
+      "name": "nswa",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "GA",
+      "name": "nsenene",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "GA",
+      "name": "flying termites",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "GA",
+      "name": "termite",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "GA",
+      "name": "termites",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "CG",
+      "name": "sorrel",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "CG",
+      "name": "termite",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "CG",
+      "name": "ngai ngai",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "CG",
+      "name": "ngai-ngai",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "CG",
+      "name": "oseille",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "CG",
+      "name": "nswa",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "CG",
+      "name": "nsenene",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "CG",
+      "name": "flying termites",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "CG",
+      "name": "termite",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "CG",
+      "name": "termites",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "TZ",
+      "name": "sorrel",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "TZ",
+      "name": "termite",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "TZ",
+      "name": "ngai ngai",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "TZ",
+      "name": "ngai-ngai",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "TZ",
+      "name": "oseille",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "TZ",
+      "name": "nswa",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "TZ",
+      "name": "nsenene",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "TZ",
+      "name": "flying termites",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "TZ",
+      "name": "termite",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "TZ",
+      "name": "termites",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "UG",
+      "name": "sorrel",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "UG",
+      "name": "termite",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "UG",
+      "name": "ngai ngai",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "UG",
+      "name": "ngai-ngai",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "UG",
+      "name": "oseille",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "UG",
+      "name": "nswa",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "UG",
+      "name": "nsenene",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "UG",
+      "name": "flying termites",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "UG",
+      "name": "termite",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "UG",
+      "name": "termites",
+      "id": null,
+      "score": null,
+      "via": null
+    }
+  ],
+  "resolvedSample": [
+    {
+      "country": "GA",
+      "name": "water",
+      "id": "f490b348-bc12-42b0-86cb-f972d0fc4bab",
+      "score": "1",
+      "via": "name_trgm"
+    },
+    {
+      "country": "GA",
+      "name": "sorrel",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "GA",
+      "name": "termite",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "GA",
+      "name": "ngai ngai",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "GA",
+      "name": "oseille",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "GA",
+      "name": "hibiscus leaves",
+      "id": "7fc07477-6e6e-4433-b55f-e35f59794b8a",
+      "score": "0.64",
+      "via": "name_trgm"
+    },
+    {
+      "country": "GA",
+      "name": "nswa",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "GA",
+      "name": "termite",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "GA",
+      "name": "groundnut",
+      "id": "63af8c94-4cad-4c84-b19a-6e9f55a76aa2",
+      "score": "1.0",
+      "via": "alias_exact"
+    },
+    {
+      "country": "GA",
+      "name": "water",
+      "id": "f490b348-bc12-42b0-86cb-f972d0fc4bab",
+      "score": "1",
+      "via": "name_trgm"
+    },
+    {
+      "country": "CG",
+      "name": "water",
+      "id": "f490b348-bc12-42b0-86cb-f972d0fc4bab",
+      "score": "1",
+      "via": "name_trgm"
+    },
+    {
+      "country": "CG",
+      "name": "sorrel",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "CG",
+      "name": "termite",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "CG",
+      "name": "ngai ngai",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "CG",
+      "name": "oseille",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "CG",
+      "name": "hibiscus leaves",
+      "id": "7fc07477-6e6e-4433-b55f-e35f59794b8a",
+      "score": "0.64",
+      "via": "name_trgm"
+    },
+    {
+      "country": "CG",
+      "name": "nswa",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "CG",
+      "name": "termite",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "CG",
+      "name": "groundnut",
+      "id": "63af8c94-4cad-4c84-b19a-6e9f55a76aa2",
+      "score": "1.0",
+      "via": "alias_exact"
+    },
+    {
+      "country": "CG",
+      "name": "water",
+      "id": "f490b348-bc12-42b0-86cb-f972d0fc4bab",
+      "score": "1",
+      "via": "name_trgm"
+    },
+    {
+      "country": "TZ",
+      "name": "water",
+      "id": "f490b348-bc12-42b0-86cb-f972d0fc4bab",
+      "score": "1",
+      "via": "name_trgm"
+    },
+    {
+      "country": "TZ",
+      "name": "sorrel",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "TZ",
+      "name": "termite",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "TZ",
+      "name": "ngai ngai",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "TZ",
+      "name": "oseille",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "TZ",
+      "name": "hibiscus leaves",
+      "id": "7fc07477-6e6e-4433-b55f-e35f59794b8a",
+      "score": "0.64",
+      "via": "name_trgm"
+    },
+    {
+      "country": "TZ",
+      "name": "nswa",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "TZ",
+      "name": "termite",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "TZ",
+      "name": "groundnut",
+      "id": "63af8c94-4cad-4c84-b19a-6e9f55a76aa2",
+      "score": "1.0",
+      "via": "alias_exact"
+    },
+    {
+      "country": "TZ",
+      "name": "water",
+      "id": "f490b348-bc12-42b0-86cb-f972d0fc4bab",
+      "score": "1",
+      "via": "name_trgm"
+    },
+    {
+      "country": "UG",
+      "name": "water",
+      "id": "f490b348-bc12-42b0-86cb-f972d0fc4bab",
+      "score": "1",
+      "via": "name_trgm"
+    },
+    {
+      "country": "UG",
+      "name": "sorrel",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "UG",
+      "name": "termite",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "UG",
+      "name": "ngai ngai",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "UG",
+      "name": "oseille",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "UG",
+      "name": "hibiscus leaves",
+      "id": "7fc07477-6e6e-4433-b55f-e35f59794b8a",
+      "score": "0.64",
+      "via": "name_trgm"
+    },
+    {
+      "country": "UG",
+      "name": "nswa",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "UG",
+      "name": "termite",
+      "id": null,
+      "score": null,
+      "via": null
+    },
+    {
+      "country": "UG",
+      "name": "groundnut",
+      "id": "63af8c94-4cad-4c84-b19a-6e9f55a76aa2",
+      "score": "1.0",
+      "via": "alias_exact"
+    },
+    {
+      "country": "UG",
+      "name": "water",
+      "id": "f490b348-bc12-42b0-86cb-f972d0fc4bab",
+      "score": "1",
+      "via": "name_trgm"
+    }
+  ],
+  "repairRows": [
+    {
+      "slug": "bush-meat-stew-gabon",
+      "name": "Bush Meat Stew",
+      "country": "Gabon",
+      "status": "published",
+      "noindex": false,
+      "image_url": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=800&q=80&auto=format&fit=crop",
+      "summary": "Wild game meat stew with vegetables, palm oil, and forest spices."
+    },
+    {
+      "slug": "coconut-bean-soup-tanzania",
+      "name": "Coconut Bean Soup",
+      "country": "Tanzania",
+      "status": "published",
+      "noindex": false,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Traditional_Tanzanian_food_-_pilau_kuku%2C_mishkaki%2C_ndizi%2C_%26c..JPG/1280px-Traditional_Tanzanian_food_-_pilau_kuku%2C_mishkaki%2C_ndizi%2C_%26c..JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "summary": "Coastal Tanzanian soup of kidney beans simmered in coconut milk with turmeric and lime."
+    },
+    {
+      "slug": "flan-de-coco-gabon",
+      "name": "Flan de Coco",
+      "country": "Gabon",
+      "status": "published",
+      "noindex": false,
+      "image_url": "https://images.unsplash.com/photo-1580013759032-c96505e24c1f?w=800&q=80&auto=format",
+      "summary": "Coconut flan — a French-influenced dessert beloved in Gabonese urban cuisine."
+    },
+    {
+      "slug": "luwombo-nsenene-uganda",
+      "name": "Luwombo ya Nsenene",
+      "country": "Uganda",
+      "status": "published",
+      "noindex": false,
+      "image_url": "https://images.unsplash.com/photo-1558857563-b371033873b8?w=800&q=80&auto=format&fit=crop",
+      "summary": "Grasshopper luwombo wrapped in banana leaves with spices."
+    },
+    {
+      "slug": "malewa-smoked-bamboo-uganda",
+      "name": "Malewa (Smoked Bamboo Shoots)",
+      "country": "Uganda",
+      "status": "published",
+      "noindex": false,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Rede_Malewa%2C_Bestanddeelnr_902-1430.jpg/1280px-Rede_Malewa%2C_Bestanddeelnr_902-1430.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "summary": "Smoked bamboo shoots in groundnut sauce — a delicacy of the Bagisu (Bamasaba) people from the slopes of Mt. Elgon in eastern Uganda, with a distinct smoky-nutty flavour."
+    },
+    {
+      "slug": "mchuzi-wa-samaki-tanzania",
+      "name": "Mchuzi wa Samaki",
+      "country": "Tanzania",
+      "status": "published",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/mchuzi-wa-samaki-tanzania-auth-v1.jpg",
+      "summary": "Tanzanian coconut fish curry with turmeric, tamarind, and fresh vegetables - a coastal dinner specialty."
+    },
+    {
+      "slug": "nsenene-uganda",
+      "name": "Nsenene",
+      "country": "Uganda",
+      "status": "published",
+      "noindex": false,
+      "image_url": "https://images.unsplash.com/photo-1485921325833-c519f76c4927?w=800&q=80&auto=format",
+      "summary": "Fried or salted grasshoppers eaten as a crunchy seasonal snack."
+    },
+    {
+      "slug": "poulet-moambe-congo",
+      "name": "Poulet Moambé",
+      "country": "Republic of the Congo",
+      "status": "published",
+      "noindex": false,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Cassava_-dried_tuber_pieces_and_ground_flour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "summary": "Congo's national dish — chicken simmered in a rich, velvety palm butter sauce with okra and spinach, the pride of Congolese cooking."
+    },
+    {
+      "slug": "queen-cake-uganda",
+      "name": "Queen Cake",
+      "country": "Uganda",
+      "status": "published",
+      "noindex": false,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/G%C3%A2teau_Reine_%C3%89lisabeth_-_pointe.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+      "summary": "Ugandan Sponge Treat. A ubiquitous tea-time treat found in Ugandan cafes, reflecting European baking influences integrated into local street life."
+    },
+    {
+      "slug": "rolex-uganda",
+      "name": "Rolex",
+      "country": "Uganda",
+      "status": "published",
+      "noindex": false,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Rolex_GMT_Master_II_Pepsi.jpg/1280px-Rolex_GMT_Master_II_Pepsi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "summary": "Ugandan street food sensation - a thin chapati rolled around a spiced egg omelette with fresh vegetables."
+    },
+    {
+      "slug": "saka-saka-congo",
+      "name": "Saka Saka Congolais",
+      "country": "Republic of the Congo",
+      "status": "published",
+      "noindex": false,
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Chikwangue-_Traditional_African_Food_prepared_in_Leaves.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "summary": "Finely pounded cassava leaves slow-cooked with palm oil, smoked fish, and peanut butter — a beloved everyday Congolese staple."
+    },
+    {
+      "slug": "ugandan-milk-liver-uganda",
+      "name": "Ugandan Milk Liver",
+      "country": "Uganda",
+      "status": "published",
+      "noindex": false,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Chapati_in_uganda.JPG/1280px-Chapati_in_uganda.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "summary": "This is a surprising and sophisticated Ugandan home recipe that uses milk to elevate a standard organ meat into a tender, gourmet-style meal."
+    },
+    {
+      "slug": "uji-tanzania",
+      "name": "Uji",
+      "country": "Tanzania",
+      "status": "published",
+      "noindex": false,
+      "image_url": "https://images.unsplash.com/photo-1576577445504-6af96477db52?w=800&q=80&auto=format&fit=crop",
+      "summary": "Fermented or plain grain porridge for breakfast or a light supper."
+    }
+  ],
+  "publishedHub": [
+    {
+      "country": "Gabon",
+      "n": 14
+    },
+    {
+      "country": "Republic of the Congo",
+      "n": 14
+    },
+    {
+      "country": "Tanzania",
+      "n": 22
+    },
+    {
+      "country": "Uganda",
+      "n": 29
+    }
+  ]
+}

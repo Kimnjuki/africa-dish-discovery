@@ -1,0 +1,320 @@
+[
+  {
+    "slug": "abele-sierra-leone",
+    "name": "Abele",
+    "country": "Sierra Leone",
+    "summary": "Steam-cooked cassava leaf and groundnut cake — Sierra Leone's portable party food."
+  },
+  {
+    "slug": "arroz-com-feijão-de-oleo-de-palma-angola",
+    "name": "Arroz com Feijão de Oleo de Palma",
+    "country": "Angola",
+    "summary": "A flavorful dish of rice and beans cooked together with red palm oil (dendê), onion, and garlic."
+  },
+  {
+    "slug": "assidat-zgougou",
+    "name": "Assidat Zgougou",
+    "country": "Tunisia",
+    "summary": "A black pudding made from the seeds of Aleppo pine trees — one of the most unusual and distinctly Tunisian desserts in existence. Eaten on Mouloud (the Prophet's Birthday), assidat zgougou is prepared"
+  },
+  {
+    "slug": "atoupkou-c-te-d-ivoire",
+    "name": "Atoupkou",
+    "country": "Ivory Coast",
+    "summary": "Steamed plantain stuffed with spiced fish — a Lagoon community delicacy from the south."
+  },
+  {
+    "slug": "bohobe-ba-poone-lesotho",
+    "name": "Bohobe ba poone",
+    "country": "Lesotho",
+    "summary": "A traditional Basotho steamed maize bread, made from fresh green mealies (corn), wheat flour, and sugar."
+  },
+  {
+    "slug": "bouyon-bred-seychelles",
+    "name": "Bouyon Bred",
+    "country": "Seychelles",
+    "summary": "Light bouillon of mixed Seychellois greens."
+  },
+  {
+    "slug": "cabidela-de-galinha-angola",
+    "name": "Cabidela de Galinha",
+    "country": "Angola",
+    "summary": "A distinctive chicken stew cooked in its own blood with vinegar, a dish with Portuguese origins."
+  },
+  {
+    "slug": "caril-de-caracois-mozambique",
+    "name": "Caril de Caracois",
+    "country": "Mozambique",
+    "summary": "A curry made with sea snails, cooked in a flavorful coconut milk and spice blend."
+  },
+  {
+    "slug": "caril-de-mandioca-mozambique",
+    "name": "Caril de Mandioca",
+    "country": "Mozambique",
+    "summary": "A vegetarian curry where chunks of cassava (mandioca) are cooked in a spiced coconut milk sauce."
+  },
+  {
+    "slug": "chigumu-malawi",
+    "name": "Chigumu",
+    "country": "Malawi",
+    "summary": "Sweet steamed maize cake with banana."
+  },
+  {
+    "slug": "delele-zambia",
+    "name": "Delele",
+    "country": "Zambia",
+    "summary": "A popular Zambian relish made from okra, prized for its slimy texture that complements the firmness of nshima."
+  },
+  {
+    "slug": "delelele-botswana",
+    "name": "Delelele",
+    "country": "Botswana",
+    "summary": "A slimy relish made from dried and pounded okra or other viscous leaves, a specialty in northeastern Botswana."
+  },
+  {
+    "slug": "denningvleis-south-africa",
+    "name": "Denningvleis",
+    "country": "South Africa",
+    "summary": "A sweet-and-sour lamb stew, slow-cooked with tamarind and spices, a cornerstone of Cape Malay cuisine."
+  },
+  {
+    "slug": "doce-de-ginguba-angola",
+    "name": "Doce de Ginguba",
+    "country": "Angola",
+    "summary": "A simple and popular Angolan sweet made from roasted peanuts (ginguba) and caramelized sugar, similar to peanut brittle."
+  },
+  {
+    "slug": "feijão-com-oleo-de-palma-angola",
+    "name": "Feijão com Oleo de Palma",
+    "country": "Angola",
+    "summary": "A simple yet flavorful dish of beans stewed in red palm oil with onion and garlic, a foundational Angolan staple."
+  },
+  {
+    "slug": "frango-a-cafreal-mozambique",
+    "name": "Frango a Cafreal",
+    "country": "Mozambique",
+    "summary": "Spicy grilled chicken marinated in a blend of chili, garlic, lemon, and herbs, with a contentious origin story."
+  },
+  {
+    "slug": "frikkadel-south-africa",
+    "name": "Frikkadel",
+    "country": "South Africa",
+    "summary": "Traditional South African meatballs, often slightly flattened, seasoned with nutmeg and onion, and pan-fried or baked."
+  },
+  {
+    "slug": "fufu-drc",
+    "name": "Fufu",
+    "country": "Democratic Republic of the Congo",
+    "summary": "Cassava or plantain pounded into a smooth, elastic starch eaten with soups."
+  },
+  {
+    "slug": "garri-nigeria",
+    "name": "Garri",
+    "country": "Nigeria",
+    "summary": "Fermented roasted cassava granules eaten as eba or as a cold drink with milk and sugar."
+  },
+  {
+    "slug": "hoenderpastei-south-africa",
+    "name": "Hoenderpastei",
+    "country": "South Africa",
+    "summary": "A traditional South African chicken pie with a creamy filling and a flaky puff pastry crust."
+  },
+  {
+    "slug": "isijingi-south-africa",
+    "name": "Isijingi",
+    "country": "South Africa",
+    "summary": "A sweet and savory Zulu porridge made from butternut or pumpkin cooked with maize meal, often enhanced with sugar."
+  },
+  {
+    "slug": "kachumbari-yaku-malawi-malawi",
+    "name": "Kachumbari yaku Malawi",
+    "country": "Malawi",
+    "summary": "Bright tomato, onion and chilli relish."
+  },
+  {
+    "slug": "khobwe-malawi",
+    "name": "Khobwe",
+    "country": "Malawi",
+    "summary": "Boiled cowpeas tossed with salt and oil."
+  },
+  {
+    "slug": "koba-akondro-madagascar",
+    "name": "Koba Akondro",
+    "country": "Madagascar",
+    "summary": "Steamed banana, peanut and rice flour log."
+  },
+  {
+    "slug": "koko-millet-porridge-ghana",
+    "name": "Koko (Millet Porridge)",
+    "country": "Ghana",
+    "summary": "Spiced fermented millet porridge with ginger and cloves — Ghana's healing morning meal."
+  },
+  {
+    "slug": "koko-porridge-nigeria-nigeria",
+    "name": "Koko Porridge (Nigeria)",
+    "country": "Nigeria",
+    "summary": "Thick palm oil enriched corn porridge — Yoruba's savory morning version of ogi."
+  },
+  {
+    "slug": "lengangale-botswana",
+    "name": "Lengangale",
+    "country": "Botswana",
+    "summary": "A traditional melon jam, made from the cooking melon ('lerotse'), sugar, and sometimes ginger."
+  },
+  {
+    "slug": "likahare-lesotho",
+    "name": "Likahare",
+    "country": "Lesotho",
+    "summary": "Slow-cooked offal stew with tripe and liver."
+  },
+  {
+    "slug": "likhobe-lesotho",
+    "name": "Likhobe",
+    "country": "Lesotho",
+    "summary": "A nutritious and filling one-pot stew made from a mixture of whole grains (wheat, sorghum) and beans."
+  },
+  {
+    "slug": "matapa-guinea-bissau",
+    "name": "Matapa",
+    "country": "Guinea-Bissau",
+    "summary": "Cassava leaves in coconut milk with clams or shrimp — a dish that crosses from Mozambique to Guinea-Bissau."
+  },
+  {
+    "slug": "mazondo-zimbabwe",
+    "name": "Mazondo",
+    "country": "Zimbabwe",
+    "summary": "A rich, gelatinous stew made from slow-cooked beef or pork trotters (feet and heels)."
+  },
+  {
+    "slug": "mhandire-zimbabwe",
+    "name": "Mhandire",
+    "country": "Zimbabwe",
+    "summary": "A simple dish of roasted and ground peanuts, often mixed with roasted maize kernels."
+  },
+  {
+    "slug": "millet-beer-burkina-faso",
+    "name": "Millet Beer",
+    "country": "Burkina Faso",
+    "summary": "Traditional fermented millet beer — Burkina Faso's social drink at markets and festivals."
+  },
+  {
+    "slug": "moambe-chicken-drc",
+    "name": "Moambe Chicken",
+    "country": "Democratic Republic of the Congo",
+    "summary": "Chicken in palm nut sauce with garlic, chili, and aromatics — the national dish."
+  },
+  {
+    "slug": "mofo-anana-madagascar",
+    "name": "Mofo Anana",
+    "country": "Madagascar",
+    "summary": "Savoury greens fritters sold by street vendors."
+  },
+  {
+    "slug": "moroho-oa-lesotho-lesotho",
+    "name": "Moroho oa Lesotho",
+    "country": "Lesotho",
+    "summary": "Wild greens cooked with onion and tomato."
+  },
+  {
+    "slug": "mtsolola-mwana-comoros",
+    "name": "M'tsolola Mwana",
+    "country": "Comoros",
+    "summary": "Spiced rice with coconut and dried fish."
+  },
+  {
+    "slug": "muboora-zimbabwe",
+    "name": "Muboora",
+    "country": "Zimbabwe",
+    "summary": "A simple relish of cooked pumpkin leaves, often prepared with just tomato, onion, and salt."
+  },
+  {
+    "slug": "mupunga-unedovi-zimbabwe",
+    "name": "Mupunga unedovi",
+    "country": "Zimbabwe",
+    "summary": "Flavorful rice cooked with peanut butter, a simple yet delicious and nutritious Zimbabwean side dish."
+  },
+  {
+    "slug": "mutsine-zimbabwe",
+    "name": "Mutsine",
+    "country": "Zimbabwe",
+    "summary": "A relish made from a type of wild spinach or blackjack leaves, known for its slightly bitter but pleasant taste."
+  },
+  {
+    "slug": "ngoana-lesotho",
+    "name": "Ngoana",
+    "country": "Lesotho",
+    "summary": "A less common but traditional porridge made from pounded sorghum, known for its coarser texture."
+  },
+  {
+    "slug": "nkwobi-nigeria",
+    "name": "Nkwobi",
+    "country": "Nigeria",
+    "summary": "Spicy Igbo cow foot in palm-oil sauce served in a traditional wooden bowl."
+  },
+  {
+    "slug": "nthochi-bread-zimbabwe",
+    "name": "Nthochi Bread",
+    "country": "Zimbabwe",
+    "summary": "A sweet, moist banana bread, a very popular baked treat across Zimbabwe, similar to the Malawian version."
+  },
+  {
+    "slug": "oha-seed-sauce-nigeria",
+    "name": "Oha Seed Sauce",
+    "country": "Nigeria",
+    "summary": "Palm kernel oil-based sauce with bitter seeds — an ancient Igbo ritual sauce for new yam festival."
+  },
+  {
+    "slug": "saka-saka-madagascar",
+    "name": "Saka-saka",
+    "country": "Madagascar",
+    "summary": "Pounded cassava leaves with peanut."
+  },
+  {
+    "slug": "salad-palmis-seychelles",
+    "name": "Salad Palmis",
+    "country": "Seychelles",
+    "summary": "Palm heart salad with vinaigrette."
+  },
+  {
+    "slug": "sambos-madagascar",
+    "name": "Sambos",
+    "country": "Madagascar",
+    "summary": "Crisp triangular meat samosas."
+  },
+  {
+    "slug": "sambusa",
+    "name": "Sambusa",
+    "country": "Somalia",
+    "summary": "Crispy triangular pastries with spiced filling. Ramadan favorite."
+  },
+  {
+    "slug": "tihlo-eritrea",
+    "name": "Tihlo",
+    "country": "Eritrea",
+    "summary": "Barley dough balls served in a spiced meat sauce, eaten with a toothpick."
+  },
+  {
+    "slug": "ugali-na-samaki",
+    "name": "Ugali na Samaki",
+    "country": "Kenya",
+    "summary": "Ugali served with whole fried or grilled fish — the great lakeside and coastal meal of East Africa."
+  },
+  {
+    "slug": "umfino-south-africa",
+    "name": "Umfino",
+    "country": "South Africa",
+    "summary": "A hearty, nutritious porridge made from maize meal combined with a variety of wild greens like sow thistle."
+  },
+  {
+    "slug": "waterblommetjiebredie-south-africa",
+    "name": "Waterblommetjiebredie",
+    "country": "South Africa",
+    "summary": "A fragrant lamb and water lily stew, a classic Western Cape delicacy enjoyed in winter and early spring."
+  },
+  {
+    "slug": "zambezi-bream-namibia",
+    "name": "Zambezi Bream",
+    "country": "Namibia",
+    "summary": "Freshwater bream from the Zambezi river, typically grilled over coals or fried, a staple in the Caprivi Strip."
+  }
+]

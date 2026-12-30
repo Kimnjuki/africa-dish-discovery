@@ -1,0 +1,67 @@
+{
+  "search": {
+    "intitle:ginger beer": [],
+    "gingerbeer": [],
+    "homemade ginger beer bottle": [],
+    "intitle:gato piment": [],
+    "intitle:gateau piment": [],
+    "fried yam Africa": [],
+    "dundu yam": [
+      "File:Fried Yam (Dundu).jpg",
+      "File:Milliyet 1929 mart 29.pdf",
+      "File:Napanee Express February 23 1917 (IA 8-napanee-express-february-23-1917).pdf",
+      "File:Milliyet 1930 kanunusani 11.pdf",
+      "File:January 12th, 1877 (IA 15napaneeexpressjan121877).pdf",
+      "File:Gazeta Lwowska. 1879, nr 38 (IA jbc.bj.uj.edu pl.DIGCZAS002001 1879 038).pdf",
+      "File:A reading book in the Soso language (IA readingbookinsos00dougiala).pdf",
+      "File:Aksam 1936 tesrinievvel 14.pdf",
+      "File:Bentley's Miscellany 1841-01- Vol 9 Index (IA sim bentleys-miscellany 1841-01 9 index).pdf",
+      "File:Aksam 1936 mart 12.pdf"
+    ],
+    "intitle:koliko": [
+      "File:Plat d'ignames frits (Koliko) 02.jpg",
+      "File:Plat d'ignames frits (Koliko) 01.jpg",
+      "File:Vikilajv 2019 - koliko su teme interesantne?.png",
+      "File:Dozvola Jonu Njagoev iz Glogovice koliko žita i kukuruza da zadrži.jpg",
+      "File:Srečko Kosovel - Koliko krajin.jpg",
+      "File:Koliko.jpg",
+      "File:Koliko para toliko muzike.jpg",
+      "File:Préparation de Koliko (igname) 01.jpg",
+      "File:Préparation de Koliko (igname) 03.jpg",
+      "File:Préparation de Koliko (igname) 02.jpg",
+      "File:Préparation de Koliko (igname) 04.jpg",
+      "File:Koliko je sati gore kod vas?.jpg"
+    ],
+    "pumpkin pap porridge": [],
+    "samp beans wheat Lesotho": []
+  },
+  "downloaded": [
+    {
+      "name": "Gato_piment.jpg",
+      "title": "File:Mauritian Gato piment.jpg",
+      "bytes": 411648,
+      "jpeg": true,
+      "license": "CC BY 2.0",
+      "desc": "Mauritian Chilli fritters, also known as \"Gato piment\", also known as \"Gateau piment\" in French.",
+      "saved": true
+    },
+    {
+      "name": "Yam_chips_chicken.jpg",
+      "title": "File:Yam chips with chicken.jpg",
+      "bytes": 55211,
+      "jpeg": true,
+      "license": "CC0",
+      "desc": "yam cut into finger sizes and fried with chicken as an accompaniment",
+      "saved": true
+    },
+    {
+      "name": "Crispy_yam_chips.jpg",
+      "title": "File:Crispy Yam Chips with Savory Egg Delight.jpg",
+      "bytes": 360475,
+      "jpeg": true,
+      "license": "CC BY-SA 4.0",
+      "desc": "This is an image with the theme \"Farm to Plate\" from:",
+      "saved": true
+    }
+  ]
+}

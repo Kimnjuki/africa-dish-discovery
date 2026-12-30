@@ -1,0 +1,1439 @@
+{
+  "dryRun": false,
+  "startedAt": "2026-12-18T20:25:29.210Z",
+  "publishedThin": [
+    {
+      "slug": "biryani-yapwani-tanzania",
+      "name": "Biryani ya Pwani",
+      "country": "Tanzania",
+      "reason": "thin_country_unique_zero_blocker",
+      "imageHost": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "boo-stew-uganda",
+      "name": "Boo Stew",
+      "country": "Uganda",
+      "reason": "thin_country_unique_zero_blocker",
+      "imageHost": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "kuku-paka-tanzania",
+      "name": "Kuku Paka",
+      "country": "Tanzania",
+      "reason": "thin_country_unique_zero_blocker",
+      "imageHost": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "bush-meat-stew-gabon",
+      "name": "Bush Meat Stew",
+      "country": "Gabon",
+      "reason": "thin_country_unique_zero_blocker",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "malakwang-uganda",
+      "name": "Malakwang",
+      "country": "Uganda",
+      "reason": "thin_country_unique_zero_blocker",
+      "imageHost": "upload.wikimedia.org"
+    },
+    {
+      "slug": "mchemsho-tanzania",
+      "name": "Mchemsho",
+      "country": "Tanzania",
+      "reason": "thin_country_unique_zero_blocker",
+      "imageHost": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "nsenene-uganda",
+      "name": "Nsenene",
+      "country": "Uganda",
+      "reason": "thin_country_unique_zero_blocker",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "nyama-choma-pwani-tanzania",
+      "name": "Nyama Choma ya Pwani",
+      "country": "Tanzania",
+      "reason": "thin_country_unique_zero_blocker",
+      "imageHost": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "viande-bouchanee-congo",
+      "name": "Viande Bouchanée",
+      "country": "Republic of the Congo",
+      "reason": "thin_country_unique_zero_blocker",
+      "imageHost": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "atanga-et-manioc-gabon",
+      "name": "Atanga et Manioc",
+      "country": "Gabon",
+      "reason": "thin_country_unique_zero_blocker",
+      "imageHost": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "plantain-fritters-gabon",
+      "name": "Plantain Fritters",
+      "country": "Gabon",
+      "reason": "thin_country_unique_zero_blocker",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "bean-and-plantain-stew",
+      "name": "Bean and Plantain Stew",
+      "country": "Republic of the Congo",
+      "reason": "thin_country_unique_zero_blocker",
+      "imageHost": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "wali-wa-nazi-tanzania",
+      "name": "Wali wa Nazi",
+      "country": "Tanzania",
+      "reason": "thin_country_unique_zero_blocker",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "sweet-potatoes-uganda",
+      "name": "Mashed Sweet Potatoes",
+      "country": "Uganda",
+      "reason": "thin_country_unique_zero_blocker",
+      "imageHost": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "mikate-ya-congo-republic-of-the-congo",
+      "name": "Mikate ya Congo",
+      "country": "Republic of the Congo",
+      "reason": "thin_country_unique_zero_blocker",
+      "imageHost": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "kalo-uganda",
+      "name": "Kalo",
+      "country": "Uganda",
+      "reason": "thin_country_unique_zero_blocker",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "posho-uganda",
+      "name": "Posho",
+      "country": "Uganda",
+      "reason": "thin_country_unique_zero_blocker",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "chapati-tanzania",
+      "name": "Chapati",
+      "country": "Tanzania",
+      "reason": "thin_country_unique_zero_blocker",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "wandegeya-street-chicken-uganda",
+      "name": "Wandegeya Street Chicken",
+      "country": "Uganda",
+      "reason": "thin_country_unique_zero_blocker",
+      "imageHost": "upload.wikimedia.org"
+    },
+    {
+      "slug": "dafu-tanzania",
+      "name": "Dafu",
+      "country": "Tanzania",
+      "reason": "thin_country_unique_zero_blocker",
+      "imageHost": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "pumpkin-chapati-uganda",
+      "name": "Pumpkin Chapati",
+      "country": "Uganda",
+      "reason": "thin_country_unique_zero_blocker",
+      "imageHost": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "bean-stew-uganda",
+      "name": "Bean Stew",
+      "country": "Uganda",
+      "reason": "thin_country_unique_zero_blocker",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "banana-beer-uganda",
+      "name": "Banana Beer",
+      "country": "Uganda",
+      "reason": "thin_country_unique_zero_blocker",
+      "imageHost": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "bananes-au-four-gabon",
+      "name": "Bananes au Four",
+      "country": "Gabon",
+      "reason": "thin_country_unique_zero_blocker",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "cassava-groundnut-uganda",
+      "name": "Cassava with Groundnut Paste",
+      "country": "Uganda",
+      "reason": "thin_country_unique_zero_blocker",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "chikwangue-republic-of-the-congo",
+      "name": "Chikwangue",
+      "country": "Republic of the Congo",
+      "reason": "thin_country_unique_zero_blocker",
+      "imageHost": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "luwombo-nsenene-uganda",
+      "name": "Luwombo ya Nsenene",
+      "country": "Uganda",
+      "reason": "thin_country_unique_zero_blocker",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "flan-de-coco-gabon",
+      "name": "Flan de Coco",
+      "country": "Gabon",
+      "reason": "thin_country_unique_zero_blocker",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "fumbwa-gabonese-gabon",
+      "name": "Fumbwa Gabonese Style",
+      "country": "Gabon",
+      "reason": "thin_country_unique_zero_blocker",
+      "imageHost": "encrypted-tbn0.gstatic.com"
+    },
+    {
+      "slug": "groundnut-soup-uganda",
+      "name": "Groundnut Soup",
+      "country": "Uganda",
+      "reason": "thin_country_unique_zero_blocker",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "kabelo-uganda",
+      "name": "Kabelo",
+      "country": "Uganda",
+      "reason": "thin_country_unique_zero_blocker",
+      "imageHost": "upload.wikimedia.org"
+    },
+    {
+      "slug": "katogo-uganda",
+      "name": "Katogo",
+      "country": "Uganda",
+      "reason": "thin_country_unique_zero_blocker",
+      "imageHost": "live.staticflickr.com"
+    },
+    {
+      "slug": "malewa-smoked-bamboo-uganda",
+      "name": "Malewa (Smoked Bamboo Shoots)",
+      "country": "Uganda",
+      "reason": "thin_country_unique_zero_blocker",
+      "imageHost": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "mchuzi-biringani-tanzania",
+      "name": "Mchuzi wa Biringani",
+      "country": "Tanzania",
+      "reason": "thin_country_unique_zero_blocker",
+      "imageHost": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "mishkaki-tanzania",
+      "name": "Mishkaki",
+      "country": "Tanzania",
+      "reason": "thin_country_unique_zero_blocker",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "muchomo-uganda",
+      "name": "Muchomo",
+      "country": "Uganda",
+      "reason": "thin_country_unique_zero_blocker",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "ndizi-nyama-tanzania",
+      "name": "Ndizi Nyama",
+      "country": "Tanzania",
+      "reason": "thin_country_unique_zero_blocker",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "ugandan-milk-liver-uganda",
+      "name": "Ugandan Milk Liver",
+      "country": "Uganda",
+      "reason": "thin_country_unique_zero_blocker",
+      "imageHost": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "uji-tanzania",
+      "name": "Uji",
+      "country": "Tanzania",
+      "reason": "thin_country_unique_zero_blocker",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "zanzibar-pizza-tanzania",
+      "name": "Zanzibar Pizza",
+      "country": "Tanzania",
+      "reason": "thin_country_unique_zero_blocker",
+      "imageHost": "images.unsplash.com"
+    }
+  ],
+  "publishedUnique": [
+    {
+      "slug": "okok-cameroon",
+      "name": "Okok",
+      "country": "Cameroon",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "dambou-nigeria",
+      "name": "Dambou",
+      "country": "Nigeria",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "upload.wikimedia.org"
+    },
+    {
+      "slug": "ingoho-luhya-chicken-kenya",
+      "name": "Ingoho (Luhya Chicken)",
+      "country": "Kenya",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "kapana-namibia",
+      "name": "Kapana",
+      "country": "Namibia",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "upload.wikimedia.org"
+    },
+    {
+      "slug": "lasary-voatabia-madagascar",
+      "name": "Lasary Voatabia",
+      "country": "Madagascar",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "upload.wikimedia.org"
+    },
+    {
+      "slug": "misir-wat-ethiopia",
+      "name": "Misir Wat",
+      "country": "Ethiopia",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "miyan-geda-groundnut-soup-nigeria-north",
+      "name": "Miyan Geda (Groundnut Soup)",
+      "country": "Nigeria",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "upload.wikimedia.org"
+    },
+    {
+      "slug": "niter-kibbeh-horn",
+      "name": "Niter Kibbeh",
+      "country": "Ethiopia",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "kapenta-ne-sadza-zimbabwe",
+      "name": "Kapenta ne Sadza",
+      "country": "Zimbabwe",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "salsa-piri-piri-guineana-equatorial-guinea",
+      "name": "Salsa Piri-Piri Guineana",
+      "country": "Equatorial Guinea",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "galinha-a-zambeziana-mozambique",
+      "name": "Galinha à Zambeziana",
+      "country": "Mozambique",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "smoked-tilapia-east-africa",
+      "name": "Smoked Tilapia",
+      "country": "Kenya",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "kapenta-zambia",
+      "name": "Kapenta",
+      "country": "Zambia",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "swahili-pizza-kenya",
+      "name": "Swahili Pizza",
+      "country": "Kenya",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "yassa-poisson-senegal",
+      "name": "Yassa Poisson",
+      "country": "Senegal",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "atakilt-wat-ethiopia",
+      "name": "Atakilt Wat",
+      "country": "Ethiopia",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "walkie-talkies-chicken-feet-south-africa",
+      "name": "Walkie-Talkies (Chicken Feet & Heads)",
+      "country": "South Africa",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "motoho-lesotho",
+      "name": "Motoho",
+      "country": "Lesotho",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "camarao-grelhado-mozambique",
+      "name": "Camarão Grelhado",
+      "country": "Mozambique",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "foutou-banane-c-te-d-ivoire",
+      "name": "Foutou Banane",
+      "country": "Ivory Coast",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "corn-fufu-cameroon",
+      "name": "Corn Fufu",
+      "country": "Cameroon",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "plantain-chips-gh",
+      "name": "Plantain Chips",
+      "country": "Ghana",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "timatim-salad-ethiopia",
+      "name": "Timatim Salad",
+      "country": "Ethiopia",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "mbatata-sweet-potato-cookies-malawi",
+      "name": "Mbatata (Sweet Potato Cookies)",
+      "country": "Malawi",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "kini-mali",
+      "name": "Kini",
+      "country": "Mali",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "mandasi-malawi",
+      "name": "Mandasi",
+      "country": "Malawi",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "ngoana-lesotho",
+      "name": "Ngoana",
+      "country": "Lesotho",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "sopa-de-pollo-equatorial-guinea",
+      "name": "Sopa de Pollo",
+      "country": "Equatorial Guinea",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "egusi-soup-cameroon",
+      "name": "Egusi Soup",
+      "country": "Cameroon",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "arroz-de-coco-mozambique",
+      "name": "Arroz de Coco",
+      "country": "Mozambique",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "karkade-sudani-sudan",
+      "name": "Karkade Sudani",
+      "country": "Sudan",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "fura-niger",
+      "name": "Fura",
+      "country": "Niger",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "caldo-de-mancarra-guinea-bissau",
+      "name": "Caldo de Mancarra",
+      "country": "Guinea-Bissau",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "oshifima-namibia-pearl-millet",
+      "name": "Oshifima",
+      "country": "Namibia",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "sadza-ne-nyama-zimbabwe",
+      "name": "Sadza ne Nyama",
+      "country": "Zimbabwe",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "upload.wikimedia.org"
+    },
+    {
+      "slug": "dombolo-steamed-south-africa",
+      "name": "Dombolo (Steamed Dumplings)",
+      "country": "South Africa",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "bocado-de-coco-equatorial-guinea",
+      "name": "Bocado de Coco",
+      "country": "Equatorial Guinea",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "ayib-ethiopia",
+      "name": "Ayib",
+      "country": "Ethiopia",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "tuwo-masara-nigeria",
+      "name": "Tuwo Masara",
+      "country": "Nigeria",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "encrypted-tbn0.gstatic.com"
+    },
+    {
+      "slug": "to-burkina-faso",
+      "name": "Tô",
+      "country": "Burkina Faso",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "burkinamedia.com"
+    },
+    {
+      "slug": "bambucha-equatorial-guinea",
+      "name": "Bambucha",
+      "country": "Equatorial Guinea",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "upload.wikimedia.org"
+    },
+    {
+      "slug": "bobolo-cameroon",
+      "name": "Bobolo",
+      "country": "Cameroon",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "githeri-kenya",
+      "name": "Githeri",
+      "country": "Kenya",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "upload.wikimedia.org"
+    },
+    {
+      "slug": "sidvudvu-eswatini",
+      "name": "Sidvudvu",
+      "country": "Eswatini",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "ravitoto-sy-henakisoa-madagascar",
+      "name": "Ravitoto sy Henakisoa",
+      "country": "Madagascar",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "chibwabwa-zambia",
+      "name": "Chibwabwa",
+      "country": "Zambia",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "succotash-equatorial-guinea",
+      "name": "Succotash Equatoguinean",
+      "country": "Equatorial Guinea",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "morogo-amaranth-greens-botswana-sa",
+      "name": "Morogo (Amaranth Greens)",
+      "country": "Botswana",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "ugali-na-samaki",
+      "name": "Ugali na Samaki",
+      "country": "Kenya",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "seswaa-botswana",
+      "name": "Seswaa",
+      "country": "Botswana",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "arroz-doce-sao-tome",
+      "name": "Arroz Doce",
+      "country": "Sao Tome and Principe",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "aseeda-sudan",
+      "name": "Aseeda",
+      "country": "Sudan",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "beyaynetu-ethiopia",
+      "name": "Beyaynetu",
+      "country": "Ethiopia",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "cacana-com-amendoim-mozambique",
+      "name": "Cacana com Amendoim",
+      "country": "Mozambique",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "chakalaka-south-africa",
+      "name": "Chakalaka",
+      "country": "South Africa",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "daraba-car",
+      "name": "Daraba",
+      "country": "Central African Republic",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "feseekh-egypt",
+      "name": "Feseekh",
+      "country": "Egypt",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "upload.wikimedia.org"
+    },
+    {
+      "slug": "firfir-ethiopia",
+      "name": "Firfir",
+      "country": "Ethiopia",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "foutou-de-banane-togo-togo",
+      "name": "Foutou de Banane Togo",
+      "country": "Togo",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "funge-angola",
+      "name": "Funge",
+      "country": "Angola",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "romazava-madagascar",
+      "name": "Romazava",
+      "country": "Madagascar",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "fura-da-nono-nigeria-niger",
+      "name": "Fura da Nono",
+      "country": "Nigeria",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "samp-and-beans-zambia",
+      "name": "Samp and Beans",
+      "country": "Zambia",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "gomen-ethiopia",
+      "name": "Gomen",
+      "country": "Ethiopia",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "guinea-fowl-stew-guinea",
+      "name": "Guinea Fowl Stew",
+      "country": "Guinea",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "upload.wikimedia.org"
+    },
+    {
+      "slug": "impwa-zambia",
+      "name": "Impwa",
+      "country": "Zambia",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "incwancwa-eswatini-fermented",
+      "name": "Incwancwa",
+      "country": "Eswatini",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "kinche-ethiopia",
+      "name": "Kinche",
+      "country": "Ethiopia",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "kitfo-leb-leb-ethiopia",
+      "name": "Kitfo Leb Leb",
+      "country": "Ethiopia",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "kondowole-malawi",
+      "name": "Kondowole",
+      "country": "Malawi",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "kooso-bf",
+      "name": "Kooso (Steamed Millet Balls)",
+      "country": "Burkina Faso",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "kpem-cameroon",
+      "name": "Kpem",
+      "country": "Cameroon",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "maboke-car",
+      "name": "Maboké",
+      "country": "Central African Republic",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "malanga-frita-equatorial-guinea",
+      "name": "Malanga Frita",
+      "country": "Equatorial Guinea",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "matemba-malawi",
+      "name": "Matemba",
+      "country": "Malawi",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "mbanga-soup-cameroon",
+      "name": "Mbanga Soup",
+      "country": "Cameroon",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "mchuzi-wa-samaki-fish-kenya-tanzania",
+      "name": "Mchuzi wa Samaki (Fish in Coconut)",
+      "country": "Kenya",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "moamba-de-galinha-sao-tome",
+      "name": "Moamba de Galinha",
+      "country": "Sao Tome and Principe",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "muriwo-une-dovi-zimbabwe",
+      "name": "Muriwo une Dovi",
+      "country": "Zimbabwe",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "ndiwo-ya-usipa-zambia",
+      "name": "Ndiwo ya Usipa",
+      "country": "Zambia",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "nshima-zambia",
+      "name": "Nshima",
+      "country": "Zambia",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "nsima-malawi",
+      "name": "Nsima",
+      "country": "Malawi",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "poulet-dg-cameroon",
+      "name": "Poulet DG",
+      "country": "Cameroon",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "images.unsplash.com"
+    },
+    {
+      "slug": "sadza-zimbabwe",
+      "name": "Sadza",
+      "country": "Zimbabwe",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "upload.wikimedia.org"
+    },
+    {
+      "slug": "skilpadjies-south-africa",
+      "name": "Skilpadjies",
+      "country": "South Africa",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "thumb.wikimedia.org"
+    },
+    {
+      "slug": "suya-niger-niger",
+      "name": "Suya Niger",
+      "country": "Niger",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "qfctezxqcomhrasrsvjg.supabase.co"
+    },
+    {
+      "slug": "ugba-nigeria",
+      "name": "Ugba",
+      "country": "Nigeria",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "upload.wikimedia.org"
+    },
+    {
+      "slug": "umngqusho-samp-beans-south-africa",
+      "name": "Umngqusho (Samp & Beans)",
+      "country": "South Africa",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "live.staticflickr.com"
+    },
+    {
+      "slug": "umxhanxa-zimbabwe",
+      "name": "Umxhanxa",
+      "country": "Zimbabwe",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "upload.wikimedia.org"
+    },
+    {
+      "slug": "xima-mozambique",
+      "name": "Xima",
+      "country": "Mozambique",
+      "reason": "unique_zero_blocker_african_draft",
+      "imageHost": "encrypted-tbn0.gstatic.com"
+    }
+  ],
+  "skipped": [
+    {
+      "slug": "matooke-groundnut-sauce-uganda",
+      "country": "Uganda",
+      "reason": "same_as_matoke_uganda",
+      "phase": "thin"
+    },
+    {
+      "slug": "agira-aka-firinda-uganda",
+      "country": "Uganda",
+      "reason": "blockers:rights_unconfirmed",
+      "phase": "thin"
+    },
+    {
+      "slug": "bamboo-sauce-uganda",
+      "country": "Uganda",
+      "reason": "blockers:rights_unconfirmed",
+      "phase": "thin"
+    },
+    {
+      "slug": "braised-matooke-or-katogo-meatless-version-uganda",
+      "country": "Uganda",
+      "reason": "blockers:rights_unconfirmed",
+      "phase": "thin"
+    },
+    {
+      "slug": "groundnut-sauce-with-yam-leaves-uganda",
+      "country": "Uganda",
+      "reason": "blockers:rights_unconfirmed",
+      "phase": "thin"
+    },
+    {
+      "slug": "fish-curry-east-africa",
+      "country": "Tanzania",
+      "reason": "same_as_mchuzi_wa_samaki_tanzania",
+      "phase": "thin"
+    },
+    {
+      "slug": "maharage-ya-nazi-tanzania",
+      "country": "Tanzania",
+      "reason": "same_as_coconut_bean_soup_tanzania",
+      "phase": "thin"
+    },
+    {
+      "slug": "maize-with-beans-uganda",
+      "country": "Uganda",
+      "reason": "blockers:rights_unconfirmed",
+      "phase": "thin"
+    },
+    {
+      "slug": "malewa-uganda",
+      "country": "Uganda",
+      "reason": "keep_alias_winner_malewa_smoked_bamboo_uganda",
+      "phase": "thin"
+    },
+    {
+      "slug": "palm-wine-republic-of-the-congo",
+      "country": "Republic of the Congo",
+      "reason": "blockers:ingredients_not_normalised",
+      "phase": "thin"
+    },
+    {
+      "slug": "sour-milk-groundnut-paste-uganda",
+      "country": "Uganda",
+      "reason": "blockers:rights_unconfirmed",
+      "phase": "thin"
+    },
+    {
+      "slug": "palm-wine-gabon",
+      "country": "Gabon",
+      "reason": "blockers:ingredients_not_normalised",
+      "phase": "thin"
+    },
+    {
+      "slug": "poulet-au-nyembwe-gabon-gabon",
+      "country": "Gabon",
+      "reason": "alias_loser",
+      "phase": "thin"
+    },
+    {
+      "slug": "cassava-leaves-uganda",
+      "country": "Uganda",
+      "reason": "blockers:rights_unconfirmed",
+      "phase": "thin"
+    },
+    {
+      "slug": "ugandan-rolex",
+      "country": "Uganda",
+      "reason": "alias_loser",
+      "phase": "thin"
+    },
+    {
+      "slug": "fried-cassava-balls-uganda",
+      "country": "Uganda",
+      "reason": "blockers:rights_unconfirmed",
+      "phase": "thin"
+    },
+    {
+      "slug": "pilau-tanzania",
+      "country": "Tanzania",
+      "reason": "alias_loser",
+      "phase": "thin"
+    },
+    {
+      "slug": "odika-chicken-gabon",
+      "country": "Gabon",
+      "reason": "alias_loser",
+      "phase": "thin"
+    },
+    {
+      "slug": "pan-fried-groundnuts-uganda",
+      "country": "Uganda",
+      "reason": "blockers:rights_unconfirmed",
+      "phase": "thin"
+    },
+    {
+      "slug": "plantain-gabon",
+      "country": "Gabon",
+      "reason": "blockers:ingredients_not_normalised",
+      "phase": "thin"
+    },
+    {
+      "slug": "roast-simsim-in-a-frying-pan-uganda",
+      "country": "Uganda",
+      "reason": "blockers:rights_unconfirmed,ingredients_not_normalised,missing_steps",
+      "phase": "thin"
+    },
+    {
+      "slug": "cassava-leaf-stew-central-africa",
+      "country": "Republic of the Congo",
+      "reason": "same_as_saka_saka_congo",
+      "phase": "thin"
+    },
+    {
+      "slug": "obushera-uganda",
+      "country": "Uganda",
+      "reason": "same_as_bushera_uganda",
+      "phase": "thin"
+    },
+    {
+      "slug": "saka-saka-ya-congo",
+      "country": "Republic of the Congo",
+      "reason": "same_as_saka_saka_congo",
+      "phase": "thin"
+    },
+    {
+      "slug": "poulet-nyembwe-gabon",
+      "country": "Gabon",
+      "reason": "alias_loser",
+      "phase": "thin"
+    },
+    {
+      "slug": "boiled-groundnuts-in-their-pods-uganda",
+      "country": "Uganda",
+      "reason": "blockers:rights_unconfirmed,ingredients_not_normalised",
+      "phase": "thin"
+    },
+    {
+      "slug": "cowpea-leaves-in-groundnut-uganda",
+      "country": "Uganda",
+      "reason": "blockers:rights_unconfirmed",
+      "phase": "thin"
+    },
+    {
+      "slug": "dressed-chicken-luwombo-uganda",
+      "country": "Uganda",
+      "reason": "blockers:rights_unconfirmed",
+      "phase": "thin"
+    },
+    {
+      "slug": "eboo-boo-uganda",
+      "country": "Uganda",
+      "reason": "blockers:rights_unconfirmed",
+      "phase": "thin"
+    },
+    {
+      "slug": "fried-grasshoppers-uganda",
+      "country": "Uganda",
+      "reason": "blockers:rights_unconfirmed,ingredients_not_normalised",
+      "phase": "thin"
+    },
+    {
+      "slug": "fried-maize-uganda",
+      "country": "Uganda",
+      "reason": "blockers:rights_unconfirmed",
+      "phase": "thin"
+    },
+    {
+      "slug": "gabonese-nyembwe-chicken",
+      "country": "Gabon",
+      "reason": "blockers:non_african_pending_d1",
+      "phase": "thin"
+    },
+    {
+      "slug": "luwombo-steamed-uganda",
+      "country": "Uganda",
+      "reason": "same_as_luwombo_uganda",
+      "phase": "thin"
+    },
+    {
+      "slug": "jobyo-in-simsim-uganda",
+      "country": "Uganda",
+      "reason": "blockers:rights_unconfirmed,ingredients_not_normalised",
+      "phase": "thin"
+    },
+    {
+      "slug": "manioc-gabon",
+      "country": "Gabon",
+      "reason": "blockers:ingredients_not_normalised",
+      "phase": "thin"
+    },
+    {
+      "slug": "matoke-ugandan-banana-stew",
+      "country": "Uganda",
+      "reason": "blockers:non_african_pending_d1",
+      "phase": "thin"
+    },
+    {
+      "slug": "simsim-balls-uganda",
+      "country": "Uganda",
+      "reason": "blockers:rights_unconfirmed",
+      "phase": "thin"
+    },
+    {
+      "slug": "omugoyo-uganda",
+      "country": "Uganda",
+      "reason": "blockers:rights_unconfirmed",
+      "phase": "thin"
+    },
+    {
+      "slug": "pweza-wa-nazi-tanzania",
+      "country": "Tanzania",
+      "reason": "same_as_published_pweza_octopus_zanzibar",
+      "phase": "thin"
+    },
+    {
+      "slug": "smoked-fish-saka-saka-congo",
+      "country": "Republic of the Congo",
+      "reason": "saka_saka_already_uses_smoked_fish",
+      "phase": "thin"
+    },
+    {
+      "slug": "steamed-matooke-uganda",
+      "country": "Uganda",
+      "reason": "blockers:rights_unconfirmed",
+      "phase": "thin"
+    },
+    {
+      "slug": "urojo-zanzibar-mix-tanzania",
+      "country": "Tanzania",
+      "reason": "same_as_published_urojo",
+      "phase": "thin"
+    },
+    {
+      "slug": "wali-na-maharage-ya-nazi",
+      "country": "Tanzania",
+      "reason": "combo_of_wali_and_maharage",
+      "phase": "thin"
+    },
+    {
+      "slug": "white-ants-uganda",
+      "country": "Uganda",
+      "reason": "blockers:rights_unconfirmed,ingredients_not_normalised",
+      "phase": "thin"
+    },
+    {
+      "slug": "ifisashi-peanut-greens-zambia",
+      "country": "Zambia",
+      "reason": "same_as_ifisashi_zambia",
+      "phase": "unique"
+    },
+    {
+      "slug": "achu-soup-cameroon",
+      "country": "Cameroon",
+      "reason": "same_as_achu_yellow_soup_cameroon",
+      "phase": "unique"
+    },
+    {
+      "slug": "isombe-rwanda-drc",
+      "country": "Rwanda",
+      "reason": "same_as_isombe_rwanda",
+      "phase": "unique"
+    },
+    {
+      "slug": "laoka-madagascar",
+      "country": "Madagascar",
+      "reason": "generic_accompaniment_category",
+      "phase": "unique"
+    },
+    {
+      "slug": "muriwo-unedovi-zimbabwe",
+      "country": "Zimbabwe",
+      "reason": "keep_muriwo_une_dovi_zimbabwe",
+      "phase": "unique"
+    },
+    {
+      "slug": "kaimati-mahamri-breakfast-kenya-tanzania",
+      "country": "Kenya",
+      "reason": "same_as_mahamri_kenya",
+      "phase": "unique"
+    },
+    {
+      "slug": "pepesup-equatorial-guinea",
+      "country": "Equatorial Guinea",
+      "reason": "same_as_pepesoup_carne_eq_guinea",
+      "phase": "unique"
+    },
+    {
+      "slug": "koki-cameroon",
+      "country": "Cameroon",
+      "reason": "same_as_koki_black_eyed_pea_pudding_cameroon",
+      "phase": "unique"
+    },
+    {
+      "slug": "chere-gambia",
+      "country": "Gambia",
+      "reason": "same_as_chereh_gambia",
+      "phase": "unique"
+    },
+    {
+      "slug": "xima-mozambique-staple",
+      "country": "Mozambique",
+      "reason": "keep_xima_mozambique",
+      "phase": "unique"
+    },
+    {
+      "slug": "masa-waina-nigeria-north",
+      "country": "Nigeria",
+      "reason": "same_as_masa_nigeria",
+      "phase": "unique"
+    },
+    {
+      "slug": "ndiwo-ya-khwanya-malawi",
+      "country": "Malawi",
+      "reason": "same_as_ntedza_ndi_khwanya_malawi",
+      "phase": "unique"
+    },
+    {
+      "slug": "matapa-mozambique",
+      "country": "Mozambique",
+      "reason": "same_as_matata_mozambique",
+      "phase": "unique"
+    },
+    {
+      "slug": "zrig-bidhan-mauritania",
+      "country": "Mauritania",
+      "reason": "same_as_zrig_mauritania",
+      "phase": "unique"
+    },
+    {
+      "slug": "bitterleaf-soup-cameroon",
+      "country": "Cameroon",
+      "reason": "same_as_ndole_cameroon",
+      "phase": "unique"
+    },
+    {
+      "slug": "chimodho-zimbabwe",
+      "country": "Zimbabwe",
+      "reason": "same_as_chimodzi_zimbabwe",
+      "phase": "unique"
+    },
+    {
+      "slug": "spinach-stew-car",
+      "country": "Central African Republic",
+      "reason": "generic_spinach_stew",
+      "phase": "unique"
+    },
+    {
+      "slug": "banku-gh",
+      "country": "Ghana",
+      "reason": "same_as_banku_ghana",
+      "phase": "unique"
+    },
+    {
+      "slug": "chambo-ya-kuuka-malawi",
+      "country": "Malawi",
+      "reason": "same_as_chambo_malawi",
+      "phase": "unique"
+    },
+    {
+      "slug": "dholl-puri-cari-gros-pois-mauritius",
+      "country": "Mauritius",
+      "reason": "same_as_dholl_puri_mauritius",
+      "phase": "unique"
+    },
+    {
+      "slug": "dovi-zimbabwe",
+      "country": "Zimbabwe",
+      "reason": "same_as_dovi_zimbabwe_peanut_stew",
+      "phase": "unique"
+    },
+    {
+      "slug": "eru-afang-soup-nigeria-cameroon",
+      "country": "Nigeria",
+      "reason": "same_as_afang_soup_nigeria",
+      "phase": "unique"
+    },
+    {
+      "slug": "firfir-chechebsa-ethiopia-eritrea",
+      "country": "Ethiopia",
+      "reason": "same_as_firfir_ethiopia",
+      "phase": "unique"
+    },
+    {
+      "slug": "ladob-sweet-seychelles",
+      "country": "Seychelles",
+      "reason": "same_as_ladob_seychelles",
+      "phase": "unique"
+    },
+    {
+      "slug": "mahshi-cromb-egypt",
+      "country": "Egypt",
+      "reason": "same_as_mahshi_cromb_cairo_egypt",
+      "phase": "unique"
+    },
+    {
+      "slug": "millet-porridge-horn-africa",
+      "country": "Ethiopia",
+      "reason": "generic_porridge_already_covered_by_gaat_genfo",
+      "phase": "unique"
+    },
+    {
+      "slug": "miyan-kuka-nigeria",
+      "country": "Nigeria",
+      "reason": "same_as_miyan_kuka_baobab_soup_nigeria",
+      "phase": "unique"
+    },
+    {
+      "slug": "moimoi-pap-ng",
+      "country": "Nigeria",
+      "reason": "same_as_moi_moi_nigeria",
+      "phase": "unique"
+    },
+    {
+      "slug": "mopane-worms-zimbabwe",
+      "country": "Zimbabwe",
+      "reason": "same_as_madora_zimbabwe",
+      "phase": "unique"
+    },
+    {
+      "slug": "ofe-oha-nigeria",
+      "country": "Nigeria",
+      "reason": "same_as_ofe_oha_leaf_soup_nigeria",
+      "phase": "unique"
+    },
+    {
+      "slug": "rfalfouza-morocco",
+      "country": "Morocco",
+      "reason": "same_as_rfalfouza_almond_orange_cake_morocco",
+      "phase": "unique"
+    },
+    {
+      "slug": "thiakry-degue-senegal",
+      "country": "Senegal",
+      "reason": "same_as_thiakry_senegal",
+      "phase": "unique"
+    },
+    {
+      "slug": "t-burkina-faso",
+      "country": "Burkina Faso",
+      "reason": "keep_to_burkina_faso",
+      "phase": "unique"
+    },
+    {
+      "slug": "tibs-ethiopia",
+      "country": "Ethiopia",
+      "reason": "same_as_tibs_sizzling_ethiopian",
+      "phase": "unique"
+    },
+    {
+      "slug": "vetkoek-mince-south-africa",
+      "country": "South Africa",
+      "reason": "same_as_vetkoek_south_africa",
+      "phase": "unique"
+    }
+  ],
+  "errors": [],
+  "finishedAt": "2026-12-18T20:26:12.647Z",
+  "counts": {
+    "publishedThin": 40,
+    "publishedUnique": 90,
+    "skipped": 79,
+    "errors": 0
+  },
+  "thinByCountry": {
+    "Tanzania": 12,
+    "Uganda": 18,
+    "Gabon": 6,
+    "Republic of the Congo": 4
+  },
+  "uniqueByCountry": {
+    "Cameroon": 7,
+    "Nigeria": 5,
+    "Kenya": 6,
+    "Namibia": 2,
+    "Madagascar": 3,
+    "Ethiopia": 10,
+    "Zimbabwe": 5,
+    "Equatorial Guinea": 6,
+    "Mozambique": 5,
+    "Zambia": 6,
+    "Senegal": 1,
+    "South Africa": 5,
+    "Lesotho": 2,
+    "Ivory Coast": 1,
+    "Ghana": 1,
+    "Malawi": 5,
+    "Mali": 1,
+    "Sudan": 2,
+    "Niger": 2,
+    "Guinea-Bissau": 1,
+    "Burkina Faso": 2,
+    "Eswatini": 2,
+    "Botswana": 2,
+    "Sao Tome and Principe": 2,
+    "Central African Republic": 2,
+    "Egypt": 1,
+    "Togo": 1,
+    "Angola": 1,
+    "Guinea": 1
+  }
+}

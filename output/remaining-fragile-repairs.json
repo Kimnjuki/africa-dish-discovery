@@ -1,0 +1,56 @@
+[
+  {
+    "slug": "mokopu-salad-lesotho",
+    "source": "File:Mashedpumpkin.jpg",
+    "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/mokopu-salad-lesotho.jpg",
+    "db": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/mokopu-salad-lesotho.jpg",
+    "http": 200,
+    "type": "image/jpeg",
+    "bytes": 474857
+  },
+  {
+    "slug": "boulou",
+    "source": "File:Tunisian Assida 2018 1.jpg",
+    "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/boulou.jpg",
+    "db": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/boulou.jpg",
+    "http": 200,
+    "type": "image/jpeg",
+    "bytes": 194653
+  },
+  {
+    "slug": "mofo-gasy-madagascar",
+    "source": "File:Mofo mokary.jpg",
+    "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/mofo-gasy-madagascar.jpg",
+    "db": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/mofo-gasy-madagascar.jpg",
+    "http": 200,
+    "type": "image/jpeg",
+    "bytes": 400703
+  },
+  {
+    "slug": "egyptian-spinach-stew",
+    "source": "File:Spinach-Chickpea Curry (3117324894).jpg",
+    "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/egyptian-spinach-stew.jpg",
+    "db": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/egyptian-spinach-stew.jpg",
+    "http": 200,
+    "type": "image/jpeg",
+    "bytes": 291565
+  },
+  {
+    "slug": "egyptian-goulash-sweet",
+    "source": "File:Saray Sarma.jpg",
+    "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/egyptian-goulash-sweet.jpg",
+    "db": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/egyptian-goulash-sweet.jpg",
+    "http": 200,
+    "type": "image/jpeg",
+    "bytes": 624776
+  },
+  {
+    "slug": "djenkoum-benin",
+    "source": "File:Plat de Djenkoumé.jpg",
+    "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/djenkoum-benin.jpg",
+    "db": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/djenkoum-benin.jpg",
+    "http": 200,
+    "type": "image/jpeg",
+    "bytes": 657889
+  }
+]

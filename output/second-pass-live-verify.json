@@ -1,0 +1,233 @@
+{
+  "published": 1304,
+  "countries": 54,
+  "gabon": 14,
+  "congo": 14,
+  "tanzania": 22,
+  "uganda": 29,
+  "capeVerde": 12,
+  "watched": {
+    "chipsi-mayai-tanzanian-omelette": {
+      "name": "Chipsi Mayai",
+      "country": "Tanzania",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/chipsi-mayai-tanzanian-omelette.jpg"
+    },
+    "ndizi-nyama-tanzania": {
+      "name": "Ndizi Nyama",
+      "country": "Tanzania",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/ndizi-nyama-tanzania.jpg"
+    },
+    "luwombo-uganda": {
+      "name": "Luwombo",
+      "country": "Uganda",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/luwombo-uganda.jpg"
+    },
+    "feuilles-de-manioc-gabon-gabon": {
+      "name": "Feuilles de Manioc Gabon",
+      "country": "Gabon",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/feuilles-de-manioc-gabon-gabon.jpg"
+    },
+    "kuku-paka-tanzania": {
+      "name": "Kuku Paka",
+      "country": "Tanzania",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/kuku-paka-tanzania.jpg"
+    },
+    "nsenene-uganda": {
+      "name": "Nsenene",
+      "country": "Uganda",
+      "image_url": "https://images.unsplash.com/photo-1485921325833-c519f76c4927?w=800&q=80&auto=format"
+    },
+    "uji-tanzania": {
+      "name": "Uji",
+      "country": "Tanzania",
+      "image_url": "https://images.unsplash.com/photo-1576577445504-6af96477db52?w=800&q=80&auto=format&fit=crop"
+    },
+    "delele-zambia": {
+      "name": "Delele",
+      "country": "Zambia",
+      "image_url": "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=800&q=80&sig=48"
+    },
+    "koko-ya-setswana-botswana": {
+      "name": "Koko ya Setswana",
+      "country": "Botswana",
+      "image_url": "https://images.unsplash.com/photo-1593504049359-74330189a345?auto=format&fit=crop&w=800&q=80&sig=110"
+    },
+    "plantain-fritters-gabon": {
+      "name": "Plantain Fritters",
+      "country": "Gabon",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/plantain-fritters-gabon.jpg"
+    },
+    "muchomo-uganda": {
+      "name": "Muchomo",
+      "country": "Uganda",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/muchomo-uganda.jpg"
+    },
+    "posho-uganda": {
+      "name": "Posho",
+      "country": "Uganda",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/posho-uganda.jpg"
+    },
+    "bush-meat-stew-gabon": {
+      "name": "Bush Meat Stew",
+      "country": "Gabon",
+      "image_url": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=800&q=80&auto=format&fit=crop"
+    },
+    "viande-bouchanee-congo": {
+      "name": "Viande Bouchanée",
+      "country": "Republic of the Congo",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/viande-bouchanee-congo.jpg"
+    },
+    "mikate-ya-congo-republic-of-the-congo": {
+      "name": "Mikate ya Congo",
+      "country": "Republic of the Congo",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/mikate-ya-congo-republic-of-the-congo.jpg"
+    }
+  },
+  "reportMismatches": [
+    {
+      "slug": "nsenene-uganda",
+      "expected": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/nsenene-uganda.jpg",
+      "live": "https://images.unsplash.com/photo-1485921325833-c519f76c4927?w=800&q=80&auto=format",
+      "title": "File:Nsenene Totem of Buganda.jpg"
+    },
+    {
+      "slug": "uji-tanzania",
+      "expected": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/uji-tanzania.jpg",
+      "live": "https://images.unsplash.com/photo-1576577445504-6af96477db52?w=800&q=80&auto=format&fit=crop",
+      "title": "File:Byodoin Phoenix Hall Uji 2009.jpg"
+    },
+    {
+      "slug": "delele-zambia",
+      "expected": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/delele-zambia.jpg",
+      "live": "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=800&q=80&sig=48",
+      "title": "File:Okra plant called Delele in North region(Kalanga language).jpg"
+    },
+    {
+      "slug": "koko-ya-setswana-botswana",
+      "expected": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/koko-ya-setswana-botswana.jpg",
+      "live": "https://images.unsplash.com/photo-1593504049359-74330189a345?auto=format&fit=crop&w=800&q=80&sig=110",
+      "title": "File:Koko ya setswana(Setswana chicken breed meat).jpg"
+    }
+  ],
+  "downloaded": [
+    {
+      "slug": "bean-stew-uganda",
+      "ok": true,
+      "bytes": 151326,
+      "path": "C:\\Users\\Administrator\\Downloads\\africa-dish-discovery-main\\tmp\\repair-thumbs\\bean-stew-uganda.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/bean-stew-uganda.jpg"
+    },
+    {
+      "slug": "chipsi-mayai-tanzanian-omelette",
+      "ok": true,
+      "bytes": 281941,
+      "path": "C:\\Users\\Administrator\\Downloads\\africa-dish-discovery-main\\tmp\\repair-thumbs\\chipsi-mayai-tanzanian-omelette.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/chipsi-mayai-tanzanian-omelette.jpg"
+    },
+    {
+      "slug": "chapati-tanzania",
+      "ok": true,
+      "bytes": 783036,
+      "path": "C:\\Users\\Administrator\\Downloads\\africa-dish-discovery-main\\tmp\\repair-thumbs\\chapati-tanzania.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/chapati-tanzania.jpg"
+    },
+    {
+      "slug": "feuilles-de-manioc-gabon-gabon",
+      "ok": true,
+      "bytes": 130741,
+      "path": "C:\\Users\\Administrator\\Downloads\\africa-dish-discovery-main\\tmp\\repair-thumbs\\feuilles-de-manioc-gabon-gabon.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/feuilles-de-manioc-gabon-gabon.jpg"
+    },
+    {
+      "slug": "groundnut-soup-uganda",
+      "ok": true,
+      "bytes": 278428,
+      "path": "C:\\Users\\Administrator\\Downloads\\africa-dish-discovery-main\\tmp\\repair-thumbs\\groundnut-soup-uganda.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/groundnut-soup-uganda.jpg"
+    },
+    {
+      "slug": "kalo-uganda",
+      "ok": true,
+      "bytes": 472986,
+      "path": "C:\\Users\\Administrator\\Downloads\\africa-dish-discovery-main\\tmp\\repair-thumbs\\kalo-uganda.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/kalo-uganda.jpg"
+    },
+    {
+      "slug": "luwombo-uganda",
+      "ok": true,
+      "bytes": 2065963,
+      "path": "C:\\Users\\Administrator\\Downloads\\africa-dish-discovery-main\\tmp\\repair-thumbs\\luwombo-uganda.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/luwombo-uganda.jpg"
+    },
+    {
+      "slug": "muchomo-uganda",
+      "ok": true,
+      "bytes": 346856,
+      "path": "C:\\Users\\Administrator\\Downloads\\africa-dish-discovery-main\\tmp\\repair-thumbs\\muchomo-uganda.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/muchomo-uganda.jpg"
+    },
+    {
+      "slug": "ndizi-nyama-tanzania",
+      "ok": true,
+      "bytes": 617953,
+      "path": "C:\\Users\\Administrator\\Downloads\\africa-dish-discovery-main\\tmp\\repair-thumbs\\ndizi-nyama-tanzania.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/ndizi-nyama-tanzania.jpg"
+    },
+    {
+      "slug": "plantain-fritters-gabon",
+      "ok": true,
+      "bytes": 287876,
+      "path": "C:\\Users\\Administrator\\Downloads\\africa-dish-discovery-main\\tmp\\repair-thumbs\\plantain-fritters-gabon.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/plantain-fritters-gabon.jpg"
+    },
+    {
+      "slug": "posho-uganda",
+      "ok": true,
+      "bytes": 741215,
+      "path": "C:\\Users\\Administrator\\Downloads\\africa-dish-discovery-main\\tmp\\repair-thumbs\\posho-uganda.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/posho-uganda.jpg"
+    },
+    {
+      "slug": "mishkaki-tanzania",
+      "ok": true,
+      "bytes": 306910,
+      "path": "C:\\Users\\Administrator\\Downloads\\africa-dish-discovery-main\\tmp\\repair-thumbs\\mishkaki-tanzania.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/mishkaki-tanzania.jpg"
+    },
+    {
+      "slug": "nsenene-uganda",
+      "ok": true,
+      "bytes": 203982,
+      "path": "C:\\Users\\Administrator\\Downloads\\africa-dish-discovery-main\\tmp\\repair-thumbs\\nsenene-uganda.jpg",
+      "url": "https://images.unsplash.com/photo-1485921325833-c519f76c4927?w=800&q=80&auto=format"
+    },
+    {
+      "slug": "uji-tanzania",
+      "ok": true,
+      "bytes": 98166,
+      "path": "C:\\Users\\Administrator\\Downloads\\africa-dish-discovery-main\\tmp\\repair-thumbs\\uji-tanzania.jpg",
+      "url": "https://images.unsplash.com/photo-1576577445504-6af96477db52?w=800&q=80&auto=format&fit=crop"
+    },
+    {
+      "slug": "kuku-paka-tanzania",
+      "ok": true,
+      "bytes": 369936,
+      "path": "C:\\Users\\Administrator\\Downloads\\africa-dish-discovery-main\\tmp\\repair-thumbs\\kuku-paka-tanzania.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/kuku-paka-tanzania.jpg"
+    },
+    {
+      "slug": "bush-meat-stew-gabon",
+      "ok": true,
+      "bytes": 113712,
+      "path": "C:\\Users\\Administrator\\Downloads\\africa-dish-discovery-main\\tmp\\repair-thumbs\\bush-meat-stew-gabon.jpg",
+      "url": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=800&q=80&auto=format&fit=crop"
+    },
+    {
+      "slug": "viande-bouchanee-congo",
+      "ok": true,
+      "bytes": 126872,
+      "path": "C:\\Users\\Administrator\\Downloads\\africa-dish-discovery-main\\tmp\\repair-thumbs\\viande-bouchanee-congo.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/viande-bouchanee-congo.jpg"
+    }
+  ]
+}

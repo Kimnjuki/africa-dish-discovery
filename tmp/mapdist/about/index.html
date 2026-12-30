@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="google-site-verification" content="dPmFX7u2osDHkceM9ocHpcC81UT8aIxl9vQ-KeBgoMY" />
+    <meta name="msvalidate.01" content="0B8B1512C564440D65647936958B2322" />
+    
+    <!-- PWA Meta Tags -->
+    <meta name="theme-color" content="#D97706" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="LadhaQuest" />
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" href="/pwa-192x192.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    
+    <!-- Primary Meta Tags -->
+    <title>About LadhaQuest | Our Mission</title>
+    <meta name="description" content="LadhaQuest shares authentic African recipes, local ingredient names, and culinary heritage so home cooks and diaspora kitchens can cook with context." />
+    <meta name="author" content="LadhaQuest" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <!-- Use https://…__LQ_PATH__ so Vite does not rewrite a bare __LQ_CANONICAL__
+         token into the homepage URL during build. nginx sub_filters this. -->
+    <link rel="canonical" href="https://www.ladhaquest.com/about" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:title" content="About LadhaQuest | Our Mission" />
+    <meta property="og:description" content="LadhaQuest shares authentic African recipes, local ingredient names, and culinary heritage so home cooks and diaspora kitchens can cook with context." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.ladhaquest.com/about" />
+    <meta property="og:image" content="https://www.ladhaquest.com/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:site_name" content="LadhaQuest" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="About LadhaQuest | Our Mission" />
+    <meta name="twitter:description" content="LadhaQuest shares authentic African recipes, local ingredient names, and culinary heritage so home cooks and diaspora kitchens can cook with context." />
+    <meta name="twitter:image" content="https://www.ladhaquest.com/og-image.jpg" />
+
+    <!-- JSON-LD Structured Data for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://www.ladhaquest.com/#website",
+          "name": "LadhaQuest",
+          "url": "https://www.ladhaquest.com/",
+          "description": "Africa-first cooking platform with published recipes from all 54 countries, local substitutions, and meal planning.",
+          "publisher": { "@id": "https://www.ladhaquest.com/#organization" },
+          "inLanguage": "en",
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": {
+              "@type": "EntryPoint",
+              "urlTemplate": "https://www.ladhaquest.com/recipe-index?q={search_term_string}"
+            },
+            "query-input": "required name=search_term_string"
+          }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://www.ladhaquest.com/#organization",
+          "name": "LadhaQuest",
+          "alternateName": "Ladha Quest",
+          "url": "https://www.ladhaquest.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://www.ladhaquest.com/pwa-512x512.png"
+          },
+          "description": "The verified atlas of African food: true names, true stories, recipes that work where you live.",
+          "email": "hello@ladhaquest.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Nairobi",
+            "addressCountry": "KE"
+          },
+          "areaServed": "Worldwide",
+          "sameAs": [
+            "https://www.ladhaquest.com/about",
+            "https://www.ladhaquest.com/press"
+          ]
+        },
+        {
+          "@type": "ItemList",
+          "name": "Featured African recipes on LadhaQuest",
+          "itemListOrder": "https://schema.org/ItemListOrderAscending",
+          "numberOfItems": 12,
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "url": "https://www.ladhaquest.com/recipe/egusi-soup-nigeria", "name": "Egusi Soup" },
+            { "@type": "ListItem", "position": 2, "url": "https://www.ladhaquest.com/recipe/doro-wat-ethiopia", "name": "Doro Wat" },
+            { "@type": "ListItem", "position": 3, "url": "https://www.ladhaquest.com/recipe/injera", "name": "Ethiopian Injera" },
+            { "@type": "ListItem", "position": 4, "url": "https://www.ladhaquest.com/recipe/bobotie", "name": "Bobotie" },
+            { "@type": "ListItem", "position": 5, "url": "https://www.ladhaquest.com/recipe/banku-and-tilapia-ghana", "name": "Banku and Tilapia" },
+            { "@type": "ListItem", "position": 6, "url": "https://www.ladhaquest.com/recipe/chicken-yassa-senegal", "name": "Chicken Yassa" },
+            { "@type": "ListItem", "position": 7, "url": "https://www.ladhaquest.com/recipe/koshari", "name": "Egyptian Koshari" },
+            { "@type": "ListItem", "position": 8, "url": "https://www.ladhaquest.com/recipe/bunny-chow", "name": "Bunny Chow" },
+            { "@type": "ListItem", "position": 9, "url": "https://www.ladhaquest.com/recipe/couscous-morocco", "name": "Couscous" },
+            { "@type": "ListItem", "position": 10, "url": "https://www.ladhaquest.com/recipe/beef-stew-ugali-kenya", "name": "Beef Stew with Ugali" },
+            { "@type": "ListItem", "position": 11, "url": "https://www.ladhaquest.com/recipe/jollof-rice-nigeria", "name": "Jollof Rice" },
+            { "@type": "ListItem", "position": 12, "url": "https://www.ladhaquest.com/recipe/suya", "name": "Suya" }
+          ]
+        }
+      ]
+    }
+    </script>
+    <style>
+      /* Crawlable shell only — replaced when the React app mounts */
+      #seo-shell { font-family: Georgia, "Times New Roman", serif; max-width: 48rem; margin: 0 auto; padding: 1.5rem; line-height: 1.5; color: #1a1a1a; }
+      #seo-shell nav ul, #seo-shell ul { padding-left: 1.25rem; }
+      #seo-shell a { color: #9a3412; }
+    </style>
+    <!-- Google AdSense site verification / Auto ads client -->
+    <script
+      async
+      src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1213461321881454"
+      crossorigin="anonymous"
+    ></script>
+    <script type="module" crossorigin src="/assets/index-Dc7y6mSL.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/vendor-query-CF91tHpO.js">
+    <link rel="modulepreload" crossorigin href="/assets/vendor-react-LKRnKEQa.js">
+    <link rel="modulepreload" crossorigin href="/assets/vendor-supabase-D8WM_oo2.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-DYhTCzXz.css">
+  <link rel="manifest" href="/manifest.webmanifest"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"About LadhaQuest","description":"LadhaQuest shares authentic African recipes, local ingredient names, and culinary heritage so home cooks and diaspora kitchens can cook with context.","url":"https://www.ladhaquest.com/about","dateModified":"2026-12-29","isPartOf":{"@type":"WebSite","name":"LadhaQuest","url":"https://www.ladhaquest.com"}}</script>
+</head>
+
+  <body>
+    <div id="root">
+      <!--
+        Critical for non-JS / limited-JS crawlers (Screaming Frog HTML crawl, etc.):
+        H1 + copy + real <a> outlinks must exist in the initial HTML shell.
+        React replaces this tree on mount.
+      -->
+      <div id="seo-shell">
+        <header>
+          <p><a href="/">LadhaQuest</a> — Africa-first recipes</p>
+          <nav aria-label="Primary">
+            <ul>
+              <li><a href="/recipe-index">Recipe index</a></li>
+              <li><a href="/recipes">Browse recipes</a></li>
+              <li><a href="/countries">Recipes by country</a></li>
+              <li><a href="/continents">African regions</a></li>
+              <li><a href="/atlas">Dish atlas</a></li>
+              <li><a href="/best">Best African dishes</a></li>
+              <li><a href="/cite">Cite LadhaQuest</a></li>
+              <li><a href="/cuisine-map">Cuisine map</a></li>
+              <li><a href="/meals">Meals</a></li>
+              <li><a href="/blog">Food blog</a></li>
+              <li><a href="/collections">Seasonal collections</a></li>
+              <li><a href="/fuel-saving-cooking">Fuel-saving cooking</a></li>
+              <li><a href="/guides">Cooking guides</a></li>
+              <li><a href="/tanzanian-recipes">Tanzanian recipes</a></li>
+              <li><a href="/zambian-recipes">Zambian recipes</a></li>
+              <li><a href="/east-african-recipes">East African recipes</a></li>
+              <li><a href="/central-african-recipes">Central African recipes</a></li>
+              <li><a href="/sahel-recipes">Sahel recipes</a></li>
+              <li><a href="/north-african-recipes">North African recipes</a></li>
+              <li><a href="/african-breakfast-recipes">African breakfast recipes</a></li>
+              <li><a href="/african-street-food">African street food</a></li>
+              <li><a href="/african-drinks">African drinks</a></li>
+              <li><a href="/academy">Cooking Academy</a></li>
+              <li><a href="/cooking-companion">Cooking companion</a></li>
+              <li><a href="/about">About</a></li>
+              <li><a href="/contact">Contact</a></li>
+            </ul>
+          </nav>
+        </header>
+
+        <main>
+          <h1>About LadhaQuest — Mission &amp; Story</h1>
+          <p>LadhaQuest exists to make authentic African recipes accessible worldwide without stripping away local names, techniques, or cultural context. We document dishes the way they are cooked at home — from Nigerian party jollof to Malagasy bonbon coco — and help cooks adapt ingredients to what their markets actually sell.</p>
+          <h2>What we build</h2>
+<p>The platform combines a growing African recipe catalog with pantry intelligence, meal planning, offline packs, and an encyclopedia of dishes. We prioritize native dish names, country attribution, and practical method text. Where content is incomplete or rights-restricted, we noindex or rewrite it rather than pretend it is finished.</p>
+<p>Our goal is not just more recipes. It is better cooking outcomes for African food: clearer methods, safer fermented dishes, island and mainland coverage, and tools that work on mobile-first connections.</p>
+<ul><li><a href="/recipes">Start cooking</a></li><li><a href="/atlas">Food atlas</a></li><li><a href="/contact">Contact the team</a></li></ul>
+<h2>Who builds LadhaQuest</h2>
+<p>LadhaQuest is an independent recipe discovery project focused on African cuisines, pantry intelligence, and cultural cooking stories. It is built and operated from Nairobi, Kenya by a small team; we expand contributors carefully as quality standards allow.</p>
+<p>Contact <!--email_off-->hello@ladhaquest.com<!--/email_off--> for partnerships or product questions. Press details live on the press kit. Corrections and cultural accuracy notes are welcome via the corrections page or contact form. Privacy requests go to <!--email_off-->privacy@ladhaquest.com<!--/email_off-->.</p>
+<ul><li><a href="/press">Press kit</a></li><li><a href="/corrections">Corrections</a></li><li><a href="/privacy-policy">Privacy Policy</a></li><li><a href="/cookies">Cookie Policy</a></li></ul>
+<h2>Who LadhaQuest is for</h2>
+<p>Home cooks learning African cuisine for the first time, diaspora families preserving taste memory, creators documenting regional food, and travelers who want accurate recipes after a trip. Whether you need Liberian jollof, Cape Verdean cachupa, or Ethiopian injera, LadhaQuest is built to guide the cook step by step.</p>
+<p>We also support cooks who already know the dish but need a reliable checklist — timings, servings, substitutions, and related recipes from the same country or region — so weeknight cooking stays practical.</p>
+
+          <h2>Explore LadhaQuest</h2>
+          <ul>
+            <li><a href="/recipe-index">Recipe index</a></li>
+            <li><a href="/recipes">Browse recipes</a></li>
+            <li><a href="/countries">Recipes by country</a></li>
+            <li><a href="/collections">Seasonal collections</a></li>
+            <li><a href="/fuel-saving-cooking">Fuel-saving cooking</a></li>
+            <li><a href="/blog">Food blog</a></li>
+            <li><a href="/guides">Cooking guides</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/contact">Contact</a></li>
+            <li><a href="/privacy-policy">Privacy Policy</a></li>
+            <li><a href="/cookies">Cookie Policy</a></li>
+            <li><a href="/terms-of-service">Terms of Service</a></li>
+          </ul>
+        </main>
+
+        <footer>
+          <p>
+            <a href="/privacy-policy">Privacy Policy</a> ·
+            <a href="/terms-of-service">Terms of Service</a> ·
+            <a href="/sitemap.xml">Sitemap</a>
+          </p>
+        </footer>
+      </div>
+    </div>
+  </body>
+</html>

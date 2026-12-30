@@ -1,0 +1,283 @@
+{
+  "pages": [
+    {
+      "file": "-.html",
+      "bytes": 12532,
+      "title": "LadhaQuest | Authentic African Recipes from 54 Countries",
+      "robots": "<meta name=\"robots\" content=\"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1\" />",
+      "canonical": "<link rel=\"canonical\" href=\"https://www.ladhaquest.com/\" />",
+      "desc": "<meta name=\"description\" content=\"Cook authentic African food at home with recipes from all 54 countries, local ingredient names, substitutions, meal planning, and offline cook mode.\" />",
+      "schemaTypes": [
+        "WebSite+Organization+ItemList"
+      ],
+      "dateModified": "",
+      "words": 319,
+      "hrefCount": 49,
+      "hasNoscriptNav": true,
+      "hubLinks": [],
+      "blogPostLinks": [],
+      "collectionLinks": [],
+      "academyLinks": []
+    },
+    {
+      "file": "-academy-safe-fermentation-basics.html",
+      "bytes": 10779,
+      "title": "Safe fermentation basics for home cooks | Academy | LadhaQuest",
+      "robots": "<meta name=\"robots\" content=\"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1\" />",
+      "canonical": "<link rel=\"canonical\" href=\"https://www.ladhaquest.com/academy/safe-fermentation-basics\" />",
+      "desc": "<meta name=\"description\" content=\"Clean tools, sensible times, and when to discard — for injera batter, banku dough, and pickles. Open this LadhaQuest page for African recipes, country…\" />",
+      "schemaTypes": [
+        "WebSite+Organization+ItemList"
+      ],
+      "dateModified": "",
+      "words": 122,
+      "hrefCount": 40,
+      "hasNoscriptNav": true,
+      "hubLinks": [],
+      "blogPostLinks": [],
+      "collectionLinks": [],
+      "academyLinks": []
+    },
+    {
+      "file": "-blog-moroccan-tagine-recipe.html",
+      "bytes": 12542,
+      "title": "Moroccan Tagine: Traditional North African Slow-… | LadhaQuest",
+      "robots": "<meta name=\"robots\" content=\"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1\" />",
+      "canonical": "<link rel=\"canonical\" href=\"https://www.ladhaquest.com/blog/moroccan-tagine-recipe\" />",
+      "desc": "<meta name=\"description\" content=\"Master the art of Moroccan tagine cooking with our guide to creating aromatic, tender stews with authentic North African flavors.\" />",
+      "schemaTypes": [
+        "WebSite+Organization+ItemList"
+      ],
+      "dateModified": "",
+      "words": 319,
+      "hrefCount": 49,
+      "hasNoscriptNav": true,
+      "hubLinks": [],
+      "blogPostLinks": [],
+      "collectionLinks": [],
+      "academyLinks": []
+    },
+    {
+      "file": "-collections-dishes-with-no-chilli.html",
+      "bytes": 73179,
+      "title": "Dishes with no chilli | Collections | LadhaQuest",
+      "robots": "<meta name=\"robots\" content=\"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1\" />",
+      "canonical": "<link rel=\"canonical\" href=\"https://www.ladhaquest.com/collections/dishes-with-no-chilli\" />",
+      "desc": "<meta name=\"description\" content=\"Mild African recipes without chilli: comforting stews, rice plates, and family dishes you can cook when you want flavour without heat.\" />",
+      "schemaTypes": [
+        "WebSite+Organization+ItemList"
+      ],
+      "dateModified": "",
+      "words": 2110,
+      "hrefCount": 1008,
+      "hasNoscriptNav": true,
+      "hubLinks": [],
+      "blogPostLinks": [],
+      "collectionLinks": [],
+      "academyLinks": []
+    },
+    {
+      "file": "-country-sudan.html",
+      "bytes": 12417,
+      "title": "Sudan Food &amp; Recipes | LadhaQuest",
+      "robots": "<meta name=\"robots\" content=\"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1\" />",
+      "canonical": "<link rel=\"canonical\" href=\"https://www.ladhaquest.com/country/sudan\" />",
+      "desc": "<meta name=\"description\" content=\"Sudan's kitchens draw on the staples, spice traditions and cooking techniques of the wider region. The dishes below are documented with their local…\" />",
+      "schemaTypes": [
+        "CollectionPage"
+      ],
+      "dateModified": "",
+      "words": 322,
+      "hrefCount": 55,
+      "hasNoscriptNav": true,
+      "hubLinks": [],
+      "blogPostLinks": [],
+      "collectionLinks": [],
+      "academyLinks": []
+    },
+    {
+      "file": "-passport.html",
+      "bytes": 12481,
+      "title": "LadhaQuest | Authentic African Recipes from 54 Countries",
+      "robots": "<meta name=\"robots\" content=\"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1\" />",
+      "canonical": "<link rel=\"canonical\" href=\"https://www.ladhaquest.com/\" />",
+      "desc": "<meta name=\"description\" content=\"Cook authentic African food at home with recipes from all 54 countries, local ingredient names, substitutions, meal planning, and offline cook mode.\" />",
+      "schemaTypes": [
+        "WebSite+Organization+ItemList"
+      ],
+      "dateModified": "",
+      "words": 319,
+      "hrefCount": 49,
+      "hasNoscriptNav": true,
+      "hubLinks": [],
+      "blogPostLinks": [],
+      "collectionLinks": [],
+      "academyLinks": []
+    },
+    {
+      "file": "-recipe-achara-ng.html",
+      "bytes": 9857,
+      "title": "Achara (Pickled Vegetables) Recipe — Nigeria | LadhaQuest",
+      "robots": "<meta name=\"robots\" content=\"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1\" />",
+      "canonical": "<link rel=\"canonical\" href=\"https://www.ladhaquest.com/recipe/achara-ng\" />",
+      "desc": "<meta name=\"description\" content=\"Fermented pickled cucumber, carrots, and peppers. Cook Achara (Pickled Vegetables), a Nigeria dish, with ingredients, method, substitutions, and serving…\" />",
+      "schemaTypes": [
+        "Recipe"
+      ],
+      "dateModified": "2026-12-12T23:58:42.677729+00:00",
+      "words": 132,
+      "hrefCount": 26,
+      "hasNoscriptNav": true,
+      "hubLinks": [],
+      "blogPostLinks": [],
+      "collectionLinks": [],
+      "academyLinks": []
+    },
+    {
+      "file": "-recipe-afang-soup-nigeria.html",
+      "bytes": 10486,
+      "title": "Afang Soup Recipe — Nigeria | LadhaQuest",
+      "robots": "<meta name=\"robots\" content=\"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1\" />",
+      "canonical": "<link rel=\"canonical\" href=\"https://www.ladhaquest.com/recipe/afang-soup-nigeria\" />",
+      "desc": "<meta name=\"description\" content=\"Shredded wild spinach and watercress soup with palm oil, seafood, and meats — a Cross River and Efik delicacy. Cook Afang Soup, a Nigeria dish, with…\" />",
+      "schemaTypes": [
+        "Recipe"
+      ],
+      "dateModified": "2026-12-12T23:58:42.677729+00:00",
+      "words": 180,
+      "hrefCount": 26,
+      "hasNoscriptNav": true,
+      "hubLinks": [],
+      "blogPostLinks": [],
+      "collectionLinks": [],
+      "academyLinks": []
+    },
+    {
+      "file": "-recipe-chapati.html",
+      "bytes": 11429,
+      "title": "Chapati Recipe — Kenyan Soft Flatbread",
+      "robots": "<meta name=\"robots\" content=\"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1\" />",
+      "canonical": "<link rel=\"canonical\" href=\"https://www.ladhaquest.com/recipe/chapati\" />",
+      "desc": "<meta name=\"description\" content=\"How to make Kenyan chapati: layered, flaky flatbread for stew, beans, or tea. Step-by-step home method. Cook Chapati, a Kenyan Soft Flatbread dish, with…\" />",
+      "schemaTypes": [
+        "Recipe"
+      ],
+      "dateModified": "2026-12-12T23:51:36.767034+00:00",
+      "words": 143,
+      "hrefCount": 26,
+      "hasNoscriptNav": true,
+      "hubLinks": [],
+      "blogPostLinks": [],
+      "collectionLinks": [],
+      "academyLinks": []
+    },
+    {
+      "file": "-recipe-garri-nigeria.html",
+      "bytes": 10747,
+      "title": "Garri (Gaari) Recipe — Nigeria | LadhaQuest",
+      "robots": "<meta name=\"robots\" content=\"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1\" />",
+      "canonical": "<link rel=\"canonical\" href=\"https://www.ladhaquest.com/recipe/garri-nigeria\" />",
+      "desc": "<meta name=\"description\" content=\"Fermented roasted cassava granules eaten as eba or as a cold drink with milk and sugar. Cook Garri (Gaari), a Nigeria dish, with ingredients, method,…\" />",
+      "schemaTypes": [
+        "Recipe"
+      ],
+      "dateModified": "2026-12-19T12:39:40.943473+00:00",
+      "words": 205,
+      "hrefCount": 26,
+      "hasNoscriptNav": true,
+      "hubLinks": [],
+      "blogPostLinks": [],
+      "collectionLinks": [],
+      "academyLinks": []
+    },
+    {
+      "file": "-recipe-kisra-sudan.html",
+      "bytes": 9855,
+      "title": "Kisra Recipe — Sudan | LadhaQuest",
+      "robots": "<meta name=\"robots\" content=\"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1\" />",
+      "canonical": "<link rel=\"canonical\" href=\"https://www.ladhaquest.com/recipe/kisra-sudan\" />",
+      "desc": "<meta name=\"description\" content=\"Sudanese thin fermented sorghum flatbread - tangy, flexible, and the foundation of every Sudanese meal. Cook Kisra, a Sudan dish, with ingredients,…\" />",
+      "schemaTypes": [
+        "Recipe"
+      ],
+      "dateModified": "2026-12-12T23:51:36.767034+00:00",
+      "words": 190,
+      "hrefCount": 26,
+      "hasNoscriptNav": true,
+      "hubLinks": [],
+      "blogPostLinks": [],
+      "collectionLinks": [],
+      "academyLinks": []
+    },
+    {
+      "file": "-recipe-okpa-nigeria.html",
+      "bytes": 10121,
+      "title": "Okpa Recipe — Nigeria | LadhaQuest",
+      "robots": "<meta name=\"robots\" content=\"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1\" />",
+      "canonical": "<link rel=\"canonical\" href=\"https://www.ladhaquest.com/recipe/okpa-nigeria\" />",
+      "desc": "<meta name=\"description\" content=\"Steamed Bambara groundnut pudding in banana leaves — Enugu's morning miracle food. Cook Okpa, a Nigeria dish, with ingredients, method, substitutions,…\" />",
+      "schemaTypes": [
+        "Recipe"
+      ],
+      "dateModified": "2026-12-12T23:51:36.767034+00:00",
+      "words": 156,
+      "hrefCount": 26,
+      "hasNoscriptNav": true,
+      "hubLinks": [],
+      "blogPostLinks": [],
+      "collectionLinks": [],
+      "academyLinks": []
+    },
+    {
+      "file": "-recipe-to-burkina-faso.html",
+      "bytes": 12995,
+      "title": "How to Make Tô — Burkina Faso Millet Swallow",
+      "robots": "<meta name=\"robots\" content=\"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1\" />",
+      "canonical": "<link rel=\"canonical\" href=\"https://www.ladhaquest.com/recipe/to-burkina-faso\" />",
+      "desc": "<meta name=\"description\" content=\"What tô (to) is in Burkina Faso: firm millet or sorghum swallow with sauce. Ingredients, stirring method, and how to eat it.\" />",
+      "schemaTypes": [
+        "Recipe",
+        "FAQPage"
+      ],
+      "dateModified": "2026-12-18T20:25:56.666272+00:00",
+      "words": 316,
+      "hrefCount": 26,
+      "hasNoscriptNav": true,
+      "hubLinks": [],
+      "blogPostLinks": [],
+      "collectionLinks": [],
+      "academyLinks": []
+    },
+    {
+      "file": "-sahel-recipes.html",
+      "bytes": 11515,
+      "title": "Sahel Cuisine: Tô, Millet, Kilishi &amp; Bissap",
+      "robots": "<meta name=\"robots\" content=\"index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1\" />",
+      "canonical": "<link rel=\"canonical\" href=\"https://www.ladhaquest.com/sahel-recipes\" />",
+      "desc": "<meta name=\"description\" content=\"Sahel cuisine from Mali, Niger, Burkina Faso, Chad, Mauritania and Sudan — tô, millet couscous, kilishi, riz gras, kisra, and bissap.\" />",
+      "schemaTypes": [
+        "WebSite+Organization+ItemList"
+      ],
+      "dateModified": "",
+      "words": 299,
+      "hrefCount": 36,
+      "hasNoscriptNav": true,
+      "hubLinks": [],
+      "blogPostLinks": [],
+      "collectionLinks": [],
+      "academyLinks": []
+    }
+  ],
+  "extra": {
+    "sitemapPageLocs": 72,
+    "sitemapRecipeLocs": 1286,
+    "sitemapBlogLocs": 12,
+    "liveKeywordHubsInPagesSitemap": [
+      "african-street-food"
+    ],
+    "googlebotInLiveRobots": false,
+    "gptbotDisallow": true,
+    "googleExtended": true,
+    "cloudflareManaged": "# As a condition of accessing this website, you agree to abide by the following\n# content signals:\n\n# (a)  If a Content-Signal = yes, you may collect content for the corresponding\n#      use.\n# (b)  If a Content-Signal = no, you may not collect content for the\n#      corresponding use.\n# (c)  If the website operator does not include a Content-Signal for a\n#      corresponding use, the website oper"
+  }
+}

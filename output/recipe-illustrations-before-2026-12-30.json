@@ -1,0 +1,218 @@
+[
+  {
+    "id": "96498d15-f0cd-4505-8913-67c323c7f3fc",
+    "slug": "areesh-cheese-with-nigella",
+    "name": "Areesh Cheese with Nigella (Gebna Areesh bil-Habbat al-Baraka)",
+    "status": "published",
+    "noindex": false,
+    "image_url": null
+  },
+  {
+    "id": "11b1c077-9e20-4abb-be3e-74191e6d1360",
+    "slug": "crab-sayadeya",
+    "name": "Crab Sayadeya (Kaboria Sayadeya)",
+    "status": "published",
+    "noindex": false,
+    "image_url": null
+  },
+  {
+    "id": "72c208e0-9a52-4f6d-b477-c3ab00a94d8b",
+    "slug": "dukkah-flatbread",
+    "name": "Dukkah Flatbread",
+    "status": "published",
+    "noindex": false,
+    "image_url": null
+  },
+  {
+    "id": "5200b9e3-1541-45e7-9407-80d1d46aec5a",
+    "slug": "egyptian-meat-bread",
+    "name": "Egyptian Meat Bread (Aysh bil-Lahm)",
+    "status": "published",
+    "noindex": false,
+    "image_url": null
+  },
+  {
+    "id": "79641380-7c2c-4ac2-819e-802375557199",
+    "slug": "egyptian-okra-soup-weka",
+    "name": "Egyptian Okra Soup (Weka)",
+    "status": "published",
+    "noindex": false,
+    "image_url": null
+  },
+  {
+    "id": "5a7917e0-a573-4b49-a7bb-349987c9c1f0",
+    "slug": "egyptian-roasted-potatoes",
+    "name": "Egyptian Roasted Potatoes (Batates bil-Forn)",
+    "status": "published",
+    "noindex": false,
+    "image_url": null
+  },
+  {
+    "id": "8d73ed7f-05a0-4676-bd99-7242bc1b297c",
+    "slug": "egyptian-tarb",
+    "name": "Egyptian Tarb",
+    "status": "published",
+    "noindex": false,
+    "image_url": null
+  },
+  {
+    "id": "87a4b60f-f3c3-4fb3-8765-2e247da6bf30",
+    "slug": "freekeh-tabbouli",
+    "name": "Freekeh Tabbouli",
+    "status": "published",
+    "noindex": false,
+    "image_url": null
+  },
+  {
+    "id": "2e0839ce-a909-4089-94bd-f21b6a1af2a7",
+    "slug": "fresh-fava-bean-bessara",
+    "name": "Fresh Fava Bean Bessara",
+    "status": "published",
+    "noindex": false,
+    "image_url": null
+  },
+  {
+    "id": "a2d5a370-070f-42cc-9270-ab3d65111a7f",
+    "slug": "ful-bil-sujuk",
+    "name": "Ful bil-Sujuk",
+    "status": "published",
+    "noindex": false,
+    "image_url": null
+  },
+  {
+    "id": "0641a1e3-c8f0-48f3-8f85-57354ac68005",
+    "slug": "halloumi-and-watermelon-salad",
+    "name": "Halloumi and Watermelon Salad",
+    "status": "published",
+    "noindex": false,
+    "image_url": null
+  },
+  {
+    "id": "18ca2bc4-cce0-4b10-9fba-d5b7e152f7a8",
+    "slug": "kataifi-wrapped-shrimp",
+    "name": "Kataifi-Wrapped Shrimp with Mango Chile Sauce",
+    "status": "published",
+    "noindex": false,
+    "image_url": null
+  },
+  {
+    "id": "174d8e1c-a977-4adb-b739-338d5b4ee452",
+    "slug": "kofta-seneya",
+    "name": "Kofta Seneya",
+    "status": "published",
+    "noindex": false,
+    "image_url": null
+  },
+  {
+    "id": "31bb6f8c-8e8a-4ff5-9ff9-2de528ca7ad8",
+    "slug": "lobster-mango-salad",
+    "name": "Lobster Mango Salad",
+    "status": "published",
+    "noindex": false,
+    "image_url": null
+  },
+  {
+    "id": "6f0e2d47-1322-4f4e-858a-cb220394adbc",
+    "slug": "mesh-al-areesh",
+    "name": "Mesh al-Areesh",
+    "status": "published",
+    "noindex": false,
+    "image_url": null
+  },
+  {
+    "id": "2708b228-25b6-4ad7-944e-7173f9982fb3",
+    "slug": "nile-perch-singari",
+    "name": "Nile Perch Singari (Samak Singari)",
+    "status": "published",
+    "noindex": false,
+    "image_url": null
+  },
+  {
+    "id": "92637d0b-721b-4e99-917b-00a1ccb7565b",
+    "slug": "pumpkin-seed-tahina",
+    "name": "Pumpkin Seed Tahina",
+    "status": "published",
+    "noindex": false,
+    "image_url": null
+  },
+  {
+    "id": "10f263d7-3455-469c-8c1f-453599b9e3bb",
+    "slug": "smoked-beet-cream",
+    "name": "Smoked Beet Cream",
+    "status": "published",
+    "noindex": false,
+    "image_url": null
+  },
+  {
+    "id": "ae66fa42-9737-4c60-a3e5-4158a9183ef7",
+    "slug": "stuffed-artichokes",
+    "name": "Stuffed Artichokes (Kharshouf Mahshi)",
+    "status": "published",
+    "noindex": false,
+    "image_url": null
+  },
+  {
+    "id": "f3611913-8cd4-42f8-8ec5-3c91a7597bb3",
+    "slug": "domoda-gambia",
+    "name": "Domoda",
+    "status": "published",
+    "noindex": false,
+    "image_url": "https://www.remitly.com/blog/wp-content/uploads/2023/09/gambia-domoda-scaled.jpg"
+  },
+  {
+    "id": "0dd60fa1-34db-4ef3-80b9-ef04d43e8c12",
+    "slug": "fakoye-mali",
+    "name": "Fakoye",
+    "status": "published",
+    "noindex": false,
+    "image_url": "https://i.pinimg.com/736x/6a/91/ea/6a91eaa613e72600c2232803044d7bf2.jpg"
+  },
+  {
+    "id": "01bff320-c721-4213-88b1-1b0e0982a578",
+    "slug": "groenboontjiebredie-south-africa",
+    "name": "Groenboontjiebredie",
+    "status": "published",
+    "noindex": false,
+    "image_url": "https://taste.co.za/wp-content/uploads/2026/02/TimelessSA-54_Groenboontjie.jpg"
+  },
+  {
+    "id": "04a59e3e-1098-49aa-9df0-e69e6c32e8fc",
+    "slug": "kari-zourit-seychelles",
+    "name": "Kari Zourit",
+    "status": "published",
+    "noindex": false,
+    "image_url": "https://img.magnific.com/premium-photo/seychellois-national-dish-kari-koko-zourit-octopus-curry-coconut-milk-spices_1280375-3558.jpg?semt=ais_hybrid&w=740&q=80"
+  },
+  {
+    "id": "011d0603-3300-4534-95e1-930750457fc5",
+    "slug": "langouste-vanille-comoros",
+    "name": "Langouste à la Vanille",
+    "status": "published",
+    "noindex": false,
+    "image_url": "https://www.internationalcuisine.com/wp-content/uploads/2015/01/Comoros-lobster-with-vanilla-sauce-1024x685.jpg"
+  },
+  {
+    "id": "09976775-126b-411f-8bf2-91aaac0a7e6b",
+    "slug": "logala-botswana",
+    "name": "Logala",
+    "status": "published",
+    "noindex": false,
+    "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC8m4r-obdmMufkp66nC-31IhevCgXHK0vkIEvBtRQmFkxXB1zp4y-Cnk&s=10"
+  },
+  {
+    "id": "0bc531c7-9019-47c6-845b-9636a95454ee",
+    "slug": "mataba-comoros",
+    "name": "Mataba",
+    "status": "published",
+    "noindex": false,
+    "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh2v6wkp4t5euAEdztQ36ELGwdcP6mIBxYUKYTxQk_lsjhG6u5jw9hAXVX&s=10"
+  },
+  {
+    "id": "001c26f2-f016-418c-a8fb-aa745a7090ca",
+    "slug": "pickled-fish-south-africa",
+    "name": "Pickled Fish",
+    "status": "published",
+    "noindex": false,
+    "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqQ1NXtY-nfLNfmAfdQ8Hwv_7MGi3XLq9sdDvJQnsB3LcqgaiqOmg5VfI3v0h_9VV1hyjRWWu6LhIo4bDM_7TTJq6tZ6YOmyQWxRA6eOk1UbtVsadqhSsoF0ua24Jme4ZKexa7iix1f44/s1600/Cape+Pickled+Fish+2+(2).jpg"
+  }
+]

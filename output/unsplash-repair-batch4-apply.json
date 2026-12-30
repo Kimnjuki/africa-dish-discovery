@@ -1,0 +1,112 @@
+[
+  {
+    "slug": "sambusa",
+    "previous": "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=1200&q=85&fm=jpg",
+    "source": "File:Samosas.jpg",
+    "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/sambusa.jpg",
+    "http": 200,
+    "type": "image/jpeg",
+    "bytes": 302394,
+    "db": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/sambusa.jpg"
+  },
+  {
+    "slug": "sambusa-so",
+    "previous": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/2015-3_Budhanilkantha%2CNepal-DSCF5263.JPG/1280px-2015-3_Budhanilkantha%2CNepal-DSCF5263.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "source": "File:Ethiopian Sambusa.jpg",
+    "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/sambusa-so.jpg",
+    "http": 200,
+    "type": "image/jpeg",
+    "bytes": 175077,
+    "db": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/sambusa-so.jpg"
+  },
+  {
+    "slug": "koko-porridge-nigeria-nigeria",
+    "previous": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1200&q=85&auto=format&fit=crop&dish=koko-porridge-nigeria-nigeria",
+    "source": "File:Akamu.jpg",
+    "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/koko-porridge-nigeria-nigeria.jpg",
+    "http": 200,
+    "type": "image/jpeg",
+    "bytes": 215099,
+    "db": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/koko-porridge-nigeria-nigeria.jpg"
+  },
+  {
+    "slug": "ogi-akamu-nigeria",
+    "previous": "https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?w=1200&q=85&auto=format&fit=crop&dish=ogi-akamu-nigeria",
+    "source": "File:Akamu and Akara 01.jpg",
+    "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/ogi-akamu-nigeria.jpg",
+    "http": 200,
+    "type": "image/jpeg",
+    "bytes": 218503,
+    "db": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/ogi-akamu-nigeria.jpg"
+  },
+  {
+    "slug": "koba-akondro-madagascar",
+    "previous": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80&sig=165",
+    "source": "File:Koba cuit.jpg",
+    "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/koba-akondro-madagascar.jpg",
+    "http": 200,
+    "type": "image/jpeg",
+    "bytes": 282457,
+    "db": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/koba-akondro-madagascar.jpg"
+  },
+  {
+    "slug": "mtsolola-mwana-comoros",
+    "previous": "https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=80&sig=188",
+    "source": "File:Coconut rice with boiled fish.jpg",
+    "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/mtsolola-mwana-comoros.jpg",
+    "http": 200,
+    "type": "image/jpeg",
+    "bytes": 95642,
+    "db": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/mtsolola-mwana-comoros.jpg"
+  },
+  {
+    "slug": "ngoana-lesotho",
+    "previous": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80&sig=125",
+    "source": "File:Sorghum and wheat porr.jpg",
+    "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/ngoana-lesotho.jpg",
+    "http": 200,
+    "type": "image/jpeg",
+    "bytes": 84419,
+    "db": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/ngoana-lesotho.jpg"
+  },
+  {
+    "slug": "oha-soup-nigeria",
+    "previous": "https://images.unsplash.com/photo-1612874742237-6526221588e3?w=1200&q=85&auto=format&fit=crop&dish=oha-soup-nigeria",
+    "source": "File:OhaSoup.jpg",
+    "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/oha-soup-nigeria.jpg",
+    "http": 200,
+    "type": "image/jpeg",
+    "bytes": 417593,
+    "db": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/oha-soup-nigeria.jpg"
+  },
+  {
+    "slug": "banga-soup-nigeria",
+    "previous": "https://images.unsplash.com/photo-1505253758473-96b7015fcd40?w=1200&q=85&auto=format&fit=crop&dish=banga-soup-nigeria",
+    "source": "File:Eba served with Fresh fish banga soup in a clay pot.jpg",
+    "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/banga-soup-nigeria.jpg",
+    "http": 200,
+    "type": "image/jpeg",
+    "bytes": 350411,
+    "db": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/banga-soup-nigeria.jpg"
+  },
+  {
+    "slug": "banga-soup-ng",
+    "previous": "https://images.unsplash.com/photo-1547592166-23ac45744acd?w=1200&q=85&fm=jpg",
+    "source": "File:Banga Soup.jpg",
+    "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/banga-soup-ng.jpg",
+    "http": 200,
+    "type": "image/jpeg",
+    "bytes": 720908,
+    "db": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/banga-soup-ng.jpg"
+  },
+  {
+    "slug": "sorghum-porridge-burkina-faso",
+    "previous": "https://images.unsplash.com/photo-1610440042657-612c34d95e9f?w=1200&q=85&auto=format&fit=crop&dish=sorghum-porridge-burkina-faso",
+    "source": "File:Sorghum Porridge (37080709883).jpg",
+    "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/sorghum-porridge-burkina-faso.jpg",
+    "http": 200,
+    "type": "image/jpeg",
+    "bytes": 439005,
+    "db": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/sorghum-porridge-burkina-faso.jpg"
+  }
+]

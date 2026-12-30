@@ -1,0 +1,51 @@
+[
+  {
+    "slug": "fufu-drc",
+    "source": "existing Commons fufu balls",
+    "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/fufu-drc.jpg",
+    "http": 200,
+    "type": "image/jpeg"
+  },
+  {
+    "slug": "garri-nigeria",
+    "source": "File:Cassava Flakes (garri).jpg",
+    "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/garri-nigeria.jpg",
+    "http": 200,
+    "type": "image/jpeg"
+  },
+  {
+    "slug": "kachumbari-yaku-malawi-malawi",
+    "source": "File:Kachumbari.jpg",
+    "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/kachumbari-yaku-malawi-malawi.jpg",
+    "http": 200,
+    "type": "image/jpeg"
+  },
+  {
+    "slug": "nthochi-bread-zimbabwe",
+    "source": "File:Banana bread loaf on a plate.jpg",
+    "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/nthochi-bread-zimbabwe.jpg",
+    "http": 200,
+    "type": "image/jpeg"
+  },
+  {
+    "slug": "zambezi-bream-namibia",
+    "source": "File:Plated grilled fish (cropped).jpg",
+    "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/zambezi-bream-namibia.jpg",
+    "http": 200,
+    "type": "image/jpeg"
+  },
+  {
+    "slug": "saka-saka-madagascar",
+    "source": "File:Sombe sauce with meat and ovacado 01.jpg",
+    "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/saka-saka-madagascar.jpg",
+    "http": 200,
+    "type": "image/jpeg"
+  },
+  {
+    "slug": "koko-millet-porridge-ghana",
+    "source": "File:Rouy - soungouf millet flour porridge 4. cooked consistency.jpg",
+    "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/koko-millet-porridge-ghana.jpg",
+    "http": 200,
+    "type": "image/jpeg"
+  }
+]

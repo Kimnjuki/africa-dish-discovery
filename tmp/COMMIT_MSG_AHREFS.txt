@@ -1,0 +1,1 @@
+Fix Ahrefs crawl errors by pointing internal links and redirects at live canonical URLs.

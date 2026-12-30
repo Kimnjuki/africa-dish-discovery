@@ -1,0 +1,2 @@
+const r="ladhaquest_recently_viewed";function i(){try{const t=localStorage.getItem(r);if(!t)return[];const e=JSON.parse(t);return Array.isArray(e)?e:[]}catch{return[]}}function c(t){try{localStorage.setItem(r,JSON.stringify(t.slice(0,24))),window.dispatchEvent(new CustomEvent("ladhaquest:recently-viewed"))}catch{}}function a(t){const e=i().filter(n=>n.id!==t.id&&n.slug!==t.slug);e.unshift({...t,viewedAt:new Date().toISOString()}),c(e)}function s(){return i()}export{s as g,a as t};
+//# sourceMappingURL=recentlyViewed-CamaUbdj.js.map

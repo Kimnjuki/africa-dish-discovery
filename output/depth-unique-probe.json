@@ -1,0 +1,2694 @@
+{
+  "generatedAt": "2026-12-18T23:15:13.041Z",
+  "packCount": 27,
+  "packHits": [
+    {
+      "slug": "capitaine-braise-gabon",
+      "name": "Capitaine Braisé",
+      "country": "Gabon",
+      "exists": false,
+      "existingStatus": null,
+      "sameName": [],
+      "nearPublished": []
+    },
+    {
+      "slug": "sauce-arachide-gabon",
+      "name": "Sauce Arachide",
+      "country": "Gabon",
+      "exists": false,
+      "existingStatus": null,
+      "sameName": [],
+      "nearPublished": [
+        "odika-sauce-gabon|Odika Sauce"
+      ]
+    },
+    {
+      "slug": "bouillon-de-poisson-gabon",
+      "name": "Bouillon de Poisson",
+      "country": "Gabon",
+      "exists": false,
+      "existingStatus": null,
+      "sameName": [],
+      "nearPublished": [
+        "poisson-salé-aux-bananes-gabon|Poisson Salé aux Bananes",
+        "poisson-a-l-etouffee-gabon|Poisson a l Etouffee"
+      ]
+    },
+    {
+      "slug": "sauce-gombo-gabon",
+      "name": "Sauce Gombo",
+      "country": "Gabon",
+      "exists": false,
+      "existingStatus": null,
+      "sameName": [],
+      "nearPublished": [
+        "odika-sauce-gabon|Odika Sauce"
+      ]
+    },
+    {
+      "slug": "brochettes-de-boeuf-gabon",
+      "name": "Brochettes de Bœuf",
+      "country": "Gabon",
+      "exists": false,
+      "existingStatus": null,
+      "sameName": [],
+      "nearPublished": []
+    },
+    {
+      "slug": "banane-pilee-gabon",
+      "name": "Banane Pilée",
+      "country": "Gabon",
+      "exists": false,
+      "existingStatus": null,
+      "sameName": [],
+      "nearPublished": [
+        "poisson-salé-aux-bananes-gabon|Poisson Salé aux Bananes",
+        "bananes-au-four-gabon|Bananes au Four"
+      ]
+    },
+    {
+      "slug": "makayabu-republic-of-the-congo",
+      "name": "Makayabu",
+      "country": "Republic of the Congo",
+      "exists": false,
+      "existingStatus": null,
+      "sameName": [],
+      "nearPublished": []
+    },
+    {
+      "slug": "ngai-ngai-republic-of-the-congo",
+      "name": "Ngai-Ngai",
+      "country": "Republic of the Congo",
+      "exists": false,
+      "existingStatus": null,
+      "sameName": [],
+      "nearPublished": []
+    },
+    {
+      "slug": "mbika-republic-of-the-congo",
+      "name": "Mbika",
+      "country": "Republic of the Congo",
+      "exists": false,
+      "existingStatus": null,
+      "sameName": [],
+      "nearPublished": []
+    },
+    {
+      "slug": "fufu-de-manioc-republic-of-the-congo",
+      "name": "Fufu de Manioc",
+      "country": "Republic of the Congo",
+      "exists": false,
+      "existingStatus": null,
+      "sameName": [],
+      "nearPublished": []
+    },
+    {
+      "slug": "bouillon-de-poisson-republic-of-the-congo",
+      "name": "Bouillon de Poisson",
+      "country": "Republic of the Congo",
+      "exists": false,
+      "existingStatus": null,
+      "sameName": [],
+      "nearPublished": []
+    },
+    {
+      "slug": "poulet-braise-republic-of-the-congo",
+      "name": "Poulet Braisé",
+      "country": "Republic of the Congo",
+      "exists": false,
+      "existingStatus": null,
+      "sameName": [],
+      "nearPublished": [
+        "poulet-moambe-congo|Poulet Moambé",
+        "poulet-à-la-nyembwe-congo-republic-of-the-congo|Poulet à la Nyembwe Congo"
+      ]
+    },
+    {
+      "slug": "ugali-tanzania",
+      "name": "Ugali",
+      "country": "Tanzania",
+      "exists": false,
+      "existingStatus": null,
+      "sameName": [],
+      "nearPublished": []
+    },
+    {
+      "slug": "mandazi-tanzania",
+      "name": "Mandazi",
+      "country": "Tanzania",
+      "exists": false,
+      "existingStatus": null,
+      "sameName": [],
+      "nearPublished": []
+    },
+    {
+      "slug": "mtori-tanzania",
+      "name": "Mtori",
+      "country": "Tanzania",
+      "exists": false,
+      "existingStatus": null,
+      "sameName": [],
+      "nearPublished": []
+    },
+    {
+      "slug": "makande-tanzania",
+      "name": "Makande",
+      "country": "Tanzania",
+      "exists": false,
+      "existingStatus": null,
+      "sameName": [],
+      "nearPublished": []
+    },
+    {
+      "slug": "dagaa-wa-nazi-tanzania",
+      "name": "Dagaa wa Nazi",
+      "country": "Tanzania",
+      "exists": false,
+      "existingStatus": null,
+      "sameName": [],
+      "nearPublished": [
+        "pweza-wa-nazi-octopus-zanzibar|Pweza wa Nazi (Octopus in Coconut)",
+        "wali-wa-nazi-tanzania|Wali wa Nazi"
+      ]
+    },
+    {
+      "slug": "mchicha-wa-nazi-tanzania",
+      "name": "Mchicha wa Nazi",
+      "country": "Tanzania",
+      "exists": false,
+      "existingStatus": null,
+      "sameName": [],
+      "nearPublished": [
+        "pweza-wa-nazi-octopus-zanzibar|Pweza wa Nazi (Octopus in Coconut)",
+        "wali-wa-nazi-tanzania|Wali wa Nazi"
+      ]
+    },
+    {
+      "slug": "ndizi-kaanga-tanzania",
+      "name": "Ndizi Kaanga",
+      "country": "Tanzania",
+      "exists": false,
+      "existingStatus": null,
+      "sameName": [],
+      "nearPublished": [
+        "ndizi-nyama-tanzania|Ndizi Nyama"
+      ]
+    },
+    {
+      "slug": "supu-ya-nyama-tanzania",
+      "name": "Supu ya Nyama",
+      "country": "Tanzania",
+      "exists": false,
+      "existingStatus": null,
+      "sameName": [],
+      "nearPublished": [
+        "ndizi-nyama-tanzania|Ndizi Nyama",
+        "nyama-choma-pwani-tanzania|Nyama Choma ya Pwani"
+      ]
+    },
+    {
+      "slug": "mukene-uganda",
+      "name": "Mukene",
+      "country": "Uganda",
+      "exists": false,
+      "existingStatus": null,
+      "sameName": [],
+      "nearPublished": []
+    },
+    {
+      "slug": "kabalagala-uganda",
+      "name": "Kabalagala",
+      "country": "Uganda",
+      "exists": false,
+      "existingStatus": null,
+      "sameName": [],
+      "nearPublished": []
+    },
+    {
+      "slug": "ggobe-uganda",
+      "name": "Ggobe",
+      "country": "Uganda",
+      "exists": false,
+      "existingStatus": null,
+      "sameName": [],
+      "nearPublished": []
+    },
+    {
+      "slug": "nswa-uganda",
+      "name": "Nswa",
+      "country": "Uganda",
+      "exists": false,
+      "existingStatus": null,
+      "sameName": [],
+      "nearPublished": []
+    },
+    {
+      "slug": "gonja-uganda",
+      "name": "Gonja",
+      "country": "Uganda",
+      "exists": false,
+      "existingStatus": null,
+      "sameName": [],
+      "nearPublished": []
+    },
+    {
+      "slug": "chapati-uganda",
+      "name": "Chapati",
+      "country": "Uganda",
+      "exists": false,
+      "existingStatus": null,
+      "sameName": [],
+      "nearPublished": [
+        "pumpkin-chapati-uganda|Pumpkin Chapati"
+      ]
+    },
+    {
+      "slug": "mandazi-uganda",
+      "name": "Mandazi",
+      "country": "Uganda",
+      "exists": false,
+      "existingStatus": null,
+      "sameName": [],
+      "nearPublished": []
+    }
+  ],
+  "packExisting": [],
+  "remainingZero": 47,
+  "remainingDetail": [
+    {
+      "slug": "ifisashi-peanut-greens-zambia",
+      "name": "Ifisashi (Peanut Greens)",
+      "country": "Zambia",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Creamy, vegan main.",
+      "imageHost": "upload.wikimedia.org",
+      "overlaps": [
+        {
+          "slug": "ifisashi-zambian-greens-peanut",
+          "name": "Ifisashi Zambian",
+          "shared": [
+            "ifisashi",
+            "peanut",
+            "greens"
+          ]
+        },
+        {
+          "slug": "ifisashi-zambia",
+          "name": "Ifisashi",
+          "shared": [
+            "ifisashi",
+            "zambia"
+          ]
+        },
+        {
+          "slug": "chikanda-zambia",
+          "name": "Chikanda",
+          "shared": [
+            "zambia"
+          ]
+        },
+        {
+          "slug": "delele-zambia",
+          "name": "Delele",
+          "shared": [
+            "zambia"
+          ]
+        },
+        {
+          "slug": "mulembwe-zambia",
+          "name": "Mulembwe",
+          "shared": [
+            "zambia"
+          ]
+        },
+        {
+          "slug": "munkoyo-drink-zambia",
+          "name": "Munkoyo Drink",
+          "shared": [
+            "zambia"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "achu-soup-cameroon",
+      "name": "Achu Soup",
+      "country": "Cameroon",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Yellow pounded cocoyam served with a spiced palm-oil-based soup.",
+      "imageHost": "images.unsplash.com",
+      "overlaps": [
+        {
+          "slug": "achu-yellow-soup-cameroon",
+          "name": "Achu and Yellow Soup",
+          "shared": [
+            "achu",
+            "soup",
+            "cameroon"
+          ]
+        },
+        {
+          "slug": "egusi-soup-cameroon",
+          "name": "Egusi Soup",
+          "shared": [
+            "soup",
+            "cameroon"
+          ]
+        },
+        {
+          "slug": "mbanga-soup-cameroon",
+          "name": "Mbanga Soup",
+          "shared": [
+            "soup",
+            "cameroon"
+          ]
+        },
+        {
+          "slug": "accra-plantain-cameroon-snack",
+          "name": "Accra Plantain",
+          "shared": [
+            "cameroon"
+          ]
+        },
+        {
+          "slug": "brochettes-cameroon",
+          "name": "Brochettes",
+          "shared": [
+            "cameroon"
+          ]
+        },
+        {
+          "slug": "sanga-cameroon",
+          "name": "Sanga",
+          "shared": [
+            "cameroon"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "matooke-groundnut-sauce-uganda",
+      "name": "Matooke with Groundnut Sauce",
+      "country": "Uganda",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Green bananas served under a rich, nutty peanut sauce.",
+      "imageHost": "images.unsplash.com",
+      "overlaps": [
+        {
+          "slug": "cassava-groundnut-uganda",
+          "name": "Cassava with Groundnut Paste",
+          "shared": [
+            "groundnut",
+            "uganda"
+          ]
+        },
+        {
+          "slug": "groundnut-soup-uganda",
+          "name": "Groundnut Soup",
+          "shared": [
+            "groundnut",
+            "uganda"
+          ]
+        },
+        {
+          "slug": "luwombo-uganda",
+          "name": "Luwombo",
+          "shared": [
+            "uganda"
+          ]
+        },
+        {
+          "slug": "barafu-uganda",
+          "name": "Barafu",
+          "shared": [
+            "uganda"
+          ]
+        },
+        {
+          "slug": "matoke-uganda",
+          "name": "Matoke",
+          "shared": [
+            "uganda"
+          ]
+        },
+        {
+          "slug": "nsenene-uganda",
+          "name": "Nsenene",
+          "shared": [
+            "uganda"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "isombe-rwanda-drc",
+      "name": "Isombe",
+      "country": "Rwanda",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Rwandan cassava leaves pounded and slow-cooked with generous groundnut (peanut) butter, which gives the dish its signature creamy consistency; palm oil is used ",
+      "imageHost": "thumb.wikimedia.org",
+      "overlaps": [
+        {
+          "slug": "isombe-rwanda",
+          "name": "Isombe",
+          "shared": [
+            "isombe",
+            "rwanda"
+          ]
+        },
+        {
+          "slug": "brochettes-rwanda",
+          "name": "Brochettes",
+          "shared": [
+            "rwanda"
+          ]
+        },
+        {
+          "slug": "banana-stew-urukoma-rwanda",
+          "name": "Banana Stew / Urukoma",
+          "shared": [
+            "rwanda"
+          ]
+        },
+        {
+          "slug": "akabenz-rwanda",
+          "name": "Akabenz",
+          "shared": [
+            "rwanda"
+          ]
+        },
+        {
+          "slug": "igisafuliya-rwanda",
+          "name": "Igisafuliya",
+          "shared": [
+            "rwanda"
+          ]
+        },
+        {
+          "slug": "urwagwa-rwanda",
+          "name": "Urwagwa",
+          "shared": [
+            "rwanda"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "fish-curry-east-africa",
+      "name": "Fish Curry",
+      "country": "Tanzania",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Indian Ocean-influenced fish curry with coconut, tamarind, and Swahili spices.",
+      "imageHost": "images.unsplash.com",
+      "overlaps": []
+    },
+    {
+      "slug": "laoka-madagascar",
+      "name": "Laoka",
+      "country": "Madagascar",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Malagasy Rice Accompaniment. In Madagascar, rice is the primary meal, and Laoka refers to any accompaniment that makes the rice palatable, reflecting the island",
+      "imageHost": "upload.wikimedia.org",
+      "overlaps": [
+        {
+          "slug": "bonbon-coco-madagascar",
+          "name": "Bonbon Coco",
+          "shared": [
+            "madagascar"
+          ]
+        },
+        {
+          "slug": "lasopy-madagascar",
+          "name": "Lasopy",
+          "shared": [
+            "madagascar"
+          ]
+        },
+        {
+          "slug": "ravitoto-mitsivalana-madagascar",
+          "name": "Ravitoto Mitsivalana",
+          "shared": [
+            "madagascar"
+          ]
+        },
+        {
+          "slug": "vary-aminanana-madagascar",
+          "name": "Vary Amin'Anana",
+          "shared": [
+            "madagascar"
+          ]
+        },
+        {
+          "slug": "lasary-voatabia-madagascar",
+          "name": "Lasary Voatabia",
+          "shared": [
+            "madagascar"
+          ]
+        },
+        {
+          "slug": "akoho-sy-sakay-madagascar",
+          "name": "Akoho sy Sakay",
+          "shared": [
+            "madagascar"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "maharage-ya-nazi-tanzania",
+      "name": "Maharage ya Nazi",
+      "country": "Tanzania",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Beans cooked in coconut milk and aromatics.",
+      "imageHost": "images.unsplash.com",
+      "overlaps": [
+        {
+          "slug": "wali-wa-nazi-tanzania",
+          "name": "Wali wa Nazi",
+          "shared": [
+            "nazi",
+            "tanzania"
+          ]
+        },
+        {
+          "slug": "ndizi-nyama-tanzania",
+          "name": "Ndizi Nyama",
+          "shared": [
+            "tanzania"
+          ]
+        },
+        {
+          "slug": "mishkaki-tanzania",
+          "name": "Mishkaki",
+          "shared": [
+            "tanzania"
+          ]
+        },
+        {
+          "slug": "urojo-tanzania",
+          "name": "Urojo",
+          "shared": [
+            "tanzania"
+          ]
+        },
+        {
+          "slug": "mchemsho-tanzania",
+          "name": "Mchemsho",
+          "shared": [
+            "tanzania"
+          ]
+        },
+        {
+          "slug": "biryani-yapwani-tanzania",
+          "name": "Biryani ya Pwani",
+          "shared": [
+            "tanzania"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "malewa-uganda",
+      "name": "Malewa",
+      "country": "Uganda",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Ugandan Smoked Bamboo Shoots. This is a specialized tribal delicacy belonging to communities on the slopes of Mt. Elgon in East Africa. It reflects a deep indig",
+      "imageHost": "upload.wikimedia.org",
+      "overlaps": [
+        {
+          "slug": "malewa-smoked-bamboo-uganda",
+          "name": "Malewa (Smoked Bamboo Shoots)",
+          "shared": [
+            "malewa",
+            "uganda"
+          ]
+        },
+        {
+          "slug": "luwombo-uganda",
+          "name": "Luwombo",
+          "shared": [
+            "uganda"
+          ]
+        },
+        {
+          "slug": "barafu-uganda",
+          "name": "Barafu",
+          "shared": [
+            "uganda"
+          ]
+        },
+        {
+          "slug": "matoke-uganda",
+          "name": "Matoke",
+          "shared": [
+            "uganda"
+          ]
+        },
+        {
+          "slug": "nsenene-uganda",
+          "name": "Nsenene",
+          "shared": [
+            "uganda"
+          ]
+        },
+        {
+          "slug": "queen-cake-uganda",
+          "name": "Queen Cake",
+          "shared": [
+            "uganda"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "muriwo-unedovi-zimbabwe",
+      "name": "Muriwo unedovi",
+      "country": "Zimbabwe",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Leafy greens (black jack or rape) cooked with peanut butter.",
+      "imageHost": "images.unsplash.com",
+      "overlaps": [
+        {
+          "slug": "mupunga-unedovi-zimbabwe",
+          "name": "Mupunga unedovi",
+          "shared": [
+            "unedovi",
+            "zimbabwe"
+          ]
+        },
+        {
+          "slug": "muriwo-une-dovi-zimbabwe",
+          "name": "Muriwo une Dovi",
+          "shared": [
+            "muriwo",
+            "zimbabwe"
+          ]
+        },
+        {
+          "slug": "mazondo-zimbabwe",
+          "name": "Mazondo",
+          "shared": [
+            "zimbabwe"
+          ]
+        },
+        {
+          "slug": "guru-nemunyemba-zimbabwe",
+          "name": "Guru neMunyemba",
+          "shared": [
+            "zimbabwe"
+          ]
+        },
+        {
+          "slug": "mutakura-zimbabwe",
+          "name": "Mutakura",
+          "shared": [
+            "zimbabwe"
+          ]
+        },
+        {
+          "slug": "mhandire-zimbabwe",
+          "name": "Mhandire",
+          "shared": [
+            "zimbabwe"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "kaimati-mahamri-breakfast-kenya-tanzania",
+      "name": "Kaimati/Mahamri Breakfast",
+      "country": "Kenya",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Sweet spiced coastal staples.",
+      "imageHost": "thumb.wikimedia.org",
+      "overlaps": [
+        {
+          "slug": "mahamri-kenya",
+          "name": "Mahamri",
+          "shared": [
+            "mahamri",
+            "kenya"
+          ]
+        },
+        {
+          "slug": "mchuzi-wa-samaki-fish-kenya-tanzania",
+          "name": "Mchuzi wa Samaki (Fish in Coconut)",
+          "shared": [
+            "kenya",
+            "tanzania"
+          ]
+        },
+        {
+          "slug": "african-tea-kenya",
+          "name": "African Tea",
+          "shared": [
+            "kenya"
+          ]
+        },
+        {
+          "slug": "fried-tilapia-kenya",
+          "name": "Tilapia Fry",
+          "shared": [
+            "kenya"
+          ]
+        },
+        {
+          "slug": "biriyani-ya-pwani-kenya-coast",
+          "name": "Biriyani ya Pwani",
+          "shared": [
+            "kenya"
+          ]
+        },
+        {
+          "slug": "irio-kenya",
+          "name": "Irio",
+          "shared": [
+            "kenya"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "pepesup-equatorial-guinea",
+      "name": "Pepesup",
+      "country": "Equatorial Guinea",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Spiced pepper soup with fish or meat — a bold, fiery Equatoguinean classic.",
+      "imageHost": "images.unsplash.com",
+      "overlaps": [
+        {
+          "slug": "arroz-con-coco-guineano-equatorial-guinea",
+          "name": "Arroz con Coco Guineano",
+          "shared": [
+            "equatorial",
+            "guinea"
+          ]
+        },
+        {
+          "slug": "fish-in-leaves-equatorial-guinea",
+          "name": "Fish in Leaves",
+          "shared": [
+            "equatorial",
+            "guinea"
+          ]
+        },
+        {
+          "slug": "bilá-equatorial-guinea",
+          "name": "Bilá",
+          "shared": [
+            "equatorial",
+            "guinea"
+          ]
+        },
+        {
+          "slug": "sopa-de-pescado-bata-equatorial-guinea",
+          "name": "Sopa de Pescado Bata",
+          "shared": [
+            "equatorial",
+            "guinea"
+          ]
+        },
+        {
+          "slug": "envuelto-de-yuca-equatorial-guinea",
+          "name": "Envuelto de Yuca",
+          "shared": [
+            "equatorial",
+            "guinea"
+          ]
+        },
+        {
+          "slug": "mbinga-equatorial-guinea",
+          "name": "Mbinga",
+          "shared": [
+            "equatorial",
+            "guinea"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "koki-cameroon",
+      "name": "Koki",
+      "country": "Cameroon",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Black-eyed pea pudding cooked in banana leaves with palm oil and spices.",
+      "imageHost": "images.unsplash.com",
+      "overlaps": [
+        {
+          "slug": "koki-black-eyed-pea-pudding-cameroon",
+          "name": "Koki (Black-Eyed Pea Pudding)",
+          "shared": [
+            "koki",
+            "cameroon"
+          ]
+        },
+        {
+          "slug": "accra-plantain-cameroon-snack",
+          "name": "Accra Plantain",
+          "shared": [
+            "cameroon"
+          ]
+        },
+        {
+          "slug": "achu-yellow-soup-cameroon",
+          "name": "Achu and Yellow Soup",
+          "shared": [
+            "cameroon"
+          ]
+        },
+        {
+          "slug": "brochettes-cameroon",
+          "name": "Brochettes",
+          "shared": [
+            "cameroon"
+          ]
+        },
+        {
+          "slug": "sanga-cameroon",
+          "name": "Sanga",
+          "shared": [
+            "cameroon"
+          ]
+        },
+        {
+          "slug": "bili-bili-cameroon",
+          "name": "Bili-bili",
+          "shared": [
+            "cameroon"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "chere-gambia",
+      "name": "Chere",
+      "country": "Gambia",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Millet couscous with sour milk.",
+      "imageHost": "www.internationalcuisine.com",
+      "overlaps": [
+        {
+          "slug": "chura-gerte-gambia",
+          "name": "Chura-Gerte",
+          "shared": [
+            "gambia"
+          ]
+        },
+        {
+          "slug": "nyebbeh-gambia",
+          "name": "Nyebbeh",
+          "shared": [
+            "gambia"
+          ]
+        },
+        {
+          "slug": "benachin-gambia",
+          "name": "Benachin",
+          "shared": [
+            "gambia"
+          ]
+        },
+        {
+          "slug": "benachin-vegetable-gambia",
+          "name": "Benachin (Vegetable)",
+          "shared": [
+            "gambia"
+          ]
+        },
+        {
+          "slug": "chereh-gambia",
+          "name": "Chereh",
+          "shared": [
+            "gambia"
+          ]
+        },
+        {
+          "slug": "base-nyebbe-gambia",
+          "name": "Base Nyebbe",
+          "shared": [
+            "gambia"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "xima-mozambique-staple",
+      "name": "Xima",
+      "country": "Mozambique",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Mozambique's maize porridge staple — the foundation of every Mozambican meal.",
+      "imageHost": "thumb.wikimedia.org",
+      "overlaps": [
+        {
+          "slug": "xima-mozambique",
+          "name": "Xima",
+          "shared": [
+            "xima",
+            "mozambique"
+          ]
+        },
+        {
+          "slug": "bolo-de-mandioca-mozambique",
+          "name": "Bolo de Mandioca",
+          "shared": [
+            "mozambique"
+          ]
+        },
+        {
+          "slug": "amêijoas-à-moçambicana-mozambique",
+          "name": "Amêijoas à Moçambicana",
+          "shared": [
+            "mozambique"
+          ]
+        },
+        {
+          "slug": "matata-mozambique",
+          "name": "Matata",
+          "shared": [
+            "mozambique"
+          ]
+        },
+        {
+          "slug": "camarão-com-alho-mozambique",
+          "name": "Camarão com alho",
+          "shared": [
+            "mozambique"
+          ]
+        },
+        {
+          "slug": "caril-de-caracois-mozambique",
+          "name": "Caril de Caracois",
+          "shared": [
+            "mozambique"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "masa-waina-nigeria-north",
+      "name": "Masa (Waina)",
+      "country": "Nigeria",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Spongy rice pancakes.",
+      "imageHost": "live.staticflickr.com",
+      "overlaps": [
+        {
+          "slug": "miyan-geda-groundnut-soup-nigeria-north",
+          "name": "Miyan Geda (Groundnut Soup)",
+          "shared": [
+            "nigeria",
+            "north"
+          ]
+        },
+        {
+          "slug": "masa-nigeria",
+          "name": "Masa",
+          "shared": [
+            "masa",
+            "nigeria"
+          ]
+        },
+        {
+          "slug": "abacha-african-salad-nigeria",
+          "name": "Abacha (African Salad)",
+          "shared": [
+            "nigeria"
+          ]
+        },
+        {
+          "slug": "ayamase-ofada-green-stew-nigeria",
+          "name": "Ayamase (Ofada Green Stew)",
+          "shared": [
+            "nigeria"
+          ]
+        },
+        {
+          "slug": "akara-nigeria",
+          "name": "Akara",
+          "shared": [
+            "nigeria"
+          ]
+        },
+        {
+          "slug": "afang-soup-nigeria",
+          "name": "Afang Soup",
+          "shared": [
+            "nigeria"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "cassava-leaf-stew-central-africa",
+      "name": "Cassava Leaf Stew",
+      "country": "Republic of the Congo",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Pounded cassava leaves cooked with palm oil and protein — a Central African essential.",
+      "imageHost": "qfctezxqcomhrasrsvjg.supabase.co",
+      "overlaps": [
+        {
+          "slug": "bean-and-plantain-stew",
+          "name": "Bean and Plantain Stew",
+          "shared": [
+            "stew"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ndiwo-ya-khwanya-malawi",
+      "name": "Ndiwo ya Khwanya",
+      "country": "Malawi",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Pumpkin leaves cooked as a relish with tomatoes and onions.",
+      "imageHost": "images.unsplash.com",
+      "overlaps": [
+        {
+          "slug": "nsima-ndiwo-malawi",
+          "name": "Nsima with Ndiwo",
+          "shared": [
+            "ndiwo",
+            "malawi"
+          ]
+        },
+        {
+          "slug": "ndiwo-yamasamba-malawi",
+          "name": "Ndiwo Yamasamba",
+          "shared": [
+            "ndiwo",
+            "malawi"
+          ]
+        },
+        {
+          "slug": "ntedza-ndi-khwanya-malawi",
+          "name": "Ntedza ndi Khwanya",
+          "shared": [
+            "khwanya",
+            "malawi"
+          ]
+        },
+        {
+          "slug": "mkhuto-malawi",
+          "name": "Mkhuto",
+          "shared": [
+            "malawi"
+          ]
+        },
+        {
+          "slug": "bonongwe-malawi",
+          "name": "Bonongwe",
+          "shared": [
+            "malawi"
+          ]
+        },
+        {
+          "slug": "theravu-malawi",
+          "name": "Theravu",
+          "shared": [
+            "malawi"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "obushera-uganda",
+      "name": "Obushera",
+      "country": "Uganda",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Ugandan Fermented Cereal Drink. A ubiquitous traditional beverage in Uganda, consumed daily for energy and as a symbol of hospitality.",
+      "imageHost": "upload.wikimedia.org",
+      "overlaps": [
+        {
+          "slug": "luwombo-uganda",
+          "name": "Luwombo",
+          "shared": [
+            "uganda"
+          ]
+        },
+        {
+          "slug": "barafu-uganda",
+          "name": "Barafu",
+          "shared": [
+            "uganda"
+          ]
+        },
+        {
+          "slug": "matoke-uganda",
+          "name": "Matoke",
+          "shared": [
+            "uganda"
+          ]
+        },
+        {
+          "slug": "nsenene-uganda",
+          "name": "Nsenene",
+          "shared": [
+            "uganda"
+          ]
+        },
+        {
+          "slug": "queen-cake-uganda",
+          "name": "Queen Cake",
+          "shared": [
+            "uganda"
+          ]
+        },
+        {
+          "slug": "malakwang-uganda",
+          "name": "Malakwang",
+          "shared": [
+            "uganda"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "saka-saka-ya-congo",
+      "name": "Saka-Saka ya Congo",
+      "country": "Republic of the Congo",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Republic of Congo's version of cassava leaf stew with palm oil and dried shrimp.",
+      "imageHost": "encrypted-tbn0.gstatic.com",
+      "overlaps": [
+        {
+          "slug": "saka-saka-congo",
+          "name": "Saka Saka Congolais",
+          "shared": [
+            "saka",
+            "congo"
+          ]
+        },
+        {
+          "slug": "saka-madesu-republic-of-the-congo",
+          "name": "Saka Madesu",
+          "shared": [
+            "saka",
+            "congo"
+          ]
+        },
+        {
+          "slug": "loso-na-madesu-republic-of-the-congo",
+          "name": "Loso na Madesu",
+          "shared": [
+            "congo"
+          ]
+        },
+        {
+          "slug": "pondu-na-ngulu-republic-of-the-congo",
+          "name": "Pondu na Ngulu",
+          "shared": [
+            "congo"
+          ]
+        },
+        {
+          "slug": "viande-bouchanee-congo",
+          "name": "Viande Bouchanée",
+          "shared": [
+            "congo"
+          ]
+        },
+        {
+          "slug": "liboke-ya-malangwa-republic-of-the-congo",
+          "name": "Liboke ya Malangwa",
+          "shared": [
+            "congo"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "matapa-mozambique",
+      "name": "Matapa",
+      "country": "Mozambique",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Creamy coastal greens.",
+      "imageHost": "thumb.wikimedia.org",
+      "overlaps": [
+        {
+          "slug": "bolo-de-mandioca-mozambique",
+          "name": "Bolo de Mandioca",
+          "shared": [
+            "mozambique"
+          ]
+        },
+        {
+          "slug": "amêijoas-à-moçambicana-mozambique",
+          "name": "Amêijoas à Moçambicana",
+          "shared": [
+            "mozambique"
+          ]
+        },
+        {
+          "slug": "matata-mozambique",
+          "name": "Matata",
+          "shared": [
+            "mozambique"
+          ]
+        },
+        {
+          "slug": "camarão-com-alho-mozambique",
+          "name": "Camarão com alho",
+          "shared": [
+            "mozambique"
+          ]
+        },
+        {
+          "slug": "caril-de-caracois-mozambique",
+          "name": "Caril de Caracois",
+          "shared": [
+            "mozambique"
+          ]
+        },
+        {
+          "slug": "bolo-polana-mozambique",
+          "name": "Bolo Polana",
+          "shared": [
+            "mozambique"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "zrig-bidhan-mauritania",
+      "name": "Zrig Bidhan",
+      "country": "Mauritania",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Sweetened camel milk.",
+      "imageHost": "qfctezxqcomhrasrsvjg.supabase.co",
+      "overlaps": [
+        {
+          "slug": "zrig-mauritania",
+          "name": "Zrig",
+          "shared": [
+            "zrig",
+            "mauritania"
+          ]
+        },
+        {
+          "slug": "lakh-mauritania",
+          "name": "Lakh",
+          "shared": [
+            "mauritania"
+          ]
+        },
+        {
+          "slug": "baobab-juice-mauritania",
+          "name": "Baobab Juice",
+          "shared": [
+            "mauritania"
+          ]
+        },
+        {
+          "slug": "mahfe-mauritanien-mauritania",
+          "name": "Mahfe Mauritanien",
+          "shared": [
+            "mauritania"
+          ]
+        },
+        {
+          "slug": "aiche-mauritania",
+          "name": "Aiche",
+          "shared": [
+            "mauritania"
+          ]
+        },
+        {
+          "slug": "zerdya-mauritania",
+          "name": "Zerdya",
+          "shared": [
+            "mauritania"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "bitterleaf-soup-cameroon",
+      "name": "Bitterleaf Soup",
+      "country": "Cameroon",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Bitterleaf and cocoyam soup with meat, crayfish, and palm oil.",
+      "imageHost": "images.unsplash.com",
+      "overlaps": [
+        {
+          "slug": "achu-yellow-soup-cameroon",
+          "name": "Achu and Yellow Soup",
+          "shared": [
+            "soup",
+            "cameroon"
+          ]
+        },
+        {
+          "slug": "egusi-soup-cameroon",
+          "name": "Egusi Soup",
+          "shared": [
+            "soup",
+            "cameroon"
+          ]
+        },
+        {
+          "slug": "mbanga-soup-cameroon",
+          "name": "Mbanga Soup",
+          "shared": [
+            "soup",
+            "cameroon"
+          ]
+        },
+        {
+          "slug": "accra-plantain-cameroon-snack",
+          "name": "Accra Plantain",
+          "shared": [
+            "cameroon"
+          ]
+        },
+        {
+          "slug": "brochettes-cameroon",
+          "name": "Brochettes",
+          "shared": [
+            "cameroon"
+          ]
+        },
+        {
+          "slug": "sanga-cameroon",
+          "name": "Sanga",
+          "shared": [
+            "cameroon"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "chimodho-zimbabwe",
+      "name": "Chimodho",
+      "country": "Zimbabwe",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Traditional Zimbabwean cornbread baked over coals or in an oven.",
+      "imageHost": "images.unsplash.com",
+      "overlaps": [
+        {
+          "slug": "mazondo-zimbabwe",
+          "name": "Mazondo",
+          "shared": [
+            "zimbabwe"
+          ]
+        },
+        {
+          "slug": "guru-nemunyemba-zimbabwe",
+          "name": "Guru neMunyemba",
+          "shared": [
+            "zimbabwe"
+          ]
+        },
+        {
+          "slug": "mutakura-zimbabwe",
+          "name": "Mutakura",
+          "shared": [
+            "zimbabwe"
+          ]
+        },
+        {
+          "slug": "mhandire-zimbabwe",
+          "name": "Mhandire",
+          "shared": [
+            "zimbabwe"
+          ]
+        },
+        {
+          "slug": "nhedzi-zimbabwe",
+          "name": "Nhedzi",
+          "shared": [
+            "zimbabwe"
+          ]
+        },
+        {
+          "slug": "chimukuyu-zimbabwe",
+          "name": "Chimukuyu",
+          "shared": [
+            "zimbabwe"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "spinach-stew-car",
+      "name": "Spinach Stew",
+      "country": "Central African Republic",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Wild or cultivated leafy greens cooked with palm oil and dried fish.",
+      "imageHost": "images.unsplash.com",
+      "overlaps": [
+        {
+          "slug": "ngunza-car-central-african-republic",
+          "name": "Ngunza CAR",
+          "shared": [
+            "car"
+          ]
+        },
+        {
+          "slug": "riz-aux-arachides-car-central-african-republic",
+          "name": "Riz aux Arachides CAR",
+          "shared": [
+            "car"
+          ]
+        },
+        {
+          "slug": "gozo-car",
+          "name": "Gozo",
+          "shared": [
+            "car"
+          ]
+        },
+        {
+          "slug": "kanda-car",
+          "name": "Kanda",
+          "shared": [
+            "car"
+          ]
+        },
+        {
+          "slug": "daraba-car",
+          "name": "Daraba",
+          "shared": [
+            "car"
+          ]
+        },
+        {
+          "slug": "maboke-car",
+          "name": "Maboké",
+          "shared": [
+            "car"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "banku-gh",
+      "name": "Banku (Fermented Corn & Cassava)",
+      "country": "Ghana",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Sour, steamed dough from fermented corn and cassava.",
+      "imageHost": "upload.wikimedia.org",
+      "overlaps": [
+        {
+          "slug": "banku-and-tilapia-ghana",
+          "name": "Banku and Tilapia",
+          "shared": [
+            "banku"
+          ]
+        },
+        {
+          "slug": "banku-ghana",
+          "name": "Banku",
+          "shared": [
+            "banku"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "chambo-ya-kuuka-malawi",
+      "name": "Chambo ya Kuuka",
+      "country": "Malawi",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Lake Malawi favorite.",
+      "imageHost": "thumb.wikimedia.org",
+      "overlaps": [
+        {
+          "slug": "chambo-grilled-lake-malawi",
+          "name": "Chambo Fish",
+          "shared": [
+            "chambo",
+            "malawi"
+          ]
+        },
+        {
+          "slug": "chambo-malawi",
+          "name": "Chambo",
+          "shared": [
+            "chambo",
+            "malawi"
+          ]
+        },
+        {
+          "slug": "mkhuto-malawi",
+          "name": "Mkhuto",
+          "shared": [
+            "malawi"
+          ]
+        },
+        {
+          "slug": "bonongwe-malawi",
+          "name": "Bonongwe",
+          "shared": [
+            "malawi"
+          ]
+        },
+        {
+          "slug": "theravu-malawi",
+          "name": "Theravu",
+          "shared": [
+            "malawi"
+          ]
+        },
+        {
+          "slug": "mkate-wa-sinya-malawi",
+          "name": "Mkate wa Sinya",
+          "shared": [
+            "malawi"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dholl-puri-cari-gros-pois-mauritius",
+      "name": "Dholl Puri with Cari Gros Pois",
+      "country": "Mauritius",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Beloved street wrap.",
+      "imageHost": "recette-ile-maurice.com",
+      "overlaps": [
+        {
+          "slug": "dholl-puri-mauritius",
+          "name": "Dholl Puri",
+          "shared": [
+            "dholl",
+            "puri",
+            "mauritius"
+          ]
+        },
+        {
+          "slug": "cari-poulet-mauricien-mauritius",
+          "name": "Cari Poulet Mauricien",
+          "shared": [
+            "cari",
+            "mauritius"
+          ]
+        },
+        {
+          "slug": "alouda-mauritius",
+          "name": "Alouda",
+          "shared": [
+            "mauritius"
+          ]
+        },
+        {
+          "slug": "bol-renversé-mauritius",
+          "name": "Bol Renversé",
+          "shared": [
+            "mauritius"
+          ]
+        },
+        {
+          "slug": "gateau-piment-mauritius",
+          "name": "Gateau Piment",
+          "shared": [
+            "mauritius"
+          ]
+        },
+        {
+          "slug": "achard-légumes-mauricien-mauritius",
+          "name": "Achard Légumes Mauricien",
+          "shared": [
+            "mauritius"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dovi-zimbabwe",
+      "name": "Dovi",
+      "country": "Zimbabwe",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Peanut butter stew with chicken or vegetables — Zimbabwe's beloved comfort dish.",
+      "imageHost": "thumb.wikimedia.org",
+      "overlaps": [
+        {
+          "slug": "dovi-zimbabwe-peanut-stew",
+          "name": "Dovi",
+          "shared": [
+            "dovi",
+            "zimbabwe"
+          ]
+        },
+        {
+          "slug": "muriwo-une-dovi-zimbabwe",
+          "name": "Muriwo une Dovi",
+          "shared": [
+            "dovi",
+            "zimbabwe"
+          ]
+        },
+        {
+          "slug": "mazondo-zimbabwe",
+          "name": "Mazondo",
+          "shared": [
+            "zimbabwe"
+          ]
+        },
+        {
+          "slug": "guru-nemunyemba-zimbabwe",
+          "name": "Guru neMunyemba",
+          "shared": [
+            "zimbabwe"
+          ]
+        },
+        {
+          "slug": "mutakura-zimbabwe",
+          "name": "Mutakura",
+          "shared": [
+            "zimbabwe"
+          ]
+        },
+        {
+          "slug": "mhandire-zimbabwe",
+          "name": "Mhandire",
+          "shared": [
+            "zimbabwe"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "eru-afang-soup-nigeria-cameroon",
+      "name": "Eru (Afang) Soup",
+      "country": "Nigeria",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Leaf-forward, hearty.",
+      "imageHost": "images.unsplash.com",
+      "overlaps": [
+        {
+          "slug": "afang-soup-nigeria",
+          "name": "Afang Soup",
+          "shared": [
+            "afang",
+            "soup",
+            "nigeria"
+          ]
+        },
+        {
+          "slug": "banga-soup-nigeria",
+          "name": "Banga Soup",
+          "shared": [
+            "soup",
+            "nigeria"
+          ]
+        },
+        {
+          "slug": "pepe-soup-nigeria",
+          "name": "Pepe Soup",
+          "shared": [
+            "soup",
+            "nigeria"
+          ]
+        },
+        {
+          "slug": "pepper-soup-nigeria",
+          "name": "Pepper Soup",
+          "shared": [
+            "soup",
+            "nigeria"
+          ]
+        },
+        {
+          "slug": "egusi-pepper-soup-nigeria",
+          "name": "Egusi Pepper Soup",
+          "shared": [
+            "soup",
+            "nigeria"
+          ]
+        },
+        {
+          "slug": "egusi-soup-nigeria",
+          "name": "Egusi Soup",
+          "shared": [
+            "soup",
+            "nigeria"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "firfir-chechebsa-ethiopia-eritrea",
+      "name": "Firfir (Chechebsa)",
+      "country": "Ethiopia",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Spicy, quick breakfast.",
+      "imageHost": "qfctezxqcomhrasrsvjg.supabase.co",
+      "overlaps": [
+        {
+          "slug": "firfir-ethiopia",
+          "name": "Firfir",
+          "shared": [
+            "firfir",
+            "ethiopia"
+          ]
+        },
+        {
+          "slug": "misir-wat-ethiopia",
+          "name": "Misir Wat",
+          "shared": [
+            "ethiopia"
+          ]
+        },
+        {
+          "slug": "doro-wat-ethiopia",
+          "name": "Doro Wat",
+          "shared": [
+            "ethiopia"
+          ]
+        },
+        {
+          "slug": "atakilt-wat-ethiopia",
+          "name": "Atakilt Wat",
+          "shared": [
+            "ethiopia"
+          ]
+        },
+        {
+          "slug": "gored-gored-ethiopia",
+          "name": "Gored Gored",
+          "shared": [
+            "ethiopia"
+          ]
+        },
+        {
+          "slug": "timatim-salad-ethiopia",
+          "name": "Timatim Salad",
+          "shared": [
+            "ethiopia"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "luwombo-steamed-uganda",
+      "name": "Luwombo (Steamed in Banana Leaves)",
+      "country": "Uganda",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Royal Buganda technique.",
+      "imageHost": "thumb.wikimedia.org",
+      "overlaps": [
+        {
+          "slug": "luwombo-uganda",
+          "name": "Luwombo",
+          "shared": [
+            "luwombo",
+            "uganda"
+          ]
+        },
+        {
+          "slug": "luwombo-nsenene-uganda",
+          "name": "Luwombo ya Nsenene",
+          "shared": [
+            "luwombo",
+            "uganda"
+          ]
+        },
+        {
+          "slug": "matoke-banana-stew-uganda",
+          "name": "Matoke (Banana Stew)",
+          "shared": [
+            "banana",
+            "uganda"
+          ]
+        },
+        {
+          "slug": "banana-beer-uganda",
+          "name": "Banana Beer",
+          "shared": [
+            "banana",
+            "uganda"
+          ]
+        },
+        {
+          "slug": "barafu-uganda",
+          "name": "Barafu",
+          "shared": [
+            "uganda"
+          ]
+        },
+        {
+          "slug": "matoke-uganda",
+          "name": "Matoke",
+          "shared": [
+            "uganda"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ladob-sweet-seychelles",
+      "name": "Ladob (Sweet)",
+      "country": "Seychelles",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Island comfort pudding.",
+      "imageHost": "upload.wikimedia.org",
+      "overlaps": [
+        {
+          "slug": "ladob-sale-seychelles",
+          "name": "Ladob Sale",
+          "shared": [
+            "ladob",
+            "seychelles"
+          ]
+        },
+        {
+          "slug": "ladob-banann-seychelles",
+          "name": "Ladob Banann",
+          "shared": [
+            "ladob",
+            "seychelles"
+          ]
+        },
+        {
+          "slug": "ladob-seychelles",
+          "name": "Ladob",
+          "shared": [
+            "ladob",
+            "seychelles"
+          ]
+        },
+        {
+          "slug": "ladob-savoury-seychelles",
+          "name": "Ladob Savoury",
+          "shared": [
+            "ladob",
+            "seychelles"
+          ]
+        },
+        {
+          "slug": "bouillon-tec-tec-seychelles",
+          "name": "Bouillon Tec-Tec",
+          "shared": [
+            "seychelles"
+          ]
+        },
+        {
+          "slug": "kari-zourit-seychelles",
+          "name": "Kari Zourit",
+          "shared": [
+            "seychelles"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mahshi-cromb-egypt",
+      "name": "Mahshi Cromb",
+      "country": "Egypt",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Egyptian Stuffed Cabbage. A cornerstone of Egyptian home cooking, traditionally prepared for large family gatherings.",
+      "imageHost": "upload.wikimedia.org",
+      "overlaps": [
+        {
+          "slug": "mahshi-cromb-cairo-egypt",
+          "name": "Mahshi Cromb Cairo",
+          "shared": [
+            "mahshi",
+            "cromb",
+            "egypt"
+          ]
+        },
+        {
+          "slug": "mahshi-potato",
+          "name": "Mahshi Potato (Batates Mahshiya)",
+          "shared": [
+            "mahshi"
+          ]
+        },
+        {
+          "slug": "stuffed-squid-alexandrian",
+          "name": "Stuffed Squid Alexandrian (Kalamari Mahshi)",
+          "shared": [
+            "mahshi"
+          ]
+        },
+        {
+          "slug": "karkade-egypt",
+          "name": "Karkade",
+          "shared": [
+            "egypt"
+          ]
+        },
+        {
+          "slug": "fattah-egypt",
+          "name": "Fattah",
+          "shared": [
+            "egypt"
+          ]
+        },
+        {
+          "slug": "mahshi-kousa-w-bazenjan",
+          "name": "Mahshi Kousa w Bazenjan",
+          "shared": [
+            "mahshi"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "millet-porridge-horn-africa",
+      "name": "Millet Porridge",
+      "country": "Ethiopia",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Thick millet or teff porridge eaten plain or with spiced butter — ancient Horn staple.",
+      "imageHost": "images.unsplash.com",
+      "overlaps": [
+        {
+          "slug": "niter-kibbeh-horn",
+          "name": "Niter Kibbeh",
+          "shared": [
+            "horn"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "miyan-kuka-nigeria",
+      "name": "Miyan Kuka",
+      "country": "Nigeria",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Northern Nigerian Baobab Soup. An earthy, signature soup of Northern Nigeria, traditionally served with tuwo staples.",
+      "imageHost": "encrypted-tbn0.gstatic.com",
+      "overlaps": [
+        {
+          "slug": "miyan-kuka-baobab-soup-nigeria",
+          "name": "Miyan Kuka (Baobab Leaf Soup)",
+          "shared": [
+            "miyan",
+            "kuka",
+            "nigeria"
+          ]
+        },
+        {
+          "slug": "miyan-geda-groundnut-soup-nigeria-north",
+          "name": "Miyan Geda (Groundnut Soup)",
+          "shared": [
+            "miyan",
+            "nigeria"
+          ]
+        },
+        {
+          "slug": "miyan-kubewa-nigeria",
+          "name": "Miyan Kubewa",
+          "shared": [
+            "miyan",
+            "nigeria"
+          ]
+        },
+        {
+          "slug": "tuwo-shinkafa-miyan-taushe-nigeria",
+          "name": "Tuwo Shinkafa with Miyan Taushe",
+          "shared": [
+            "miyan",
+            "nigeria"
+          ]
+        },
+        {
+          "slug": "abacha-african-salad-nigeria",
+          "name": "Abacha (African Salad)",
+          "shared": [
+            "nigeria"
+          ]
+        },
+        {
+          "slug": "ayamase-ofada-green-stew-nigeria",
+          "name": "Ayamase (Ofada Green Stew)",
+          "shared": [
+            "nigeria"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "moimoi-pap-ng",
+      "name": "Moimoi Slices with Pap",
+      "country": "Nigeria",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Sliced moin moin served with fermented corn pap.",
+      "imageHost": "live.staticflickr.com",
+      "overlaps": [
+        {
+          "slug": "akara-and-pap-nigeria",
+          "name": "Akara and Pap",
+          "shared": [
+            "pap"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mopane-worms-zimbabwe",
+      "name": "Mopane Worms",
+      "country": "Zimbabwe",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Sun-dried or fried mopane caterpillars eaten as a high-protein snack or relish.",
+      "imageHost": "images.unsplash.com",
+      "overlaps": [
+        {
+          "slug": "madora-zimbabwe-mopane-worms",
+          "name": "Madora",
+          "shared": [
+            "mopane",
+            "worms",
+            "zimbabwe"
+          ]
+        },
+        {
+          "slug": "mazondo-zimbabwe",
+          "name": "Mazondo",
+          "shared": [
+            "zimbabwe"
+          ]
+        },
+        {
+          "slug": "guru-nemunyemba-zimbabwe",
+          "name": "Guru neMunyemba",
+          "shared": [
+            "zimbabwe"
+          ]
+        },
+        {
+          "slug": "mutakura-zimbabwe",
+          "name": "Mutakura",
+          "shared": [
+            "zimbabwe"
+          ]
+        },
+        {
+          "slug": "mhandire-zimbabwe",
+          "name": "Mhandire",
+          "shared": [
+            "zimbabwe"
+          ]
+        },
+        {
+          "slug": "nhedzi-zimbabwe",
+          "name": "Nhedzi",
+          "shared": [
+            "zimbabwe"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ofe-oha-nigeria",
+      "name": "Ofe Oha",
+      "country": "Nigeria",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Nigeria. A prized aromatic soup from Southeastern Nigeria, it utilizes oha leaves and is traditionally thickened with cocoyam paste.",
+      "imageHost": "encrypted-tbn0.gstatic.com",
+      "overlaps": [
+        {
+          "slug": "ofe-oha-leaf-soup-nigeria",
+          "name": "Ofe Oha (Oha Leaf Soup)",
+          "shared": [
+            "ofe",
+            "oha",
+            "nigeria"
+          ]
+        },
+        {
+          "slug": "pounded-yam-ofe-nsala-nigeria",
+          "name": "Pounded Yam with Ofe Nsala",
+          "shared": [
+            "ofe",
+            "nigeria"
+          ]
+        },
+        {
+          "slug": "ofe-nsala-white-soup-nigeria",
+          "name": "Ofe Nsala (White Soup)",
+          "shared": [
+            "ofe",
+            "nigeria"
+          ]
+        },
+        {
+          "slug": "ofe-onugbu-nigeria",
+          "name": "Ofe Onugbu",
+          "shared": [
+            "ofe",
+            "nigeria"
+          ]
+        },
+        {
+          "slug": "oha-seed-sauce-nigeria",
+          "name": "Oha Seed Sauce",
+          "shared": [
+            "oha",
+            "nigeria"
+          ]
+        },
+        {
+          "slug": "oha-soup-nigeria",
+          "name": "Oha Soup",
+          "shared": [
+            "oha",
+            "nigeria"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "pweza-wa-nazi-tanzania",
+      "name": "Pweza wa Nazi",
+      "country": "Tanzania",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Tanzanian Octopus in Coconut. A heritage dish from Zanzibar and coastal Tanzania, highlighting the region's abundant seafood and coconut resources.",
+      "imageHost": "qfctezxqcomhrasrsvjg.supabase.co",
+      "overlaps": [
+        {
+          "slug": "pweza-wa-nazi-octopus-zanzibar",
+          "name": "Pweza wa Nazi (Octopus in Coconut)",
+          "shared": [
+            "pweza",
+            "nazi"
+          ]
+        },
+        {
+          "slug": "wali-wa-nazi-tanzania",
+          "name": "Wali wa Nazi",
+          "shared": [
+            "nazi",
+            "tanzania"
+          ]
+        },
+        {
+          "slug": "ndizi-nyama-tanzania",
+          "name": "Ndizi Nyama",
+          "shared": [
+            "tanzania"
+          ]
+        },
+        {
+          "slug": "mishkaki-tanzania",
+          "name": "Mishkaki",
+          "shared": [
+            "tanzania"
+          ]
+        },
+        {
+          "slug": "urojo-tanzania",
+          "name": "Urojo",
+          "shared": [
+            "tanzania"
+          ]
+        },
+        {
+          "slug": "mchemsho-tanzania",
+          "name": "Mchemsho",
+          "shared": [
+            "tanzania"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "rfalfouza-morocco",
+      "name": "Rfalfouza",
+      "country": "Morocco",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Moroccan Almond-Orange Cake. A moist and aromatic tea cake from Morocco, Rfalfouza utilizes semolina and ground almonds instead of traditional wheat flour. It i",
+      "imageHost": "encrypted-tbn0.gstatic.com",
+      "overlaps": [
+        {
+          "slug": "rfalfouza-almond-orange-cake-morocco",
+          "name": "Rfalfouza (Almond-Orange Semolina Cake)",
+          "shared": [
+            "rfalfouza",
+            "morocco"
+          ]
+        },
+        {
+          "slug": "mlaoui-morocco",
+          "name": "Mlaoui (Flaky Rolled Flatbread)",
+          "shared": [
+            "morocco"
+          ]
+        },
+        {
+          "slug": "brochettes-morocco",
+          "name": "Moroccan Brochettes (Grilled Meat Skewers)",
+          "shared": [
+            "morocco"
+          ]
+        },
+        {
+          "slug": "chorba-morocco",
+          "name": "Moroccan Chorba (Vegetable and Vermicelli Soup)",
+          "shared": [
+            "morocco"
+          ]
+        },
+        {
+          "slug": "moroccan-avocado-juice-morocco",
+          "name": "Moroccan Avocado Juice (Avocado Almond Shake)",
+          "shared": [
+            "morocco"
+          ]
+        },
+        {
+          "slug": "marinated-olives-morocco",
+          "name": "Moroccan Marinated Olives",
+          "shared": [
+            "morocco"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "smoked-fish-saka-saka-congo",
+      "name": "Smoked Fish with Saka-Saka",
+      "country": "Republic of the Congo",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Cassava leaf stew cooked with smoked river fish — a Congo River classic.",
+      "imageHost": "qfctezxqcomhrasrsvjg.supabase.co",
+      "overlaps": [
+        {
+          "slug": "smoked-fish-republic-of-the-congo",
+          "name": "Smoked Fish",
+          "shared": [
+            "smoked",
+            "fish",
+            "congo"
+          ]
+        },
+        {
+          "slug": "saka-saka-congo",
+          "name": "Saka Saka Congolais",
+          "shared": [
+            "saka",
+            "congo"
+          ]
+        },
+        {
+          "slug": "saka-madesu-republic-of-the-congo",
+          "name": "Saka Madesu",
+          "shared": [
+            "saka",
+            "congo"
+          ]
+        },
+        {
+          "slug": "loso-na-madesu-republic-of-the-congo",
+          "name": "Loso na Madesu",
+          "shared": [
+            "congo"
+          ]
+        },
+        {
+          "slug": "pondu-na-ngulu-republic-of-the-congo",
+          "name": "Pondu na Ngulu",
+          "shared": [
+            "congo"
+          ]
+        },
+        {
+          "slug": "viande-bouchanee-congo",
+          "name": "Viande Bouchanée",
+          "shared": [
+            "congo"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "thiakry-degue-senegal",
+      "name": "Thiakry (Degue)",
+      "country": "Senegal",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Creamy millet dessert/breakfast.",
+      "imageHost": "thumb.wikimedia.org",
+      "overlaps": [
+        {
+          "slug": "thiakry-senegal",
+          "name": "Thiakry",
+          "shared": [
+            "thiakry",
+            "senegal"
+          ]
+        },
+        {
+          "slug": "bouye-juice-senegal",
+          "name": "Bouye Juice",
+          "shared": [
+            "senegal"
+          ]
+        },
+        {
+          "slug": "ataya-senegal",
+          "name": "Ataya",
+          "shared": [
+            "senegal"
+          ]
+        },
+        {
+          "slug": "benachin-fish-senegal",
+          "name": "Benachin (Fish)",
+          "shared": [
+            "senegal"
+          ]
+        },
+        {
+          "slug": "mafe-senegal",
+          "name": "Mafé",
+          "shared": [
+            "senegal"
+          ]
+        },
+        {
+          "slug": "boulettes-de-poisson-senegal",
+          "name": "Boulettes de Poisson",
+          "shared": [
+            "senegal"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "t-burkina-faso",
+      "name": "Tô",
+      "country": "Burkina Faso",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Thick millet or sorghum porridge — the Burkinabé staple eaten with okra sauce or baobab leaf broth.",
+      "imageHost": "encrypted-tbn0.gstatic.com",
+      "overlaps": [
+        {
+          "slug": "banfora-burkina-faso",
+          "name": "Banfora",
+          "shared": [
+            "burkina",
+            "faso"
+          ]
+        },
+        {
+          "slug": "bissap-burkinabé-burkina-faso",
+          "name": "Bissap Burkinabé",
+          "shared": [
+            "burkina",
+            "faso"
+          ]
+        },
+        {
+          "slug": "bicycle-chicken-ouaga-burkina-faso",
+          "name": "Bicycle Chicken Ouaga",
+          "shared": [
+            "burkina",
+            "faso"
+          ]
+        },
+        {
+          "slug": "ben-saalga-burkina-faso",
+          "name": "Ben-saalga",
+          "shared": [
+            "burkina",
+            "faso"
+          ]
+        },
+        {
+          "slug": "riz-gras-burkina-faso",
+          "name": "Riz Gras",
+          "shared": [
+            "burkina",
+            "faso"
+          ]
+        },
+        {
+          "slug": "spaghetti-au-soumbala-burkina-faso",
+          "name": "Spaghetti au Soumbala",
+          "shared": [
+            "burkina",
+            "faso"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "tibs-ethiopia",
+      "name": "Tibs",
+      "country": "Ethiopia",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Sautéed meat with onions, jalapeños, rosemary, and aromatics.",
+      "imageHost": "qfctezxqcomhrasrsvjg.supabase.co",
+      "overlaps": [
+        {
+          "slug": "misir-wat-ethiopia",
+          "name": "Misir Wat",
+          "shared": [
+            "ethiopia"
+          ]
+        },
+        {
+          "slug": "doro-wat-ethiopia",
+          "name": "Doro Wat",
+          "shared": [
+            "ethiopia"
+          ]
+        },
+        {
+          "slug": "atakilt-wat-ethiopia",
+          "name": "Atakilt Wat",
+          "shared": [
+            "ethiopia"
+          ]
+        },
+        {
+          "slug": "gored-gored-ethiopia",
+          "name": "Gored Gored",
+          "shared": [
+            "ethiopia"
+          ]
+        },
+        {
+          "slug": "tibs-sizzling-ethiopian",
+          "name": "Tibs Sizzling",
+          "shared": [
+            "tibs"
+          ]
+        },
+        {
+          "slug": "timatim-salad-ethiopia",
+          "name": "Timatim Salad",
+          "shared": [
+            "ethiopia"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "urojo-zanzibar-mix-tanzania",
+      "name": "Urojo (Zanzibar Mix)",
+      "country": "Tanzania",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Playful textures, famous in Stone Town.",
+      "imageHost": "qfctezxqcomhrasrsvjg.supabase.co",
+      "overlaps": [
+        {
+          "slug": "urojo-mix-zanzibar-stonetown",
+          "name": "Urojo Mix",
+          "shared": [
+            "urojo",
+            "zanzibar",
+            "mix"
+          ]
+        },
+        {
+          "slug": "urojo-tanzania",
+          "name": "Urojo",
+          "shared": [
+            "urojo",
+            "tanzania"
+          ]
+        },
+        {
+          "slug": "zanzibar-pizza-tanzania",
+          "name": "Zanzibar Pizza",
+          "shared": [
+            "zanzibar",
+            "tanzania"
+          ]
+        },
+        {
+          "slug": "ndizi-nyama-tanzania",
+          "name": "Ndizi Nyama",
+          "shared": [
+            "tanzania"
+          ]
+        },
+        {
+          "slug": "mishkaki-tanzania",
+          "name": "Mishkaki",
+          "shared": [
+            "tanzania"
+          ]
+        },
+        {
+          "slug": "mchemsho-tanzania",
+          "name": "Mchemsho",
+          "shared": [
+            "tanzania"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "vetkoek-mince-south-africa",
+      "name": "Vetkoek with Mince",
+      "country": "South Africa",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Crisp outside, fluffy inside.",
+      "imageHost": "thumb.wikimedia.org",
+      "overlaps": [
+        {
+          "slug": "vetkoek-south-africa",
+          "name": "Vetkoek",
+          "shared": [
+            "vetkoek",
+            "south",
+            "africa"
+          ]
+        },
+        {
+          "slug": "amarula-cream-south-africa",
+          "name": "Amarula Cream Cocktail",
+          "shared": [
+            "south",
+            "africa"
+          ]
+        },
+        {
+          "slug": "denningvleis-south-africa",
+          "name": "Denningvleis",
+          "shared": [
+            "south",
+            "africa"
+          ]
+        },
+        {
+          "slug": "boeber-south-africa",
+          "name": "Boeber",
+          "shared": [
+            "south",
+            "africa"
+          ]
+        },
+        {
+          "slug": "frikkadel-south-africa",
+          "name": "Frikkadel",
+          "shared": [
+            "south",
+            "africa"
+          ]
+        },
+        {
+          "slug": "curried-beans-south-africa",
+          "name": "Curried Beans",
+          "shared": [
+            "south",
+            "africa"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "wali-na-maharage-ya-nazi",
+      "name": "Wali na Maharage ya Nazi",
+      "country": "Tanzania",
+      "noindex": false,
+      "status": "draft",
+      "summary": "Rice and beans cooked in coconut milk — a cross-border coastal staple.",
+      "imageHost": "images.unsplash.com",
+      "overlaps": [
+        {
+          "slug": "wali-wa-nazi-tanzania",
+          "name": "Wali wa Nazi",
+          "shared": [
+            "wali",
+            "nazi"
+          ]
+        },
+        {
+          "slug": "pweza-wa-nazi-octopus-zanzibar",
+          "name": "Pweza wa Nazi (Octopus in Coconut)",
+          "shared": [
+            "nazi"
+          ]
+        }
+      ]
+    }
+  ],
+  "sampleKeys": [
+    "id",
+    "slug",
+    "name",
+    "country",
+    "status",
+    "noindex",
+    "is_african",
+    "country_id",
+    "content_rights_status",
+    "image_url",
+    "summary",
+    "ingredients",
+    "steps",
+    "prep_time_minutes",
+    "cook_time_minutes",
+    "servings",
+    "category"
+  ],
+  "sampleIngredient": {
+    "name": "Chicken",
+    "unit": "piece",
+    "group": null,
+    "display": "chicken",
+    "optional": false,
+    "quantity": 1,
+    "preparation_note": null
+  }
+}

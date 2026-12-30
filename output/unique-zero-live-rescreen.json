@@ -1,0 +1,1603 @@
+{
+  "generatedAt": "2026-12-19T00:02:27.651Z",
+  "unpublishedZero": 122,
+  "skipped": 107,
+  "uniqueRemaining": 15,
+  "unique": [
+    {
+      "slug": "matooke-groundnut-sauce-uganda",
+      "name": "Matooke with Groundnut Sauce",
+      "country": "Uganda",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Green bananas served under a rich, nutty peanut sauce.",
+      "skip": null,
+      "exact": [],
+      "contains": []
+    },
+    {
+      "slug": "fish-curry-east-africa",
+      "name": "Fish Curry",
+      "country": "Tanzania",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Indian Ocean-influenced fish curry with coconut, tamarind, and Swahili spices.",
+      "skip": null,
+      "exact": [],
+      "contains": []
+    },
+    {
+      "slug": "laoka-madagascar",
+      "name": "Laoka",
+      "country": "Madagascar",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Malagasy Rice Accompaniment. In Madagascar, rice is the primary meal, and Laoka refers to any accompaniment that makes the rice palatable, reflecting the island's diverse agricultural zones.",
+      "skip": null,
+      "exact": [],
+      "contains": []
+    },
+    {
+      "slug": "maharage-ya-nazi-tanzania",
+      "name": "Maharage ya Nazi",
+      "country": "Tanzania",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Beans cooked in coconut milk and aromatics.",
+      "skip": null,
+      "exact": [],
+      "contains": []
+    },
+    {
+      "slug": "pepesup-equatorial-guinea",
+      "name": "Pepesup",
+      "country": "Equatorial Guinea",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Spiced pepper soup with fish or meat — a bold, fiery Equatoguinean classic.",
+      "skip": null,
+      "exact": [],
+      "contains": []
+    },
+    {
+      "slug": "cassava-leaf-stew-central-africa",
+      "name": "Cassava Leaf Stew",
+      "country": "Republic of the Congo",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Pounded cassava leaves cooked with palm oil and protein — a Central African essential.",
+      "skip": null,
+      "exact": [],
+      "contains": []
+    },
+    {
+      "slug": "ndiwo-ya-khwanya-malawi",
+      "name": "Ndiwo ya Khwanya",
+      "country": "Malawi",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Pumpkin leaves cooked as a relish with tomatoes and onions.",
+      "skip": null,
+      "exact": [],
+      "contains": []
+    },
+    {
+      "slug": "matapa-mozambique",
+      "name": "Matapa",
+      "country": "Mozambique",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Creamy coastal greens.",
+      "skip": null,
+      "exact": [],
+      "contains": []
+    },
+    {
+      "slug": "bitterleaf-soup-cameroon",
+      "name": "Bitterleaf Soup",
+      "country": "Cameroon",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Bitterleaf and cocoyam soup with meat, crayfish, and palm oil.",
+      "skip": null,
+      "exact": [],
+      "contains": []
+    },
+    {
+      "slug": "chimodho-zimbabwe",
+      "name": "Chimodho",
+      "country": "Zimbabwe",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Traditional Zimbabwean cornbread baked over coals or in an oven.",
+      "skip": null,
+      "exact": [],
+      "contains": []
+    },
+    {
+      "slug": "spinach-stew-car",
+      "name": "Spinach Stew",
+      "country": "Central African Republic",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Wild or cultivated leafy greens cooked with palm oil and dried fish.",
+      "skip": null,
+      "exact": [],
+      "contains": []
+    },
+    {
+      "slug": "millet-porridge-horn-africa",
+      "name": "Millet Porridge",
+      "country": "Ethiopia",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Thick millet or teff porridge eaten plain or with spiced butter — ancient Horn staple.",
+      "skip": null,
+      "exact": [],
+      "contains": []
+    },
+    {
+      "slug": "moimoi-pap-ng",
+      "name": "Moimoi Slices with Pap",
+      "country": "Nigeria",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Sliced moin moin served with fermented corn pap.",
+      "skip": null,
+      "exact": [],
+      "contains": []
+    },
+    {
+      "slug": "mopane-worms-zimbabwe",
+      "name": "Mopane Worms",
+      "country": "Zimbabwe",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Sun-dried or fried mopane caterpillars eaten as a high-protein snack or relish.",
+      "skip": null,
+      "exact": [],
+      "contains": []
+    },
+    {
+      "slug": "wali-na-maharage-ya-nazi",
+      "name": "Wali na Maharage ya Nazi",
+      "country": "Tanzania",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Rice and beans cooked in coconut milk — a cross-border coastal staple.",
+      "skip": null,
+      "exact": [],
+      "contains": []
+    }
+  ],
+  "skippedRows": [
+    {
+      "slug": "ifisashi-peanut-greens-zambia",
+      "name": "Ifisashi (Peanut Greens)",
+      "country": "Zambia",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Creamy, vegan main.",
+      "skip": "near_duplicate_published_peer",
+      "exact": [],
+      "contains": [
+        "ifisashi-zambia|Ifisashi"
+      ]
+    },
+    {
+      "slug": "bissap-juice-senegal",
+      "name": "Bissap Juice",
+      "country": "Senegal",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Senegalese hibiscus drink with fresh mint, vanilla, and orange blossom water - Africa's most elegant refreshment.",
+      "skip": "alias_loser",
+      "exact": [],
+      "contains": [
+        "bissap-senegal|Bissap"
+      ]
+    },
+    {
+      "slug": "atti-k-c-te-d-ivoire",
+      "name": "Attiéké",
+      "country": "Ivory Coast",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Fermented cassava couscous — fluffy, tangy, and served alongside grilled fish or chicken.",
+      "skip": "alias_loser",
+      "exact": [],
+      "contains": [
+        "attieke-braise-abidjan|Attiéké Braisé",
+        "attieke-grilled-fish-peppe-ivory-coast|Attiéké with Grilled Fish and Peppe",
+        "attieke-ci|Attiéké (Ivorian Couscous)"
+      ]
+    },
+    {
+      "slug": "babenda-burkina",
+      "name": "Babenda",
+      "country": "Burkina Faso",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Burkinabè one-pot meal of bitter leafy greens simmered with rice, soumbala (fermented locust bean) and groundnut paste.",
+      "skip": "alias_loser",
+      "exact": [
+        "babenda-burkina-faso|Babenda"
+      ],
+      "contains": []
+    },
+    {
+      "slug": "achu-soup-cameroon",
+      "name": "Achu Soup",
+      "country": "Cameroon",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Yellow pounded cocoyam served with a spiced palm-oil-based soup.",
+      "skip": "near_duplicate_published_peer",
+      "exact": [],
+      "contains": [
+        "achu-yellow-soup-cameroon|Achu and Yellow Soup"
+      ]
+    },
+    {
+      "slug": "cachupa-cape-verdean-national",
+      "name": "Cachupa Cape Verdean",
+      "country": "Cape Verde",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Cape Verde's soul — rich hominy, beans, and meat stew.",
+      "skip": "alias_loser",
+      "exact": [],
+      "contains": [
+        "cachupa|Cachupa"
+      ]
+    },
+    {
+      "slug": "rfissa-morocco",
+      "name": "Rfissa (Chicken with Lentils and Fenugreek over Msemen)",
+      "country": "Morocco",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Shredded msemen or trid bread soaked in an aromatic ras el hanout and fenugreek broth, topped with chicken and lentils.",
+      "skip": "alias_loser",
+      "exact": [],
+      "contains": [
+        "msemen-morocco|Msemen"
+      ]
+    },
+    {
+      "slug": "isombe-rwanda-drc",
+      "name": "Isombe",
+      "country": "Rwanda",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Rwandan cassava leaves pounded and slow-cooked with generous groundnut (peanut) butter, which gives the dish its signature creamy consistency; palm oil is used only sparingly.",
+      "skip": "exact_name_already_public",
+      "exact": [
+        "isombe-rwanda|Isombe"
+      ],
+      "contains": []
+    },
+    {
+      "slug": "malewa-uganda",
+      "name": "Malewa",
+      "country": "Uganda",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Ugandan Smoked Bamboo Shoots. This is a specialized tribal delicacy belonging to communities on the slopes of Mt. Elgon in East Africa. It reflects a deep indigenous connection to the high-altitude forest ecosystems.",
+      "skip": "near_duplicate_published_peer",
+      "exact": [],
+      "contains": [
+        "malewa-smoked-bamboo-uganda|Malewa (Smoked Bamboo Shoots)"
+      ]
+    },
+    {
+      "slug": "muriwo-unedovi-zimbabwe",
+      "name": "Muriwo unedovi",
+      "country": "Zimbabwe",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Leafy greens (black jack or rape) cooked with peanut butter.",
+      "skip": "near_duplicate_published_peer",
+      "exact": [],
+      "contains": [
+        "dovi-zimbabwe-peanut-stew|Dovi"
+      ]
+    },
+    {
+      "slug": "kaimati-mahamri-breakfast-kenya-tanzania",
+      "name": "Kaimati/Mahamri Breakfast",
+      "country": "Kenya",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Sweet spiced coastal staples.",
+      "skip": "near_duplicate_published_peer",
+      "exact": [],
+      "contains": [
+        "mahamri-kenya|Mahamri"
+      ]
+    },
+    {
+      "slug": "kenkey-gh",
+      "name": "Kenkey (Fermented Corn Dumpling)",
+      "country": "Ghana",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Steamed fermented corn dough, a Ghanaian street food staple.",
+      "skip": "alias_loser",
+      "exact": [],
+      "contains": [
+        "kenkey-ghana|Kenkey"
+      ]
+    },
+    {
+      "slug": "poulet-au-nyembwe-gabon-gabon",
+      "name": "Poulet au Nyembwe Gabon",
+      "country": "Gabon",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Palm-cream chicken.",
+      "skip": "alias_loser",
+      "exact": [],
+      "contains": []
+    },
+    {
+      "slug": "egyptian-basbousa",
+      "name": "Egyptian Basbousa",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Sweet semolina cake soaked in warm sugar syrup and garnished with blanched almonds.",
+      "skip": "alias_loser",
+      "exact": [],
+      "contains": [
+        "basbousa|Basbousa"
+      ]
+    },
+    {
+      "slug": "cachupa-cape-verde",
+      "name": "Cachupa",
+      "country": "Cape Verde",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Cape Verde's slow-cooked national stew of hominy corn, beans, and pork — the islands' soulful emblem.",
+      "skip": "alias_loser",
+      "exact": [
+        "cachupa|Cachupa"
+      ],
+      "contains": []
+    },
+    {
+      "slug": "fakoye-malien-mali",
+      "name": "Fakoye Malien",
+      "country": "Mali",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Bitter-leaf dried-fish stew.",
+      "skip": "alias_loser",
+      "exact": [],
+      "contains": [
+        "fakoye-mali|Fakoye"
+      ]
+    },
+    {
+      "slug": "chikwanga-drc",
+      "name": "Chikwanga",
+      "country": "Democratic Republic of the Congo",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Congolese fermented cassava bread wrapped and steamed in banana leaves - dense and satisfying.",
+      "skip": "alias_loser",
+      "exact": [],
+      "contains": [
+        "kwanga-drc|Kwanga"
+      ]
+    },
+    {
+      "slug": "abacha-nigeria",
+      "name": "Abacha",
+      "country": "Nigeria",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Shredded cassava salad with ugba, garden eggs, and crayfish — a tangy Igbo street classic.",
+      "skip": "alias_loser",
+      "exact": [],
+      "contains": [
+        "abacha-african-salad-nigeria|Abacha (African Salad)",
+        "abacha-ugba-ng|Abacha with Ugba"
+      ]
+    },
+    {
+      "slug": "doro-wat-et",
+      "name": "Doro Wat (Spicy Chicken Stew)",
+      "country": "Ethiopia",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Ethiopia’s national dish: slow-cooked spicy chicken stew.",
+      "skip": "alias_loser",
+      "exact": [],
+      "contains": [
+        "doro-wat-ethiopia|Doro Wat"
+      ]
+    },
+    {
+      "slug": "okra-soup-ng",
+      "name": "Okra Soup",
+      "country": "Nigeria",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Slimy but delicious soup with okra, fish, and palm oil.",
+      "skip": "alias_loser",
+      "exact": [
+        "okra-soup-nigeria|Okra Soup"
+      ],
+      "contains": []
+    },
+    {
+      "slug": "kitfo-gurage-ethiopian",
+      "name": "Kitfo",
+      "country": "Ethiopia",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Ethiopian steak tartare — raw minced beef with mitmita and niter kibbeh.",
+      "skip": "alias_loser",
+      "exact": [
+        "kitfo-ethiopia|Kitfo"
+      ],
+      "contains": [
+        "kitfo-leb-leb-ethiopia|Kitfo Leb Leb"
+      ]
+    },
+    {
+      "slug": "bunny-chow-durban-original",
+      "name": "Bunny Chow Durban",
+      "country": "South Africa",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Durban's iconic bunny chow — a hollowed-out bread loaf filled with spicy lamb or bean curry.",
+      "skip": "alias_loser",
+      "exact": [],
+      "contains": [
+        "bunny-chow|Bunny Chow"
+      ]
+    },
+    {
+      "slug": "ugandan-rolex",
+      "name": "Ugandan Rolex",
+      "country": "Uganda",
+      "status": "draft",
+      "noindex": true,
+      "summary": "The Ugandan Rolex is a famous street food made of a chapati wrapped around an omelette with vegetables. Cheap, filling, and customizable, it’s a favorite among university students and travelers alike. The name ‘Rolex’ comes from the phrase ‘rolled eggs’.",
+      "skip": "alias_loser",
+      "exact": [],
+      "contains": [
+        "rolex-uganda|Rolex"
+      ]
+    },
+    {
+      "slug": "suya-nigeria",
+      "name": "Suya",
+      "country": "Nigeria",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Suya is spicy grilled skewered meat, a popular Nigerian street food. Marinated in a blend of ground peanuts and fiery spices like cayenne and paprika, it's grilled over open flames for a smoky finish. Often eaten with onions and tomatoes.",
+      "skip": "alias_loser",
+      "exact": [
+        "suya|Suya"
+      ],
+      "contains": [
+        "suya-skewers-ng|Suya Skewers",
+        "suya-spiced-noodles|Suya Spiced Noodles"
+      ]
+    },
+    {
+      "slug": "piri-piri-chicken-maputo",
+      "name": "Piri Piri Chicken Maputo",
+      "country": "Mozambique",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Mozambique's legendary piri piri chicken — marinated in bird's eye chili, garlic, and lime.",
+      "skip": "alias_loser",
+      "exact": [],
+      "contains": [
+        "piri-piri-chicken-mozambique|Piri-Piri Chicken"
+      ]
+    },
+    {
+      "slug": "yam-pottage-nigeria",
+      "name": "Yam Pottage",
+      "country": "Nigeria",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Asaro - chunky yam pieces simmered in a rich pepper and palm oil sauce with smoked fish, a satisfying Nigerian lunch.",
+      "skip": "alias_loser",
+      "exact": [],
+      "contains": [
+        "yam-pottage|Yam Pottage (Asaro)"
+      ]
+    },
+    {
+      "slug": "koshari-lentil-sauce-egypt",
+      "name": "Koshari with Lentil Sauce",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Hearty vegan staple.",
+      "skip": "alias_loser",
+      "exact": [],
+      "contains": [
+        "koshari|Koshari"
+      ]
+    },
+    {
+      "slug": "nyama-choma-kenya",
+      "name": "Nyama Choma",
+      "country": "Kenya",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Kenyan charcoal-grilled goat meat seasoned simply with salt and lime - the ultimate dinner gathering dish.",
+      "skip": "alias_loser",
+      "exact": [
+        "nyama-choma|Nyama Choma"
+      ],
+      "contains": [
+        "nyama-choma-kenyan-bbq|Nyama Choma Kenyan"
+      ]
+    },
+    {
+      "slug": "ful-medames-egypt",
+      "name": "Ful Medames",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Slow-cooked fava beans mashed with olive oil, lemon, garlic, and cumin - Egypt's national breakfast.",
+      "skip": "alias_loser",
+      "exact": [
+        "ful-medames|Ful Medames"
+      ],
+      "contains": [
+        "grilled-octopus-with-ful-medames|Grilled Octopus with Ful Medames"
+      ]
+    },
+    {
+      "slug": "sambusa-somalia",
+      "name": "Sambusa",
+      "country": "Somalia",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Crispy triangular pastries filled with spiced meat or vegetables, a beloved Somali snack.",
+      "skip": "alias_loser",
+      "exact": [
+        "sambusa|Sambusa"
+      ],
+      "contains": [
+        "sambusa-so|Sambusa (Somali Samosa)"
+      ]
+    },
+    {
+      "slug": "d-gu-mali",
+      "name": "Dégué",
+      "country": "Mali",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Chilled millet balls in sweetened yogurt — Mali's festive dessert served at celebrations and Ramadan.",
+      "skip": "alias_loser",
+      "exact": [
+        "degue-mali|Dégué"
+      ],
+      "contains": []
+    },
+    {
+      "slug": "alloco-c-te-d-ivoire",
+      "name": "Alloco",
+      "country": "Ivory Coast",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Deep-fried ripe plantain slices seasoned with chili — the beloved street snack of Abidjan.",
+      "skip": "alias_loser",
+      "exact": [
+        "alloco|Alloco"
+      ],
+      "contains": []
+    },
+    {
+      "slug": "pilau-tanzania",
+      "name": "Pilau",
+      "country": "Tanzania",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Aromatic spiced rice with tender beef, cooked in a rich blend of pilau masala - Tanzania's festive lunch dish.",
+      "skip": "alias_loser",
+      "exact": [
+        "pilau|Pilau"
+      ],
+      "contains": []
+    },
+    {
+      "slug": "soupou-kandja-senegal",
+      "name": "Soupou Kandja",
+      "country": "Senegal",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Senegalese okra soup with fish, lamb, and palm oil — Dakar's Friday lunch classic.",
+      "skip": "alias_loser",
+      "exact": [
+        "soupou-kandja|Soupou Kandja"
+      ],
+      "contains": []
+    },
+    {
+      "slug": "rooibos-za",
+      "name": "Rooibos Tea",
+      "country": "South Africa",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Naturally caffeine-free red tea from South Africa.",
+      "skip": "alias_loser",
+      "exact": [
+        "rooibos-tea-south-africa|Rooibos Tea"
+      ],
+      "contains": []
+    },
+    {
+      "slug": "ugali-with-sukuma-wiki",
+      "name": "Ugali with Sukuma Wiki",
+      "country": "Kenya",
+      "status": "draft",
+      "noindex": true,
+      "summary": "A staple Kenyan meal made of maize flour (ugali) and sautéed collard greens (sukuma wiki). It represents everyday nourishment and unity across East Africa.",
+      "skip": "alias_loser",
+      "exact": [],
+      "contains": [
+        "sukuma-wiki-ke|Sukuma Wiki with Ugali",
+        "sukuma-wiki-kenya|Sukuma Wiki"
+      ]
+    },
+    {
+      "slug": "attieke-grilled-chicken",
+      "name": "Attieke with Grilled Chicken",
+      "country": "Ivory Coast",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Grilled chicken served over attiéké — fermented, grated cassava granules steamed into a light, tangy couscous-like base often called \"Ivorian couscous\".",
+      "skip": "alias_loser",
+      "exact": [],
+      "contains": []
+    },
+    {
+      "slug": "odika-chicken-gabon",
+      "name": "Odika Chicken",
+      "country": "Gabon",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Chicken in odika/wild mango-seed sauce.",
+      "skip": "alias_loser",
+      "exact": [],
+      "contains": []
+    },
+    {
+      "slug": "brik-tunisien-fried-pastry",
+      "name": "Brik Tunisien",
+      "country": "Tunisia",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Tunisian fried pastry with egg, tuna, and capers — Ramadan classic.",
+      "skip": "alias_loser",
+      "exact": [],
+      "contains": [
+        "brik-tunisia|Brik"
+      ]
+    },
+    {
+      "slug": "fufu-ghana-ghana",
+      "name": "Fufu (Ghana)",
+      "country": "Ghana",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Ghana's classic pounded cassava and plantain combo — softer, stretchier, and stickier than the Nigerian version.",
+      "skip": "alias_loser",
+      "exact": [],
+      "contains": [
+        "fufu-ghana|Fufu"
+      ]
+    },
+    {
+      "slug": "djerma-niger",
+      "name": "Djerma",
+      "country": "Niger",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Millet or rice porridge served with savoury sauce.",
+      "skip": "alias_loser",
+      "exact": [],
+      "contains": [
+        "djerma-millet-couscous-niger|Djerma Millet Couscous",
+        "djerma-peanut-soup-niger|Djerma Peanut Soup",
+        "djerma-rice-niger|Djerma Rice"
+      ]
+    },
+    {
+      "slug": "mkatra-foutra-comorien-comoros",
+      "name": "Mkatra Foutra Comorien",
+      "country": "Comoros",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Coconut flatbread.",
+      "skip": "alias_loser",
+      "exact": [],
+      "contains": [
+        "mkatra-foutra-comoros|Mkatra Foutra"
+      ]
+    },
+    {
+      "slug": "abacha-ng",
+      "name": "Abacha (African Salad)",
+      "country": "Nigeria",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Shredded cassava salad with palm oil, fish, and spices.",
+      "skip": "alias_loser",
+      "exact": [
+        "abacha-african-salad-nigeria|Abacha (African Salad)"
+      ],
+      "contains": []
+    },
+    {
+      "slug": "beghrir",
+      "name": "Beghrir",
+      "country": "Morocco",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Morocco's 'thousand-hole' semolina pancakes — the Moroccan counterpart to Algeria's baghrir. The holes are a sign of a good fermentation and proper technique; a flat beghrir indicates a failed batter.",
+      "skip": "alias_loser",
+      "exact": [],
+      "contains": []
+    },
+    {
+      "slug": "kanda-ti-nyma-car",
+      "name": "Kanda Ti Nyma",
+      "country": "Central African Republic",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Peanut-bound meatballs.",
+      "skip": "alias_loser",
+      "exact": [
+        "kanda-ti-nyma-central-african-republic|Kanda ti Nyma"
+      ],
+      "contains": [
+        "kanda-car|Kanda"
+      ]
+    },
+    {
+      "slug": "banku-okro-stew-ghana",
+      "name": "Banku and Okro Stew",
+      "country": "Ghana",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Sour banku with silky okro.",
+      "skip": "alias_loser",
+      "exact": [],
+      "contains": [
+        "banku-ghana|Banku"
+      ]
+    },
+    {
+      "slug": "bissara-fava-bean-soup-morocco",
+      "name": "Bissara (Fava Bean Soup)",
+      "country": "Morocco",
+      "status": "draft",
+      "noindex": true,
+      "summary": "High-protein vegan breakfast.",
+      "skip": "alias_loser",
+      "exact": [
+        "bissara-morocco|Bissara (Fava Bean Soup)"
+      ],
+      "contains": []
+    },
+    {
+      "slug": "jollof-rice",
+      "name": "Jollof Rice",
+      "country": "Nigeria",
+      "status": "draft",
+      "noindex": true,
+      "summary": "One of West Africa’s most iconic dishes, made with rice, tomatoes, peppers, and spices. It’s a symbol of pride, flavor, and cultural rivalry between nations.",
+      "skip": "alias_loser",
+      "exact": [
+        "jollof-rice-nigeria|Jollof Rice"
+      ],
+      "contains": []
+    },
+    {
+      "slug": "chin-chin-ng",
+      "name": "Chin Chin",
+      "country": "Nigeria",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Crunchy, sweet fried dough bites, a Nigerian holiday favorite.",
+      "skip": "alias_loser",
+      "exact": [
+        "chin-chin-nigeria|Chin Chin"
+      ],
+      "contains": []
+    },
+    {
+      "slug": "bunny-chow-durban-curry-bread",
+      "name": "Bunny Chow Durban",
+      "country": "South Africa",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Durban's iconic bread bowl filled with spicy curry.",
+      "skip": "alias_loser",
+      "exact": [],
+      "contains": [
+        "bunny-chow|Bunny Chow"
+      ]
+    },
+    {
+      "slug": "egusi-soup-ng",
+      "name": "Egusi Soup",
+      "country": "Nigeria",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Nutty melon seed soup with leafy greens and meat.",
+      "skip": "alias_loser",
+      "exact": [
+        "egusi-soup-nigeria|Egusi Soup"
+      ],
+      "contains": [
+        "egusi-pepper-soup-nigeria|Egusi Pepper Soup"
+      ]
+    },
+    {
+      "slug": "chikanda-zambia-african-polony",
+      "name": "Chikanda",
+      "country": "Zambia",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Zambian \"African polony\" — a firm, savory cake made from wild orchid tubers and groundnuts.",
+      "skip": "alias_loser",
+      "exact": [
+        "chikanda-zambia|Chikanda"
+      ],
+      "contains": []
+    },
+    {
+      "slug": "ewa-agoyin",
+      "name": "Ewa Agoyin",
+      "country": "Nigeria",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Soft mashed beans with spicy palm oil sauce. Lagos street food favorite.",
+      "skip": "alias_loser",
+      "exact": [
+        "ewa-agoyin-nigeria|Ewa Agoyin"
+      ],
+      "contains": []
+    },
+    {
+      "slug": "jollof-rice-ng",
+      "name": "Jollof Rice",
+      "country": "Nigeria",
+      "status": "draft",
+      "noindex": true,
+      "summary": "One-pot rice dish with tomatoes, peppers, and spices.",
+      "skip": "alias_loser",
+      "exact": [
+        "jollof-rice-nigeria|Jollof Rice"
+      ],
+      "contains": []
+    },
+    {
+      "slug": "ogbono-soup-ng",
+      "name": "Ogbono Soup",
+      "country": "Nigeria",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Slimy, flavorful soup made from ogbono seeds and palm oil.",
+      "skip": "alias_loser",
+      "exact": [
+        "ogbono-soup-nigeria|Ogbono Soup"
+      ],
+      "contains": []
+    },
+    {
+      "slug": "palava-sauce-liberia-ghana",
+      "name": "Palava Sauce",
+      "country": "Liberia",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Quick leafy stew.",
+      "skip": "alias_loser",
+      "exact": [
+        "palava-sauce-liberia|Palava Sauce"
+      ],
+      "contains": []
+    },
+    {
+      "slug": "sukuma-wiki-kenyan-greens",
+      "name": "Sukuma Wiki Kenyan",
+      "country": "Kenya",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Kenyan sautéed collard greens — the everyday vegetable dish that \"pushes the week\" budget-wise.",
+      "skip": "alias_loser",
+      "exact": [],
+      "contains": [
+        "sukuma-wiki-kenya|Sukuma Wiki"
+      ]
+    },
+    {
+      "slug": "waakye-ghanaian-rice-beans",
+      "name": "Waakye",
+      "country": "Ghana",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Ghanaian rice and beans cooked with millet stalks for a distinctive red color — a Hausa-influenced street food.",
+      "skip": "alias_loser",
+      "exact": [
+        "waakye-ghana|Waakye"
+      ],
+      "contains": [
+        "waakye-shito-ghana|Waakye with Shito"
+      ]
+    },
+    {
+      "slug": "kachumbari-ke",
+      "name": "Kachumbari (Tomato & Onion Salad)",
+      "country": "Kenya",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Fresh tomato and onion salad with cilantro and lime.",
+      "skip": "alias_loser",
+      "exact": [],
+      "contains": [
+        "kachumbari|Kachumbari"
+      ]
+    },
+    {
+      "slug": "bissap-sn",
+      "name": "Bissap (Hibiscus Tea)",
+      "country": "Senegal",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Sweet, tart hibiscus iced tea from Senegal.",
+      "skip": "alias_loser",
+      "exact": [],
+      "contains": [
+        "bissap-senegal|Bissap"
+      ]
+    },
+    {
+      "slug": "bissap-juice",
+      "name": "Bissap Juice",
+      "country": "Senegal",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Refreshing hibiscus drink with mint and orange blossom water.",
+      "skip": "alias_loser",
+      "exact": [],
+      "contains": [
+        "bissap-senegal|Bissap"
+      ]
+    },
+    {
+      "slug": "fufu-gh",
+      "name": "Fufu (Pounded Cassava & Plantain)",
+      "country": "Ghana",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Smooth, stretchy staple dough from West Africa.",
+      "skip": "alias_loser",
+      "exact": [],
+      "contains": [
+        "fufu-ghana|Fufu"
+      ]
+    },
+    {
+      "slug": "akara-beans-fritters-west-africa",
+      "name": "Akara (Beans Fritters)",
+      "country": "Nigeria",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Protein-packed breakfast.",
+      "skip": "alias_loser",
+      "exact": [],
+      "contains": [
+        "akara-nigeria|Akara"
+      ]
+    },
+    {
+      "slug": "kokonté-togo",
+      "name": "Kokonté",
+      "country": "Togo",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Dried-cassava staple.",
+      "skip": "alias_loser",
+      "exact": [],
+      "contains": []
+    },
+    {
+      "slug": "fritter-de-néré-benin",
+      "name": "Fritter de Néré",
+      "country": "Benin",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Locust-bean fritters.",
+      "skip": "alias_loser",
+      "exact": [],
+      "contains": []
+    },
+    {
+      "slug": "puré-de-plátano-verde-equatorial-guinea",
+      "name": "Puré de Plátano Verde",
+      "country": "Equatorial Guinea",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Green-plantain mash.",
+      "skip": "alias_loser",
+      "exact": [],
+      "contains": []
+    },
+    {
+      "slug": "koki-cameroon",
+      "name": "Koki",
+      "country": "Cameroon",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Black-eyed pea pudding cooked in banana leaves with palm oil and spices.",
+      "skip": "near_duplicate_published_peer",
+      "exact": [],
+      "contains": [
+        "koki-black-eyed-pea-pudding-cameroon|Koki (Black-Eyed Pea Pudding)"
+      ]
+    },
+    {
+      "slug": "chere-gambia",
+      "name": "Chere",
+      "country": "Gambia",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Millet couscous with sour milk.",
+      "skip": "near_duplicate_published_peer",
+      "exact": [],
+      "contains": [
+        "chereh-gambia|Chereh"
+      ]
+    },
+    {
+      "slug": "ugali-ke",
+      "name": "Ugali (Maize Porridge)",
+      "country": "Kenya",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Stiff cornmeal porridge, Kenya’s national dish.",
+      "skip": "alias_loser",
+      "exact": [],
+      "contains": []
+    },
+    {
+      "slug": "xima-mozambique-staple",
+      "name": "Xima",
+      "country": "Mozambique",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Mozambique's maize porridge staple — the foundation of every Mozambican meal.",
+      "skip": "exact_name_already_public",
+      "exact": [
+        "xima-mozambique|Xima"
+      ],
+      "contains": []
+    },
+    {
+      "slug": "masa-waina-nigeria-north",
+      "name": "Masa (Waina)",
+      "country": "Nigeria",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Spongy rice pancakes.",
+      "skip": "near_duplicate_published_peer",
+      "exact": [],
+      "contains": [
+        "masa-nigeria|Masa"
+      ]
+    },
+    {
+      "slug": "obushera-uganda",
+      "name": "Obushera",
+      "country": "Uganda",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Ugandan Fermented Cereal Drink. A ubiquitous traditional beverage in Uganda, consumed daily for energy and as a symbol of hospitality.",
+      "skip": "near_duplicate_published_peer",
+      "exact": [],
+      "contains": [
+        "bushera-uganda|Bushera"
+      ]
+    },
+    {
+      "slug": "saka-saka-ya-congo",
+      "name": "Saka-Saka ya Congo",
+      "country": "Republic of the Congo",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Republic of Congo's version of cassava leaf stew with palm oil and dried shrimp.",
+      "skip": "near_duplicate_published_peer",
+      "exact": [],
+      "contains": [
+        "saka-saka-congo|Saka Saka Congolais"
+      ]
+    },
+    {
+      "slug": "zrig-bidhan-mauritania",
+      "name": "Zrig Bidhan",
+      "country": "Mauritania",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Sweetened camel milk.",
+      "skip": "near_duplicate_published_peer",
+      "exact": [],
+      "contains": [
+        "zrig-mauritania|Zrig"
+      ]
+    },
+    {
+      "slug": "sweet-street-chapati-kenya",
+      "name": "Sweet Street Chapati",
+      "country": "Kenya",
+      "status": "draft",
+      "noindex": false,
+      "summary": "The sweetened, layered chapati sold at Kenyan roadside kiosks — flaky, lightly sugared and eaten on its own or with chai.",
+      "skip": "alias_loser",
+      "exact": [],
+      "contains": [
+        "chapati|Chapati"
+      ]
+    },
+    {
+      "slug": "banku-gh",
+      "name": "Banku (Fermented Corn & Cassava)",
+      "country": "Ghana",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Sour, steamed dough from fermented corn and cassava.",
+      "skip": "near_duplicate_published_peer",
+      "exact": [],
+      "contains": [
+        "banku-ghana|Banku"
+      ]
+    },
+    {
+      "slug": "garba-ivory-coast",
+      "name": "Garba",
+      "country": "Ivory Coast",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Attiéké (cassava couscous) topped with fried tuna, onions, and hot pepper - Ivory Coast's most popular street lunch.",
+      "skip": "alias_loser",
+      "exact": [
+        "garba-c-te-d-ivoire|Garba"
+      ],
+      "contains": [
+        "garba-tuna-ivorian-street|Garba Tuna"
+      ]
+    },
+    {
+      "slug": "kwanga-congo",
+      "name": "Kwanga",
+      "country": "Democratic Republic of the Congo",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Fermented cassava bread wrapped in banana leaves, a staple food of Central Africa.",
+      "skip": "alias_loser",
+      "exact": [
+        "kwanga-drc|Kwanga"
+      ],
+      "contains": []
+    },
+    {
+      "slug": "masa-northern-nigeria",
+      "name": "Masa",
+      "country": "Nigeria",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Fermented rice cakes from Northern Nigeria - crispy golden edges with a soft, slightly tangy center, served with sugar or spicy sauce.",
+      "skip": "alias_loser",
+      "exact": [
+        "masa-nigeria|Masa"
+      ],
+      "contains": [
+        "tuwo-masara-nigeria|Tuwo Masara"
+      ]
+    },
+    {
+      "slug": "mullah-ahmar-sudan",
+      "name": "Mullah Ahmar",
+      "country": "Sudan",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Red mincemeat stew eaten with asida.",
+      "skip": "alias_loser",
+      "exact": [],
+      "contains": [
+        "mullah-sudan|Mullah"
+      ]
+    },
+    {
+      "slug": "ofada-rice-stew-nigeria",
+      "name": "Ofada Rice & Stew",
+      "country": "Nigeria",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Indigenous brown rice served with a fierce palm oil stew of assorted offal and locust beans.",
+      "skip": "alias_loser",
+      "exact": [],
+      "contains": []
+    },
+    {
+      "slug": "pepper-soup-catfish-nigerian",
+      "name": "Pepper Soup Catfish",
+      "country": "Nigeria",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Nigerian catfish pepper soup — a fiery, aromatic broth perfect for cold evenings or celebrations.",
+      "skip": "alias_loser",
+      "exact": [],
+      "contains": [
+        "pepper-soup-nigeria|Pepper Soup"
+      ]
+    },
+    {
+      "slug": "poulet-nyembwe-gabon",
+      "name": "Poulet Nyembwe",
+      "country": "Gabon",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Chicken in palm nut sauce — the national dish of Gabon.",
+      "skip": "alias_loser",
+      "exact": [],
+      "contains": []
+    },
+    {
+      "slug": "riz-gras-burkina",
+      "name": "Riz Gras",
+      "country": "Burkina Faso",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Burkina Faso's beloved one-pot rice dish cooked in a rich tomato and vegetable sauce with meat, similar to Jollof but with its own distinct Burkinabè character.",
+      "skip": "alias_loser",
+      "exact": [
+        "riz-gras-burkina-faso|Riz Gras"
+      ],
+      "contains": []
+    },
+    {
+      "slug": "shiro-et",
+      "name": "Shiro (Ethiopian Chickpea Stew)",
+      "country": "Ethiopia",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Spiced chickpea flour stew, often served during fasting.",
+      "skip": "alias_loser",
+      "exact": [],
+      "contains": []
+    },
+    {
+      "slug": "superkanja-gambia",
+      "name": "Superkanja",
+      "country": "Gambia",
+      "status": "draft",
+      "noindex": true,
+      "summary": "Thick okra stew with fresh fish, palm oil, and leafy greens — Gambia's nutrient-packed coastal staple.",
+      "skip": "alias_loser",
+      "exact": [
+        "superkanja|Superkanja"
+      ],
+      "contains": []
+    },
+    {
+      "slug": "bobotie-south-africa",
+      "name": "Bobotie",
+      "country": "South Africa",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Cape Malay classic.",
+      "skip": "alias_loser",
+      "exact": [
+        "bobotie|Bobotie"
+      ],
+      "contains": [
+        "bobotie-stuffed-sweet-potatoes|Bobotie-Stuffed Sweet Potatoes"
+      ]
+    },
+    {
+      "slug": "chambo-ya-kuuka-malawi",
+      "name": "Chambo ya Kuuka",
+      "country": "Malawi",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Lake Malawi favorite.",
+      "skip": "near_duplicate_published_peer",
+      "exact": [],
+      "contains": [
+        "chambo-malawi|Chambo"
+      ]
+    },
+    {
+      "slug": "dholl-puri-cari-gros-pois-mauritius",
+      "name": "Dholl Puri with Cari Gros Pois",
+      "country": "Mauritius",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Beloved street wrap.",
+      "skip": "near_duplicate_published_peer",
+      "exact": [],
+      "contains": [
+        "dholl-puri-mauritius|Dholl Puri"
+      ]
+    },
+    {
+      "slug": "dovi-zimbabwe",
+      "name": "Dovi",
+      "country": "Zimbabwe",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Peanut butter stew with chicken or vegetables — Zimbabwe's beloved comfort dish.",
+      "skip": "exact_name_already_public",
+      "exact": [
+        "dovi-zimbabwe-peanut-stew|Dovi"
+      ],
+      "contains": [
+        "mupunga-unedovi-zimbabwe|Mupunga unedovi",
+        "muriwo-une-dovi-zimbabwe|Muriwo une Dovi"
+      ]
+    },
+    {
+      "slug": "eru-afang-soup-nigeria-cameroon",
+      "name": "Eru (Afang) Soup",
+      "country": "Nigeria",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Leaf-forward, hearty.",
+      "skip": "near_duplicate_published_peer",
+      "exact": [],
+      "contains": [
+        "afang-soup-nigeria|Afang Soup"
+      ]
+    },
+    {
+      "slug": "firfir-chechebsa-ethiopia-eritrea",
+      "name": "Firfir (Chechebsa)",
+      "country": "Ethiopia",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Spicy, quick breakfast.",
+      "skip": "near_duplicate_published_peer",
+      "exact": [],
+      "contains": [
+        "firfir-ethiopia|Firfir"
+      ]
+    },
+    {
+      "slug": "fruta-pão-assada-sao-tome-and-principe",
+      "name": "Fruta-Pão Assada",
+      "country": "Sao Tome and Principe",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Ember-roasted breadfruit.",
+      "skip": "alias_loser",
+      "exact": [],
+      "contains": []
+    },
+    {
+      "slug": "luwombo-steamed-uganda",
+      "name": "Luwombo (Steamed in Banana Leaves)",
+      "country": "Uganda",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Royal Buganda technique.",
+      "skip": "near_duplicate_published_peer",
+      "exact": [],
+      "contains": [
+        "luwombo-uganda|Luwombo"
+      ]
+    },
+    {
+      "slug": "injera-et",
+      "name": "Injera (Sourdough Flatbread)",
+      "country": "Ethiopia",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Spongy Ethiopian flatbread used as utensil and plate.",
+      "skip": "alias_loser",
+      "exact": [],
+      "contains": [
+        "injera|Injera"
+      ]
+    },
+    {
+      "slug": "ladob-sweet-seychelles",
+      "name": "Ladob (Sweet)",
+      "country": "Seychelles",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Island comfort pudding.",
+      "skip": "near_duplicate_published_peer",
+      "exact": [],
+      "contains": [
+        "ladob-seychelles|Ladob"
+      ]
+    },
+    {
+      "slug": "mahshi-cromb-egypt",
+      "name": "Mahshi Cromb",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Egyptian Stuffed Cabbage. A cornerstone of Egyptian home cooking, traditionally prepared for large family gatherings.",
+      "skip": "near_duplicate_published_peer",
+      "exact": [],
+      "contains": [
+        "mahshi-cromb-cairo-egypt|Mahshi Cromb Cairo"
+      ]
+    },
+    {
+      "slug": "miyan-kuka-nigeria",
+      "name": "Miyan Kuka",
+      "country": "Nigeria",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Northern Nigerian Baobab Soup. An earthy, signature soup of Northern Nigeria, traditionally served with tuwo staples.",
+      "skip": "near_duplicate_published_peer",
+      "exact": [],
+      "contains": [
+        "miyan-kuka-baobab-soup-nigeria|Miyan Kuka (Baobab Leaf Soup)"
+      ]
+    },
+    {
+      "slug": "ofe-oha-nigeria",
+      "name": "Ofe Oha",
+      "country": "Nigeria",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Nigeria. A prized aromatic soup from Southeastern Nigeria, it utilizes oha leaves and is traditionally thickened with cocoyam paste.",
+      "skip": "near_duplicate_published_peer",
+      "exact": [],
+      "contains": [
+        "ofe-oha-leaf-soup-nigeria|Ofe Oha (Oha Leaf Soup)"
+      ]
+    },
+    {
+      "slug": "pweza-wa-nazi-tanzania",
+      "name": "Pweza wa Nazi",
+      "country": "Tanzania",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Tanzanian Octopus in Coconut. A heritage dish from Zanzibar and coastal Tanzania, highlighting the region's abundant seafood and coconut resources.",
+      "skip": "near_duplicate_published_peer",
+      "exact": [],
+      "contains": [
+        "pweza-wa-nazi-octopus-zanzibar|Pweza wa Nazi (Octopus in Coconut)"
+      ]
+    },
+    {
+      "slug": "rfalfouza-morocco",
+      "name": "Rfalfouza",
+      "country": "Morocco",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Moroccan Almond-Orange Cake. A moist and aromatic tea cake from Morocco, Rfalfouza utilizes semolina and ground almonds instead of traditional wheat flour. It is prized for its balance of citrus brightness and nutty richness.",
+      "skip": "near_duplicate_published_peer",
+      "exact": [],
+      "contains": [
+        "rfalfouza-almond-orange-cake-morocco|Rfalfouza (Almond-Orange Semolina Cake)"
+      ]
+    },
+    {
+      "slug": "smoked-fish-saka-saka-congo",
+      "name": "Smoked Fish with Saka-Saka",
+      "country": "Republic of the Congo",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Cassava leaf stew cooked with smoked river fish — a Congo River classic.",
+      "skip": "near_duplicate_published_peer",
+      "exact": [],
+      "contains": [
+        "smoked-fish-republic-of-the-congo|Smoked Fish"
+      ]
+    },
+    {
+      "slug": "thiakry-degue-senegal",
+      "name": "Thiakry (Degue)",
+      "country": "Senegal",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Creamy millet dessert/breakfast.",
+      "skip": "near_duplicate_published_peer",
+      "exact": [],
+      "contains": [
+        "thiakry-senegal|Thiakry"
+      ]
+    },
+    {
+      "slug": "t-burkina-faso",
+      "name": "Tô",
+      "country": "Burkina Faso",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Thick millet or sorghum porridge — the Burkinabé staple eaten with okra sauce or baobab leaf broth.",
+      "skip": "exact_name_already_public",
+      "exact": [
+        "to-burkina-faso|Tô"
+      ],
+      "contains": [
+        "banfora-burkina-faso|Banfora",
+        "bissap-burkinabé-burkina-faso|Bissap Burkinabé",
+        "bicycle-chicken-ouaga-burkina-faso|Bicycle Chicken Ouaga",
+        "ben-saalga-burkina-faso|Ben-saalga",
+        "riz-gras-burkina-faso|Riz Gras",
+        "spaghetti-au-soumbala-burkina-faso|Spaghetti au Soumbala",
+        "yamaccu-burkina-faso|Yamaccu",
+        "benkida-burkina-faso|Benkida",
+        "bengfalle-burkina-faso|Bengfalle",
+        "degue-burkina-faso|Degue",
+        "wesla-burkina-faso|Wesla",
+        "dolo-burkina-faso|Dolo",
+        "bikalga-burkina-faso|Bikalga",
+        "poulet-bicyclette-burkina-faso|Poulet Bicyclette",
+        "babenda-burkina-faso|Babenda",
+        "ragout-d-igname-burkina-faso|Ragout d'Igname",
+        "brochettes-burkina-faso|Brochettes",
+        "zoom-koom-burkina-faso|Zoom Koom",
+        "gapalo-burkina-faso|Gapalo",
+        "gonre-burkina-faso|Gonre",
+        "jus-de-weda-burkina-faso|Jus de Weda",
+        "millet-beer-burkina-faso|Millet Beer",
+        "sauce-gombo-burkina-faso|Sauce Gombo",
+        "sauce-kouka-burkina-faso|Sauce Kouka",
+        "sorghum-porridge-burkina-faso|Sorghum Porridge",
+        "tedo-burkina-faso|Tédo",
+        "zabi-burkina-faso|Zabi",
+        "kooso-bf|Kooso (Steamed Millet Balls)"
+      ]
+    },
+    {
+      "slug": "tibs-ethiopia",
+      "name": "Tibs",
+      "country": "Ethiopia",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Sautéed meat with onions, jalapeños, rosemary, and aromatics.",
+      "skip": "near_duplicate_published_peer",
+      "exact": [],
+      "contains": [
+        "tibs-sizzling-ethiopian|Tibs Sizzling"
+      ]
+    },
+    {
+      "slug": "urojo-zanzibar-mix-tanzania",
+      "name": "Urojo (Zanzibar Mix)",
+      "country": "Tanzania",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Playful textures, famous in Stone Town.",
+      "skip": "near_duplicate_published_peer",
+      "exact": [],
+      "contains": [
+        "urojo-tanzania|Urojo"
+      ]
+    },
+    {
+      "slug": "vetkoek-mince-south-africa",
+      "name": "Vetkoek with Mince",
+      "country": "South Africa",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Crisp outside, fluffy inside.",
+      "skip": "near_duplicate_published_peer",
+      "exact": [],
+      "contains": [
+        "vetkoek-south-africa|Vetkoek"
+      ]
+    }
+  ]
+}

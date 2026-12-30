@@ -1,0 +1,61 @@
+{
+  "wiki": {
+    "zanzibar": [],
+    "mkate": [],
+    "fumbwa": [],
+    "liboke": []
+  },
+  "downloaded": [
+    {
+      "name": "Bread_Omelette.jpg",
+      "title": "File:BREAD OMELETTE.jpg",
+      "bytes": 471791
+    },
+    {
+      "name": "Bread_Omelette_Sandwich.jpg",
+      "title": "File:Bread Omelette Sandwich.jpg",
+      "bytes": 348657
+    },
+    {
+      "name": "Egg_bread.jpg",
+      "title": "File:Egg bread.jpg",
+      "bytes": 566373
+    },
+    {
+      "name": "Tandoori_Bread_Omelette.jpg",
+      "title": "File:Tandoori Bread Omelette - Home - Chandigarh - India - 0002.jpg",
+      "bytes": 626692
+    }
+  ],
+  "ov": {
+    "zanzibar": {
+      "results": [
+        {
+          "title": "Zanzibar pizza",
+          "url": "https://live.staticflickr.com/65535/47677063661_53662543cd_b.jpg",
+          "thumb": "https://api.openverse.org/v1/images/3d8fc669-1de7-40c1-8bed-8f5ada38e722/thumb/",
+          "license": "by",
+          "source": "flickr",
+          "foreign": "https://www.flickr.com/photos/30557460@N05/47677063661"
+        },
+        {
+          "title": "Pizza at Mercury's - Stone Town - Zanzibar - Unguja island - Tanzania, Africa",
+          "url": "https://live.staticflickr.com/2681/5722766953_940571633f_b.jpg",
+          "thumb": "https://api.openverse.org/v1/images/c9f3511c-2aba-44d1-87fc-448368d64d7e/thumb/",
+          "license": "by",
+          "source": "flickr",
+          "foreign": "https://www.flickr.com/photos/25897810@N00/5722766953"
+        }
+      ]
+    },
+    "mkate": {
+      "results": []
+    },
+    "cassava": {
+      "results": []
+    },
+    "wali": {
+      "results": []
+    }
+  }
+}

@@ -1,0 +1,602 @@
+{
+  "dryRun": true,
+  "startedAt": "2026-12-19T11:56:32.091Z",
+  "uploaded": [
+    {
+      "slug": "capitaine-braise-gabon",
+      "file": "Grilled_tilapia.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/capitaine-braise-gabon.jpg",
+      "dryRun": true
+    },
+    {
+      "slug": "sauce-arachide-gabon",
+      "file": "Sauce_Arachide_01.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/sauce-arachide-gabon.jpg",
+      "dryRun": true
+    },
+    {
+      "slug": "bouillon-de-poisson-gabon",
+      "file": "Native_Fish_stew.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/bouillon-de-poisson-gabon.jpg",
+      "dryRun": true
+    },
+    {
+      "slug": "sauce-gombo-gabon",
+      "file": "Sauce_gombo.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/sauce-gombo-gabon.jpg",
+      "dryRun": true
+    },
+    {
+      "slug": "brochettes-de-boeuf-gabon",
+      "file": "Brochettes.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/brochettes-de-boeuf-gabon.jpg",
+      "dryRun": true
+    },
+    {
+      "slug": "banane-pilee-gabon",
+      "file": "Etor.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/banane-pilee-gabon.jpg",
+      "dryRun": true
+    },
+    {
+      "slug": "makayabu-republic-of-the-congo",
+      "file": "Poisson_sale.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/makayabu-republic-of-the-congo.jpg",
+      "dryRun": true
+    },
+    {
+      "slug": "ngai-ngai-republic-of-the-congo",
+      "file": "Roselle_leaves.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/ngai-ngai-republic-of-the-congo.jpg",
+      "dryRun": true
+    },
+    {
+      "slug": "mbika-republic-of-the-congo",
+      "file": "Foutou_pistache.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/mbika-republic-of-the-congo.jpg",
+      "dryRun": true
+    },
+    {
+      "slug": "fufu-de-manioc-republic-of-the-congo",
+      "file": "Fufu_swallow.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/fufu-de-manioc-republic-of-the-congo.jpg",
+      "dryRun": true
+    },
+    {
+      "slug": "bouillon-de-poisson-republic-of-the-congo",
+      "file": "Sauce_gombo_fish.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/bouillon-de-poisson-republic-of-the-congo.jpg",
+      "dryRun": true
+    },
+    {
+      "slug": "poulet-braise-republic-of-the-congo",
+      "file": "Poulet_braise.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/poulet-braise-republic-of-the-congo.jpg",
+      "dryRun": true
+    },
+    {
+      "slug": "ugali-tanzania",
+      "file": "Tanzania_Ugali_Mlenda.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/ugali-tanzania.jpg",
+      "dryRun": true
+    },
+    {
+      "slug": "mandazi-tanzania",
+      "file": "Bowl_of_mandazi.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/mandazi-tanzania.jpg",
+      "dryRun": true
+    },
+    {
+      "slug": "mtori-tanzania",
+      "file": "Mtori.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/mtori-tanzania.jpg",
+      "dryRun": true
+    },
+    {
+      "slug": "makande-tanzania",
+      "file": "Cooked_corn_beans.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/makande-tanzania.jpg",
+      "dryRun": true
+    },
+    {
+      "slug": "dagaa-wa-nazi-tanzania",
+      "file": "Ugali_dagaa.JPG",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/dagaa-wa-nazi-tanzania.jpg",
+      "dryRun": true
+    },
+    {
+      "slug": "mchicha-wa-nazi-tanzania",
+      "file": "Spinach_coconut_soup.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/mchicha-wa-nazi-tanzania.jpg",
+      "dryRun": true
+    },
+    {
+      "slug": "ndizi-kaanga-tanzania",
+      "file": "Fried_Ripe_Plantain.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/ndizi-kaanga-tanzania.jpg",
+      "dryRun": true
+    },
+    {
+      "slug": "supu-ya-nyama-tanzania",
+      "file": "Beef_soup_01.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/supu-ya-nyama-tanzania.jpg",
+      "dryRun": true
+    },
+    {
+      "slug": "mukene-uganda",
+      "file": "Omena_dagaa.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/mukene-uganda.jpg",
+      "dryRun": true
+    },
+    {
+      "slug": "kabalagala-uganda",
+      "file": "Banana_Fritters_plate.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/kabalagala-uganda.jpg",
+      "dryRun": true
+    },
+    {
+      "slug": "ggobe-uganda",
+      "file": "Cowpea_stew.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/ggobe-uganda.jpg",
+      "dryRun": true
+    },
+    {
+      "slug": "nswa-uganda",
+      "file": "Ngumbi.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/nswa-uganda.jpg",
+      "dryRun": true
+    },
+    {
+      "slug": "gonja-uganda",
+      "file": "Roasted_Plantain.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/gonja-uganda.jpg",
+      "dryRun": true
+    },
+    {
+      "slug": "chapati-uganda",
+      "file": "Chapati.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/chapati-uganda.jpg",
+      "dryRun": true
+    },
+    {
+      "slug": "mandazi-uganda",
+      "file": "Bowl_of_mandazi.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/mandazi-uganda.jpg",
+      "dryRun": true
+    },
+    {
+      "slug": "rolex-uganda",
+      "file": "Rolex_wrap.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/rolex-uganda.jpg",
+      "dryRun": true
+    },
+    {
+      "slug": "poulet-moambe-congo",
+      "file": "Poulet_moambe.JPG",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/poulet-moambe-congo.jpg",
+      "dryRun": true
+    },
+    {
+      "slug": "saka-saka-congo",
+      "file": "Saka-saka_cooked.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/saka-saka-congo.jpg",
+      "dryRun": true
+    },
+    {
+      "slug": "queen-cake-uganda",
+      "file": "Queen_cakes.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/queen-cake-uganda.jpg",
+      "dryRun": true
+    },
+    {
+      "slug": "uji-tanzania",
+      "file": "Uji_wa_Mchele.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/uji-tanzania.jpg",
+      "dryRun": true
+    },
+    {
+      "slug": "malewa-smoked-bamboo-uganda",
+      "file": "Malewa.JPG",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/malewa-smoked-bamboo-uganda.jpg",
+      "dryRun": true
+    },
+    {
+      "slug": "luwombo-nsenene-uganda",
+      "file": "Wrapped_luwombo.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/luwombo-nsenene-uganda.jpg",
+      "dryRun": true
+    },
+    {
+      "slug": "luwombo-uganda",
+      "file": "Chicken_Luwombo.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/luwombo-uganda.jpg",
+      "dryRun": true
+    },
+    {
+      "slug": "nsenene-uganda",
+      "file": "Nsenene.JPG",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/nsenene-uganda.jpg",
+      "dryRun": true
+    },
+    {
+      "slug": "bush-meat-stew-gabon",
+      "file": "Okro_bushmeat.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/bush-meat-stew-gabon.jpg",
+      "dryRun": true
+    },
+    {
+      "slug": "ugandan-milk-liver-uganda",
+      "file": "Beef_liver_phakwe.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/ugandan-milk-liver-uganda.jpg",
+      "dryRun": true
+    },
+    {
+      "slug": "flan-de-coco-gabon",
+      "file": "Pudding_coco.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/flan-de-coco-gabon.jpg",
+      "dryRun": true
+    },
+    {
+      "slug": "coconut-bean-soup-tanzania",
+      "file": "Maharagwe_nazi.jpg",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/coconut-bean-soup-tanzania.jpg",
+      "dryRun": true
+    }
+  ],
+  "inserted": [
+    {
+      "slug": "capitaine-braise-gabon",
+      "country": "Gabon",
+      "existing": false,
+      "resolved": 8,
+      "image": "Grilled_tilapia.jpg"
+    },
+    {
+      "slug": "sauce-arachide-gabon",
+      "country": "Gabon",
+      "existing": false,
+      "resolved": 8,
+      "image": "Sauce_Arachide_01.jpg"
+    },
+    {
+      "slug": "bouillon-de-poisson-gabon",
+      "country": "Gabon",
+      "existing": false,
+      "resolved": 7,
+      "image": "Native_Fish_stew.jpg"
+    },
+    {
+      "slug": "sauce-gombo-gabon",
+      "country": "Gabon",
+      "existing": false,
+      "resolved": 7,
+      "image": "Sauce_gombo.jpg"
+    },
+    {
+      "slug": "brochettes-de-boeuf-gabon",
+      "country": "Gabon",
+      "existing": false,
+      "resolved": 7,
+      "image": "Brochettes.jpg"
+    },
+    {
+      "slug": "banane-pilee-gabon",
+      "country": "Gabon",
+      "existing": false,
+      "resolved": 3,
+      "image": "Etor.jpg"
+    },
+    {
+      "slug": "makayabu-republic-of-the-congo",
+      "country": "Republic of the Congo",
+      "existing": false,
+      "resolved": 7,
+      "image": "Poisson_sale.jpg"
+    },
+    {
+      "slug": "ngai-ngai-republic-of-the-congo",
+      "country": "Republic of the Congo",
+      "existing": false,
+      "resolved": 6,
+      "image": "Roselle_leaves.jpg"
+    },
+    {
+      "slug": "mbika-republic-of-the-congo",
+      "country": "Republic of the Congo",
+      "existing": false,
+      "resolved": 6,
+      "image": "Foutou_pistache.jpg"
+    },
+    {
+      "slug": "fufu-de-manioc-republic-of-the-congo",
+      "country": "Republic of the Congo",
+      "existing": false,
+      "resolved": 3,
+      "image": "Fufu_swallow.jpg"
+    },
+    {
+      "slug": "bouillon-de-poisson-republic-of-the-congo",
+      "country": "Republic of the Congo",
+      "existing": false,
+      "resolved": 7,
+      "image": "Sauce_gombo_fish.jpg"
+    },
+    {
+      "slug": "poulet-braise-republic-of-the-congo",
+      "country": "Republic of the Congo",
+      "existing": false,
+      "resolved": 8,
+      "image": "Poulet_braise.jpg"
+    },
+    {
+      "slug": "ugali-tanzania",
+      "country": "Tanzania",
+      "existing": false,
+      "resolved": 3,
+      "image": "Tanzania_Ugali_Mlenda.jpg"
+    },
+    {
+      "slug": "mandazi-tanzania",
+      "country": "Tanzania",
+      "existing": false,
+      "resolved": 7,
+      "image": "Bowl_of_mandazi.jpg"
+    },
+    {
+      "slug": "mtori-tanzania",
+      "country": "Tanzania",
+      "existing": false,
+      "resolved": 5,
+      "image": "Mtori.jpg"
+    },
+    {
+      "slug": "makande-tanzania",
+      "country": "Tanzania",
+      "existing": false,
+      "resolved": 5,
+      "image": "Cooked_corn_beans.jpg"
+    },
+    {
+      "slug": "dagaa-wa-nazi-tanzania",
+      "country": "Tanzania",
+      "existing": false,
+      "resolved": 6,
+      "image": "Ugali_dagaa.JPG"
+    },
+    {
+      "slug": "mchicha-wa-nazi-tanzania",
+      "country": "Tanzania",
+      "existing": false,
+      "resolved": 5,
+      "image": "Spinach_coconut_soup.jpg"
+    },
+    {
+      "slug": "ndizi-kaanga-tanzania",
+      "country": "Tanzania",
+      "existing": false,
+      "resolved": 3,
+      "image": "Fried_Ripe_Plantain.jpg"
+    },
+    {
+      "slug": "supu-ya-nyama-tanzania",
+      "country": "Tanzania",
+      "existing": false,
+      "resolved": 7,
+      "image": "Beef_soup_01.jpg"
+    },
+    {
+      "slug": "mukene-uganda",
+      "country": "Uganda",
+      "existing": false,
+      "resolved": 5,
+      "image": "Omena_dagaa.jpg"
+    },
+    {
+      "slug": "kabalagala-uganda",
+      "country": "Uganda",
+      "existing": false,
+      "resolved": 5,
+      "image": "Banana_Fritters_plate.jpg"
+    },
+    {
+      "slug": "ggobe-uganda",
+      "country": "Uganda",
+      "existing": false,
+      "resolved": 5,
+      "image": "Cowpea_stew.jpg"
+    },
+    {
+      "slug": "nswa-uganda",
+      "country": "Uganda",
+      "existing": false,
+      "resolved": 4,
+      "image": "Ngumbi.jpg"
+    },
+    {
+      "slug": "gonja-uganda",
+      "country": "Uganda",
+      "existing": false,
+      "resolved": 3,
+      "image": "Roasted_Plantain.jpg"
+    },
+    {
+      "slug": "chapati-uganda",
+      "country": "Uganda",
+      "existing": false,
+      "resolved": 4,
+      "image": "Chapati.jpg"
+    },
+    {
+      "slug": "mandazi-uganda",
+      "country": "Uganda",
+      "existing": false,
+      "resolved": 7,
+      "image": "Bowl_of_mandazi.jpg"
+    }
+  ],
+  "repaired": [
+    {
+      "slug": "rolex-uganda",
+      "file": "Rolex_wrap.jpg"
+    },
+    {
+      "slug": "poulet-moambe-congo",
+      "file": "Poulet_moambe.JPG"
+    },
+    {
+      "slug": "saka-saka-congo",
+      "file": "Saka-saka_cooked.jpg"
+    },
+    {
+      "slug": "queen-cake-uganda",
+      "file": "Queen_cakes.jpg"
+    },
+    {
+      "slug": "uji-tanzania",
+      "file": "Uji_wa_Mchele.jpg"
+    },
+    {
+      "slug": "malewa-smoked-bamboo-uganda",
+      "file": "Malewa.JPG"
+    },
+    {
+      "slug": "luwombo-nsenene-uganda",
+      "file": "Wrapped_luwombo.jpg"
+    },
+    {
+      "slug": "luwombo-uganda",
+      "file": "Chicken_Luwombo.jpg"
+    },
+    {
+      "slug": "nsenene-uganda",
+      "file": "Nsenene.JPG"
+    },
+    {
+      "slug": "bush-meat-stew-gabon",
+      "file": "Okro_bushmeat.jpg"
+    },
+    {
+      "slug": "ugandan-milk-liver-uganda",
+      "file": "Beef_liver_phakwe.jpg"
+    },
+    {
+      "slug": "flan-de-coco-gabon",
+      "file": "Pudding_coco.jpg"
+    },
+    {
+      "slug": "coconut-bean-soup-tanzania",
+      "file": "Maharagwe_nazi.jpg"
+    }
+  ],
+  "skippedExisting": [],
+  "unresolved": [],
+  "publishBlocked": [],
+  "skipDrafts": [
+    {
+      "slug": "cassava-leaf-stew-central-africa",
+      "status": "draft",
+      "noindex": false
+    },
+    {
+      "slug": "chere-gambia",
+      "status": "draft",
+      "noindex": false
+    },
+    {
+      "slug": "dovi-zimbabwe",
+      "status": "draft",
+      "noindex": false
+    },
+    {
+      "slug": "fish-curry-east-africa",
+      "status": "draft",
+      "noindex": false
+    },
+    {
+      "slug": "ifisashi-peanut-greens-zambia",
+      "status": "draft",
+      "noindex": false
+    },
+    {
+      "slug": "laoka-madagascar",
+      "status": "draft",
+      "noindex": false
+    },
+    {
+      "slug": "luwombo-steamed-uganda",
+      "status": "draft",
+      "noindex": false
+    },
+    {
+      "slug": "maharage-ya-nazi-tanzania",
+      "status": "draft",
+      "noindex": false
+    },
+    {
+      "slug": "malewa-uganda",
+      "status": "draft",
+      "noindex": false
+    },
+    {
+      "slug": "matooke-groundnut-sauce-uganda",
+      "status": "draft",
+      "noindex": false
+    },
+    {
+      "slug": "obushera-uganda",
+      "status": "draft",
+      "noindex": false
+    },
+    {
+      "slug": "pweza-wa-nazi-tanzania",
+      "status": "draft",
+      "noindex": false
+    },
+    {
+      "slug": "saka-saka-ya-congo",
+      "status": "draft",
+      "noindex": false
+    },
+    {
+      "slug": "smoked-fish-saka-saka-congo",
+      "status": "draft",
+      "noindex": false
+    },
+    {
+      "slug": "urojo-zanzibar-mix-tanzania",
+      "status": "draft",
+      "noindex": false
+    },
+    {
+      "slug": "wali-na-maharage-ya-nazi",
+      "status": "draft",
+      "noindex": false
+    }
+  ],
+  "errors": [],
+  "verifyDepth": [],
+  "census": {
+    "inventory": 2246,
+    "published": 1304,
+    "countries": 54,
+    "hubs": [
+      {
+        "country": "Gabon",
+        "n": 14
+      },
+      {
+        "country": "Republic of the Congo",
+        "n": 14
+      },
+      {
+        "country": "Tanzania",
+        "n": 22
+      },
+      {
+        "country": "Uganda",
+        "n": 29
+      }
+    ]
+  },
+  "finishedAt": "2026-12-19T11:57:19.464Z"
+}

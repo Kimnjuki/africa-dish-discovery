@@ -1,0 +1,12 @@
+﻿import { readFileSync } from "node:fs";
+const R = JSON.parse(readFileSync("tmp/recipes-full.json","utf8")).filter(r=>!r.noindex), A = JSON.parse(readFileSync("tmp/schema-audit.json","utf8")).filter(a=>!a.hidden);
+const n=(f)=>R.filter(f).length; const c4=(r)=>4*r.protein+4*r.carbs+9*r.fats;
+console.log("macros complete",n(r=>r.protein!=null&&r.carbs!=null&&r.fats!=null&&r.calories),"calories only",n(r=>r.calories&&r.protein==null));
+const off=R.filter(r=>r.calories&&r.protein!=null&&r.carbs!=null&&r.fats!=null&&Math.abs(c4(r)-r.calories)/r.calories>0.3); console.log("calories disagree with macros by >30%",off.length,off.slice(0,15).map(r=>`${r.slug} ${r.calories} vs ${Math.round(c4(r))}`).join("; "));
+const g={}; for(const r of R) if(r.calories) (g[[r.calories,r.protein,r.carbs,r.fats].join("/")]??=[]).push(r.slug); const d=Object.entries(g).filter(([,v])=>v.length>3).sort((a,b)=>b[1].length-a[1].length); console.log("identical nutrition shared by >3 recipes:",d.reduce((a,[,v])=>a+v.length,0),d.slice(0,15).map(([k,v])=>`${k} x${v.length} (${v.slice(0,3)})`).join("; "));
+console.log("extreme",R.filter(r=>r.calories>1100||(r.calories&&r.calories<15)).map(r=>`${r.slug} ${r.calories}`).join("; "));
+console.log("no nutrition, quantities known",A.filter(a=>a.cal==null&&a.noQty<=a.ing/3).length,"of",A.filter(a=>a.cal==null).length); console.log(A.filter(a=>a.cal==null).map(a=>`${a.slug}[${a.ing-a.noQty}/${a.ing}q]`).join(" "));
+console.log("\nservings null",n(r=>!r.servings)); console.log("kw<8",A.filter(a=>a.kw<8).map(a=>`${a.slug}(${a.kw})`).join(" "));
+console.log("\nno category:",R.filter(r=>!r.category).map(r=>`${r.slug}`).join(" "));
+console.log("\nitem_type",Object.entries(R.reduce((a,r)=>((a[r.item_type]=(a[r.item_type]||0)+1),a),{}))); console.log("created_by",new Set(R.map(r=>r.created_by)).size, "rating_count>0",n(r=>r.rating_count>0),"total<prep+cook",n(r=>r.total_time_minutes<(r.prep_time_minutes||0)+(r.cook_time_minutes||0)));
+const p=A.filter(a=>a.words<40); console.log("thin by country",Object.entries(p.reduce((a,r)=>((a[r.country]=(a[r.country]||0)+1),a),{})).sort((a,b)=>b[1]-a[1]).map(x=>x.join(" ")).join(", "));

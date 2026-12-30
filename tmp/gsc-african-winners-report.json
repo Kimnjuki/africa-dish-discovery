@@ -1,0 +1,956 @@
+{
+  "generatedAt": "2026-12-17T17:29:33.416Z",
+  "sourceCount": 211,
+  "candidateCount": 168,
+  "winnerCount": 136,
+  "winners": [
+    "https://www.ladhaquest.com/country/algeria",
+    "https://www.ladhaquest.com/recipe/abacha-african-salad-nigeria",
+    "https://www.ladhaquest.com/recipe/abacha-ugba-ng",
+    "https://www.ladhaquest.com/recipe/abula-nigeria",
+    "https://www.ladhaquest.com/recipe/achara-ng",
+    "https://www.ladhaquest.com/recipe/adalu-nigeria",
+    "https://www.ladhaquest.com/recipe/akara-and-pap-nigeria",
+    "https://www.ladhaquest.com/recipe/asun-nigeria",
+    "https://www.ladhaquest.com/recipe/ayamase-ofada-green-stew-nigeria",
+    "https://www.ladhaquest.com/recipe/ayib-ethiopia",
+    "https://www.ladhaquest.com/recipe/ayimolou-togo",
+    "https://www.ladhaquest.com/recipe/baasto-somalia",
+    "https://www.ladhaquest.com/recipe/baklawa",
+    "https://www.ladhaquest.com/recipe/banana-beer-uganda",
+    "https://www.ladhaquest.com/recipe/banga-rice-nigeria",
+    "https://www.ladhaquest.com/recipe/banga-soup-ng",
+    "https://www.ladhaquest.com/recipe/banga-soup-nigeria",
+    "https://www.ladhaquest.com/recipe/beghrir",
+    "https://www.ladhaquest.com/recipe/beignets-de-banane-central-african-republic",
+    "https://www.ladhaquest.com/recipe/benachin-fish-senegal",
+    "https://www.ladhaquest.com/recipe/benachin-vegetable-gambia",
+    "https://www.ladhaquest.com/recipe/binch-akara-sierra-leone-sierra-leone",
+    "https://www.ladhaquest.com/recipe/bissap-burkinabe-burkina-faso",
+    "https://www.ladhaquest.com/recipe/bissap-senegal",
+    "https://www.ladhaquest.com/recipe/blabla-sao-tome-and-principe",
+    "https://www.ladhaquest.com/recipe/boerewors-south-africa",
+    "https://www.ladhaquest.com/recipe/bofrot",
+    "https://www.ladhaquest.com/recipe/bofrot-ghana",
+    "https://www.ladhaquest.com/recipe/boli-nigeria",
+    "https://www.ladhaquest.com/recipe/bonbon-coco-madagascar",
+    "https://www.ladhaquest.com/recipe/bondwe-zambia",
+    "https://www.ladhaquest.com/recipe/bouillie-chad",
+    "https://www.ladhaquest.com/recipe/boule-sauce-gombo-chad",
+    "https://www.ladhaquest.com/recipe/boulettes-de-poisson-seche-chad",
+    "https://www.ladhaquest.com/recipe/bouyon-bred-seychelles",
+    "https://www.ladhaquest.com/recipe/briouat-morocco",
+    "https://www.ladhaquest.com/recipe/brochettes-burkina-faso",
+    "https://www.ladhaquest.com/recipe/bsissa",
+    "https://www.ladhaquest.com/recipe/chermoula-morocco",
+    "https://www.ladhaquest.com/recipe/coconut-rice-nigeria-nigeria",
+    "https://www.ladhaquest.com/recipe/crispy-chickpeas",
+    "https://www.ladhaquest.com/recipe/daraba-car",
+    "https://www.ladhaquest.com/recipe/dovi-zimbabwe",
+    "https://www.ladhaquest.com/recipe/dressed-chicken-luwombo-uganda",
+    "https://www.ladhaquest.com/recipe/eba-nigeria",
+    "https://www.ladhaquest.com/recipe/egbo-nigeria",
+    "https://www.ladhaquest.com/recipe/egusi-fried-rice-nigeria",
+    "https://www.ladhaquest.com/recipe/egusi-soup-ghana-v2-ghana",
+    "https://www.ladhaquest.com/recipe/eru-afang-soup-nigeria-cameroon",
+    "https://www.ladhaquest.com/recipe/fufu-and-egusi-soup",
+    "https://www.ladhaquest.com/recipe/gbegiri-nigeria",
+    "https://www.ladhaquest.com/recipe/guinea-fowl-paella-equatorial-guinea",
+    "https://www.ladhaquest.com/recipe/isiewu-nigeria",
+    "https://www.ladhaquest.com/recipe/jollof-rice-liberian",
+    "https://www.ladhaquest.com/recipe/jollof-rice-nigeria",
+    "https://www.ladhaquest.com/recipe/kafteji-alexandrian-style",
+    "https://www.ladhaquest.com/recipe/kanda-ti-nyma-central-african-republic",
+    "https://www.ladhaquest.com/recipe/kilishi-spiced-jerky",
+    "https://www.ladhaquest.com/recipe/kittelly-liberia",
+    "https://www.ladhaquest.com/recipe/koko-porridge-nigeria-nigeria",
+    "https://www.ladhaquest.com/recipe/kokonte-groundnut-soup-ghana-togo",
+    "https://www.ladhaquest.com/recipe/kpomo-stew-nigeria",
+    "https://www.ladhaquest.com/recipe/kunu-zaki-nigeria",
+    "https://www.ladhaquest.com/recipe/laoka-madagascar",
+    "https://www.ladhaquest.com/recipe/loso-na-madesu-republic-of-the-congo",
+    "https://www.ladhaquest.com/recipe/masa-waina-nigeria-north",
+    "https://www.ladhaquest.com/recipe/miyan-geda-groundnut-soup-nigeria-north",
+    "https://www.ladhaquest.com/recipe/miyan-kubewa-nigeria",
+    "https://www.ladhaquest.com/recipe/miyan-kuka-baobab-soup-nigeria",
+    "https://www.ladhaquest.com/recipe/moi-moi-nigeria",
+    "https://www.ladhaquest.com/recipe/moin-moin-nigeria",
+    "https://www.ladhaquest.com/recipe/mullah-roab-sudan",
+    "https://www.ladhaquest.com/recipe/ndiwo-yamasamba-malawi",
+    "https://www.ladhaquest.com/recipe/nhopi-zimbabwe",
+    "https://www.ladhaquest.com/recipe/nkwobi-nigeria",
+    "https://www.ladhaquest.com/recipe/nunu-nigeria",
+    "https://www.ladhaquest.com/recipe/obe-iru-nigeria",
+    "https://www.ladhaquest.com/recipe/ofada-rice-ng",
+    "https://www.ladhaquest.com/recipe/ofada-stew-ayamase-green",
+    "https://www.ladhaquest.com/recipe/ofe-nsala-white-soup-nigeria",
+    "https://www.ladhaquest.com/recipe/ofe-oha-leaf-soup-nigeria",
+    "https://www.ladhaquest.com/recipe/ofe-onugbu-nigeria",
+    "https://www.ladhaquest.com/recipe/ogbono-soup-ng",
+    "https://www.ladhaquest.com/recipe/ogi-akamu-nigeria",
+    "https://www.ladhaquest.com/recipe/oha-seed-sauce-nigeria",
+    "https://www.ladhaquest.com/recipe/okpa-nigeria",
+    "https://www.ladhaquest.com/recipe/okra-soup-ng",
+    "https://www.ladhaquest.com/recipe/okra-soup-south-sudan",
+    "https://www.ladhaquest.com/recipe/omaere-namibia",
+    "https://www.ladhaquest.com/recipe/omajowa-namibia",
+    "https://www.ladhaquest.com/recipe/ondjuhwa-namibia",
+    "https://www.ladhaquest.com/recipe/osbane",
+    "https://www.ladhaquest.com/recipe/oshifima-namibia-pearl-millet",
+    "https://www.ladhaquest.com/recipe/owo-soup-nigeria",
+    "https://www.ladhaquest.com/recipe/p-te-togo-togo",
+    "https://www.ladhaquest.com/recipe/palm-butter-soup-liberia-liberia",
+    "https://www.ladhaquest.com/recipe/pepper-soup-nigeria",
+    "https://www.ladhaquest.com/recipe/pickled-fish-south-africa",
+    "https://www.ladhaquest.com/recipe/pinon-benin",
+    "https://www.ladhaquest.com/recipe/plantain-porridge-nigeria",
+    "https://www.ladhaquest.com/recipe/plasas-sierra-leone-cassava-leaf",
+    "https://www.ladhaquest.com/recipe/plasas-sierra-leone-greens",
+    "https://www.ladhaquest.com/recipe/poisson-sale-aux-bananes-gabon",
+    "https://www.ladhaquest.com/recipe/pondu-na-ngulu-republic-of-the-congo",
+    "https://www.ladhaquest.com/recipe/potbrood-namibia",
+    "https://www.ladhaquest.com/recipe/poulet-dg-cameroon",
+    "https://www.ladhaquest.com/recipe/poulet-kedjenou-guinee-guinea",
+    "https://www.ladhaquest.com/recipe/poulet-yassa-guinea",
+    "https://www.ladhaquest.com/recipe/pounded-yam-nigeria",
+    "https://www.ladhaquest.com/recipe/pounded-yam-ofe-nsala-nigeria",
+    "https://www.ladhaquest.com/recipe/puff-puff-african-doughnuts",
+    "https://www.ladhaquest.com/recipe/pweza-wa-nazi-comoros",
+    "https://www.ladhaquest.com/recipe/ragout-d-igname-burkina-faso",
+    "https://www.ladhaquest.com/recipe/ragout-digname-tchad-chad",
+    "https://www.ladhaquest.com/recipe/ravitoto-mitsivalana-madagascar",
+    "https://www.ladhaquest.com/recipe/renga-renga-burundi",
+    "https://www.ladhaquest.com/recipe/rfissa-marocaine-lentil",
+    "https://www.ladhaquest.com/recipe/riz-au-poisson-comorien-comoros",
+    "https://www.ladhaquest.com/recipe/riz-aux-arachides-car-central-african-republic",
+    "https://www.ladhaquest.com/recipe/rolex-roll-kampala-street",
+    "https://www.ladhaquest.com/recipe/rougaille-mauritius",
+    "https://www.ladhaquest.com/recipe/salata-baladi",
+    "https://www.ladhaquest.com/recipe/suya-skewers-ng",
+    "https://www.ladhaquest.com/recipe/t-fina",
+    "https://www.ladhaquest.com/recipe/tangawizi-tanzania",
+    "https://www.ladhaquest.com/recipe/tanjia",
+    "https://www.ladhaquest.com/recipe/taro-soup-guinea",
+    "https://www.ladhaquest.com/recipe/tej-ethiopia",
+    "https://www.ladhaquest.com/recipe/thi-bou-beurre-senegal",
+    "https://www.ladhaquest.com/recipe/thi-bou-guinar-senegal",
+    "https://www.ladhaquest.com/recipe/tuareg-tea-niger",
+    "https://www.ladhaquest.com/recipe/tuwo-shinkafa-miyan-taushe-nigeria",
+    "https://www.ladhaquest.com/recipe/urojo-zanzibar-mix-tanzania",
+    "https://www.ladhaquest.com/recipe/yam-and-egg-sauce-nigeria",
+    "https://www.ladhaquest.com/recipe/yam-porridge-asaro-nigeria",
+    "https://www.ladhaquest.com/recipe/zobo-drink-nigeria"
+  ],
+  "observations": [
+    {
+      "source": "https://www.ladhaquest.com/recipe/tuareg-tea-niger",
+      "winner": "https://www.ladhaquest.com/recipe/tuareg-tea-niger",
+      "redirected": false
+    },
+    {
+      "source": "https://www.ladhaquest.com/recipe/guinea-fowl-paella-equatorial-guinea",
+      "winner": "https://www.ladhaquest.com/recipe/guinea-fowl-paella-equatorial-guinea",
+      "redirected": false
+    },
+    {
+      "source": "https://www.ladhaquest.com/recipe/salata-baladi",
+      "winner": "https://www.ladhaquest.com/recipe/salata-baladi",
+      "redirected": false
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/plasas-sierra-leone-greens",
+      "winner": "https://www.ladhaquest.com/recipe/plasas-sierra-leone-greens",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/plasas-sierra-leone-cassava-leaf",
+      "winner": "https://www.ladhaquest.com/recipe/plasas-sierra-leone-cassava-leaf",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/bofrot",
+      "winner": "https://www.ladhaquest.com/recipe/bofrot",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/recipes?recipe=kokonte-groundnut-soup-ghana-togo",
+      "winner": "https://www.ladhaquest.com/recipe/kokonte-groundnut-soup-ghana-togo",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/recipes?recipe=egusi-soup-ghana-v2-ghana",
+      "winner": "https://www.ladhaquest.com/recipe/egusi-soup-ghana-v2-ghana",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/boule-et-sauce-gombo-chad",
+      "winner": "https://www.ladhaquest.com/recipe/boule-sauce-gombo-chad",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/blabl",
+      "winner": "https://www.ladhaquest.com/recipe/blabla-sao-tome-and-principe",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/benachin-vegetable-gambia",
+      "winner": "https://www.ladhaquest.com/recipe/benachin-vegetable-gambia",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/omajowa-namibia",
+      "winner": "https://www.ladhaquest.com/recipe/omajowa-namibia",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/beignets-de-banane-central-african-republic",
+      "winner": "https://www.ladhaquest.com/recipe/beignets-de-banane-central-african-republic",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/brochettes-burkina-faso",
+      "winner": "https://www.ladhaquest.com/recipe/brochettes-burkina-faso",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/rfissa-marocaine-morocco",
+      "winner": "https://www.ladhaquest.com/recipe/rfissa-marocaine-lentil",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/omaere-namibia",
+      "winner": "https://www.ladhaquest.com/recipe/omaere-namibia",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/bofrot-ghana",
+      "winner": "https://www.ladhaquest.com/recipe/bofrot-ghana",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/bouillie-chad",
+      "winner": "https://www.ladhaquest.com/recipe/bouillie-chad",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/loso-na-madesu-republic-of-the-congo",
+      "winner": "https://www.ladhaquest.com/recipe/loso-na-madesu-republic-of-the-congo",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/boerewors-south-africa",
+      "winner": "https://www.ladhaquest.com/recipe/boerewors-south-africa",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/briouat-morocco",
+      "winner": "https://www.ladhaquest.com/recipe/briouat-morocco",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/riz-aux-arachides-car-central-african-republic",
+      "winner": "https://www.ladhaquest.com/recipe/riz-aux-arachides-car-central-african-republic",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/benachin-fish-senegal",
+      "winner": "https://www.ladhaquest.com/recipe/benachin-fish-senegal",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/rougaille-mauritius",
+      "winner": "https://www.ladhaquest.com/recipe/rougaille-mauritius",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/pinon-benin",
+      "winner": "https://www.ladhaquest.com/recipe/pinon-benin",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/bouyon-bred-seychelles",
+      "winner": "https://www.ladhaquest.com/recipe/bouyon-bred-seychelles",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/rolex-roll-uganda",
+      "winner": "https://www.ladhaquest.com/recipe/rolex-roll-kampala-street",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/bissap-hibiscus-tea-sn",
+      "winner": "https://www.ladhaquest.com/recipe/bissap-senegal",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/baklawa",
+      "winner": "https://www.ladhaquest.com/recipe/baklawa",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/oshifima-namibia",
+      "winner": "https://www.ladhaquest.com/recipe/oshifima-namibia-pearl-millet",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/banga-soup-niger-delta-ng",
+      "winner": "https://www.ladhaquest.com/recipe/banga-soup-ng",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/bissap-burkinab",
+      "winner": "https://www.ladhaquest.com/recipe/bissap-burkinabe-burkina-faso",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/koko-porridge-nigeria-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/koko-porridge-nigeria-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/miyan-kuka-baobab-leaf-soup-nigeria-north",
+      "winner": "https://www.ladhaquest.com/recipe/miyan-kuka-baobab-soup-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/recipe/miyan-kuka-baobab-leaf-soup-nigeria-north",
+      "winner": "https://www.ladhaquest.com/recipe/miyan-kuka-baobab-soup-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/isiewu-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/isiewu-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/gbegiri-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/gbegiri-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/poisson-",
+      "winner": "https://www.ladhaquest.com/recipe/poisson-sale-aux-bananes-gabon",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/ravitoto-mitsivalana-madagascar",
+      "winner": "https://www.ladhaquest.com/recipe/ravitoto-mitsivalana-madagascar",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/bondwe-zambia",
+      "winner": "https://www.ladhaquest.com/recipe/bondwe-zambia",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/pweza-wa-nazi-comoros",
+      "winner": "https://www.ladhaquest.com/recipe/pweza-wa-nazi-comoros",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/ragout-digname-tchad-chad",
+      "winner": "https://www.ladhaquest.com/recipe/ragout-digname-tchad-chad",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/boulettes-de-poisson-s",
+      "winner": "https://www.ladhaquest.com/recipe/boulettes-de-poisson-seche-chad",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/ragout-d-igname-burkina-faso",
+      "winner": "https://www.ladhaquest.com/recipe/ragout-d-igname-burkina-faso",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/pondu-na-ngulu-republic-of-the-congo",
+      "winner": "https://www.ladhaquest.com/recipe/pondu-na-ngulu-republic-of-the-congo",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/baasto-somalia",
+      "winner": "https://www.ladhaquest.com/recipe/baasto-somalia",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/ayimolou-togo",
+      "winner": "https://www.ladhaquest.com/recipe/ayimolou-togo",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/oha-seed-sauce-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/oha-seed-sauce-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/beghrir",
+      "winner": "https://www.ladhaquest.com/recipe/beghrir",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/poulet-kedjenou-guin",
+      "winner": "https://www.ladhaquest.com/recipe/poulet-kedjenou-guinee-guinea",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/bsissa",
+      "winner": "https://www.ladhaquest.com/recipe/bsissa",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/recipes?recipe=urojo-zanzibar-mix-tanzania",
+      "winner": "https://www.ladhaquest.com/recipe/urojo-zanzibar-mix-tanzania",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/obe-iru-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/obe-iru-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/ondjuhwa-namibia",
+      "winner": "https://www.ladhaquest.com/recipe/ondjuhwa-namibia",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/okra-soup-south-sudan",
+      "winner": "https://www.ladhaquest.com/recipe/okra-soup-south-sudan",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/egusi-fried-rice-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/egusi-fried-rice-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/palm-butter-soup-liberia-liberia",
+      "winner": "https://www.ladhaquest.com/recipe/palm-butter-soup-liberia-liberia",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/osbane",
+      "winner": "https://www.ladhaquest.com/recipe/osbane",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/p-te-togo-togo",
+      "winner": "https://www.ladhaquest.com/recipe/p-te-togo-togo",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/poulet-yassa-guin-en-guinea",
+      "winner": "https://www.ladhaquest.com/recipe/poulet-yassa-guinea",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/pickled-fish-south-africa",
+      "winner": "https://www.ladhaquest.com/recipe/pickled-fish-south-africa",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/potbrood-namibia",
+      "winner": "https://www.ladhaquest.com/recipe/potbrood-namibia",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/plasas-sierra-leone",
+      "winner": "https://www.ladhaquest.com/recipe/plasas-sierra-leone-cassava-leaf",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/ayib-ethiopia",
+      "winner": "https://www.ladhaquest.com/recipe/ayib-ethiopia",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/binch-akara-sierra-leone-sierra-leone",
+      "winner": "https://www.ladhaquest.com/recipe/binch-akara-sierra-leone-sierra-leone",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/banana-beer-uganda",
+      "winner": "https://www.ladhaquest.com/recipe/banana-beer-uganda",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/kafteji-alexandrian-style",
+      "winner": "https://www.ladhaquest.com/recipe/kafteji-alexandrian-style",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/poulet-dg-cameroon",
+      "winner": "https://www.ladhaquest.com/recipe/poulet-dg-cameroon",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/ayamase-ofada-green-stew-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/ayamase-ofada-green-stew-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/bonbon-coco-madagascar",
+      "winner": "https://www.ladhaquest.com/recipe/bonbon-coco-madagascar",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/chermoula-morocco",
+      "winner": "https://www.ladhaquest.com/recipe/chermoula-morocco",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/blabl%C3%A1-sao-tome-and-principe",
+      "winner": "https://www.ladhaquest.com/recipe/blabla-sao-tome-and-principe",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/story/riz-au-poisson-comorien-comoros",
+      "winner": "https://www.ladhaquest.com/recipe/riz-au-poisson-comorien-comoros",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/kittelly-liberia",
+      "winner": "https://www.ladhaquest.com/recipe/kittelly-liberia",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/recipe/taro-soup-guinea",
+      "winner": "https://www.ladhaquest.com/recipe/taro-soup-guinea",
+      "redirected": false
+    },
+    {
+      "source": "https://www.ladhaquest.com/recipe/tangawizi-tanzania",
+      "winner": "https://www.ladhaquest.com/recipe/tangawizi-tanzania",
+      "redirected": false
+    },
+    {
+      "source": "https://www.ladhaquest.com/recipe/thi-bou-beurre-senegal",
+      "winner": "https://www.ladhaquest.com/recipe/thi-bou-beurre-senegal",
+      "redirected": false
+    },
+    {
+      "source": "https://www.ladhaquest.com/recipe/thi-bou-guinar-senegal",
+      "winner": "https://www.ladhaquest.com/recipe/thi-bou-guinar-senegal",
+      "redirected": false
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/kilishi-spiced-jerky-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/kilishi-spiced-jerky",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/pounded-yam-ofe-nsala-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/pounded-yam-ofe-nsala-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/recipe/zobo-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/zobo-drink-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/recipe/abacha-with-ugba-ng",
+      "winner": "https://www.ladhaquest.com/recipe/abacha-ugba-ng",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/recipe/puff-puff-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/puff-puff-african-doughnuts",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/moi-moi-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/moi-moi-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/jollof-rice-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/jollof-rice-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/eru-afang-soup-nigeria-cameroon",
+      "winner": "https://www.ladhaquest.com/recipe/eru-afang-soup-nigeria-cameroon",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/abula-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/abula-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/dovi-zimbabwe",
+      "winner": "https://www.ladhaquest.com/recipe/dovi-zimbabwe",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/ofe-onugbu-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/ofe-onugbu-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/obe-iru-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/obe-iru-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/daraba-car",
+      "winner": "https://www.ladhaquest.com/recipe/daraba-car",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/yam-porridge-asaro-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/yam-porridge-asaro-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/banga-soup-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/banga-soup-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/masa-waina-nigeria-north",
+      "winner": "https://www.ladhaquest.com/recipe/masa-waina-nigeria-north",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/puff-puff-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/puff-puff-african-doughnuts",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/owo-soup-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/owo-soup-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/tuwo-shinkafa-with-miyan-taushe-nigeria-north",
+      "winner": "https://www.ladhaquest.com/recipe/tuwo-shinkafa-miyan-taushe-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/suya-skewers-ng",
+      "winner": "https://www.ladhaquest.com/recipe/suya-skewers-ng",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/yam-and-egg-sauce-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/yam-and-egg-sauce-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/nkwobi-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/nkwobi-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/recipe/ofada-stew-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/ofada-stew-ayamase-green",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/ofe-nsala-white-soup-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/ofe-nsala-white-soup-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/ofada-stew-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/ofada-stew-ayamase-green",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/yam-pottage-asaro-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/yam-porridge-asaro-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/recipe/yam-pottage-asaro-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/yam-porridge-asaro-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/recipe/achara-pickled-vegetables-ng",
+      "winner": "https://www.ladhaquest.com/recipe/achara-ng",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/moin-moin-steamed-bean-pudding-ng",
+      "winner": "https://www.ladhaquest.com/recipe/moin-moin-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/mullah-roab-sudan",
+      "winner": "https://www.ladhaquest.com/recipe/mullah-roab-sudan",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/boli-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/boli-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/zobo-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/zobo-drink-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/recipe/fufu-and-egusi-soup-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/fufu-and-egusi-soup",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/asun-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/asun-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/recipe/banga-soup-niger-delta-ng",
+      "winner": "https://www.ladhaquest.com/recipe/banga-soup-ng",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/okra-soup-ng",
+      "winner": "https://www.ladhaquest.com/recipe/okra-soup-ng",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/nunu-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/nunu-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/pounded-yam-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/pounded-yam-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/pepper-soup-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/pepper-soup-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/akara-and-pap-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/akara-and-pap-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/achara-pickled-vegetables-ng",
+      "winner": "https://www.ladhaquest.com/recipe/achara-ng",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/kpomo-stew-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/kpomo-stew-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/ogbono-soup-ng",
+      "winner": "https://www.ladhaquest.com/recipe/ogbono-soup-ng",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/recipe/abacha-african-salad-ng",
+      "winner": "https://www.ladhaquest.com/recipe/abacha-african-salad-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/recipe/ofe-oha-oha-leaf-soup-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/ofe-oha-leaf-soup-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/miyan-kubewa-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/miyan-kubewa-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/dressed-chicken-luwombo-uganda",
+      "winner": "https://www.ladhaquest.com/recipe/dressed-chicken-luwombo-uganda",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/recipe/kilishi-spiced-jerky-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/kilishi-spiced-jerky",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/adalu-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/adalu-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/egbo-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/egbo-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/recipe/tuwo-shinkafa-with-miyan-taushe-nigeria-north",
+      "winner": "https://www.ladhaquest.com/recipe/tuwo-shinkafa-miyan-taushe-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/oha-seed-sauce-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/oha-seed-sauce-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/plantain-porridge-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/plantain-porridge-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/ogi-akamu-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/ogi-akamu-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/miyan-geda-groundnut-soup-nigeria-north",
+      "winner": "https://www.ladhaquest.com/recipe/miyan-geda-groundnut-soup-nigeria-north",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/recipe/ofada-rice-with-ayamase-sauce-ng",
+      "winner": "https://www.ladhaquest.com/recipe/ofada-rice-ng",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/eba-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/eba-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/kanda-ti-nyma-central-african-republic",
+      "winner": "https://www.ladhaquest.com/recipe/kanda-ti-nyma-central-african-republic",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/recipe/moin-moin-steamed-bean-pudding-ng",
+      "winner": "https://www.ladhaquest.com/recipe/moin-moin-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/coconut-rice-nigeria-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/coconut-rice-nigeria-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/banga-rice-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/banga-rice-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/kunu-zaki-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/kunu-zaki-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/okpa-nigeria",
+      "winner": "https://www.ladhaquest.com/recipe/okpa-nigeria",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/crispy-chickpeas",
+      "winner": "https://www.ladhaquest.com/recipe/crispy-chickpeas",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/country/algeria",
+      "winner": "https://www.ladhaquest.com/country/algeria",
+      "redirected": false
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/t-fina",
+      "winner": "https://www.ladhaquest.com/recipe/t-fina",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/recipe/tanjia",
+      "winner": "https://www.ladhaquest.com/recipe/tanjia",
+      "redirected": false
+    },
+    {
+      "source": "https://www.ladhaquest.com/recipe/tej-ethiopia",
+      "winner": "https://www.ladhaquest.com/recipe/tej-ethiopia",
+      "redirected": false
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/riz-aux-arachides-car-central-african-republic",
+      "winner": "https://www.ladhaquest.com/recipe/riz-aux-arachides-car-central-african-republic",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/renga-renga-burundi",
+      "winner": "https://www.ladhaquest.com/recipe/renga-renga-burundi",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/nhopi-zimbabwe",
+      "winner": "https://www.ladhaquest.com/recipe/nhopi-zimbabwe",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/ndiwo-yamasamba-malawi",
+      "winner": "https://www.ladhaquest.com/recipe/ndiwo-yamasamba-malawi",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/laoka-madagascar",
+      "winner": "https://www.ladhaquest.com/recipe/laoka-madagascar",
+      "redirected": true
+    },
+    {
+      "source": "https://www.ladhaquest.com/recipe/rfissa-marocaine-lentil",
+      "winner": "https://www.ladhaquest.com/recipe/rfissa-marocaine-lentil",
+      "redirected": false
+    },
+    {
+      "source": "https://www.ladhaquest.com/dish/jollof-rice-liberian",
+      "winner": "https://www.ladhaquest.com/recipe/jollof-rice-liberian",
+      "redirected": true
+    }
+  ],
+  "skippedJunk": [
+    "https://www.ladhaquest.com/sitemap-dishes.xml",
+    "https://www.ladhaquest.com/dish/no-flour-peanut-butter-cookies",
+    "https://www.ladhaquest.com/dish/blueberry-lemon-drop-slushies",
+    "https://www.ladhaquest.com/dish/no-knead-cheddar-jalapeno-bread",
+    "https://www.ladhaquest.com/recipe-index/?q={search_term_string}",
+    "https://www.ladhaquest.com/story/blueberry-peanut-butter-chia-pudding-usa",
+    "https://www.ladhaquest.com/story/baked-feta-pasta-italy",
+    "https://www.ladhaquest.com/story/bacon-wrapped-dates-es",
+    "https://www.ladhaquest.com/story/bruschetta-italy",
+    "https://www.ladhaquest.com/story/blueberry-lemon-drop-slushies-usa",
+    "https://www.ladhaquest.com/dish/jollof-arancini-italy-nigeria",
+    "https://www.ladhaquest.com/story/basque-burnt-cheesecake-es",
+    "https://www.ladhaquest.com/contact?subject=Correction",
+    "https://www.ladhaquest.com/dish/basque-bean-soup-with-sausage-soup",
+    "https://www.ladhaquest.com/dish/roasted-corn-and-chipotle-chowder-soup",
+    "https://www.ladhaquest.com/dish/beef-and-vegetable-soup-soup",
+    "https://www.ladhaquest.com/dish/beef-and-paprika-goulash-soup",
+    "https://www.ladhaquest.com/dish/pasta-and-tofu-soup-with-roasted-garlic-soup",
+    "https://www.ladhaquest.com/story/avocado-toast-with-poached-egg-australia",
+    "https://www.ladhaquest.com/recipe/tandoori-india",
+    "https://www.ladhaquest.com/recipe/tempura-jp",
+    "https://www.ladhaquest.com/recipe/tacos-al-pastor",
+    "https://www.ladhaquest.com/recipe/tandoori-chicken",
+    "https://www.ladhaquest.com/recipe/tandoori-quesadilla",
+    "https://www.ladhaquest.com/dish/cucumber-honeydew-juice-egypt-mina",
+    "https://www.ladhaquest.com/dish/gone-all-day-stew-soup",
+    "https://www.ladhaquest.com/recipe/thai-mango-avocado-salad-th",
+    "https://www.ladhaquest.com/recipe/sweet-potato-mash-us",
+    "https://www.ladhaquest.com/recipe/tacos-al-pastor-mx",
+    "https://www.ladhaquest.com/recipe/tanghulu",
+    "https://www.ladhaquest.com/dish/mushroom-soup-soup",
+    "https://www.ladhaquest.com/dish/zaatar-cured-salmon-with-tzatziki-and-salmon-roe-egypt-mina",
+    "https://www.ladhaquest.com/sitemap-recipes.xml",
+    "https://www.ladhaquest.com/dish/black-harissa-lamb-chops-with-fava-beans-peas-mint-and-dried-lime-yogurt-egypt-mina",
+    "https://www.ladhaquest.com/dish/tangerine-carrot-juice-with-aleppo-sugar-egypt-mina",
+    "https://www.ladhaquest.com/dish/chinese-chicken-corn-soup-soup",
+    "https://www.ladhaquest.com/recipe/broccoli-leek-soup-soup",
+    "https://www.ladhaquest.com/recipe/nigerian-peanut-soup-soup",
+    "https://www.ladhaquest.com/recipe/pumpkin-and-coconut-cream-soup-soup",
+    "https://www.ladhaquest.com/recipe/labne-egypt-mina",
+    "https://www.ladhaquest.com/recipe/scotch-broth-soup",
+    "https://www.ladhaquest.com/recipe/cauliflower-cheese-soup-soup",
+    "https://www.ladhaquest.com/recipe/roasted-squab-with-farro-and-rice-egypt-mina"
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "before": [
+    {
+      "slug": "fattah-egypt",
+      "country": "Egypt",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/%D9%81%D8%AA%D8%A9_%D8%B3%D8%AE%D9%8A%D9%86%D9%87.jpg/1280px-%D9%81%D8%AA%D8%A9_%D8%B3%D8%AE%D9%8A%D9%86%D9%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "updated_at": "2026-12-29T18:01:45.105794+00:00",
+      "file": "فتة_سخينه.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/%D9%81%D8%AA%D8%A9_%D8%B3%D8%AE%D9%8A%D9%86%D9%87.jpg/1280px-%D9%81%D8%AA%D8%A9_%D8%B3%D8%AE%D9%8A%D9%86%D9%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "feseekh-egypt",
+      "country": "Egypt",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Fesikh-Desouk.JPG",
+      "updated_at": "2026-12-29T16:40:58.561744+00:00",
+      "file": "Fesikh-Desouk.JPG",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Fesikh-Desouk.JPG/1280px-Fesikh-Desouk.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "ful-bil-tamatem",
+      "country": "Egypt",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Breakfast_in_Cairo.jpg/1280px-Breakfast_in_Cairo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "updated_at": "2026-12-29T18:01:45.703315+00:00",
+      "file": "Breakfast_in_Cairo.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Breakfast_in_Cairo.jpg/1280px-Breakfast_in_Cairo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "karkadeh-iced-hibiscus-tea",
+      "country": "Egypt",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/%D8%B9%D8%B5%D9%8A%D8%B1_%D8%A7%D9%84%D9%83%D8%B1%D9%83%D8%AF%D9%8A%D9%87.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "updated_at": "2026-12-29T18:01:46.912956+00:00",
+      "file": "عصير_الكركديه.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f5/%D8%B9%D8%B5%D9%8A%D8%B1_%D8%A7%D9%84%D9%83%D8%B1%D9%83%D8%AF%D9%8A%D9%87.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    },
+    {
+      "slug": "konafa-with-cream",
+      "country": "Egypt",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/K%C3%BCnefe.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "updated_at": "2026-12-29T18:01:47.81674+00:00",
+      "file": "Künefe.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c8/K%C3%BCnefe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    },
+    {
+      "slug": "molokhia-bouillabaisse",
+      "country": "Egypt",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Molokhia.JPG/1280px-Molokhia.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "updated_at": "2026-12-29T16:26:06.498585+00:00",
+      "file": "Molokhia.JPG",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Molokhia.JPG/1280px-Molokhia.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "molokhia-egyptian-green-soup",
+      "country": "Egypt",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Mulukhiyah_palestine.jpg/1280px-Mulukhiyah_palestine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "updated_at": "2026-12-29T18:01:49.807463+00:00",
+      "file": "Mulukhiyah_palestine.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Mulukhiyah_palestine.jpg/1280px-Mulukhiyah_palestine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "qatayef-with-nuts",
+      "country": "Egypt",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Amazing_syrian_sweet_qadifa_pistachio.jpg/1280px-Amazing_syrian_sweet_qadifa_pistachio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "updated_at": "2026-12-29T18:01:50.997786+00:00",
+      "file": "Amazing_syrian_sweet_qadifa_pistachio.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Amazing_syrian_sweet_qadifa_pistachio.jpg/1280px-Amazing_syrian_sweet_qadifa_pistachio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "salata-baladi",
+      "country": "Egypt",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Salata_baladi.jpg/1280px-Salata_baladi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "updated_at": "2026-12-29T18:01:51.179432+00:00",
+      "file": "Salata_baladi.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Salata_baladi.jpg/1280px-Salata_baladi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "stuffed-tomatoes",
+      "country": "Egypt",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Pomidor_dolmas%C4%B1_Azerbaijani_cuisine.jpg/1280px-Pomidor_dolmas%C4%B1_Azerbaijani_cuisine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "updated_at": "2026-12-29T18:01:52.802767+00:00",
+      "file": "Pomidor_dolması_Azerbaijani_cuisine.jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Pomidor_dolmas%C4%B1_Azerbaijani_cuisine.jpg/1280px-Pomidor_dolmas%C4%B1_Azerbaijani_cuisine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    }
+  ],
+  "credits": {
+    "fattah-egypt": {
+      "author": "Fatima exceptional",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:%D9%81%D8%AA%D8%A9_%D8%B3%D8%AE%D9%8A%D9%86%D9%87.jpg"
+    },
+    "feseekh-egypt": {
+      "author": "Faris knight",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Fesikh-Desouk.JPG"
+    },
+    "ful-bil-tamatem": {
+      "author": "H. Hakan Atik",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Breakfast_in_Cairo.jpg"
+    },
+    "karkadeh-iced-hibiscus-tea": {
+      "author": "Justwiki",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:%D8%B9%D8%B5%D9%8A%D8%B1_%D8%A7%D9%84%D9%83%D8%B1%D9%83%D8%AF%D9%8A%D9%87.jpg"
+    },
+    "konafa-with-cream": {
+      "author": "elif ayse",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:K%C3%BCnefe.jpg"
+    },
+    "molokhia-bouillabaisse": {
+      "author": "Showshow777",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Molokhia.JPG"
+    },
+    "molokhia-egyptian-green-soup": {
+      "author": "Osps7",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Mulukhiyah_palestine.jpg"
+    },
+    "qatayef-with-nuts": {
+      "author": "Ahmadfahed17",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Amazing_syrian_sweet_qadifa_pistachio.jpg"
+    },
+    "salata-baladi": {
+      "author": "أحمد ناجي",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Salata_baladi.jpg"
+    },
+    "stuffed-tomatoes": {
+      "author": "MrArifnajafov",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Pomidor_dolmas%C4%B1_Azerbaijani_cuisine.jpg"
+    }
+  }
+}

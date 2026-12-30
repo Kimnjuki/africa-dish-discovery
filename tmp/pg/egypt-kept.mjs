@@ -1,0 +1,8 @@
+// Public Egypt recipes NOT in the replacement search: show their current image larger, to double-check them.
+import sharp from "sharp"; import { readFileSync, existsSync } from "node:fs";
+const C = JSON.parse(readFileSync("tmp/egypt-img/candidates.json", "utf8"));
+const M = JSON.parse(readFileSync("tmp/recipes-full.json", "utf8")).filter((r) => r.country === "Egypt");
+const items = M.filter((r) => !C[r.slug] && (!r.noindex || !/cookbooks|og-image/.test(r.image_url || "")));
+const W = 300, H = 215, COLS = 5, PER = 25, esc = (s) => s.replace(/[&<>"]/g, " "); let p = 0;
+for (let s = 0; s < items.length; s += PER) { const part = items.slice(s, s + PER), L = []; p++; for (const [i, r] of part.entries()) { const f = `tmp/egypt-img/all/${r.slug}.img`, left = (i % COLS) * W, top = Math.floor(i / COLS) * (H + 20); console.log(r.slug, r.noindex ? "(hidden)" : "", existsSync(f) ? "" : "NO FILE", decodeURIComponent((r.image_url || "none").split("/").pop().split("?")[0])); if (existsSync(f)) try { L.push({ input: await sharp(f).rotate().resize(W - 4, H, { fit: "contain", background: "#eee" }).toBuffer(), left, top }); } catch (e) { console.log("  bad", e.message); } L.push({ input: Buffer.from(`<svg width="${W}" height="20"><text x="2" y="14" font-family="Arial" font-size="14" font-weight="bold">${esc(r.slug.slice(0, 34))}</text></svg>`), left, top: top + H }); } await sharp({ create: { width: W * COLS, height: Math.ceil(part.length / COLS) * (H + 20), channels: 3, background: "#fff" } }).composite(L).jpeg({ quality: 85 }).toFile(`tmp/egypt-img/kept-${p}.jpg`); }
+console.log("sheets", p);

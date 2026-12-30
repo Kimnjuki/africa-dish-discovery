@@ -1,0 +1,128 @@
+{
+  "local": [
+    {
+      "id": "koliko",
+      "file": "tmp/repair-candidates/Koliko.jpg",
+      "bytes": 452191,
+      "jpeg": true,
+      "sha256": "c724b51e7817a6d37e8ee9fedf93857ff4d8af96ce99a7836835fa56e6ae23ef"
+    },
+    {
+      "id": "gato",
+      "file": "tmp/repair-candidates/Gato_piment.jpg",
+      "bytes": 411648,
+      "jpeg": true,
+      "sha256": "a66f0f3204a2eada1a21770b96f54feb47c404cc45fcbc8c894c49fca8e29710"
+    },
+    {
+      "id": "dundu",
+      "file": "tmp/repair-candidates/Fried_Yam_Dundu.jpg",
+      "bytes": 198532,
+      "jpeg": true,
+      "sha256": "48235ef950cf8edc63d9fd2c2e536483d7dc1d2045aacccb414718b6a9511804"
+    }
+  ],
+  "related": [
+    {
+      "slug": "agatogo-rwanda",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/agatogo-rwanda.jpg"
+    },
+    {
+      "slug": "ayamase-ofada-green-stew-nigeria",
+      "image_url": "https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?w=1200&q=85&fm=jpg"
+    },
+    {
+      "slug": "cocoyam-pottage-sl",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Ripe_Plantain_Chips.jpg/1280px-Ripe_Plantain_Chips.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "dundu-da-yaji-niger",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/dundu-da-yaji-niger-auth-v1.jpg"
+    },
+    {
+      "slug": "gateau-patate-mauritius",
+      "image_url": "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=800&q=80&sig=180"
+    },
+    {
+      "slug": "gateau-piment-mauritius",
+      "image_url": "https://images.unsplash.com/photo-1546069901-d5bfd2cbfb1f?auto=format&fit=crop&w=800&q=80&sig=181"
+    },
+    {
+      "slug": "ibirayi-na-inyama-rwanda",
+      "image_url": "https://images.unsplash.com/photo-1498654896293-37aacf113fd9?w=800&q=80&auto=format&fit=crop"
+    },
+    {
+      "slug": "inyama-yenkhukhu-eswatini",
+      "image_url": "https://images.unsplash.com/photo-1604152135912-04a022e23696?auto=format&fit=crop&w=800&q=80&sig=146"
+    },
+    {
+      "slug": "koliko-c-te-d-ivoire",
+      "image_url": "https://images.unsplash.com/photo-1551782450-a2132b4ba21d?w=1200&q=85&auto=format&fit=crop&dish=koliko-c-te-d-ivoire"
+    },
+    {
+      "slug": "ndiwo-yamasamba-malawi",
+      "image_url": "https://images.unsplash.com/photo-1593504049359-74330189a345?auto=format&fit=crop&w=800&q=80&sig=151"
+    },
+    {
+      "slug": "ndizi-nyama-tanzania",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/ndizi-nyama-tanzania.jpg"
+    },
+    {
+      "slug": "nyama-choma",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Wedding_food_in_Nairobi.jpg/1280px-Wedding_food_in_Nairobi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "nyama-choma-kenyan-bbq",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Sagalla_traditional_foods_festival.jpg/1280px-Sagalla_traditional_foods_festival.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "nyama-choma-pwani-tanzania",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/nyama-choma-pwani-tanzania.jpg"
+    },
+    {
+      "slug": "ofada-rice-ng",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Alapere_Community_Lagos_Nigeria-_%2846%29.jpg/1280px-Alapere_Community_Lagos_Nigeria-_%2846%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "ofada-stew-ayamase-green",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Unpolished_local_rice_and_stew_%28_Nigerian_cuisine%29.jpg/1280px-Unpolished_local_rice_and_stew_%28_Nigerian_cuisine%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "pounded-yam-nigeria",
+      "image_url": "https://images.unsplash.com/photo-1551218372-a8789b81b253?w=1200&q=85&auto=format&fit=crop&dish=pounded-yam-nigeria"
+    },
+    {
+      "slug": "pounded-yam-ofe-nsala-nigeria",
+      "image_url": "https://images.unsplash.com/photo-1562967914-608f82629710?w=800&q=80"
+    },
+    {
+      "slug": "sadza-ne-nyama-zimbabwe",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Boiled_Pumpkin_with_peanut_butter_spread_and_boiled_maize.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    },
+    {
+      "slug": "supu-ya-nyama-tanzania",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/supu-ya-nyama-tanzania.jpg"
+    },
+    {
+      "slug": "yam-abunu-abunu-ghana",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Ghanaian_traditional_cuisine._Northern_Ghana.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    },
+    {
+      "slug": "yam-and-egg-sauce-nigeria",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/yam-and-egg-sauce-nigeria.jpg"
+    },
+    {
+      "slug": "yam-porridge-asaro-nigeria",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/yam-porridge-asaro-nigeria.jpg"
+    },
+    {
+      "slug": "yam-pottage",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Yam_pottage_with_veggies.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    },
+    {
+      "slug": "yamaccu-burkina-faso",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/yamaccu-burkina-faso.jpg"
+    }
+  ],
+  "collisions": []
+}

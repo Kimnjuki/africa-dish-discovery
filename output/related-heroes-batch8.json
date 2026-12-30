@@ -1,0 +1,191 @@
+{
+  "recipes": [
+    {
+      "slug": "abele-sierra-leone",
+      "name": "Abele",
+      "country": "Sierra Leone",
+      "summary": "Steam-cooked cassava leaf and groundnut cake — Sierra Leone's portable party food.",
+      "image_url": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=1200&q=85&auto=format&fit=crop&dish=abele-sierra-leone"
+    },
+    {
+      "slug": "atoupkou-c-te-d-ivoire",
+      "name": "Atoupkou",
+      "country": "Ivory Coast",
+      "summary": "Steamed plantain stuffed with spiced fish — a Lagoon community delicacy from the south.",
+      "image_url": "https://images.unsplash.com/photo-1574484284002-952d92456975?w=1200&q=85&auto=format&fit=crop&dish=atoupkou-c-te-d-ivoire"
+    },
+    {
+      "slug": "bouyon-bred-seychelles",
+      "name": "Bouyon Bred",
+      "country": "Seychelles",
+      "summary": "Light bouillon of mixed Seychellois greens.",
+      "image_url": "https://images.unsplash.com/photo-1574484284002-952d92456975?auto=format&fit=crop&w=800&q=80&sig=195"
+    },
+    {
+      "slug": "caril-de-caracois-mozambique",
+      "name": "Caril de Caracois",
+      "country": "Mozambique",
+      "summary": "A curry made with sea snails, cooked in a flavorful coconut milk and spice blend.",
+      "image_url": "https://images.unsplash.com/photo-1606756790138-261d2b21cd75?auto=format&fit=crop&w=800&q=80&sig=74"
+    },
+    {
+      "slug": "chitumbuwa-chabufumu-zambia",
+      "name": "Chitumbuwa chabufumu",
+      "country": "Zambia",
+      "summary": "Royal Fritters, a richer version of the simple fritter, often made with flour, eggs, milk, and sugar.",
+      "image_url": "https://images.unsplash.com/photo-1546069901-d5bfd2cbfb1f?auto=format&fit=crop&w=800&q=80&sig=58"
+    },
+    {
+      "slug": "denningvleis-south-africa",
+      "name": "Denningvleis",
+      "country": "South Africa",
+      "summary": "A sweet-and-sour lamb stew, slow-cooked with tamarind and spices, a cornerstone of Cape Malay cuisine.",
+      "image_url": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?auto=format&fit=crop&w=800&q=80&sig=3"
+    },
+    {
+      "slug": "gateau-piment-mauritius",
+      "name": "Gateau Piment",
+      "country": "Mauritius",
+      "summary": "Split-pea and chilli fritters.",
+      "image_url": "https://images.unsplash.com/photo-1546069901-d5bfd2cbfb1f?auto=format&fit=crop&w=800&q=80&sig=181"
+    },
+    {
+      "slug": "hertzoggie-south-africa",
+      "name": "Hertzoggie",
+      "country": "South Africa",
+      "summary": "A small tartlet with an apricot jam-filled pastry base and a desiccated coconut meringue topping.",
+      "image_url": "https://images.unsplash.com/photo-1551782450-a2132b4ba21d?auto=format&fit=crop&w=800&q=80&sig=5"
+    },
+    {
+      "slug": "isijingi-south-africa",
+      "name": "Isijingi",
+      "country": "South Africa",
+      "summary": "A sweet and savory Zulu porridge made from butternut or pumpkin cooked with maize meal, often enhanced with sugar.",
+      "image_url": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80&sig=2"
+    },
+    {
+      "slug": "kapenta-nemuriwo-zimbabwe",
+      "name": "Kapenta neMuriwo",
+      "country": "Zimbabwe",
+      "summary": "A relish combining dried Tanganyika sardines (similar to kapenta) with leafy greens, cooked in a tomato and onion sauce.",
+      "image_url": "https://images.unsplash.com/photo-1551782450-a2132b4ba21d?auto=format&fit=crop&w=800&q=80&sig=46"
+    },
+    {
+      "slug": "koliko-c-te-d-ivoire",
+      "name": "Koliko",
+      "country": "Ivory Coast",
+      "summary": "Fried yam chips — Abidjan's answer to crisps, sold in paper cones at every street corner.",
+      "image_url": "https://images.unsplash.com/photo-1551782450-a2132b4ba21d?w=1200&q=85&auto=format&fit=crop&dish=koliko-c-te-d-ivoire"
+    },
+    {
+      "slug": "likhobe-lesotho",
+      "name": "Likhobe",
+      "country": "Lesotho",
+      "summary": "A nutritious and filling one-pot stew made from a mixture of whole grains (wheat, sorghum) and beans.",
+      "image_url": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80&sig=124"
+    },
+    {
+      "slug": "mahindi-choma-kenya",
+      "name": "Mahindi Choma",
+      "country": "Kenya",
+      "summary": "Roadside roasted maize eaten with salt, lime, and chili.",
+      "image_url": "https://images.unsplash.com/photo-1551782450-a2132b4ba21d?w=800&q=80&auto=format"
+    },
+    {
+      "slug": "motoho-lesotho",
+      "name": "Motoho",
+      "country": "Lesotho",
+      "summary": "Gut-friendly breakfast.",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/motoho-lesotho.jpg"
+    },
+    {
+      "slug": "oha-seed-sauce-nigeria",
+      "name": "Oha Seed Sauce",
+      "country": "Nigeria",
+      "summary": "Palm kernel oil-based sauce with bitter seeds — an ancient Igbo ritual sauce for new yam festival.",
+      "image_url": "https://images.unsplash.com/photo-1606756790138-261d2b21cd75?w=1200&q=85&auto=format&fit=crop&dish=oha-seed-sauce-nigeria"
+    },
+    {
+      "slug": "papa-le-moroho-lesotho",
+      "name": "Papa le Moroho",
+      "country": "Lesotho",
+      "summary": "Lesotho cornmeal porridge with sautéed wild greens - the mountain kingdom's staple dinner.",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/papa-le-moroho-lesotho.jpg"
+    },
+    {
+      "slug": "ravitoto-mitsivalana-madagascar",
+      "name": "Ravitoto Mitsivalana",
+      "country": "Madagascar",
+      "summary": "Smoked cassava leaf stew (Betsileo style).",
+      "image_url": "https://images.unsplash.com/photo-1551782450-a2132b4ba21d?auto=format&fit=crop&w=800&q=80&sig=169"
+    },
+    {
+      "slug": "sesotho-ginger-beer-lesotho",
+      "name": "Sesotho Ginger Beer",
+      "country": "Lesotho",
+      "summary": "Tangy fermented ginger drink served at celebrations.",
+      "image_url": "https://images.unsplash.com/photo-1551782450-a2132b4ba21d?auto=format&fit=crop&w=800&q=80&sig=128"
+    },
+    {
+      "slug": "slaai-eswatini",
+      "name": "Slaai",
+      "country": "Eswatini",
+      "summary": "Cabbage and carrot relish.",
+      "image_url": "https://images.unsplash.com/photo-1546069901-d5bfd2cbfb1f?auto=format&fit=crop&w=800&q=80&sig=140"
+    },
+    {
+      "slug": "smiley-namibia",
+      "name": "Smiley",
+      "country": "Namibia",
+      "summary": "A roasted or boiled goat or sheep's head, so-named because the singeing process makes the lips shrink back, revealing the teeth.",
+      "image_url": "https://images.unsplash.com/photo-1546069901-d5bfd2cbfb1f?auto=format&fit=crop&w=800&q=80&sig=99"
+    },
+    {
+      "slug": "sosaties-south-africa",
+      "name": "Sosaties",
+      "country": "South Africa",
+      "summary": "Skewered and grilled cubes of marinated meat, traditionally lamb, with dried apricots and onions.",
+      "image_url": "https://images.unsplash.com/photo-1546069901-d5bfd2cbfb1f?auto=format&fit=crop&w=800&q=80&sig=17"
+    },
+    {
+      "slug": "thobwa-malawi",
+      "name": "Thobwa",
+      "country": "Malawi",
+      "summary": "Malawian fermented sweet corn drink - thick, slightly tangy, and enjoyed as a refreshment and meal.",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/thobwa-malawi.jpg"
+    },
+    {
+      "slug": "waterblommetjiebredie-south-africa",
+      "name": "Waterblommetjiebredie",
+      "country": "South Africa",
+      "summary": "A fragrant lamb and water lily stew, a classic Western Cape delicacy enjoyed in winter and early spring.",
+      "image_url": "https://images.unsplash.com/photo-1543353071-873f17a7a088?auto=format&fit=crop&w=800&q=80&sig=0"
+    }
+  ],
+  "hubs": [
+    {
+      "country": "Cape Verde",
+      "n": 12
+    },
+    {
+      "country": "Lesotho",
+      "n": 15
+    },
+    {
+      "country": "Malawi",
+      "n": 23
+    },
+    {
+      "country": "Sierra Leone",
+      "n": 14
+    },
+    {
+      "country": "South Africa",
+      "n": 47
+    },
+    {
+      "country": "Zambia",
+      "n": 27
+    }
+  ]
+}

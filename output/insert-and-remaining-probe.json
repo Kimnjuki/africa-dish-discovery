@@ -1,0 +1,364 @@
+{
+  "sample": {
+    "slug": "nyembwe-chicken-gabon",
+    "ingredients": [
+      {
+        "name": "Chicken",
+        "unit": "piece",
+        "group": null,
+        "display": "chicken",
+        "optional": false,
+        "quantity": 1,
+        "preparation_note": null
+      },
+      {
+        "name": "Onion",
+        "unit": "piece",
+        "group": null,
+        "display": "onions",
+        "optional": false,
+        "quantity": 1,
+        "preparation_note": null
+      },
+      {
+        "name": "Garlic",
+        "unit": "piece",
+        "group": null,
+        "display": "garlic",
+        "optional": false,
+        "quantity": 1,
+        "preparation_note": null
+      },
+      {
+        "name": "Cayenne Pepper",
+        "unit": "piece",
+        "group": null,
+        "display": "chili",
+        "optional": false,
+        "quantity": 1,
+        "preparation_note": null
+      },
+      {
+        "name": "Okra",
+        "unit": "piece",
+        "group": null,
+        "display": "okra (opt)",
+        "optional": false,
+        "quantity": 1,
+        "preparation_note": null
+      },
+      {
+        "name": "salt",
+        "unit": "piece",
+        "group": null,
+        "display": "salt",
+        "optional": false,
+        "quantity": 1,
+        "preparation_note": null
+      }
+    ],
+    "steps": [
+      "Clean the chicken pieces thoroughly and season with salt and black pepper.",
+      "Braise the seasoned chicken in a large pot over medium heat until lightly browned on all sides, then set aside.",
+      "In the same pot, sauté the chopped onions until translucent.",
+      "Add the minced garlic, chopped tomatoes, and bell pepper, cooking until the tomatoes soften and release their juice.",
+      "If using fresh palm nuts, boil them until soft, then pound and extract the pulp; for canned pulp, simply open the can.",
+      "Add the palm nut pulp to the pot, stirring well to combine with the fragrant mixture.",
+      "Return the braised chicken to the pot, add the whole habanero pepper (if using), and water.",
+      "Bring to a boil, then reduce heat, cover, and simmer for 45-60 minutes, or until the chicken is tender and the sauce has thickened, stirring occasionally.",
+      "Adjust seasoning if necessary and serve hot with plantains, rice, or fufu."
+    ],
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Produit_agricole_du_Gabon_38.jpg/1280px-Produit_agricole_du_Gabon_38.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "content_rights_status": "legacy_unreviewed",
+    "status": "published",
+    "noindex": false,
+    "cuisine_type": null,
+    "difficulty": "Medium",
+    "category": null,
+    "item_type": null,
+    "geo_scope": "country",
+    "is_african": true,
+    "continent": "Africa"
+  },
+  "ri": [
+    {
+      "ingredient_id": "390b2450-4ce6-45f0-ad43-50bdf32dafa4",
+      "quantity": "1",
+      "unit": "piece",
+      "display_text": "chicken",
+      "raw_text": "chicken",
+      "sort_order": 1,
+      "source": "json-backfill-v1"
+    },
+    {
+      "ingredient_id": "952c78fd-0960-4526-92a0-c95c09ba8830",
+      "quantity": "1",
+      "unit": "piece",
+      "display_text": "onions",
+      "raw_text": "onions",
+      "sort_order": 3,
+      "source": "json-backfill-v1"
+    },
+    {
+      "ingredient_id": "fefebde6-8d3c-4c71-bead-70bb892304eb",
+      "quantity": "1",
+      "unit": "piece",
+      "display_text": "garlic",
+      "raw_text": "garlic",
+      "sort_order": 4,
+      "source": "json-backfill-v1"
+    },
+    {
+      "ingredient_id": "a2717e0e-1efa-4d4d-8303-049e63107d30",
+      "quantity": "1",
+      "unit": "piece",
+      "display_text": "chili",
+      "raw_text": "chili",
+      "sort_order": 5,
+      "source": "json-backfill-v1"
+    },
+    {
+      "ingredient_id": "6f911cfb-b1f1-4c70-99cb-71cb5d27db3b",
+      "quantity": "1",
+      "unit": "piece",
+      "display_text": "okra (opt)",
+      "raw_text": "okra (opt)",
+      "sort_order": 6,
+      "source": "json-backfill-v1"
+    },
+    {
+      "ingredient_id": "78d723f2-abd3-48f3-ae1e-cad6040242f8",
+      "quantity": "1",
+      "unit": "piece",
+      "display_text": "salt",
+      "raw_text": "salt",
+      "sort_order": 7,
+      "source": "json-backfill-v1"
+    }
+  ],
+  "luwombo": [
+    {
+      "slug": "luwombo-royal-buganda",
+      "name": "Luwombo Royal",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Cow_peas%2C_cuisine_of_Uganda.jpg/1280px-Cow_peas%2C_cuisine_of_Uganda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "luwombo-uganda",
+      "name": "Luwombo",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/luwombo-uganda.jpg"
+    }
+  ],
+  "remainingCount": 122,
+  "remaining": [
+    "Benin|fritter-de-néré-benin|Fritter de Néré|draft",
+    "Burkina Faso|babenda-burkina|Babenda|draft",
+    "Burkina Faso|riz-gras-burkina|Riz Gras|draft",
+    "Burkina Faso|t-burkina-faso|Tô|draft",
+    "Cameroon|achu-soup-cameroon|Achu Soup|draft",
+    "Cameroon|bitterleaf-soup-cameroon|Bitterleaf Soup|draft",
+    "Cameroon|koki-cameroon|Koki|draft",
+    "Cape Verde|cachupa-cape-verde|Cachupa|draft",
+    "Cape Verde|cachupa-cape-verdean-national|Cachupa Cape Verdean|draft",
+    "Central African Republic|kanda-ti-nyma-car|Kanda Ti Nyma|draft",
+    "Central African Republic|spinach-stew-car|Spinach Stew|draft",
+    "Comoros|mkatra-foutra-comorien-comoros|Mkatra Foutra Comorien|draft",
+    "Democratic Republic of the Congo|chikwanga-drc|Chikwanga|draft",
+    "Democratic Republic of the Congo|kwanga-congo|Kwanga|draft",
+    "Egypt|egyptian-basbousa|Egyptian Basbousa|draft",
+    "Egypt|ful-medames-egypt|Ful Medames|draft",
+    "Egypt|koshari-lentil-sauce-egypt|Koshari with Lentil Sauce|draft",
+    "Egypt|mahshi-cromb-egypt|Mahshi Cromb|draft",
+    "Equatorial Guinea|pepesup-equatorial-guinea|Pepesup|draft",
+    "Equatorial Guinea|puré-de-plátano-verde-equatorial-guinea|Puré de Plátano Verde|draft",
+    "Ethiopia|doro-wat-et|Doro Wat (Spicy Chicken Stew)|draft",
+    "Ethiopia|firfir-chechebsa-ethiopia-eritrea|Firfir (Chechebsa)|draft",
+    "Ethiopia|injera-et|Injera (Sourdough Flatbread)|draft",
+    "Ethiopia|kitfo-gurage-ethiopian|Kitfo|draft",
+    "Ethiopia|millet-porridge-horn-africa|Millet Porridge|draft",
+    "Ethiopia|shiro-et|Shiro (Ethiopian Chickpea Stew)|draft",
+    "Ethiopia|tibs-ethiopia|Tibs|draft",
+    "Gabon|odika-chicken-gabon|Odika Chicken|draft",
+    "Gabon|poulet-au-nyembwe-gabon-gabon|Poulet au Nyembwe Gabon|draft",
+    "Gabon|poulet-nyembwe-gabon|Poulet Nyembwe|draft",
+    "Gambia|chere-gambia|Chere|draft",
+    "Gambia|superkanja-gambia|Superkanja|draft",
+    "Ghana|banku-gh|Banku (Fermented Corn & Cassava)|draft",
+    "Ghana|banku-okro-stew-ghana|Banku and Okro Stew|draft",
+    "Ghana|fufu-gh|Fufu (Pounded Cassava & Plantain)|draft",
+    "Ghana|fufu-ghana-ghana|Fufu (Ghana)|draft",
+    "Ghana|kenkey-gh|Kenkey (Fermented Corn Dumpling)|draft",
+    "Ghana|waakye-ghanaian-rice-beans|Waakye|draft",
+    "Ivory Coast|alloco-c-te-d-ivoire|Alloco|draft",
+    "Ivory Coast|atti-k-c-te-d-ivoire|Attiéké|draft",
+    "Ivory Coast|attieke-grilled-chicken|Attieke with Grilled Chicken|draft",
+    "Ivory Coast|garba-ivory-coast|Garba|draft",
+    "Kenya|kachumbari-ke|Kachumbari (Tomato & Onion Salad)|draft",
+    "Kenya|kaimati-mahamri-breakfast-kenya-tanzania|Kaimati/Mahamri Breakfast|draft",
+    "Kenya|nyama-choma-kenya|Nyama Choma|draft",
+    "Kenya|sukuma-wiki-kenyan-greens|Sukuma Wiki Kenyan|draft",
+    "Kenya|sweet-street-chapati-kenya|Sweet Street Chapati|draft",
+    "Kenya|ugali-ke|Ugali (Maize Porridge)|draft",
+    "Kenya|ugali-with-sukuma-wiki|Ugali with Sukuma Wiki|draft",
+    "Liberia|palava-sauce-liberia-ghana|Palava Sauce|draft",
+    "Madagascar|laoka-madagascar|Laoka|draft",
+    "Malawi|chambo-ya-kuuka-malawi|Chambo ya Kuuka|draft",
+    "Malawi|ndiwo-ya-khwanya-malawi|Ndiwo ya Khwanya|draft",
+    "Mali|d-gu-mali|Dégué|draft",
+    "Mali|fakoye-malien-mali|Fakoye Malien|draft",
+    "Mauritania|zrig-bidhan-mauritania|Zrig Bidhan|draft",
+    "Mauritius|dholl-puri-cari-gros-pois-mauritius|Dholl Puri with Cari Gros Pois|draft",
+    "Morocco|beghrir|Beghrir|draft",
+    "Morocco|bissara-fava-bean-soup-morocco|Bissara (Fava Bean Soup)|draft",
+    "Morocco|rfalfouza-morocco|Rfalfouza|draft",
+    "Morocco|rfissa-morocco|Rfissa (Chicken with Lentils and Fenugreek over Msemen)|draft",
+    "Mozambique|matapa-mozambique|Matapa|draft",
+    "Mozambique|piri-piri-chicken-maputo|Piri Piri Chicken Maputo|draft",
+    "Mozambique|xima-mozambique-staple|Xima|draft",
+    "Niger|djerma-niger|Djerma|draft",
+    "Nigeria|abacha-ng|Abacha (African Salad)|draft",
+    "Nigeria|abacha-nigeria|Abacha|draft",
+    "Nigeria|akara-beans-fritters-west-africa|Akara (Beans Fritters)|draft",
+    "Nigeria|chin-chin-ng|Chin Chin|draft",
+    "Nigeria|egusi-soup-ng|Egusi Soup|draft",
+    "Nigeria|eru-afang-soup-nigeria-cameroon|Eru (Afang) Soup|draft",
+    "Nigeria|ewa-agoyin|Ewa Agoyin|draft",
+    "Nigeria|jollof-rice|Jollof Rice|draft",
+    "Nigeria|jollof-rice-ng|Jollof Rice|draft",
+    "Nigeria|masa-northern-nigeria|Masa|draft",
+    "Nigeria|masa-waina-nigeria-north|Masa (Waina)|draft",
+    "Nigeria|miyan-kuka-nigeria|Miyan Kuka|draft",
+    "Nigeria|moimoi-pap-ng|Moimoi Slices with Pap|draft",
+    "Nigeria|ofada-rice-stew-nigeria|Ofada Rice & Stew|draft",
+    "Nigeria|ofe-oha-nigeria|Ofe Oha|draft",
+    "Nigeria|ogbono-soup-ng|Ogbono Soup|draft",
+    "Nigeria|okra-soup-ng|Okra Soup|draft",
+    "Nigeria|pepper-soup-catfish-nigerian|Pepper Soup Catfish|draft",
+    "Nigeria|suya-nigeria|Suya|draft",
+    "Nigeria|yam-pottage-nigeria|Yam Pottage|draft",
+    "Republic of the Congo|cassava-leaf-stew-central-africa|Cassava Leaf Stew|draft",
+    "Republic of the Congo|saka-saka-ya-congo|Saka-Saka ya Congo|draft",
+    "Republic of the Congo|smoked-fish-saka-saka-congo|Smoked Fish with Saka-Saka|draft",
+    "Rwanda|isombe-rwanda-drc|Isombe|draft",
+    "Sao Tome and Principe|fruta-pão-assada-sao-tome-and-principe|Fruta-Pão Assada|draft",
+    "Senegal|bissap-juice|Bissap Juice|draft",
+    "Senegal|bissap-juice-senegal|Bissap Juice|draft",
+    "Senegal|bissap-sn|Bissap (Hibiscus Tea)|draft",
+    "Senegal|soupou-kandja-senegal|Soupou Kandja|draft",
+    "Senegal|thiakry-degue-senegal|Thiakry (Degue)|draft",
+    "Seychelles|ladob-sweet-seychelles|Ladob (Sweet)|draft",
+    "Somalia|sambusa-somalia|Sambusa|draft",
+    "South Africa|bobotie-south-africa|Bobotie|draft",
+    "South Africa|bunny-chow-durban-curry-bread|Bunny Chow Durban|draft",
+    "South Africa|bunny-chow-durban-original|Bunny Chow Durban|draft",
+    "South Africa|rooibos-za|Rooibos Tea|draft",
+    "South Africa|vetkoek-mince-south-africa|Vetkoek with Mince|draft",
+    "Sudan|mullah-ahmar-sudan|Mullah Ahmar|draft",
+    "Tanzania|fish-curry-east-africa|Fish Curry|draft",
+    "Tanzania|maharage-ya-nazi-tanzania|Maharage ya Nazi|draft",
+    "Tanzania|pilau-tanzania|Pilau|draft",
+    "Tanzania|pweza-wa-nazi-tanzania|Pweza wa Nazi|draft",
+    "Tanzania|urojo-zanzibar-mix-tanzania|Urojo (Zanzibar Mix)|draft",
+    "Tanzania|wali-na-maharage-ya-nazi|Wali na Maharage ya Nazi|draft",
+    "Togo|kokonté-togo|Kokonté|draft",
+    "Tunisia|brik-tunisien-fried-pastry|Brik Tunisien|draft",
+    "Uganda|luwombo-steamed-uganda|Luwombo (Steamed in Banana Leaves)|draft",
+    "Uganda|malewa-uganda|Malewa|draft",
+    "Uganda|matooke-groundnut-sauce-uganda|Matooke with Groundnut Sauce|draft",
+    "Uganda|obushera-uganda|Obushera|draft",
+    "Uganda|ugandan-rolex|Ugandan Rolex|draft",
+    "Zambia|chikanda-zambia-african-polony|Chikanda|draft",
+    "Zambia|ifisashi-peanut-greens-zambia|Ifisashi (Peanut Greens)|draft",
+    "Zimbabwe|chimodho-zimbabwe|Chimodho|draft",
+    "Zimbabwe|dovi-zimbabwe|Dovi|draft",
+    "Zimbabwe|mopane-worms-zimbabwe|Mopane Worms|draft",
+    "Zimbabwe|muriwo-unedovi-zimbabwe|Muriwo unedovi|draft"
+  ],
+  "recipeConstraints": [
+    {
+      "conname": "recipes_carbon_footprint_score_check",
+      "def": "CHECK (((carbon_footprint_score >= 1) AND (carbon_footprint_score <= 100)))"
+    },
+    {
+      "conname": "recipes_cook_minutes_chk",
+      "def": "CHECK (((cook_time_minutes IS NULL) OR ((cook_time_minutes >= 0) AND (cook_time_minutes <= 2880)))) NOT VALID"
+    },
+    {
+      "conname": "recipes_country_id_fkey",
+      "def": "FOREIGN KEY (country_id) REFERENCES countries(id)"
+    },
+    {
+      "conname": "recipes_created_by_fkey",
+      "def": "FOREIGN KEY (created_by) REFERENCES profiles(id)"
+    },
+    {
+      "conname": "recipes_diet_claims_verified_by_fkey",
+      "def": "FOREIGN KEY (diet_claims_verified_by) REFERENCES profiles(id)"
+    },
+    {
+      "conname": "recipes_difficulty_check",
+      "def": "CHECK ((difficulty = ANY (ARRAY['Easy'::text, 'Medium'::text, 'Hard'::text])))"
+    },
+    {
+      "conname": "recipes_dish_id_fkey",
+      "def": "FOREIGN KEY (dish_id) REFERENCES dishes(id) ON DELETE SET NULL"
+    },
+    {
+      "conname": "recipes_geo_scope_check",
+      "def": "CHECK ((geo_scope = ANY (ARRAY['country'::text, 'multi_country'::text, 'global'::text])))"
+    },
+    {
+      "conname": "recipes_heat_level_check",
+      "def": "CHECK (((heat_level >= 0) AND (heat_level <= 10)))"
+    },
+    {
+      "conname": "recipes_passive_minutes_chk",
+      "def": "CHECK (((passive_time_minutes IS NULL) OR ((passive_time_minutes >= 0) AND (passive_time_minutes <= 20160)))) NOT VALID"
+    },
+    {
+      "conname": "recipes_pkey",
+      "def": "PRIMARY KEY (id)"
+    },
+    {
+      "conname": "recipes_prep_minutes_chk",
+      "def": "CHECK (((prep_time_minutes IS NULL) OR ((prep_time_minutes >= 0) AND (prep_time_minutes <= 1440)))) NOT VALID"
+    },
+    {
+      "conname": "recipes_region_id_fkey",
+      "def": "FOREIGN KEY (region_id) REFERENCES regions(id) ON DELETE SET NULL"
+    },
+    {
+      "conname": "recipes_trust_badge_check",
+      "def": "CHECK ((trust_badge = ANY (ARRAY['community'::text, 'historic'::text, 'ai_assisted'::text, 'verified'::text])))"
+    },
+    {
+      "conname": "recipes_umami_level_check",
+      "def": "CHECK (((umami_level >= 1) AND (umami_level <= 10)))"
+    },
+    {
+      "conname": "unique_recipe_slug",
+      "def": "UNIQUE (slug)"
+    }
+  ],
+  "riConstraints": [
+    {
+      "conname": "recipe_ingredients_ingredient_id_fkey",
+      "def": "FOREIGN KEY (ingredient_id) REFERENCES ingredients(id) ON DELETE CASCADE"
+    },
+    {
+      "conname": "recipe_ingredients_pkey",
+      "def": "PRIMARY KEY (id)"
+    },
+    {
+      "conname": "recipe_ingredients_recipe_id_fkey",
+      "def": "FOREIGN KEY (recipe_id) REFERENCES recipes(id) ON DELETE CASCADE"
+    },
+    {
+      "conname": "recipe_ingredients_resolution_status_chk",
+      "def": "CHECK ((resolution_status = ANY (ARRAY['resolved'::text, 'needs_match'::text, 'needs_review'::text])))"
+    },
+    {
+      "conname": "recipe_ingredients_unique",
+      "def": "UNIQUE (recipe_id, ingredient_id)"
+    }
+  ]
+}

@@ -1,0 +1,346 @@
+{
+  "rights": [
+    {
+      "enumlabel": "original"
+    },
+    {
+      "enumlabel": "licensed"
+    },
+    {
+      "enumlabel": "public_domain"
+    },
+    {
+      "enumlabel": "cc_licensed"
+    },
+    {
+      "enumlabel": "legacy_unreviewed"
+    },
+    {
+      "enumlabel": "needs_review"
+    },
+    {
+      "enumlabel": "quarantined"
+    }
+  ],
+  "defaults": [
+    {
+      "column_name": "country_id",
+      "column_default": null,
+      "is_nullable": "YES"
+    },
+    {
+      "column_name": "status",
+      "column_default": "'draft'::recipe_status",
+      "is_nullable": "NO"
+    },
+    {
+      "column_name": "noindex",
+      "column_default": "false",
+      "is_nullable": "NO"
+    },
+    {
+      "column_name": "content_rights_status",
+      "column_default": "'needs_review'::content_rights_status",
+      "is_nullable": "NO"
+    },
+    {
+      "column_name": "is_african",
+      "column_default": "false",
+      "is_nullable": "YES"
+    },
+    {
+      "column_name": "continent",
+      "column_default": null,
+      "is_nullable": "YES"
+    },
+    {
+      "column_name": "geo_scope",
+      "column_default": "'country'::text",
+      "is_nullable": "NO"
+    }
+  ],
+  "sample": [
+    {
+      "slug": "chereh-gambia",
+      "status": "published",
+      "content_rights_status": "legacy_unreviewed",
+      "geo_scope": "country",
+      "has_country": true
+    },
+    {
+      "slug": "chimodzi-zimbabwe",
+      "status": "published",
+      "content_rights_status": "legacy_unreviewed",
+      "geo_scope": "country",
+      "has_country": true
+    },
+    {
+      "slug": "ifisashi-zambia",
+      "status": "published",
+      "content_rights_status": "legacy_unreviewed",
+      "geo_scope": "country",
+      "has_country": true
+    },
+    {
+      "slug": "koki-black-eyed-pea-pudding-cameroon",
+      "status": "published",
+      "content_rights_status": "legacy_unreviewed",
+      "geo_scope": "country",
+      "has_country": true
+    },
+    {
+      "slug": "ladob-seychelles",
+      "status": "published",
+      "content_rights_status": "legacy_unreviewed",
+      "geo_scope": "country",
+      "has_country": true
+    },
+    {
+      "slug": "mahamri-kenya",
+      "status": "published",
+      "content_rights_status": "legacy_unreviewed",
+      "geo_scope": "country",
+      "has_country": true
+    },
+    {
+      "slug": "matata-mozambique",
+      "status": "published",
+      "content_rights_status": "legacy_unreviewed",
+      "geo_scope": "country",
+      "has_country": true
+    },
+    {
+      "slug": "ndole-cameroon",
+      "status": "published",
+      "content_rights_status": "legacy_unreviewed",
+      "geo_scope": "country",
+      "has_country": true
+    },
+    {
+      "slug": "ntedza-ndi-khwanya-malawi",
+      "status": "published",
+      "content_rights_status": "legacy_unreviewed",
+      "geo_scope": "country",
+      "has_country": true
+    },
+    {
+      "slug": "nyembwe-chicken-gabon",
+      "status": "published",
+      "content_rights_status": "legacy_unreviewed",
+      "geo_scope": "country",
+      "has_country": true
+    },
+    {
+      "slug": "pepesoup-carne-eq-guinea",
+      "status": "published",
+      "content_rights_status": "legacy_unreviewed",
+      "geo_scope": "country",
+      "has_country": true
+    },
+    {
+      "slug": "posho-uganda",
+      "status": "published",
+      "content_rights_status": "legacy_unreviewed",
+      "geo_scope": "country",
+      "has_country": true
+    },
+    {
+      "slug": "tibs-sizzling-ethiopian",
+      "status": "published",
+      "content_rights_status": "legacy_unreviewed",
+      "geo_scope": "country",
+      "has_country": true
+    },
+    {
+      "slug": "to-burkina-faso",
+      "status": "published",
+      "content_rights_status": "legacy_unreviewed",
+      "geo_scope": "country",
+      "has_country": true
+    },
+    {
+      "slug": "ugali-kenya",
+      "status": "draft",
+      "content_rights_status": "legacy_unreviewed",
+      "geo_scope": "country",
+      "has_country": true
+    }
+  ],
+  "publishedNeedles": [
+    {
+      "slug": "umutsima-wa-amasaka-burundi",
+      "name": "Umutsima wa Amasaka",
+      "country": "Burundi",
+      "status": "published",
+      "noindex": false
+    },
+    {
+      "slug": "koki-black-eyed-pea-pudding-cameroon",
+      "name": "Koki (Black-Eyed Pea Pudding)",
+      "country": "Cameroon",
+      "status": "published",
+      "noindex": false
+    },
+    {
+      "slug": "ndole-cameroon",
+      "name": "Ndolé",
+      "country": "Cameroon",
+      "status": "published",
+      "noindex": false
+    },
+    {
+      "slug": "ndole-national-douala",
+      "name": "Ndolé National",
+      "country": "Cameroon",
+      "status": "published",
+      "noindex": false
+    },
+    {
+      "slug": "pepesoup-carne-eq-guinea",
+      "name": "Pepesoup de Carne",
+      "country": "Equatorial Guinea",
+      "status": "published",
+      "noindex": false
+    },
+    {
+      "slug": "tibs-sizzling-ethiopian",
+      "name": "Tibs Sizzling",
+      "country": "Ethiopia",
+      "status": "published",
+      "noindex": false
+    },
+    {
+      "slug": "chereh-gambia",
+      "name": "Chereh",
+      "country": "Gambia",
+      "status": "published",
+      "noindex": false
+    },
+    {
+      "slug": "matapa-guinea-bissau",
+      "name": "Matapa",
+      "country": "Guinea-Bissau",
+      "status": "published",
+      "noindex": false
+    },
+    {
+      "slug": "ndiwo-yamasamba-malawi",
+      "name": "Ndiwo Yamasamba",
+      "country": "Malawi",
+      "status": "published",
+      "noindex": false
+    },
+    {
+      "slug": "ntedza-ndi-khwanya-malawi",
+      "name": "Ntedza ndi Khwanya",
+      "country": "Malawi",
+      "status": "published",
+      "noindex": false
+    },
+    {
+      "slug": "matata-mozambique",
+      "name": "Matata",
+      "country": "Mozambique",
+      "status": "published",
+      "noindex": false
+    },
+    {
+      "slug": "tuwo-masara-niger",
+      "name": "Tuwo Masara",
+      "country": "Niger",
+      "status": "published",
+      "noindex": false
+    },
+    {
+      "slug": "masa-nigeria",
+      "name": "Masa",
+      "country": "Nigeria",
+      "status": "published",
+      "noindex": false
+    },
+    {
+      "slug": "moi-moi-ng",
+      "name": "Moin Moin (Steamed Bean Pudding)",
+      "country": "Nigeria",
+      "status": "published",
+      "noindex": false
+    },
+    {
+      "slug": "moi-moi-nigeria",
+      "name": "Moi Moi",
+      "country": "Nigeria",
+      "status": "published",
+      "noindex": false
+    },
+    {
+      "slug": "moin-moin-nigeria",
+      "name": "Moin Moin",
+      "country": "Nigeria",
+      "status": "published",
+      "noindex": false
+    },
+    {
+      "slug": "pepe-soup-nigeria",
+      "name": "Pepe Soup",
+      "country": "Nigeria",
+      "status": "published",
+      "noindex": false
+    },
+    {
+      "slug": "tuwo-masara-nigeria",
+      "name": "Tuwo Masara",
+      "country": "Nigeria",
+      "status": "published",
+      "noindex": false
+    },
+    {
+      "slug": "ladob-banann-seychelles",
+      "name": "Ladob Banann",
+      "country": "Seychelles",
+      "status": "published",
+      "noindex": false
+    },
+    {
+      "slug": "ladob-sale-seychelles",
+      "name": "Ladob Sale",
+      "country": "Seychelles",
+      "status": "published",
+      "noindex": false
+    },
+    {
+      "slug": "ladob-savoury-seychelles",
+      "name": "Ladob Savoury",
+      "country": "Seychelles",
+      "status": "published",
+      "noindex": false
+    },
+    {
+      "slug": "ladob-seychelles",
+      "name": "Ladob",
+      "country": "Seychelles",
+      "status": "published",
+      "noindex": false
+    },
+    {
+      "slug": "ifisashi-zambia",
+      "name": "Ifisashi",
+      "country": "Zambia",
+      "status": "published",
+      "noindex": false
+    },
+    {
+      "slug": "ifisashi-zambian-greens-peanut",
+      "name": "Ifisashi Zambian",
+      "country": "Zambia",
+      "status": "published",
+      "noindex": false
+    },
+    {
+      "slug": "chimodzi-zimbabwe",
+      "name": "Chimodzi",
+      "country": "Zimbabwe",
+      "status": "published",
+      "noindex": false
+    }
+  ]
+}

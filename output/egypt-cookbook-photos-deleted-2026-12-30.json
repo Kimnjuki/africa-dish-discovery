@@ -1,0 +1,925 @@
+{
+  "rows": [
+    {
+      "id": "dbeb6082-f01d-4b84-90c8-2d6021b5c190",
+      "slug": "vanilla-roasted-figs-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P190a.jpeg"
+    },
+    {
+      "id": "14f5db21-a64a-44a2-92fa-6409b0c5ef1c",
+      "slug": "beef-tenderloin-kebabs-with-egyptian-pepper-sauce-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P132.jpeg"
+    },
+    {
+      "id": "f120dd4d-f783-41f2-816b-6a2e920e46aa",
+      "slug": "feta-brined-spatchcock-chicken-with-mint-and-green-onions-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P128.jpeg"
+    },
+    {
+      "id": "f409ed29-2ac2-40f4-85d5-bf3dad8343dd",
+      "slug": "kataifi-wrapped-shrimp-with-mango-chile-sauce-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P58.jpeg"
+    },
+    {
+      "id": "173da6fc-4f36-4854-951e-996225d2b29b",
+      "slug": "mango-ketchup-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P51.jpeg"
+    },
+    {
+      "id": "8def3a15-1472-44b5-9731-fde30026b722",
+      "slug": "pumpkin-red-lentil-soup-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P64.jpeg"
+    },
+    {
+      "id": "49732ca5-7450-47c1-bb26-b46df357e782",
+      "slug": "one-pot-toasted-orzo-with-duck-ragu-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P103.jpeg"
+    },
+    {
+      "id": "5ea4f26d-3950-4cc6-88f1-c5cb676005c9",
+      "slug": "grilled-swordfish-with-nigella-seeds-preserved-lemon-and-green-onions-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P109.jpeg"
+    },
+    {
+      "id": "281ff8bd-6d03-4358-8456-d4e5eb4b97d8",
+      "slug": "pickled-eggplant-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P32.jpeg"
+    },
+    {
+      "id": "735c94a6-48a5-4061-b75e-9fdca682d76f",
+      "slug": "roasted-tomatoes-with-smoked-dukkah-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P183d.jpeg"
+    },
+    {
+      "id": "f0d10af3-7e0d-4422-8a07-f5df58c9f5c2",
+      "slug": "salt-baked-whole-fish-with-zucchini-and-lemon-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P116.jpeg"
+    },
+    {
+      "id": "0ba90a1e-403b-4592-8d68-7712bcb63d39",
+      "slug": "sizzling-prawns-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P106.jpeg"
+    },
+    {
+      "id": "f2248e10-9be8-42c9-a823-534b2f8fc1fd",
+      "slug": "smoky-baba-ghanoush-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P24.jpeg"
+    },
+    {
+      "id": "9c527221-0b50-4827-8239-c7d9c35bc84d",
+      "slug": "tangerine-carrot-juice-with-aleppo-sugar-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P4.jpeg"
+    },
+    {
+      "id": "37f2ba69-7b18-48dd-ae74-3f5710594ea7",
+      "slug": "tomato-braised-fennel-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P186.jpeg"
+    },
+    {
+      "id": "d18c0f18-a05f-4aed-b10d-23ce1285541b",
+      "slug": "zucchini-mahshi-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P89.jpeg"
+    },
+    {
+      "id": "53114dd3-f416-4296-8a02-d982b854644a",
+      "slug": "phyllo-crusted-sole-with-dukkah-beurre-blanc-and-golden-raisins-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P120.jpeg"
+    },
+    {
+      "id": "55d58fb9-4ac2-4ed2-bef6-44a8b6c361a4",
+      "slug": "spiced-tomato-braised-lamb-shanks-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P141.jpeg"
+    },
+    {
+      "id": "9af60a4a-9ef6-4527-8761-3ac8ea6e1a26",
+      "slug": "ful-medames-egypt",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": true,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P27.jpeg"
+    },
+    {
+      "id": "92f94a9f-8ffd-482d-b05b-7559d5d22246",
+      "slug": "lime-popsicles-with-mint-and-white-peach-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P149.jpeg"
+    },
+    {
+      "id": "ae7bfbf2-0bc6-4db0-a9b2-96fa409162a3",
+      "slug": "hummus",
+      "country": "Lebanon",
+      "status": "draft",
+      "noindex": true,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P14.jpeg"
+    },
+    {
+      "id": "f41f5520-9480-451d-87ae-0c9327359326",
+      "slug": "hummus-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P14.jpeg"
+    },
+    {
+      "id": "a69397bd-5276-46dc-86f2-9b9c564d7fa2",
+      "slug": "crispy-chickpeas-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P29.jpeg"
+    },
+    {
+      "id": "ba5156f0-ca09-43d6-87f6-7723042d7bf3",
+      "slug": "harissa-ratatouille-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P76.jpeg"
+    },
+    {
+      "id": "e8bf9a46-2569-4c0c-9b5a-623b5d5c97d7",
+      "slug": "hummus-with-cauliflower-pomegranate-and-foie-gras-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P67.jpeg"
+    },
+    {
+      "id": "295858b7-11aa-4956-9f53-3ce09b621b8b",
+      "slug": "limeade-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P2.jpeg"
+    },
+    {
+      "id": "28bc484c-2ebd-4bd9-951b-da77b060ceaa",
+      "slug": "labne-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P189.jpeg"
+    },
+    {
+      "id": "af296622-4cdc-4f20-b384-a83d153101d9",
+      "slug": "smoked-dukkah-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P182.jpeg"
+    },
+    {
+      "id": "e5e33d03-bf43-405f-90a0-eaf0ce8149b5",
+      "slug": "crispy-onions-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P190b.jpeg"
+    },
+    {
+      "id": "ea178a12-4a2a-41b7-9356-c74e31e9a042",
+      "slug": "cardamom-candied-pistachios-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P151.jpeg"
+    },
+    {
+      "id": "297c628b-94ad-45ec-aff1-2d22b970dcff",
+      "slug": "everyday-egyptian-rice-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P95.jpeg"
+    },
+    {
+      "id": "e33c38bb-5a8a-4dc9-985b-b2df23e93fb4",
+      "slug": "labne-frozen-yogurt-with-stone-fruit-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P157.jpeg"
+    },
+    {
+      "id": "12a10dea-5d33-4608-854a-581255ad6c52",
+      "slug": "mashed-dukkah-cauliflower-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P81.jpeg"
+    },
+    {
+      "id": "bd6be020-5445-49bd-ba5a-8a0f1ddc6cf4",
+      "slug": "rice-pudding-with-figs-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P166.jpeg"
+    },
+    {
+      "id": "0e9d38fb-5436-4247-95c5-a18825920a23",
+      "slug": "saffron-fingerling-potatoes-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P83.jpeg"
+    },
+    {
+      "id": "a1358b46-3e70-4428-a00d-0f2bcafc0577",
+      "slug": "simple-syrup-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P8.jpeg"
+    },
+    {
+      "id": "a436cb1f-374c-45bc-9caa-5f56384d0331",
+      "slug": "fresh-fava-bean-bessara-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P23.jpeg"
+    },
+    {
+      "id": "13316bf5-af7b-419b-a45b-689460c622e6",
+      "slug": "lemon-potatoes-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P82.jpeg"
+    },
+    {
+      "id": "8c282438-78c4-4321-bfaf-84770ba0b465",
+      "slug": "maamoul-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P171.jpeg"
+    },
+    {
+      "id": "f696ad28-b019-4d26-bf6f-bb041267088a",
+      "slug": "tahina-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P9.jpeg"
+    },
+    {
+      "id": "91fec242-d317-4458-a56e-0b890e965613",
+      "slug": "pumpkin-seed-tahina-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P12.jpeg"
+    },
+    {
+      "id": "add58da8-3d18-4673-bb26-10aa223a3525",
+      "slug": "ahi-crudo-on-taameya-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P45.jpeg"
+    },
+    {
+      "id": "cd46cf32-731b-453f-9f38-778cb8126181",
+      "slug": "alexandria-fish-fry-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P112.jpeg"
+    },
+    {
+      "id": "75090cdc-1b89-436d-9509-987f4593a942",
+      "slug": "alexandria-steak-sandwiches-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P131.jpeg"
+    },
+    {
+      "id": "6662d86e-bac5-410d-aa32-bbd04d6b3093",
+      "slug": "baharat-chicken-in-grape-leaves-with-tangerine-labne-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P127.jpeg"
+    },
+    {
+      "id": "0fa85e67-79c5-4cd7-a815-8e785ad1b616",
+      "slug": "baharat-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P179.jpeg"
+    },
+    {
+      "id": "2b9c47be-3050-4574-9619-8317fda95eec",
+      "slug": "baklava-napoleon-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P173.jpeg"
+    },
+    {
+      "id": "959b5d26-513d-46af-aef3-05e44bffba3d",
+      "slug": "baladi-bread-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P33.jpeg"
+    },
+    {
+      "id": "2645002a-dd44-4ec7-951b-fd4df21c6ed8",
+      "slug": "black-harissa-lamb-chops-with-fava-beans-peas-mint-and-dried-lime-yogurt-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P138.jpeg"
+    },
+    {
+      "id": "716483c7-65a6-405e-9aef-b0ce3616844d",
+      "slug": "black-tahina-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P10.jpeg"
+    },
+    {
+      "id": "af1fa9fb-2609-45a7-8587-1d87ff24e0e1",
+      "slug": "blistered-cherry-tomatoes-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P185.jpeg"
+    },
+    {
+      "id": "5f4710e2-c030-4785-833c-5ebf0d115d44",
+      "slug": "braised-oxtails-with-potatoes-and-shaved-carrots-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P144.jpeg"
+    },
+    {
+      "id": "8387eb5d-ee5b-40d7-b100-4d267a5e1223",
+      "slug": "carob-ice-cream-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P163.jpeg"
+    },
+    {
+      "id": "eafffa5e-77ae-4b0f-8f38-c039e072e78f",
+      "slug": "chicken-stock-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P183c.jpeg"
+    },
+    {
+      "id": "1a98d80d-7f77-4cbe-a755-b99e36d024f9",
+      "slug": "chile-oil-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P190d.jpeg"
+    },
+    {
+      "id": "fda6a14c-cc21-4adb-9067-821f73037d4c",
+      "slug": "lamb-meatballs-with-ricotta-dumplings-and-date-chutney-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P102.jpeg"
+    },
+    {
+      "id": "85703a7f-0af7-41fd-a7a3-81806b784846",
+      "slug": "cucumber-honeydew-juice-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P6.jpeg"
+    },
+    {
+      "id": "eeec59a9-42c2-4c64-adab-9635f3fd8101",
+      "slug": "date-chutney-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P190c.jpeg"
+    },
+    {
+      "id": "6bcdfbc0-8b95-4c33-9737-df7f3bce06ec",
+      "slug": "dukkah-flatbread-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P36.jpeg"
+    },
+    {
+      "id": "324ff4b0-7bb7-4e38-9075-5c52e4a580ed",
+      "slug": "dukkah-spice-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P181.jpeg"
+    },
+    {
+      "id": "de622120-a971-43c8-b693-ae623f2e955a",
+      "slug": "feteer-with-ishta-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P39.jpeg"
+    },
+    {
+      "id": "87620680-958f-422f-8cc9-4b6ccfa4e18c",
+      "slug": "freekeh-tabbouli-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P93.jpeg"
+    },
+    {
+      "id": "83f865d2-28f7-4bbd-b3c7-b5806b234bc4",
+      "slug": "ful-medames-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P27.jpeg"
+    },
+    {
+      "id": "cdafabf7-6aa3-44bf-9fbb-325936d1977e",
+      "slug": "grilled-lamb-kofta-with-chile-labne-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P135.jpeg"
+    },
+    {
+      "id": "98b534d2-b5b1-4714-a529-de5d1d671736",
+      "slug": "grilled-octopus-with-ful-medames-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P62.jpeg"
+    },
+    {
+      "id": "0c2844ef-154d-46c3-a6c7-ae8af362f3a5",
+      "slug": "grilled-sesame-quail-with-black-tahina-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P123.jpeg"
+    },
+    {
+      "id": "f883168b-dc01-4340-b8af-e8f7f33a36e9",
+      "slug": "halloumi-and-watermelon-salad-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P71.jpeg"
+    },
+    {
+      "id": "1b1595d7-9033-4249-9324-3f4b934a5fdb",
+      "slug": "hibiscus-pomegranate-juice-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P5.jpeg"
+    },
+    {
+      "id": "eba38c84-9fd3-429b-8331-b6e651f37cb2",
+      "slug": "how-to-make-dill-yogurt-espuma-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P119.jpeg"
+    },
+    {
+      "id": "11812c01-a758-4f85-9fde-d8f3121df131",
+      "slug": "kataifi-wrapped-caramelized-bananas-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P160.jpeg"
+    },
+    {
+      "id": "b0097d35-0b9b-40bb-99af-e7bf3d29c939",
+      "slug": "koshari-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P99.jpeg"
+    },
+    {
+      "id": "45a0698e-0cb6-4e11-9c79-abe69cff73d4",
+      "slug": "lemon-saffron-couscous-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P94.jpeg"
+    },
+    {
+      "id": "bab2a688-8c46-4520-bcce-e7514bfe7dc3",
+      "slug": "lobster-mango-salad-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P61.jpeg"
+    },
+    {
+      "id": "2bacf851-8e33-43a0-a7eb-ec6581a73d3b",
+      "slug": "macaroni-bechamel-with-mushroom-bolognese-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P105.jpeg"
+    },
+    {
+      "id": "bb8eda3c-cf78-4f4a-a772-5bd1e4275941",
+      "slug": "mango-basbousa-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P176.jpeg"
+    },
+    {
+      "id": "e730766e-2a2b-4848-90bc-4f2ba19a57e9",
+      "slug": "middle-eastern-vegetable-stock-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P183a.jpeg"
+    },
+    {
+      "id": "a2ce376d-b39c-4966-9f78-5c38d6be0ff7",
+      "slug": "middle-eastern-waldorf-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P72.jpeg"
+    },
+    {
+      "id": "a0c79eee-2f31-448c-9194-3b89faff0f0a",
+      "slug": "minervas-fayesh-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P147.jpeg"
+    },
+    {
+      "id": "0475f001-5ca4-4860-901b-9c9b3f2f9479",
+      "slug": "mixed-pickles-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P31.jpeg"
+    },
+    {
+      "id": "4ca4956d-7122-49d9-979a-385776902a5b",
+      "slug": "molokhia-bouillabaisse-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P107.jpeg"
+    },
+    {
+      "id": "fb2d4c1f-b644-4b29-a758-525bc6b71f51",
+      "slug": "mushroom-stock-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P183b.jpeg"
+    },
+    {
+      "id": "296bc952-40c5-4c01-ae1e-ca82e8424727",
+      "slug": "okra-with-shallots-and-chile-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P75.jpeg"
+    },
+    {
+      "id": "3d85890e-ad6f-48bb-bbe7-33cf78110fe1",
+      "slug": "om-ali-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P168.jpeg"
+    },
+    {
+      "id": "3623fc8d-0b04-4a93-a7a7-15ba69d5d136",
+      "slug": "raspberry-rose-water-granita-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P155.jpeg"
+    },
+    {
+      "id": "0878f47b-4b7d-4f34-a9ff-c30d7920b946",
+      "slug": "roasted-squab-with-farro-and-rice-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P124.jpeg"
+    },
+    {
+      "id": "fa08af04-dc00-426c-be54-b96043c510b8",
+      "slug": "roasted-squash-steak-with-brussels-sprouts-and-onion-labne-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P90.jpeg"
+    },
+    {
+      "id": "9a56d501-4e66-48c9-b2ea-50d11cb61f27",
+      "slug": "roasted-white-sweet-potatoes-with-mixed-herbs-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P86.jpeg"
+    },
+    {
+      "id": "32ccbc5a-d59c-4799-a1ca-ed63fdc9309a",
+      "slug": "salata-baladi-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P68.jpeg"
+    },
+    {
+      "id": "2c0dabec-2177-47c1-aeac-b5062808cd25",
+      "slug": "samak-singari-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P115.jpeg"
+    },
+    {
+      "id": "2ceb5b6f-7dfb-4ae1-882c-db6527444583",
+      "slug": "sayadeya-rice-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P96.jpeg"
+    },
+    {
+      "id": "64444be7-423d-4346-bbe8-c5b795f8d9b3",
+      "slug": "smoked-beet-cream-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P19.jpeg"
+    },
+    {
+      "id": "86e74768-db39-44c1-9e6f-b04da180a0ac",
+      "slug": "steak-fries-with-a-trio-of-dips-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P47.jpeg"
+    },
+    {
+      "id": "82c869df-8ce4-4f2b-9b74-03af3c0d4500",
+      "slug": "taameya-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P43.jpeg"
+    },
+    {
+      "id": "1893eb83-3032-43f9-8870-ae741876f108",
+      "slug": "turkey-hawawshi-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P63.jpeg"
+    },
+    {
+      "id": "035e3375-31aa-4d9d-99b0-d558f5f70ad2",
+      "slug": "tomato-ginger-glazed-salmon-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P117.jpeg"
+    },
+    {
+      "id": "ea0afde0-5100-4b72-bdb6-e4d3defb4018",
+      "slug": "tzatziki-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P13.jpeg"
+    },
+    {
+      "id": "1b8cadbb-8605-4615-9139-99ff4b0486bf",
+      "slug": "zaatar-cured-salmon-with-tzatziki-and-salmon-roe-egypt-mina",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P57.jpeg"
+    }
+  ],
+  "files": [
+    "cookbooks/egypt/Art_P10.jpeg",
+    "cookbooks/egypt/Art_P102.jpeg",
+    "cookbooks/egypt/Art_P103.jpeg",
+    "cookbooks/egypt/Art_P105.jpeg",
+    "cookbooks/egypt/Art_P106.jpeg",
+    "cookbooks/egypt/Art_P107.jpeg",
+    "cookbooks/egypt/Art_P109.jpeg",
+    "cookbooks/egypt/Art_P112.jpeg",
+    "cookbooks/egypt/Art_P115.jpeg",
+    "cookbooks/egypt/Art_P116.jpeg",
+    "cookbooks/egypt/Art_P117.jpeg",
+    "cookbooks/egypt/Art_P119.jpeg",
+    "cookbooks/egypt/Art_P12.jpeg",
+    "cookbooks/egypt/Art_P120.jpeg",
+    "cookbooks/egypt/Art_P123.jpeg",
+    "cookbooks/egypt/Art_P124.jpeg",
+    "cookbooks/egypt/Art_P127.jpeg",
+    "cookbooks/egypt/Art_P128.jpeg",
+    "cookbooks/egypt/Art_P13.jpeg",
+    "cookbooks/egypt/Art_P131.jpeg",
+    "cookbooks/egypt/Art_P132.jpeg",
+    "cookbooks/egypt/Art_P135.jpeg",
+    "cookbooks/egypt/Art_P138.jpeg",
+    "cookbooks/egypt/Art_P14.jpeg",
+    "cookbooks/egypt/Art_P141.jpeg",
+    "cookbooks/egypt/Art_P144.jpeg",
+    "cookbooks/egypt/Art_P147.jpeg",
+    "cookbooks/egypt/Art_P149.jpeg",
+    "cookbooks/egypt/Art_P151.jpeg",
+    "cookbooks/egypt/Art_P155.jpeg",
+    "cookbooks/egypt/Art_P157.jpeg",
+    "cookbooks/egypt/Art_P160.jpeg",
+    "cookbooks/egypt/Art_P163.jpeg",
+    "cookbooks/egypt/Art_P166.jpeg",
+    "cookbooks/egypt/Art_P168.jpeg",
+    "cookbooks/egypt/Art_P171.jpeg",
+    "cookbooks/egypt/Art_P173.jpeg",
+    "cookbooks/egypt/Art_P176.jpeg",
+    "cookbooks/egypt/Art_P179.jpeg",
+    "cookbooks/egypt/Art_P181.jpeg",
+    "cookbooks/egypt/Art_P182.jpeg",
+    "cookbooks/egypt/Art_P183a.jpeg",
+    "cookbooks/egypt/Art_P183b.jpeg",
+    "cookbooks/egypt/Art_P183c.jpeg",
+    "cookbooks/egypt/Art_P183d.jpeg",
+    "cookbooks/egypt/Art_P185.jpeg",
+    "cookbooks/egypt/Art_P186.jpeg",
+    "cookbooks/egypt/Art_P189.jpeg",
+    "cookbooks/egypt/Art_P19.jpeg",
+    "cookbooks/egypt/Art_P190a.jpeg",
+    "cookbooks/egypt/Art_P190b.jpeg",
+    "cookbooks/egypt/Art_P190c.jpeg",
+    "cookbooks/egypt/Art_P190d.jpeg",
+    "cookbooks/egypt/Art_P191a.jpeg",
+    "cookbooks/egypt/Art_P191b.jpeg",
+    "cookbooks/egypt/Art_P191c.jpeg",
+    "cookbooks/egypt/Art_P191d.jpeg",
+    "cookbooks/egypt/Art_P193.jpeg",
+    "cookbooks/egypt/Art_P196.jpeg",
+    "cookbooks/egypt/Art_P198.jpeg",
+    "cookbooks/egypt/Art_P2.jpeg",
+    "cookbooks/egypt/Art_P201.jpeg",
+    "cookbooks/egypt/Art_P202.jpeg",
+    "cookbooks/egypt/Art_P204.jpeg",
+    "cookbooks/egypt/Art_P205.jpeg",
+    "cookbooks/egypt/Art_P207.jpeg",
+    "cookbooks/egypt/Art_P209.jpeg",
+    "cookbooks/egypt/Art_P211.jpeg",
+    "cookbooks/egypt/Art_P213.jpeg",
+    "cookbooks/egypt/Art_P214.jpeg",
+    "cookbooks/egypt/Art_P215.jpeg",
+    "cookbooks/egypt/Art_P216.jpeg",
+    "cookbooks/egypt/Art_P219.jpeg",
+    "cookbooks/egypt/Art_P220.jpeg",
+    "cookbooks/egypt/Art_P223.jpeg",
+    "cookbooks/egypt/Art_P225.jpeg",
+    "cookbooks/egypt/Art_P226.jpeg",
+    "cookbooks/egypt/Art_P227.jpeg",
+    "cookbooks/egypt/Art_P229.jpeg",
+    "cookbooks/egypt/Art_P23.jpeg",
+    "cookbooks/egypt/Art_P232.jpeg",
+    "cookbooks/egypt/Art_P235.jpeg",
+    "cookbooks/egypt/Art_P237.jpeg",
+    "cookbooks/egypt/Art_P238.jpeg",
+    "cookbooks/egypt/Art_P24.jpeg",
+    "cookbooks/egypt/Art_P240.jpeg",
+    "cookbooks/egypt/Art_P242.jpeg",
+    "cookbooks/egypt/Art_P245.jpeg",
+    "cookbooks/egypt/Art_P246.jpeg",
+    "cookbooks/egypt/Art_P249.jpeg",
+    "cookbooks/egypt/Art_P250.jpeg",
+    "cookbooks/egypt/Art_P253.jpeg",
+    "cookbooks/egypt/Art_P254.jpeg",
+    "cookbooks/egypt/Art_P257.jpeg",
+    "cookbooks/egypt/Art_P260.jpeg",
+    "cookbooks/egypt/Art_P263.jpeg",
+    "cookbooks/egypt/Art_P265.jpeg",
+    "cookbooks/egypt/Art_P268.jpeg",
+    "cookbooks/egypt/Art_P27.jpeg",
+    "cookbooks/egypt/Art_P272.jpeg",
+    "cookbooks/egypt/Art_P275.jpeg",
+    "cookbooks/egypt/Art_P276.jpeg",
+    "cookbooks/egypt/Art_P280.jpeg",
+    "cookbooks/egypt/Art_P287.jpeg",
+    "cookbooks/egypt/Art_P288.jpeg",
+    "cookbooks/egypt/Art_P29.jpeg",
+    "cookbooks/egypt/Art_P31.jpeg",
+    "cookbooks/egypt/Art_P32.jpeg",
+    "cookbooks/egypt/Art_P33.jpeg",
+    "cookbooks/egypt/Art_P36.jpeg",
+    "cookbooks/egypt/Art_P39.jpeg",
+    "cookbooks/egypt/Art_P4.jpeg",
+    "cookbooks/egypt/Art_P43.jpeg",
+    "cookbooks/egypt/Art_P45.jpeg",
+    "cookbooks/egypt/Art_P47.jpeg",
+    "cookbooks/egypt/Art_P5.jpeg",
+    "cookbooks/egypt/Art_P51.jpeg",
+    "cookbooks/egypt/Art_P57.jpeg",
+    "cookbooks/egypt/Art_P58.jpeg",
+    "cookbooks/egypt/Art_P6.jpeg",
+    "cookbooks/egypt/Art_P61.jpeg",
+    "cookbooks/egypt/Art_P62.jpeg",
+    "cookbooks/egypt/Art_P63.jpeg",
+    "cookbooks/egypt/Art_P64.jpeg",
+    "cookbooks/egypt/Art_P67.jpeg",
+    "cookbooks/egypt/Art_P68.jpeg",
+    "cookbooks/egypt/Art_P71.jpeg",
+    "cookbooks/egypt/Art_P72.jpeg",
+    "cookbooks/egypt/Art_P75.jpeg",
+    "cookbooks/egypt/Art_P76.jpeg",
+    "cookbooks/egypt/Art_P8.jpeg",
+    "cookbooks/egypt/Art_P81.jpeg",
+    "cookbooks/egypt/Art_P82.jpeg",
+    "cookbooks/egypt/Art_P83.jpeg",
+    "cookbooks/egypt/Art_P86.jpeg",
+    "cookbooks/egypt/Art_P89.jpeg",
+    "cookbooks/egypt/Art_P9.jpeg",
+    "cookbooks/egypt/Art_P90.jpeg",
+    "cookbooks/egypt/Art_P93.jpeg",
+    "cookbooks/egypt/Art_P94.jpeg",
+    "cookbooks/egypt/Art_P95.jpeg",
+    "cookbooks/egypt/Art_P96.jpeg",
+    "cookbooks/egypt/Art_P99.jpeg"
+  ]
+}

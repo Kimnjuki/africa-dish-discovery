@@ -1,0 +1,1728 @@
+{
+  "Cameroon": [
+    {
+      "slug": "accra-plantain-cameroon-snack",
+      "name": "Accra Plantain",
+      "summary": "Cameroonian sweet plantain fritters — crispy street snack."
+    },
+    {
+      "slug": "achu-yellow-soup-cameroon",
+      "name": "Achu and Yellow Soup",
+      "summary": "Iconic 'one-finger' dish."
+    },
+    {
+      "slug": "bili-bili-cameroon",
+      "name": "Bili-bili",
+      "summary": "Sorghum beer from the northern regions."
+    },
+    {
+      "slug": "bobolo-cameroon",
+      "name": "Bobolo",
+      "summary": "Fermented cassava wrapped in leaves and boiled into a firm, elongated log."
+    },
+    {
+      "slug": "brochettes-cameroon",
+      "name": "Brochettes",
+      "summary": "Charcoal-grilled beef or goat skewers with spice rub."
+    },
+    {
+      "slug": "corn-fufu-cameroon",
+      "name": "Corn Fufu",
+      "summary": "Corn fufu — pounded or cooked cornmeal eaten with Cameroonian soups and stews."
+    },
+    {
+      "slug": "egusi-soup-cameroon",
+      "name": "Egusi Soup",
+      "summary": "Ground melon seed soup with palm oil, leafy greens, and crayfish."
+    },
+    {
+      "slug": "ekwang-cameroon",
+      "name": "Ekwang",
+      "summary": "Cameroonian grated cocoyam wrapped in cocoyam leaves, simmered in spiced palm oil."
+    },
+    {
+      "slug": "eru-cameroon",
+      "name": "Eru",
+      "summary": "Cameroonian wild spinach and waterleaf stew with crayfish and palm oil - a South West Region specialty."
+    },
+    {
+      "slug": "eru-wild-spinach-southwest-cm",
+      "name": "Eru Wild Spinach",
+      "summary": "Cameroonian wild spinach with waterleaf, palm oil, and crayfish."
+    },
+    {
+      "slug": "folere-cameroon",
+      "name": "Folere",
+      "summary": "Cameroonian hibiscus drink with ginger and pineapple - North Cameroon's refreshing daily beverage."
+    },
+    {
+      "slug": "ginger-juice-cameroon",
+      "name": "Ginger Juice",
+      "summary": "Spicy fresh ginger juice."
+    },
+    {
+      "slug": "koki-black-eyed-pea-pudding-cameroon",
+      "name": "Koki (Black-Eyed Pea Pudding)",
+      "summary": "Protein-rich, gluten-free."
+    },
+    {
+      "slug": "kpem-cameroon",
+      "name": "Kpem",
+      "summary": "Tender leaves cooked with palm oil and fish — a wild-foraged Cameroonian speciality."
+    },
+    {
+      "slug": "mbanga-soup-cameroon",
+      "name": "Mbanga Soup",
+      "summary": "Palm nut soup with fish, crayfish, and aromatics — a coastal Cameroonian classic."
+    },
+    {
+      "slug": "mbongo-tchobi-cameroon",
+      "name": "Mbongo Tchobi",
+      "summary": "Inky-black aromatic sauce."
+    },
+    {
+      "slug": "ndole-cameroon",
+      "name": "Ndolé",
+      "summary": "Rich, slightly bitter, beloved."
+    },
+    {
+      "slug": "ndole-national-douala",
+      "name": "Ndolé National",
+      "summary": "Cameroon's national dish — bitter leaf stew with prawns and beef."
+    },
+    {
+      "slug": "okok-cameroon",
+      "name": "Okok",
+      "summary": "Wild Gnetum leaves cooked with peanuts, crayfish, and palm oil."
+    },
+    {
+      "slug": "poulet-dg-cameroon",
+      "name": "Poulet DG",
+      "summary": "Fried chicken with plantains, vegetables, and spices in a rich tomato sauce."
+    },
+    {
+      "slug": "puff-puff-cm",
+      "name": "Puff Puff",
+      "summary": "Sweet, fluffy fried dough balls popular across Central and West Africa."
+    },
+    {
+      "slug": "sanga-cameroon",
+      "name": "Sanga",
+      "summary": "Maize and greens cooked in palm-nut juice."
+    }
+  ],
+  "Uganda": [
+    {
+      "slug": "banana-beer-uganda",
+      "name": "Banana Beer",
+      "summary": "Fermented green banana brew, often paired with grilled meats or snacks."
+    },
+    {
+      "slug": "barafu-uganda",
+      "name": "Barafu",
+      "summary": "Ugandan Fruit Popsicles. Named after the Swahili word for ice, these popsicles are a staple in Ugandan markets during hot months. They highlight Uganda's abundance of tropical fruits."
+    },
+    {
+      "slug": "bean-stew-uganda",
+      "name": "Bean Stew",
+      "summary": "Slow-cooked beans with onions, tomatoes, and spice."
+    },
+    {
+      "slug": "boo-stew-uganda",
+      "name": "Boo Stew",
+      "summary": "Acholi Cowpea Leaf Stew. A foundational dish of the Acholi people of Northern Uganda, prized for its high nutritional density. It is a creamy staple usually paired with millet bread."
+    },
+    {
+      "slug": "bushera-uganda",
+      "name": "Bushera",
+      "summary": "Ugandan fermented millet and sorghum drink - thick, tangy, and naturally probiotic."
+    },
+    {
+      "slug": "cassava-groundnut-uganda",
+      "name": "Cassava with Groundnut Paste",
+      "summary": "Boiled cassava served alongside thick peanut paste and dried fish."
+    },
+    {
+      "slug": "groundnut-soup-uganda",
+      "name": "Groundnut Soup",
+      "summary": "Peanut-based soup enriched with vegetables and smoked fish."
+    },
+    {
+      "slug": "kabelo-uganda",
+      "name": "Kabelo",
+      "summary": "Ugandan Lake Shore Fish specialty. A legendary \"lake shore food\" originating from the fishing communities on the banks of Lake Victoria in Uganda. It has recently transitioned from a local secret to a popular street delicacy."
+    },
+    {
+      "slug": "kalo-uganda",
+      "name": "Kalo",
+      "summary": "Finger millet bread eaten with soups and sauces."
+    },
+    {
+      "slug": "katogo-uganda",
+      "name": "Katogo",
+      "summary": "Hearty morning meal."
+    },
+    {
+      "slug": "luwombo-uganda",
+      "name": "Luwombo",
+      "summary": "Ugandan chicken or beef stew slow-steamed in banana leaves - a royal dinner dish from the Buganda kingdom."
+    },
+    {
+      "slug": "luwombo-royal-buganda",
+      "name": "Luwombo Royal",
+      "summary": "Ugandan stew steamed in banana leaves — a royal Buganda ceremonial dish."
+    },
+    {
+      "slug": "luwombo-nsenene-uganda",
+      "name": "Luwombo ya Nsenene",
+      "summary": "Grasshopper luwombo wrapped in banana leaves with spices."
+    },
+    {
+      "slug": "malakwang-uganda",
+      "name": "Malakwang",
+      "summary": "Tangy Hibiscus Stew. Another classic from the Acholi community in Uganda, Malakwang is distinguished by its unique sour-nutty flavor profile."
+    },
+    {
+      "slug": "malewa-smoked-bamboo-uganda",
+      "name": "Malewa (Smoked Bamboo Shoots)",
+      "summary": "Smoked bamboo shoots in groundnut sauce — a delicacy of the Bagisu (Bamasaba) people from the slopes of Mt. Elgon in eastern Uganda, with a distinct smoky-nutty flavour."
+    },
+    {
+      "slug": "sweet-potatoes-uganda",
+      "name": "Mashed Sweet Potatoes",
+      "summary": "Soft sweet potatoes often served with beans or groundnut sauce."
+    },
+    {
+      "slug": "matoke-uganda",
+      "name": "Matoke",
+      "summary": "Steamed and mashed green bananas with a peanut and tomato sauce - Uganda's beloved national lunch."
+    },
+    {
+      "slug": "matoke-banana-stew-uganda",
+      "name": "Matoke (Banana Stew)",
+      "summary": "Everyday Ugandan staple."
+    },
+    {
+      "slug": "matoke-with-beef-stew",
+      "name": "Matoke with Beef Stew",
+      "summary": "A traditional Ugandan dish made with steamed plantains (matoke) and hearty beef stew. It’s a symbol of comfort and home cooking in East Africa."
+    },
+    {
+      "slug": "muchomo-uganda",
+      "name": "Muchomo",
+      "summary": "Skewered and charcoal-grilled pork, goat, or chicken sold at roadside stands."
+    },
+    {
+      "slug": "nsenene-uganda",
+      "name": "Nsenene",
+      "summary": "Fried or salted grasshoppers eaten as a crunchy seasonal snack."
+    },
+    {
+      "slug": "posho-uganda",
+      "name": "Posho",
+      "summary": "Firm maize porridge similar to ugali, eaten with stews and vegetables."
+    },
+    {
+      "slug": "pumpkin-chapati-uganda",
+      "name": "Pumpkin Chapati",
+      "summary": "Ugandan chapati enriched with mashed pumpkin, giving a soft, faintly sweet golden flatbread eaten at breakfast or with beans."
+    },
+    {
+      "slug": "queen-cake-uganda",
+      "name": "Queen Cake",
+      "summary": "Ugandan Sponge Treat. A ubiquitous tea-time treat found in Ugandan cafes, reflecting European baking influences integrated into local street life."
+    },
+    {
+      "slug": "rolex-uganda",
+      "name": "Rolex",
+      "summary": "Ugandan street food sensation - a thin chapati rolled around a spiced egg omelette with fresh vegetables."
+    },
+    {
+      "slug": "rolex-roll-kampala-street",
+      "name": "Rolex Roll",
+      "summary": "Uganda's iconic rolled egg chapati — Kampala's favorite street food."
+    },
+    {
+      "slug": "ugandan-milk-liver-uganda",
+      "name": "Ugandan Milk Liver",
+      "summary": "This is a surprising and sophisticated Ugandan home recipe that uses milk to elevate a standard organ meat into a tender, gourmet-style meal."
+    },
+    {
+      "slug": "wandegeya-street-chicken-uganda",
+      "name": "Wandegeya Street Chicken",
+      "summary": "Kampala Street Recipe. Named after the iconic Wandegeya street food corner in Kampala, this dish is a celebrated part of Ugandan urban night life and street food memories."
+    },
+    {
+      "slug": "waragi-uganda",
+      "name": "Waragi",
+      "summary": "Ugandan Traditional Potent Spirit. Known as Uganda’s most potent spirit, it has a formidable reputation and is famously \"stronger than whiskey\". Its name is derived from \"war gin,\" as it was historically given to soldiers for courage."
+    }
+  ],
+  "Tanzania": [
+    {
+      "slug": "biryani-yapwani-tanzania",
+      "name": "Biryani ya Pwani",
+      "summary": "Coastal biryani layered with spiced rice and meat or seafood."
+    },
+    {
+      "slug": "chapati-tanzania",
+      "name": "Chapati",
+      "summary": "Soft, layered pan-fried flatbread served with stews, beans, or tea."
+    },
+    {
+      "slug": "chipsi-mayai-tanzanian-omelette",
+      "name": "Chipsi Mayai",
+      "summary": "Tanzania's iconic fry omelette — the ultimate Dar es Salaam street food."
+    },
+    {
+      "slug": "coconut-bean-soup-tanzania",
+      "name": "Coconut Bean Soup",
+      "summary": "Coastal Tanzanian soup of kidney beans simmered in coconut milk with turmeric and lime."
+    },
+    {
+      "slug": "dafu-tanzania",
+      "name": "Dafu",
+      "summary": "Fresh coconut eaten raw or with spices, lime, and salt."
+    },
+    {
+      "slug": "kuku-paka-tanzania",
+      "name": "Kuku Paka",
+      "summary": "Chicken in coconut curry, especially famous along the Swahili coast."
+    },
+    {
+      "slug": "mchemsho-tanzania",
+      "name": "Mchemsho",
+      "summary": "Boiled meat and vegetables served with a delicately spiced broth."
+    },
+    {
+      "slug": "mchuzi-biringani-tanzania",
+      "name": "Mchuzi wa Biringani",
+      "summary": "Eggplant stew in tomato, coconut, or spice-rich sauce."
+    },
+    {
+      "slug": "mchuzi-wa-samaki-tanzania",
+      "name": "Mchuzi wa Samaki",
+      "summary": "Tanzanian coconut fish curry with turmeric, tamarind, and fresh vegetables - a coastal dinner specialty."
+    },
+    {
+      "slug": "mishkaki-tanzania",
+      "name": "Mishkaki",
+      "summary": "Grilled meat skewers marinated in spices and citrus, sold street-side."
+    },
+    {
+      "slug": "mkate-mayai",
+      "name": "Mkate Mayai",
+      "summary": "Bread omelette - street food breakfast specialty."
+    },
+    {
+      "slug": "ndizi-nyama-tanzania",
+      "name": "Ndizi Nyama",
+      "summary": "Banana and meat stew with a sweet-savory coastal balance."
+    },
+    {
+      "slug": "nyama-choma-pwani-tanzania",
+      "name": "Nyama Choma ya Pwani",
+      "summary": "Coastal grilled meat finished with coconut and tamarind glaze."
+    },
+    {
+      "slug": "pilau",
+      "name": "Pilau",
+      "summary": "Fragrant spiced rice with meat. Swahili coastal specialty."
+    },
+    {
+      "slug": "pweza-wa-nazi-octopus-zanzibar",
+      "name": "Pweza wa Nazi (Octopus in Coconut)",
+      "summary": "Coastal favorite."
+    },
+    {
+      "slug": "tangawizi-tanzania",
+      "name": "Tangawizi",
+      "summary": "Intense Tanzanian fresh ginger juice with lime - a fiery, refreshing drink sold across the country."
+    },
+    {
+      "slug": "uji-tanzania",
+      "name": "Uji",
+      "summary": "Fermented or plain grain porridge for breakfast or a light supper."
+    },
+    {
+      "slug": "urojo-tanzania",
+      "name": "Urojo",
+      "summary": "Zanzibar Mix Street Soup. Often referred to as \"Zanzibar Mix,\" this is a legendary street food from the island of Zanzibar and the coastal city of Mombasa. It represents a culinary melting pot of Indian, Arab, and African infl…"
+    },
+    {
+      "slug": "urojo-mix-zanzibar-stonetown",
+      "name": "Urojo Mix",
+      "summary": "Zanzibar's famous \"mix\" — tangy tamarind broth with bhajias, eggs, and mango."
+    },
+    {
+      "slug": "vitumbua-tanzania",
+      "name": "Vitumbua",
+      "summary": "Crispy coconut rice pancakes, sweetened and spiced with cardamom - a beloved Swahili breakfast from Tanzania."
+    },
+    {
+      "slug": "wali-wa-nazi-tanzania",
+      "name": "Wali wa Nazi",
+      "summary": "Coconut rice, often paired with fish, curries, or vegetables."
+    },
+    {
+      "slug": "zanzibar-pizza-tanzania",
+      "name": "Zanzibar Pizza",
+      "summary": "Street-food wrap of thin dough filled with eggs, meat, vegetables, and cheese."
+    }
+  ],
+  "Madagascar": [
+    {
+      "slug": "achard-de-légumes-madagascar",
+      "name": "Achard de Légumes",
+      "summary": "Pickled vegetable relish flavoured with mustard and turmeric."
+    },
+    {
+      "slug": "akoho-sy-sakay-madagascar",
+      "name": "Akoho sy Sakay",
+      "summary": "Chicken simmered with chilli pepper paste."
+    },
+    {
+      "slug": "akoho-sy-voanio-madagascar",
+      "name": "Akoho sy Voanio",
+      "summary": "Chicken simmered in coconut milk and ginger."
+    },
+    {
+      "slug": "bonbon-coco-madagascar",
+      "name": "Bonbon Coco",
+      "summary": "Crisp caramelised coconut candy."
+    },
+    {
+      "slug": "henakisoa-anamamy-madagascar",
+      "name": "Henakisoa sy Anamamy",
+      "summary": "Malagasy pork with water spinach — a homey stew showcasing Madagascar's Austronesian and African fusion."
+    },
+    {
+      "slug": "koba-akondro-madagascar",
+      "name": "Koba Akondro",
+      "summary": "Steamed banana, peanut and rice flour log."
+    },
+    {
+      "slug": "lasary-voatabia-madagascar",
+      "name": "Lasary Voatabia",
+      "summary": "Sharp salad accompaniment."
+    },
+    {
+      "slug": "lasopy-madagascar",
+      "name": "Lasopy",
+      "summary": "Beef and vegetable soup pureed smooth."
+    },
+    {
+      "slug": "mofo-anana-madagascar",
+      "name": "Mofo Anana",
+      "summary": "Savoury greens fritters sold by street vendors."
+    },
+    {
+      "slug": "mofo-gasy-madagascar",
+      "name": "Mofo Gasy",
+      "summary": "Malagasy street breakfast cakes made from rice flour and coconut milk - golden and slightly sweet."
+    },
+    {
+      "slug": "ranonpango-madagascar",
+      "name": "Ranon'apango",
+      "summary": "Malagasy burnt rice water - a toasty, amber-colored drink made from the crust left in the rice pot."
+    },
+    {
+      "slug": "ravitoto-mitsivalana-madagascar",
+      "name": "Ravitoto Mitsivalana",
+      "summary": "Smoked cassava leaf stew (Betsileo style)."
+    },
+    {
+      "slug": "ravitoto-sy-henakisoa-madagascar",
+      "name": "Ravitoto sy Henakisoa",
+      "summary": "Rustic, rich greens and pork."
+    },
+    {
+      "slug": "romazava-madagascar",
+      "name": "Romazava",
+      "summary": "Light, soothing stew."
+    },
+    {
+      "slug": "saka-saka-madagascar",
+      "name": "Saka-saka",
+      "summary": "Pounded cassava leaves with peanut."
+    },
+    {
+      "slug": "sambos-madagascar",
+      "name": "Sambos",
+      "summary": "Crisp triangular meat samosas."
+    },
+    {
+      "slug": "tilapia-à-la-vanille-madagascar",
+      "name": "Tilapia à la Vanille",
+      "summary": "Tilapia in vanilla and white wine cream sauce."
+    },
+    {
+      "slug": "tsaramaso-malagasy-madagascar",
+      "name": "Tsaramaso Malagasy",
+      "summary": "White beans stewed with tomato and pork."
+    },
+    {
+      "slug": "vary-aminanana-madagascar",
+      "name": "Vary Amin'Anana",
+      "summary": "Rice soup with greens and pork or beef."
+    },
+    {
+      "slug": "voanjobory-sy-henakisoa-madagascar",
+      "name": "Voanjobory sy Henakisoa",
+      "summary": "Bambara groundnuts stewed with pork."
+    }
+  ],
+  "Equatorial Guinea": [
+    {
+      "slug": "arroz-con-coco-guineano-equatorial-guinea",
+      "name": "Arroz con Coco Guineano",
+      "summary": "Coconut prawn rice."
+    },
+    {
+      "slug": "bambucha-equatorial-guinea",
+      "name": "Bambucha",
+      "summary": "Pounded plantains mixed with palm oil and dried fish."
+    },
+    {
+      "slug": "bilá-equatorial-guinea",
+      "name": "Bilá",
+      "summary": "Fang ceremonial peanut soup."
+    },
+    {
+      "slug": "bocado-de-coco-equatorial-guinea",
+      "name": "Bocado de Coco",
+      "summary": "Coconut sweet clusters."
+    },
+    {
+      "slug": "envuelto-de-yuca-equatorial-guinea",
+      "name": "Envuelto de Yuca",
+      "summary": "Cassava banana-leaf parcels."
+    },
+    {
+      "slug": "estofado-de-antelope-equatorial-guinea",
+      "name": "Estofado de Antelope",
+      "summary": "Forest-meat stew (goat substitute)."
+    },
+    {
+      "slug": "fish-in-leaves-equatorial-guinea",
+      "name": "Fish in Leaves",
+      "summary": "Grilled fish with pumpkin seeds, wrapped in leaves."
+    },
+    {
+      "slug": "ginger-drink-equatorial-guinea",
+      "name": "Ginger Drink",
+      "summary": "Sweet-spicy ginger infusion."
+    },
+    {
+      "slug": "guinea-fowl-paella-equatorial-guinea",
+      "name": "Guinea Fowl Paella",
+      "summary": "Rice dish with guinea fowl and vegetables."
+    },
+    {
+      "slug": "malanga-frita-equatorial-guinea",
+      "name": "Malanga Frita",
+      "summary": "Fried taro chips."
+    },
+    {
+      "slug": "mbinga-equatorial-guinea",
+      "name": "Mbinga",
+      "summary": "Okra, palm-oil and meat or fish stew."
+    },
+    {
+      "slug": "peanut-stew-equatorial-guinea",
+      "name": "Peanut Stew",
+      "summary": "Creamy peanut stew with chicken or vegetables."
+    },
+    {
+      "slug": "pepesoup-carne-eq-guinea",
+      "name": "Pepesoup de Carne",
+      "summary": "A spicy, aromatic meat soup from Equatorial Guinea with a complex pepper and herb base, traditionally served as a restorative meal."
+    },
+    {
+      "slug": "salsa-piri-piri-guineana-equatorial-guinea",
+      "name": "Salsa Piri-Piri Guineana",
+      "summary": "Fiery chili sauce."
+    },
+    {
+      "slug": "sopa-de-pescado-bata-equatorial-guinea",
+      "name": "Sopa de Pescado Bata",
+      "summary": "Coastal fish and ndolé soup."
+    },
+    {
+      "slug": "sopa-de-pollo-equatorial-guinea",
+      "name": "Sopa de Pollo",
+      "summary": "Chicken soup with vegetables and local spices — a Spanish-influenced Equatoguinean staple."
+    },
+    {
+      "slug": "succotash-pescado-eq-guinea",
+      "name": "Succotash de Pescado",
+      "summary": "A hearty fish and plantain stew from Equatorial Guinea, blending Spanish colonial and Fang culinary traditions with fresh Atlantic seafood."
+    },
+    {
+      "slug": "succotash-equatorial-guinea",
+      "name": "Succotash Equatoguinean",
+      "summary": "Mixed corn, beans, and vegetables cooked in a local style with palm oil."
+    }
+  ],
+  "Republic of the Congo": [
+    {
+      "slug": "bean-and-plantain-stew",
+      "name": "Bean and Plantain Stew",
+      "summary": "Slow-cooked beans with plantains in a palm oil and aromatic base."
+    },
+    {
+      "slug": "chikwangue-republic-of-the-congo",
+      "name": "Chikwangue",
+      "summary": "Fermented cassava loaf."
+    },
+    {
+      "slug": "karkanji-republic-of-the-congo",
+      "name": "Karkanji",
+      "summary": "Hibiscus drink."
+    },
+    {
+      "slug": "liboke-ya-malangwa-republic-of-the-congo",
+      "name": "Liboke ya Malangwa",
+      "summary": "Leaf-steamed river fish."
+    },
+    {
+      "slug": "loso-na-madesu-republic-of-the-congo",
+      "name": "Loso na Madesu",
+      "summary": "Rice and beans."
+    },
+    {
+      "slug": "mikate-ya-congo-republic-of-the-congo",
+      "name": "Mikate ya Congo",
+      "summary": "Sweet fried dough."
+    },
+    {
+      "slug": "pondu-na-ngulu-republic-of-the-congo",
+      "name": "Pondu na Ngulu",
+      "summary": "Pounded cassava leaves with pork."
+    },
+    {
+      "slug": "poulet-à-la-nyembwe-congo-republic-of-the-congo",
+      "name": "Poulet à la Nyembwe Congo",
+      "summary": "Palm-butter chicken."
+    },
+    {
+      "slug": "poulet-moambe-congo",
+      "name": "Poulet Moambé",
+      "summary": "Congo's national dish — chicken simmered in a rich, velvety palm butter sauce with okra and spinach, the pride of Congolese cooking."
+    },
+    {
+      "slug": "saka-madesu-republic-of-the-congo",
+      "name": "Saka Madesu",
+      "summary": "Cassava-leaf and bean stew."
+    },
+    {
+      "slug": "saka-saka-congo",
+      "name": "Saka Saka Congolais",
+      "summary": "Finely pounded cassava leaves slow-cooked with palm oil, smoked fish, and peanut butter — a beloved everyday Congolese staple."
+    },
+    {
+      "slug": "smoked-fish-republic-of-the-congo",
+      "name": "Smoked Fish",
+      "summary": "Smoked river fish served with cassava or plantain."
+    },
+    {
+      "slug": "tea-republic-of-the-congo",
+      "name": "Tea",
+      "summary": "Sweet tea with milk."
+    },
+    {
+      "slug": "viande-bouchanee-congo",
+      "name": "Viande Bouchanée",
+      "summary": "Smoked and dried game or domestic meat used in Congolese stews."
+    }
+  ],
+  "Malawi": [
+    {
+      "slug": "bonongwe-malawi",
+      "name": "Bonongwe",
+      "summary": "Amaranth leaves cooked with tomato and onion."
+    },
+    {
+      "slug": "chambo-malawi",
+      "name": "Chambo",
+      "summary": "Grilled Lake Malawi tilapia seasoned simply and served with nsima - Malawi's signature fish dinner."
+    },
+    {
+      "slug": "chambo-grilled-lake-malawi",
+      "name": "Chambo Fish",
+      "summary": "Grilled chambo — Lake Malawi's prized tilapia, simply prepared with lemon and served with nsima."
+    },
+    {
+      "slug": "chigumu-malawi",
+      "name": "Chigumu",
+      "summary": "Sweet steamed maize cake with banana."
+    },
+    {
+      "slug": "chiponde-malawi",
+      "name": "Chiponde",
+      "summary": "Roasted groundnut paste relish."
+    },
+    {
+      "slug": "futali-malawi",
+      "name": "Futali",
+      "summary": "Pumpkin mashed with groundnut flour."
+    },
+    {
+      "slug": "kachasu-malawi",
+      "name": "Kachasu",
+      "summary": "Strong home-distilled maize spirit."
+    },
+    {
+      "slug": "kachumbari-yaku-malawi-malawi",
+      "name": "Kachumbari yaku Malawi",
+      "summary": "Bright tomato, onion and chilli relish."
+    },
+    {
+      "slug": "khobwe-malawi",
+      "name": "Khobwe",
+      "summary": "Boiled cowpeas tossed with salt and oil."
+    },
+    {
+      "slug": "kondowole-malawi",
+      "name": "Kondowole",
+      "summary": "Cassava-based thick porridge eaten with relishes in southern Malawi."
+    },
+    {
+      "slug": "mandasi-malawi",
+      "name": "Mandasi",
+      "summary": "Malawian fried dough similar to mandazi, eaten at breakfast or as a snack."
+    },
+    {
+      "slug": "matemba-malawi",
+      "name": "Matemba",
+      "summary": "Sun-dried usipa fish cooked as a relish or eaten as a snack."
+    },
+    {
+      "slug": "mbatata-sweet-potato-cookies-malawi",
+      "name": "Mbatata (Sweet Potato Cookies)",
+      "summary": "Tea-time treat."
+    },
+    {
+      "slug": "mkate-wa-sinya-malawi",
+      "name": "Mkate wa Sinya",
+      "summary": "Yao steamed sweet rice cake with coconut."
+    },
+    {
+      "slug": "mkhuto-malawi",
+      "name": "Mkhuto",
+      "summary": "Bean and pumpkin leaf stew."
+    },
+    {
+      "slug": "mpunga-ndi-nsomba-malawi",
+      "name": "Mpunga ndi Nsomba",
+      "summary": "Spiced rice and tomato-stewed fish."
+    },
+    {
+      "slug": "ndiwo-yamasamba-malawi",
+      "name": "Ndiwo Yamasamba",
+      "summary": "Mixed leafy greens cooked with peanut flour."
+    },
+    {
+      "slug": "nkhwani-ya-nsomba-malawi",
+      "name": "Nkhwani ya Nsomba",
+      "summary": "Pumpkin leaves stewed with dried lake fish."
+    },
+    {
+      "slug": "nsima-malawi",
+      "name": "Nsima",
+      "summary": "Malawi's staple maize porridge — thick, stiff, and eaten with various relishes."
+    },
+    {
+      "slug": "nsima-ndiwo-malawi",
+      "name": "Nsima with Ndiwo",
+      "summary": "Malawi's daily meal of maize porridge with vegetable relish — the essence of Malawian home cooking."
+    },
+    {
+      "slug": "ntedza-ndi-khwanya-malawi",
+      "name": "Ntedza ndi Khwanya",
+      "summary": "Roasted groundnuts and dried cassava chips."
+    },
+    {
+      "slug": "theravu-malawi",
+      "name": "Theravu",
+      "summary": "Cassava leaf and coconut stew (Lomwe)."
+    },
+    {
+      "slug": "thobwa-malawi",
+      "name": "Thobwa",
+      "summary": "Malawian fermented sweet corn drink - thick, slightly tangy, and enjoyed as a refreshment and meal."
+    }
+  ],
+  "Mozambique": [
+    {
+      "slug": "amêijoas-à-moçambicana-mozambique",
+      "name": "Amêijoas à Moçambicana",
+      "summary": "Clams cooked in a Mozambican style, often with white wine, garlic, onions, and a touch of chili."
+    },
+    {
+      "slug": "arroz-de-coco-mozambique",
+      "name": "Arroz de Coco",
+      "summary": "Coconut rice cooked with spices and aromatics — the rice of the Mozambican coast."
+    },
+    {
+      "slug": "bolo-de-mandioca-mozambique",
+      "name": "Bolo de Mandioca",
+      "summary": "A dense, moist, and chewy cake made from grated cassava, coconut, and sugar, a popular sweet treat."
+    },
+    {
+      "slug": "bolo-polana-mozambique",
+      "name": "Bolo Polana",
+      "summary": "A rich, moist, and gluten-free cake made from cashews and potatoes, a famous Maputo specialty."
+    },
+    {
+      "slug": "cacana-com-amendoim-mozambique",
+      "name": "Cacana com Amendoim",
+      "summary": "Seasonal wild greens cooked with peanuts in coconut milk."
+    },
+    {
+      "slug": "camarão-com-alho-mozambique",
+      "name": "Camarão com alho",
+      "summary": "Succulent prawns pan-fried with an abundance of garlic, olive oil, and lemon juice."
+    },
+    {
+      "slug": "camarao-grelhado-mozambique",
+      "name": "Camarão Grelhado",
+      "summary": "Grilled Mozambican prawns with lemon, garlic, and piri-piri butter."
+    },
+    {
+      "slug": "caril-de-amendoim-mozambique",
+      "name": "Caril de Amendoim",
+      "summary": "A creamy and rich curry made with a ground peanut base, typically with chicken or vegetables."
+    },
+    {
+      "slug": "caril-de-caracois-mozambique",
+      "name": "Caril de Caracois",
+      "summary": "A curry made with sea snails, cooked in a flavorful coconut milk and spice blend."
+    },
+    {
+      "slug": "caril-de-mandioca-mozambique",
+      "name": "Caril de Mandioca",
+      "summary": "A vegetarian curry where chunks of cassava (mandioca) are cooked in a spiced coconut milk sauce."
+    },
+    {
+      "slug": "chiguinha-mozambique",
+      "name": "Chiguinha",
+      "summary": "A thick, savory porridge made from cassava flour, served as a staple carbohydrate similar to xima or pap."
+    },
+    {
+      "slug": "dobrada-mozambique",
+      "name": "Dobrada",
+      "summary": "A hearty tripe and bean stew, a Mozambican version of the classic Portuguese dish, adapted with local flavors."
+    },
+    {
+      "slug": "frango-a-cafreal-mozambique",
+      "name": "Frango a Cafreal",
+      "summary": "Spicy grilled chicken marinated in a blend of chili, garlic, lemon, and herbs, with a contentious origin story."
+    },
+    {
+      "slug": "galinha-a-zambeziana-mozambique",
+      "name": "Galinha à Zambeziana",
+      "summary": "Addictive coconut-peri-peri."
+    },
+    {
+      "slug": "mabeba-mozambique",
+      "name": "Mabeba",
+      "summary": "A traditional fermented porridge or beverage made from cassava, with a characteristic sour taste."
+    },
+    {
+      "slug": "matata-mozambique",
+      "name": "Matata",
+      "summary": "A rich stew of clams cooked with pumpkin leaves and a savory peanut sauce."
+    },
+    {
+      "slug": "mukapata-mozambique",
+      "name": "Mukapata",
+      "summary": "A savory dish of rice cooked with beans, coconut milk, and peanuts, originating from Inhambane province."
+    },
+    {
+      "slug": "pãozinho-mozambique",
+      "name": "Pãozinho",
+      "summary": "Classic Portuguese-style white bread rolls with a crispy crust and soft interior, a legacy of colonial times."
+    },
+    {
+      "slug": "peixe-grelhado-mozambique",
+      "name": "Peixe Grelhado",
+      "summary": "Simply grilled fish, often a whole red snapper or similar, seasoned with garlic, lemon, and a hint of piri-piri."
+    },
+    {
+      "slug": "piri-piri-chicken-mozambique",
+      "name": "Piri-Piri Chicken",
+      "summary": "Chicken marinated and grilled with piri-piri chili sauce — a Mozambican gift to the world."
+    },
+    {
+      "slug": "prego-no-pão-mozambique",
+      "name": "Prego no Pão",
+      "summary": "A steak roll, featuring a minute steak marinated in garlic and wine, served in a crusty pãozinho roll."
+    },
+    {
+      "slug": "salada-de-polvo-mozambique",
+      "name": "Salada de Polvo",
+      "summary": "A refreshing octopus salad with onions, peppers, and a vinaigrette dressing, a popular coastal appetizer."
+    },
+    {
+      "slug": "xima-mozambique",
+      "name": "Xima",
+      "summary": "Mozambique's white maize porridge staple, similar to ugali and nsima."
+    }
+  ],
+  "Central African Republic": [
+    {
+      "slug": "banana-wine-central-african-republic",
+      "name": "Banana Wine",
+      "summary": "Fermented banana drink."
+    },
+    {
+      "slug": "bangui-grillé-central-african-republic",
+      "name": "Bangui Grillé",
+      "summary": "Charcoal-grilled river fish."
+    },
+    {
+      "slug": "beignets-de-banane-central-african-republic",
+      "name": "Beignets de Banane",
+      "summary": "Banana fritters."
+    },
+    {
+      "slug": "bili-bili-central-african-republic",
+      "name": "Bili-bili",
+      "summary": "Sour red millet beer served warm."
+    },
+    {
+      "slug": "daraba-car",
+      "name": "Daraba",
+      "summary": "Okra and peanut stew with meat or fish — a signature CAR preparation."
+    },
+    {
+      "slug": "ginger-beer-central-african-republic",
+      "name": "Ginger Beer",
+      "summary": "Fizzy ginger drink."
+    },
+    {
+      "slug": "gozo-car",
+      "name": "Gozo",
+      "summary": "Central African fermented cassava-flour fufu eaten with palm-nut or peanut sauce."
+    },
+    {
+      "slug": "grilled-capitaine-central-african-republic",
+      "name": "Grilled Capitaine",
+      "summary": "Nile perch grilled with chilli and lime."
+    },
+    {
+      "slug": "kanda-car",
+      "name": "Kanda",
+      "summary": "Central African meatballs in a rich greens and peanut sauce - a hearty national dinner."
+    },
+    {
+      "slug": "kanda-ti-nyma-central-african-republic",
+      "name": "Kanda ti Nyma",
+      "summary": "Pounded pumpkin-seed meatballs."
+    },
+    {
+      "slug": "karkanji-central-african-republic",
+      "name": "Karkanji",
+      "summary": "Hibiscus drink with ginger and cloves."
+    },
+    {
+      "slug": "koko-central-african-republic",
+      "name": "Koko",
+      "summary": "Wild gnetum leaves with peanut and smoked fish."
+    },
+    {
+      "slug": "maboke-car",
+      "name": "Maboké",
+      "summary": "Fish or meat cooked in banana or wild leaves — the CAR's version of liboke."
+    },
+    {
+      "slug": "makara-central-african-republic",
+      "name": "Makara",
+      "summary": "Fried leavened dough rounds sold at markets."
+    },
+    {
+      "slug": "ngbako-central-african-republic",
+      "name": "Ngbako",
+      "summary": "Spirit distilled from cassava and maize flour."
+    },
+    {
+      "slug": "ngoundja-central-african-republic",
+      "name": "Ngoundja",
+      "summary": "Pounded cassava leaves with peanut paste and palm oil."
+    },
+    {
+      "slug": "ngunza-car-central-african-republic",
+      "name": "Ngunza CAR",
+      "summary": "Pounded cassava-leaf stew."
+    },
+    {
+      "slug": "poulet-à-la-moambé-centrafricain-central-african-republic",
+      "name": "Poulet à la Moambé Centrafricain",
+      "summary": "Palm-butter chicken."
+    },
+    {
+      "slug": "riz-aux-arachides-car-central-african-republic",
+      "name": "Riz aux Arachides CAR",
+      "summary": "Peanut rice."
+    },
+    {
+      "slug": "sauce-d-arachide-central-african-republic",
+      "name": "Sauce d Arachide",
+      "summary": "Peanut sauce with chicken or beef over rice or gozo."
+    },
+    {
+      "slug": "sauce-gombo-centrafrique-central-african-republic",
+      "name": "Sauce Gombo Centrafrique",
+      "summary": "Okra sauce."
+    }
+  ],
+  "Ethiopia": [
+    {
+      "slug": "atakilt-wat-ethiopia",
+      "name": "Atakilt Wat",
+      "summary": "Spiced cabbage, carrots, and potato stew with turmeric and aromatics."
+    },
+    {
+      "slug": "ayib-ethiopia",
+      "name": "Ayib",
+      "summary": "Fresh Ethiopian curd cheese with a mild, crumbly texture."
+    },
+    {
+      "slug": "beyaynetu-ethiopia",
+      "name": "Beyaynetu",
+      "summary": "Fasting platter of multiple vegetarian stews and injera."
+    },
+    {
+      "slug": "doro-wat-ethiopia",
+      "name": "Doro Wat",
+      "summary": "Iconic Ethiopian stew."
+    },
+    {
+      "slug": "firfir-ethiopia",
+      "name": "Firfir",
+      "summary": "Torn injera simmered in berbere sauce with or without meat."
+    },
+    {
+      "slug": "gaat-ethiopia",
+      "name": "Ga'at",
+      "summary": "Thick highland barley porridge with a well of spiced butter and berbere."
+    },
+    {
+      "slug": "genfo-ethiopia",
+      "name": "Genfo",
+      "summary": "Ethiopian barley flour porridge shaped into a volcano with a well of spiced clarified butter and berbere - a traditional celebration breakfast."
+    },
+    {
+      "slug": "gomen-ethiopia",
+      "name": "Gomen",
+      "summary": "Braised collard greens with garlic, ginger, and spiced clarified butter."
+    },
+    {
+      "slug": "gored-gored-ethiopia",
+      "name": "Gored Gored",
+      "summary": "Ethiopian raw beef cubes tossed in spiced butter and awaze chilli paste."
+    },
+    {
+      "slug": "injera",
+      "name": "Injera",
+      "summary": "Ethiopia's iconic sourdough flatbread with a spongy texture, traditionally used as both plate and utensil for serving stews and vegetables."
+    },
+    {
+      "slug": "injera-pizza-ethiopian",
+      "name": "Injera Pizza",
+      "summary": "Injera Pizza reimagines Ethiopia’s spongy flatbread as a base for a spicy, veggie-loaded pizza. Topped with lentil ragu, jalapeños, and avocado, it’s a gluten-free, fermented twist on a classic. Born in Ethiopian-American kitchens, it’s now a brunch favorite in cities like D.C. and Atlanta. This recipe honors injera’s tangy depth while embracing global comfort — a true taste of diaspora creativity."
+    },
+    {
+      "slug": "injera-doro-wat",
+      "name": "Injera with Doro Wat",
+      "summary": "Doro Wat is Ethiopia’s national dish — a spicy chicken stew slow-cooked with berbere spice and niter kibbeh (spiced butter). It's traditionally served on injera, a spongy sourdough flatbread used to scoop up the stew. A centerpiece of holiday feasts."
+    },
+    {
+      "slug": "kinche-ethiopia",
+      "name": "Kinche",
+      "summary": "Cracked wheat or barley cooked soft and dressed with spiced clarified butter."
+    },
+    {
+      "slug": "kitfo-ethiopia",
+      "name": "Kitfo",
+      "summary": "Ethiopian hand-minced lean beef seasoned with mitmita spice and niter kibbeh - served raw or lightly cooked."
+    },
+    {
+      "slug": "kitfo-leb-leb-ethiopia",
+      "name": "Kitfo Leb Leb",
+      "summary": "Lightly cooked version of kitfo, warmed rather than raw, with ayib cheese."
+    },
+    {
+      "slug": "misir-wat-ethiopia",
+      "name": "Misir Wat",
+      "summary": "Spiced red lentil stew cooked with berbere, onions, and clarified butter."
+    },
+    {
+      "slug": "niter-kibbeh-horn",
+      "name": "Niter Kibbeh",
+      "summary": "Spiced clarified butter infused with onions, garlic, ginger, and Ethiopian spices."
+    },
+    {
+      "slug": "shiro-wat-ethiopia",
+      "name": "Shiro Wat",
+      "summary": "Creamy, vegan staple."
+    },
+    {
+      "slug": "shiro-wot-ethiopia",
+      "name": "Shiro Wot",
+      "summary": "Silky Ethiopian ground chickpea stew seasoned with berbere and onions - the everyday comfort lunch."
+    },
+    {
+      "slug": "tej-ethiopia",
+      "name": "Tej",
+      "summary": "Ethiopian honey wine (mead) fermented with gesho leaves - a golden, sweet alcoholic beverage."
+    },
+    {
+      "slug": "tibs-sizzling-ethiopian",
+      "name": "Tibs Sizzling",
+      "summary": "Ethiopian sautéed beef with peppers and rosemary — served sizzling."
+    },
+    {
+      "slug": "timatim-salad-ethiopia",
+      "name": "Timatim Salad",
+      "summary": "Fresh tomato and onion salad with jalapeño and lime dressing."
+    }
+  ],
+  "Nigeria": [
+    {
+      "slug": "abacha-african-salad-nigeria",
+      "name": "Abacha (African Salad)",
+      "summary": "No-cook, vibrant salad-meal."
+    },
+    {
+      "slug": "abacha-ugba-ng",
+      "name": "Abacha with Ugba",
+      "summary": "Shredded cassava salad with oil bean and spices."
+    },
+    {
+      "slug": "abala-nigeria",
+      "name": "Abala",
+      "summary": "Steamed fermented cassava pudding in banana leaves — a Yoruba coastal variation of moin moin."
+    },
+    {
+      "slug": "abula-nigeria",
+      "name": "Abula",
+      "summary": "The holy trinity of Yoruba cuisine — gbegiri, ewedu, and amala served as one bowl."
+    },
+    {
+      "slug": "achara-ng",
+      "name": "Achara (Pickled Vegetables)",
+      "summary": "Fermented pickled cucumber, carrots, and peppers."
+    },
+    {
+      "slug": "adalu-nigeria",
+      "name": "Adalu",
+      "summary": "Fresh corn and black-eyed peas cooked together in palm oil sauce — a Yoruba harvest delicacy."
+    },
+    {
+      "slug": "afang-soup-nigeria",
+      "name": "Afang Soup",
+      "summary": "Shredded wild spinach and watercress soup with palm oil, seafood, and meats — a Cross River and Efik delicacy."
+    },
+    {
+      "slug": "akara-nigeria",
+      "name": "Akara",
+      "summary": "Crispy deep-fried black-eyed pea fritters — a sunrise street-food beloved from Lagos to Dakar."
+    },
+    {
+      "slug": "akara-and-pap-nigeria",
+      "name": "Akara and Pap",
+      "summary": "Crispy deep-fried bean cakes paired with smooth, warm corn pap - Nigeria's most popular breakfast combination enjoyed across all regions."
+    },
+    {
+      "slug": "akaun-taushe-nigeria",
+      "name": "Akaun Taushe",
+      "summary": "Pumpkin soup with groundnuts and greens — a fragrant Hausa celebration soup from the north."
+    },
+    {
+      "slug": "akidi-nigeria",
+      "name": "Akidi",
+      "summary": "Crunchy black wiry beans in spiced palm oil — an Igbo and Igala delicacy usually served at funerals."
+    },
+    {
+      "slug": "asun-nigeria",
+      "name": "Asun",
+      "summary": "Smoky spiced goat meat — Nigeria's ultimate party appetizer, invented in Ondo State."
+    },
+    {
+      "slug": "ayamase-ofada-green-stew-nigeria",
+      "name": "Ayamase (Ofada Green Stew)",
+      "summary": "Deeply savory and spicy."
+    },
+    {
+      "slug": "banga-rice-nigeria",
+      "name": "Banga Rice",
+      "summary": "Long-grain rice cooked directly in palm nut cream — an aromatic one-pot Niger Delta specialty."
+    },
+    {
+      "slug": "banga-soup-nigeria",
+      "name": "Banga Soup",
+      "summary": "Rich palm fruit soup fragrant with obeletete spice and oburunbebe stick — an Urhobo and Igbo delicacy."
+    },
+    {
+      "slug": "banga-soup-ng",
+      "name": "Banga Soup (Niger Delta)",
+      "summary": "Rich palm nut soup with fish and spices."
+    },
+    {
+      "slug": "boli-nigeria",
+      "name": "Boli",
+      "summary": "Charcoal-grilled plantain served with roasted groundnuts — Lagos's definitive street food experience."
+    },
+    {
+      "slug": "burukutu-nigeria",
+      "name": "Burukutu",
+      "summary": "West African Traditional Cereal Beer. These are prominent traditional alcoholic cereal beverages that play a significant role in the socio-cultural and economic lives of many Nigerian communities."
+    },
+    {
+      "slug": "burukutu-and-pito-nigeria",
+      "name": "Burukutu and Pito",
+      "summary": "West African Traditional Beers. These are prominent indigenous alcoholic cereal beverages central to the socio-cultural life of many communities in Nigeria and Ghana."
+    },
+    {
+      "slug": "chapman-nigeria",
+      "name": "Chapman",
+      "summary": "Nigeria's iconic party cocktail/mocktail - a festive blend of Fanta, Sprite, grenadine, and Angostura bitters with fresh fruits."
+    },
+    {
+      "slug": "chin-chin-nigeria",
+      "name": "Chin Chin",
+      "summary": "Crispy fried dough snack flavored with coconut and nutmeg — Nigeria's most popular packaged snack."
+    },
+    {
+      "slug": "coconut-rice-nigeria-nigeria",
+      "name": "Coconut Rice (Nigeria)",
+      "summary": "Rice cooked in coconut milk and tomatoes — a southwestern Nigerian coastal variation."
+    },
+    {
+      "slug": "dambou-nigeria",
+      "name": "Dambou",
+      "summary": "Nigerien Moringa Couscous. A nutritional powerhouse of the Sahel region, prized for its use of iron-rich moringa leaves."
+    },
+    {
+      "slug": "ebiripo-nigeria",
+      "name": "Ebiripo",
+      "summary": "Cocoyam porridge with palm oil, smoked fish, and ekpang — an Efik and Ibibio heritage dish."
+    },
+    {
+      "slug": "efo-riro-nigeria",
+      "name": "Efo Riro",
+      "summary": "Rich Yoruba-style spinach stew cooked with assorted meats, stockfish, and locust beans in a pepper and palm oil base."
+    },
+    {
+      "slug": "egbo-nigeria",
+      "name": "Egbo",
+      "summary": "Hominy corn (dried maize kernel) in a light tomato and palm oil broth — an Edo celebration soup."
+    },
+    {
+      "slug": "egusi-fried-rice-nigeria",
+      "name": "Egusi Fried Rice",
+      "summary": "Ground melon seeds fried with rice, vegetables, and seafood — a modern Lagos fusion creation."
+    },
+    {
+      "slug": "egusi-pepper-soup-nigeria",
+      "name": "Egusi Pepper Soup",
+      "summary": "Ground melon seeds in a pepper soup broth — a hybrid that blends two iconic Nigerian soup traditions."
+    },
+    {
+      "slug": "egusi-ramen-fusion",
+      "name": "Egusi Ramen",
+      "summary": "Egusi Ramen fuses West African egusi soup with Japanese ramen — a nutty, herbal broth with chewy noodles and leafy greens. The egusi paste thickens the broth into a creamy, earthy base, while miso adds umami depth. Topped with soft-boiled egg and scallions, it’s a bold, warming bowl. This recipe celebrates the global love for bold soups — where continents meet in a single spoonful."
+    },
+    {
+      "slug": "egusi-soup-nigeria",
+      "name": "Egusi Soup",
+      "summary": "Egusi soup is a hearty West African stew thickened with ground melon seeds. Rich in flavor and often served with pounded yam or fufu, it's a staple in Nigerian households. Leafy greens like bitterleaf or spinach give it depth, while palm oil adds its signature color."
+    },
+    {
+      "slug": "ewa-agoyin-nigeria",
+      "name": "Ewa Agoyin",
+      "summary": "Boiled brown beans mashed and topped with fiery Agoyin pepper sauce — Lagos's most beloved street breakfast."
+    },
+    {
+      "slug": "ewedu-soup-nigeria",
+      "name": "Ewedu Soup",
+      "summary": "Jute leaf soup blended to a draw consistency — the Yoruba's essential green partner to gbegiri."
+    },
+    {
+      "slug": "fura-da-nono-nigeria-niger",
+      "name": "Fura da Nono",
+      "summary": "Cooling probiotic breakfast."
+    },
+    {
+      "slug": "garri-nigeria",
+      "name": "Garri",
+      "summary": "Fermented roasted cassava granules eaten as eba or as a cold drink with milk and sugar."
+    },
+    {
+      "slug": "gbegiri-nigeria",
+      "name": "Gbegiri",
+      "summary": "Black-eyed pea purée — Yoruba's silky golden soup eaten with ewedu in the iconic abula combination."
+    },
+    {
+      "slug": "groundnut-cake-kulikuli-nigeria",
+      "name": "Groundnut Cake (Kulikuli)",
+      "summary": "Pressed, fried peanut cakes — crunchy, protein-rich street snack eaten with kunu or fura da nono."
+    },
+    {
+      "slug": "groundnut-soup-nigeria",
+      "name": "Groundnut Soup",
+      "summary": "Creamy peanut-based soup with tender meat and aromatic spices — a northern Nigerian staple."
+    },
+    {
+      "slug": "isiewu-nigeria",
+      "name": "Isiewu",
+      "summary": "Spiced goat head in ugba and utazi — an Igbo delicacy that rivals nkwobi in pub culture."
+    },
+    {
+      "slug": "jollof-arancini-fusion",
+      "name": "Jollof Arancini",
+      "summary": "A bold fusion of Nigerian Jollof rice and Italian arancini — crispy fried rice balls with a spicy tomato-pepper filling. This dish bridges Lagos and Sicily, turning leftover Jollof into golden, crunchy bites. Stuffed with mozzarella and a swirl of berbere paste, it’s street food elevated. A viral sensation in Afro-Italian kitchens, it’s perfect for parties and food festivals. This recipe celebrates culinary remixing — where tradition meets innovation."
+    },
+    {
+      "slug": "jollof-rice-nigeria",
+      "name": "Jollof Rice",
+      "summary": "Jollof Rice is one of West Africa’s most beloved dishes, often served at parties and festive occasions. Each country has its own version, but Nigerian and Ghanaian jollof are the most famous. Known for its smoky flavor and bright red color from tomatoes and peppers, it symbolizes unity and celebration."
+    },
+    {
+      "slug": "kilishi-spiced-jerky",
+      "name": "Kilishi (Spiced Jerky)",
+      "summary": "Thinly sliced beef in spicy peanut paste, sun-dried. Northern Nigerian protein snack."
+    },
+    {
+      "slug": "koko-porridge-nigeria-nigeria",
+      "name": "Koko Porridge (Nigeria)",
+      "summary": "Thick palm oil enriched corn porridge — Yoruba's savory morning version of ogi."
+    },
+    {
+      "slug": "kpomo-stew-nigeria",
+      "name": "Kpomo Stew",
+      "summary": "Cow skin cooked until gelatinous in tomato stew — a beloved Nigerian street-food delicacy."
+    },
+    {
+      "slug": "kunu-aya-nigeria",
+      "name": "Kunu Aya",
+      "summary": "Creamy, naturally sweet tiger nut milk blended with dates and coconut - a nutritious Nigerian dairy-free beverage."
+    },
+    {
+      "slug": "kunu-zaki-nigeria",
+      "name": "Kunu Zaki",
+      "summary": "Spiced fermented millet drink with ginger, pepper, and clove — the Hausa's refreshing cool drink."
+    },
+    {
+      "slug": "masa-nigeria",
+      "name": "Masa",
+      "summary": "Fermented rice cakes fried in special pan — northern Nigeria's breakfast bread."
+    },
+    {
+      "slug": "miyan-geda-groundnut-soup-nigeria-north",
+      "name": "Miyan Geda (Groundnut Soup)",
+      "summary": "Serve with tuwo."
+    },
+    {
+      "slug": "miyan-kubewa-nigeria",
+      "name": "Miyan Kubewa",
+      "summary": "Okra and dawadawa soup from the Hausa north — simpler, thinner, and earthier than Yoruba obe ila."
+    },
+    {
+      "slug": "miyan-kuka-baobab-soup-nigeria",
+      "name": "Miyan Kuka (Baobab Leaf Soup)",
+      "summary": "Earthy, velvety soup for tuwo."
+    },
+    {
+      "slug": "moi-moi-nigeria",
+      "name": "Moi Moi",
+      "summary": "Steamed savory bean pudding made from blended black-eyed peas with peppers, eggs, and corned beef - a protein-rich Nigerian lunch."
+    },
+    {
+      "slug": "moin-moin-nigeria",
+      "name": "Moin Moin",
+      "summary": "Steamed black-eyed pea pudding with eggs, fish, and peppers — a Nigerian classic for breakfast and parties."
+    },
+    {
+      "slug": "moi-moi-ng",
+      "name": "Moin Moin (Steamed Bean Pudding)",
+      "summary": "Steamed savory pudding made from blended beans."
+    },
+    {
+      "slug": "nkisi-nigeria",
+      "name": "Nkisi",
+      "summary": "Slow-boiled beef head in spiced palm oil — a communal pot feast for Igbo festivals."
+    },
+    {
+      "slug": "nkwobi-nigeria",
+      "name": "Nkwobi",
+      "summary": "Spicy Igbo cow foot in palm-oil sauce served in a traditional wooden bowl."
+    },
+    {
+      "slug": "obe-ata-nigeria",
+      "name": "Obe Ata",
+      "summary": "Nigerian stewed tomato and pepper sauce — the universal Yoruba mother sauce."
+    },
+    {
+      "slug": "obe-iru-nigeria",
+      "name": "Obe Iru",
+      "summary": "Locust bean soup — a pungent, deeply umami Yoruba soup built around fermented locust beans."
+    },
+    {
+      "slug": "ofada-rice-ng",
+      "name": "Ofada Rice with Ayamase Sauce",
+      "summary": "Unpolished rice with spicy green pepper sauce."
+    },
+    {
+      "slug": "ofada-stew-ayamase-green",
+      "name": "Ofada Stew",
+      "summary": "Nigerian green pepper stew served with local ofada rice — a beloved Yoruba celebration dish."
+    },
+    {
+      "slug": "ofe-nsala-white-soup-nigeria",
+      "name": "Ofe Nsala (White Soup)",
+      "summary": "Light, peppery fish soup."
+    },
+    {
+      "slug": "ofe-oha-leaf-soup-nigeria",
+      "name": "Ofe Oha (Oha Leaf Soup)",
+      "summary": "Silky aromatic soup, serve with fufu."
+    },
+    {
+      "slug": "ofe-onugbu-nigeria",
+      "name": "Ofe Onugbu",
+      "summary": "Bitter leaf soup — the Igbo's bold, slightly bitter palm oil soup with stockfish and dried meats."
+    },
+    {
+      "slug": "ogbono-soup-nigeria",
+      "name": "Ogbono Soup",
+      "summary": "Draw soup made from ground wild mango seeds — thick, mucilaginous, and deeply earthy."
+    },
+    {
+      "slug": "ogi-nigeria",
+      "name": "Ogi",
+      "summary": "Fermented Cereal Starch Porridge. A foundational fermented product in Nigeria, widely used as a primary weaning food for infants and a standard breakfast meal in rural areas."
+    },
+    {
+      "slug": "ogi-akamu-nigeria",
+      "name": "Ogi / Akamu",
+      "summary": "Fermented corn, millet, or sorghum porridge — Nigeria's universal baby food and morning comfort."
+    },
+    {
+      "slug": "ogiri-nigeria",
+      "name": "Ogiri",
+      "summary": "Fermented Castor Oil Seed Condiment. This is a cherished and indispensable traditional seasoning agent, especially within the Igbo ethnic group in Southeastern Nigeria. It is primarily produced at the cottage or family-village level usin…"
+    },
+    {
+      "slug": "oha-seed-sauce-nigeria",
+      "name": "Oha Seed Sauce",
+      "summary": "Palm kernel oil-based sauce with bitter seeds — an ancient Igbo ritual sauce for new yam festival."
+    },
+    {
+      "slug": "oha-soup-nigeria",
+      "name": "Oha Soup",
+      "summary": "Tender oha leaves simmered in cocoyam-thickened palm oil broth with meats and crayfish — an Igbo heritage dish."
+    },
+    {
+      "slug": "okpa-nigeria",
+      "name": "Okpa",
+      "summary": "Steamed Bambara groundnut pudding in banana leaves — Enugu's morning miracle food."
+    },
+    {
+      "slug": "okra-soup-nigeria",
+      "name": "Okra Soup",
+      "summary": "Yoruba okra soup — sliced okra with palm oil, locust bean, and assorted meats in a rich draw."
+    },
+    {
+      "slug": "owo-soup-nigeria",
+      "name": "Owo Soup",
+      "summary": "Palm oil-bathed egusi and crayfish broth — a signature Urhobo and Isoko soup eaten cold over white starch."
+    },
+    {
+      "slug": "peanut-butter-candy-nigeria",
+      "name": "Peanut Butter Candy",
+      "summary": "Sweet pressed groundnut brittle with honey and spice — northern Nigeria's confection sold at markets."
+    },
+    {
+      "slug": "pepe-soup-nigeria",
+      "name": "Pepe Soup",
+      "summary": "A fiery, aromatic pepper soup made with goat meat or fish, seasoned with a special spice blend."
+    },
+    {
+      "slug": "pepper-soup-nigeria",
+      "name": "Pepper Soup",
+      "summary": "Intensely aromatic and spicy broth loaded with goat meat and traditional pepper soup spices - the ultimate Nigerian comfort dinner."
+    },
+    {
+      "slug": "plantain-porridge-nigeria",
+      "name": "Plantain Porridge",
+      "summary": "Savory boiled unripe plantain with palm oil and vegetables — a nutritious Nigerian everyday pot."
+    },
+    {
+      "slug": "pounded-yam-nigeria",
+      "name": "Pounded Yam",
+      "summary": "Silky pounded yam — the Yoruba's prized swallow, richer and smoother than fufu."
+    },
+    {
+      "slug": "pounded-yam-ofe-nsala-nigeria",
+      "name": "Pounded Yam with Ofe Nsala",
+      "summary": "Smooth pounded yam served with Igbo Ofe Nsala white pepper catfish soup."
+    },
+    {
+      "slug": "puff-puff",
+      "name": "Puff-Puff",
+      "summary": "A beloved West African fried dough snack enjoyed at parties and street stalls. Sweet, fluffy, and comforting, Puff-Puff is a symbol of celebration."
+    },
+    {
+      "slug": "suya",
+      "name": "Suya",
+      "summary": "Smoky Nigerian street food featuring spiced beef skewers grilled over open flames and coated in ground peanut spice mix."
+    },
+    {
+      "slug": "suya-skewers-ng",
+      "name": "Suya Skewers",
+      "summary": "Spicy grilled meat skewers from Northern Nigeria, coated in peanut-spice rub."
+    },
+    {
+      "slug": "suya-spiced-noodles",
+      "name": "Suya Spiced Noodles",
+      "summary": "Suya Spiced Noodles blend Nigerian suya seasoning with Japanese ramen — chewy noodles tossed in a fiery, peanut-tinged sauce. Topped with grilled onions and a soft-boiled egg, it’s umami meets heat. A favorite among Afro-Asian food bloggers, it’s a quick weeknight meal with global flair. This recipe proves that flavor knows no borders — just bold ingredients and bold choices."
+    },
+    {
+      "slug": "tuwo-masara-nigeria",
+      "name": "Tuwo Masara",
+      "summary": "Nigerian Stiff Corn Porridge. The primary \"swallow\" staple of the Sahel region, essential for consuming traditional stews like miyan kuka."
+    },
+    {
+      "slug": "tuwo-shinkafa-miyan-taushe-nigeria",
+      "name": "Tuwo Shinkafa with Miyan Taushe",
+      "summary": "Hausa staple."
+    },
+    {
+      "slug": "ugba-nigeria",
+      "name": "Ugba",
+      "summary": "Fermented Oil Bean. A staple of the Igbo people in Nigeria, Ugba is consumed as a delicacy, appetizer, or flavoring agent. Because its production is primarily a home-based \"village art,\" the quality can vary, but it rema…"
+    },
+    {
+      "slug": "yam-and-egg-sauce-nigeria",
+      "name": "Yam and Egg Sauce",
+      "summary": "Boiled yam with fried egg in tomato sauce — the quintessential Nigerian Sunday morning."
+    },
+    {
+      "slug": "yam-porridge-asaro-nigeria",
+      "name": "Yam Porridge (Asaro)",
+      "summary": "Yoruba yam porridge — cubed yam cooked in spiced palm oil and pepper to a creamy, rich mash."
+    },
+    {
+      "slug": "yam-pottage",
+      "name": "Yam Pottage (Asaro)",
+      "summary": "Creamy yam porridge with palm oil and peppers. Nigerian comfort food."
+    },
+    {
+      "slug": "zobo-drink-nigeria",
+      "name": "Zobo Drink",
+      "summary": "Vibrant ruby-red hibiscus flower drink infused with ginger, cloves, and pineapple - Nigeria's most popular homemade beverage."
+    }
+  ],
+  "Zimbabwe": [
+    {
+      "slug": "chimodzi-zimbabwe",
+      "name": "Chimodzi",
+      "summary": "A thick porridge made from millet flour, serving as a staple carbohydrate similar to sadza but with a distinct taste."
+    },
+    {
+      "slug": "chimukuyu-zimbabwe",
+      "name": "Chimukuyu",
+      "summary": "Traditional Zimbabwean air-dried meat, similar to biltong but often simpler in its seasoning."
+    },
+    {
+      "slug": "derere-zimbabwe",
+      "name": "Derere",
+      "summary": "A simple relish made from okra, known for its slippery (slimy) texture, often cooked with tomato and onion."
+    },
+    {
+      "slug": "dovi-zimbabwe-peanut-stew",
+      "name": "Dovi",
+      "summary": "Zimbabwean peanut butter stew with chicken and greens — hearty, creamy, and deeply satisfying."
+    },
+    {
+      "slug": "guru-nemunyemba-zimbabwe",
+      "name": "Guru neMunyemba",
+      "summary": "A rich, traditional stew of beef tripe (guru) cooked with beans (munyemba), a popular and savory delicacy."
+    },
+    {
+      "slug": "hodzeko-zimbabwe",
+      "name": "Hodzeko",
+      "summary": "A traditional dish made from chanterelle mushrooms, often stewed with onions, tomatoes, and peanut butter."
+    },
+    {
+      "slug": "kapenta-ne-sadza-zimbabwe",
+      "name": "Kapenta ne Sadza",
+      "summary": "Dried kapenta fish cooked in tomato sauce and served with sadza."
+    },
+    {
+      "slug": "kapenta-nemuriwo-zimbabwe",
+      "name": "Kapenta neMuriwo",
+      "summary": "A relish combining dried Tanganyika sardines (similar to kapenta) with leafy greens, cooked in a tomato and onion sauce."
+    },
+    {
+      "slug": "madora-zimbabwe-mopane-worms",
+      "name": "Madora",
+      "summary": "Fried mopane worms — Zimbabwe's protein-rich indigenous snack, crunchy and savory."
+    },
+    {
+      "slug": "maheu-zimbabwe",
+      "name": "Maheu",
+      "summary": "Zimbabwean creamy fermented maize drink - thick, tangy, and naturally sweet."
+    },
+    {
+      "slug": "mazondo-zimbabwe",
+      "name": "Mazondo",
+      "summary": "A rich, gelatinous stew made from slow-cooked beef or pork trotters (feet and heels)."
+    },
+    {
+      "slug": "mhandire-zimbabwe",
+      "name": "Mhandire",
+      "summary": "A simple dish of roasted and ground peanuts, often mixed with roasted maize kernels."
+    },
+    {
+      "slug": "muboora-zimbabwe",
+      "name": "Muboora",
+      "summary": "A simple relish of cooked pumpkin leaves, often prepared with just tomato, onion, and salt."
+    },
+    {
+      "slug": "mupunga-unedovi-zimbabwe",
+      "name": "Mupunga unedovi",
+      "summary": "Flavorful rice cooked with peanut butter, a simple yet delicious and nutritious Zimbabwean side dish."
+    },
+    {
+      "slug": "muriwo-une-dovi-zimbabwe",
+      "name": "Muriwo une Dovi",
+      "summary": "Beloved peanut greens."
+    },
+    {
+      "slug": "mutakura-zimbabwe",
+      "name": "Mutakura",
+      "summary": "A wholesome, slow-cooked mix of maize kernels, bambara nuts, peanuts, and cowpeas."
+    },
+    {
+      "slug": "mutsine-zimbabwe",
+      "name": "Mutsine",
+      "summary": "A relish made from a type of wild spinach or blackjack leaves, known for its slightly bitter but pleasant taste."
+    },
+    {
+      "slug": "nhedzi-zimbabwe",
+      "name": "Nhedzi",
+      "summary": "A type of large, meaty wild mushroom, often a species of Termitomyces, stewed as a savory relish."
+    },
+    {
+      "slug": "nhopi-zimbabwe",
+      "name": "Nhopi",
+      "summary": "A thick, savory porridge made from mashed pumpkin, maize meal, and sometimes peanut butter."
+    },
+    {
+      "slug": "nthochi-bread-zimbabwe",
+      "name": "Nthochi Bread",
+      "summary": "A sweet, moist banana bread, a very popular baked treat across Zimbabwe, similar to the Malawian version."
+    },
+    {
+      "slug": "paida-zimbabwe",
+      "name": "Paida",
+      "summary": "A traditional dish made from pumpkin leaves cooked in a savory peanut butter sauce."
+    },
+    {
+      "slug": "sadza-zimbabwe",
+      "name": "Sadza",
+      "summary": "Zimbabwe's staple food, a thick maize porridge eaten with relishes, stews, and vegetables."
+    },
+    {
+      "slug": "sadza-ne-nyama-zimbabwe",
+      "name": "Sadza ne Nyama",
+      "summary": "Weeknight favorite."
+    },
+    {
+      "slug": "umxhanxa-zimbabwe",
+      "name": "Umxhanxa",
+      "summary": "Zimbabwean Pumpkin & Corn Dish. A traditional harvest dish, Umxhanxa utilizes two of Zimbabwe's most important seasonal crops to create a filling and nutritious meal."
+    },
+    {
+      "slug": "zvinyenze-zimbabwe",
+      "name": "Zvinyenze",
+      "summary": "Edible cicadas, a seasonal delicacy, typically roasted or fried and eaten as a crunchy, protein-rich snack."
+    }
+  ],
+  "Gabon": [
+    {
+      "slug": "atanga-et-manioc-gabon",
+      "name": "Atanga et Manioc",
+      "summary": "Safou plum with cassava."
+    },
+    {
+      "slug": "bananes-au-four-gabon",
+      "name": "Bananes au Four",
+      "summary": "Oven-baked or fire-roasted plantains with spiced oil or palm butter."
+    },
+    {
+      "slug": "bissap-gabon",
+      "name": "Bissap",
+      "summary": "Hibiscus flower drink."
+    },
+    {
+      "slug": "boisson-gingembre-gabon",
+      "name": "Boisson Gingembre",
+      "summary": "Spicy ginger drink."
+    },
+    {
+      "slug": "bush-meat-stew-gabon",
+      "name": "Bush Meat Stew",
+      "summary": "Wild game meat stew with vegetables, palm oil, and forest spices."
+    },
+    {
+      "slug": "feuilles-de-manioc-gabon-gabon",
+      "name": "Feuilles de Manioc Gabon",
+      "summary": "Pounded cassava-leaf stew."
+    },
+    {
+      "slug": "flan-de-coco-gabon",
+      "name": "Flan de Coco",
+      "summary": "Coconut flan — a French-influenced dessert beloved in Gabonese urban cuisine."
+    },
+    {
+      "slug": "fumbwa-gabonese-gabon",
+      "name": "Fumbwa Gabonese Style",
+      "summary": "Wild spinach cooked Gabonese-style with palm oil and smoked fish."
+    },
+    {
+      "slug": "nyembwe-chicken-gabon",
+      "name": "Nyembwe Chicken",
+      "summary": "Gabon’s national dish."
+    },
+    {
+      "slug": "nyembwe-gabonais-palm-chicken",
+      "name": "Nyembwe Gabonais",
+      "summary": "Gabon's national chicken in palm nut sauce."
+    },
+    {
+      "slug": "odika-sauce-gabon",
+      "name": "Odika Sauce",
+      "summary": "Wild-mango-seed sauce."
+    },
+    {
+      "slug": "plantain-fritters-gabon",
+      "name": "Plantain Fritters",
+      "summary": "Ripe plantains fried in palm or vegetable oil until caramelised and golden."
+    },
+    {
+      "slug": "poisson-a-l-etouffee-gabon",
+      "name": "Poisson a l Etouffee",
+      "summary": "Fish smothered with leaves, pepper and spices."
+    },
+    {
+      "slug": "poisson-salé-aux-bananes-gabon",
+      "name": "Poisson Salé aux Bananes",
+      "summary": "Salted fish with plantains."
+    }
+  ]
+}

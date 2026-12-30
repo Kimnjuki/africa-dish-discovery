@@ -1,0 +1,194 @@
+{
+  "recipes": [
+    {
+      "slug": "likhobe-lesotho",
+      "name": "Likhobe",
+      "country": "Lesotho",
+      "image_url": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80&sig=124"
+    },
+    {
+      "slug": "nshima-kapenta-zambia-zimbabwe",
+      "name": "Nshima with Kapenta",
+      "country": "Zambia",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Traditional_Foods_in_Zambia_68.jpg/1280px-Traditional_Foods_in_Zambia_68.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "nshima-ne-ndiwo-zambia",
+      "name": "Nshima ne Ndiwo",
+      "country": "Zambia",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Nshima_and_Fish_traditionally_prepared.jpg/1280px-Nshima_and_Fish_traditionally_prepared.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "nshima-zambia",
+      "name": "Nshima",
+      "country": "Zambia",
+      "image_url": "https://images.unsplash.com/photo-1536304929831-ee1ca9d44906?w=800&q=80&auto=format&fit=crop"
+    },
+    {
+      "slug": "nsima-malawi",
+      "name": "Nsima",
+      "country": "Malawi",
+      "image_url": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=800&q=80&auto=format&fit=crop"
+    },
+    {
+      "slug": "nsima-ndiwo-malawi",
+      "name": "Nsima with Ndiwo",
+      "country": "Malawi",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Nsima_being_cooked.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    },
+    {
+      "slug": "samp-and-beans-zambia",
+      "name": "Samp and Beans",
+      "country": "Zambia",
+      "image_url": "https://images.unsplash.com/photo-1606787366850-de6330128bfc?w=800&q=80&auto=format"
+    },
+    {
+      "slug": "stampmielies-met-vleis-south-africa",
+      "name": "Stampmielies met Vleis",
+      "country": "South Africa",
+      "image_url": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80&sig=27"
+    },
+    {
+      "slug": "thobwa-malawi",
+      "name": "Thobwa",
+      "country": "Malawi",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Nsima_-_on_a_plate_-_Malawi_-_Jan_2018_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    },
+    {
+      "slug": "umngqusho-samp-beans-south-africa",
+      "name": "Umngqusho (Samp & Beans)",
+      "country": "South Africa",
+      "image_url": "https://live.staticflickr.com/65535/51758668713_db1e2ff3aa_b.jpg"
+    }
+  ],
+  "local": [
+    {
+      "file": "tmp/repair-candidates/Nsima_plate.jpg",
+      "bytes": 226007,
+      "sha": "3db2c2dd58b5e5a6faeb5d95dfa2b479e507d8a04d23c5f240484ee6940d2637"
+    },
+    {
+      "file": "tmp/repair-candidates/Nsima_on_plate.jpg",
+      "bytes": 59581,
+      "sha": "3a7ae5854f1e7ed33e6467baf4a15d88d114e2dc5704d0e5011f808c05dfef1d"
+    },
+    {
+      "file": "tmp/repair-candidates/Cooked_Nsima.jpg",
+      "bytes": 83391,
+      "sha": "c336232270a48b2368c37531dfdc83b838b4cd8981ce2df9c4dd4e7648cf0d0d"
+    },
+    {
+      "file": "tmp/repair-candidates/Nsima_relishes.jpg",
+      "bytes": 140453,
+      "sha": "22cef44c4b1d73b34cf43b2d64f7532630c8b811910768305b8e10f85607790b"
+    },
+    {
+      "file": "tmp/repair-candidates/Nsima_chambo.jpg",
+      "bytes": 376768,
+      "sha": "d8b05b7e16558fb1658b8ac857ebd1d942ee73712b0fbe9e4e0632a0612cda49"
+    },
+    {
+      "file": "tmp/repair-candidates/Umngqusho.jpg",
+      "bytes": 275832,
+      "sha": "c7cfda8eb75932b0d3a6efc83c6c6fdc041d5a73be44a247e1daf92f4b5bdc5a"
+    }
+  ],
+  "remote": [
+    {
+      "slug": "likhobe-lesotho",
+      "name": "Likhobe",
+      "country": "Lesotho",
+      "image_url": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80&sig=124",
+      "bytes": 117656,
+      "sha": "9a39983c3ff16a7f4d6f5cf8e5b16dc9d452078bd647c9d3445ed6bc5ae5c7da",
+      "http": 200
+    },
+    {
+      "slug": "nshima-kapenta-zambia-zimbabwe",
+      "name": "Nshima with Kapenta",
+      "country": "Zambia",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Traditional_Foods_in_Zambia_68.jpg/1280px-Traditional_Foods_in_Zambia_68.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "bytes": 152188,
+      "sha": "b62c6c23d880c61f0b9c904cd1d122e96d1a9058dcfdceab6548bae4fdfddd00",
+      "http": 200
+    },
+    {
+      "slug": "nshima-ne-ndiwo-zambia",
+      "name": "Nshima ne Ndiwo",
+      "country": "Zambia",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Nshima_and_Fish_traditionally_prepared.jpg/1280px-Nshima_and_Fish_traditionally_prepared.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "bytes": 251618,
+      "sha": "99a9c63dd2a4f16fa6615c5bb970fa7b13f2623dd241e622943753e437b8c89a",
+      "http": 200
+    },
+    {
+      "slug": "nshima-zambia",
+      "name": "Nshima",
+      "country": "Zambia",
+      "image_url": "https://images.unsplash.com/photo-1536304929831-ee1ca9d44906?w=800&q=80&auto=format&fit=crop",
+      "bytes": 77122,
+      "sha": "260fc015632099e9225b601295a518f38d61647e0758cfd6869e754bd12649b8",
+      "http": 200
+    },
+    {
+      "slug": "nsima-malawi",
+      "name": "Nsima",
+      "country": "Malawi",
+      "image_url": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=800&q=80&auto=format&fit=crop",
+      "bytes": 61300,
+      "sha": "a3894ab06cae303c171cd7336a91a75d4337ede376eed6636bb9dbc20e162048",
+      "http": 200
+    },
+    {
+      "slug": "nsima-ndiwo-malawi",
+      "name": "Nsima with Ndiwo",
+      "country": "Malawi",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Nsima_being_cooked.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "bytes": 88601,
+      "sha": "f3577f641db7dcec0c36b2d0e1f3b742ebeeb606baa748bac7f8536e3a6e0ca5",
+      "http": 200
+    },
+    {
+      "slug": "samp-and-beans-zambia",
+      "name": "Samp and Beans",
+      "country": "Zambia",
+      "image_url": "https://images.unsplash.com/photo-1606787366850-de6330128bfc?w=800&q=80&auto=format",
+      "bytes": 152562,
+      "sha": "7cedde615e1e35498ad13562fad820a8e4a0bf68ef30ed5443f9c30a5b16f929",
+      "http": 200
+    },
+    {
+      "slug": "stampmielies-met-vleis-south-africa",
+      "name": "Stampmielies met Vleis",
+      "country": "South Africa",
+      "image_url": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80&sig=27",
+      "bytes": 48996,
+      "sha": "70540820f5b14311a2161d05882032546e33bd410e1f3b44115c6fc59be77113",
+      "http": 200
+    },
+    {
+      "slug": "thobwa-malawi",
+      "name": "Thobwa",
+      "country": "Malawi",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Nsima_-_on_a_plate_-_Malawi_-_Jan_2018_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "bytes": 59581,
+      "sha": "3a7ae5854f1e7ed33e6467baf4a15d88d114e2dc5704d0e5011f808c05dfef1d",
+      "http": 200
+    },
+    {
+      "slug": "umngqusho-samp-beans-south-africa",
+      "name": "Umngqusho (Samp & Beans)",
+      "country": "South Africa",
+      "image_url": "https://live.staticflickr.com/65535/51758668713_db1e2ff3aa_b.jpg",
+      "bytes": 151706,
+      "sha": "328205882f74a62722b496405022c1c1679c505957c20f3f31d7d125ec42482c",
+      "http": 200
+    }
+  ],
+  "collisions": [
+    {
+      "file": "tmp/repair-candidates/Nsima_on_plate.jpg",
+      "slug": "thobwa-malawi"
+    }
+  ]
+}

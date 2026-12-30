@@ -28,6 +28,12 @@ jobs:
       - run: npm run test:schema
 
       - run: npm run build
+      - run: npm run seo:audit:strict
+
+      - name: Build Docker image
+        run: docker build --build-arg LQ_GIT_SHA=${{ github.sha }} --tag ladhaquest-ci .
+      - name: Validate Nginx configuration
+        run: docker run --rm ladhaquest-ci nginx -t
 
 # ── Lighthouse CI (optional, workflow_dispatch only) ─────────────────────────
 # Full performance budgets (170 KB gzip JS, LCP 2.5 s, INP 200 ms, CLS 0.1)

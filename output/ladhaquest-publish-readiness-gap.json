@@ -1,0 +1,705 @@
+{
+  "flagshipReadiness": [
+    {
+      "id": "62f44824-36c5-47bc-9a94-b0f6c75c7ee3",
+      "slug": "abacha-african-salad-nigeria",
+      "name": "Abacha (African Salad)",
+      "status": "published",
+      "noindex": false,
+      "content_rights_status": "legacy_unreviewed",
+      "country": "Nigeria",
+      "is_african": true,
+      "blockers": []
+    },
+    {
+      "id": "b1d286d3-477a-445d-aa30-8740cb2f9e32",
+      "slug": "abacha-ng",
+      "name": "Abacha (African Salad)",
+      "status": "published",
+      "noindex": false,
+      "content_rights_status": "legacy_unreviewed",
+      "country": "Nigeria",
+      "is_african": true,
+      "blockers": []
+    },
+    {
+      "id": "14a92e1d-707b-45d7-9fa1-b0799ad377d8",
+      "slug": "bobotie",
+      "name": "Bobotie",
+      "status": "draft",
+      "noindex": true,
+      "content_rights_status": "legacy_unreviewed",
+      "country": "South Africa",
+      "is_african": false,
+      "blockers": [
+        "non_african_pending_d1"
+      ]
+    },
+    {
+      "id": "4c34ad99-5377-446c-998e-0b978844361e",
+      "slug": "bobotie-south-africa",
+      "name": "Bobotie",
+      "status": "draft",
+      "noindex": false,
+      "content_rights_status": "legacy_unreviewed",
+      "country": "South Africa",
+      "is_african": true,
+      "blockers": []
+    },
+    {
+      "id": "6ae4ffba-b34e-4a09-b6e3-6d766ea890ac",
+      "slug": "cachupa",
+      "name": "Cachupa",
+      "status": "published",
+      "noindex": false,
+      "content_rights_status": "legacy_unreviewed",
+      "country": "Cape Verde",
+      "is_african": true,
+      "blockers": []
+    },
+    {
+      "id": "2365b7de-ea36-4fff-a555-20cda7b5d9a4",
+      "slug": "cachupa-cape-verde",
+      "name": "Cachupa",
+      "status": "published",
+      "noindex": false,
+      "content_rights_status": "legacy_unreviewed",
+      "country": "Cape Verde",
+      "is_african": true,
+      "blockers": []
+    },
+    {
+      "id": "1f3da0f1-c5cf-4b4c-8379-efdce45fd2a3",
+      "slug": "egusi-soup-ng",
+      "name": "Egusi Soup",
+      "status": "published",
+      "noindex": false,
+      "content_rights_status": "legacy_unreviewed",
+      "country": "Nigeria",
+      "is_african": true,
+      "blockers": []
+    },
+    {
+      "id": "80c741a2-c386-48c8-b0ce-35411e2e383e",
+      "slug": "egusi-soup-nigeria",
+      "name": "Egusi Soup",
+      "status": "published",
+      "noindex": false,
+      "content_rights_status": "legacy_unreviewed",
+      "country": "Nigeria",
+      "is_african": true,
+      "blockers": []
+    },
+    {
+      "id": "bb427d51-44ac-4fb2-a63e-9006fb865997",
+      "slug": "ethiopian-injera",
+      "name": "Ethiopian Injera",
+      "status": "draft",
+      "noindex": true,
+      "content_rights_status": "legacy_unreviewed",
+      "country": "Ethiopia",
+      "is_african": false,
+      "blockers": [
+        "ingredients_not_normalised",
+        "non_african_pending_d1"
+      ]
+    },
+    {
+      "id": "5e14a61a-3104-44c4-8277-dc957c7a351d",
+      "slug": "injera",
+      "name": "Injera",
+      "status": "draft",
+      "noindex": true,
+      "content_rights_status": "legacy_unreviewed",
+      "country": "Ethiopia",
+      "is_african": false,
+      "blockers": [
+        "non_african_pending_d1"
+      ]
+    },
+    {
+      "id": "e953d61b-11d9-4592-b3cd-ce63c0c8d5b4",
+      "slug": "injera-et",
+      "name": "Injera (Sourdough Flatbread)",
+      "status": "draft",
+      "noindex": false,
+      "content_rights_status": "legacy_unreviewed",
+      "country": "Ethiopia",
+      "is_african": true,
+      "blockers": []
+    },
+    {
+      "id": "37b75a6d-b93e-4936-9ec8-38263c78b506",
+      "slug": "jollof-rice",
+      "name": "Jollof Rice",
+      "status": "published",
+      "noindex": false,
+      "content_rights_status": "legacy_unreviewed",
+      "country": "Nigeria",
+      "is_african": true,
+      "blockers": []
+    },
+    {
+      "id": "21f076c7-a5de-495b-9ba8-b0980be13aa0",
+      "slug": "jollof-rice-ng",
+      "name": "Jollof Rice",
+      "status": "published",
+      "noindex": false,
+      "content_rights_status": "legacy_unreviewed",
+      "country": "Nigeria",
+      "is_african": true,
+      "blockers": []
+    },
+    {
+      "id": "2def8dc6-c907-417e-a015-9e291e963cd3",
+      "slug": "jollof-rice-nigeria",
+      "name": "Jollof Rice",
+      "status": "published",
+      "noindex": false,
+      "content_rights_status": "legacy_unreviewed",
+      "country": "Nigeria",
+      "is_african": true,
+      "blockers": []
+    },
+    {
+      "id": "f11d0ddb-b36c-4e6b-9590-f5f4a3cf2693",
+      "slug": "nyama-choma",
+      "name": "Nyama Choma",
+      "status": "published",
+      "noindex": false,
+      "content_rights_status": "legacy_unreviewed",
+      "country": "Kenya",
+      "is_african": true,
+      "blockers": []
+    },
+    {
+      "id": "7b712b25-2c81-4bac-baca-540045cbce9b",
+      "slug": "nyama-choma-kenya",
+      "name": "Nyama Choma",
+      "status": "published",
+      "noindex": false,
+      "content_rights_status": "legacy_unreviewed",
+      "country": "Kenya",
+      "is_african": true,
+      "blockers": []
+    },
+    {
+      "id": "c2b623fe-ebec-438f-a099-3ddccf6ec84d",
+      "slug": "suya",
+      "name": "Suya",
+      "status": "draft",
+      "noindex": true,
+      "content_rights_status": "legacy_unreviewed",
+      "country": "Nigeria",
+      "is_african": false,
+      "blockers": [
+        "non_african_pending_d1"
+      ]
+    },
+    {
+      "id": "841a62c4-3526-4941-bcf8-bad3bb1308b5",
+      "slug": "thieboudienne",
+      "name": "Thieboudienne",
+      "status": "draft",
+      "noindex": true,
+      "content_rights_status": "legacy_unreviewed",
+      "country": "Senegal",
+      "is_african": false,
+      "blockers": [
+        "non_african_pending_d1"
+      ]
+    }
+  ],
+  "oddCountryRecipes": [
+    {
+      "id": "6af921e4-0b9e-4b26-b2e1-f4e92dd7bf4c",
+      "slug": "stuffed-grape-leaves-sy",
+      "name": "Stuffed Grape Leaves (Yalanji)",
+      "country": "SY",
+      "status": "published",
+      "noindex": false,
+      "is_african": true
+    },
+    {
+      "id": "409caa4e-3879-43cd-b957-720e8989816b",
+      "slug": "egusi-ramen-fusion",
+      "name": "Egusi Ramen",
+      "country": "Nigeria/Japan",
+      "status": "published",
+      "noindex": false,
+      "is_african": true
+    },
+    {
+      "id": "31106bec-0fbf-40a0-93a7-01d8eab829a1",
+      "slug": "suya-spiced-noodles",
+      "name": "Suya Spiced Noodles",
+      "country": "Nigeria/Japan",
+      "status": "published",
+      "noindex": false,
+      "is_african": true
+    }
+  ],
+  "thinDrafts": 75,
+  "thinReady": 69,
+  "thinReadySlugs": [
+    {
+      "slug": "koulikouli-tchadien-chad",
+      "name": "Koulikouli Tchadien",
+      "country": "Chad",
+      "noindex": false
+    },
+    {
+      "slug": "jarret-de-boeuf-chad",
+      "name": "Jarret de Boeuf",
+      "country": "Chad",
+      "noindex": false
+    },
+    {
+      "slug": "banana-stew-urukoma-rwanda",
+      "name": "Banana Stew / Urukoma",
+      "country": "Rwanda",
+      "noindex": false
+    },
+    {
+      "slug": "basbaas-cagaar-djibouti",
+      "name": "Basbaas Cagaar",
+      "country": "Djibouti",
+      "noindex": false
+    },
+    {
+      "slug": "hilbet-eritrea",
+      "name": "Hilbet",
+      "country": "Eritrea",
+      "noindex": false
+    },
+    {
+      "slug": "isombe-rwanda-drc",
+      "name": "Isombe",
+      "country": "Rwanda",
+      "noindex": false
+    },
+    {
+      "slug": "grilled-fish-djibouti",
+      "name": "Grilled Yemeni-Style Fish",
+      "country": "Djibouti",
+      "noindex": false
+    },
+    {
+      "slug": "kanya-chad",
+      "name": "Kanya",
+      "country": "Chad",
+      "noindex": false
+    },
+    {
+      "slug": "cambuulo-iyo-subag-somalia",
+      "name": "Cambuulo iyo Subag",
+      "country": "Somalia",
+      "noindex": false
+    },
+    {
+      "slug": "maraq-djibouti",
+      "name": "Maraq",
+      "country": "Djibouti",
+      "noindex": false
+    },
+    {
+      "slug": "maraq-fahfah-somalia-coast",
+      "name": "Maraq Fahfah",
+      "country": "Somalia",
+      "noindex": false
+    },
+    {
+      "slug": "muqmad-somalia",
+      "name": "Muqmad",
+      "country": "Somalia",
+      "noindex": false
+    },
+    {
+      "slug": "wal-wal-south-sudan",
+      "name": "Wal Wal",
+      "country": "South Sudan",
+      "noindex": false
+    },
+    {
+      "slug": "asida-ya-durra-south-sudan",
+      "name": "Asida ya Durra",
+      "country": "South Sudan",
+      "noindex": false
+    },
+    {
+      "slug": "baasto-somalia",
+      "name": "Baasto",
+      "country": "Somalia",
+      "noindex": false
+    },
+    {
+      "slug": "bariis-iskukaris-somalia",
+      "name": "Bariis Iskukaris",
+      "country": "Somalia",
+      "noindex": false
+    },
+    {
+      "slug": "umutsima-rwanda",
+      "name": "Umutsima",
+      "country": "Rwanda",
+      "noindex": false
+    },
+    {
+      "slug": "lahoh-djibouti",
+      "name": "Lahoh",
+      "country": "Djibouti",
+      "noindex": false
+    },
+    {
+      "slug": "sabaayad-somalia",
+      "name": "Sabaayad",
+      "country": "Somalia",
+      "noindex": false
+    },
+    {
+      "slug": "saka-saka-drc",
+      "name": "Saka-Saka",
+      "country": "Democratic Republic of the Congo",
+      "noindex": false
+    },
+    {
+      "slug": "bouillie-chad",
+      "name": "Bouillie",
+      "country": "Chad",
+      "noindex": false
+    },
+    {
+      "slug": "ntaba-drc",
+      "name": "Ntaba",
+      "country": "Democratic Republic of the Congo",
+      "noindex": false
+    },
+    {
+      "slug": "akabenz-rwanda",
+      "name": "Akabenz",
+      "country": "Rwanda",
+      "noindex": false
+    },
+    {
+      "slug": "umutsima-wa-ibigori-burundi",
+      "name": "Umutsima wa Ibigori",
+      "country": "Burundi",
+      "noindex": false
+    },
+    {
+      "slug": "liboke-ya-makemba-drc",
+      "name": "Liboke ya Makemba",
+      "country": "Democratic Republic of the Congo",
+      "noindex": false
+    },
+    {
+      "slug": "ful-medames-eritrea",
+      "name": "Ful Medames",
+      "country": "Eritrea",
+      "noindex": false
+    },
+    {
+      "slug": "cambuulo-somalia",
+      "name": "Cambuulo",
+      "country": "Somalia",
+      "noindex": false
+    },
+    {
+      "slug": "lahoh-djiboutien-djibouti",
+      "name": "Lahoh Djiboutien",
+      "country": "Djibouti",
+      "noindex": false
+    },
+    {
+      "slug": "kwanga-drc",
+      "name": "Kwanga",
+      "country": "Democratic Republic of the Congo",
+      "noindex": false
+    },
+    {
+      "slug": "ibirayi-na-inyama-rwanda",
+      "name": "Ibirayi na Inyama",
+      "country": "Rwanda",
+      "noindex": false
+    },
+    {
+      "slug": "fried-plantains-central-africa",
+      "name": "Fried Plantains",
+      "country": "Democratic Republic of the Congo",
+      "noindex": false
+    },
+    {
+      "slug": "ugali-wa-muhogo-burundi",
+      "name": "Ugali wa Muhogo",
+      "country": "Burundi",
+      "noindex": false
+    },
+    {
+      "slug": "ibishyimbo-rwanda",
+      "name": "Ibishyimbo",
+      "country": "Rwanda",
+      "noindex": false
+    },
+    {
+      "slug": "ubugari-rwanda",
+      "name": "Ubugari",
+      "country": "Rwanda",
+      "noindex": false
+    },
+    {
+      "slug": "groundnut-stew-central-africa",
+      "name": "Groundnut Stew",
+      "country": "Democratic Republic of the Congo",
+      "noindex": false
+    },
+    {
+      "slug": "south-sudanese-okra-stew-south-sudan",
+      "name": "South Sudanese Okra Stew",
+      "country": "South Sudan",
+      "noindex": false
+    },
+    {
+      "slug": "ubunyobwa-burundi",
+      "name": "Ubunyobwa",
+      "country": "Burundi",
+      "noindex": false
+    },
+    {
+      "slug": "madesu-drc",
+      "name": "Madesu",
+      "country": "Democratic Republic of the Congo",
+      "noindex": false
+    },
+    {
+      "slug": "muufo-somalia",
+      "name": "Muufo",
+      "country": "Somalia",
+      "noindex": false
+    },
+    {
+      "slug": "ibiharage-burundi",
+      "name": "Ibiharage",
+      "country": "Burundi",
+      "noindex": false
+    },
+    {
+      "slug": "sufuf-eritrea",
+      "name": "Sufuf",
+      "country": "Eritrea",
+      "noindex": false
+    },
+    {
+      "slug": "soja-rwanda",
+      "name": "Soja",
+      "country": "Rwanda",
+      "noindex": false
+    },
+    {
+      "slug": "fufu-drc",
+      "name": "Fufu",
+      "country": "Democratic Republic of the Congo",
+      "noindex": false
+    },
+    {
+      "slug": "kajaik-south-sudan",
+      "name": "Kajaik",
+      "country": "South Sudan",
+      "noindex": false
+    },
+    {
+      "slug": "alicha-eritrea",
+      "name": "Alicha",
+      "country": "Eritrea",
+      "noindex": false
+    },
+    {
+      "slug": "asida-eritrea",
+      "name": "Asida",
+      "country": "Eritrea",
+      "noindex": false
+    },
+    {
+      "slug": "banana-stew-great-lakes",
+      "name": "Banana Stew",
+      "country": "Rwanda",
+      "noindex": false
+    },
+    {
+      "slug": "brochettes-de-mouton-chad",
+      "name": "Brochettes de Mouton",
+      "country": "Chad",
+      "noindex": false
+    },
+    {
+      "slug": "brochettes-de-poisson",
+      "name": "Brochettes de Poisson",
+      "country": "Rwanda",
+      "noindex": false
+    },
+    {
+      "slug": "hamli-eritrea",
+      "name": "Hamli",
+      "country": "Eritrea",
+      "noindex": false
+    },
+    {
+      "slug": "hilib-ari-somalia",
+      "name": "Hilib Ari",
+      "country": "Somalia",
+      "noindex": false
+    },
+    {
+      "slug": "igisafuliya-rwanda",
+      "name": "Igisafuliya",
+      "country": "Rwanda",
+      "noindex": false
+    },
+    {
+      "slug": "kop-south-sudan",
+      "name": "Kop",
+      "country": "South Sudan",
+      "noindex": false
+    },
+    {
+      "slug": "la-boule-chad",
+      "name": "La Boule",
+      "country": "Chad",
+      "noindex": false
+    },
+    {
+      "slug": "makayabu-drc",
+      "name": "Makayabu",
+      "country": "Democratic Republic of the Congo",
+      "noindex": false
+    },
+    {
+      "slug": "ngai-ngai-drc",
+      "name": "Ngai Ngai",
+      "country": "Democratic Republic of the Congo",
+      "noindex": false
+    },
+    {
+      "slug": "nyete-south-sudan",
+      "name": "Nyete",
+      "country": "South Sudan",
+      "noindex": false
+    },
+    {
+      "slug": "okra-soup-south-sudan",
+      "name": "Okra Soup",
+      "country": "South Sudan",
+      "noindex": false
+    },
+    {
+      "slug": "ouaddai-chad",
+      "name": "Ouaddai",
+      "country": "Chad",
+      "noindex": false
+    },
+    {
+      "slug": "peanut-sauce-with-rice",
+      "name": "Peanut Sauce with Rice",
+      "country": "Democratic Republic of the Congo",
+      "noindex": false
+    },
+    {
+      "slug": "plantain-stew-burundi",
+      "name": "Plantain Stew",
+      "country": "Burundi",
+      "noindex": false
+    },
+    {
+      "slug": "somali-bariis-iskukaris-somalia",
+      "name": "Somali Bariis Iskukaris",
+      "country": "Somalia",
+      "noindex": false
+    },
+    {
+      "slug": "somali-biryani-somalia",
+      "name": "Somali Biryani",
+      "country": "Somalia",
+      "noindex": false
+    },
+    {
+      "slug": "south-sudanese-eggplant-salad-with-peanut-butter-south-sudan",
+      "name": "South Sudanese Eggplant Salad with Peanut Butter",
+      "country": "South Sudan",
+      "noindex": false
+    },
+    {
+      "slug": "tihlo-eritrea",
+      "name": "Tihlo",
+      "country": "Eritrea",
+      "noindex": false
+    },
+    {
+      "slug": "tsebhi-derho-eritrea",
+      "name": "Tsebhi Derho",
+      "country": "Eritrea",
+      "noindex": false
+    },
+    {
+      "slug": "urwagwa-rwanda",
+      "name": "Urwagwa",
+      "country": "Rwanda",
+      "noindex": false
+    },
+    {
+      "slug": "xalwo-somalia",
+      "name": "Xalwo",
+      "country": "Somalia",
+      "noindex": false
+    },
+    {
+      "slug": "zigni-eritrea",
+      "name": "Zigni",
+      "country": "Eritrea",
+      "noindex": false
+    }
+  ],
+  "thinBlockedSample": [
+    {
+      "slug": "chadian-kissar",
+      "country": "Chad",
+      "blockers": [
+        "non_african_pending_d1"
+      ]
+    },
+    {
+      "slug": "moul-south-sudan",
+      "country": "South Sudan",
+      "blockers": [
+        "ingredients_not_normalised"
+      ]
+    },
+    {
+      "slug": "skoudehkaris-djibouti",
+      "country": "Djibouti",
+      "blockers": [
+        "missing_steps"
+      ]
+    },
+    {
+      "slug": "bitoke-democratic-republic-of-the-congo",
+      "country": "Democratic Republic of the Congo",
+      "blockers": [
+        "ingredients_not_normalised"
+      ]
+    },
+    {
+      "slug": "kanyanga-democratic-republic-of-the-congo",
+      "country": "Democratic Republic of the Congo",
+      "blockers": [
+        "ingredients_not_normalised"
+      ]
+    },
+    {
+      "slug": "palm-wine-central-africa",
+      "country": "Democratic Republic of the Congo",
+      "blockers": [
+        "ingredients_not_normalised"
+      ]
+    }
+  ],
+  "zeroBlockerAfricanDrafts": 260
+}

@@ -1,0 +1,156 @@
+[
+  {
+    "slug": "morogo-amaranth-greens-botswana-sa",
+    "name": "Morogo (Amaranth Greens)",
+    "country": "Botswana",
+    "summary": "Nutritious leafy side.",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Phaleche_%26_Phane.jpg/1280px-Phaleche_%26_Phane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+    "slug": "umutsima-wa-amasaka-burundi",
+    "name": "Umutsima wa Amasaka",
+    "country": "Burundi",
+    "summary": "Sorghum-cassava dumpling.",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/umutsima-wa-amasaka-burundi.jpg"
+  },
+  {
+    "slug": "pondu-saka-saka-drc-congo",
+    "name": "Pondu (Saka-Saka)",
+    "country": "Democratic Republic of the Congo",
+    "summary": "Leafy, nutty staple.",
+    "image_url": "https://live.staticflickr.com/65535/53118452105_63ed95bebb_b.jpg"
+  },
+  {
+    "slug": "saka-saka-drc",
+    "name": "Saka-Saka",
+    "country": "Democratic Republic of the Congo",
+    "summary": "Cassava leaf stew with palm oil, peanuts, and dried fish — a Congolese icon.",
+    "image_url": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=800&q=80&auto=format&fit=crop"
+  },
+  {
+    "slug": "moroho-oa-lesotho-lesotho",
+    "name": "Moroho oa Lesotho",
+    "country": "Lesotho",
+    "summary": "Wild greens cooked with onion and tomato.",
+    "image_url": "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=800&q=80&sig=130"
+  },
+  {
+    "slug": "motoho-lesotho",
+    "name": "Motoho",
+    "country": "Lesotho",
+    "summary": "Gut-friendly breakfast.",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Ground_Baked_Potatoes.jpg/1280px-Ground_Baked_Potatoes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+    "slug": "papa-le-moroho-lesotho",
+    "name": "Papa le Moroho",
+    "country": "Lesotho",
+    "summary": "Lesotho cornmeal porridge with sautéed wild greens - the mountain kingdom's staple dinner.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/People_at_work-4446.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+    "slug": "akoho-sy-sakay-madagascar",
+    "name": "Akoho sy Sakay",
+    "country": "Madagascar",
+    "summary": "Chicken simmered with chilli pepper paste.",
+    "image_url": "https://images.unsplash.com/photo-1565895405127-481853366cf8?auto=format&fit=crop&w=800&q=80&sig=173"
+  },
+  {
+    "slug": "saka-saka-madagascar",
+    "name": "Saka-saka",
+    "country": "Madagascar",
+    "summary": "Pounded cassava leaves with peanut.",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/saka-saka-madagascar.jpg"
+  },
+  {
+    "slug": "nsima-malawi",
+    "name": "Nsima",
+    "country": "Malawi",
+    "summary": "Malawi's staple maize porridge — thick, stiff, and eaten with various relishes.",
+    "image_url": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=800&q=80&auto=format&fit=crop"
+  },
+  {
+    "slug": "nsima-ndiwo-malawi",
+    "name": "Nsima with Ndiwo",
+    "country": "Malawi",
+    "summary": "Malawi's daily meal of maize porridge with vegetable relish — the essence of Malawian home cooking.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Nsima_being_cooked.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+    "slug": "saka-madesu-republic-of-the-congo",
+    "name": "Saka Madesu",
+    "country": "Republic of the Congo",
+    "summary": "Cassava-leaf and bean stew.",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/saka-madesu-republic-of-the-congo.jpg"
+  },
+  {
+    "slug": "saka-saka-congo",
+    "name": "Saka Saka Congolais",
+    "country": "Republic of the Congo",
+    "summary": "Finely pounded cassava leaves slow-cooked with palm oil, smoked fish, and peanut butter — a beloved everyday Congolese staple.",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/saka-saka-congo.jpg"
+  },
+  {
+    "slug": "cassava-leaf-stew-sierra-leone",
+    "name": "Cassava Leaf Stew",
+    "country": "Sierra Leone",
+    "summary": "Sierra Leone's national dinner - finely ground cassava leaves slow-cooked with palm oil, meat, and fish.",
+    "image_url": "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=800&auto=format&fit=crop"
+  },
+  {
+    "slug": "plasas-sierra-leone-cassava-leaf",
+    "name": "Plasas",
+    "country": "Sierra Leone",
+    "summary": "Sierra Leone's national cassava leaf stew with palm oil and fish.",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/P%C4%BEa%C5%A1a_01.JPG/1280px-P%C4%BEa%C5%A1a_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+    "slug": "isidudu-south-africa",
+    "name": "Isidudu",
+    "country": "South Africa",
+    "summary": "A traditional Xhosa breakfast porridge made from ground samp (broken dried corn kernels) instead of maize meal.",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/isidudu-south-africa.jpg"
+  },
+  {
+    "slug": "isijingi-south-africa",
+    "name": "Isijingi",
+    "country": "South Africa",
+    "summary": "A sweet and savory Zulu porridge made from butternut or pumpkin cooked with maize meal, often enhanced with sugar.",
+    "image_url": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80&sig=2"
+  },
+  {
+    "slug": "mielie-bread-south-africa",
+    "name": "Mielie Bread",
+    "country": "South Africa",
+    "summary": "A sweet, moist, and dense bread made from fresh corn (mielies), similar to American cornbread but often steamed.",
+    "image_url": "https://images.unsplash.com/photo-1543339308-43e59d6b73a6?auto=format&fit=crop&w=800&q=80&sig=18"
+  },
+  {
+    "slug": "stampmielies-met-vleis-south-africa",
+    "name": "Stampmielies met Vleis",
+    "country": "South Africa",
+    "summary": "A hearty one-pot dish of samp (stamped corn) cooked slowly with lamb or beef until tender and creamy.",
+    "image_url": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80&sig=27"
+  },
+  {
+    "slug": "mutsine-zimbabwe",
+    "name": "Mutsine",
+    "country": "Zimbabwe",
+    "summary": "A relish made from a type of wild spinach or blackjack leaves, known for its slightly bitter but pleasant taste.",
+    "image_url": "https://images.unsplash.com/photo-1543353071-873f17a7a088?auto=format&fit=crop&w=800&q=80&sig=41"
+  },
+  {
+    "slug": "nhopi-zimbabwe",
+    "name": "Nhopi",
+    "country": "Zimbabwe",
+    "summary": "A thick, savory porridge made from mashed pumpkin, maize meal, and sometimes peanut butter.",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/nhopi-zimbabwe.jpg"
+  },
+  {
+    "slug": "umxhanxa-zimbabwe",
+    "name": "Umxhanxa",
+    "country": "Zimbabwe",
+    "summary": "Zimbabwean Pumpkin & Corn Dish. A traditional harvest dish, Umxhanxa utilizes two of Zimbabwe's most important seasonal crops to create a filling and nutritious meal.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Umxhanxa_or_mudhigidhi.jpg"
+  }
+]

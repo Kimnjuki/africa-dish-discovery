@@ -17,8 +17,7 @@ const AI_CANDIDATE_LIMIT = 40;
 const AI_TIMEOUT_MS = 8000;
 
 type RecipeRow = Record<string, unknown>;
-// deno-lint-ignore no-explicit-any
-type Sb = any;
+type Sb = ReturnType<typeof createClient>;
 
 function normalize(value: string): string {
   return String(value || "")

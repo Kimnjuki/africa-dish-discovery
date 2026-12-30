@@ -1,0 +1,290 @@
+[
+  {
+    "loser": "bunny-chow-durban-original",
+    "winner": "bunny-chow",
+    "winnerStatus": 200,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "doro-wat-et",
+    "winner": "doro-wat-ethiopia",
+    "winnerStatus": 200,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "egusi-soup-ng",
+    "winner": "egusi-soup-nigeria",
+    "winnerStatus": 200,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "obe-ata-nigerian-red-stew-nigeria",
+    "winner": "obe-ata-nigeria",
+    "winnerStatus": 200,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "chipsi-mayai-tanzania",
+    "winner": "chipsi-mayai-tanzanian-omelette",
+    "winnerStatus": 200,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "urojo-zanzibar-mix-tanzania-zanzibar",
+    "winner": "urojo-zanzibar-mix-tanzania",
+    "winnerStatus": 200,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "mkate-mayai-tanzania",
+    "winner": "mkate-wa-mayai-tanzania",
+    "winnerStatus": 404,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "pweza-wa-nazi-octopus-in-coconut-zanzibar",
+    "winner": "pweza-wa-nazi-tanzania",
+    "winnerStatus": 200,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "injera-ethiopia",
+    "winner": "injera",
+    "winnerStatus": 200,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "shiro-et",
+    "winner": "shiro-wat-ethiopia",
+    "winnerStatus": 200,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "shiro-wat-ethiopia",
+    "winner": "shiro",
+    "winnerStatus": 404,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "fufu-gh",
+    "winner": "fufu-ghana",
+    "winnerStatus": 200,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "ugali-ke",
+    "winner": "ugali",
+    "winnerStatus": 404,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "sukuma-wiki-kenyan-greens",
+    "winner": "sukuma-wiki-kenya",
+    "winnerStatus": 200,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "sukuma-wiki-kenyan-kenya",
+    "winner": "sukuma-wiki-kenya",
+    "winnerStatus": 200,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "ugali-with-sukuma-wiki",
+    "winner": "sukuma-wiki-kenya",
+    "winnerStatus": 200,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "malva-pudding-za",
+    "winner": "malva-pudding",
+    "winnerStatus": 404,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "chin-chin-ng",
+    "winner": "chin-chin-nigeria",
+    "winnerStatus": 200,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "groundnut-stew-maafe-ml",
+    "winner": "maafe-mali",
+    "winnerStatus": 404,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "nkatenkwan-peanut-soup-gh",
+    "winner": "nkatenkwan-ghana",
+    "winnerStatus": 404,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "kenkey-fermented-corn-dumpling-gh",
+    "winner": "kenkey-ghana",
+    "winnerStatus": 200,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "ifisashi-zambian-zambia",
+    "winner": "ifisashi-zambia",
+    "winnerStatus": 200,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "isombe-rya-burundi-burundi",
+    "winner": "isombe-burundi",
+    "winnerStatus": 404,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "molokhia-egyptian-egypt",
+    "winner": "molokhia",
+    "winnerStatus": 404,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "chebakia-algerienne",
+    "winner": "chebakia",
+    "winnerStatus": 200,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "rechta-alg-rienne-algeria",
+    "winner": "rechta-algeria",
+    "winnerStatus": 200,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "algerian-couscous-royale-algeria",
+    "winner": "couscous-algeria",
+    "winnerStatus": 404,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "poulet-nyembwe-gabon",
+    "winner": "nyembwe-chicken-gabon",
+    "winnerStatus": 200,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "pepper-soup-catfish-nigerian",
+    "winner": "pepper-soup-catfish-nigeria",
+    "winnerStatus": 404,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "yam-pottage-nigeria",
+    "winner": "yam-porridge-asaro-nigeria",
+    "winnerStatus": 200,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "ofada-rice-stew-nigeria",
+    "winner": "ofada-stew-ayamase-green",
+    "winnerStatus": 200,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "okra-soup-ng",
+    "winner": "okra-soup-nigeria",
+    "winnerStatus": 200,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "ogbono-soup-ng",
+    "winner": "ogbono-soup-nigeria",
+    "winnerStatus": 200,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "beghrir",
+    "winner": "baghrir",
+    "winnerStatus": 200,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "egyptian-basbousa",
+    "winner": "basbousa",
+    "winnerStatus": 200,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "koshari-lentil-sauce-egypt",
+    "winner": "koshari",
+    "winnerStatus": 200,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "thieboudienne-mauritania",
+    "winner": "thieboudienne",
+    "winnerStatus": 200,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "lakh-senegal",
+    "winner": "lakh",
+    "winnerStatus": 404,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "kenyan-chapati",
+    "winner": "chapati-kenya",
+    "winnerStatus": 404,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "sweet-street-chapati-kenya",
+    "winner": "chapati-kenya",
+    "winnerStatus": 404,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "attieke-grilled-chicken",
+    "winner": "attieke-ci",
+    "winnerStatus": 200,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "moroccan-spiced-ground-beef-tagine",
+    "winner": "beef-tagine-morocco",
+    "winnerStatus": 404,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "akara-beans-fritters-west-africa",
+    "winner": "akara",
+    "winnerStatus": 404,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "bofrot-puff-puff-ghana",
+    "winner": "puff-puff-african-doughnuts",
+    "winnerStatus": 200,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "banku-okro-stew-ghana",
+    "winner": "banku-and-okro-stew-ghana",
+    "winnerStatus": 404,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "cassava-fufu-central-africa",
+    "winner": "fufu",
+    "winnerStatus": 404,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "brik-tunisien-fried-pastry",
+    "winner": "brik-tunisia",
+    "winnerStatus": 200,
+    "winnerLoc": ""
+  },
+  {
+    "loser": "brik-tunisien-tunisia",
+    "winner": "brik-tunisia",
+    "winnerStatus": 200,
+    "winnerLoc": ""
+  }
+]

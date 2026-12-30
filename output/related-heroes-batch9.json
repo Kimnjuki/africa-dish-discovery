@@ -1,0 +1,93 @@
+[
+  {
+    "slug": "braai-south-africa",
+    "name": "Braai",
+    "country": "South Africa",
+    "summary": "South African open-fire barbecue of boerewors, lamb and steak with pap and chakalaka.",
+    "image_url": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800&q=80"
+  },
+  {
+    "slug": "calulu-de-peixe-santomense-sao-tome-and-principe",
+    "name": "Calulu de Peixe Santomense",
+    "country": "Sao Tome and Principe",
+    "summary": "Layered dried-fish and greens stew.",
+    "image_url": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "slug": "caril-de-caracois-mozambique",
+    "name": "Caril de Caracois",
+    "country": "Mozambique",
+    "summary": "A curry made with sea snails, cooked in a flavorful coconut milk and spice blend.",
+    "image_url": "https://images.unsplash.com/photo-1606756790138-261d2b21cd75?auto=format&fit=crop&w=800&q=80&sig=74"
+  },
+  {
+    "slug": "chitumbuwa-chabufumu-zambia",
+    "name": "Chitumbuwa chabufumu",
+    "country": "Zambia",
+    "summary": "Royal Fritters, a richer version of the simple fritter, often made with flour, eggs, milk, and sugar.",
+    "image_url": "https://images.unsplash.com/photo-1546069901-d5bfd2cbfb1f?auto=format&fit=crop&w=800&q=80&sig=58"
+  },
+  {
+    "slug": "gateau-patate-mauritius",
+    "name": "Gateau Patate",
+    "country": "Mauritius",
+    "summary": "Fried sweet-potato turnovers with coconut filling.",
+    "image_url": "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=800&q=80&sig=180"
+  },
+  {
+    "slug": "legwinya-la-moroko-botswana",
+    "name": "Legwinya la moroko",
+    "country": "Botswana",
+    "summary": "A savory version of the 'legwinya' (fat cake), where cooked wild spinach is mixed into the dough before frying.",
+    "image_url": "https://images.unsplash.com/photo-1564834724105-918b73d1b9e0?auto=format&fit=crop&w=800&q=80&sig=121"
+  },
+  {
+    "slug": "mogodu-south-africa",
+    "name": "Mogodu",
+    "country": "South Africa",
+    "summary": "A slow-cooked tripe stew, a widely popular dish across many ethnic groups in South Africa.",
+    "image_url": "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=800&q=80&sig=16"
+  },
+  {
+    "slug": "munkoyo-drink-zambia",
+    "name": "Munkoyo Drink",
+    "country": "Zambia",
+    "summary": "A traditional, non-alcoholic or lightly fermented beverage made from maize meal and munkoyo roots.",
+    "image_url": "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=800&q=80&sig=57"
+  },
+  {
+    "slug": "sesotho-ginger-beer-lesotho",
+    "name": "Sesotho Ginger Beer",
+    "country": "Lesotho",
+    "summary": "Tangy fermented ginger drink served at celebrations.",
+    "image_url": "https://images.unsplash.com/photo-1551782450-a2132b4ba21d?auto=format&fit=crop&w=800&q=80&sig=128"
+  },
+  {
+    "slug": "sishwala-eswatini",
+    "name": "Sishwala",
+    "country": "Eswatini",
+    "summary": "Thick maize-meal porridge eaten with relish.",
+    "image_url": "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=800&q=80&sig=139"
+  },
+  {
+    "slug": "slaai-eswatini",
+    "name": "Slaai",
+    "country": "Eswatini",
+    "summary": "Cabbage and carrot relish.",
+    "image_url": "https://images.unsplash.com/photo-1546069901-d5bfd2cbfb1f?auto=format&fit=crop&w=800&q=80&sig=140"
+  },
+  {
+    "slug": "smiley-namibia",
+    "name": "Smiley",
+    "country": "Namibia",
+    "summary": "A roasted or boiled goat or sheep's head, so-named because the singeing process makes the lips shrink back, revealing the teeth.",
+    "image_url": "https://images.unsplash.com/photo-1546069901-d5bfd2cbfb1f?auto=format&fit=crop&w=800&q=80&sig=99"
+  },
+  {
+    "slug": "ting-south-africa",
+    "name": "Ting",
+    "country": "South Africa",
+    "summary": "A fermented sorghum or maize porridge with a distinctively sour taste, a staple food for Tswana and Sotho people.",
+    "image_url": "https://images.unsplash.com/photo-1559054663-e8d23213f55c?auto=format&fit=crop&w=800&q=80&sig=8"
+  }
+]

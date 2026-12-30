@@ -1,0 +1,17 @@
+import pg from "pg"; import { readFileSync, writeFileSync } from "node:fs";
+const env = Object.fromEntries(readFileSync(".env", "utf8").split(/\r?\n/).filter((l) => l.includes("=") && !l.startsWith("#")).map((l) => [l.slice(0, l.indexOf("=")).trim(), l.slice(l.indexOf("=") + 1).trim().replace(/^"|"$/g, "")]));
+const c = new pg.Client({ connectionString: env.DIRECT_URL || env.DATABASE_URL, ssl: { rejectUnauthorized: false } });
+await c.connect(); await c.query("set default_transaction_read_only = on");
+const q = async (label, sql, p) => { try { const r = (await c.query(sql, p)).rows; console.log(`\n## ${label}\n` + r.map((x) => Object.values(x).map((v) => typeof v === "object" ? JSON.stringify(v) : v).join(" | ").slice(0, 1500)).join("\n")); return r; } catch (e) { console.log(`\n## ${label} ERR ${e.message}`); return []; } };
+await q("steps", "select r.slug, r.status, to_jsonb(s) from recipe_steps s join recipes r on r.id=s.recipe_id where to_jsonb(s)::text ~* '(distil|moonshine|the still|pot still \\()' and to_jsonb(s)::text !~* 'distilled (white )?vinegar|distilled water'");
+await q("stories", "select to_jsonb(s) from cultural_stories s where to_jsonb(s)::text ~* '(distil|moonshine)'");
+await q("trans", "select to_jsonb(s) from recipe_translations s where to_jsonb(s)::text ~* '(distil|moonshine)'");
+await q("dishes", "select slug, noindex, summary, left(cultural_significance,200) from dishes where (coalesce(summary,'')||' '||coalesce(cultural_significance,'')) ~* '(distil|moonshine)'");
+await q("view", "select pg_get_viewdef('public.discover_africa'::regclass)");
+await q("ready", "select pg_get_viewdef('public.recipe_publish_readiness'::regclass)");
+await q("sync", "select pg_get_functiondef('public.sync_recipe_ingredients_from_json'::regproc)");
+await q("gen", "select column_name, generation_expression from information_schema.columns where table_name='recipes' and is_generated='ALWAYS'");
+await q("status", "select enum_range(null::recipe_status)");
+await q("media", "select r.slug, to_jsonb(m) from media_assets m join recipes r on r.id=m.recipe_id where r.slug in ('odontol-cameroon','ngbako-central-african-republic','kanyanga-democratic-republic-of-the-congo')");
+await q("terms", "select r.slug, t.type, t.slug from recipe_terms rt join recipes r on r.id=rt.recipe_id join taxonomy_terms t on t.id=rt.term_id where r.slug in ('waragi-uganda','kachasu-malawi')");
+await c.end();

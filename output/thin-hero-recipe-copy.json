@@ -1,0 +1,714 @@
+{
+  "recipes": [
+    {
+      "slug": "bananes-au-four-gabon",
+      "name": "Bananes au Four",
+      "summary": "Oven-baked or fire-roasted plantains with spiced oil or palm butter.",
+      "history": "Bananes au Four, or oven-baked plantains, are a beloved staple across Gabon and Central Africa, where plantains (miondo or mikondo) are a fundamental part of the diet. This dish showcases the region's resourceful cooking methods, often employing open fires, ashes, or simple ovens",
+      "ingredients": [
+        {
+          "name": "Plantain",
+          "unit": "piece",
+          "group": null,
+          "display": "Plantains (ripe, yellow with black spots)",
+          "optional": false,
+          "quantity": 4,
+          "preparation_note": "not green, not overripe"
+        },
+        {
+          "name": "Palm Oil",
+          "unit": "tablespoons",
+          "group": null,
+          "display": "Palm oil (red palm oil)",
+          "optional": false,
+          "quantity": 3,
+          "preparation_note": null
+        },
+        {
+          "name": "Onion",
+          "unit": "piece",
+          "group": null,
+          "display": "Onion",
+          "optional": false,
+          "quantity": 1,
+          "preparation_note": "medium, finely chopped"
+        },
+        {
+          "name": "Garlic",
+          "unit": "cloves",
+          "group": null,
+          "display": "Garlic",
+          "optional": false,
+          "quantity": 2,
+          "preparation_note": "minced"
+        },
+        {
+          "name": "Ginger",
+          "unit": "teaspoon",
+          "group": null,
+          "display": "Ginger",
+          "optional": false,
+          "quantity": 1,
+          "preparation_note": "freshly grated"
+        },
+        {
+          "name": "Black Pepper",
+          "unit": "piece",
+          "group": null,
+          "display": "Hot pepper (scotch bonnet or habanero)",
+          "optional": false,
+          "quantity": 0.5,
+          "preparation_note": "finely minced, adjust to taste"
+        },
+        {
+          "name": "salt",
+          "unit": "teaspoon",
+          "group": null,
+          "display": "Salt",
+          "optional": false,
+          "quantity": 0.5,
+          "preparation_note": "or to taste"
+        }
+      ],
+      "steps": [
+        "Preheat your oven to 200°C (390°F). Line a baking sheet with parchment paper.",
+        "Peel the ripe plantains. You can either leave them whole or slice them in half lengthwise.",
+        "In a small saucepan or microwave-safe bowl, gently melt the palm oil over low heat until liquid.",
+        "In a separate small bowl, combine the chopped onion, minced garlic, grated ginger, minced hot pepper, salt, and black pepper.",
+        "Carefully add the melted palm oil to the spice mixture, stirring well to combine and form a coarse paste.",
+        "Place the peeled plantains on the prepared baking sheet. Using a brush or your hands, generously coat each plantain with the spiced palm oil mixture, ensuring even coverage.",
+        "Bake for 20-30 minutes, or until the plantains are tender and slightly caramelized, turning them once halfway through. The cooking time will vary depending on the plantain's ripeness and thickness.",
+        "Remove from the oven and serve immediately. They are excellent on their own or as a side dish."
+      ]
+    },
+    {
+      "slug": "cassava-groundnut-uganda",
+      "name": "Cassava with Groundnut Paste",
+      "summary": "Boiled cassava served alongside thick peanut paste and dried fish.",
+      "history": "Cassava with groundnut paste, known locally as \"Muwogo ne Bunya\" in Luganda, is a staple dish deeply embedded in the culinary traditions of Uganda, particularly within the Buganda kingdom and other central and western regions. Cassava (Manihot esculenta) was introduced to Africa ",
+      "ingredients": [
+        {
+          "name": "Cassava",
+          "unit": "kg",
+          "group": null,
+          "display": "cassava",
+          "optional": false,
+          "quantity": 1,
+          "preparation_note": "fresh, peeled and cut into 5cm pieces"
+        },
+        {
+          "name": "Groundnut",
+          "unit": "g",
+          "group": null,
+          "display": "groundnuts (peanuts)",
+          "optional": false,
+          "quantity": 250,
+          "preparation_note": "shelled, roasted, unsalted"
+        },
+        {
+          "name": "Onion",
+          "unit": "large",
+          "group": null,
+          "display": "onion",
+          "optional": false,
+          "quantity": 1,
+          "preparation_note": "finely chopped"
+        },
+        {
+          "name": "tomato",
+          "unit": "medium",
+          "group": null,
+          "display": "tomato",
+          "optional": false,
+          "quantity": 1,
+          "preparation_note": "diced"
+        },
+        {
+          "name": "Water",
+          "unit": "cups",
+          "group": null,
+          "display": "water",
+          "optional": false,
+          "quantity": 4,
+          "preparation_note": "for groundnut sauce"
+        },
+        {
+          "name": "salt",
+          "unit": "teaspoon",
+          "group": null,
+          "display": "salt",
+          "optional": false,
+          "quantity": 1,
+          "preparation_note": "or to taste"
+        }
+      ],
+      "steps": [
+        "Place the peeled and cut cassava pieces in a large pot and cover with water. Add a pinch of salt. Bring to a boil and cook until tender, about 20-25 minutes. Drain thoroughly.",
+        "While cassava boils, prepare the groundnut paste. Grind the roasted groundnuts into a fine, smooth paste using a food processor or traditional grinding stone (olubengo).",
+        "In a separate saucepan, add a small amount of water (about 1/2 cup) and bring to a simmer. Gradually whisk in the groundnut paste, stirring continuously to prevent lumps and form a thick sauce.",
+        "Rinse the dried silver fish (mukene) thoroughly under cold water to remove any sand. In a small pan, dry roast the mukene for 2-3 minutes until fragrant, then set aside.",
+        "In a separate pot, sauté the chopped onion until softened. Add the diced tomato and cook for 5 minutes until it breaks down.",
+        "Stir the groundnut sauce into the pot with the onions and tomatoes. Add the remaining water (approx 3.5 cups) and the roasted mukene. Bring to a gentle simmer. Season with salt.",
+        "Continue to simmer the groundnut sauce (bunya) for 15-20 minutes, stirring occasionally, until it thickens to a desired consistency and the oil separates slightly on top.",
+        "Serve the hot boiled cassava (muwogo) immediately, accompanied by generous spoonfuls of the groundnut and silver fish sauce."
+      ]
+    },
+    {
+      "slug": "fumbwa-gabonese-gabon",
+      "name": "Fumbwa Gabonese Style",
+      "summary": "Wild spinach cooked Gabonese-style with palm oil and smoked fish.",
+      "history": "Fumbwa, known scientifically as Gnetum africanum, is a staple green leafy vegetable deeply embedded in Gabonese culinary traditions, as well as across Central Africa. Its preparation Gabonese-style often involves a rich, savory sauce enhanced by palm oil and smoked fish, reflecti",
+      "ingredients": [
+        {
+          "name": "Smoked Fish",
+          "unit": "gram",
+          "group": null,
+          "display": "Smoked Fish",
+          "optional": false,
+          "quantity": 200,
+          "preparation_note": "Preferably Catfish or Mackerel, deboned and flaked"
+        },
+        {
+          "name": "Palm Oil",
+          "unit": "ml",
+          "group": null,
+          "display": "Palm Oil",
+          "optional": false,
+          "quantity": 150,
+          "preparation_note": "Red palm oil"
+        },
+        {
+          "name": "Onion",
+          "unit": "medium",
+          "group": null,
+          "display": "Onion",
+          "optional": false,
+          "quantity": 1,
+          "preparation_note": "Finely chopped"
+        },
+        {
+          "name": "Garlic",
+          "unit": "cloves",
+          "group": null,
+          "display": "Garlic",
+          "optional": false,
+          "quantity": 3,
+          "preparation_note": "Minced"
+        },
+        {
+          "name": "Tomato Paste",
+          "unit": "tablespoons",
+          "group": null,
+          "display": "Tomato Paste",
+          "optional": false,
+          "quantity": 2,
+          "preparation_note": null
+        },
+        {
+          "name": "Groundnut",
+          "unit": "tablespoons",
+          "group": null,
+          "display": "Peanut Butter",
+          "optional": false,
+          "quantity": 3,
+          "preparation_note": "Natural, unsweetened"
+        },
+        {
+          "name": "Black Pepper",
+          "unit": "small",
+          "group": null,
+          "display": "Hot Pepper",
+          "optional": false,
+          "quantity": 1,
+          "preparation_note": "Scotch Bonnet or Habanero, whole or finely chopped, to taste"
+        },
+        {
+          "name": "Water",
+          "unit": "ml",
+          "group": null,
+          "display": "Water",
+          "optional": false,
+          "quantity": 200,
+          "preparation_note": null
+        },
+        {
+          "name": "salt",
+          "unit": "teaspoon",
+          "group": null,
+          "display": "Salt",
+          "optional": false,
+          "quantity": 1,
+          "preparation_note": "Or to taste"
+        },
+        {
+          "name": "Peanut Butter",
+          "unit": "tbsp",
+          "group": null,
+          "display": "3 tablespoons Peanut Butter",
+          "optional": false,
+          "quantity": 3,
+          "preparation_note": null
+        }
+      ],
+      "steps": [
+        "If using fresh fumbwa, wash thoroughly, blanch for 5 minutes, then drain and chop. If using frozen, thaw and squeeze out excess water.",
+        "In a large pot or Dutch oven, heat the palm oil over medium heat until shimmering but not smoking.",
+        "Add the chopped onion and sauté until softened and translucent, about 5-7 minutes.",
+        "Stir in the minced garlic and tomato paste, cooking for another 2-3 minutes until fragrant.",
+        "Add the fumbwa, flaked smoked fish, water, and whole hot pepper (if using whole). Bring to a simmer.",
+        "Stir in the peanut butter until fully incorporated and the sauce is smooth. Season with salt and black pepper.",
+        "Reduce heat to low, cover, and simmer for at least 30-40 minutes, stirring occasionally to prevent sticking. Taste and adjust seasoning as needed.",
+        "The fumbwa is ready when the spinach is very tender and the sauce has thickened, with the palm oil rising to the top. Remove the whole pepper before serving if you prefer less heat."
+      ]
+    },
+    {
+      "slug": "liboke-ya-malangwa-republic-of-the-congo",
+      "name": "Liboke ya Malangwa",
+      "summary": "Leaf-steamed river fish.",
+      "history": "Liboke ya Malangwa, a dish of fish steamed in banana or plantain leaves, has deep roots in the Republic of the Congo. This method of cooking, known as 'liboke,' is an ancient culinary practice across Central Africa, predating colonial influences. The use of leaves for cooking and",
+      "ingredients": [
+        {
+          "name": "Onion",
+          "unit": "piece",
+          "group": null,
+          "display": "onion",
+          "optional": false,
+          "quantity": 1,
+          "preparation_note": null
+        },
+        {
+          "name": "Cayenne Pepper",
+          "unit": "piece",
+          "group": null,
+          "display": "chili",
+          "optional": false,
+          "quantity": 1,
+          "preparation_note": null
+        },
+        {
+          "name": "tomato",
+          "unit": "piece",
+          "group": null,
+          "display": "tomato",
+          "optional": false,
+          "quantity": 1,
+          "preparation_note": null
+        },
+        {
+          "name": "Palm Oil",
+          "unit": "piece",
+          "group": null,
+          "display": "palm oil",
+          "optional": false,
+          "quantity": 1,
+          "preparation_note": null
+        }
+      ],
+      "steps": [
+        "Season fish with onion, chili",
+        "Wrap in leaves",
+        "Steam 40 min"
+      ]
+    },
+    {
+      "slug": "mkate-mayai",
+      "name": "Mkate Mayai",
+      "summary": "Bread omelette - street food breakfast specialty.",
+      "history": "Mkate Mayai is a Tanzanian egg bread, a sweet, pancake-like street food popular in Dar es Salaam. This fluffy, egg-rich bread represents the creative street food culture of Tanzania, where vendors transform simple ingredients into delicious affordable snacks.",
+      "ingredients": [
+        {
+          "name": "egg",
+          "unit": "piece",
+          "group": null,
+          "display": "Eggs",
+          "optional": false,
+          "quantity": 6,
+          "preparation_note": null
+        },
+        {
+          "name": "Onion",
+          "unit": "piece",
+          "group": null,
+          "display": "Onions",
+          "optional": false,
+          "quantity": 1,
+          "preparation_note": null
+        },
+        {
+          "name": "peppers",
+          "unit": "piece",
+          "group": null,
+          "display": "Green peppers",
+          "optional": false,
+          "quantity": 1,
+          "preparation_note": null
+        },
+        {
+          "name": "Cilantro",
+          "unit": "piece",
+          "group": null,
+          "display": "Cilantro",
+          "optional": false,
+          "quantity": 1,
+          "preparation_note": null
+        },
+        {
+          "name": "Eggs",
+          "unit": null,
+          "group": null,
+          "display": "6 Eggs",
+          "optional": false,
+          "quantity": 6,
+          "preparation_note": null
+        }
+      ],
+      "steps": [
+        {
+          "step": 1,
+          "instruction": "Beat eggs with vegetables"
+        },
+        {
+          "step": 2,
+          "instruction": "Heat oil in pan"
+        },
+        {
+          "step": 3,
+          "instruction": "Dip bread in egg mixture"
+        },
+        {
+          "step": 4,
+          "instruction": "Fry until golden"
+        },
+        {
+          "step": 5,
+          "instruction": "Serve with kachumbari"
+        }
+      ]
+    },
+    {
+      "slug": "wali-wa-nazi-tanzania",
+      "name": "Wali wa Nazi",
+      "summary": "Coconut rice, often paired with fish, curries, or vegetables.",
+      "history": "Wali wa Nazi, which translates to 'rice with coconut' in Swahili, is a quintessential staple along the Swahili Coast, particularly in Tanzania and Kenya. Its origins are deeply intertwined with the region's historical trade routes and the significant Arab and Indian influences on",
+      "ingredients": [
+        {
+          "item": "Basmati rice",
+          "unit": "cups",
+          "notes": "or other long-grain white rice",
+          "quantity": "2"
+        },
+        {
+          "item": "Coconut milk",
+          "unit": "fl oz",
+          "notes": "full-fat, from a can",
+          "quantity": "13.5"
+        },
+        {
+          "item": "Water",
+          "unit": "cups",
+          "notes": "",
+          "quantity": "1.5"
+        },
+        {
+          "item": "Salt",
+          "unit": "teaspoon",
+          "notes": "",
+          "quantity": "1"
+        }
+      ],
+      "steps": [
+        "Rinse the Basmati rice thoroughly under cold running water until the water runs clear.",
+        "Drain the rice completely and set aside.",
+        "In a medium-sized heavy-bottomed pot, combine the coconut milk, water, and salt.",
+        "Bring the liquid mixture to a gentle boil over medium heat, stirring occasionally.",
+        "Add the rinsed and drained rice to the boiling liquid. Stir gently once to combine.",
+        "Reduce the heat to low, cover the pot tightly with a lid, and simmer for 15-18 minutes, or until all the liquid has been absorbed and the rice is tender.",
+        "Do not lift the lid during the cooking process.",
+        "Once cooked, remove the pot from the heat and let it stand, covered, for an additional 5-10 minutes.",
+        "Fluff the wali wa nazi gently with a fork before serving."
+      ]
+    },
+    {
+      "slug": "zanzibar-pizza-tanzania",
+      "name": "Zanzibar Pizza",
+      "summary": "Street-food wrap of thin dough filled with eggs, meat, vegetables, and cheese.",
+      "history": "Zanzibar Pizza is a beloved street food originating from Stone Town, Zanzibar, Tanzania. Despite its name, it bears little resemblance to traditional Italian pizza, being more akin to a savory crepe or pan-fried stuffed pastry. Its origins lie in the rich cultural tapestry of Zan",
+      "ingredients": [
+        {
+          "name": "all-purpose flour",
+          "unit": "cups",
+          "group": null,
+          "display": "All-purpose flour",
+          "optional": false,
+          "quantity": 2,
+          "preparation_note": "plus extra for dusting"
+        },
+        {
+          "name": "Water",
+          "unit": "cup",
+          "group": null,
+          "display": "Water",
+          "optional": false,
+          "quantity": 0.75,
+          "preparation_note": "warm"
+        },
+        {
+          "name": "salt",
+          "unit": "teaspoon",
+          "group": null,
+          "display": "Salt",
+          "optional": false,
+          "quantity": 0.5,
+          "preparation_note": null
+        },
+        {
+          "name": "Beef",
+          "unit": "grams",
+          "group": null,
+          "display": "Ground beef (minced meat)",
+          "optional": false,
+          "quantity": 250,
+          "preparation_note": "finely ground"
+        },
+        {
+          "name": "egg",
+          "unit": "piece",
+          "group": null,
+          "display": "Eggs",
+          "optional": false,
+          "quantity": 4,
+          "preparation_note": "large"
+        },
+        {
+          "name": "Onion",
+          "unit": "piece",
+          "group": null,
+          "display": "Onion",
+          "optional": false,
+          "quantity": 0.5,
+          "preparation_note": "medium, finely chopped"
+        },
+        {
+          "name": "bell pepper",
+          "unit": "piece",
+          "group": null,
+          "display": "Bell pepper",
+          "optional": false,
+          "quantity": 0.5,
+          "preparation_note": "green, finely chopped"
+        },
+        {
+          "name": "cheddar",
+          "unit": "cup",
+          "group": null,
+          "display": "Cheddar cheese",
+          "optional": false,
+          "quantity": 0.5,
+          "preparation_note": "grated"
+        },
+        {
+          "name": "Cilantro",
+          "unit": "tablespoons",
+          "group": null,
+          "display": "Cilantro (coriander)",
+          "optional": false,
+          "quantity": 2,
+          "preparation_note": "fresh, chopped"
+        },
+        {
+          "name": "Vegetable Oil",
+          "unit": "cup",
+          "group": null,
+          "display": "Vegetable oil",
+          "optional": false,
+          "quantity": 0.5,
+          "preparation_note": "for frying and dough"
+        },
+        {
+          "name": "Black Pepper",
+          "unit": "teaspoon",
+          "group": null,
+          "display": "Black pepper",
+          "optional": false,
+          "quantity": 0.25,
+          "preparation_note": null
+        },
+        {
+          "name": "Eggs",
+          "unit": null,
+          "group": null,
+          "display": "4 Eggs",
+          "optional": false,
+          "quantity": 4,
+          "preparation_note": null
+        },
+        {
+          "name": "cabbage",
+          "unit": "cup",
+          "group": null,
+          "display": "0.5 cup Cabbage",
+          "optional": false,
+          "quantity": 0.5,
+          "preparation_note": null
+        }
+      ],
+      "steps": [
+        "In a large bowl, combine flour, salt, and warm water. Knead into a smooth, elastic dough, about 10-15 minutes. Divide into 4 equal balls, brush with oil, cover, and let rest for at least 30 minutes.",
+        "Heat a tablespoon of oil in a pan, sauté onion until translucent, then add ground beef and cook until browned, breaking it apart.",
+        "Stir in bell pepper, shredded cabbage, black pepper, and cook for 5 minutes until vegetables soften. Remove from heat and let cool.",
+        "In a separate bowl, whisk eggs. Gently fold in the cooled meat and vegetable mixture, grated cheese, and fresh cilantro.",
+        "On a well-oiled flat surface, take one dough ball and spread it very thin using your hands, stretching it into a large, almost translucent square or circle.",
+        "Spoon one-quarter of the filling into the center of the stretched dough. Fold all four sides of the dough inwards to create a neat square package, ensuring no filling leaks out.",
+        "Heat a flat griddle or large frying pan with 2-3 tablespoons of oil over medium heat. Carefully place the folded 'pizza' seam-side down.",
+        "Fry for 3-5 minutes per side, pressing gently with a spatula, until golden brown and crispy on both sides and the egg filling is cooked through.",
+        "Repeat with the remaining dough balls and filling. Serve hot."
+      ]
+    }
+  ],
+  "wiki": [
+    {
+      "title": "Zanzibar_pizza",
+      "missing": false,
+      "pageimage": null,
+      "thumb": null,
+      "url": "https://en.wikipedia.org/wiki/Zanzibar_pizza"
+    },
+    {
+      "title": "Mkate_mayai",
+      "missing": false,
+      "pageimage": null,
+      "thumb": null,
+      "url": "https://en.wikipedia.org/wiki/Mkate_mayai"
+    },
+    {
+      "title": "Chipsi_mayai",
+      "missing": false,
+      "pageimage": "Chipsi_mayai_(zege).jpg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Chipsi_mayai_%28zege%29.jpg/1280px-Chipsi_mayai_%28zege%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "url": "https://en.wikipedia.org/wiki/Chipsi_mayai"
+    },
+    {
+      "title": "Fumbwa",
+      "missing": false,
+      "pageimage": null,
+      "thumb": null,
+      "url": "https://en.wikipedia.org/wiki/Fumbwa"
+    },
+    {
+      "title": "Liboke",
+      "missing": false,
+      "pageimage": null,
+      "thumb": null,
+      "url": "https://en.wikipedia.org/wiki/Liboke"
+    },
+    {
+      "title": "Wali",
+      "missing": false,
+      "pageimage": "UsulALFiqh.svg",
+      "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/UsulALFiqh.svg/1280px-UsulALFiqh.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "url": "https://en.wikipedia.org/wiki/Wali"
+    },
+    {
+      "title": "Cassava",
+      "missing": false,
+      "pageimage": "Manihot_esculenta_-_Köhler–s_Medizinal-Pflanzen-090.jpg",
+      "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Manihot_esculenta_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-090.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "url": "https://en.wikipedia.org/wiki/Cassava"
+    }
+  ],
+  "extraTitles": [
+    {
+      "q": "Zanzibar pizza",
+      "titles": []
+    },
+    {
+      "q": "pizza Zanzibar food",
+      "titles": [
+        "File:Foreign agriculture -weekly magazine of the United States Department of Agriculture, Foreign Agricultural Service, U.S. Department of Agriculture (IA CAT10252662567).pdf",
+        "File:Food news for consumers (IA CAT82764316030).pdf",
+        "File:Foreign agriculture -weekly magazine of the United States Department of Agriculture, Foreign Agricultural Service, U.S. Department of Agriculture (IA CAT10252662059).pdf",
+        "File:State Magazine 2004-09- Iss 482 (IA sim state-magazine 2004-09 482).pdf"
+      ]
+    },
+    {
+      "q": "Forodhani food",
+      "titles": []
+    },
+    {
+      "q": "street food Stone Town",
+      "titles": []
+    },
+    {
+      "q": "cassava boiled plate",
+      "titles": []
+    },
+    {
+      "q": "boiled cassava Africa",
+      "titles": []
+    },
+    {
+      "q": "manioc bouilli",
+      "titles": []
+    },
+    {
+      "q": "cassava pieces plate",
+      "titles": [
+        "File:Sweet cassava- its culture, properties and uses (IA sweetcassavaitsc00wile).pdf",
+        "File:The manufacture of starch from potatoes and cassava (IA manufactureofsta58wile).pdf",
+        "File:Manufacture of table sirups from sugar cane (IA manufactureoftab70wile).pdf",
+        "File:Sweet cassava- its culture, properties and uses (IA sweetcassavaitsc44wile).pdf",
+        "File:Sweet cassava- its culture, properties and uses (IA sweetcassavaitsc00wilerich).pdf",
+        "File:Annual report of the Bureau of American Ethnology to the Secretary of the Smithsonian Institution (IA annualreportofbu1903smit).pdf",
+        "File:Chipas misioneras tradicionales.jpg",
+        "File:Memoria sobre a plantação dos algodões, - e sua exportação (IA memoriasobreplan00bett).pdf"
+      ]
+    },
+    {
+      "q": "Casava in pot",
+      "titles": []
+    },
+    {
+      "q": "egg bread omelette",
+      "titles": [
+        "File:FrenchToast.JPG",
+        "File:Egg Omlet Sausage and Bread.jpg",
+        "File:French toast 001.jpg",
+        "File:Bread Omelette Sandwich.jpg",
+        "File:Tandoori Bread Omelette - Home - Chandigarh - India - 0002.jpg",
+        "File:Egg bread.jpg",
+        "File:BREAD OMELETTE.jpg",
+        "File:Egg Omelette, Air Arabia, 2025 (02).jpg"
+      ]
+    },
+    {
+      "q": "fried egg on toast",
+      "titles": []
+    },
+    {
+      "q": "savory french toast",
+      "titles": []
+    }
+  ],
+  "downloaded": [
+    {
+      "name": "Casava_in_pot.jpg",
+      "title": "File:Casava in pot 13.jpg",
+      "bytes": 635991
+    },
+    {
+      "name": "Cassava_roll_peanut.jpg",
+      "title": "File:Cassava Roll with Peanut Butter Filling.jpg",
+      "bytes": 156480
+    },
+    {
+      "name": "Bread_toast_fried_egg.jpg",
+      "title": "File:BREAD TOAST WITH FRIED EGG.jpg",
+      "bytes": 330064
+    },
+    {
+      "name": "Roasted_plantain_adabraka.jpg",
+      "title": "File:Roasted Plantain in Adabraka, suburb in Accra.jpg",
+      "bytes": 206292
+    }
+  ]
+}

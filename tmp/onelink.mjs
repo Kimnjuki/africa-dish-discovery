@@ -1,0 +1,3 @@
+﻿import fs from "node:fs"; import { parse } from "./ahrefs-read.mjs"; const d="C:/Users/Administrator/Downloads/";
+const rows=parse(d+fs.readdirSync(d).find(f=>f.includes("14-56-11"))); const sm=fs.readdirSync("public").filter(f=>/^sitemap.*xml/.test(f)).map(f=>fs.readFileSync("public/"+f,"utf8")).join("");
+const c={sitemap:0,redirectedOrGone:0,hidden:0,other:[]}; for(const r of rows){const p=new URL(r.URL).pathname; if(sm.includes(r.URL+"<")){c.sitemap++;continue} const f="public"+p+"/index.html"; if(!fs.existsSync(f))c.redirectedOrGone++; else if(/name="robots" content="noindex/.test(fs.readFileSync(f,"utf8")))c.hidden++; else c.other.push(p)} console.log(rows.length,JSON.stringify(c));

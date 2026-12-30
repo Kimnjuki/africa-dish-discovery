@@ -1,0 +1,450 @@
+{
+  "totals": {
+    "recipesAll": 2246,
+    "dishesAll": 1574,
+    "publicRecipes": 1163,
+    "publicAfrican": 1163,
+    "publicGlobalOrNonAfrican": 0,
+    "byStatus": {
+      "published|noindex=false": 1163,
+      "draft|noindex=true": 652,
+      "draft|noindex=false": 431
+    }
+  },
+  "publicCountryCounts": [
+    {
+      "country": "SY",
+      "count": 1
+    },
+    {
+      "country": "Nigeria/Japan",
+      "count": 2
+    },
+    {
+      "country": "Rwanda",
+      "count": 5
+    },
+    {
+      "country": "Eritrea",
+      "count": 6
+    },
+    {
+      "country": "Somalia",
+      "count": 7
+    },
+    {
+      "country": "Djibouti",
+      "count": 9
+    },
+    {
+      "country": "South Sudan",
+      "count": 9
+    },
+    {
+      "country": "Burundi",
+      "count": 10
+    },
+    {
+      "country": "Chad",
+      "count": 10
+    },
+    {
+      "country": "Democratic Republic of the Congo",
+      "count": 10
+    },
+    {
+      "country": "Gabon",
+      "count": 10
+    },
+    {
+      "country": "Republic of the Congo",
+      "count": 10
+    },
+    {
+      "country": "Tanzania",
+      "count": 11
+    },
+    {
+      "country": "Equatorial Guinea",
+      "count": 12
+    },
+    {
+      "country": "Eswatini",
+      "count": 12
+    },
+    {
+      "country": "Namibia",
+      "count": 12
+    },
+    {
+      "country": "Sao Tome and Principe",
+      "count": 12
+    },
+    {
+      "country": "Uganda",
+      "count": 12
+    },
+    {
+      "country": "Ethiopia",
+      "count": 13
+    },
+    {
+      "country": "Lesotho",
+      "count": 13
+    },
+    {
+      "country": "Togo",
+      "count": 13
+    },
+    {
+      "country": "Benin",
+      "count": 14
+    },
+    {
+      "country": "Cape Verde",
+      "count": 14
+    },
+    {
+      "country": "Guinea-Bissau",
+      "count": 14
+    },
+    {
+      "country": "Libya",
+      "count": 14
+    },
+    {
+      "country": "Mauritius",
+      "count": 14
+    },
+    {
+      "country": "Seychelles",
+      "count": 14
+    },
+    {
+      "country": "Sierra Leone",
+      "count": 14
+    },
+    {
+      "country": "Cameroon",
+      "count": 15
+    },
+    {
+      "country": "Comoros",
+      "count": 15
+    },
+    {
+      "country": "Gambia",
+      "count": 15
+    },
+    {
+      "country": "Guinea",
+      "count": 15
+    },
+    {
+      "country": "Liberia",
+      "count": 15
+    },
+    {
+      "country": "Botswana",
+      "count": 16
+    },
+    {
+      "country": "Madagascar",
+      "count": 17
+    },
+    {
+      "country": "Ivory Coast",
+      "count": 18
+    },
+    {
+      "country": "Malawi",
+      "count": 18
+    },
+    {
+      "country": "Mozambique",
+      "count": 18
+    },
+    {
+      "country": "Angola",
+      "count": 20
+    },
+    {
+      "country": "Central African Republic",
+      "count": 20
+    },
+    {
+      "country": "Tunisia",
+      "count": 20
+    },
+    {
+      "country": "Zimbabwe",
+      "count": 20
+    },
+    {
+      "country": "Mauritania",
+      "count": 21
+    },
+    {
+      "country": "Zambia",
+      "count": 21
+    },
+    {
+      "country": "Sudan",
+      "count": 22
+    },
+    {
+      "country": "Mali",
+      "count": 23
+    },
+    {
+      "country": "Niger",
+      "count": 24
+    },
+    {
+      "country": "Burkina Faso",
+      "count": 29
+    },
+    {
+      "country": "Algeria",
+      "count": 37
+    },
+    {
+      "country": "Kenya",
+      "count": 39
+    },
+    {
+      "country": "Senegal",
+      "count": 41
+    },
+    {
+      "country": "South Africa",
+      "count": 44
+    },
+    {
+      "country": "Ghana",
+      "count": 45
+    },
+    {
+      "country": "Morocco",
+      "count": 88
+    },
+    {
+      "country": "Nigeria",
+      "count": 93
+    },
+    {
+      "country": "Egypt",
+      "count": 97
+    }
+  ],
+  "slugLookup": [
+    {
+      "slug": "kini-mali",
+      "found": true,
+      "name": "Kini",
+      "country": "Mali",
+      "status": "draft",
+      "noindex": false,
+      "is_african": true
+    },
+    {
+      "slug": "daraba-car",
+      "found": true,
+      "name": "Daraba",
+      "country": "Central African Republic",
+      "status": "draft",
+      "noindex": false,
+      "is_african": true
+    },
+    {
+      "slug": "gravana-rum-sao-tome-and-principe",
+      "found": true,
+      "name": "Gravana Rum",
+      "country": "Sao Tome and Principe",
+      "status": "draft",
+      "noindex": false,
+      "is_african": true
+    },
+    {
+      "slug": "puré-de-plátano-verde-equatorial-guinea",
+      "found": true,
+      "name": "Puré de Plátano Verde",
+      "country": "Equatorial Guinea",
+      "status": "draft",
+      "noindex": false,
+      "is_african": true
+    },
+    {
+      "slug": "fufu-gh",
+      "found": true,
+      "name": "Fufu (Pounded Cassava & Plantain)",
+      "country": "Ghana",
+      "status": "draft",
+      "noindex": false,
+      "is_african": true
+    },
+    {
+      "slug": "biryani-yapwani-tanzania",
+      "found": true,
+      "name": "Biryani ya Pwani",
+      "country": "Tanzania",
+      "status": "draft",
+      "noindex": false,
+      "is_african": true
+    },
+    {
+      "slug": "mchuzi-biringani-tanzania",
+      "found": true,
+      "name": "Mchuzi wa Biringani",
+      "country": "Tanzania",
+      "status": "draft",
+      "noindex": false,
+      "is_african": true
+    },
+    {
+      "slug": "gomen-ethiopia",
+      "found": true,
+      "name": "Gomen",
+      "country": "Ethiopia",
+      "status": "draft",
+      "noindex": false,
+      "is_african": true
+    },
+    {
+      "slug": "cacana-com-amendoim-mozambique",
+      "found": true,
+      "name": "Cacana com Amendoim",
+      "country": "Mozambique",
+      "status": "draft",
+      "noindex": false,
+      "is_african": true
+    },
+    {
+      "slug": "injera",
+      "found": true,
+      "name": "Injera",
+      "country": "Ethiopia",
+      "status": "draft",
+      "noindex": true,
+      "is_african": false
+    },
+    {
+      "slug": "crispy-onions-egypt-mina",
+      "found": true,
+      "name": "Crispy Onions",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "is_african": true
+    },
+    {
+      "slug": "vanilla-roasted-figs-egypt-mina",
+      "found": true,
+      "name": "Vanilla-Roasted Figs",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "is_african": true
+    },
+    {
+      "slug": "german-beef-and-cabbage-soup-soup",
+      "found": true,
+      "name": "German Beef and Cabbage Soup",
+      "country": "Global",
+      "status": "draft",
+      "noindex": true,
+      "is_african": false
+    },
+    {
+      "slug": "ethiopian-injera",
+      "found": true,
+      "name": "Ethiopian Injera",
+      "country": "Ethiopia",
+      "status": "draft",
+      "noindex": true,
+      "is_african": false
+    },
+    {
+      "slug": "millet-porridge-horn-africa",
+      "found": true,
+      "name": "Millet Porridge",
+      "country": "Ethiopia",
+      "status": "draft",
+      "noindex": false,
+      "is_african": true
+    },
+    {
+      "slug": "pumpkin-and-coconut-cream-soup-soup",
+      "found": true,
+      "name": "Pumpkin and Coconut Cream Soup",
+      "country": "Global",
+      "status": "draft",
+      "noindex": true,
+      "is_african": false
+    },
+    {
+      "slug": "chile-oil-egypt-mina",
+      "found": true,
+      "name": "Chile Oil",
+      "country": "Egypt",
+      "status": "draft",
+      "noindex": false,
+      "is_african": true
+    },
+    {
+      "slug": "jollof-rice-nigeria",
+      "found": true,
+      "name": "Jollof Rice",
+      "country": "Nigeria",
+      "status": "published",
+      "noindex": false,
+      "is_african": true
+    },
+    {
+      "slug": "ugandan-rolex",
+      "found": true,
+      "name": "Ugandan Rolex",
+      "country": "Uganda",
+      "status": "published",
+      "noindex": false,
+      "is_african": true
+    },
+    {
+      "slug": "djouka-mali",
+      "found": true,
+      "name": "Djouka",
+      "country": "Mali",
+      "status": "published",
+      "noindex": false,
+      "is_african": true
+    },
+    {
+      "slug": "abacha-nigeria",
+      "found": true,
+      "name": "Abacha",
+      "country": "Nigeria",
+      "status": "published",
+      "noindex": false,
+      "is_african": true
+    },
+    {
+      "slug": "abacha-ng",
+      "found": true,
+      "name": "Abacha (African Salad)",
+      "country": "Nigeria",
+      "status": "published",
+      "noindex": false,
+      "is_african": true
+    },
+    {
+      "slug": "fufu-ghana",
+      "found": true,
+      "name": "Fufu",
+      "country": "Ghana",
+      "status": "published",
+      "noindex": false,
+      "is_african": true
+    }
+  ],
+  "publicGlobalSample": []
+}

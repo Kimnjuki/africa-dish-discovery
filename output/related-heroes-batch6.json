@@ -1,0 +1,120 @@
+{
+  "census": {
+    "published": 1331,
+    "unsplash_heroes": 297
+  },
+  "related": [
+    {
+      "slug": "wild-spinach-and-peanut-botswana",
+      "name": "Wild Spinach and Peanut",
+      "country": "Botswana",
+      "summary": "A common relish of wild greens ('morogo') cooked with ground peanuts for a creamy, nutritious side dish.",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/wild-spinach-and-peanut-botswana.jpg"
+    },
+    {
+      "slug": "eru-wild-spinach-southwest-cm",
+      "name": "Eru Wild Spinach",
+      "country": "Cameroon",
+      "summary": "Cameroonian wild spinach with waterleaf, palm oil, and crayfish.",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/A_friend_from_Baku_eating_a_nigerian_local_meal_wheat_flour_and_okazi_soup_with_mixed_meat.jpg/1280px-A_friend_from_Baku_eating_a_nigerian_local_meal_wheat_flour_and_okazi_soup_with_mixed_meat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "bohobe-ba-poone-lesotho",
+      "name": "Bohobe ba poone",
+      "country": "Lesotho",
+      "summary": "A traditional Basotho steamed maize bread, made from fresh green mealies (corn), wheat flour, and sugar.",
+      "image_url": "https://images.unsplash.com/photo-1543353071-873f17a7a088?auto=format&fit=crop&w=800&q=80&sig=123"
+    },
+    {
+      "slug": "likhobe-lesotho",
+      "name": "Likhobe",
+      "country": "Lesotho",
+      "summary": "A nutritious and filling one-pot stew made from a mixture of whole grains (wheat, sorghum) and beans.",
+      "image_url": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80&sig=124"
+    },
+    {
+      "slug": "moroho-oa-lesotho-lesotho",
+      "name": "Moroho oa Lesotho",
+      "country": "Lesotho",
+      "summary": "Wild greens cooked with onion and tomato.",
+      "image_url": "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=800&q=80&sig=130"
+    },
+    {
+      "slug": "motoho-lesotho",
+      "name": "Motoho",
+      "country": "Lesotho",
+      "summary": "Gut-friendly breakfast.",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Ground_Baked_Potatoes.jpg/1280px-Ground_Baked_Potatoes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "papa-le-moroho-lesotho",
+      "name": "Papa le Moroho",
+      "country": "Lesotho",
+      "summary": "Lesotho cornmeal porridge with sautéed wild greens - the mountain kingdom's staple dinner.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/People_at_work-4446.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    },
+    {
+      "slug": "chigumu-malawi",
+      "name": "Chigumu",
+      "country": "Malawi",
+      "summary": "Sweet steamed maize cake with banana.",
+      "image_url": "https://images.unsplash.com/photo-1574484284002-952d92456975?auto=format&fit=crop&w=800&q=80&sig=154"
+    },
+    {
+      "slug": "nkhwani-ya-nsomba-malawi",
+      "name": "Nkhwani ya Nsomba",
+      "country": "Malawi",
+      "summary": "Pumpkin leaves stewed with dried lake fish.",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/nkhwani-ya-nsomba-malawi.jpg"
+    },
+    {
+      "slug": "nsima-malawi",
+      "name": "Nsima",
+      "country": "Malawi",
+      "summary": "Malawi's staple maize porridge — thick, stiff, and eaten with various relishes.",
+      "image_url": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=800&q=80&auto=format&fit=crop"
+    },
+    {
+      "slug": "abele-sierra-leone",
+      "name": "Abele",
+      "country": "Sierra Leone",
+      "summary": "Steam-cooked cassava leaf and groundnut cake — Sierra Leone's portable party food.",
+      "image_url": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=1200&q=85&auto=format&fit=crop&dish=abele-sierra-leone"
+    },
+    {
+      "slug": "cassava-leaf-stew-sierra-leone",
+      "name": "Cassava Leaf Stew",
+      "country": "Sierra Leone",
+      "summary": "Sierra Leone's national dinner - finely ground cassava leaves slow-cooked with palm oil, meat, and fish.",
+      "image_url": "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=800&auto=format&fit=crop"
+    },
+    {
+      "slug": "isijingi-south-africa",
+      "name": "Isijingi",
+      "country": "South Africa",
+      "summary": "A sweet and savory Zulu porridge made from butternut or pumpkin cooked with maize meal, often enhanced with sugar.",
+      "image_url": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80&sig=2"
+    },
+    {
+      "slug": "pap-south-africa",
+      "name": "Pap",
+      "country": "South Africa",
+      "summary": "A smooth maize porridge that is the cornerstone of Southern African cuisine, served with meat and vegetables.",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Porridge.jpg/1280px-Porridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "umfino-south-africa",
+      "name": "Umfino",
+      "country": "South Africa",
+      "summary": "A hearty, nutritious porridge made from maize meal combined with a variety of wild greens like sow thistle.",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/umfino-south-africa.jpg"
+    },
+    {
+      "slug": "mutsine-zimbabwe",
+      "name": "Mutsine",
+      "country": "Zimbabwe",
+      "summary": "A relish made from a type of wild spinach or blackjack leaves, known for its slightly bitter but pleasant taste.",
+      "image_url": "https://images.unsplash.com/photo-1543353071-873f17a7a088?auto=format&fit=crop&w=800&q=80&sig=41"
+    }
+  ]
+}

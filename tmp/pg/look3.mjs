@@ -1,0 +1,11 @@
+﻿import pg from "pg"; import { readFileSync } from "node:fs";
+const env = Object.fromEntries(readFileSync(".env", "utf8").split(/\r?\n/).filter((l) => l.includes("=") && !l.startsWith("#")).map((l) => [l.slice(0, l.indexOf("=")).trim(), l.slice(l.indexOf("=") + 1).trim().replace(/^"|"$/g, "")]));
+const c = new pg.Client({ connectionString: env.DIRECT_URL || env.DATABASE_URL, ssl: { rejectUnauthorized: false } }); await c.connect();
+const q = async (t, s, p) => { console.log("\n== " + t); for (const r of (await c.query(s, p)).rows) console.log(Object.values(r).map((x) => typeof x === "object" && x ? JSON.stringify(x) : x).join(" | ")); };
+await q("queue status", "select status, count(*) from recipe_ingredient_parse_queue group by 1");
+await q("item key shapes", "select k, count(*) from recipes r, jsonb_array_elements(r.ingredients) i, jsonb_object_keys(case when jsonb_typeof(i)='object' then i else '{}'::jsonb end) k group by 1 order by 2 desc"); await q("types", "select jsonb_typeof(i), count(*) from recipes r, jsonb_array_elements(r.ingredients) i group by 1");
+await q("sample ing", "select slug, ingredients from recipes where slug in ('koshari','egbo-nigeria')"); await q("sample ri", "select * from recipe_ingredients where recipe_id=(select id from recipes where slug='koshari') order by sort_order limit 3");
+await q("view defs", "select viewname, definition from pg_views where viewname in ('recipe_derived_flags','recipe_publish_readiness','data_quality_scorecard')");
+await q("pantry+shop", "select pg_get_functiondef(oid) from pg_proc where proname in ('pantry_recipe_matches','create_shopping_list_from_recipes','collection_recipes')");
+await q("sli cols", "select column_name, data_type, is_nullable from information_schema.columns where table_name='shopping_list_items' order by ordinal_position"); await q("sli constraints", "select conname, pg_get_constraintdef(oid) from pg_constraint where conrelid='shopping_list_items'::regclass");
+await c.end();

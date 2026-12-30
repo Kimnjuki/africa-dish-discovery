@@ -1,0 +1,158 @@
+{
+  "inventory": 2246,
+  "public": 1174,
+  "publicAfrican": 1174,
+  "countries": 54,
+  "thinnest": [
+    {
+      "country": "Gabon",
+      "count": 8
+    },
+    {
+      "country": "Republic of the Congo",
+      "count": 10
+    },
+    {
+      "country": "Tanzania",
+      "count": 10
+    },
+    {
+      "country": "Uganda",
+      "count": 11
+    },
+    {
+      "country": "Cabo Verde",
+      "count": 12
+    },
+    {
+      "country": "Equatorial Guinea",
+      "count": 12
+    },
+    {
+      "country": "Eswatini",
+      "count": 12
+    },
+    {
+      "country": "Ethiopia",
+      "count": 12
+    },
+    {
+      "country": "Namibia",
+      "count": 12
+    },
+    {
+      "country": "Sao Tome and Principe",
+      "count": 12
+    },
+    {
+      "country": "Lesotho",
+      "count": 13
+    },
+    {
+      "country": "Togo",
+      "count": 13
+    }
+  ],
+  "fattest": [
+    {
+      "country": "Egypt",
+      "count": 95
+    },
+    {
+      "country": "Morocco",
+      "count": 85
+    },
+    {
+      "country": "Nigeria",
+      "count": 82
+    },
+    {
+      "country": "Ghana",
+      "count": 42
+    },
+    {
+      "country": "South Africa",
+      "count": 42
+    },
+    {
+      "country": "Senegal",
+      "count": 38
+    },
+    {
+      "country": "Algeria",
+      "count": 37
+    },
+    {
+      "country": "Kenya",
+      "count": 35
+    }
+  ],
+  "flagshipStatus": [
+    {
+      "slug": "injera",
+      "status": "published",
+      "noindex": false,
+      "is_african": true,
+      "country": "Ethiopia"
+    },
+    {
+      "slug": "bobotie",
+      "status": "published",
+      "noindex": false,
+      "is_african": true,
+      "country": "South Africa"
+    },
+    {
+      "slug": "suya",
+      "status": "published",
+      "noindex": false,
+      "is_african": true,
+      "country": "Nigeria"
+    },
+    {
+      "slug": "thieboudienne",
+      "status": "published",
+      "noindex": false,
+      "is_african": true,
+      "country": "Senegal"
+    },
+    {
+      "slug": "koshari",
+      "status": "published",
+      "noindex": false,
+      "is_african": true,
+      "country": "Egypt"
+    },
+    {
+      "slug": "nyama-choma",
+      "status": "published",
+      "noindex": false,
+      "is_african": true,
+      "country": "Kenya"
+    },
+    {
+      "slug": "jollof-rice-nigeria",
+      "status": "published",
+      "noindex": false,
+      "is_african": true,
+      "country": "Nigeria"
+    },
+    {
+      "slug": "cachupa",
+      "status": "published",
+      "noindex": false,
+      "is_african": true,
+      "country": "Cape Verde"
+    }
+  ],
+  "remainingExactDupes": [],
+  "grape": {
+    "slug": "stuffed-grape-leaves-sy",
+    "name": "Stuffed Grape Leaves (Yalanji)",
+    "country": "Syria",
+    "status": "draft",
+    "noindex": true,
+    "is_african": false,
+    "continent": "Asia"
+  }
+}

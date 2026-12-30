@@ -1,0 +1,492 @@
+{
+  "dryRun": true,
+  "startedAt": "2026-12-19T00:10:48.075Z",
+  "publishedThin": [],
+  "publishedUnique": [],
+  "skipped": [
+    {
+      "slug": "matooke-groundnut-sauce-uganda",
+      "country": "Uganda",
+      "reason": "same_as_matoke_uganda",
+      "phase": "thin"
+    },
+    {
+      "slug": "agira-aka-firinda-uganda",
+      "country": "Uganda",
+      "reason": "blockers:rights_unconfirmed",
+      "phase": "thin"
+    },
+    {
+      "slug": "bamboo-sauce-uganda",
+      "country": "Uganda",
+      "reason": "blockers:rights_unconfirmed",
+      "phase": "thin"
+    },
+    {
+      "slug": "braised-matooke-or-katogo-meatless-version-uganda",
+      "country": "Uganda",
+      "reason": "blockers:rights_unconfirmed",
+      "phase": "thin"
+    },
+    {
+      "slug": "groundnut-sauce-with-yam-leaves-uganda",
+      "country": "Uganda",
+      "reason": "blockers:rights_unconfirmed",
+      "phase": "thin"
+    },
+    {
+      "slug": "fish-curry-east-africa",
+      "country": "Tanzania",
+      "reason": "same_as_mchuzi_wa_samaki_tanzania",
+      "phase": "thin"
+    },
+    {
+      "slug": "maharage-ya-nazi-tanzania",
+      "country": "Tanzania",
+      "reason": "same_as_coconut_bean_soup_tanzania",
+      "phase": "thin"
+    },
+    {
+      "slug": "maize-with-beans-uganda",
+      "country": "Uganda",
+      "reason": "blockers:rights_unconfirmed",
+      "phase": "thin"
+    },
+    {
+      "slug": "malewa-uganda",
+      "country": "Uganda",
+      "reason": "keep_alias_winner_malewa_smoked_bamboo_uganda",
+      "phase": "thin"
+    },
+    {
+      "slug": "palm-wine-republic-of-the-congo",
+      "country": "Republic of the Congo",
+      "reason": "blockers:ingredients_not_normalised",
+      "phase": "thin"
+    },
+    {
+      "slug": "sour-milk-groundnut-paste-uganda",
+      "country": "Uganda",
+      "reason": "blockers:rights_unconfirmed",
+      "phase": "thin"
+    },
+    {
+      "slug": "palm-wine-gabon",
+      "country": "Gabon",
+      "reason": "blockers:ingredients_not_normalised",
+      "phase": "thin"
+    },
+    {
+      "slug": "poulet-au-nyembwe-gabon-gabon",
+      "country": "Gabon",
+      "reason": "alias_loser",
+      "phase": "thin"
+    },
+    {
+      "slug": "cassava-leaves-uganda",
+      "country": "Uganda",
+      "reason": "blockers:rights_unconfirmed",
+      "phase": "thin"
+    },
+    {
+      "slug": "ugandan-rolex",
+      "country": "Uganda",
+      "reason": "alias_loser",
+      "phase": "thin"
+    },
+    {
+      "slug": "fried-cassava-balls-uganda",
+      "country": "Uganda",
+      "reason": "blockers:rights_unconfirmed",
+      "phase": "thin"
+    },
+    {
+      "slug": "pilau-tanzania",
+      "country": "Tanzania",
+      "reason": "alias_loser",
+      "phase": "thin"
+    },
+    {
+      "slug": "odika-chicken-gabon",
+      "country": "Gabon",
+      "reason": "alias_loser",
+      "phase": "thin"
+    },
+    {
+      "slug": "pan-fried-groundnuts-uganda",
+      "country": "Uganda",
+      "reason": "blockers:rights_unconfirmed",
+      "phase": "thin"
+    },
+    {
+      "slug": "plantain-gabon",
+      "country": "Gabon",
+      "reason": "blockers:ingredients_not_normalised",
+      "phase": "thin"
+    },
+    {
+      "slug": "roast-simsim-in-a-frying-pan-uganda",
+      "country": "Uganda",
+      "reason": "blockers:rights_unconfirmed,ingredients_not_normalised,missing_steps",
+      "phase": "thin"
+    },
+    {
+      "slug": "cassava-leaf-stew-central-africa",
+      "country": "Republic of the Congo",
+      "reason": "same_as_saka_saka_congo",
+      "phase": "thin"
+    },
+    {
+      "slug": "obushera-uganda",
+      "country": "Uganda",
+      "reason": "same_as_bushera_uganda",
+      "phase": "thin"
+    },
+    {
+      "slug": "saka-saka-ya-congo",
+      "country": "Republic of the Congo",
+      "reason": "same_as_saka_saka_congo",
+      "phase": "thin"
+    },
+    {
+      "slug": "poulet-nyembwe-gabon",
+      "country": "Gabon",
+      "reason": "alias_loser",
+      "phase": "thin"
+    },
+    {
+      "slug": "boiled-groundnuts-in-their-pods-uganda",
+      "country": "Uganda",
+      "reason": "blockers:rights_unconfirmed,ingredients_not_normalised",
+      "phase": "thin"
+    },
+    {
+      "slug": "cowpea-leaves-in-groundnut-uganda",
+      "country": "Uganda",
+      "reason": "blockers:rights_unconfirmed",
+      "phase": "thin"
+    },
+    {
+      "slug": "dressed-chicken-luwombo-uganda",
+      "country": "Uganda",
+      "reason": "blockers:rights_unconfirmed",
+      "phase": "thin"
+    },
+    {
+      "slug": "eboo-boo-uganda",
+      "country": "Uganda",
+      "reason": "blockers:rights_unconfirmed",
+      "phase": "thin"
+    },
+    {
+      "slug": "fried-grasshoppers-uganda",
+      "country": "Uganda",
+      "reason": "blockers:rights_unconfirmed,ingredients_not_normalised",
+      "phase": "thin"
+    },
+    {
+      "slug": "fried-maize-uganda",
+      "country": "Uganda",
+      "reason": "blockers:rights_unconfirmed",
+      "phase": "thin"
+    },
+    {
+      "slug": "gabonese-nyembwe-chicken",
+      "country": "Gabon",
+      "reason": "blockers:non_african_pending_d1",
+      "phase": "thin"
+    },
+    {
+      "slug": "luwombo-steamed-uganda",
+      "country": "Uganda",
+      "reason": "same_as_luwombo_uganda",
+      "phase": "thin"
+    },
+    {
+      "slug": "jobyo-in-simsim-uganda",
+      "country": "Uganda",
+      "reason": "blockers:rights_unconfirmed,ingredients_not_normalised",
+      "phase": "thin"
+    },
+    {
+      "slug": "manioc-gabon",
+      "country": "Gabon",
+      "reason": "blockers:ingredients_not_normalised",
+      "phase": "thin"
+    },
+    {
+      "slug": "matoke-ugandan-banana-stew",
+      "country": "Uganda",
+      "reason": "blockers:non_african_pending_d1",
+      "phase": "thin"
+    },
+    {
+      "slug": "simsim-balls-uganda",
+      "country": "Uganda",
+      "reason": "blockers:rights_unconfirmed",
+      "phase": "thin"
+    },
+    {
+      "slug": "omugoyo-uganda",
+      "country": "Uganda",
+      "reason": "blockers:rights_unconfirmed",
+      "phase": "thin"
+    },
+    {
+      "slug": "pweza-wa-nazi-tanzania",
+      "country": "Tanzania",
+      "reason": "same_as_published_pweza_octopus_zanzibar",
+      "phase": "thin"
+    },
+    {
+      "slug": "smoked-fish-saka-saka-congo",
+      "country": "Republic of the Congo",
+      "reason": "saka_saka_already_uses_smoked_fish",
+      "phase": "thin"
+    },
+    {
+      "slug": "steamed-matooke-uganda",
+      "country": "Uganda",
+      "reason": "blockers:rights_unconfirmed",
+      "phase": "thin"
+    },
+    {
+      "slug": "urojo-zanzibar-mix-tanzania",
+      "country": "Tanzania",
+      "reason": "same_as_published_urojo",
+      "phase": "thin"
+    },
+    {
+      "slug": "wali-na-maharage-ya-nazi",
+      "country": "Tanzania",
+      "reason": "combo_of_wali_and_maharage",
+      "phase": "thin"
+    },
+    {
+      "slug": "white-ants-uganda",
+      "country": "Uganda",
+      "reason": "blockers:rights_unconfirmed,ingredients_not_normalised",
+      "phase": "thin"
+    },
+    {
+      "slug": "ifisashi-peanut-greens-zambia",
+      "country": "Zambia",
+      "reason": "same_as_ifisashi_zambia",
+      "phase": "unique"
+    },
+    {
+      "slug": "achu-soup-cameroon",
+      "country": "Cameroon",
+      "reason": "same_as_achu_yellow_soup_cameroon",
+      "phase": "unique"
+    },
+    {
+      "slug": "isombe-rwanda-drc",
+      "country": "Rwanda",
+      "reason": "same_as_isombe_rwanda",
+      "phase": "unique"
+    },
+    {
+      "slug": "laoka-madagascar",
+      "country": "Madagascar",
+      "reason": "generic_accompaniment_category",
+      "phase": "unique"
+    },
+    {
+      "slug": "muriwo-unedovi-zimbabwe",
+      "country": "Zimbabwe",
+      "reason": "keep_muriwo_une_dovi_zimbabwe",
+      "phase": "unique"
+    },
+    {
+      "slug": "kaimati-mahamri-breakfast-kenya-tanzania",
+      "country": "Kenya",
+      "reason": "same_as_mahamri_kenya",
+      "phase": "unique"
+    },
+    {
+      "slug": "pepesup-equatorial-guinea",
+      "country": "Equatorial Guinea",
+      "reason": "same_as_pepesoup_carne_eq_guinea",
+      "phase": "unique"
+    },
+    {
+      "slug": "koki-cameroon",
+      "country": "Cameroon",
+      "reason": "same_as_koki_black_eyed_pea_pudding_cameroon",
+      "phase": "unique"
+    },
+    {
+      "slug": "chere-gambia",
+      "country": "Gambia",
+      "reason": "same_as_chereh_gambia",
+      "phase": "unique"
+    },
+    {
+      "slug": "xima-mozambique-staple",
+      "country": "Mozambique",
+      "reason": "keep_xima_mozambique",
+      "phase": "unique"
+    },
+    {
+      "slug": "masa-waina-nigeria-north",
+      "country": "Nigeria",
+      "reason": "same_as_masa_nigeria",
+      "phase": "unique"
+    },
+    {
+      "slug": "ndiwo-ya-khwanya-malawi",
+      "country": "Malawi",
+      "reason": "same_as_ntedza_ndi_khwanya_malawi",
+      "phase": "unique"
+    },
+    {
+      "slug": "matapa-mozambique",
+      "country": "Mozambique",
+      "reason": "same_as_matata_mozambique",
+      "phase": "unique"
+    },
+    {
+      "slug": "zrig-bidhan-mauritania",
+      "country": "Mauritania",
+      "reason": "same_as_zrig_mauritania",
+      "phase": "unique"
+    },
+    {
+      "slug": "bitterleaf-soup-cameroon",
+      "country": "Cameroon",
+      "reason": "same_as_ndole_cameroon",
+      "phase": "unique"
+    },
+    {
+      "slug": "chimodho-zimbabwe",
+      "country": "Zimbabwe",
+      "reason": "same_as_chimodzi_zimbabwe",
+      "phase": "unique"
+    },
+    {
+      "slug": "spinach-stew-car",
+      "country": "Central African Republic",
+      "reason": "generic_spinach_stew",
+      "phase": "unique"
+    },
+    {
+      "slug": "banku-gh",
+      "country": "Ghana",
+      "reason": "same_as_banku_ghana",
+      "phase": "unique"
+    },
+    {
+      "slug": "chambo-ya-kuuka-malawi",
+      "country": "Malawi",
+      "reason": "same_as_chambo_malawi",
+      "phase": "unique"
+    },
+    {
+      "slug": "dholl-puri-cari-gros-pois-mauritius",
+      "country": "Mauritius",
+      "reason": "same_as_dholl_puri_mauritius",
+      "phase": "unique"
+    },
+    {
+      "slug": "dovi-zimbabwe",
+      "country": "Zimbabwe",
+      "reason": "same_as_dovi_zimbabwe_peanut_stew",
+      "phase": "unique"
+    },
+    {
+      "slug": "eru-afang-soup-nigeria-cameroon",
+      "country": "Nigeria",
+      "reason": "same_as_afang_soup_nigeria",
+      "phase": "unique"
+    },
+    {
+      "slug": "firfir-chechebsa-ethiopia-eritrea",
+      "country": "Ethiopia",
+      "reason": "same_as_firfir_ethiopia",
+      "phase": "unique"
+    },
+    {
+      "slug": "ladob-sweet-seychelles",
+      "country": "Seychelles",
+      "reason": "same_as_ladob_seychelles",
+      "phase": "unique"
+    },
+    {
+      "slug": "mahshi-cromb-egypt",
+      "country": "Egypt",
+      "reason": "same_as_mahshi_cromb_cairo_egypt",
+      "phase": "unique"
+    },
+    {
+      "slug": "millet-porridge-horn-africa",
+      "country": "Ethiopia",
+      "reason": "generic_porridge_already_covered_by_gaat_genfo",
+      "phase": "unique"
+    },
+    {
+      "slug": "miyan-kuka-nigeria",
+      "country": "Nigeria",
+      "reason": "same_as_miyan_kuka_baobab_soup_nigeria",
+      "phase": "unique"
+    },
+    {
+      "slug": "moimoi-pap-ng",
+      "country": "Nigeria",
+      "reason": "same_as_moi_moi_nigeria",
+      "phase": "unique"
+    },
+    {
+      "slug": "mopane-worms-zimbabwe",
+      "country": "Zimbabwe",
+      "reason": "same_as_madora_zimbabwe",
+      "phase": "unique"
+    },
+    {
+      "slug": "ofe-oha-nigeria",
+      "country": "Nigeria",
+      "reason": "same_as_ofe_oha_leaf_soup_nigeria",
+      "phase": "unique"
+    },
+    {
+      "slug": "rfalfouza-morocco",
+      "country": "Morocco",
+      "reason": "same_as_rfalfouza_almond_orange_cake_morocco",
+      "phase": "unique"
+    },
+    {
+      "slug": "thiakry-degue-senegal",
+      "country": "Senegal",
+      "reason": "same_as_thiakry_senegal",
+      "phase": "unique"
+    },
+    {
+      "slug": "t-burkina-faso",
+      "country": "Burkina Faso",
+      "reason": "keep_to_burkina_faso",
+      "phase": "unique"
+    },
+    {
+      "slug": "tibs-ethiopia",
+      "country": "Ethiopia",
+      "reason": "same_as_tibs_sizzling_ethiopian",
+      "phase": "unique"
+    },
+    {
+      "slug": "vetkoek-mince-south-africa",
+      "country": "South Africa",
+      "reason": "same_as_vetkoek_south_africa",
+      "phase": "unique"
+    }
+  ],
+  "errors": [],
+  "finishedAt": "2026-12-19T00:10:48.079Z",
+  "counts": {
+    "publishedThin": 0,
+    "publishedUnique": 0,
+    "skipped": 79,
+    "errors": 0
+  },
+  "thinByCountry": {},
+  "uniqueByCountry": {}
+}

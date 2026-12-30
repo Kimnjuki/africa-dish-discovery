@@ -1,0 +1,228 @@
+{
+  "local": [
+    {
+      "id": "chigumu",
+      "file": "tmp/repair-candidates/African_Cake_Malawi.jpg",
+      "bytes": 123720,
+      "sha": "89d12d8e691f849c7b051705a87546e97ceb2f3acbdb22a80d9eccc36e5fd380",
+      "jpeg": true
+    },
+    {
+      "id": "mutsine",
+      "file": "tmp/repair-candidates/Cooked_vegetables_zim.jpg",
+      "bytes": 100689,
+      "sha": "f6ad123a3bfbebd3df41404c04f1bcc2a04db040d60a497da235b23df4ac4d3c",
+      "jpeg": true
+    },
+    {
+      "id": "moroho",
+      "file": "tmp/repair-candidates/Cooked_veg_zim.jpg",
+      "bytes": 205199,
+      "sha": "78c5c8790ce0472cad03c11542f44d2cd757e8b084801a2ec41931f0cd4d9969",
+      "jpeg": true
+    },
+    {
+      "id": "moroho-alt",
+      "file": "tmp/repair-candidates/Rape_cooking.jpg",
+      "bytes": 270705,
+      "sha": "82194ea107765a9949556d85b412299ae3d341de108694c4964ef6362254a70e",
+      "jpeg": true
+    },
+    {
+      "id": "papa-moroho",
+      "file": "tmp/repair-candidates/Bogobe_le_thelele.jpg",
+      "bytes": 419822,
+      "sha": "af5a26ce7fa20c43751b8b1b0604e50fa8090dca174e6fa97f6ea5a08492458c",
+      "jpeg": true
+    },
+    {
+      "id": "motoho",
+      "file": "tmp/repair-candidates/Motoho.jpg",
+      "bytes": 430071,
+      "sha": "93e72afa10b3887ea43efad811b3075211cca5006e3862b75f721e9af72a7873",
+      "jpeg": true
+    },
+    {
+      "id": "mielie",
+      "file": "tmp/repair-candidates/Mealie_bread01.jpg",
+      "bytes": 388967,
+      "sha": "a10049ce9983f5b9a4e74ac9d9a5da04d84051f38a2356b943d3eb67041c0a20",
+      "jpeg": true
+    },
+    {
+      "id": "bohobe",
+      "file": "tmp/repair-candidates/Mealie_bread02.jpg",
+      "bytes": 362157,
+      "sha": "ed0861d85e170ce604e779fd5f06c0cd92b771bdaf9b7850839a06e08f632e02",
+      "jpeg": true
+    },
+    {
+      "id": "isijingi",
+      "file": "tmp/repair-candidates/Nhopi.jpg",
+      "bytes": 188166,
+      "sha": "3fa04b88692dd8b52653e1ac1cab221e1fb29da5eae596a92b967c6bb4dbf511",
+      "jpeg": true
+    },
+    {
+      "id": "cassava-sl",
+      "file": "tmp/repair-candidates/Saka_saka.jpg",
+      "bytes": 46319,
+      "sha": "2f319139c746db556350f4fc3323eb8011edb199abddd3d1ab956424f3d2b54b",
+      "jpeg": true
+    },
+    {
+      "id": "saka-drc",
+      "file": "tmp/repair-candidates/Saka_saka_cooked.jpg",
+      "bytes": 240500,
+      "sha": "ababc9af715e8359f20e010e0682d866944ab9f2e9b537d91d8547837295b87e",
+      "jpeg": true
+    },
+    {
+      "id": "nkhwani",
+      "file": "tmp/repair-candidates/Nkhwani.jpg",
+      "bytes": 393292,
+      "sha": "83ab5993d5dadf2da45026686c75080ce1487be11405df88d042d0fd84ed5ef1",
+      "jpeg": true
+    }
+  ],
+  "remote": [
+    {
+      "slug": "umutsima-wa-amasaka-burundi",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/umutsima-wa-amasaka-burundi.jpg",
+      "http": 200,
+      "bytes": 238269,
+      "sha": "99ced0ab91114fbb1c86f29dc89d4d4482febeac72efe73cc0a387f3e8adda45"
+    },
+    {
+      "slug": "bogobe-botswana",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Bogobe_jwa_lerotse_meal.jpg",
+      "http": 200,
+      "bytes": 60173,
+      "sha": "7ffed9a1d26ac08bc4262459ee8cb8e98dcf4b391c13827edec6529911bc7be6"
+    },
+    {
+      "slug": "isidudu-south-africa",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/isidudu-south-africa.jpg",
+      "http": 200,
+      "bytes": 125911,
+      "sha": "a9648c5eaaa4f434cd7da12fb40877aa2349710a19846f9b010a0e59aa269008"
+    },
+    {
+      "slug": "moroccan-cooked-vegetable-salads-morocco",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/moroccan-cooked-vegetable-salads-morocco.jpg",
+      "http": 200,
+      "bytes": 782002,
+      "sha": "763d0cdebd0d131af5650e52a4b3cfaee5c0897f8b947468a74327a4c83a7e02"
+    },
+    {
+      "slug": "umfino-south-africa",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/umfino-south-africa.jpg",
+      "http": 200,
+      "bytes": 289458,
+      "sha": "a00c584694f4d49832edd672b540cc973aa4948d44c64211ae23b27c31728caa"
+    },
+    {
+      "slug": "nhopi-zimbabwe",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/nhopi-zimbabwe.jpg",
+      "http": 200,
+      "bytes": 115758,
+      "sha": "75fe365dd240d316065c02ca348cf60fba6396b3f4df7ac946aeeb4d1abdf6c0"
+    },
+    {
+      "slug": "lablabi-tunisia",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Vegetables_cooked_in_the_kanoun.jpg/1280px-Vegetables_cooked_in_the_kanoun.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "http": 200,
+      "bytes": 397882,
+      "sha": "377b88a279054a22046b442ed7b79dbee0a752c7a30b4683857c0cd718fad2b7"
+    },
+    {
+      "slug": "plasas-sierra-leone-cassava-leaf",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/P%C4%BEa%C5%A1a_01.JPG/1280px-P%C4%BEa%C5%A1a_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "http": 200,
+      "bytes": 372647,
+      "sha": "4dfc0aa3b49601ce2ee1d44f3008db9e536c33a9e36fc611d7043ff169ce4770"
+    },
+    {
+      "slug": "pondu-saka-saka-drc-congo",
+      "url": "https://live.staticflickr.com/65535/53118452105_63ed95bebb_b.jpg",
+      "http": 200,
+      "bytes": 162747,
+      "sha": "58cbd7cbf6a2408f754d6be1705bc546b60017797e49b1d1d7b285cf84268710"
+    },
+    {
+      "slug": "pap-south-africa",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Porridge.jpg/1280px-Porridge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "http": 200,
+      "bytes": 409726,
+      "sha": "65e4f670010d7155f4cb35ecb6cc7dc81dac7fed135695113ad11b0a0cc11dfc"
+    },
+    {
+      "slug": "umxhanxa-zimbabwe",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Umxhanxa_or_mudhigidhi.jpg",
+      "http": 200,
+      "bytes": 199224,
+      "sha": "0be4ebc7ea750cc4e5456538422201f9b1a69329364f5b7c64e9ad56d2f4b8a1"
+    },
+    {
+      "slug": "papa-le-moroho-lesotho",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/People_at_work-4446.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "http": 200,
+      "bytes": 393131,
+      "sha": "5db1ba88913baa23abc1aabb4ef4445f032b21f2ccd428027e94b01f97d7b599"
+    },
+    {
+      "slug": "nsima-ndiwo-malawi",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Nsima_being_cooked.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "http": 429
+    },
+    {
+      "slug": "saka-saka-congo",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/saka-saka-congo.jpg",
+      "http": 200,
+      "bytes": 240500,
+      "sha": "ababc9af715e8359f20e010e0682d866944ab9f2e9b537d91d8547837295b87e"
+    },
+    {
+      "slug": "motoho-lesotho",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Ground_Baked_Potatoes.jpg/1280px-Ground_Baked_Potatoes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "http": 200,
+      "bytes": 112513,
+      "sha": "21972e3b4fd5fad6addc8f76944585d768b9e888afac1ad796c32658179fef61"
+    },
+    {
+      "slug": "nkhwani-ya-nsomba-malawi",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/nkhwani-ya-nsomba-malawi.jpg",
+      "http": 200,
+      "bytes": 154813,
+      "sha": "5d72949fa6b93561085ff7e8adbbd009f87dc89ed6039a033d1fc9636555578f"
+    },
+    {
+      "slug": "saka-madesu-republic-of-the-congo",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/saka-madesu-republic-of-the-congo.jpg",
+      "http": 200,
+      "bytes": 282620,
+      "sha": "19c7fd355f01c35e16e65b8e1a635f0e92c702ad1c27d3eb5afeaec769a56cd3"
+    },
+    {
+      "slug": "saka-saka-madagascar",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/saka-saka-madagascar.jpg",
+      "http": 200,
+      "bytes": 647448,
+      "sha": "e4ab99ca0e988f4ad114dd69f0f282717db36ec96a9513349beafe3240085966"
+    },
+    {
+      "slug": "wild-spinach-and-peanut-botswana",
+      "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/wild-spinach-and-peanut-botswana.jpg",
+      "http": 200,
+      "bytes": 536770,
+      "sha": "88047b3cce6594f1739e4a0db40eb8f23dbc8cc465c27a3698d80395c3232790"
+    }
+  ],
+  "collisions": [
+    {
+      "candidate": "saka-drc",
+      "file": "tmp/repair-candidates/Saka_saka_cooked.jpg",
+      "slug": "saka-saka-congo"
+    }
+  ]
+}

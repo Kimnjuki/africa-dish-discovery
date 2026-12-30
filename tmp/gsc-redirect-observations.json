@@ -1,0 +1,606 @@
+[
+    {
+        "from":  "/dish/abula-nigeria",
+        "to":  "/recipe/abula-nigeria"
+    },
+    {
+        "from":  "/dish/achara-pickled-vegetables-ng",
+        "to":  "/recipe/achara-ng"
+    },
+    {
+        "from":  "/dish/adalu-nigeria",
+        "to":  "/recipe/adalu-nigeria"
+    },
+    {
+        "from":  "/dish/akara-and-pap-nigeria",
+        "to":  "/recipe/akara-and-pap-nigeria"
+    },
+    {
+        "from":  "/dish/asun-nigeria",
+        "to":  "/recipe/asun-nigeria"
+    },
+    {
+        "from":  "/dish/ayamase-ofada-green-stew-nigeria",
+        "to":  "/recipe/ayamase-ofada-green-stew-nigeria"
+    },
+    {
+        "from":  "/dish/banga-rice-nigeria",
+        "to":  "/recipe/banga-rice-nigeria"
+    },
+    {
+        "from":  "/dish/banga-soup-nigeria",
+        "to":  "/recipe/banga-soup-nigeria"
+    },
+    {
+        "from":  "/dish/blabl%C3%A1-sao-tome-and-principe",
+        "to":  "/recipe/blabla-sao-tome-and-principe"
+    },
+    {
+        "from":  "/dish/bofrot",
+        "to":  "/recipe/bofrot"
+    },
+    {
+        "from":  "/dish/boli-nigeria",
+        "to":  "/recipe/boli-nigeria"
+    },
+    {
+        "from":  "/dish/bouillie-de-mais-guin%C3%A9e-guinea",
+        "to":  "/recipe/bouillie-de-mais-guinee-guinea"
+    },
+    {
+        "from":  "/dish/chermoula-morocco",
+        "to":  "/recipe/chermoula-morocco"
+    },
+    {
+        "from":  "/dish/coconut-rice-nigeria-nigeria",
+        "to":  "/recipe/coconut-rice-nigeria-nigeria"
+    },
+    {
+        "from":  "/dish/crispy-chickpeas",
+        "to":  "/recipe/crispy-chickpeas"
+    },
+    {
+        "from":  "/dish/daraba-car",
+        "to":  "/recipe/daraba-car"
+    },
+    {
+        "from":  "/dish/dovi-zimbabwe",
+        "to":  "/recipe/dovi-zimbabwe"
+    },
+    {
+        "from":  "/dish/dressed-chicken-luwombo-uganda",
+        "to":  "/recipe/dressed-chicken-luwombo-uganda"
+    },
+    {
+        "from":  "/dish/eba-nigeria",
+        "to":  "/recipe/eba-nigeria"
+    },
+    {
+        "from":  "/dish/egbo-nigeria",
+        "to":  "/recipe/egbo-nigeria"
+    },
+    {
+        "from":  "/dish/egusi-fried-rice-nigeria",
+        "to":  "/recipe/egusi-fried-rice-nigeria"
+    },
+    {
+        "from":  "/dish/egusi-pepper-soup-nigeria",
+        "to":  "/recipe/egusi-pepper-soup-nigeria"
+    },
+    {
+        "from":  "/dish/egyptian-roasted-potatoes",
+        "to":  "/recipe/egyptian-roasted-potatoes"
+    },
+    {
+        "from":  "/dish/eru-afang-soup-nigeria-cameroon",
+        "to":  "/recipe/eru-afang-soup-nigeria-cameroon"
+    },
+    {
+        "from":  "/dish/gbegiri-nigeria",
+        "to":  "/recipe/gbegiri-nigeria"
+    },
+    {
+        "from":  "/dish/isiewu-nigeria",
+        "to":  "/recipe/isiewu-nigeria"
+    },
+    {
+        "from":  "/dish/jollof-rice-liberian",
+        "to":  "/recipe/jollof-rice-liberian"
+    },
+    {
+        "from":  "/dish/jollof-rice-nigeria",
+        "to":  "/recipe/jollof-rice-nigeria"
+    },
+    {
+        "from":  "/dish/kafteji-alexandrian-style",
+        "to":  "/recipe/kafteji-alexandrian-style"
+    },
+    {
+        "from":  "/dish/kanda-ti-nyma-central-african-republic",
+        "to":  "/recipe/kanda-ti-nyma-central-african-republic"
+    },
+    {
+        "from":  "/dish/kilishi-spiced-jerky-nigeria",
+        "to":  "/recipe/kilishi-spiced-jerky"
+    },
+    {
+        "from":  "/dish/kittelly-liberia",
+        "to":  "/recipe/kittelly-liberia"
+    },
+    {
+        "from":  "/dish/koko-porridge-nigeria-nigeria",
+        "to":  "/recipe/koko-porridge-nigeria-nigeria"
+    },
+    {
+        "from":  "/dish/kpomo-stew-nigeria",
+        "to":  "/recipe/kpomo-stew-nigeria"
+    },
+    {
+        "from":  "/dish/kunu-zaki-nigeria",
+        "to":  "/recipe/kunu-zaki-nigeria"
+    },
+    {
+        "from":  "/dish/laoka-madagascar",
+        "to":  "/recipe/laoka-madagascar"
+    },
+    {
+        "from":  "/dish/masa-waina-nigeria-north",
+        "to":  "/recipe/masa-waina-nigeria-north"
+    },
+    {
+        "from":  "/dish/miyan-geda-groundnut-soup-nigeria-north",
+        "to":  "/recipe/miyan-geda-groundnut-soup-nigeria-north"
+    },
+    {
+        "from":  "/dish/miyan-kubewa-nigeria",
+        "to":  "/recipe/miyan-kubewa-nigeria"
+    },
+    {
+        "from":  "/dish/miyan-kuka-baobab-leaf-soup-nigeria-north",
+        "to":  "/recipe/miyan-kuka-baobab-soup-nigeria"
+    },
+    {
+        "from":  "/dish/moi-moi-nigeria",
+        "to":  "/recipe/moi-moi-nigeria"
+    },
+    {
+        "from":  "/dish/moin-moin-steamed-bean-pudding-ng",
+        "to":  "/recipe/moin-moin-nigeria"
+    },
+    {
+        "from":  "/dish/mpunga-ndi-nsomba-malawi",
+        "to":  "/recipe/mpunga-ndi-nsomba-malawi"
+    },
+    {
+        "from":  "/dish/mullah-roab-sudan",
+        "to":  "/recipe/mullah-roab-sudan"
+    },
+    {
+        "from":  "/dish/ndiwo-yamasamba-malawi",
+        "to":  "/recipe/ndiwo-yamasamba-malawi"
+    },
+    {
+        "from":  "/dish/nhopi-zimbabwe",
+        "to":  "/recipe/nhopi-zimbabwe"
+    },
+    {
+        "from":  "/dish/nkwobi-nigeria",
+        "to":  "/recipe/nkwobi-nigeria"
+    },
+    {
+        "from":  "/dish/nunu-nigeria",
+        "to":  "/recipe/nunu-nigeria"
+    },
+    {
+        "from":  "/dish/obe-iru-nigeria",
+        "to":  "/recipe/obe-iru-nigeria"
+    },
+    {
+        "from":  "/dish/ofada-stew-nigeria",
+        "to":  "/recipe/ofada-stew-ayamase-green"
+    },
+    {
+        "from":  "/dish/ofe-nsala-white-soup-nigeria",
+        "to":  "/recipe/ofe-nsala-white-soup-nigeria"
+    },
+    {
+        "from":  "/dish/ofe-onugbu-nigeria",
+        "to":  "/recipe/ofe-onugbu-nigeria"
+    },
+    {
+        "from":  "/dish/ogbono-soup-ng",
+        "to":  "/recipe/ogbono-soup-ng"
+    },
+    {
+        "from":  "/dish/ogi-akamu-nigeria",
+        "to":  "/recipe/ogi-akamu-nigeria"
+    },
+    {
+        "from":  "/dish/oha-seed-sauce-nigeria",
+        "to":  "/recipe/oha-seed-sauce-nigeria"
+    },
+    {
+        "from":  "/dish/okpa-nigeria",
+        "to":  "/recipe/okpa-nigeria"
+    },
+    {
+        "from":  "/dish/okpeye-nigeria",
+        "to":  "/recipe/okpeye-nigeria"
+    },
+    {
+        "from":  "/dish/okra-soup-ng",
+        "to":  "/recipe/okra-soup-ng"
+    },
+    {
+        "from":  "/dish/owo-soup-nigeria",
+        "to":  "/recipe/owo-soup-nigeria"
+    },
+    {
+        "from":  "/dish/pepper-soup-nigeria",
+        "to":  "/recipe/pepper-soup-nigeria"
+    },
+    {
+        "from":  "/dish/plantain-porridge-nigeria",
+        "to":  "/recipe/plantain-porridge-nigeria"
+    },
+    {
+        "from":  "/dish/plasas-sierra-leone-cassava-leaf",
+        "to":  "/recipe/plasas-sierra-leone-cassava-leaf"
+    },
+    {
+        "from":  "/dish/plasas-sierra-leone-greens",
+        "to":  "/recipe/plasas-sierra-leone-greens"
+    },
+    {
+        "from":  "/dish/pounded-yam-nigeria",
+        "to":  "/recipe/pounded-yam-nigeria"
+    },
+    {
+        "from":  "/dish/pounded-yam-ofe-nsala-nigeria",
+        "to":  "/recipe/pounded-yam-ofe-nsala-nigeria"
+    },
+    {
+        "from":  "/dish/puff-puff-nigeria",
+        "to":  "/recipe/puff-puff-african-doughnuts"
+    },
+    {
+        "from":  "/dish/renga-renga-burundi",
+        "to":  "/recipe/renga-renga-burundi"
+    },
+    {
+        "from":  "/dish/riz-aux-arachides-car-central-african-republic",
+        "to":  "/recipe/riz-aux-arachides-car-central-african-republic"
+    },
+    {
+        "from":  "/dish/suya-skewers-ng",
+        "to":  "/recipe/suya-skewers-ng"
+    },
+    {
+        "from":  "/dish/t-fina",
+        "to":  "/recipe/t-fina"
+    },
+    {
+        "from":  "/dish/tuwo-shinkafa-with-miyan-taushe-nigeria-north",
+        "to":  "/recipe/tuwo-shinkafa-miyan-taushe-nigeria"
+    },
+    {
+        "from":  "/dish/yam-and-egg-sauce-nigeria",
+        "to":  "/recipe/yam-and-egg-sauce-nigeria"
+    },
+    {
+        "from":  "/dish/yam-porridge-asaro-nigeria",
+        "to":  "/recipe/yam-porridge-asaro-nigeria"
+    },
+    {
+        "from":  "/dish/yam-pottage-asaro-nigeria",
+        "to":  "/recipe/yam-porridge-asaro-nigeria"
+    },
+    {
+        "from":  "/dish/zobo-nigeria",
+        "to":  "/recipe/zobo-drink-nigeria"
+    },
+    {
+        "from":  "/recipe/abacha-african-salad-ng",
+        "to":  "/recipe/abacha-african-salad-nigeria"
+    },
+    {
+        "from":  "/recipe/abacha-with-ugba-ng",
+        "to":  "/recipe/abacha-ugba-ng"
+    },
+    {
+        "from":  "/recipe/achara-pickled-vegetables-ng",
+        "to":  "/recipe/achara-ng"
+    },
+    {
+        "from":  "/recipe/banga-soup-niger-delta-ng",
+        "to":  "/recipe/banga-soup-ng"
+    },
+    {
+        "from":  "/recipe/fufu-and-egusi-soup-nigeria",
+        "to":  "/recipe/fufu-and-egusi-soup"
+    },
+    {
+        "from":  "/recipe/kilishi-spiced-jerky-nigeria",
+        "to":  "/recipe/kilishi-spiced-jerky"
+    },
+    {
+        "from":  "/recipe/miyan-kuka-baobab-leaf-soup-nigeria-north",
+        "to":  "/recipe/miyan-kuka-baobab-soup-nigeria"
+    },
+    {
+        "from":  "/recipe/moin-moin-steamed-bean-pudding-ng",
+        "to":  "/recipe/moin-moin-nigeria"
+    },
+    {
+        "from":  "/recipe/ofada-rice-with-ayamase-sauce-ng",
+        "to":  "/recipe/ofada-rice-ng"
+    },
+    {
+        "from":  "/recipe/ofada-stew-nigeria",
+        "to":  "/recipe/ofada-stew-ayamase-green"
+    },
+    {
+        "from":  "/recipe/ofe-oha-oha-leaf-soup-nigeria",
+        "to":  "/recipe/ofe-oha-leaf-soup-nigeria"
+    },
+    {
+        "from":  "/recipe/puff-puff-nigeria",
+        "to":  "/recipe/puff-puff-african-doughnuts"
+    },
+    {
+        "from":  "/recipe/tuwo-shinkafa-with-miyan-taushe-nigeria-north",
+        "to":  "/recipe/tuwo-shinkafa-miyan-taushe-nigeria"
+    },
+    {
+        "from":  "/recipe/yam-pottage-asaro-nigeria",
+        "to":  "/recipe/yam-porridge-asaro-nigeria"
+    },
+    {
+        "from":  "/recipe/zobo-nigeria",
+        "to":  "/recipe/zobo-drink-nigeria"
+    },
+    {
+        "from":  "/recipes",
+        "to":  "/recipe/egusi-soup-ghana-v2-ghana"
+    },
+    {
+        "from":  "/story/ayib-ethiopia",
+        "to":  "/recipe/ayib-ethiopia"
+    },
+    {
+        "from":  "/story/ayimolou-togo",
+        "to":  "/recipe/ayimolou-togo"
+    },
+    {
+        "from":  "/story/baasto-somalia",
+        "to":  "/recipe/baasto-somalia"
+    },
+    {
+        "from":  "/story/baklawa",
+        "to":  "/recipe/baklawa"
+    },
+    {
+        "from":  "/story/bamia-south-sudan",
+        "to":  "/recipe/bamia-south-sudan"
+    },
+    {
+        "from":  "/story/banana-beer-uganda",
+        "to":  "/recipe/banana-beer-uganda"
+    },
+    {
+        "from":  "/story/banga-soup-niger-delta-ng",
+        "to":  "/recipe/banga-soup-ng"
+    },
+    {
+        "from":  "/story/banga-soup-nigeria",
+        "to":  "/recipe/banga-soup-nigeria"
+    },
+    {
+        "from":  "/story/beghrir",
+        "to":  "/recipe/beghrir"
+    },
+    {
+        "from":  "/story/beignets-de-banane-central-african-republic",
+        "to":  "/recipe/beignets-de-banane-central-african-republic"
+    },
+    {
+        "from":  "/story/benachin-fish-senegal",
+        "to":  "/recipe/benachin-fish-senegal"
+    },
+    {
+        "from":  "/story/benachin-vegetable-gambia",
+        "to":  "/recipe/benachin-vegetable-gambia"
+    },
+    {
+        "from":  "/story/binch-akara-sierra-leone-sierra-leone",
+        "to":  "/recipe/binch-akara-sierra-leone-sierra-leone"
+    },
+    {
+        "from":  "/story/bissap-burkinab",
+        "to":  "/recipe/bissap-burkinabe-burkina-faso"
+    },
+    {
+        "from":  "/story/bissap-hibiscus-tea-sn",
+        "to":  "/recipe/bissap-senegal"
+    },
+    {
+        "from":  "/story/bitterleaf-soup-cameroon",
+        "to":  "/recipe/bitterleaf-soup-cameroon"
+    },
+    {
+        "from":  "/story/blabl",
+        "to":  "/recipe/blabla-sao-tome-and-principe"
+    },
+    {
+        "from":  "/story/boerewors-south-africa",
+        "to":  "/recipe/boerewors-south-africa"
+    },
+    {
+        "from":  "/story/bofrot-ghana",
+        "to":  "/recipe/bofrot-ghana"
+    },
+    {
+        "from":  "/story/bonbon-coco-madagascar",
+        "to":  "/recipe/bonbon-coco-madagascar"
+    },
+    {
+        "from":  "/story/bondwe-zambia",
+        "to":  "/recipe/bondwe-zambia"
+    },
+    {
+        "from":  "/story/bouillie-chad",
+        "to":  "/recipe/bouillie-chad"
+    },
+    {
+        "from":  "/story/bouillon-tec-tec-seychelles",
+        "to":  "/recipe/bouillon-tec-tec-seychelles"
+    },
+    {
+        "from":  "/story/boule-et-sauce-gombo-chad",
+        "to":  "/recipe/boule-sauce-gombo-chad"
+    },
+    {
+        "from":  "/story/boulettes-de-poisson-s",
+        "to":  "/recipe/boulettes-de-poisson-seche-chad"
+    },
+    {
+        "from":  "/story/bouyon-bred-seychelles",
+        "to":  "/recipe/bouyon-bred-seychelles"
+    },
+    {
+        "from":  "/story/briouat-morocco",
+        "to":  "/recipe/briouat-morocco"
+    },
+    {
+        "from":  "/story/brochettes-burkina-faso",
+        "to":  "/recipe/brochettes-burkina-faso"
+    },
+    {
+        "from":  "/story/bsissa",
+        "to":  "/recipe/bsissa"
+    },
+    {
+        "from":  "/story/loso-na-madesu-republic-of-the-congo",
+        "to":  "/recipe/loso-na-madesu-republic-of-the-congo"
+    },
+    {
+        "from":  "/story/obe-iru-nigeria",
+        "to":  "/recipe/obe-iru-nigeria"
+    },
+    {
+        "from":  "/story/oha-seed-sauce-nigeria",
+        "to":  "/recipe/oha-seed-sauce-nigeria"
+    },
+    {
+        "from":  "/story/okra-soup-south-sudan",
+        "to":  "/recipe/okra-soup-south-sudan"
+    },
+    {
+        "from":  "/story/omaere-namibia",
+        "to":  "/recipe/omaere-namibia"
+    },
+    {
+        "from":  "/story/omajowa-namibia",
+        "to":  "/recipe/omajowa-namibia"
+    },
+    {
+        "from":  "/story/ondjuhwa-namibia",
+        "to":  "/recipe/ondjuhwa-namibia"
+    },
+    {
+        "from":  "/story/osbane",
+        "to":  "/recipe/osbane"
+    },
+    {
+        "from":  "/story/oshifima-namibia",
+        "to":  "/recipe/oshifima-namibia-pearl-millet"
+    },
+    {
+        "from":  "/story/owo-soup-nigeria",
+        "to":  "/recipe/owo-soup-nigeria"
+    },
+    {
+        "from":  "/story/palm-butter-soup-liberia-liberia",
+        "to":  "/recipe/palm-butter-soup-liberia-liberia"
+    },
+    {
+        "from":  "/story/pickled-fish-south-africa",
+        "to":  "/recipe/pickled-fish-south-africa"
+    },
+    {
+        "from":  "/story/pinon-benin",
+        "to":  "/recipe/pinon-benin"
+    },
+    {
+        "from":  "/story/plasas-sierra-leone",
+        "to":  "/recipe/plasas-sierra-leone-cassava-leaf"
+    },
+    {
+        "from":  "/story/poisson-",
+        "to":  "/recipe/poisson-sale-aux-bananes-gabon"
+    },
+    {
+        "from":  "/story/pondu-na-ngulu-republic-of-the-congo",
+        "to":  "/recipe/pondu-na-ngulu-republic-of-the-congo"
+    },
+    {
+        "from":  "/story/potbrood-namibia",
+        "to":  "/recipe/potbrood-namibia"
+    },
+    {
+        "from":  "/story/poulet-",
+        "to":  "/recipe/poulet-kedjenou-guinee-guinea"
+    },
+    {
+        "from":  "/story/poulet-dg-cameroon",
+        "to":  "/recipe/poulet-dg-cameroon"
+    },
+    {
+        "from":  "/story/poulet-kedjenou-guin",
+        "to":  "/recipe/poulet-kedjenou-guinee-guinea"
+    },
+    {
+        "from":  "/story/poulet-yassa-guin-en-guinea",
+        "to":  "/recipe/poulet-yassa-guinea"
+    },
+    {
+        "from":  "/story/p-te-togo-togo",
+        "to":  "/recipe/p-te-togo-togo"
+    },
+    {
+        "from":  "/story/pweza-wa-nazi-comoros",
+        "to":  "/recipe/pweza-wa-nazi-comoros"
+    },
+    {
+        "from":  "/story/ragout-d-igname-burkina-faso",
+        "to":  "/recipe/ragout-d-igname-burkina-faso"
+    },
+    {
+        "from":  "/story/ragout-digname-tchad-chad",
+        "to":  "/recipe/ragout-digname-tchad-chad"
+    },
+    {
+        "from":  "/story/ravitoto-mitsivalana-madagascar",
+        "to":  "/recipe/ravitoto-mitsivalana-madagascar"
+    },
+    {
+        "from":  "/story/rfissa-marocaine-morocco",
+        "to":  "/recipe/rfissa-marocaine-lentil"
+    },
+    {
+        "from":  "/story/riz-au-poisson-comorien-comoros",
+        "to":  "/recipe/riz-au-poisson-comorien-comoros"
+    },
+    {
+        "from":  "/story/riz-aux-arachides-car-central-african-republic",
+        "to":  "/recipe/riz-aux-arachides-car-central-african-republic"
+    },
+    {
+        "from":  "/story/rolex-roll-uganda",
+        "to":  "/recipe/rolex-roll-kampala-street"
+    },
+    {
+        "from":  "/story/rougaille-mauritius",
+        "to":  "/recipe/rougaille-mauritius"
+    }
+]

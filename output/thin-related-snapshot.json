@@ -1,0 +1,1712 @@
+{
+  "Gabon": [
+    {
+      "slug": "bissap-gabon",
+      "name": "Bissap",
+      "summary": "Hibiscus flower drink.",
+      "image": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/bissap-gabon.jpg"
+    },
+    {
+      "slug": "boisson-gingembre-gabon",
+      "name": "Boisson Gingembre",
+      "summary": "Spicy ginger drink.",
+      "image": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/boisson-gingembre-gabon.jpg"
+    },
+    {
+      "slug": "feuilles-de-manioc-gabon-gabon",
+      "name": "Feuilles de Manioc Gabon",
+      "summary": "Pounded cassava-leaf stew.",
+      "image": "https://i.pinimg.com/736x/bd/7e/c7/bd7ec71758ef8aab3774fa7a471b561b.jpg"
+    },
+    {
+      "slug": "nyembwe-chicken-gabon",
+      "name": "Nyembwe Chicken",
+      "summary": "Gabon’s national dish.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Produit_agricole_du_Gabon_38.jpg/1280px-Produit_agricole_du_Gabon_38.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "nyembwe-gabonais-palm-chicken",
+      "name": "Nyembwe Gabonais",
+      "summary": "Gabon's national chicken in palm nut sauce.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Plat_de_p%C3%A2tes_d%27arachide_%C3%A0_l%27%C3%A9pinard.jpg/1280px-Plat_de_p%C3%A2tes_d%27arachide_%C3%A0_l%27%C3%A9pinard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "odika-sauce-gabon",
+      "name": "Odika Sauce",
+      "summary": "Wild-mango-seed sauce.",
+      "image": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/odika-sauce-gabon.png"
+    },
+    {
+      "slug": "poisson-a-l-etouffee-gabon",
+      "name": "Poisson a l Etouffee",
+      "summary": "Fish smothered with leaves, pepper and spices.",
+      "image": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/poisson-a-l-etouffee-gabon.jpg"
+    },
+    {
+      "slug": "poisson-salé-aux-bananes-gabon",
+      "name": "Poisson Salé aux Bananes",
+      "summary": "Salted fish with plantains.",
+      "image": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/poisson-sal-aux-bananes-gabon.jpg"
+    }
+  ],
+  "Republic of the Congo": [
+    {
+      "slug": "karkanji-republic-of-the-congo",
+      "name": "Karkanji",
+      "summary": "Hibiscus drink.",
+      "image": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/karkanji-republic-of-the-congo.jpg"
+    },
+    {
+      "slug": "liboke-ya-malangwa-republic-of-the-congo",
+      "name": "Liboke ya Malangwa",
+      "summary": "Leaf-steamed river fish.",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCAM4Txsw4q9EdG3gybBXhvFeySfecHSIZM-QxoWGlRonzk7CyuB4IjgzA&s=10"
+    },
+    {
+      "slug": "loso-na-madesu-republic-of-the-congo",
+      "name": "Loso na Madesu",
+      "summary": "Rice and beans.",
+      "image": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/loso-na-madesu-republic-of-the-congo.jpg"
+    },
+    {
+      "slug": "pondu-na-ngulu-republic-of-the-congo",
+      "name": "Pondu na Ngulu",
+      "summary": "Pounded cassava leaves with pork.",
+      "image": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/pondu-na-ngulu-republic-of-the-congo.jpg"
+    },
+    {
+      "slug": "poulet-à-la-nyembwe-congo-republic-of-the-congo",
+      "name": "Poulet à la Nyembwe Congo",
+      "summary": "Palm-butter chicken.",
+      "image": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/poulet-la-nyembwe-congo-republic-of-the-congo.jpg"
+    },
+    {
+      "slug": "poulet-moambe-congo",
+      "name": "Poulet Moambé",
+      "summary": "Congo's national dish — chicken simmered in a rich, velvety palm butter sauce with okra and spinach,",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Cassava_-dried_tuber_pieces_and_ground_flour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    },
+    {
+      "slug": "saka-madesu-republic-of-the-congo",
+      "name": "Saka Madesu",
+      "summary": "Cassava-leaf and bean stew.",
+      "image": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/saka-madesu-republic-of-the-congo.jpg"
+    },
+    {
+      "slug": "saka-saka-congo",
+      "name": "Saka Saka Congolais",
+      "summary": "Finely pounded cassava leaves slow-cooked with palm oil, smoked fish, and peanut butter — a beloved ",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Chikwangue-_Traditional_African_Food_prepared_in_Leaves.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    },
+    {
+      "slug": "smoked-fish-republic-of-the-congo",
+      "name": "Smoked Fish",
+      "summary": "Smoked river fish served with cassava or plantain.",
+      "image": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/smoked-fish-republic-of-the-congo.jpg"
+    },
+    {
+      "slug": "tea-republic-of-the-congo",
+      "name": "Tea",
+      "summary": "Sweet tea with milk.",
+      "image": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/tea-republic-of-the-congo.jpg"
+    }
+  ],
+  "Tanzania": [
+    {
+      "slug": "chipsi-mayai-tanzanian-omelette",
+      "name": "Chipsi Mayai",
+      "summary": "Tanzania's iconic fry omelette — the ultimate Dar es Salaam street food.",
+      "image": "https://images.unsplash.com/photo-1551024506-0bccd828d307?w=800"
+    },
+    {
+      "slug": "coconut-bean-soup-tanzania",
+      "name": "Coconut Bean Soup",
+      "summary": "Coastal Tanzanian soup of kidney beans simmered in coconut milk with turmeric and lime.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Traditional_Tanzanian_food_-_pilau_kuku%2C_mishkaki%2C_ndizi%2C_%26c..JPG/1280px-Traditional_Tanzanian_food_-_pilau_kuku%2C_mishkaki%2C_ndizi%2C_%26c..JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "mchuzi-wa-samaki-tanzania",
+      "name": "Mchuzi wa Samaki",
+      "summary": "Tanzanian coconut fish curry with turmeric, tamarind, and fresh vegetables - a coastal dinner specia",
+      "image": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/mchuzi-wa-samaki-tanzania-auth-v1.jpg"
+    },
+    {
+      "slug": "mkate-mayai",
+      "name": "Mkate Mayai",
+      "summary": "Bread omelette - street food breakfast specialty.",
+      "image": "https://images.unsplash.com/photo-1509722747041-616f39b57569?w=1200&q=85&fm=jpg"
+    },
+    {
+      "slug": "pilau",
+      "name": "Pilau",
+      "summary": "Fragrant spiced rice with meat. Swahili coastal specialty.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Polu.jpg/1280px-Polu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "pweza-wa-nazi-octopus-zanzibar",
+      "name": "Pweza wa Nazi (Octopus in Coconut)",
+      "summary": "Coastal favorite.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/THE_TANZANIAN_FOOD.jpg/1280px-THE_TANZANIAN_FOOD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "tangawizi-tanzania",
+      "name": "Tangawizi",
+      "summary": "Intense Tanzanian fresh ginger juice with lime - a fiery, refreshing drink sold across the country.",
+      "image": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/tangawizi-tanzania-auth-v2.jpg"
+    },
+    {
+      "slug": "urojo-tanzania",
+      "name": "Urojo",
+      "summary": "Zanzibar Mix Street Soup. Often referred to as \"Zanzibar Mix,\" this is a legendary street food from ",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Urojo_Zanzibar_112018.jpg"
+    },
+    {
+      "slug": "urojo-mix-zanzibar-stonetown",
+      "name": "Urojo Mix",
+      "summary": "Zanzibar's famous \"mix\" — tangy tamarind broth with bhajias, eggs, and mango.",
+      "image": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/urojo-mix-zanzibar-stonetown-auth-v1.jpg"
+    },
+    {
+      "slug": "vitumbua-tanzania",
+      "name": "Vitumbua",
+      "summary": "Crispy coconut rice pancakes, sweetened and spiced with cardamom - a beloved Swahili breakfast from ",
+      "image": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/vitumbua-tanzania-auth-v1.jpg"
+    }
+  ],
+  "Uganda": [
+    {
+      "slug": "barafu-uganda",
+      "name": "Barafu",
+      "summary": "Ugandan Fruit Popsicles. Named after the Swahili word for ice, these popsicles are a staple in Ugand",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Picol%C3%A9_2026-08-07_fruit_pops.jpg"
+    },
+    {
+      "slug": "bushera-uganda",
+      "name": "Bushera",
+      "summary": "Ugandan fermented millet and sorghum drink - thick, tangy, and naturally probiotic.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/A_lady_Drawing_Hot_Water_to_To_make_Bushera_from_The_Kyafola_Hot_Springs.jpg/1280px-A_lady_Drawing_Hot_Water_to_To_make_Bushera_from_The_Kyafola_Hot_Springs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "luwombo-uganda",
+      "name": "Luwombo",
+      "summary": "Ugandan chicken or beef stew slow-steamed in banana leaves - a royal dinner dish from the Buganda ki",
+      "image": "https://images.unsplash.com/photo-1598103442097-8b74394b95c6?w=800&auto=format&fit=crop"
+    },
+    {
+      "slug": "luwombo-royal-buganda",
+      "name": "Luwombo Royal",
+      "summary": "Ugandan stew steamed in banana leaves — a royal Buganda ceremonial dish.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Cow_peas%2C_cuisine_of_Uganda.jpg/1280px-Cow_peas%2C_cuisine_of_Uganda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "matoke-uganda",
+      "name": "Matoke",
+      "summary": "Steamed and mashed green bananas with a peanut and tomato sauce - Uganda's beloved national lunch.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Matoke_market_in_kampala_uganda_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    },
+    {
+      "slug": "matoke-banana-stew-uganda",
+      "name": "Matoke (Banana Stew)",
+      "summary": "Everyday Ugandan staple.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Ugandan_matooke_food.jpg/1280px-Ugandan_matooke_food.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "matoke-with-beef-stew",
+      "name": "Matoke with Beef Stew",
+      "summary": "A traditional Ugandan dish made with steamed plantains (matoke) and hearty beef stew. It’s a symbol ",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Matoke_and_Chicken.jpg/1280px-Matoke_and_Chicken.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "queen-cake-uganda",
+      "name": "Queen Cake",
+      "summary": "Ugandan Sponge Treat. A ubiquitous tea-time treat found in Ugandan cafes, reflecting European baking",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5e/G%C3%A2teau_Reine_%C3%89lisabeth_-_pointe.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+    },
+    {
+      "slug": "rolex-uganda",
+      "name": "Rolex",
+      "summary": "Ugandan street food sensation - a thin chapati rolled around a spiced egg omelette with fresh vegeta",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Rolex_GMT_Master_II_Pepsi.jpg/1280px-Rolex_GMT_Master_II_Pepsi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "rolex-roll-kampala-street",
+      "name": "Rolex Roll",
+      "summary": "Uganda's iconic rolled egg chapati — Kampala's favorite street food.",
+      "image": "https://live.staticflickr.com/65535/52117230239_d5459c20d4_b.jpg"
+    },
+    {
+      "slug": "waragi-uganda",
+      "name": "Waragi",
+      "summary": "Ugandan Traditional Potent Spirit. Known as Uganda’s most potent spirit, it has a formidable reputat",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Waragi_small.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+    }
+  ],
+  "suspects": [
+    {
+      "slug": "coconut-bean-soup-tanzania",
+      "name": "Coconut Bean Soup",
+      "country": "Tanzania",
+      "status": "published",
+      "noindex": false,
+      "summary": "Coastal Tanzanian soup of kidney beans simmered in coconut milk with turmeric and lime."
+    },
+    {
+      "slug": "mchuzi-wa-samaki-tanzania",
+      "name": "Mchuzi wa Samaki",
+      "country": "Tanzania",
+      "status": "published",
+      "noindex": false,
+      "summary": "Tanzanian coconut fish curry with turmeric, tamarind, and fresh vegetables - a coastal dinner specialty."
+    },
+    {
+      "slug": "pweza-wa-nazi-octopus-zanzibar",
+      "name": "Pweza wa Nazi (Octopus in Coconut)",
+      "country": "Tanzania",
+      "status": "published",
+      "noindex": false,
+      "summary": "Coastal favorite."
+    },
+    {
+      "slug": "urojo-tanzania",
+      "name": "Urojo",
+      "country": "Tanzania",
+      "status": "published",
+      "noindex": false,
+      "summary": "Zanzibar Mix Street Soup. Often referred to as \"Zanzibar Mix,\" this is a legendary street food from the island of Zanzib"
+    },
+    {
+      "slug": "urojo-mix-zanzibar-stonetown",
+      "name": "Urojo Mix",
+      "country": "Tanzania",
+      "status": "published",
+      "noindex": false,
+      "summary": "Zanzibar's famous \"mix\" — tangy tamarind broth with bhajias, eggs, and mango."
+    },
+    {
+      "slug": "saka-saka-congo",
+      "name": "Saka Saka Congolais",
+      "country": "Republic of the Congo",
+      "status": "published",
+      "noindex": false,
+      "summary": "Finely pounded cassava leaves slow-cooked with palm oil, smoked fish, and peanut butter — a beloved everyday Congolese s"
+    },
+    {
+      "slug": "pondu-na-ngulu-republic-of-the-congo",
+      "name": "Pondu na Ngulu",
+      "country": "Republic of the Congo",
+      "status": "published",
+      "noindex": false,
+      "summary": "Pounded cassava leaves with pork."
+    },
+    {
+      "slug": "smoked-fish-republic-of-the-congo",
+      "name": "Smoked Fish",
+      "country": "Republic of the Congo",
+      "status": "published",
+      "noindex": false,
+      "summary": "Smoked river fish served with cassava or plantain."
+    },
+    {
+      "slug": "feuilles-de-manioc-gabon-gabon",
+      "name": "Feuilles de Manioc Gabon",
+      "country": "Gabon",
+      "status": "published",
+      "noindex": false,
+      "summary": "Pounded cassava-leaf stew."
+    },
+    {
+      "slug": "nyembwe-chicken-gabon",
+      "name": "Nyembwe Chicken",
+      "country": "Gabon",
+      "status": "published",
+      "noindex": false,
+      "summary": "Gabon’s national dish."
+    },
+    {
+      "slug": "nyembwe-gabonais-palm-chicken",
+      "name": "Nyembwe Gabonais",
+      "country": "Gabon",
+      "status": "published",
+      "noindex": false,
+      "summary": "Gabon's national chicken in palm nut sauce."
+    },
+    {
+      "slug": "bushera-uganda",
+      "name": "Bushera",
+      "country": "Uganda",
+      "status": "published",
+      "noindex": false,
+      "summary": "Ugandan fermented millet and sorghum drink - thick, tangy, and naturally probiotic."
+    },
+    {
+      "slug": "matoke-uganda",
+      "name": "Matoke",
+      "country": "Uganda",
+      "status": "published",
+      "noindex": false,
+      "summary": "Steamed and mashed green bananas with a peanut and tomato sauce - Uganda's beloved national lunch."
+    },
+    {
+      "slug": "luwombo-uganda",
+      "name": "Luwombo",
+      "country": "Uganda",
+      "status": "published",
+      "noindex": false,
+      "summary": "Ugandan chicken or beef stew slow-steamed in banana leaves - a royal dinner dish from the Buganda kingdom."
+    },
+    {
+      "slug": "luwombo-royal-buganda",
+      "name": "Luwombo Royal",
+      "country": "Uganda",
+      "status": "published",
+      "noindex": false,
+      "summary": "Ugandan stew steamed in banana leaves — a royal Buganda ceremonial dish."
+    },
+    {
+      "slug": "ifisashi-zambia",
+      "name": "Ifisashi",
+      "country": "Zambia",
+      "status": "published",
+      "noindex": false,
+      "summary": "Zambian vegetables simmered in a rich peanut sauce - a nutritious vegetarian lunch served with nshima."
+    },
+    {
+      "slug": "ifisashi-zambian-greens-peanut",
+      "name": "Ifisashi Zambian",
+      "country": "Zambia",
+      "status": "published",
+      "noindex": false,
+      "summary": "Zambian greens in peanut sauce — a creamy, protein-rich vegetarian staple."
+    },
+    {
+      "slug": "dovi-zimbabwe-peanut-stew",
+      "name": "Dovi",
+      "country": "Zimbabwe",
+      "status": "published",
+      "noindex": false,
+      "summary": "Zimbabwean peanut butter stew with chicken and greens — hearty, creamy, and deeply satisfying."
+    },
+    {
+      "slug": "banku-ghana",
+      "name": "Banku",
+      "country": "Ghana",
+      "status": "published",
+      "noindex": false,
+      "summary": "Fermented corn and cassava dough — Ga and Ewe communities' beloved swallow with a distinctive sour taste."
+    }
+  ],
+  "flaggedAll": [
+    {
+      "slug": "ifisashi-peanut-greens-zambia",
+      "name": "Ifisashi (Peanut Greens)",
+      "country": "Zambia",
+      "nearPublic": [
+        {
+          "slug": "ifisashi-zambian-greens-peanut",
+          "name": "Ifisashi Zambian",
+          "score": 0.25
+        },
+        {
+          "slug": "ifisashi-zambia",
+          "name": "Ifisashi",
+          "score": 0.33
+        }
+      ],
+      "nearDrafts": []
+    },
+    {
+      "slug": "achu-soup-cameroon",
+      "name": "Achu Soup",
+      "country": "Cameroon",
+      "nearPublic": [
+        {
+          "slug": "achu-yellow-soup-cameroon",
+          "name": "Achu and Yellow Soup",
+          "score": 0.67
+        }
+      ],
+      "nearDrafts": []
+    },
+    {
+      "slug": "isombe-rwanda-drc",
+      "name": "Isombe",
+      "country": "Rwanda",
+      "nearPublic": [
+        {
+          "slug": "isombe-rwanda",
+          "name": "Isombe",
+          "score": 1
+        }
+      ],
+      "nearDrafts": []
+    },
+    {
+      "slug": "maharage-ya-nazi-tanzania",
+      "name": "Maharage ya Nazi",
+      "country": "Tanzania",
+      "nearPublic": [],
+      "nearDrafts": [
+        {
+          "slug": "wali-na-maharage-ya-nazi",
+          "name": "Wali na Maharage ya Nazi"
+        }
+      ]
+    },
+    {
+      "slug": "malewa-uganda",
+      "name": "Malewa",
+      "country": "Uganda",
+      "nearPublic": [],
+      "nearDrafts": [
+        {
+          "slug": "malewa-smoked-bamboo-uganda",
+          "name": "Malewa (Smoked Bamboo Shoots)"
+        }
+      ]
+    },
+    {
+      "slug": "miyan-geda-groundnut-soup-nigeria-north",
+      "name": "Miyan Geda (Groundnut Soup)",
+      "country": "Nigeria",
+      "nearPublic": [
+        {
+          "slug": "groundnut-soup-nigeria",
+          "name": "Groundnut Soup",
+          "score": 0.5
+        }
+      ],
+      "nearDrafts": []
+    },
+    {
+      "slug": "nsenene-uganda",
+      "name": "Nsenene",
+      "country": "Uganda",
+      "nearPublic": [],
+      "nearDrafts": [
+        {
+          "slug": "luwombo-nsenene-uganda",
+          "name": "Luwombo ya Nsenene"
+        }
+      ]
+    },
+    {
+      "slug": "kaimati-mahamri-breakfast-kenya-tanzania",
+      "name": "Kaimati/Mahamri Breakfast",
+      "country": "Kenya",
+      "nearPublic": [
+        {
+          "slug": "mahamri-kenya",
+          "name": "Mahamri",
+          "score": 0.33
+        }
+      ],
+      "nearDrafts": []
+    },
+    {
+      "slug": "kapenta-zambia",
+      "name": "Kapenta",
+      "country": "Zambia",
+      "nearPublic": [
+        {
+          "slug": "kapenta-sadza-zambia",
+          "name": "Kapenta with Sadza",
+          "score": 0.5
+        },
+        {
+          "slug": "nshima-kapenta-zambia-zimbabwe",
+          "name": "Nshima with Kapenta",
+          "score": 0.5
+        }
+      ],
+      "nearDrafts": []
+    },
+    {
+      "slug": "wali-wa-nazi-tanzania",
+      "name": "Wali wa Nazi",
+      "country": "Tanzania",
+      "nearPublic": [],
+      "nearDrafts": [
+        {
+          "slug": "wali-na-maharage-ya-nazi",
+          "name": "Wali na Maharage ya Nazi"
+        }
+      ]
+    },
+    {
+      "slug": "xima-mozambique-staple",
+      "name": "Xima",
+      "country": "Mozambique",
+      "nearPublic": [],
+      "nearDrafts": [
+        {
+          "slug": "xima-mozambique",
+          "name": "Xima"
+        }
+      ]
+    },
+    {
+      "slug": "obushera-uganda",
+      "name": "Obushera",
+      "country": "Uganda",
+      "nearPublic": [
+        {
+          "slug": "bushera-uganda",
+          "name": "Bushera",
+          "score": 0
+        }
+      ],
+      "nearDrafts": []
+    },
+    {
+      "slug": "saka-saka-ya-congo",
+      "name": "Saka-Saka ya Congo",
+      "country": "Republic of the Congo",
+      "nearPublic": [
+        {
+          "slug": "saka-saka-congo",
+          "name": "Saka Saka Congolais",
+          "score": 0.5
+        }
+      ],
+      "nearDrafts": [
+        {
+          "slug": "smoked-fish-saka-saka-congo",
+          "name": "Smoked Fish with Saka-Saka"
+        }
+      ]
+    },
+    {
+      "slug": "succotash-equatorial-guinea",
+      "name": "Succotash Equatoguinean",
+      "country": "Equatorial Guinea",
+      "nearPublic": [
+        {
+          "slug": "succotash-pescado-eq-guinea",
+          "name": "Succotash de Pescado",
+          "score": 0.33
+        }
+      ],
+      "nearDrafts": []
+    },
+    {
+      "slug": "banku-gh",
+      "name": "Banku (Fermented Corn & Cassava)",
+      "country": "Ghana",
+      "nearPublic": [
+        {
+          "slug": "banku-ghana",
+          "name": "Banku",
+          "score": 0.25
+        }
+      ],
+      "nearDrafts": []
+    },
+    {
+      "slug": "chambo-ya-kuuka-malawi",
+      "name": "Chambo ya Kuuka",
+      "country": "Malawi",
+      "nearPublic": [
+        {
+          "slug": "chambo-malawi",
+          "name": "Chambo",
+          "score": 0.5
+        }
+      ],
+      "nearDrafts": []
+    },
+    {
+      "slug": "dholl-puri-cari-gros-pois-mauritius",
+      "name": "Dholl Puri with Cari Gros Pois",
+      "country": "Mauritius",
+      "nearPublic": [
+        {
+          "slug": "dholl-puri-mauritius",
+          "name": "Dholl Puri",
+          "score": 0.4
+        }
+      ],
+      "nearDrafts": []
+    },
+    {
+      "slug": "dovi-zimbabwe",
+      "name": "Dovi",
+      "country": "Zimbabwe",
+      "nearPublic": [
+        {
+          "slug": "dovi-zimbabwe-peanut-stew",
+          "name": "Dovi",
+          "score": 1
+        }
+      ],
+      "nearDrafts": []
+    },
+    {
+      "slug": "eru-afang-soup-nigeria-cameroon",
+      "name": "Eru (Afang) Soup",
+      "country": "Nigeria",
+      "nearPublic": [
+        {
+          "slug": "afang-soup-nigeria",
+          "name": "Afang Soup",
+          "score": 0.67
+        }
+      ],
+      "nearDrafts": []
+    },
+    {
+      "slug": "luwombo-nsenene-uganda",
+      "name": "Luwombo ya Nsenene",
+      "country": "Uganda",
+      "nearPublic": [
+        {
+          "slug": "luwombo-uganda",
+          "name": "Luwombo",
+          "score": 0.5
+        }
+      ],
+      "nearDrafts": [
+        {
+          "slug": "nsenene-uganda",
+          "name": "Nsenene"
+        }
+      ]
+    },
+    {
+      "slug": "firfir-chechebsa-ethiopia-eritrea",
+      "name": "Firfir (Chechebsa)",
+      "country": "Ethiopia",
+      "nearPublic": [],
+      "nearDrafts": [
+        {
+          "slug": "firfir-ethiopia",
+          "name": "Firfir"
+        }
+      ]
+    },
+    {
+      "slug": "firfir-ethiopia",
+      "name": "Firfir",
+      "country": "Ethiopia",
+      "nearPublic": [],
+      "nearDrafts": [
+        {
+          "slug": "firfir-chechebsa-ethiopia-eritrea",
+          "name": "Firfir (Chechebsa)"
+        }
+      ]
+    },
+    {
+      "slug": "luwombo-steamed-uganda",
+      "name": "Luwombo (Steamed in Banana Leaves)",
+      "country": "Uganda",
+      "nearPublic": [
+        {
+          "slug": "luwombo-uganda",
+          "name": "Luwombo",
+          "score": 0.25
+        }
+      ],
+      "nearDrafts": []
+    },
+    {
+      "slug": "mahshi-cromb-egypt",
+      "name": "Mahshi Cromb",
+      "country": "Egypt",
+      "nearPublic": [
+        {
+          "slug": "mahshi-cromb-cairo-egypt",
+          "name": "Mahshi Cromb Cairo",
+          "score": 0.67
+        }
+      ],
+      "nearDrafts": []
+    },
+    {
+      "slug": "malewa-smoked-bamboo-uganda",
+      "name": "Malewa (Smoked Bamboo Shoots)",
+      "country": "Uganda",
+      "nearPublic": [],
+      "nearDrafts": [
+        {
+          "slug": "malewa-uganda",
+          "name": "Malewa"
+        }
+      ]
+    },
+    {
+      "slug": "miyan-kuka-nigeria",
+      "name": "Miyan Kuka",
+      "country": "Nigeria",
+      "nearPublic": [
+        {
+          "slug": "miyan-kuka-baobab-soup-nigeria",
+          "name": "Miyan Kuka (Baobab Leaf Soup)",
+          "score": 0.4
+        }
+      ],
+      "nearDrafts": []
+    },
+    {
+      "slug": "mopane-worms-zimbabwe",
+      "name": "Mopane Worms",
+      "country": "Zimbabwe",
+      "nearPublic": [
+        {
+          "slug": "madora-zimbabwe-mopane-worms",
+          "name": "Madora",
+          "score": 0
+        }
+      ],
+      "nearDrafts": []
+    },
+    {
+      "slug": "nshima-zambia",
+      "name": "Nshima",
+      "country": "Zambia",
+      "nearPublic": [
+        {
+          "slug": "nshima-ne-ndiwo-zambia",
+          "name": "Nshima ne Ndiwo",
+          "score": 0.5
+        },
+        {
+          "slug": "nshima-kapenta-zambia-zimbabwe",
+          "name": "Nshima with Kapenta",
+          "score": 0.5
+        }
+      ],
+      "nearDrafts": []
+    },
+    {
+      "slug": "ofe-oha-nigeria",
+      "name": "Ofe Oha",
+      "country": "Nigeria",
+      "nearPublic": [
+        {
+          "slug": "ofe-oha-leaf-soup-nigeria",
+          "name": "Ofe Oha (Oha Leaf Soup)",
+          "score": 0.5
+        }
+      ],
+      "nearDrafts": []
+    },
+    {
+      "slug": "pweza-wa-nazi-tanzania",
+      "name": "Pweza wa Nazi",
+      "country": "Tanzania",
+      "nearPublic": [
+        {
+          "slug": "pweza-wa-nazi-octopus-zanzibar",
+          "name": "Pweza wa Nazi (Octopus in Coconut)",
+          "score": 0.5
+        }
+      ],
+      "nearDrafts": []
+    },
+    {
+      "slug": "rfalfouza-morocco",
+      "name": "Rfalfouza",
+      "country": "Morocco",
+      "nearPublic": [
+        {
+          "slug": "rfalfouza-almond-orange-cake-morocco",
+          "name": "Rfalfouza (Almond-Orange Semolina Cake)",
+          "score": 0.2
+        }
+      ],
+      "nearDrafts": []
+    },
+    {
+      "slug": "smoked-fish-saka-saka-congo",
+      "name": "Smoked Fish with Saka-Saka",
+      "country": "Republic of the Congo",
+      "nearPublic": [
+        {
+          "slug": "saka-saka-congo",
+          "name": "Saka Saka Congolais",
+          "score": 0.25
+        },
+        {
+          "slug": "smoked-fish-republic-of-the-congo",
+          "name": "Smoked Fish",
+          "score": 0.67
+        }
+      ],
+      "nearDrafts": [
+        {
+          "slug": "saka-saka-ya-congo",
+          "name": "Saka-Saka ya Congo"
+        }
+      ]
+    },
+    {
+      "slug": "thiakry-degue-senegal",
+      "name": "Thiakry (Degue)",
+      "country": "Senegal",
+      "nearPublic": [
+        {
+          "slug": "thiakry-senegal",
+          "name": "Thiakry",
+          "score": 0.5
+        }
+      ],
+      "nearDrafts": []
+    },
+    {
+      "slug": "urojo-zanzibar-mix-tanzania",
+      "name": "Urojo (Zanzibar Mix)",
+      "country": "Tanzania",
+      "nearPublic": [
+        {
+          "slug": "urojo-mix-zanzibar-stonetown",
+          "name": "Urojo Mix",
+          "score": 0.67
+        }
+      ],
+      "nearDrafts": []
+    },
+    {
+      "slug": "vetkoek-mince-south-africa",
+      "name": "Vetkoek with Mince",
+      "country": "South Africa",
+      "nearPublic": [
+        {
+          "slug": "vetkoek-south-africa",
+          "name": "Vetkoek",
+          "score": 0.5
+        }
+      ],
+      "nearDrafts": []
+    },
+    {
+      "slug": "wali-na-maharage-ya-nazi",
+      "name": "Wali na Maharage ya Nazi",
+      "country": "Tanzania",
+      "nearPublic": [],
+      "nearDrafts": [
+        {
+          "slug": "maharage-ya-nazi-tanzania",
+          "name": "Maharage ya Nazi"
+        },
+        {
+          "slug": "wali-wa-nazi-tanzania",
+          "name": "Wali wa Nazi"
+        }
+      ]
+    },
+    {
+      "slug": "xima-mozambique",
+      "name": "Xima",
+      "country": "Mozambique",
+      "nearPublic": [],
+      "nearDrafts": [
+        {
+          "slug": "xima-mozambique-staple",
+          "name": "Xima"
+        }
+      ]
+    }
+  ],
+  "cleanThin": [
+    {
+      "country": "Gabon",
+      "published": [
+        {
+          "slug": "boisson-gingembre-gabon",
+          "name": "Boisson Gingembre"
+        },
+        {
+          "slug": "bissap-gabon",
+          "name": "Bissap"
+        },
+        {
+          "slug": "odika-sauce-gabon",
+          "name": "Odika Sauce"
+        },
+        {
+          "slug": "poisson-salé-aux-bananes-gabon",
+          "name": "Poisson Salé aux Bananes"
+        },
+        {
+          "slug": "feuilles-de-manioc-gabon-gabon",
+          "name": "Feuilles de Manioc Gabon"
+        },
+        {
+          "slug": "nyembwe-chicken-gabon",
+          "name": "Nyembwe Chicken"
+        },
+        {
+          "slug": "nyembwe-gabonais-palm-chicken",
+          "name": "Nyembwe Gabonais"
+        },
+        {
+          "slug": "poisson-a-l-etouffee-gabon",
+          "name": "Poisson a l Etouffee"
+        }
+      ],
+      "drafts": [
+        {
+          "slug": "bush-meat-stew-gabon",
+          "name": "Bush Meat Stew",
+          "country": "Gabon",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Wild game meat stew with vegetables, palm oil, and forest spices.",
+          "nearPublic": [],
+          "nearDrafts": []
+        },
+        {
+          "slug": "atanga-et-manioc-gabon",
+          "name": "Atanga et Manioc",
+          "country": "Gabon",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Safou plum with cassava.",
+          "nearPublic": [],
+          "nearDrafts": []
+        },
+        {
+          "slug": "plantain-fritters-gabon",
+          "name": "Plantain Fritters",
+          "country": "Gabon",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Ripe plantains fried in palm or vegetable oil until caramelised and golden.",
+          "nearPublic": [],
+          "nearDrafts": []
+        },
+        {
+          "slug": "bananes-au-four-gabon",
+          "name": "Bananes au Four",
+          "country": "Gabon",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Oven-baked or fire-roasted plantains with spiced oil or palm butter.",
+          "nearPublic": [],
+          "nearDrafts": []
+        },
+        {
+          "slug": "flan-de-coco-gabon",
+          "name": "Flan de Coco",
+          "country": "Gabon",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Coconut flan — a French-influenced dessert beloved in Gabonese urban cuisine.",
+          "nearPublic": [],
+          "nearDrafts": []
+        },
+        {
+          "slug": "fumbwa-gabonese-gabon",
+          "name": "Fumbwa Gabonese Style",
+          "country": "Gabon",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Wild spinach cooked Gabonese-style with palm oil and smoked fish.",
+          "nearPublic": [],
+          "nearDrafts": []
+        }
+      ]
+    },
+    {
+      "country": "Republic of the Congo",
+      "published": [
+        {
+          "slug": "loso-na-madesu-republic-of-the-congo",
+          "name": "Loso na Madesu"
+        },
+        {
+          "slug": "pondu-na-ngulu-republic-of-the-congo",
+          "name": "Pondu na Ngulu"
+        },
+        {
+          "slug": "liboke-ya-malangwa-republic-of-the-congo",
+          "name": "Liboke ya Malangwa"
+        },
+        {
+          "slug": "poulet-moambe-congo",
+          "name": "Poulet Moambé"
+        },
+        {
+          "slug": "saka-saka-congo",
+          "name": "Saka Saka Congolais"
+        },
+        {
+          "slug": "karkanji-republic-of-the-congo",
+          "name": "Karkanji"
+        },
+        {
+          "slug": "poulet-à-la-nyembwe-congo-republic-of-the-congo",
+          "name": "Poulet à la Nyembwe Congo"
+        },
+        {
+          "slug": "saka-madesu-republic-of-the-congo",
+          "name": "Saka Madesu"
+        },
+        {
+          "slug": "smoked-fish-republic-of-the-congo",
+          "name": "Smoked Fish"
+        },
+        {
+          "slug": "tea-republic-of-the-congo",
+          "name": "Tea"
+        }
+      ],
+      "drafts": [
+        {
+          "slug": "viande-bouchanee-congo",
+          "name": "Viande Bouchanée",
+          "country": "Republic of the Congo",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Smoked and dried game or domestic meat used in Congolese stews.",
+          "nearPublic": [],
+          "nearDrafts": []
+        },
+        {
+          "slug": "bean-and-plantain-stew",
+          "name": "Bean and Plantain Stew",
+          "country": "Republic of the Congo",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Slow-cooked beans with plantains in a palm oil and aromatic base.",
+          "nearPublic": [],
+          "nearDrafts": []
+        },
+        {
+          "slug": "mikate-ya-congo-republic-of-the-congo",
+          "name": "Mikate ya Congo",
+          "country": "Republic of the Congo",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Sweet fried dough.",
+          "nearPublic": [],
+          "nearDrafts": []
+        },
+        {
+          "slug": "cassava-leaf-stew-central-africa",
+          "name": "Cassava Leaf Stew",
+          "country": "Republic of the Congo",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Pounded cassava leaves cooked with palm oil and protein — a Central African essential.",
+          "nearPublic": [],
+          "nearDrafts": []
+        },
+        {
+          "slug": "saka-saka-ya-congo",
+          "name": "Saka-Saka ya Congo",
+          "country": "Republic of the Congo",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Republic of Congo's version of cassava leaf stew with palm oil and dried shrimp.",
+          "nearPublic": [
+            {
+              "slug": "saka-saka-congo",
+              "name": "Saka Saka Congolais",
+              "score": 0.5
+            }
+          ],
+          "nearDrafts": [
+            {
+              "slug": "smoked-fish-saka-saka-congo",
+              "name": "Smoked Fish with Saka-Saka"
+            }
+          ]
+        },
+        {
+          "slug": "chikwangue-republic-of-the-congo",
+          "name": "Chikwangue",
+          "country": "Republic of the Congo",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Fermented cassava loaf.",
+          "nearPublic": [],
+          "nearDrafts": []
+        },
+        {
+          "slug": "smoked-fish-saka-saka-congo",
+          "name": "Smoked Fish with Saka-Saka",
+          "country": "Republic of the Congo",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Cassava leaf stew cooked with smoked river fish — a Congo River classic.",
+          "nearPublic": [
+            {
+              "slug": "saka-saka-congo",
+              "name": "Saka Saka Congolais",
+              "score": 0.25
+            },
+            {
+              "slug": "smoked-fish-republic-of-the-congo",
+              "name": "Smoked Fish",
+              "score": 0.67
+            }
+          ],
+          "nearDrafts": [
+            {
+              "slug": "saka-saka-ya-congo",
+              "name": "Saka-Saka ya Congo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "country": "Tanzania",
+      "published": [
+        {
+          "slug": "pilau",
+          "name": "Pilau"
+        },
+        {
+          "slug": "urojo-tanzania",
+          "name": "Urojo"
+        },
+        {
+          "slug": "chipsi-mayai-tanzanian-omelette",
+          "name": "Chipsi Mayai"
+        },
+        {
+          "slug": "vitumbua-tanzania",
+          "name": "Vitumbua"
+        },
+        {
+          "slug": "coconut-bean-soup-tanzania",
+          "name": "Coconut Bean Soup"
+        },
+        {
+          "slug": "pweza-wa-nazi-octopus-zanzibar",
+          "name": "Pweza wa Nazi (Octopus in Coconut)"
+        },
+        {
+          "slug": "mchuzi-wa-samaki-tanzania",
+          "name": "Mchuzi wa Samaki"
+        },
+        {
+          "slug": "mkate-mayai",
+          "name": "Mkate Mayai"
+        },
+        {
+          "slug": "tangawizi-tanzania",
+          "name": "Tangawizi"
+        },
+        {
+          "slug": "urojo-mix-zanzibar-stonetown",
+          "name": "Urojo Mix"
+        }
+      ],
+      "drafts": [
+        {
+          "slug": "biryani-yapwani-tanzania",
+          "name": "Biryani ya Pwani",
+          "country": "Tanzania",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Coastal biryani layered with spiced rice and meat or seafood.",
+          "nearPublic": [],
+          "nearDrafts": []
+        },
+        {
+          "slug": "fish-curry-east-africa",
+          "name": "Fish Curry",
+          "country": "Tanzania",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Indian Ocean-influenced fish curry with coconut, tamarind, and Swahili spices.",
+          "nearPublic": [],
+          "nearDrafts": []
+        },
+        {
+          "slug": "kuku-paka-tanzania",
+          "name": "Kuku Paka",
+          "country": "Tanzania",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Chicken in coconut curry, especially famous along the Swahili coast.",
+          "nearPublic": [],
+          "nearDrafts": []
+        },
+        {
+          "slug": "maharage-ya-nazi-tanzania",
+          "name": "Maharage ya Nazi",
+          "country": "Tanzania",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Beans cooked in coconut milk and aromatics.",
+          "nearPublic": [],
+          "nearDrafts": [
+            {
+              "slug": "wali-na-maharage-ya-nazi",
+              "name": "Wali na Maharage ya Nazi"
+            }
+          ]
+        },
+        {
+          "slug": "mchemsho-tanzania",
+          "name": "Mchemsho",
+          "country": "Tanzania",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Boiled meat and vegetables served with a delicately spiced broth.",
+          "nearPublic": [],
+          "nearDrafts": []
+        },
+        {
+          "slug": "nyama-choma-pwani-tanzania",
+          "name": "Nyama Choma ya Pwani",
+          "country": "Tanzania",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Coastal grilled meat finished with coconut and tamarind glaze.",
+          "nearPublic": [],
+          "nearDrafts": []
+        },
+        {
+          "slug": "wali-wa-nazi-tanzania",
+          "name": "Wali wa Nazi",
+          "country": "Tanzania",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Coconut rice, often paired with fish, curries, or vegetables.",
+          "nearPublic": [],
+          "nearDrafts": [
+            {
+              "slug": "wali-na-maharage-ya-nazi",
+              "name": "Wali na Maharage ya Nazi"
+            }
+          ]
+        },
+        {
+          "slug": "chapati-tanzania",
+          "name": "Chapati",
+          "country": "Tanzania",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Soft, layered pan-fried flatbread served with stews, beans, or tea.",
+          "nearPublic": [],
+          "nearDrafts": []
+        },
+        {
+          "slug": "dafu-tanzania",
+          "name": "Dafu",
+          "country": "Tanzania",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Fresh coconut eaten raw or with spices, lime, and salt.",
+          "nearPublic": [],
+          "nearDrafts": []
+        },
+        {
+          "slug": "mchuzi-biringani-tanzania",
+          "name": "Mchuzi wa Biringani",
+          "country": "Tanzania",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Eggplant stew in tomato, coconut, or spice-rich sauce.",
+          "nearPublic": [],
+          "nearDrafts": []
+        },
+        {
+          "slug": "mishkaki-tanzania",
+          "name": "Mishkaki",
+          "country": "Tanzania",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Grilled meat skewers marinated in spices and citrus, sold street-side.",
+          "nearPublic": [],
+          "nearDrafts": []
+        },
+        {
+          "slug": "ndizi-nyama-tanzania",
+          "name": "Ndizi Nyama",
+          "country": "Tanzania",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Banana and meat stew with a sweet-savory coastal balance.",
+          "nearPublic": [],
+          "nearDrafts": []
+        },
+        {
+          "slug": "pweza-wa-nazi-tanzania",
+          "name": "Pweza wa Nazi",
+          "country": "Tanzania",
+          "aliasWinner": true,
+          "rights": "legacy_unreviewed",
+          "summary": "Tanzanian Octopus in Coconut. A heritage dish from Zanzibar and coastal Tanzania, highlighting the region's abundant seafood and coconut res",
+          "nearPublic": [
+            {
+              "slug": "pweza-wa-nazi-octopus-zanzibar",
+              "name": "Pweza wa Nazi (Octopus in Coconut)",
+              "score": 0.5
+            }
+          ],
+          "nearDrafts": []
+        },
+        {
+          "slug": "uji-tanzania",
+          "name": "Uji",
+          "country": "Tanzania",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Fermented or plain grain porridge for breakfast or a light supper.",
+          "nearPublic": [],
+          "nearDrafts": []
+        },
+        {
+          "slug": "urojo-zanzibar-mix-tanzania",
+          "name": "Urojo (Zanzibar Mix)",
+          "country": "Tanzania",
+          "aliasWinner": true,
+          "rights": "legacy_unreviewed",
+          "summary": "Playful textures, famous in Stone Town.",
+          "nearPublic": [
+            {
+              "slug": "urojo-mix-zanzibar-stonetown",
+              "name": "Urojo Mix",
+              "score": 0.67
+            }
+          ],
+          "nearDrafts": []
+        },
+        {
+          "slug": "wali-na-maharage-ya-nazi",
+          "name": "Wali na Maharage ya Nazi",
+          "country": "Tanzania",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Rice and beans cooked in coconut milk — a cross-border coastal staple.",
+          "nearPublic": [],
+          "nearDrafts": [
+            {
+              "slug": "maharage-ya-nazi-tanzania",
+              "name": "Maharage ya Nazi"
+            },
+            {
+              "slug": "wali-wa-nazi-tanzania",
+              "name": "Wali wa Nazi"
+            }
+          ]
+        },
+        {
+          "slug": "zanzibar-pizza-tanzania",
+          "name": "Zanzibar Pizza",
+          "country": "Tanzania",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Street-food wrap of thin dough filled with eggs, meat, vegetables, and cheese.",
+          "nearPublic": [],
+          "nearDrafts": []
+        }
+      ]
+    },
+    {
+      "country": "Uganda",
+      "published": [
+        {
+          "slug": "barafu-uganda",
+          "name": "Barafu"
+        },
+        {
+          "slug": "matoke-uganda",
+          "name": "Matoke"
+        },
+        {
+          "slug": "queen-cake-uganda",
+          "name": "Queen Cake"
+        },
+        {
+          "slug": "waragi-uganda",
+          "name": "Waragi"
+        },
+        {
+          "slug": "bushera-uganda",
+          "name": "Bushera"
+        },
+        {
+          "slug": "luwombo-uganda",
+          "name": "Luwombo"
+        },
+        {
+          "slug": "matoke-with-beef-stew",
+          "name": "Matoke with Beef Stew"
+        },
+        {
+          "slug": "luwombo-royal-buganda",
+          "name": "Luwombo Royal"
+        },
+        {
+          "slug": "matoke-banana-stew-uganda",
+          "name": "Matoke (Banana Stew)"
+        },
+        {
+          "slug": "rolex-roll-kampala-street",
+          "name": "Rolex Roll"
+        },
+        {
+          "slug": "rolex-uganda",
+          "name": "Rolex"
+        }
+      ],
+      "drafts": [
+        {
+          "slug": "matooke-groundnut-sauce-uganda",
+          "name": "Matooke with Groundnut Sauce",
+          "country": "Uganda",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Green bananas served under a rich, nutty peanut sauce.",
+          "nearPublic": [],
+          "nearDrafts": []
+        },
+        {
+          "slug": "boo-stew-uganda",
+          "name": "Boo Stew",
+          "country": "Uganda",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Acholi Cowpea Leaf Stew. A foundational dish of the Acholi people of Northern Uganda, prized for its high nutritional density. It is a cream",
+          "nearPublic": [],
+          "nearDrafts": []
+        },
+        {
+          "slug": "malakwang-uganda",
+          "name": "Malakwang",
+          "country": "Uganda",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Tangy Hibiscus Stew. Another classic from the Acholi community in Uganda, Malakwang is distinguished by its unique sour-nutty flavor profile",
+          "nearPublic": [],
+          "nearDrafts": []
+        },
+        {
+          "slug": "malewa-uganda",
+          "name": "Malewa",
+          "country": "Uganda",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Ugandan Smoked Bamboo Shoots. This is a specialized tribal delicacy belonging to communities on the slopes of Mt. Elgon in East Africa. It r",
+          "nearPublic": [],
+          "nearDrafts": [
+            {
+              "slug": "malewa-smoked-bamboo-uganda",
+              "name": "Malewa (Smoked Bamboo Shoots)"
+            }
+          ]
+        },
+        {
+          "slug": "nsenene-uganda",
+          "name": "Nsenene",
+          "country": "Uganda",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Fried or salted grasshoppers eaten as a crunchy seasonal snack.",
+          "nearPublic": [],
+          "nearDrafts": [
+            {
+              "slug": "luwombo-nsenene-uganda",
+              "name": "Luwombo ya Nsenene"
+            }
+          ]
+        },
+        {
+          "slug": "sweet-potatoes-uganda",
+          "name": "Mashed Sweet Potatoes",
+          "country": "Uganda",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Soft sweet potatoes often served with beans or groundnut sauce.",
+          "nearPublic": [],
+          "nearDrafts": []
+        },
+        {
+          "slug": "kalo-uganda",
+          "name": "Kalo",
+          "country": "Uganda",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Finger millet bread eaten with soups and sauces.",
+          "nearPublic": [],
+          "nearDrafts": []
+        },
+        {
+          "slug": "posho-uganda",
+          "name": "Posho",
+          "country": "Uganda",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Firm maize porridge similar to ugali, eaten with stews and vegetables.",
+          "nearPublic": [],
+          "nearDrafts": []
+        },
+        {
+          "slug": "wandegeya-street-chicken-uganda",
+          "name": "Wandegeya Street Chicken",
+          "country": "Uganda",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Kampala Street Recipe. Named after the iconic Wandegeya street food corner in Kampala, this dish is a celebrated part of Ugandan urban night",
+          "nearPublic": [],
+          "nearDrafts": []
+        },
+        {
+          "slug": "obushera-uganda",
+          "name": "Obushera",
+          "country": "Uganda",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Ugandan Fermented Cereal Drink. A ubiquitous traditional beverage in Uganda, consumed daily for energy and as a symbol of hospitality.",
+          "nearPublic": [
+            {
+              "slug": "bushera-uganda",
+              "name": "Bushera",
+              "score": 0
+            }
+          ],
+          "nearDrafts": []
+        },
+        {
+          "slug": "pumpkin-chapati-uganda",
+          "name": "Pumpkin Chapati",
+          "country": "Uganda",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Ugandan chapati enriched with mashed pumpkin, giving a soft, faintly sweet golden flatbread eaten at breakfast or with beans.",
+          "nearPublic": [],
+          "nearDrafts": []
+        },
+        {
+          "slug": "bean-stew-uganda",
+          "name": "Bean Stew",
+          "country": "Uganda",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Slow-cooked beans with onions, tomatoes, and spice.",
+          "nearPublic": [],
+          "nearDrafts": []
+        },
+        {
+          "slug": "banana-beer-uganda",
+          "name": "Banana Beer",
+          "country": "Uganda",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Fermented green banana brew, often paired with grilled meats or snacks.",
+          "nearPublic": [],
+          "nearDrafts": []
+        },
+        {
+          "slug": "cassava-groundnut-uganda",
+          "name": "Cassava with Groundnut Paste",
+          "country": "Uganda",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Boiled cassava served alongside thick peanut paste and dried fish.",
+          "nearPublic": [],
+          "nearDrafts": []
+        },
+        {
+          "slug": "luwombo-nsenene-uganda",
+          "name": "Luwombo ya Nsenene",
+          "country": "Uganda",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Grasshopper luwombo wrapped in banana leaves with spices.",
+          "nearPublic": [
+            {
+              "slug": "luwombo-uganda",
+              "name": "Luwombo",
+              "score": 0.5
+            }
+          ],
+          "nearDrafts": [
+            {
+              "slug": "nsenene-uganda",
+              "name": "Nsenene"
+            }
+          ]
+        },
+        {
+          "slug": "luwombo-steamed-uganda",
+          "name": "Luwombo (Steamed in Banana Leaves)",
+          "country": "Uganda",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Royal Buganda technique.",
+          "nearPublic": [
+            {
+              "slug": "luwombo-uganda",
+              "name": "Luwombo",
+              "score": 0.25
+            }
+          ],
+          "nearDrafts": []
+        },
+        {
+          "slug": "groundnut-soup-uganda",
+          "name": "Groundnut Soup",
+          "country": "Uganda",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Peanut-based soup enriched with vegetables and smoked fish.",
+          "nearPublic": [],
+          "nearDrafts": []
+        },
+        {
+          "slug": "kabelo-uganda",
+          "name": "Kabelo",
+          "country": "Uganda",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Ugandan Lake Shore Fish specialty. A legendary \"lake shore food\" originating from the fishing communities on the banks of Lake Victoria in U",
+          "nearPublic": [],
+          "nearDrafts": []
+        },
+        {
+          "slug": "katogo-uganda",
+          "name": "Katogo",
+          "country": "Uganda",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Hearty morning meal.",
+          "nearPublic": [],
+          "nearDrafts": []
+        },
+        {
+          "slug": "malewa-smoked-bamboo-uganda",
+          "name": "Malewa (Smoked Bamboo Shoots)",
+          "country": "Uganda",
+          "aliasWinner": true,
+          "rights": "legacy_unreviewed",
+          "summary": "Smoked bamboo shoots in groundnut sauce — a delicacy of the Bagisu (Bamasaba) people from the slopes of Mt. Elgon in eastern Uganda, with a ",
+          "nearPublic": [],
+          "nearDrafts": [
+            {
+              "slug": "malewa-uganda",
+              "name": "Malewa"
+            }
+          ]
+        },
+        {
+          "slug": "muchomo-uganda",
+          "name": "Muchomo",
+          "country": "Uganda",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "Skewered and charcoal-grilled pork, goat, or chicken sold at roadside stands.",
+          "nearPublic": [],
+          "nearDrafts": []
+        },
+        {
+          "slug": "ugandan-milk-liver-uganda",
+          "name": "Ugandan Milk Liver",
+          "country": "Uganda",
+          "aliasWinner": false,
+          "rights": "legacy_unreviewed",
+          "summary": "This is a surprising and sophisticated Ugandan home recipe that uses milk to elevate a standard organ meat into a tender, gourmet-style meal",
+          "nearPublic": [],
+          "nearDrafts": []
+        }
+      ]
+    }
+  ]
+}

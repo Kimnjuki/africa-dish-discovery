@@ -1,0 +1,152 @@
+[
+  {
+    "slug": "bouillie-chad",
+    "name": "Bouillie",
+    "country": "Chad",
+    "summary": "Millet or sorghum porridge — Chad's foundational breakfast and sustaining meal."
+  },
+  {
+    "slug": "boulou",
+    "name": "Boulou",
+    "country": "Algeria",
+    "summary": "Algeria's comforting semolina porridge — the breakfast of children, the elderly, and the convalescing. Made with milk rather than water, boulou is richer than Morocco's asida and smoother than Egypt's"
+  },
+  {
+    "slug": "catatos-angola",
+    "name": "Catatos",
+    "country": "Angola",
+    "summary": "Fried garlic-and-lemon caterpillars, a popular and protein-rich delicacy."
+  },
+  {
+    "slug": "dambou-niger",
+    "name": "Dambou",
+    "country": "Niger",
+    "summary": "Niger's beloved steamed millet couscous mixed with moringa leaves, served with a spiced bean sauce — a nutritional powerhouse of the Sahel."
+  },
+  {
+    "slug": "djenkoum-benin",
+    "name": "Djenkoumé",
+    "country": "Benin",
+    "summary": "Cornmeal cooked in a light tomato-palm oil sauce — Benin's everyday corn porridge."
+  },
+  {
+    "slug": "egyptian-goulash-sweet",
+    "name": "Egyptian Goulash Sweet",
+    "country": "Egypt",
+    "summary": "Crispy baked phyllo pastry rolls filled with crushed nuts or thick custard, soaked in lemon syrup."
+  },
+  {
+    "slug": "egyptian-lentil-soup",
+    "name": "Egyptian Lentil Soup",
+    "country": "Egypt",
+    "summary": "Creamy yellow red-lentil soup seasoned with cumin, garlic, carrots, and fried onion garnish."
+  },
+  {
+    "slug": "egyptian-spinach-stew",
+    "name": "Egyptian Spinach Stew (Sabanekh)",
+    "country": "Egypt",
+    "summary": "Fresh spinach leaves simmered with chickpeas or beef in tomato sauce, finished with garlic-coriander tasha."
+  },
+  {
+    "slug": "fakoye-mali",
+    "name": "Fakoye",
+    "country": "Mali",
+    "summary": "A traditional Malian sauce of dried baobab leaves and smoked fish, with a unique sour-savory flavor profile, served over rice or tô."
+  },
+  {
+    "slug": "gafanhotos-de-palmeira-angola",
+    "name": "Gafanhotos de Palmeira",
+    "country": "Angola",
+    "summary": "Palm tree grasshoppers, a fried or roasted insect delicacy, prized for its crunchy texture and nutty flavor."
+  },
+  {
+    "slug": "kari-zourit-seychelles",
+    "name": "Kari Zourit",
+    "country": "Seychelles",
+    "summary": "Octopus curry."
+  },
+  {
+    "slug": "mataba-comoros",
+    "name": "Mataba",
+    "country": "Comoros",
+    "summary": "Cassava-leaf coconut stew."
+  },
+  {
+    "slug": "mbesses",
+    "name": "Mbesses",
+    "country": "Morocco",
+    "summary": "A compressed semolina and almond sweet from Morocco's Atlantic coast cities — Rabat and Casablanca. Mbesses are formed into decorative moulds pressed with traditional patterns. The almond symbolises f"
+  },
+  {
+    "slug": "mofo-gasy-madagascar",
+    "name": "Mofo Gasy",
+    "country": "Madagascar",
+    "summary": "Malagasy street breakfast cakes made from rice flour and coconut milk - golden and slightly sweet."
+  },
+  {
+    "slug": "mokopu-salad-lesotho",
+    "name": "Mokopu Salad",
+    "country": "Lesotho",
+    "summary": "Cold mashed pumpkin salad with onion and herbs."
+  },
+  {
+    "slug": "nsafufuo-ghana",
+    "name": "Nsafufuo",
+    "country": "Ghana",
+    "summary": "Spiced yam porridge cooked in palm oil — a northern Ghanaian harvest food."
+  },
+  {
+    "slug": "pickled-fish-south-africa",
+    "name": "Pickled Fish",
+    "country": "South Africa",
+    "summary": "A sweet and sour curried fish dish, preserved in a pickle of onions and vinegar, traditionally eaten at Easter."
+  },
+  {
+    "slug": "pir-o-cape-verde",
+    "name": "Pirão",
+    "country": "Cape Verde",
+    "summary": "Thick cornmeal paste stirred in fish broth — the Cachupa cousin that feeds Cape Verde's fishing communities."
+  },
+  {
+    "slug": "sauce-darachide-fon-benin",
+    "name": "Sauce d'Arachide Fon",
+    "country": "Benin",
+    "summary": "Fon peanut sauce."
+  },
+  {
+    "slug": "shiro-eritrean-chickpea",
+    "name": "Shiro Eritrean",
+    "country": "Eritrea",
+    "summary": "Eritrean chickpea flour stew — smooth, spiced with berbere, a beloved vegetarian staple."
+  },
+  {
+    "slug": "sopa-de-pescado-bata-equatorial-guinea",
+    "name": "Sopa de Pescado Bata",
+    "country": "Equatorial Guinea",
+    "summary": "Coastal fish and ndolé soup."
+  },
+  {
+    "slug": "superkanja",
+    "name": "Superkanja",
+    "country": "Gambia",
+    "summary": "Rich okra soup with fish and meat. Gambian national dish."
+  },
+  {
+    "slug": "tuwo-masara-nigeria",
+    "name": "Tuwo Masara",
+    "country": "Nigeria",
+    "summary": "Nigerian Stiff Corn Porridge. The primary \"swallow\" staple of the Sahel region, essential for consuming traditional stews like miyan kuka."
+  },
+  {
+    "slug": "umm-ali-sudani-sudan",
+    "name": "Umm Ali Sudani",
+    "country": "Sudan",
+    "summary": "Peanut-scented milk bread pudding."
+  },
+  {
+    "slug": "xima-mozambique",
+    "name": "Xima",
+    "country": "Mozambique",
+    "summary": "Mozambique's white maize porridge staple, similar to ugali and nsima."
+  }
+]

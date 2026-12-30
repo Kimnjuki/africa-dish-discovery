@@ -1,0 +1,5010 @@
+{
+  "summary": {
+    "redirect-published": 78,
+    "publish": 343,
+    "unresolved": 67,
+    "redirect-resolved": 12
+  },
+  "classified": [
+    {
+      "from": "/dish/achu-soup-cameroon",
+      "current": "/country/cameroon",
+      "slug": "achu-soup-cameroon",
+      "action": "redirect-published",
+      "target": "/recipe/achu-yellow-soup-cameroon",
+      "recipeStatus": "draft",
+      "recipeName": "Achu Soup",
+      "country": "Cameroon"
+    },
+    {
+      "from": "/dish/agira-aka-firinda-uganda",
+      "current": "/country/uganda",
+      "slug": "agira-aka-firinda-uganda",
+      "action": "publish",
+      "target": "/recipe/agira-aka-firinda-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Agira aka Firinda",
+      "country": "Uganda"
+    },
+    {
+      "from": "/dish/ahi-crudo-on-taameya",
+      "current": "/country/egypt",
+      "slug": "ahi-crudo-on-taameya",
+      "action": "publish",
+      "target": "/recipe/ahi-crudo-on-taameya",
+      "recipeStatus": "draft",
+      "recipeName": "Ahi Crudo on Ta’ameya",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/ahi-crudo-on-taameya-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "ahi-crudo-on-taameya-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/ahi-crudo-on-taameya",
+      "recipeStatus": "draft",
+      "recipeName": "AHI Crudo On Ta'ameya",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/alexandria-fish-fry-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "alexandria-fish-fry-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/alexandria-fish-fry",
+      "recipeStatus": "draft",
+      "recipeName": "Alexandria Fish Fry",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/alexandria-steak-sandwiches-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "alexandria-steak-sandwiches-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/alexandria-steak-sandwiches",
+      "recipeStatus": "draft",
+      "recipeName": "Alexandria Steak Sandwiches",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/algerian-couscous-royale-algeria",
+      "current": "/country/algeria",
+      "slug": "algerian-couscous-royale-algeria",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "missing",
+      "recipeName": "Algerian Couscous Royale",
+      "country": "Algeria"
+    },
+    {
+      "from": "/dish/amazi-south-africa",
+      "current": "/country/south-africa",
+      "slug": "amazi-south-africa",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "draft",
+      "recipeName": "Amazi",
+      "country": "South Africa"
+    },
+    {
+      "from": "/dish/asaanaa-ghana",
+      "current": "/country/ghana",
+      "slug": "asaanaa-ghana",
+      "action": "publish",
+      "target": "/recipe/asaanaa-ghana",
+      "recipeStatus": "draft",
+      "recipeName": "Asaanaa",
+      "country": "Ghana"
+    },
+    {
+      "from": "/dish/baharat-chicken-in-grape-leaves-with-tangerine-labne-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "baharat-chicken-in-grape-leaves-with-tangerine-labne-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/baharat-chicken-in-grape-leaves-with-tangerine-labne",
+      "recipeStatus": "draft",
+      "recipeName": "Baharat Chicken In Grape Leaves With Tangerine Labne",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/baharat-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "baharat-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/baharat",
+      "recipeStatus": "draft",
+      "recipeName": "Baharat",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/baklava-napoleon-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "baklava-napoleon-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/baklava-napoleon",
+      "recipeStatus": "draft",
+      "recipeName": "Baklava Napoleon",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/baladi-bread-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "baladi-bread-egypt-mina",
+      "action": "redirect-published",
+      "target": "/recipe/baladi-bread",
+      "recipeStatus": "draft",
+      "recipeName": "Baladi Bread",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/bamboo-sauce-uganda",
+      "current": "/country/uganda",
+      "slug": "bamboo-sauce-uganda",
+      "action": "publish",
+      "target": "/recipe/bamboo-sauce-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Bamboo Sauce",
+      "country": "Uganda"
+    },
+    {
+      "from": "/dish/banana-sao-tome-and-principe",
+      "current": "/country/sao-tome-and-principe",
+      "slug": "banana-sao-tome-and-principe",
+      "action": "publish",
+      "target": "/recipe/banana-sao-tome-and-principe",
+      "recipeStatus": "draft",
+      "recipeName": "Grilled Banana",
+      "country": "Sao Tome and Principe"
+    },
+    {
+      "from": "/dish/beef-tenderloin-kebabs-with-egyptian-pepper-sauce-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "beef-tenderloin-kebabs-with-egyptian-pepper-sauce-egypt-mina",
+      "action": "redirect-published",
+      "target": "/recipe/classic-beef-hawawshi",
+      "recipeStatus": "draft",
+      "recipeName": "Beef Tenderloin Kebabs With Egyptian Pepper Sauce",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/bitoke-democratic-republic-of-the-congo",
+      "current": "/country/democratic-republic-of-the-congo",
+      "slug": "bitoke-democratic-republic-of-the-congo",
+      "action": "publish",
+      "target": "/recipe/bitoke-democratic-republic-of-the-congo",
+      "recipeStatus": "draft",
+      "recipeName": "Bitoke",
+      "country": "Democratic Republic of the Congo"
+    },
+    {
+      "from": "/dish/bitterleaf-soup-cameroon",
+      "current": "/country/cameroon",
+      "slug": "bitterleaf-soup-cameroon",
+      "action": "redirect-published",
+      "target": "/recipe/ndole-cameroon",
+      "recipeStatus": "draft",
+      "recipeName": "Bitterleaf Soup",
+      "country": "Cameroon"
+    },
+    {
+      "from": "/dish/black-harissa-lamb-chops-with-fava-beans-peas-mint-and-dried-lime-yogurt-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "black-harissa-lamb-chops-with-fava-beans-peas-mint-and-dried-lime-yogurt-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/black-harissa-lamb-chops-with-fava-beans-peas-mint-and-dried-lime-yogurt",
+      "recipeStatus": "draft",
+      "recipeName": "Black Harissa Lamb Chops With Fava Beans, Peas, Mint, And Dried Lime Yogurt",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/black-tahina",
+      "current": "/country/egypt",
+      "slug": "black-tahina",
+      "action": "publish",
+      "target": "/recipe/black-tahina",
+      "recipeStatus": "draft",
+      "recipeName": "Black Tahina",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/black-tahina-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "black-tahina-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/black-tahina",
+      "recipeStatus": "draft",
+      "recipeName": "Black Tahina",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/blistered-cherry-tomatoes-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "blistered-cherry-tomatoes-egypt-mina",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "draft",
+      "recipeName": "Blistered Cherry Tomatoes",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/boiled-groundnuts-in-their-pods-uganda",
+      "current": "/country/uganda",
+      "slug": "boiled-groundnuts-in-their-pods-uganda",
+      "action": "publish",
+      "target": "/recipe/boiled-groundnuts-in-their-pods-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Boiled Groundnuts in their Pods",
+      "country": "Uganda"
+    },
+    {
+      "from": "/dish/botswana-seswaa-botswana",
+      "current": "/country/botswana",
+      "slug": "botswana-seswaa-botswana",
+      "action": "redirect-published",
+      "target": "/recipe/seswaa-botswana",
+      "recipeStatus": "missing",
+      "recipeName": "Botswana Seswaa",
+      "country": "Botswana"
+    },
+    {
+      "from": "/dish/braised-matooke-or-katogo-meatless-version-uganda",
+      "current": "/country/uganda",
+      "slug": "braised-matooke-or-katogo-meatless-version-uganda",
+      "action": "publish",
+      "target": "/recipe/braised-matooke-or-katogo-meatless-version-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Braised Matooke Or Katogo (Meatless Version)",
+      "country": "Uganda"
+    },
+    {
+      "from": "/dish/braised-oxtails-with-potatoes-and-shaved-carrots-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "braised-oxtails-with-potatoes-and-shaved-carrots-egypt-mina",
+      "action": "redirect-published",
+      "target": "/recipe/classic-beef-hawawshi",
+      "recipeStatus": "draft",
+      "recipeName": "Braised Oxtails With Potatoes And Shaved Carrots",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/buganu-eswatini",
+      "current": "/country/eswatini",
+      "slug": "buganu-eswatini",
+      "action": "publish",
+      "target": "/recipe/buganu-eswatini",
+      "recipeStatus": "draft",
+      "recipeName": "Buganu",
+      "country": "Eswatini"
+    },
+    {
+      "from": "/dish/cacharamba-sao-tome-and-principe",
+      "current": "/country/sao-tome-and-principe",
+      "slug": "cacharamba-sao-tome-and-principe",
+      "action": "publish",
+      "target": "/recipe/cacharamba-sao-tome-and-principe",
+      "recipeStatus": "draft",
+      "recipeName": "Cacharamba",
+      "country": "Sao Tome and Principe"
+    },
+    {
+      "from": "/dish/cachupa-rica-cape-verde",
+      "current": "/country/cape-verde",
+      "slug": "cachupa-rica-cape-verde",
+      "action": "publish",
+      "target": "/recipe/cachupa-rica-cape-verde",
+      "recipeStatus": "draft",
+      "recipeName": "Cachupa Rica",
+      "country": "Cape Verde"
+    },
+    {
+      "from": "/dish/cardamom-candied-pistachios-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "cardamom-candied-pistachios-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/cardamom-candied-pistachios",
+      "recipeStatus": "draft",
+      "recipeName": "Cardamom Candied Pistachios",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/cassava-leaves-uganda",
+      "current": "/country/uganda",
+      "slug": "cassava-leaves-uganda",
+      "action": "publish",
+      "target": "/recipe/cassava-leaves-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Cassava Leaves",
+      "country": "Uganda"
+    },
+    {
+      "from": "/dish/chadian-kissar-chad",
+      "current": "/country/chad",
+      "slug": "chadian-kissar-chad",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "missing",
+      "recipeName": "Chadian Kissar",
+      "country": "Chad"
+    },
+    {
+      "from": "/dish/chambo-ya-kuuka-malawi",
+      "current": "/country/malawi",
+      "slug": "chambo-ya-kuuka-malawi",
+      "action": "redirect-published",
+      "target": "/recipe/chambo-malawi",
+      "recipeStatus": "draft",
+      "recipeName": "Chambo ya Kuuka",
+      "country": "Malawi"
+    },
+    {
+      "from": "/dish/chere-gambia",
+      "current": "/country/gambia",
+      "slug": "chere-gambia",
+      "action": "redirect-published",
+      "target": "/recipe/chereh-gambia",
+      "recipeStatus": "draft",
+      "recipeName": "Chere",
+      "country": "Gambia"
+    },
+    {
+      "from": "/dish/chicken-stock-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "chicken-stock-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/chicken-stock",
+      "recipeStatus": "draft",
+      "recipeName": "Chicken Stock",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/chile-oil-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "chile-oil-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/chile-oil",
+      "recipeStatus": "draft",
+      "recipeName": "Chile Oil",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/chimodho-zimbabwe",
+      "current": "/country/zimbabwe",
+      "slug": "chimodho-zimbabwe",
+      "action": "redirect-published",
+      "target": "/recipe/chimodzi-zimbabwe",
+      "recipeStatus": "draft",
+      "recipeName": "Chimodho",
+      "country": "Zimbabwe"
+    },
+    {
+      "from": "/dish/couscous-royale-morocco",
+      "current": "/country/morocco",
+      "slug": "couscous-royale-morocco",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "missing",
+      "recipeName": "Couscous Royale",
+      "country": "Morocco"
+    },
+    {
+      "from": "/dish/cowpea-leaves-in-groundnut-uganda",
+      "current": "/country/uganda",
+      "slug": "cowpea-leaves-in-groundnut-uganda",
+      "action": "publish",
+      "target": "/recipe/cowpea-leaves-in-groundnut-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Cowpea Leaves in Groundnut",
+      "country": "Uganda"
+    },
+    {
+      "from": "/dish/crispy-onions-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "crispy-onions-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/crispy-onions",
+      "recipeStatus": "draft",
+      "recipeName": "Crispy Onions",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/cucumber-honeydew-juice-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "cucumber-honeydew-juice-egypt-mina",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "draft",
+      "recipeName": "Cucumber Honeydew Juice",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/dholl-puri-cari-gros-pois-mauritius",
+      "current": "/country/mauritius",
+      "slug": "dholl-puri-cari-gros-pois-mauritius",
+      "action": "redirect-published",
+      "target": "/recipe/dholl-puri-mauritius",
+      "recipeStatus": "draft",
+      "recipeName": "Dholl Puri with Cari Gros Pois",
+      "country": "Mauritius"
+    },
+    {
+      "from": "/dish/dholl-puri-with-cari-gros-pois-mauritius",
+      "current": "/country/mauritius",
+      "slug": "dholl-puri-with-cari-gros-pois-mauritius",
+      "action": "redirect-published",
+      "target": "/recipe/dholl-puri-mauritius",
+      "recipeStatus": "missing",
+      "recipeName": "Dholl Puri with Cari Gros Pois",
+      "country": "Mauritius"
+    },
+    {
+      "from": "/dish/dressed-chicken-luwombo-uganda",
+      "current": "/country/uganda",
+      "slug": "dressed-chicken-luwombo-uganda",
+      "action": "publish",
+      "target": "/recipe/dressed-chicken-luwombo-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Dressed Chicken Luwombo",
+      "country": "Uganda"
+    },
+    {
+      "from": "/dish/dukkah-spice-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "dukkah-spice-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/dukkah-spice",
+      "recipeStatus": "draft",
+      "recipeName": "“Dukkah” Spice",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/dumboy-liberia",
+      "current": "/country/liberia",
+      "slug": "dumboy-liberia",
+      "action": "publish",
+      "target": "/recipe/dumboy-liberia",
+      "recipeStatus": "draft",
+      "recipeName": "Dumboy",
+      "country": "Liberia"
+    },
+    {
+      "from": "/dish/eba-nigeria",
+      "current": "/country/nigeria",
+      "slug": "eba-nigeria",
+      "action": "publish",
+      "target": "/recipe/eba-nigeria",
+      "recipeStatus": "draft",
+      "recipeName": "Eba",
+      "country": "Nigeria"
+    },
+    {
+      "from": "/dish/eboo-boo-uganda",
+      "current": "/country/uganda",
+      "slug": "eboo-boo-uganda",
+      "action": "publish",
+      "target": "/recipe/eboo-boo-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Eboo/Boo",
+      "country": "Uganda"
+    },
+    {
+      "from": "/dish/eembe-namibia",
+      "current": "/country/namibia",
+      "slug": "eembe-namibia",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "draft",
+      "recipeName": "Eembe",
+      "country": "Namibia"
+    },
+    {
+      "from": "/dish/egyptian-falafel-egypt",
+      "current": "/country/egypt",
+      "slug": "egyptian-falafel-egypt",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "missing",
+      "recipeName": "Egyptian Falafel",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/eru-afang-soup-nigeria-cameroon",
+      "current": "/country/cameroon",
+      "slug": "eru-afang-soup-nigeria-cameroon",
+      "action": "redirect-published",
+      "target": "/recipe/afang-soup-nigeria",
+      "recipeStatus": "draft",
+      "recipeName": "Eru (Afang) Soup",
+      "country": "Nigeria"
+    },
+    {
+      "from": "/dish/everyday-egyptian-rice-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "everyday-egyptian-rice-egypt-mina",
+      "action": "redirect-published",
+      "target": "/recipe/everyday-egyptian-rice",
+      "recipeStatus": "draft",
+      "recipeName": "Everyday Egyptian Rice",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/feta-brined-spatchcock-chicken-with-mint-and-green-onions-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "feta-brined-spatchcock-chicken-with-mint-and-green-onions-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/feta-brined-spatchcock-chicken-with-mint-and-green-onions",
+      "recipeStatus": "draft",
+      "recipeName": "Feta-Brined Spatchcock Chicken With Mint And Green Onions",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/firfir-chechebsa-ethiopia-eritrea",
+      "current": "/country/eritrea",
+      "slug": "firfir-chechebsa-ethiopia-eritrea",
+      "action": "redirect-published",
+      "target": "/recipe/firfir-ethiopia",
+      "recipeStatus": "draft",
+      "recipeName": "Firfir (Chechebsa)",
+      "country": "Ethiopia"
+    },
+    {
+      "from": "/dish/fish-curry-east-africa",
+      "current": "/countries",
+      "slug": "fish-curry-east-africa",
+      "action": "redirect-published",
+      "target": "/recipe/mchuzi-wa-samaki-tanzania",
+      "recipeStatus": "draft",
+      "recipeName": "Fish Curry",
+      "country": "Tanzania"
+    },
+    {
+      "from": "/dish/fried-cassava-balls-uganda",
+      "current": "/country/uganda",
+      "slug": "fried-cassava-balls-uganda",
+      "action": "publish",
+      "target": "/recipe/fried-cassava-balls-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Fried Cassava Balls",
+      "country": "Uganda"
+    },
+    {
+      "from": "/dish/fried-grasshoppers-uganda",
+      "current": "/country/uganda",
+      "slug": "fried-grasshoppers-uganda",
+      "action": "publish",
+      "target": "/recipe/fried-grasshoppers-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Fried Grasshoppers",
+      "country": "Uganda"
+    },
+    {
+      "from": "/dish/fried-maize-uganda",
+      "current": "/country/uganda",
+      "slug": "fried-maize-uganda",
+      "action": "publish",
+      "target": "/recipe/fried-maize-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Fried Maize",
+      "country": "Uganda"
+    },
+    {
+      "from": "/dish/fritter-de-nere-benin",
+      "current": "/country/benin",
+      "slug": "fritter-de-nere-benin",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "missing",
+      "recipeName": "",
+      "country": ""
+    },
+    {
+      "from": "/dish/fritter-de-néré-benin",
+      "current": "/country/benin",
+      "slug": "fritter-de-néré-benin",
+      "action": "publish",
+      "target": "/recipe/fritter-de-nere-benin",
+      "recipeStatus": "draft",
+      "recipeName": "Fritter de Néré",
+      "country": "Benin"
+    },
+    {
+      "from": "/dish/fruta-pao-assada-sao-tome-and-principe",
+      "current": "/country/sao-tome-and-principe",
+      "slug": "fruta-pao-assada-sao-tome-and-principe",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "missing",
+      "recipeName": "",
+      "country": ""
+    },
+    {
+      "from": "/dish/fruta-pão-assada-sao-tome-and-principe",
+      "current": "/country/sao-tome-and-principe",
+      "slug": "fruta-pão-assada-sao-tome-and-principe",
+      "action": "publish",
+      "target": "/recipe/fruta-pao-assada-sao-tome-and-principe",
+      "recipeStatus": "draft",
+      "recipeName": "Fruta-Pão Assada",
+      "country": "Sao Tome and Principe"
+    },
+    {
+      "from": "/dish/fufu-and-egusi-soup",
+      "current": "/country/nigeria",
+      "slug": "fufu-and-egusi-soup",
+      "action": "publish",
+      "target": "/recipe/fufu-and-egusi-soup",
+      "recipeStatus": "draft/noindex",
+      "recipeName": "Fufu and Egusi Soup",
+      "country": "Nigeria"
+    },
+    {
+      "from": "/dish/fufu-and-egusi-soup-nigeria",
+      "current": "/country/nigeria",
+      "slug": "fufu-and-egusi-soup-nigeria",
+      "action": "publish",
+      "target": "/recipe/fufu-and-egusi-soup",
+      "recipeStatus": "draft/noindex",
+      "recipeName": "Fufu and Egusi Soup",
+      "country": "Nigeria"
+    },
+    {
+      "from": "/dish/fufu-de-manioc-car-central-african-republic",
+      "current": "/country/central-african-republic",
+      "slug": "fufu-de-manioc-car-central-african-republic",
+      "action": "publish",
+      "target": "/recipe/fufu-de-manioc-car-central-african-republic",
+      "recipeStatus": "draft",
+      "recipeName": "Fufu de Manioc CAR",
+      "country": "Central African Republic"
+    },
+    {
+      "from": "/dish/fufu-nigeria",
+      "current": "/country/nigeria",
+      "slug": "fufu-nigeria",
+      "action": "publish",
+      "target": "/recipe/fufu-nigeria",
+      "recipeStatus": "draft",
+      "recipeName": "Fufu",
+      "country": "Nigeria"
+    },
+    {
+      "from": "/dish/gabonese-nyembwe-chicken-gabon",
+      "current": "/country/gabon",
+      "slug": "gabonese-nyembwe-chicken-gabon",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "missing",
+      "recipeName": "Gabonese Nyembwe Chicken",
+      "country": "Gabon"
+    },
+    {
+      "from": "/dish/gravana-rum-sao-tome-and-principe",
+      "current": "/country/sao-tome-and-principe",
+      "slug": "gravana-rum-sao-tome-and-principe",
+      "action": "publish",
+      "target": "/recipe/gravana-rum-sao-tome-and-principe",
+      "recipeStatus": "draft",
+      "recipeName": "Gravana Rum",
+      "country": "Sao Tome and Principe"
+    },
+    {
+      "from": "/dish/grilled-lamb-kofta-with-chile-labne-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "grilled-lamb-kofta-with-chile-labne-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/grilled-lamb-kofta-with-chile-labne",
+      "recipeStatus": "draft",
+      "recipeName": "Grilled Lamb Kofta With Chile Labne",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/grilled-safou-sao-tome-and-principe",
+      "current": "/country/sao-tome-and-principe",
+      "slug": "grilled-safou-sao-tome-and-principe",
+      "action": "publish",
+      "target": "/recipe/grilled-safou-sao-tome-and-principe",
+      "recipeStatus": "draft",
+      "recipeName": "Grilled Safou",
+      "country": "Sao Tome and Principe"
+    },
+    {
+      "from": "/dish/grilled-sesame-quail-with-black-tahina-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "grilled-sesame-quail-with-black-tahina-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/grilled-sesame-quail-with-black-tahina",
+      "recipeStatus": "draft",
+      "recipeName": "Grilled Sesame Quail With Black Tahina",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/grilled-swordfish-with-nigella-seeds-preserved-lemon-and-green-onions-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "grilled-swordfish-with-nigella-seeds-preserved-lemon-and-green-onions-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/grilled-swordfish-with-nigella-seeds-preserved-lemon-and-green-onions",
+      "recipeStatus": "draft",
+      "recipeName": "Grilled Swordfish With Nigella Seeds, Preserved Lemon, And Green Onions",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/grogue-cape-verde",
+      "current": "/country/cape-verde",
+      "slug": "grogue-cape-verde",
+      "action": "publish",
+      "target": "/recipe/grogue-cape-verde",
+      "recipeStatus": "draft",
+      "recipeName": "Grogue",
+      "country": "Cape Verde"
+    },
+    {
+      "from": "/dish/groundnut-sauce-with-yam-leaves-uganda",
+      "current": "/country/uganda",
+      "slug": "groundnut-sauce-with-yam-leaves-uganda",
+      "action": "publish",
+      "target": "/recipe/groundnut-sauce-with-yam-leaves-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Groundnut Sauce with Yam Leaves",
+      "country": "Uganda"
+    },
+    {
+      "from": "/dish/groundnut-stew-maafe-ml",
+      "current": "/country/mali",
+      "slug": "groundnut-stew-maafe-ml",
+      "action": "redirect-resolved",
+      "target": "/recipe/maafe-ml",
+      "recipeStatus": "missing",
+      "recipeName": "Groundnut Stew (Maafe)",
+      "country": "Mali"
+    },
+    {
+      "from": "/dish/harissa-ratatouille-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "harissa-ratatouille-egypt-mina",
+      "action": "redirect-published",
+      "target": "/recipe/salata-baladi",
+      "recipeStatus": "draft",
+      "recipeName": "Harissa Ratatouille",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/hibiscus-pomegranate-juice-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "hibiscus-pomegranate-juice-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/hibiscus-pomegranate-juice",
+      "recipeStatus": "draft",
+      "recipeName": "Hibiscus Pomegranate Juice",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/how-to-make-dill-yogurt-espuma-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "how-to-make-dill-yogurt-espuma-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/how-to-make-dill-yogurt-espuma",
+      "recipeStatus": "draft",
+      "recipeName": "How To Make Dill Yogurt Espuma",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/hummus-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "hummus-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/hummus",
+      "recipeStatus": "draft",
+      "recipeName": "Hummus",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/hummus-with-cauliflower-pomegranate-and-foie-gras-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "hummus-with-cauliflower-pomegranate-and-foie-gras-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/hummus-with-cauliflower-pomegranate-and-foie-gras",
+      "recipeStatus": "draft",
+      "recipeName": "Hummus With Cauliflower, Pomegranate, And Foie Gras",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/ifisashi-peanut-greens-zambia",
+      "current": "/country/zambia",
+      "slug": "ifisashi-peanut-greens-zambia",
+      "action": "redirect-published",
+      "target": "/recipe/ifisashi-zambia",
+      "recipeStatus": "draft",
+      "recipeName": "Ifisashi (Peanut Greens)",
+      "country": "Zambia"
+    },
+    {
+      "from": "/dish/jobyo-in-simsim-uganda",
+      "current": "/country/uganda",
+      "slug": "jobyo-in-simsim-uganda",
+      "action": "publish",
+      "target": "/recipe/jobyo-in-simsim-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Jobyo in Simsim",
+      "country": "Uganda"
+    },
+    {
+      "from": "/dish/kaimati-mahamri-breakfast-kenya-tanzania",
+      "current": "/country/tanzania",
+      "slug": "kaimati-mahamri-breakfast-kenya-tanzania",
+      "action": "redirect-published",
+      "target": "/recipe/mahamri-kenya",
+      "recipeStatus": "draft",
+      "recipeName": "Kaimati/Mahamri Breakfast",
+      "country": "Kenya"
+    },
+    {
+      "from": "/dish/kanyanga-democratic-republic-of-the-congo",
+      "current": "/country/democratic-republic-of-the-congo",
+      "slug": "kanyanga-democratic-republic-of-the-congo",
+      "action": "publish",
+      "target": "/recipe/kanyanga-democratic-republic-of-the-congo",
+      "recipeStatus": "draft",
+      "recipeName": "Kanyanga",
+      "country": "Democratic Republic of the Congo"
+    },
+    {
+      "from": "/dish/kataifi-wrapped-caramelized-bananas-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "kataifi-wrapped-caramelized-bananas-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/kataifi-wrapped-caramelized-bananas",
+      "recipeStatus": "draft",
+      "recipeName": "Kataifi-Wrapped Caramelized Bananas",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/kataifi-wrapped-shrimp-with-mango-chile-sauce-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "kataifi-wrapped-shrimp-with-mango-chile-sauce-egypt-mina",
+      "action": "redirect-resolved",
+      "target": "/recipe/kataifi-wrapped-shrimp",
+      "recipeStatus": "draft",
+      "recipeName": "Kataifi-Wrapped Shrimp With Mango Chile Sauce",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/kedjenou-de-poulet-ivory-coast",
+      "current": "/country/ivory-coast",
+      "slug": "kedjenou-de-poulet-ivory-coast",
+      "action": "publish",
+      "target": "/recipe/kedjenou-de-poulet-ivory-coast",
+      "recipeStatus": "draft",
+      "recipeName": "Kedjenou de Poulet",
+      "country": "Ivory Coast"
+    },
+    {
+      "from": "/dish/koki-cameroon",
+      "current": "/country/cameroon",
+      "slug": "koki-cameroon",
+      "action": "redirect-published",
+      "target": "/recipe/koki-black-eyed-pea-pudding-cameroon",
+      "recipeStatus": "draft",
+      "recipeName": "Koki",
+      "country": "Cameroon"
+    },
+    {
+      "from": "/dish/kokonte-togo",
+      "current": "/country/togo",
+      "slug": "kokonte-togo",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "missing",
+      "recipeName": "",
+      "country": ""
+    },
+    {
+      "from": "/dish/kokonté-togo",
+      "current": "/country/togo",
+      "slug": "kokonté-togo",
+      "action": "publish",
+      "target": "/recipe/kokonte-togo",
+      "recipeStatus": "draft",
+      "recipeName": "Kokonté",
+      "country": "Togo"
+    },
+    {
+      "from": "/dish/kossam-cameroon",
+      "current": "/country/cameroon",
+      "slug": "kossam-cameroon",
+      "action": "publish",
+      "target": "/recipe/kossam-cameroon",
+      "recipeStatus": "draft",
+      "recipeName": "Kossam",
+      "country": "Cameroon"
+    },
+    {
+      "from": "/dish/labne-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "labne-egypt-mina",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "draft",
+      "recipeName": "Labne",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/labne-frozen-yogurt-with-stone-fruit-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "labne-frozen-yogurt-with-stone-fruit-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/labne-frozen-yogurt-with-stone-fruit",
+      "recipeStatus": "draft",
+      "recipeName": "Labne Frozen Yogurt With Stone Fruit",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/ladob-sweet-seychelles",
+      "current": "/country/seychelles",
+      "slug": "ladob-sweet-seychelles",
+      "action": "redirect-published",
+      "target": "/recipe/ladob-seychelles",
+      "recipeStatus": "draft",
+      "recipeName": "Ladob (Sweet)",
+      "country": "Seychelles"
+    },
+    {
+      "from": "/dish/lamb-meatballs-with-ricotta-dumplings-and-date-chutney-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "lamb-meatballs-with-ricotta-dumplings-and-date-chutney-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/lamb-meatballs-with-ricotta-dumplings-and-date-chutney",
+      "recipeStatus": "draft",
+      "recipeName": "Lamb Meatballs With Ricotta Dumplings And Date Chutney",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/laoka-madagascar",
+      "current": "/country/madagascar",
+      "slug": "laoka-madagascar",
+      "action": "publish",
+      "target": "/recipe/laoka-madagascar",
+      "recipeStatus": "draft",
+      "recipeName": "Laoka",
+      "country": "Madagascar"
+    },
+    {
+      "from": "/dish/lemon-potatoes-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "lemon-potatoes-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/lemon-potatoes",
+      "recipeStatus": "draft",
+      "recipeName": "Lemon Potatoes",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/libyan-bazeen-libya",
+      "current": "/country/libya",
+      "slug": "libyan-bazeen-libya",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "missing",
+      "recipeName": "Libyan Bazeen",
+      "country": "Libya"
+    },
+    {
+      "from": "/dish/lime-popsicles-with-mint-and-white-peach-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "lime-popsicles-with-mint-and-white-peach-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/lime-popsicles-with-mint-and-white-peach",
+      "recipeStatus": "draft",
+      "recipeName": "Lime Popsicles With Mint And White Peach",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/limeade-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "limeade-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/limeade",
+      "recipeStatus": "draft",
+      "recipeName": "Limeade",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/logala-botswana",
+      "current": "/country/botswana",
+      "slug": "logala-botswana",
+      "action": "publish",
+      "target": "/recipe/logala-botswana",
+      "recipeStatus": "draft",
+      "recipeName": "Logala",
+      "country": "Botswana"
+    },
+    {
+      "from": "/dish/lotoko-drc",
+      "current": "/country/democratic-republic-of-the-congo",
+      "slug": "lotoko-drc",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "missing",
+      "recipeName": "Lotoko",
+      "country": "Democratic Republic of the Congo"
+    },
+    {
+      "from": "/dish/luwombo-steamed-in-banana-leaves-uganda",
+      "current": "/country/uganda",
+      "slug": "luwombo-steamed-in-banana-leaves-uganda",
+      "action": "redirect-published",
+      "target": "/recipe/luwombo-uganda",
+      "recipeStatus": "missing",
+      "recipeName": "Luwombo (Steamed in Banana Leaves)",
+      "country": "Uganda"
+    },
+    {
+      "from": "/dish/luwombo-steamed-uganda",
+      "current": "/country/uganda",
+      "slug": "luwombo-steamed-uganda",
+      "action": "redirect-published",
+      "target": "/recipe/luwombo-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Luwombo (Steamed in Banana Leaves)",
+      "country": "Uganda"
+    },
+    {
+      "from": "/dish/maamoul-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "maamoul-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/maamoul",
+      "recipeStatus": "draft",
+      "recipeName": "Ma’Amoul",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/macaroni-bechamel-with-mushroom-bolognese-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "macaroni-bechamel-with-mushroom-bolognese-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/macaroni-bechamel-with-mushroom-bolognese",
+      "recipeStatus": "draft",
+      "recipeName": "Macaroni BéChamel With Mushroom Bolognese",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/maharage-ya-nazi-tanzania",
+      "current": "/country/tanzania",
+      "slug": "maharage-ya-nazi-tanzania",
+      "action": "redirect-published",
+      "target": "/recipe/coconut-bean-soup-tanzania",
+      "recipeStatus": "draft",
+      "recipeName": "Maharage ya Nazi",
+      "country": "Tanzania"
+    },
+    {
+      "from": "/dish/mahshi-cromb-egypt",
+      "current": "/country/egypt",
+      "slug": "mahshi-cromb-egypt",
+      "action": "redirect-published",
+      "target": "/recipe/mahshi-cromb-cairo-egypt",
+      "recipeStatus": "draft",
+      "recipeName": "Mahshi Cromb",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/maize-with-beans-uganda",
+      "current": "/country/uganda",
+      "slug": "maize-with-beans-uganda",
+      "action": "publish",
+      "target": "/recipe/maize-with-beans-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Maize with Beans",
+      "country": "Uganda"
+    },
+    {
+      "from": "/dish/malamba-equatorial-guinea",
+      "current": "/country/equatorial-guinea",
+      "slug": "malamba-equatorial-guinea",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "draft",
+      "recipeName": "Malamba",
+      "country": "Equatorial Guinea"
+    },
+    {
+      "from": "/dish/malewa-uganda",
+      "current": "/country/uganda",
+      "slug": "malewa-uganda",
+      "action": "redirect-published",
+      "target": "/recipe/malewa-smoked-bamboo-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Malewa",
+      "country": "Uganda"
+    },
+    {
+      "from": "/dish/mango-basbousa-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "mango-basbousa-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/mango-basbousa",
+      "recipeStatus": "draft",
+      "recipeName": "Mango Basbousa",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/mango-ketchup-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "mango-ketchup-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/mango-ketchup",
+      "recipeStatus": "draft",
+      "recipeName": "Mango Ketchup",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/manioc-gabon",
+      "current": "/country/gabon",
+      "slug": "manioc-gabon",
+      "action": "publish",
+      "target": "/recipe/manioc-gabon",
+      "recipeStatus": "draft",
+      "recipeName": "Manioc",
+      "country": "Gabon"
+    },
+    {
+      "from": "/dish/matapa-mozambique",
+      "current": "/country/mozambique",
+      "slug": "matapa-mozambique",
+      "action": "redirect-published",
+      "target": "/recipe/matata-mozambique",
+      "recipeStatus": "draft",
+      "recipeName": "Matapa",
+      "country": "Mozambique"
+    },
+    {
+      "from": "/dish/matoke-ugandan-banana-stew-uganda",
+      "current": "/country/uganda",
+      "slug": "matoke-ugandan-banana-stew-uganda",
+      "action": "redirect-published",
+      "target": "/recipe/matoke-banana-stew-uganda",
+      "recipeStatus": "missing",
+      "recipeName": "Matoke (Ugandan Banana Stew)",
+      "country": "Uganda"
+    },
+    {
+      "from": "/dish/matooke-groundnut-sauce-uganda",
+      "current": "/country/uganda",
+      "slug": "matooke-groundnut-sauce-uganda",
+      "action": "redirect-published",
+      "target": "/recipe/matoke-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Matooke with Groundnut Sauce",
+      "country": "Uganda"
+    },
+    {
+      "from": "/dish/middle-eastern-vegetable-stock-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "middle-eastern-vegetable-stock-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/middle-eastern-vegetable-stock",
+      "recipeStatus": "draft",
+      "recipeName": "Middle Eastern Vegetable Stock",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/minervas-fayesh-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "minervas-fayesh-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/minervas-fayesh",
+      "recipeStatus": "draft",
+      "recipeName": "Minerva’S Fayesh",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/miondo-cameroon",
+      "current": "/country/cameroon",
+      "slug": "miondo-cameroon",
+      "action": "publish",
+      "target": "/recipe/miondo-cameroon",
+      "recipeStatus": "draft",
+      "recipeName": "Miondo",
+      "country": "Cameroon"
+    },
+    {
+      "from": "/dish/mixed-pickles-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "mixed-pickles-egypt-mina",
+      "action": "redirect-published",
+      "target": "/recipe/mixed-pickles",
+      "recipeStatus": "draft",
+      "recipeName": "Mixed Pickles",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/miyan-kuka-nigeria",
+      "current": "/country/nigeria",
+      "slug": "miyan-kuka-nigeria",
+      "action": "redirect-published",
+      "target": "/recipe/miyan-kuka-baobab-soup-nigeria",
+      "recipeStatus": "draft",
+      "recipeName": "Miyan Kuka",
+      "country": "Nigeria"
+    },
+    {
+      "from": "/dish/momoni-ghana",
+      "current": "/country/ghana",
+      "slug": "momoni-ghana",
+      "action": "publish",
+      "target": "/recipe/momoni-ghana",
+      "recipeStatus": "draft",
+      "recipeName": "Momoni",
+      "country": "Ghana"
+    },
+    {
+      "from": "/dish/mopane-worms-zimbabwe",
+      "current": "/country/zimbabwe",
+      "slug": "mopane-worms-zimbabwe",
+      "action": "publish",
+      "target": "/recipe/mopane-worms-zimbabwe",
+      "recipeStatus": "draft",
+      "recipeName": "Mopane Worms",
+      "country": "Zimbabwe"
+    },
+    {
+      "from": "/dish/moroccan-couscous-morocco",
+      "current": "/country/morocco",
+      "slug": "moroccan-couscous-morocco",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "missing",
+      "recipeName": "Moroccan Couscous",
+      "country": "Morocco"
+    },
+    {
+      "from": "/dish/morsik-kenya",
+      "current": "/country/kenya",
+      "slug": "morsik-kenya",
+      "action": "publish",
+      "target": "/recipe/morsik-kenya",
+      "recipeStatus": "draft",
+      "recipeName": "Morsik",
+      "country": "Kenya"
+    },
+    {
+      "from": "/dish/moul-south-sudan",
+      "current": "/country/south-sudan",
+      "slug": "moul-south-sudan",
+      "action": "publish",
+      "target": "/recipe/moul-south-sudan",
+      "recipeStatus": "draft",
+      "recipeName": "Moul",
+      "country": "South Sudan"
+    },
+    {
+      "from": "/dish/muriwo-unedovi-zimbabwe",
+      "current": "/country/zimbabwe",
+      "slug": "muriwo-unedovi-zimbabwe",
+      "action": "redirect-published",
+      "target": "/recipe/muriwo-une-dovi-zimbabwe",
+      "recipeStatus": "draft",
+      "recipeName": "Muriwo unedovi",
+      "country": "Zimbabwe"
+    },
+    {
+      "from": "/dish/mushroom-stock-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "mushroom-stock-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/mushroom-stock",
+      "recipeStatus": "draft",
+      "recipeName": "Mushroom Stock",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/ndiwa-zambia",
+      "current": "/country/zambia",
+      "slug": "ndiwa-zambia",
+      "action": "publish",
+      "target": "/recipe/ndiwa-zambia",
+      "recipeStatus": "draft",
+      "recipeName": "Ndiwa",
+      "country": "Zambia"
+    },
+    {
+      "from": "/dish/ndiwo-ya-khwanya-malawi",
+      "current": "/country/malawi",
+      "slug": "ndiwo-ya-khwanya-malawi",
+      "action": "redirect-published",
+      "target": "/recipe/ntedza-ndi-khwanya-malawi",
+      "recipeStatus": "draft",
+      "recipeName": "Ndiwo ya Khwanya",
+      "country": "Malawi"
+    },
+    {
+      "from": "/dish/nunu-nigeria",
+      "current": "/country/nigeria",
+      "slug": "nunu-nigeria",
+      "action": "publish",
+      "target": "/recipe/nunu-nigeria",
+      "recipeStatus": "draft",
+      "recipeName": "Nunu",
+      "country": "Nigeria"
+    },
+    {
+      "from": "/dish/obushera-uganda",
+      "current": "/country/uganda",
+      "slug": "obushera-uganda",
+      "action": "redirect-published",
+      "target": "/recipe/bushera-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Obushera",
+      "country": "Uganda"
+    },
+    {
+      "from": "/dish/odontol-cameroon",
+      "current": "/country/cameroon",
+      "slug": "odontol-cameroon",
+      "action": "publish",
+      "target": "/recipe/odontol-cameroon",
+      "recipeStatus": "draft",
+      "recipeName": "Odontol",
+      "country": "Cameroon"
+    },
+    {
+      "from": "/dish/ofe-oha-nigeria",
+      "current": "/country/nigeria",
+      "slug": "ofe-oha-nigeria",
+      "action": "redirect-published",
+      "target": "/recipe/ofe-oha-leaf-soup-nigeria",
+      "recipeStatus": "draft",
+      "recipeName": "Ofe Oha",
+      "country": "Nigeria"
+    },
+    {
+      "from": "/dish/okpeye-nigeria",
+      "current": "/country/nigeria",
+      "slug": "okpeye-nigeria",
+      "action": "publish",
+      "target": "/recipe/okpeye-nigeria",
+      "recipeStatus": "draft",
+      "recipeName": "Okpeye",
+      "country": "Nigeria"
+    },
+    {
+      "from": "/dish/okra-with-shallots-and-chile-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "okra-with-shallots-and-chile-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/okra-with-shallots-and-chile",
+      "recipeStatus": "draft",
+      "recipeName": "Okra With Shallots And Chile",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/omaere-namibia",
+      "current": "/country/namibia",
+      "slug": "omaere-namibia",
+      "action": "publish",
+      "target": "/recipe/omaere-namibia",
+      "recipeStatus": "draft",
+      "recipeName": "Omaere",
+      "country": "Namibia"
+    },
+    {
+      "from": "/dish/omugoyo-uganda",
+      "current": "/country/uganda",
+      "slug": "omugoyo-uganda",
+      "action": "publish",
+      "target": "/recipe/omugoyo-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Omugoyo",
+      "country": "Uganda"
+    },
+    {
+      "from": "/dish/one-pot-toasted-orzo-with-duck-ragu-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "one-pot-toasted-orzo-with-duck-ragu-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/one-pot-toasted-orzo-with-duck-ragu",
+      "recipeStatus": "draft",
+      "recipeName": "One-Pot Toasted Orzo With Duck Ragù",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/oodhingu-namibia",
+      "current": "/country/namibia",
+      "slug": "oodhingu-namibia",
+      "action": "publish",
+      "target": "/recipe/oodhingu-namibia",
+      "recipeStatus": "draft",
+      "recipeName": "Oodhingu",
+      "country": "Namibia"
+    },
+    {
+      "from": "/dish/osang-tea-equatorial-guinea",
+      "current": "/country/equatorial-guinea",
+      "slug": "osang-tea-equatorial-guinea",
+      "action": "publish",
+      "target": "/recipe/osang-tea-equatorial-guinea",
+      "recipeStatus": "draft",
+      "recipeName": "Osang Tea",
+      "country": "Equatorial Guinea"
+    },
+    {
+      "from": "/dish/palm-wine-cameroon",
+      "current": "/country/cameroon",
+      "slug": "palm-wine-cameroon",
+      "action": "publish",
+      "target": "/recipe/palm-wine-cameroon",
+      "recipeStatus": "draft",
+      "recipeName": "Palm Wine",
+      "country": "Cameroon"
+    },
+    {
+      "from": "/dish/palm-wine-central-africa",
+      "current": "/countries",
+      "slug": "palm-wine-central-africa",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "draft",
+      "recipeName": "Palm Wine",
+      "country": "Democratic Republic of the Congo"
+    },
+    {
+      "from": "/dish/palm-wine-central-african-republic",
+      "current": "/country/central-african-republic",
+      "slug": "palm-wine-central-african-republic",
+      "action": "publish",
+      "target": "/recipe/palm-wine-central-african-republic",
+      "recipeStatus": "draft",
+      "recipeName": "Palm Wine",
+      "country": "Central African Republic"
+    },
+    {
+      "from": "/dish/palm-wine-gabon",
+      "current": "/country/gabon",
+      "slug": "palm-wine-gabon",
+      "action": "publish",
+      "target": "/recipe/palm-wine-gabon",
+      "recipeStatus": "draft",
+      "recipeName": "Palm Wine",
+      "country": "Gabon"
+    },
+    {
+      "from": "/dish/palm-wine-republic-of-the-congo",
+      "current": "/country/republic-of-the-congo",
+      "slug": "palm-wine-republic-of-the-congo",
+      "action": "publish",
+      "target": "/recipe/palm-wine-republic-of-the-congo",
+      "recipeStatus": "draft",
+      "recipeName": "Palm Wine",
+      "country": "Republic of the Congo"
+    },
+    {
+      "from": "/dish/palm-wine-sao-tome-and-principe",
+      "current": "/country/sao-tome-and-principe",
+      "slug": "palm-wine-sao-tome-and-principe",
+      "action": "publish",
+      "target": "/recipe/palm-wine-sao-tome-and-principe",
+      "recipeStatus": "draft",
+      "recipeName": "Palm Wine",
+      "country": "Sao Tome and Principe"
+    },
+    {
+      "from": "/dish/pan-fried-groundnuts-uganda",
+      "current": "/country/uganda",
+      "slug": "pan-fried-groundnuts-uganda",
+      "action": "publish",
+      "target": "/recipe/pan-fried-groundnuts-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Pan Fried Groundnuts",
+      "country": "Uganda"
+    },
+    {
+      "from": "/dish/pepesoup-de-carne-equatorial-guinea",
+      "current": "/country/equatorial-guinea",
+      "slug": "pepesoup-de-carne-equatorial-guinea",
+      "action": "redirect-resolved",
+      "target": "/recipe/pepesoup-carne-eq-guinea",
+      "recipeStatus": "missing",
+      "recipeName": "Pepesoup de Carne",
+      "country": "Equatorial Guinea"
+    },
+    {
+      "from": "/dish/pepesup-equatorial-guinea",
+      "current": "/country/equatorial-guinea",
+      "slug": "pepesup-equatorial-guinea",
+      "action": "redirect-published",
+      "target": "/recipe/pepesoup-carne-eq-guinea",
+      "recipeStatus": "draft",
+      "recipeName": "Pepesup",
+      "country": "Equatorial Guinea"
+    },
+    {
+      "from": "/dish/phyllo-crusted-sole-with-dukkah-beurre-blanc-and-golden-raisins-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "phyllo-crusted-sole-with-dukkah-beurre-blanc-and-golden-raisins-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/phyllo-crusted-sole-with-dukkah-beurre-blanc-and-golden-raisins",
+      "recipeStatus": "draft",
+      "recipeName": "Phyllo-Crusted Sole With Dukkah Beurre Blanc And Golden Raisins",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/plantain-gabon",
+      "current": "/country/gabon",
+      "slug": "plantain-gabon",
+      "action": "publish",
+      "target": "/recipe/plantain-gabon",
+      "recipeStatus": "draft",
+      "recipeName": "Plantain",
+      "country": "Gabon"
+    },
+    {
+      "from": "/dish/plasas-sierra-leone-greens-sierra-leone",
+      "current": "/country/sierra-leone",
+      "slug": "plasas-sierra-leone-greens-sierra-leone",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "missing",
+      "recipeName": "Plasas (Sierra Leone Greens)",
+      "country": "Sierra Leone"
+    },
+    {
+      "from": "/dish/pumpkin-red-lentil-soup-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "pumpkin-red-lentil-soup-egypt-mina",
+      "action": "redirect-published",
+      "target": "/recipe/pumpkin-red-lentil-soup",
+      "recipeStatus": "draft",
+      "recipeName": "Pumpkin Red Lentil Soup",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/pumpkin-seed-tahina-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "pumpkin-seed-tahina-egypt-mina",
+      "action": "redirect-published",
+      "target": "/recipe/pumpkin-seed-tahina",
+      "recipeStatus": "draft",
+      "recipeName": "Pumpkin Seed Tahina",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/pure-de-platano-verde-equatorial-guinea",
+      "current": "/country/equatorial-guinea",
+      "slug": "pure-de-platano-verde-equatorial-guinea",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "missing",
+      "recipeName": "",
+      "country": ""
+    },
+    {
+      "from": "/dish/puré-de-plátano-verde-equatorial-guinea",
+      "current": "/country/equatorial-guinea",
+      "slug": "puré-de-plátano-verde-equatorial-guinea",
+      "action": "publish",
+      "target": "/recipe/pure-de-platano-verde-equatorial-guinea",
+      "recipeStatus": "draft",
+      "recipeName": "Puré de Plátano Verde",
+      "country": "Equatorial Guinea"
+    },
+    {
+      "from": "/dish/raib-morocco",
+      "current": "/country/morocco",
+      "slug": "raib-morocco",
+      "action": "publish",
+      "target": "/recipe/raib-morocco",
+      "recipeStatus": "draft",
+      "recipeName": "Raib (Moroccan Cultured Milk)",
+      "country": "Morocco"
+    },
+    {
+      "from": "/dish/raspberry-rose-water-granita-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "raspberry-rose-water-granita-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/raspberry-rose-water-granita",
+      "recipeStatus": "draft",
+      "recipeName": "Raspberry Rose Water Granita",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/rfalfouza-morocco",
+      "current": "/country/morocco",
+      "slug": "rfalfouza-morocco",
+      "action": "redirect-published",
+      "target": "/recipe/rfalfouza-almond-orange-cake-morocco",
+      "recipeStatus": "draft",
+      "recipeName": "Rfalfouza",
+      "country": "Morocco"
+    },
+    {
+      "from": "/dish/rice-pudding-with-figs-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "rice-pudding-with-figs-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/rice-pudding-with-figs",
+      "recipeStatus": "draft",
+      "recipeName": "Rice Pudding With Figs",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/roadrunner-chicken-free-range-zimbabwe",
+      "current": "/country/zimbabwe",
+      "slug": "roadrunner-chicken-free-range-zimbabwe",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "missing",
+      "recipeName": "Roadrunner Chicken (Free-Range)",
+      "country": "Zimbabwe"
+    },
+    {
+      "from": "/dish/roadrunner-chicken-zimbabwe",
+      "current": "/country/zimbabwe",
+      "slug": "roadrunner-chicken-zimbabwe",
+      "action": "publish",
+      "target": "/recipe/roadrunner-chicken-zimbabwe",
+      "recipeStatus": "draft",
+      "recipeName": "Roadrunner Chicken (Free-Range)",
+      "country": "Zimbabwe"
+    },
+    {
+      "from": "/dish/roast-simsim-in-a-frying-pan-uganda",
+      "current": "/country/uganda",
+      "slug": "roast-simsim-in-a-frying-pan-uganda",
+      "action": "publish",
+      "target": "/recipe/roast-simsim-in-a-frying-pan-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Roast Simsim in a Frying Pan",
+      "country": "Uganda"
+    },
+    {
+      "from": "/dish/roasted-squab-with-farro-and-rice-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "roasted-squab-with-farro-and-rice-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/roasted-squab-with-farro-and-rice",
+      "recipeStatus": "draft",
+      "recipeName": "Roasted Squab With Farro And Rice",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/roasted-squash-steak-with-brussels-sprouts-and-onion-labne-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "roasted-squash-steak-with-brussels-sprouts-and-onion-labne-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/roasted-squash-steak-with-brussels-sprouts-and-onion-labne",
+      "recipeStatus": "draft",
+      "recipeName": "Roasted Squash Steak With Brussels Sprouts And Onion Labne",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/roasted-tomatoes-with-smoked-dukkah-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "roasted-tomatoes-with-smoked-dukkah-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/roasted-tomatoes-with-smoked-dukkah",
+      "recipeStatus": "draft",
+      "recipeName": "Roasted Tomatoes With Smoked Dukkah",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/roasted-white-sweet-potatoes-with-mixed-herbs-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "roasted-white-sweet-potatoes-with-mixed-herbs-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/roasted-white-sweet-potatoes-with-mixed-herbs",
+      "recipeStatus": "draft",
+      "recipeName": "Roasted White Sweet Potatoes With Mixed Herbs",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/saffron-fingerling-potatoes-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "saffron-fingerling-potatoes-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/saffron-fingerling-potatoes",
+      "recipeStatus": "draft",
+      "recipeName": "Saffron Fingerling Potatoes",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/salt-baked-whole-fish-with-zucchini-and-lemon-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "salt-baked-whole-fish-with-zucchini-and-lemon-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/salt-baked-whole-fish-with-zucchini-and-lemon",
+      "recipeStatus": "draft",
+      "recipeName": "Salt-Baked Whole Fish With Zucchini And Lemon",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/simple-syrup-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "simple-syrup-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/simple-syrup",
+      "recipeStatus": "draft",
+      "recipeName": "Simple Syrup",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/simsim-balls-uganda",
+      "current": "/country/uganda",
+      "slug": "simsim-balls-uganda",
+      "action": "publish",
+      "target": "/recipe/simsim-balls-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Simsim Balls",
+      "country": "Uganda"
+    },
+    {
+      "from": "/dish/sizzling-prawns-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "sizzling-prawns-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/sizzling-prawns",
+      "recipeStatus": "draft",
+      "recipeName": "Sizzling Prawns",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/skoudehkaris-djibouti",
+      "current": "/country/djibouti",
+      "slug": "skoudehkaris-djibouti",
+      "action": "publish",
+      "target": "/recipe/skoudehkaris-djibouti",
+      "recipeStatus": "draft",
+      "recipeName": "Skoudehkaris",
+      "country": "Djibouti"
+    },
+    {
+      "from": "/dish/smoked-dukkah-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "smoked-dukkah-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/smoked-dukkah",
+      "recipeStatus": "draft",
+      "recipeName": "Smoked Dukkah",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/soumbala-burkina-faso",
+      "current": "/country/burkina-faso",
+      "slug": "soumbala-burkina-faso",
+      "action": "publish",
+      "target": "/recipe/soumbala-burkina-faso",
+      "recipeStatus": "draft",
+      "recipeName": "Soumbala",
+      "country": "Burkina Faso"
+    },
+    {
+      "from": "/dish/sour-milk-groundnut-paste-uganda",
+      "current": "/country/uganda",
+      "slug": "sour-milk-groundnut-paste-uganda",
+      "action": "publish",
+      "target": "/recipe/sour-milk-groundnut-paste-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Sour Milk & Groundnut Paste",
+      "country": "Uganda"
+    },
+    {
+      "from": "/dish/steak-fries-with-a-trio-of-dips-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "steak-fries-with-a-trio-of-dips-egypt-mina",
+      "action": "redirect-resolved",
+      "target": "/recipe/steak-fries-with-trio-of-dips",
+      "recipeStatus": "draft",
+      "recipeName": "Steak Fries With A Trio Of Dips",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/steamed-matooke-uganda",
+      "current": "/country/uganda",
+      "slug": "steamed-matooke-uganda",
+      "action": "publish",
+      "target": "/recipe/steamed-matooke-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Steamed Matooke",
+      "country": "Uganda"
+    },
+    {
+      "from": "/dish/stuffed-grape-leaves-sy",
+      "current": "/countries",
+      "slug": "stuffed-grape-leaves-sy",
+      "action": "publish",
+      "target": "/recipe/stuffed-grape-leaves-sy",
+      "recipeStatus": "draft/noindex",
+      "recipeName": "Stuffed Grape Leaves (Yalanji)",
+      "country": "Syria"
+    },
+    {
+      "from": "/dish/sukuma-wiki-kenyan-collard-greens-kenya",
+      "current": "/country/kenya",
+      "slug": "sukuma-wiki-kenyan-collard-greens-kenya",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "missing",
+      "recipeName": "Sukuma Wiki (Kenyan Collard Greens)",
+      "country": "Kenya"
+    },
+    {
+      "from": "/dish/swazi-emasi-etinkhobe-soured-milk-with-pumpkin-eswatini",
+      "current": "/country/eswatini",
+      "slug": "swazi-emasi-etinkhobe-soured-milk-with-pumpkin-eswatini",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "missing",
+      "recipeName": "Swazi Emasi Etinkhobe (Soured Milk with Pumpkin)",
+      "country": "Eswatini"
+    },
+    {
+      "from": "/dish/tahina",
+      "current": "/country/egypt",
+      "slug": "tahina",
+      "action": "publish",
+      "target": "/recipe/tahina",
+      "recipeStatus": "draft",
+      "recipeName": "Tahina",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/tahina-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "tahina-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/tahina",
+      "recipeStatus": "draft",
+      "recipeName": "Tahina",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/tangerine-carrot-juice-with-aleppo-sugar-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "tangerine-carrot-juice-with-aleppo-sugar-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/tangerine-carrot-juice-with-aleppo-sugar",
+      "recipeStatus": "draft",
+      "recipeName": "Tangerine Carrot Juice With Aleppo Sugar",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/thiakry-degue-senegal",
+      "current": "/country/senegal",
+      "slug": "thiakry-degue-senegal",
+      "action": "redirect-published",
+      "target": "/recipe/thiakry-senegal",
+      "recipeStatus": "draft",
+      "recipeName": "Thiakry (Degue)",
+      "country": "Senegal"
+    },
+    {
+      "from": "/dish/tibs-ethiopia",
+      "current": "/country/ethiopia",
+      "slug": "tibs-ethiopia",
+      "action": "redirect-published",
+      "target": "/recipe/tibs-sizzling-ethiopian",
+      "recipeStatus": "draft",
+      "recipeName": "Tibs",
+      "country": "Ethiopia"
+    },
+    {
+      "from": "/dish/tomato-braised-fennel-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "tomato-braised-fennel-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/tomato-braised-fennel",
+      "recipeStatus": "draft",
+      "recipeName": "Tomato-Braised Fennel",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/tomato-ginger-glazed-salmon-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "tomato-ginger-glazed-salmon-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/tomato-ginger-glazed-salmon",
+      "recipeStatus": "draft",
+      "recipeName": "Tomato-Ginger Glazed Salmon",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/tope-equatorial-guinea",
+      "current": "/country/equatorial-guinea",
+      "slug": "tope-equatorial-guinea",
+      "action": "publish",
+      "target": "/recipe/tope-equatorial-guinea",
+      "recipeStatus": "draft",
+      "recipeName": "Tope",
+      "country": "Equatorial Guinea"
+    },
+    {
+      "from": "/dish/tzatziki-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "tzatziki-egypt-mina",
+      "action": "redirect-published",
+      "target": "/recipe/tzatziki",
+      "recipeStatus": "draft",
+      "recipeName": "Tzatziki",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/ugali-kenya",
+      "current": "/country/kenya",
+      "slug": "ugali-kenya",
+      "action": "publish",
+      "target": "/recipe/ugali-kenya",
+      "recipeStatus": "draft",
+      "recipeName": "Ugali",
+      "country": "Kenya"
+    },
+    {
+      "from": "/dish/vanilla-roasted-figs-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "vanilla-roasted-figs-egypt-mina",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "draft",
+      "recipeName": "Vanilla-Roasted Figs",
+      "country": "Egypt"
+    },
+    {
+      "from": "/dish/vetkoek-mince-south-africa",
+      "current": "/country/south-africa",
+      "slug": "vetkoek-mince-south-africa",
+      "action": "redirect-published",
+      "target": "/recipe/vetkoek-south-africa",
+      "recipeStatus": "draft",
+      "recipeName": "Vetkoek with Mince",
+      "country": "South Africa"
+    },
+    {
+      "from": "/dish/vetkoek-with-mince-south-africa",
+      "current": "/country/south-africa",
+      "slug": "vetkoek-with-mince-south-africa",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "missing",
+      "recipeName": "Vetkoek with Mince",
+      "country": "South Africa"
+    },
+    {
+      "from": "/dish/white-ants-uganda",
+      "current": "/country/uganda",
+      "slug": "white-ants-uganda",
+      "action": "publish",
+      "target": "/recipe/white-ants-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "White Ants",
+      "country": "Uganda"
+    },
+    {
+      "from": "/dish/zambian-nshima-with-ifisashi-zambia",
+      "current": "/country/zambia",
+      "slug": "zambian-nshima-with-ifisashi-zambia",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "missing",
+      "recipeName": "Zambian Nshima with Ifisashi",
+      "country": "Zambia"
+    },
+    {
+      "from": "/dish/zucchini-mahshi-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "zucchini-mahshi-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/zucchini-mahshi",
+      "recipeStatus": "draft",
+      "recipeName": "Zucchini Mahshi",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/ahi-crudo-on-taameya",
+      "current": "/country/egypt",
+      "slug": "ahi-crudo-on-taameya",
+      "action": "publish",
+      "target": "/recipe/ahi-crudo-on-taameya",
+      "recipeStatus": "draft",
+      "recipeName": "Ahi Crudo on Ta’ameya",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/ahi-crudo-on-taameya-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "ahi-crudo-on-taameya-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/ahi-crudo-on-taameya",
+      "recipeStatus": "draft",
+      "recipeName": "AHI Crudo On Ta'ameya",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/alexandria-fish-fry-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "alexandria-fish-fry-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/alexandria-fish-fry",
+      "recipeStatus": "draft",
+      "recipeName": "Alexandria Fish Fry",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/alexandria-steak-sandwiches-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "alexandria-steak-sandwiches-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/alexandria-steak-sandwiches",
+      "recipeStatus": "draft",
+      "recipeName": "Alexandria Steak Sandwiches",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/algerian-couscous-royale-algeria",
+      "current": "/country/algeria",
+      "slug": "algerian-couscous-royale-algeria",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "missing",
+      "recipeName": "Algerian Couscous Royale",
+      "country": "Algeria"
+    },
+    {
+      "from": "/recipe/baharat-chicken-in-grape-leaves-with-tangerine-labne-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "baharat-chicken-in-grape-leaves-with-tangerine-labne-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/baharat-chicken-in-grape-leaves-with-tangerine-labne",
+      "recipeStatus": "draft",
+      "recipeName": "Baharat Chicken In Grape Leaves With Tangerine Labne",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/baharat-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "baharat-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/baharat",
+      "recipeStatus": "draft",
+      "recipeName": "Baharat",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/baklava-napoleon-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "baklava-napoleon-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/baklava-napoleon",
+      "recipeStatus": "draft",
+      "recipeName": "Baklava Napoleon",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/banana-sao-tome-and-principe",
+      "current": "/country/sao-tome-and-principe",
+      "slug": "banana-sao-tome-and-principe",
+      "action": "publish",
+      "target": "/recipe/banana-sao-tome-and-principe",
+      "recipeStatus": "draft",
+      "recipeName": "Grilled Banana",
+      "country": "Sao Tome and Principe"
+    },
+    {
+      "from": "/recipe/bitoke-democratic-republic-of-the-congo",
+      "current": "/country/democratic-republic-of-the-congo",
+      "slug": "bitoke-democratic-republic-of-the-congo",
+      "action": "publish",
+      "target": "/recipe/bitoke-democratic-republic-of-the-congo",
+      "recipeStatus": "draft",
+      "recipeName": "Bitoke",
+      "country": "Democratic Republic of the Congo"
+    },
+    {
+      "from": "/recipe/black-harissa-lamb-chops-with-fava-beans-peas-mint-and-dried-lime-yogurt-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "black-harissa-lamb-chops-with-fava-beans-peas-mint-and-dried-lime-yogurt-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/black-harissa-lamb-chops-with-fava-beans-peas-mint-and-dried-lime-yogurt",
+      "recipeStatus": "draft",
+      "recipeName": "Black Harissa Lamb Chops With Fava Beans, Peas, Mint, And Dried Lime Yogurt",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/black-tahina",
+      "current": "/country/egypt",
+      "slug": "black-tahina",
+      "action": "publish",
+      "target": "/recipe/black-tahina",
+      "recipeStatus": "draft",
+      "recipeName": "Black Tahina",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/black-tahina-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "black-tahina-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/black-tahina",
+      "recipeStatus": "draft",
+      "recipeName": "Black Tahina",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/blistered-cherry-tomatoes-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "blistered-cherry-tomatoes-egypt-mina",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "draft",
+      "recipeName": "Blistered Cherry Tomatoes",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/cacharamba-sao-tome-and-principe",
+      "current": "/country/sao-tome-and-principe",
+      "slug": "cacharamba-sao-tome-and-principe",
+      "action": "publish",
+      "target": "/recipe/cacharamba-sao-tome-and-principe",
+      "recipeStatus": "draft",
+      "recipeName": "Cacharamba",
+      "country": "Sao Tome and Principe"
+    },
+    {
+      "from": "/recipe/cardamom-candied-pistachios-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "cardamom-candied-pistachios-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/cardamom-candied-pistachios",
+      "recipeStatus": "draft",
+      "recipeName": "Cardamom Candied Pistachios",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/cassava-leaves-uganda",
+      "current": "/country/uganda",
+      "slug": "cassava-leaves-uganda",
+      "action": "publish",
+      "target": "/recipe/cassava-leaves-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Cassava Leaves",
+      "country": "Uganda"
+    },
+    {
+      "from": "/recipe/chicken-stock-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "chicken-stock-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/chicken-stock",
+      "recipeStatus": "draft",
+      "recipeName": "Chicken Stock",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/chile-oil-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "chile-oil-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/chile-oil",
+      "recipeStatus": "draft",
+      "recipeName": "Chile Oil",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/couscous-royale",
+      "current": "/country/algeria",
+      "slug": "couscous-royale",
+      "action": "publish",
+      "target": "/recipe/couscous-royale",
+      "recipeStatus": "draft/noindex",
+      "recipeName": "Couscous Royale",
+      "country": "Morocco"
+    },
+    {
+      "from": "/recipe/crispy-onions-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "crispy-onions-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/crispy-onions",
+      "recipeStatus": "draft",
+      "recipeName": "Crispy Onions",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/cucumber-honeydew-juice-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "cucumber-honeydew-juice-egypt-mina",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "draft",
+      "recipeName": "Cucumber Honeydew Juice",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/dukkah-spice-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "dukkah-spice-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/dukkah-spice",
+      "recipeStatus": "draft",
+      "recipeName": "“Dukkah” Spice",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/feta-brined-spatchcock-chicken-with-mint-and-green-onions-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "feta-brined-spatchcock-chicken-with-mint-and-green-onions-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/feta-brined-spatchcock-chicken-with-mint-and-green-onions",
+      "recipeStatus": "draft",
+      "recipeName": "Feta-Brined Spatchcock Chicken With Mint And Green Onions",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/fish-curry-east-africa",
+      "current": "/countries",
+      "slug": "fish-curry-east-africa",
+      "action": "redirect-published",
+      "target": "/recipe/mchuzi-wa-samaki-tanzania",
+      "recipeStatus": "draft",
+      "recipeName": "Fish Curry",
+      "country": "Tanzania"
+    },
+    {
+      "from": "/recipe/fritter-de-nere-benin",
+      "current": "/country/benin",
+      "slug": "fritter-de-nere-benin",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "missing",
+      "recipeName": "",
+      "country": ""
+    },
+    {
+      "from": "/recipe/fritter-de-néré-benin",
+      "current": "/country/benin",
+      "slug": "fritter-de-néré-benin",
+      "action": "publish",
+      "target": "/recipe/fritter-de-nere-benin",
+      "recipeStatus": "draft",
+      "recipeName": "Fritter de Néré",
+      "country": "Benin"
+    },
+    {
+      "from": "/recipe/fruta-pao-assada-sao-tome-and-principe",
+      "current": "/country/sao-tome-and-principe",
+      "slug": "fruta-pao-assada-sao-tome-and-principe",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "missing",
+      "recipeName": "",
+      "country": ""
+    },
+    {
+      "from": "/recipe/fruta-pão-assada-sao-tome-and-principe",
+      "current": "/country/sao-tome-and-principe",
+      "slug": "fruta-pão-assada-sao-tome-and-principe",
+      "action": "publish",
+      "target": "/recipe/fruta-pao-assada-sao-tome-and-principe",
+      "recipeStatus": "draft",
+      "recipeName": "Fruta-Pão Assada",
+      "country": "Sao Tome and Principe"
+    },
+    {
+      "from": "/recipe/fufu-and-egusi-soup",
+      "current": "/country/nigeria",
+      "slug": "fufu-and-egusi-soup",
+      "action": "publish",
+      "target": "/recipe/fufu-and-egusi-soup",
+      "recipeStatus": "draft/noindex",
+      "recipeName": "Fufu and Egusi Soup",
+      "country": "Nigeria"
+    },
+    {
+      "from": "/recipe/fufu-and-egusi-soup-nigeria",
+      "current": "/country/nigeria",
+      "slug": "fufu-and-egusi-soup-nigeria",
+      "action": "publish",
+      "target": "/recipe/fufu-and-egusi-soup",
+      "recipeStatus": "draft/noindex",
+      "recipeName": "Fufu and Egusi Soup",
+      "country": "Nigeria"
+    },
+    {
+      "from": "/recipe/fufu-nigeria",
+      "current": "/country/nigeria",
+      "slug": "fufu-nigeria",
+      "action": "publish",
+      "target": "/recipe/fufu-nigeria",
+      "recipeStatus": "draft",
+      "recipeName": "Fufu",
+      "country": "Nigeria"
+    },
+    {
+      "from": "/recipe/gravana-rum-sao-tome-and-principe",
+      "current": "/country/sao-tome-and-principe",
+      "slug": "gravana-rum-sao-tome-and-principe",
+      "action": "publish",
+      "target": "/recipe/gravana-rum-sao-tome-and-principe",
+      "recipeStatus": "draft",
+      "recipeName": "Gravana Rum",
+      "country": "Sao Tome and Principe"
+    },
+    {
+      "from": "/recipe/grilled-lamb-kofta-with-chile-labne-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "grilled-lamb-kofta-with-chile-labne-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/grilled-lamb-kofta-with-chile-labne",
+      "recipeStatus": "draft",
+      "recipeName": "Grilled Lamb Kofta With Chile Labne",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/grilled-safou-sao-tome-and-principe",
+      "current": "/country/sao-tome-and-principe",
+      "slug": "grilled-safou-sao-tome-and-principe",
+      "action": "publish",
+      "target": "/recipe/grilled-safou-sao-tome-and-principe",
+      "recipeStatus": "draft",
+      "recipeName": "Grilled Safou",
+      "country": "Sao Tome and Principe"
+    },
+    {
+      "from": "/recipe/grilled-sesame-quail-with-black-tahina-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "grilled-sesame-quail-with-black-tahina-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/grilled-sesame-quail-with-black-tahina",
+      "recipeStatus": "draft",
+      "recipeName": "Grilled Sesame Quail With Black Tahina",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/grilled-swordfish-with-nigella-seeds-preserved-lemon-and-green-onions-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "grilled-swordfish-with-nigella-seeds-preserved-lemon-and-green-onions-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/grilled-swordfish-with-nigella-seeds-preserved-lemon-and-green-onions",
+      "recipeStatus": "draft",
+      "recipeName": "Grilled Swordfish With Nigella Seeds, Preserved Lemon, And Green Onions",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/hibiscus-pomegranate-juice-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "hibiscus-pomegranate-juice-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/hibiscus-pomegranate-juice",
+      "recipeStatus": "draft",
+      "recipeName": "Hibiscus Pomegranate Juice",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/how-to-make-dill-yogurt-espuma-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "how-to-make-dill-yogurt-espuma-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/how-to-make-dill-yogurt-espuma",
+      "recipeStatus": "draft",
+      "recipeName": "How To Make Dill Yogurt Espuma",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/hummus-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "hummus-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/hummus",
+      "recipeStatus": "draft",
+      "recipeName": "Hummus",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/hummus-with-cauliflower-pomegranate-and-foie-gras-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "hummus-with-cauliflower-pomegranate-and-foie-gras-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/hummus-with-cauliflower-pomegranate-and-foie-gras",
+      "recipeStatus": "draft",
+      "recipeName": "Hummus With Cauliflower, Pomegranate, And Foie Gras",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/kanyanga-democratic-republic-of-the-congo",
+      "current": "/country/democratic-republic-of-the-congo",
+      "slug": "kanyanga-democratic-republic-of-the-congo",
+      "action": "publish",
+      "target": "/recipe/kanyanga-democratic-republic-of-the-congo",
+      "recipeStatus": "draft",
+      "recipeName": "Kanyanga",
+      "country": "Democratic Republic of the Congo"
+    },
+    {
+      "from": "/recipe/kataifi-wrapped-caramelized-bananas-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "kataifi-wrapped-caramelized-bananas-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/kataifi-wrapped-caramelized-bananas",
+      "recipeStatus": "draft",
+      "recipeName": "Kataifi-Wrapped Caramelized Bananas",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/kokonte-togo",
+      "current": "/country/togo",
+      "slug": "kokonte-togo",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "missing",
+      "recipeName": "",
+      "country": ""
+    },
+    {
+      "from": "/recipe/kokonté-togo",
+      "current": "/country/togo",
+      "slug": "kokonté-togo",
+      "action": "publish",
+      "target": "/recipe/kokonte-togo",
+      "recipeStatus": "draft",
+      "recipeName": "Kokonté",
+      "country": "Togo"
+    },
+    {
+      "from": "/recipe/kossam-cameroon",
+      "current": "/country/cameroon",
+      "slug": "kossam-cameroon",
+      "action": "publish",
+      "target": "/recipe/kossam-cameroon",
+      "recipeStatus": "draft",
+      "recipeName": "Kossam",
+      "country": "Cameroon"
+    },
+    {
+      "from": "/recipe/labne-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "labne-egypt-mina",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "draft",
+      "recipeName": "Labne",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/labne-frozen-yogurt-with-stone-fruit-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "labne-frozen-yogurt-with-stone-fruit-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/labne-frozen-yogurt-with-stone-fruit",
+      "recipeStatus": "draft",
+      "recipeName": "Labne Frozen Yogurt With Stone Fruit",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/lamb-meatballs-with-ricotta-dumplings-and-date-chutney-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "lamb-meatballs-with-ricotta-dumplings-and-date-chutney-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/lamb-meatballs-with-ricotta-dumplings-and-date-chutney",
+      "recipeStatus": "draft",
+      "recipeName": "Lamb Meatballs With Ricotta Dumplings And Date Chutney",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/lemon-potatoes-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "lemon-potatoes-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/lemon-potatoes",
+      "recipeStatus": "draft",
+      "recipeName": "Lemon Potatoes",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/lime-popsicles-with-mint-and-white-peach-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "lime-popsicles-with-mint-and-white-peach-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/lime-popsicles-with-mint-and-white-peach",
+      "recipeStatus": "draft",
+      "recipeName": "Lime Popsicles With Mint And White Peach",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/limeade-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "limeade-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/limeade",
+      "recipeStatus": "draft",
+      "recipeName": "Limeade",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/lotoko-drc",
+      "current": "/country/democratic-republic-of-the-congo",
+      "slug": "lotoko-drc",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "missing",
+      "recipeName": "Lotoko",
+      "country": "Democratic Republic of the Congo"
+    },
+    {
+      "from": "/recipe/maamoul-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "maamoul-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/maamoul",
+      "recipeStatus": "draft",
+      "recipeName": "Ma’Amoul",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/macaroni-bechamel-with-mushroom-bolognese-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "macaroni-bechamel-with-mushroom-bolognese-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/macaroni-bechamel-with-mushroom-bolognese",
+      "recipeStatus": "draft",
+      "recipeName": "Macaroni BéChamel With Mushroom Bolognese",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/maharage-ya-nazi-tanzania",
+      "current": "/country/tanzania",
+      "slug": "maharage-ya-nazi-tanzania",
+      "action": "redirect-published",
+      "target": "/recipe/coconut-bean-soup-tanzania",
+      "recipeStatus": "draft",
+      "recipeName": "Maharage ya Nazi",
+      "country": "Tanzania"
+    },
+    {
+      "from": "/recipe/malamba-equatorial-guinea",
+      "current": "/country/equatorial-guinea",
+      "slug": "malamba-equatorial-guinea",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "draft",
+      "recipeName": "Malamba",
+      "country": "Equatorial Guinea"
+    },
+    {
+      "from": "/recipe/mango-basbousa-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "mango-basbousa-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/mango-basbousa",
+      "recipeStatus": "draft",
+      "recipeName": "Mango Basbousa",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/mango-ketchup-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "mango-ketchup-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/mango-ketchup",
+      "recipeStatus": "draft",
+      "recipeName": "Mango Ketchup",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/manioc-gabon",
+      "current": "/country/gabon",
+      "slug": "manioc-gabon",
+      "action": "publish",
+      "target": "/recipe/manioc-gabon",
+      "recipeStatus": "draft",
+      "recipeName": "Manioc",
+      "country": "Gabon"
+    },
+    {
+      "from": "/recipe/middle-eastern-vegetable-stock-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "middle-eastern-vegetable-stock-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/middle-eastern-vegetable-stock",
+      "recipeStatus": "draft",
+      "recipeName": "Middle Eastern Vegetable Stock",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/minervas-fayesh-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "minervas-fayesh-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/minervas-fayesh",
+      "recipeStatus": "draft",
+      "recipeName": "Minerva’S Fayesh",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/miondo-cameroon",
+      "current": "/country/cameroon",
+      "slug": "miondo-cameroon",
+      "action": "publish",
+      "target": "/recipe/miondo-cameroon",
+      "recipeStatus": "draft",
+      "recipeName": "Miondo",
+      "country": "Cameroon"
+    },
+    {
+      "from": "/recipe/morsik-kenya",
+      "current": "/country/kenya",
+      "slug": "morsik-kenya",
+      "action": "publish",
+      "target": "/recipe/morsik-kenya",
+      "recipeStatus": "draft",
+      "recipeName": "Morsik",
+      "country": "Kenya"
+    },
+    {
+      "from": "/recipe/moul-south-sudan",
+      "current": "/country/south-sudan",
+      "slug": "moul-south-sudan",
+      "action": "publish",
+      "target": "/recipe/moul-south-sudan",
+      "recipeStatus": "draft",
+      "recipeName": "Moul",
+      "country": "South Sudan"
+    },
+    {
+      "from": "/recipe/mushroom-stock-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "mushroom-stock-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/mushroom-stock",
+      "recipeStatus": "draft",
+      "recipeName": "Mushroom Stock",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/odontol-cameroon",
+      "current": "/country/cameroon",
+      "slug": "odontol-cameroon",
+      "action": "publish",
+      "target": "/recipe/odontol-cameroon",
+      "recipeStatus": "draft",
+      "recipeName": "Odontol",
+      "country": "Cameroon"
+    },
+    {
+      "from": "/recipe/okra-with-shallots-and-chile-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "okra-with-shallots-and-chile-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/okra-with-shallots-and-chile",
+      "recipeStatus": "draft",
+      "recipeName": "Okra With Shallots And Chile",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/one-pot-toasted-orzo-with-duck-ragu-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "one-pot-toasted-orzo-with-duck-ragu-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/one-pot-toasted-orzo-with-duck-ragu",
+      "recipeStatus": "draft",
+      "recipeName": "One-Pot Toasted Orzo With Duck Ragù",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/osang-tea-equatorial-guinea",
+      "current": "/country/equatorial-guinea",
+      "slug": "osang-tea-equatorial-guinea",
+      "action": "publish",
+      "target": "/recipe/osang-tea-equatorial-guinea",
+      "recipeStatus": "draft",
+      "recipeName": "Osang Tea",
+      "country": "Equatorial Guinea"
+    },
+    {
+      "from": "/recipe/palm-wine-cameroon",
+      "current": "/country/cameroon",
+      "slug": "palm-wine-cameroon",
+      "action": "publish",
+      "target": "/recipe/palm-wine-cameroon",
+      "recipeStatus": "draft",
+      "recipeName": "Palm Wine",
+      "country": "Cameroon"
+    },
+    {
+      "from": "/recipe/palm-wine-central-africa",
+      "current": "/countries",
+      "slug": "palm-wine-central-africa",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "draft",
+      "recipeName": "Palm Wine",
+      "country": "Democratic Republic of the Congo"
+    },
+    {
+      "from": "/recipe/palm-wine-central-african-republic",
+      "current": "/country/central-african-republic",
+      "slug": "palm-wine-central-african-republic",
+      "action": "publish",
+      "target": "/recipe/palm-wine-central-african-republic",
+      "recipeStatus": "draft",
+      "recipeName": "Palm Wine",
+      "country": "Central African Republic"
+    },
+    {
+      "from": "/recipe/palm-wine-gabon",
+      "current": "/country/gabon",
+      "slug": "palm-wine-gabon",
+      "action": "publish",
+      "target": "/recipe/palm-wine-gabon",
+      "recipeStatus": "draft",
+      "recipeName": "Palm Wine",
+      "country": "Gabon"
+    },
+    {
+      "from": "/recipe/palm-wine-republic-of-the-congo",
+      "current": "/country/republic-of-the-congo",
+      "slug": "palm-wine-republic-of-the-congo",
+      "action": "publish",
+      "target": "/recipe/palm-wine-republic-of-the-congo",
+      "recipeStatus": "draft",
+      "recipeName": "Palm Wine",
+      "country": "Republic of the Congo"
+    },
+    {
+      "from": "/recipe/palm-wine-sao-tome-and-principe",
+      "current": "/country/sao-tome-and-principe",
+      "slug": "palm-wine-sao-tome-and-principe",
+      "action": "publish",
+      "target": "/recipe/palm-wine-sao-tome-and-principe",
+      "recipeStatus": "draft",
+      "recipeName": "Palm Wine",
+      "country": "Sao Tome and Principe"
+    },
+    {
+      "from": "/recipe/pan-fried-groundnuts-uganda",
+      "current": "/country/uganda",
+      "slug": "pan-fried-groundnuts-uganda",
+      "action": "publish",
+      "target": "/recipe/pan-fried-groundnuts-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Pan Fried Groundnuts",
+      "country": "Uganda"
+    },
+    {
+      "from": "/recipe/pepesup-equatorial-guinea",
+      "current": "/country/equatorial-guinea",
+      "slug": "pepesup-equatorial-guinea",
+      "action": "redirect-published",
+      "target": "/recipe/pepesoup-carne-eq-guinea",
+      "recipeStatus": "draft",
+      "recipeName": "Pepesup",
+      "country": "Equatorial Guinea"
+    },
+    {
+      "from": "/recipe/phyllo-crusted-sole-with-dukkah-beurre-blanc-and-golden-raisins-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "phyllo-crusted-sole-with-dukkah-beurre-blanc-and-golden-raisins-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/phyllo-crusted-sole-with-dukkah-beurre-blanc-and-golden-raisins",
+      "recipeStatus": "draft",
+      "recipeName": "Phyllo-Crusted Sole With Dukkah Beurre Blanc And Golden Raisins",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/plantain-gabon",
+      "current": "/country/gabon",
+      "slug": "plantain-gabon",
+      "action": "publish",
+      "target": "/recipe/plantain-gabon",
+      "recipeStatus": "draft",
+      "recipeName": "Plantain",
+      "country": "Gabon"
+    },
+    {
+      "from": "/recipe/pure-de-platano-verde-equatorial-guinea",
+      "current": "/country/equatorial-guinea",
+      "slug": "pure-de-platano-verde-equatorial-guinea",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "missing",
+      "recipeName": "",
+      "country": ""
+    },
+    {
+      "from": "/recipe/puré-de-plátano-verde-equatorial-guinea",
+      "current": "/country/equatorial-guinea",
+      "slug": "puré-de-plátano-verde-equatorial-guinea",
+      "action": "publish",
+      "target": "/recipe/pure-de-platano-verde-equatorial-guinea",
+      "recipeStatus": "draft",
+      "recipeName": "Puré de Plátano Verde",
+      "country": "Equatorial Guinea"
+    },
+    {
+      "from": "/recipe/raspberry-rose-water-granita-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "raspberry-rose-water-granita-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/raspberry-rose-water-granita",
+      "recipeStatus": "draft",
+      "recipeName": "Raspberry Rose Water Granita",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/rice-pudding-with-figs-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "rice-pudding-with-figs-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/rice-pudding-with-figs",
+      "recipeStatus": "draft",
+      "recipeName": "Rice Pudding With Figs",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/roasted-squab-with-farro-and-rice-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "roasted-squab-with-farro-and-rice-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/roasted-squab-with-farro-and-rice",
+      "recipeStatus": "draft",
+      "recipeName": "Roasted Squab With Farro And Rice",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/roasted-squash-steak-with-brussels-sprouts-and-onion-labne-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "roasted-squash-steak-with-brussels-sprouts-and-onion-labne-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/roasted-squash-steak-with-brussels-sprouts-and-onion-labne",
+      "recipeStatus": "draft",
+      "recipeName": "Roasted Squash Steak With Brussels Sprouts And Onion Labne",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/roasted-tomatoes-with-smoked-dukkah-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "roasted-tomatoes-with-smoked-dukkah-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/roasted-tomatoes-with-smoked-dukkah",
+      "recipeStatus": "draft",
+      "recipeName": "Roasted Tomatoes With Smoked Dukkah",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/roasted-white-sweet-potatoes-with-mixed-herbs-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "roasted-white-sweet-potatoes-with-mixed-herbs-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/roasted-white-sweet-potatoes-with-mixed-herbs",
+      "recipeStatus": "draft",
+      "recipeName": "Roasted White Sweet Potatoes With Mixed Herbs",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/saffron-fingerling-potatoes-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "saffron-fingerling-potatoes-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/saffron-fingerling-potatoes",
+      "recipeStatus": "draft",
+      "recipeName": "Saffron Fingerling Potatoes",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/salt-baked-whole-fish-with-zucchini-and-lemon-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "salt-baked-whole-fish-with-zucchini-and-lemon-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/salt-baked-whole-fish-with-zucchini-and-lemon",
+      "recipeStatus": "draft",
+      "recipeName": "Salt-Baked Whole Fish With Zucchini And Lemon",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/simple-syrup-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "simple-syrup-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/simple-syrup",
+      "recipeStatus": "draft",
+      "recipeName": "Simple Syrup",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/simsim-balls-uganda",
+      "current": "/country/uganda",
+      "slug": "simsim-balls-uganda",
+      "action": "publish",
+      "target": "/recipe/simsim-balls-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Simsim Balls",
+      "country": "Uganda"
+    },
+    {
+      "from": "/recipe/sizzling-prawns-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "sizzling-prawns-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/sizzling-prawns",
+      "recipeStatus": "draft",
+      "recipeName": "Sizzling Prawns",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/smoked-dukkah-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "smoked-dukkah-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/smoked-dukkah",
+      "recipeStatus": "draft",
+      "recipeName": "Smoked Dukkah",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/stuffed-grape-leaves-sy",
+      "current": "/countries",
+      "slug": "stuffed-grape-leaves-sy",
+      "action": "publish",
+      "target": "/recipe/stuffed-grape-leaves-sy",
+      "recipeStatus": "draft/noindex",
+      "recipeName": "Stuffed Grape Leaves (Yalanji)",
+      "country": "Syria"
+    },
+    {
+      "from": "/recipe/tahina",
+      "current": "/country/egypt",
+      "slug": "tahina",
+      "action": "publish",
+      "target": "/recipe/tahina",
+      "recipeStatus": "draft",
+      "recipeName": "Tahina",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/tahina-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "tahina-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/tahina",
+      "recipeStatus": "draft",
+      "recipeName": "Tahina",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/tangerine-carrot-juice-with-aleppo-sugar-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "tangerine-carrot-juice-with-aleppo-sugar-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/tangerine-carrot-juice-with-aleppo-sugar",
+      "recipeStatus": "draft",
+      "recipeName": "Tangerine Carrot Juice With Aleppo Sugar",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/tomato-braised-fennel-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "tomato-braised-fennel-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/tomato-braised-fennel",
+      "recipeStatus": "draft",
+      "recipeName": "Tomato-Braised Fennel",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/tomato-ginger-glazed-salmon-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "tomato-ginger-glazed-salmon-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/tomato-ginger-glazed-salmon",
+      "recipeStatus": "draft",
+      "recipeName": "Tomato-Ginger Glazed Salmon",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/tope-equatorial-guinea",
+      "current": "/country/equatorial-guinea",
+      "slug": "tope-equatorial-guinea",
+      "action": "publish",
+      "target": "/recipe/tope-equatorial-guinea",
+      "recipeStatus": "draft",
+      "recipeName": "Tope",
+      "country": "Equatorial Guinea"
+    },
+    {
+      "from": "/recipe/ugali-kenya",
+      "current": "/country/kenya",
+      "slug": "ugali-kenya",
+      "action": "publish",
+      "target": "/recipe/ugali-kenya",
+      "recipeStatus": "draft",
+      "recipeName": "Ugali",
+      "country": "Kenya"
+    },
+    {
+      "from": "/recipe/vanilla-roasted-figs-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "vanilla-roasted-figs-egypt-mina",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "draft",
+      "recipeName": "Vanilla-Roasted Figs",
+      "country": "Egypt"
+    },
+    {
+      "from": "/recipe/zucchini-mahshi-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "zucchini-mahshi-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/zucchini-mahshi",
+      "recipeStatus": "draft",
+      "recipeName": "Zucchini Mahshi",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/achu-soup-cameroon",
+      "current": "/country/cameroon",
+      "slug": "achu-soup-cameroon",
+      "action": "redirect-published",
+      "target": "/recipe/achu-yellow-soup-cameroon",
+      "recipeStatus": "draft",
+      "recipeName": "Achu Soup",
+      "country": "Cameroon"
+    },
+    {
+      "from": "/story/agira-aka-firinda-uganda",
+      "current": "/country/uganda",
+      "slug": "agira-aka-firinda-uganda",
+      "action": "publish",
+      "target": "/recipe/agira-aka-firinda-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Agira aka Firinda",
+      "country": "Uganda"
+    },
+    {
+      "from": "/story/ahi-crudo-on-taameya",
+      "current": "/country/egypt",
+      "slug": "ahi-crudo-on-taameya",
+      "action": "publish",
+      "target": "/recipe/ahi-crudo-on-taameya",
+      "recipeStatus": "draft",
+      "recipeName": "Ahi Crudo on Ta’ameya",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/ahi-crudo-on-taameya-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "ahi-crudo-on-taameya-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/ahi-crudo-on-taameya",
+      "recipeStatus": "draft",
+      "recipeName": "AHI Crudo On Ta'ameya",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/alexandria-fish-fry-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "alexandria-fish-fry-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/alexandria-fish-fry",
+      "recipeStatus": "draft",
+      "recipeName": "Alexandria Fish Fry",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/alexandria-steak-sandwiches-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "alexandria-steak-sandwiches-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/alexandria-steak-sandwiches",
+      "recipeStatus": "draft",
+      "recipeName": "Alexandria Steak Sandwiches",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/algerian-couscous-royale-algeria",
+      "current": "/country/algeria",
+      "slug": "algerian-couscous-royale-algeria",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "missing",
+      "recipeName": "Algerian Couscous Royale",
+      "country": "Algeria"
+    },
+    {
+      "from": "/story/amazi-south-africa",
+      "current": "/country/south-africa",
+      "slug": "amazi-south-africa",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "draft",
+      "recipeName": "Amazi",
+      "country": "South Africa"
+    },
+    {
+      "from": "/story/asaanaa-ghana",
+      "current": "/country/ghana",
+      "slug": "asaanaa-ghana",
+      "action": "publish",
+      "target": "/recipe/asaanaa-ghana",
+      "recipeStatus": "draft",
+      "recipeName": "Asaanaa",
+      "country": "Ghana"
+    },
+    {
+      "from": "/story/baharat-chicken-in-grape-leaves-with-tangerine-labne-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "baharat-chicken-in-grape-leaves-with-tangerine-labne-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/baharat-chicken-in-grape-leaves-with-tangerine-labne",
+      "recipeStatus": "draft",
+      "recipeName": "Baharat Chicken In Grape Leaves With Tangerine Labne",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/baharat-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "baharat-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/baharat",
+      "recipeStatus": "draft",
+      "recipeName": "Baharat",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/baklava-napoleon-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "baklava-napoleon-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/baklava-napoleon",
+      "recipeStatus": "draft",
+      "recipeName": "Baklava Napoleon",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/bamboo-sauce-uganda",
+      "current": "/country/uganda",
+      "slug": "bamboo-sauce-uganda",
+      "action": "publish",
+      "target": "/recipe/bamboo-sauce-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Bamboo Sauce",
+      "country": "Uganda"
+    },
+    {
+      "from": "/story/banana-sao-tome-and-principe",
+      "current": "/country/sao-tome-and-principe",
+      "slug": "banana-sao-tome-and-principe",
+      "action": "publish",
+      "target": "/recipe/banana-sao-tome-and-principe",
+      "recipeStatus": "draft",
+      "recipeName": "Grilled Banana",
+      "country": "Sao Tome and Principe"
+    },
+    {
+      "from": "/story/bitoke-democratic-republic-of-the-congo",
+      "current": "/country/democratic-republic-of-the-congo",
+      "slug": "bitoke-democratic-republic-of-the-congo",
+      "action": "publish",
+      "target": "/recipe/bitoke-democratic-republic-of-the-congo",
+      "recipeStatus": "draft",
+      "recipeName": "Bitoke",
+      "country": "Democratic Republic of the Congo"
+    },
+    {
+      "from": "/story/bitterleaf-soup-cameroon",
+      "current": "/country/cameroon",
+      "slug": "bitterleaf-soup-cameroon",
+      "action": "redirect-published",
+      "target": "/recipe/ndole-cameroon",
+      "recipeStatus": "draft",
+      "recipeName": "Bitterleaf Soup",
+      "country": "Cameroon"
+    },
+    {
+      "from": "/story/black-harissa-lamb-chops-with-fava-beans-peas-mint-and-dried-lime-yogurt-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "black-harissa-lamb-chops-with-fava-beans-peas-mint-and-dried-lime-yogurt-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/black-harissa-lamb-chops-with-fava-beans-peas-mint-and-dried-lime-yogurt",
+      "recipeStatus": "draft",
+      "recipeName": "Black Harissa Lamb Chops With Fava Beans, Peas, Mint, And Dried Lime Yogurt",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/black-tahina",
+      "current": "/country/egypt",
+      "slug": "black-tahina",
+      "action": "publish",
+      "target": "/recipe/black-tahina",
+      "recipeStatus": "draft",
+      "recipeName": "Black Tahina",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/black-tahina-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "black-tahina-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/black-tahina",
+      "recipeStatus": "draft",
+      "recipeName": "Black Tahina",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/blistered-cherry-tomatoes-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "blistered-cherry-tomatoes-egypt-mina",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "draft",
+      "recipeName": "Blistered Cherry Tomatoes",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/boiled-groundnuts-in-their-pods-uganda",
+      "current": "/country/uganda",
+      "slug": "boiled-groundnuts-in-their-pods-uganda",
+      "action": "publish",
+      "target": "/recipe/boiled-groundnuts-in-their-pods-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Boiled Groundnuts in their Pods",
+      "country": "Uganda"
+    },
+    {
+      "from": "/story/bolinhos-de-feij",
+      "current": "/country/angola",
+      "slug": "bolinhos-de-feij",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "missing",
+      "recipeName": "",
+      "country": ""
+    },
+    {
+      "from": "/story/botswana-seswaa-botswana",
+      "current": "/country/botswana",
+      "slug": "botswana-seswaa-botswana",
+      "action": "redirect-published",
+      "target": "/recipe/seswaa-botswana",
+      "recipeStatus": "missing",
+      "recipeName": "Botswana Seswaa",
+      "country": "Botswana"
+    },
+    {
+      "from": "/story/bouillie-de-mais-guin",
+      "current": "/country/guinea",
+      "slug": "bouillie-de-mais-guin",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "missing",
+      "recipeName": "",
+      "country": ""
+    },
+    {
+      "from": "/story/bourgeois-grill",
+      "current": "/country/senegal",
+      "slug": "bourgeois-grill",
+      "action": "redirect-resolved",
+      "target": "/recipe/bourgeois-grille-seychelles",
+      "recipeStatus": "missing",
+      "recipeName": "",
+      "country": ""
+    },
+    {
+      "from": "/story/braised-matooke-or-katogo-meatless-version-uganda",
+      "current": "/country/uganda",
+      "slug": "braised-matooke-or-katogo-meatless-version-uganda",
+      "action": "publish",
+      "target": "/recipe/braised-matooke-or-katogo-meatless-version-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Braised Matooke Or Katogo (Meatless Version)",
+      "country": "Uganda"
+    },
+    {
+      "from": "/story/buganu-eswatini",
+      "current": "/country/eswatini",
+      "slug": "buganu-eswatini",
+      "action": "publish",
+      "target": "/recipe/buganu-eswatini",
+      "recipeStatus": "draft",
+      "recipeName": "Buganu",
+      "country": "Eswatini"
+    },
+    {
+      "from": "/story/cacharamba-sao-tome-and-principe",
+      "current": "/country/sao-tome-and-principe",
+      "slug": "cacharamba-sao-tome-and-principe",
+      "action": "publish",
+      "target": "/recipe/cacharamba-sao-tome-and-principe",
+      "recipeStatus": "draft",
+      "recipeName": "Cacharamba",
+      "country": "Sao Tome and Principe"
+    },
+    {
+      "from": "/story/cachupa-rica-cape-verde",
+      "current": "/country/cape-verde",
+      "slug": "cachupa-rica-cape-verde",
+      "action": "publish",
+      "target": "/recipe/cachupa-rica-cape-verde",
+      "recipeStatus": "draft",
+      "recipeName": "Cachupa Rica",
+      "country": "Cape Verde"
+    },
+    {
+      "from": "/story/cardamom-candied-pistachios-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "cardamom-candied-pistachios-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/cardamom-candied-pistachios",
+      "recipeStatus": "draft",
+      "recipeName": "Cardamom Candied Pistachios",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/cassava-leaves-uganda",
+      "current": "/country/uganda",
+      "slug": "cassava-leaves-uganda",
+      "action": "publish",
+      "target": "/recipe/cassava-leaves-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Cassava Leaves",
+      "country": "Uganda"
+    },
+    {
+      "from": "/story/chadian-kissar-chad",
+      "current": "/country/chad",
+      "slug": "chadian-kissar-chad",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "missing",
+      "recipeName": "Chadian Kissar",
+      "country": "Chad"
+    },
+    {
+      "from": "/story/chambo-ya-kuuka-malawi",
+      "current": "/country/malawi",
+      "slug": "chambo-ya-kuuka-malawi",
+      "action": "redirect-published",
+      "target": "/recipe/chambo-malawi",
+      "recipeStatus": "draft",
+      "recipeName": "Chambo ya Kuuka",
+      "country": "Malawi"
+    },
+    {
+      "from": "/story/chere-gambia",
+      "current": "/country/gambia",
+      "slug": "chere-gambia",
+      "action": "redirect-published",
+      "target": "/recipe/chereh-gambia",
+      "recipeStatus": "draft",
+      "recipeName": "Chere",
+      "country": "Gambia"
+    },
+    {
+      "from": "/story/chicken-stock-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "chicken-stock-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/chicken-stock",
+      "recipeStatus": "draft",
+      "recipeName": "Chicken Stock",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/chile-oil-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "chile-oil-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/chile-oil",
+      "recipeStatus": "draft",
+      "recipeName": "Chile Oil",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/chimodho-zimbabwe",
+      "current": "/country/zimbabwe",
+      "slug": "chimodho-zimbabwe",
+      "action": "redirect-published",
+      "target": "/recipe/chimodzi-zimbabwe",
+      "recipeStatus": "draft",
+      "recipeName": "Chimodho",
+      "country": "Zimbabwe"
+    },
+    {
+      "from": "/story/couscous-royale-morocco",
+      "current": "/country/morocco",
+      "slug": "couscous-royale-morocco",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "missing",
+      "recipeName": "Couscous Royale",
+      "country": "Morocco"
+    },
+    {
+      "from": "/story/cowpea-leaves-in-groundnut-uganda",
+      "current": "/country/uganda",
+      "slug": "cowpea-leaves-in-groundnut-uganda",
+      "action": "publish",
+      "target": "/recipe/cowpea-leaves-in-groundnut-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Cowpea Leaves in Groundnut",
+      "country": "Uganda"
+    },
+    {
+      "from": "/story/crispy-onions-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "crispy-onions-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/crispy-onions",
+      "recipeStatus": "draft",
+      "recipeName": "Crispy Onions",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/cucumber-honeydew-juice-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "cucumber-honeydew-juice-egypt-mina",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "draft",
+      "recipeName": "Cucumber Honeydew Juice",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/dholl-puri-cari-gros-pois-mauritius",
+      "current": "/country/mauritius",
+      "slug": "dholl-puri-cari-gros-pois-mauritius",
+      "action": "redirect-published",
+      "target": "/recipe/dholl-puri-mauritius",
+      "recipeStatus": "draft",
+      "recipeName": "Dholl Puri with Cari Gros Pois",
+      "country": "Mauritius"
+    },
+    {
+      "from": "/story/dholl-puri-with-cari-gros-pois-mauritius",
+      "current": "/country/mauritius",
+      "slug": "dholl-puri-with-cari-gros-pois-mauritius",
+      "action": "redirect-published",
+      "target": "/recipe/dholl-puri-mauritius",
+      "recipeStatus": "missing",
+      "recipeName": "Dholl Puri with Cari Gros Pois",
+      "country": "Mauritius"
+    },
+    {
+      "from": "/story/dressed-chicken-luwombo-uganda",
+      "current": "/country/uganda",
+      "slug": "dressed-chicken-luwombo-uganda",
+      "action": "publish",
+      "target": "/recipe/dressed-chicken-luwombo-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Dressed Chicken Luwombo",
+      "country": "Uganda"
+    },
+    {
+      "from": "/story/dukkah-spice-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "dukkah-spice-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/dukkah-spice",
+      "recipeStatus": "draft",
+      "recipeName": "“Dukkah” Spice",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/dumboy-liberia",
+      "current": "/country/liberia",
+      "slug": "dumboy-liberia",
+      "action": "publish",
+      "target": "/recipe/dumboy-liberia",
+      "recipeStatus": "draft",
+      "recipeName": "Dumboy",
+      "country": "Liberia"
+    },
+    {
+      "from": "/story/eba-nigeria",
+      "current": "/country/nigeria",
+      "slug": "eba-nigeria",
+      "action": "publish",
+      "target": "/recipe/eba-nigeria",
+      "recipeStatus": "draft",
+      "recipeName": "Eba",
+      "country": "Nigeria"
+    },
+    {
+      "from": "/story/eboo-boo-uganda",
+      "current": "/country/uganda",
+      "slug": "eboo-boo-uganda",
+      "action": "publish",
+      "target": "/recipe/eboo-boo-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Eboo/Boo",
+      "country": "Uganda"
+    },
+    {
+      "from": "/story/eembe-namibia",
+      "current": "/country/namibia",
+      "slug": "eembe-namibia",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "draft",
+      "recipeName": "Eembe",
+      "country": "Namibia"
+    },
+    {
+      "from": "/story/egyptian-falafel-egypt",
+      "current": "/country/egypt",
+      "slug": "egyptian-falafel-egypt",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "missing",
+      "recipeName": "Egyptian Falafel",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/eru-afang-soup-nigeria-cameroon",
+      "current": "/country/cameroon",
+      "slug": "eru-afang-soup-nigeria-cameroon",
+      "action": "redirect-published",
+      "target": "/recipe/afang-soup-nigeria",
+      "recipeStatus": "draft",
+      "recipeName": "Eru (Afang) Soup",
+      "country": "Nigeria"
+    },
+    {
+      "from": "/story/feta-brined-spatchcock-chicken-with-mint-and-green-onions-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "feta-brined-spatchcock-chicken-with-mint-and-green-onions-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/feta-brined-spatchcock-chicken-with-mint-and-green-onions",
+      "recipeStatus": "draft",
+      "recipeName": "Feta-Brined Spatchcock Chicken With Mint And Green Onions",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/firfir-chechebsa-ethiopia-eritrea",
+      "current": "/country/eritrea",
+      "slug": "firfir-chechebsa-ethiopia-eritrea",
+      "action": "redirect-published",
+      "target": "/recipe/firfir-ethiopia",
+      "recipeStatus": "draft",
+      "recipeName": "Firfir (Chechebsa)",
+      "country": "Ethiopia"
+    },
+    {
+      "from": "/story/fish-curry-east-africa",
+      "current": "/countries",
+      "slug": "fish-curry-east-africa",
+      "action": "redirect-published",
+      "target": "/recipe/mchuzi-wa-samaki-tanzania",
+      "recipeStatus": "draft",
+      "recipeName": "Fish Curry",
+      "country": "Tanzania"
+    },
+    {
+      "from": "/story/fried-cassava-balls-uganda",
+      "current": "/country/uganda",
+      "slug": "fried-cassava-balls-uganda",
+      "action": "publish",
+      "target": "/recipe/fried-cassava-balls-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Fried Cassava Balls",
+      "country": "Uganda"
+    },
+    {
+      "from": "/story/fried-grasshoppers-uganda",
+      "current": "/country/uganda",
+      "slug": "fried-grasshoppers-uganda",
+      "action": "publish",
+      "target": "/recipe/fried-grasshoppers-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Fried Grasshoppers",
+      "country": "Uganda"
+    },
+    {
+      "from": "/story/fried-maize-uganda",
+      "current": "/country/uganda",
+      "slug": "fried-maize-uganda",
+      "action": "publish",
+      "target": "/recipe/fried-maize-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Fried Maize",
+      "country": "Uganda"
+    },
+    {
+      "from": "/story/fritter-de-nere-benin",
+      "current": "/country/benin",
+      "slug": "fritter-de-nere-benin",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "missing",
+      "recipeName": "",
+      "country": ""
+    },
+    {
+      "from": "/story/fritter-de-néré-benin",
+      "current": "/country/benin",
+      "slug": "fritter-de-néré-benin",
+      "action": "publish",
+      "target": "/recipe/fritter-de-nere-benin",
+      "recipeStatus": "draft",
+      "recipeName": "Fritter de Néré",
+      "country": "Benin"
+    },
+    {
+      "from": "/story/fruta-pao-assada-sao-tome-and-principe",
+      "current": "/country/sao-tome-and-principe",
+      "slug": "fruta-pao-assada-sao-tome-and-principe",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "missing",
+      "recipeName": "",
+      "country": ""
+    },
+    {
+      "from": "/story/fruta-pão-assada-sao-tome-and-principe",
+      "current": "/country/sao-tome-and-principe",
+      "slug": "fruta-pão-assada-sao-tome-and-principe",
+      "action": "publish",
+      "target": "/recipe/fruta-pao-assada-sao-tome-and-principe",
+      "recipeStatus": "draft",
+      "recipeName": "Fruta-Pão Assada",
+      "country": "Sao Tome and Principe"
+    },
+    {
+      "from": "/story/fufu-and-egusi-soup",
+      "current": "/country/nigeria",
+      "slug": "fufu-and-egusi-soup",
+      "action": "publish",
+      "target": "/recipe/fufu-and-egusi-soup",
+      "recipeStatus": "draft/noindex",
+      "recipeName": "Fufu and Egusi Soup",
+      "country": "Nigeria"
+    },
+    {
+      "from": "/story/fufu-and-egusi-soup-nigeria",
+      "current": "/country/nigeria",
+      "slug": "fufu-and-egusi-soup-nigeria",
+      "action": "publish",
+      "target": "/recipe/fufu-and-egusi-soup",
+      "recipeStatus": "draft/noindex",
+      "recipeName": "Fufu and Egusi Soup",
+      "country": "Nigeria"
+    },
+    {
+      "from": "/story/fufu-de-manioc-car-central-african-republic",
+      "current": "/country/central-african-republic",
+      "slug": "fufu-de-manioc-car-central-african-republic",
+      "action": "publish",
+      "target": "/recipe/fufu-de-manioc-car-central-african-republic",
+      "recipeStatus": "draft",
+      "recipeName": "Fufu de Manioc CAR",
+      "country": "Central African Republic"
+    },
+    {
+      "from": "/story/fufu-nigeria",
+      "current": "/country/nigeria",
+      "slug": "fufu-nigeria",
+      "action": "publish",
+      "target": "/recipe/fufu-nigeria",
+      "recipeStatus": "draft",
+      "recipeName": "Fufu",
+      "country": "Nigeria"
+    },
+    {
+      "from": "/story/gabonese-nyembwe-chicken-gabon",
+      "current": "/country/gabon",
+      "slug": "gabonese-nyembwe-chicken-gabon",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "missing",
+      "recipeName": "Gabonese Nyembwe Chicken",
+      "country": "Gabon"
+    },
+    {
+      "from": "/story/gravana-rum-sao-tome-and-principe",
+      "current": "/country/sao-tome-and-principe",
+      "slug": "gravana-rum-sao-tome-and-principe",
+      "action": "publish",
+      "target": "/recipe/gravana-rum-sao-tome-and-principe",
+      "recipeStatus": "draft",
+      "recipeName": "Gravana Rum",
+      "country": "Sao Tome and Principe"
+    },
+    {
+      "from": "/story/grilled-lamb-kofta-with-chile-labne-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "grilled-lamb-kofta-with-chile-labne-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/grilled-lamb-kofta-with-chile-labne",
+      "recipeStatus": "draft",
+      "recipeName": "Grilled Lamb Kofta With Chile Labne",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/grilled-safou-sao-tome-and-principe",
+      "current": "/country/sao-tome-and-principe",
+      "slug": "grilled-safou-sao-tome-and-principe",
+      "action": "publish",
+      "target": "/recipe/grilled-safou-sao-tome-and-principe",
+      "recipeStatus": "draft",
+      "recipeName": "Grilled Safou",
+      "country": "Sao Tome and Principe"
+    },
+    {
+      "from": "/story/grilled-sesame-quail-with-black-tahina-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "grilled-sesame-quail-with-black-tahina-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/grilled-sesame-quail-with-black-tahina",
+      "recipeStatus": "draft",
+      "recipeName": "Grilled Sesame Quail With Black Tahina",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/grilled-swordfish-with-nigella-seeds-preserved-lemon-and-green-onions-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "grilled-swordfish-with-nigella-seeds-preserved-lemon-and-green-onions-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/grilled-swordfish-with-nigella-seeds-preserved-lemon-and-green-onions",
+      "recipeStatus": "draft",
+      "recipeName": "Grilled Swordfish With Nigella Seeds, Preserved Lemon, And Green Onions",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/grogue-cape-verde",
+      "current": "/country/cape-verde",
+      "slug": "grogue-cape-verde",
+      "action": "publish",
+      "target": "/recipe/grogue-cape-verde",
+      "recipeStatus": "draft",
+      "recipeName": "Grogue",
+      "country": "Cape Verde"
+    },
+    {
+      "from": "/story/groundnut-sauce-with-yam-leaves-uganda",
+      "current": "/country/uganda",
+      "slug": "groundnut-sauce-with-yam-leaves-uganda",
+      "action": "publish",
+      "target": "/recipe/groundnut-sauce-with-yam-leaves-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Groundnut Sauce with Yam Leaves",
+      "country": "Uganda"
+    },
+    {
+      "from": "/story/groundnut-stew-maafe-ml",
+      "current": "/country/mali",
+      "slug": "groundnut-stew-maafe-ml",
+      "action": "redirect-resolved",
+      "target": "/recipe/maafe-ml",
+      "recipeStatus": "missing",
+      "recipeName": "Groundnut Stew (Maafe)",
+      "country": "Mali"
+    },
+    {
+      "from": "/story/hibiscus-pomegranate-juice-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "hibiscus-pomegranate-juice-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/hibiscus-pomegranate-juice",
+      "recipeStatus": "draft",
+      "recipeName": "Hibiscus Pomegranate Juice",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/how-to-make-dill-yogurt-espuma-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "how-to-make-dill-yogurt-espuma-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/how-to-make-dill-yogurt-espuma",
+      "recipeStatus": "draft",
+      "recipeName": "How To Make Dill Yogurt Espuma",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/hummus-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "hummus-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/hummus",
+      "recipeStatus": "draft",
+      "recipeName": "Hummus",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/hummus-with-cauliflower-pomegranate-and-foie-gras-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "hummus-with-cauliflower-pomegranate-and-foie-gras-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/hummus-with-cauliflower-pomegranate-and-foie-gras",
+      "recipeStatus": "draft",
+      "recipeName": "Hummus With Cauliflower, Pomegranate, And Foie Gras",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/ifisashi-peanut-greens-zambia",
+      "current": "/country/zambia",
+      "slug": "ifisashi-peanut-greens-zambia",
+      "action": "redirect-published",
+      "target": "/recipe/ifisashi-zambia",
+      "recipeStatus": "draft",
+      "recipeName": "Ifisashi (Peanut Greens)",
+      "country": "Zambia"
+    },
+    {
+      "from": "/story/jobyo-in-simsim-uganda",
+      "current": "/country/uganda",
+      "slug": "jobyo-in-simsim-uganda",
+      "action": "publish",
+      "target": "/recipe/jobyo-in-simsim-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Jobyo in Simsim",
+      "country": "Uganda"
+    },
+    {
+      "from": "/story/kaimati-mahamri-breakfast-kenya-tanzania",
+      "current": "/country/tanzania",
+      "slug": "kaimati-mahamri-breakfast-kenya-tanzania",
+      "action": "redirect-published",
+      "target": "/recipe/mahamri-kenya",
+      "recipeStatus": "draft",
+      "recipeName": "Kaimati/Mahamri Breakfast",
+      "country": "Kenya"
+    },
+    {
+      "from": "/story/kanyanga-democratic-republic-of-the-congo",
+      "current": "/country/democratic-republic-of-the-congo",
+      "slug": "kanyanga-democratic-republic-of-the-congo",
+      "action": "publish",
+      "target": "/recipe/kanyanga-democratic-republic-of-the-congo",
+      "recipeStatus": "draft",
+      "recipeName": "Kanyanga",
+      "country": "Democratic Republic of the Congo"
+    },
+    {
+      "from": "/story/kataifi-wrapped-caramelized-bananas-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "kataifi-wrapped-caramelized-bananas-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/kataifi-wrapped-caramelized-bananas",
+      "recipeStatus": "draft",
+      "recipeName": "Kataifi-Wrapped Caramelized Bananas",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/kataifi-wrapped-shrimp-with-mango-chile-sauce-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "kataifi-wrapped-shrimp-with-mango-chile-sauce-egypt-mina",
+      "action": "redirect-resolved",
+      "target": "/recipe/kataifi-wrapped-shrimp",
+      "recipeStatus": "draft",
+      "recipeName": "Kataifi-Wrapped Shrimp With Mango Chile Sauce",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/kedjenou-de-poulet-ivory-coast",
+      "current": "/country/ivory-coast",
+      "slug": "kedjenou-de-poulet-ivory-coast",
+      "action": "publish",
+      "target": "/recipe/kedjenou-de-poulet-ivory-coast",
+      "recipeStatus": "draft",
+      "recipeName": "Kedjenou de Poulet",
+      "country": "Ivory Coast"
+    },
+    {
+      "from": "/story/koki-cameroon",
+      "current": "/country/cameroon",
+      "slug": "koki-cameroon",
+      "action": "redirect-published",
+      "target": "/recipe/koki-black-eyed-pea-pudding-cameroon",
+      "recipeStatus": "draft",
+      "recipeName": "Koki",
+      "country": "Cameroon"
+    },
+    {
+      "from": "/story/kokonte-togo",
+      "current": "/country/togo",
+      "slug": "kokonte-togo",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "missing",
+      "recipeName": "",
+      "country": ""
+    },
+    {
+      "from": "/story/kokonté-togo",
+      "current": "/country/togo",
+      "slug": "kokonté-togo",
+      "action": "publish",
+      "target": "/recipe/kokonte-togo",
+      "recipeStatus": "draft",
+      "recipeName": "Kokonté",
+      "country": "Togo"
+    },
+    {
+      "from": "/story/kossam-cameroon",
+      "current": "/country/cameroon",
+      "slug": "kossam-cameroon",
+      "action": "publish",
+      "target": "/recipe/kossam-cameroon",
+      "recipeStatus": "draft",
+      "recipeName": "Kossam",
+      "country": "Cameroon"
+    },
+    {
+      "from": "/story/labne-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "labne-egypt-mina",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "draft",
+      "recipeName": "Labne",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/labne-frozen-yogurt-with-stone-fruit-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "labne-frozen-yogurt-with-stone-fruit-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/labne-frozen-yogurt-with-stone-fruit",
+      "recipeStatus": "draft",
+      "recipeName": "Labne Frozen Yogurt With Stone Fruit",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/ladob-sweet-seychelles",
+      "current": "/country/seychelles",
+      "slug": "ladob-sweet-seychelles",
+      "action": "redirect-published",
+      "target": "/recipe/ladob-seychelles",
+      "recipeStatus": "draft",
+      "recipeName": "Ladob (Sweet)",
+      "country": "Seychelles"
+    },
+    {
+      "from": "/story/lamb-meatballs-with-ricotta-dumplings-and-date-chutney-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "lamb-meatballs-with-ricotta-dumplings-and-date-chutney-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/lamb-meatballs-with-ricotta-dumplings-and-date-chutney",
+      "recipeStatus": "draft",
+      "recipeName": "Lamb Meatballs With Ricotta Dumplings And Date Chutney",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/laoka-madagascar",
+      "current": "/country/madagascar",
+      "slug": "laoka-madagascar",
+      "action": "publish",
+      "target": "/recipe/laoka-madagascar",
+      "recipeStatus": "draft",
+      "recipeName": "Laoka",
+      "country": "Madagascar"
+    },
+    {
+      "from": "/story/lemon-potatoes-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "lemon-potatoes-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/lemon-potatoes",
+      "recipeStatus": "draft",
+      "recipeName": "Lemon Potatoes",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/libyan-bazeen-libya",
+      "current": "/country/libya",
+      "slug": "libyan-bazeen-libya",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "missing",
+      "recipeName": "Libyan Bazeen",
+      "country": "Libya"
+    },
+    {
+      "from": "/story/lime-popsicles-with-mint-and-white-peach-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "lime-popsicles-with-mint-and-white-peach-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/lime-popsicles-with-mint-and-white-peach",
+      "recipeStatus": "draft",
+      "recipeName": "Lime Popsicles With Mint And White Peach",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/limeade-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "limeade-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/limeade",
+      "recipeStatus": "draft",
+      "recipeName": "Limeade",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/logala-botswana",
+      "current": "/country/botswana",
+      "slug": "logala-botswana",
+      "action": "publish",
+      "target": "/recipe/logala-botswana",
+      "recipeStatus": "draft",
+      "recipeName": "Logala",
+      "country": "Botswana"
+    },
+    {
+      "from": "/story/lotoko-drc",
+      "current": "/country/democratic-republic-of-the-congo",
+      "slug": "lotoko-drc",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "missing",
+      "recipeName": "Lotoko",
+      "country": "Democratic Republic of the Congo"
+    },
+    {
+      "from": "/story/luwombo-steamed-in-banana-leaves-uganda",
+      "current": "/country/uganda",
+      "slug": "luwombo-steamed-in-banana-leaves-uganda",
+      "action": "redirect-published",
+      "target": "/recipe/luwombo-uganda",
+      "recipeStatus": "missing",
+      "recipeName": "Luwombo (Steamed in Banana Leaves)",
+      "country": "Uganda"
+    },
+    {
+      "from": "/story/luwombo-steamed-uganda",
+      "current": "/country/uganda",
+      "slug": "luwombo-steamed-uganda",
+      "action": "redirect-published",
+      "target": "/recipe/luwombo-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Luwombo (Steamed in Banana Leaves)",
+      "country": "Uganda"
+    },
+    {
+      "from": "/story/maamoul-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "maamoul-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/maamoul",
+      "recipeStatus": "draft",
+      "recipeName": "Ma’Amoul",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/macaroni-bechamel-with-mushroom-bolognese-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "macaroni-bechamel-with-mushroom-bolognese-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/macaroni-bechamel-with-mushroom-bolognese",
+      "recipeStatus": "draft",
+      "recipeName": "Macaroni BéChamel With Mushroom Bolognese",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/maharage-ya-nazi-tanzania",
+      "current": "/country/tanzania",
+      "slug": "maharage-ya-nazi-tanzania",
+      "action": "redirect-published",
+      "target": "/recipe/coconut-bean-soup-tanzania",
+      "recipeStatus": "draft",
+      "recipeName": "Maharage ya Nazi",
+      "country": "Tanzania"
+    },
+    {
+      "from": "/story/mahshi-cromb-egypt",
+      "current": "/country/egypt",
+      "slug": "mahshi-cromb-egypt",
+      "action": "redirect-published",
+      "target": "/recipe/mahshi-cromb-cairo-egypt",
+      "recipeStatus": "draft",
+      "recipeName": "Mahshi Cromb",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/maize-with-beans-uganda",
+      "current": "/country/uganda",
+      "slug": "maize-with-beans-uganda",
+      "action": "publish",
+      "target": "/recipe/maize-with-beans-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Maize with Beans",
+      "country": "Uganda"
+    },
+    {
+      "from": "/story/malamba-equatorial-guinea",
+      "current": "/country/equatorial-guinea",
+      "slug": "malamba-equatorial-guinea",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "draft",
+      "recipeName": "Malamba",
+      "country": "Equatorial Guinea"
+    },
+    {
+      "from": "/story/malewa-uganda",
+      "current": "/country/uganda",
+      "slug": "malewa-uganda",
+      "action": "redirect-published",
+      "target": "/recipe/malewa-smoked-bamboo-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Malewa",
+      "country": "Uganda"
+    },
+    {
+      "from": "/story/mango-basbousa-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "mango-basbousa-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/mango-basbousa",
+      "recipeStatus": "draft",
+      "recipeName": "Mango Basbousa",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/mango-ketchup-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "mango-ketchup-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/mango-ketchup",
+      "recipeStatus": "draft",
+      "recipeName": "Mango Ketchup",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/manioc-gabon",
+      "current": "/country/gabon",
+      "slug": "manioc-gabon",
+      "action": "publish",
+      "target": "/recipe/manioc-gabon",
+      "recipeStatus": "draft",
+      "recipeName": "Manioc",
+      "country": "Gabon"
+    },
+    {
+      "from": "/story/matapa-mozambique",
+      "current": "/country/mozambique",
+      "slug": "matapa-mozambique",
+      "action": "redirect-published",
+      "target": "/recipe/matata-mozambique",
+      "recipeStatus": "draft",
+      "recipeName": "Matapa",
+      "country": "Mozambique"
+    },
+    {
+      "from": "/story/matoke-ugandan-banana-stew-uganda",
+      "current": "/country/uganda",
+      "slug": "matoke-ugandan-banana-stew-uganda",
+      "action": "redirect-published",
+      "target": "/recipe/matoke-banana-stew-uganda",
+      "recipeStatus": "missing",
+      "recipeName": "Matoke (Ugandan Banana Stew)",
+      "country": "Uganda"
+    },
+    {
+      "from": "/story/matooke-groundnut-sauce-uganda",
+      "current": "/country/uganda",
+      "slug": "matooke-groundnut-sauce-uganda",
+      "action": "redirect-published",
+      "target": "/recipe/matoke-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Matooke with Groundnut Sauce",
+      "country": "Uganda"
+    },
+    {
+      "from": "/story/middle-eastern-vegetable-stock-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "middle-eastern-vegetable-stock-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/middle-eastern-vegetable-stock",
+      "recipeStatus": "draft",
+      "recipeName": "Middle Eastern Vegetable Stock",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/minervas-fayesh-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "minervas-fayesh-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/minervas-fayesh",
+      "recipeStatus": "draft",
+      "recipeName": "Minerva’S Fayesh",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/miondo-cameroon",
+      "current": "/country/cameroon",
+      "slug": "miondo-cameroon",
+      "action": "publish",
+      "target": "/recipe/miondo-cameroon",
+      "recipeStatus": "draft",
+      "recipeName": "Miondo",
+      "country": "Cameroon"
+    },
+    {
+      "from": "/story/miyan-kuka-nigeria",
+      "current": "/country/nigeria",
+      "slug": "miyan-kuka-nigeria",
+      "action": "redirect-published",
+      "target": "/recipe/miyan-kuka-baobab-soup-nigeria",
+      "recipeStatus": "draft",
+      "recipeName": "Miyan Kuka",
+      "country": "Nigeria"
+    },
+    {
+      "from": "/story/momoni-ghana",
+      "current": "/country/ghana",
+      "slug": "momoni-ghana",
+      "action": "publish",
+      "target": "/recipe/momoni-ghana",
+      "recipeStatus": "draft",
+      "recipeName": "Momoni",
+      "country": "Ghana"
+    },
+    {
+      "from": "/story/mopane-worms-zimbabwe",
+      "current": "/country/zimbabwe",
+      "slug": "mopane-worms-zimbabwe",
+      "action": "publish",
+      "target": "/recipe/mopane-worms-zimbabwe",
+      "recipeStatus": "draft",
+      "recipeName": "Mopane Worms",
+      "country": "Zimbabwe"
+    },
+    {
+      "from": "/story/moroccan-couscous-morocco",
+      "current": "/country/morocco",
+      "slug": "moroccan-couscous-morocco",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "missing",
+      "recipeName": "Moroccan Couscous",
+      "country": "Morocco"
+    },
+    {
+      "from": "/story/morsik-kenya",
+      "current": "/country/kenya",
+      "slug": "morsik-kenya",
+      "action": "publish",
+      "target": "/recipe/morsik-kenya",
+      "recipeStatus": "draft",
+      "recipeName": "Morsik",
+      "country": "Kenya"
+    },
+    {
+      "from": "/story/moul-south-sudan",
+      "current": "/country/south-sudan",
+      "slug": "moul-south-sudan",
+      "action": "publish",
+      "target": "/recipe/moul-south-sudan",
+      "recipeStatus": "draft",
+      "recipeName": "Moul",
+      "country": "South Sudan"
+    },
+    {
+      "from": "/story/muriwo-unedovi-zimbabwe",
+      "current": "/country/zimbabwe",
+      "slug": "muriwo-unedovi-zimbabwe",
+      "action": "redirect-published",
+      "target": "/recipe/muriwo-une-dovi-zimbabwe",
+      "recipeStatus": "draft",
+      "recipeName": "Muriwo unedovi",
+      "country": "Zimbabwe"
+    },
+    {
+      "from": "/story/mushroom-stock-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "mushroom-stock-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/mushroom-stock",
+      "recipeStatus": "draft",
+      "recipeName": "Mushroom Stock",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/ndiwa-zambia",
+      "current": "/country/zambia",
+      "slug": "ndiwa-zambia",
+      "action": "publish",
+      "target": "/recipe/ndiwa-zambia",
+      "recipeStatus": "draft",
+      "recipeName": "Ndiwa",
+      "country": "Zambia"
+    },
+    {
+      "from": "/story/ndiwo-ya-khwanya-malawi",
+      "current": "/country/malawi",
+      "slug": "ndiwo-ya-khwanya-malawi",
+      "action": "redirect-published",
+      "target": "/recipe/ntedza-ndi-khwanya-malawi",
+      "recipeStatus": "draft",
+      "recipeName": "Ndiwo ya Khwanya",
+      "country": "Malawi"
+    },
+    {
+      "from": "/story/nunu-nigeria",
+      "current": "/country/nigeria",
+      "slug": "nunu-nigeria",
+      "action": "publish",
+      "target": "/recipe/nunu-nigeria",
+      "recipeStatus": "draft",
+      "recipeName": "Nunu",
+      "country": "Nigeria"
+    },
+    {
+      "from": "/story/obushera-uganda",
+      "current": "/country/uganda",
+      "slug": "obushera-uganda",
+      "action": "redirect-published",
+      "target": "/recipe/bushera-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Obushera",
+      "country": "Uganda"
+    },
+    {
+      "from": "/story/odontol-cameroon",
+      "current": "/country/cameroon",
+      "slug": "odontol-cameroon",
+      "action": "publish",
+      "target": "/recipe/odontol-cameroon",
+      "recipeStatus": "draft",
+      "recipeName": "Odontol",
+      "country": "Cameroon"
+    },
+    {
+      "from": "/story/ofe-oha-nigeria",
+      "current": "/country/nigeria",
+      "slug": "ofe-oha-nigeria",
+      "action": "redirect-published",
+      "target": "/recipe/ofe-oha-leaf-soup-nigeria",
+      "recipeStatus": "draft",
+      "recipeName": "Ofe Oha",
+      "country": "Nigeria"
+    },
+    {
+      "from": "/story/okpeye-nigeria",
+      "current": "/country/nigeria",
+      "slug": "okpeye-nigeria",
+      "action": "publish",
+      "target": "/recipe/okpeye-nigeria",
+      "recipeStatus": "draft",
+      "recipeName": "Okpeye",
+      "country": "Nigeria"
+    },
+    {
+      "from": "/story/okra-with-shallots-and-chile-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "okra-with-shallots-and-chile-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/okra-with-shallots-and-chile",
+      "recipeStatus": "draft",
+      "recipeName": "Okra With Shallots And Chile",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/omaere-namibia",
+      "current": "/country/namibia",
+      "slug": "omaere-namibia",
+      "action": "publish",
+      "target": "/recipe/omaere-namibia",
+      "recipeStatus": "draft",
+      "recipeName": "Omaere",
+      "country": "Namibia"
+    },
+    {
+      "from": "/story/omugoyo-uganda",
+      "current": "/country/uganda",
+      "slug": "omugoyo-uganda",
+      "action": "publish",
+      "target": "/recipe/omugoyo-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Omugoyo",
+      "country": "Uganda"
+    },
+    {
+      "from": "/story/one-pot-toasted-orzo-with-duck-ragu-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "one-pot-toasted-orzo-with-duck-ragu-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/one-pot-toasted-orzo-with-duck-ragu",
+      "recipeStatus": "draft",
+      "recipeName": "One-Pot Toasted Orzo With Duck Ragù",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/oodhingu-namibia",
+      "current": "/country/namibia",
+      "slug": "oodhingu-namibia",
+      "action": "publish",
+      "target": "/recipe/oodhingu-namibia",
+      "recipeStatus": "draft",
+      "recipeName": "Oodhingu",
+      "country": "Namibia"
+    },
+    {
+      "from": "/story/osang-tea-equatorial-guinea",
+      "current": "/country/equatorial-guinea",
+      "slug": "osang-tea-equatorial-guinea",
+      "action": "publish",
+      "target": "/recipe/osang-tea-equatorial-guinea",
+      "recipeStatus": "draft",
+      "recipeName": "Osang Tea",
+      "country": "Equatorial Guinea"
+    },
+    {
+      "from": "/story/palm-wine-cameroon",
+      "current": "/country/cameroon",
+      "slug": "palm-wine-cameroon",
+      "action": "publish",
+      "target": "/recipe/palm-wine-cameroon",
+      "recipeStatus": "draft",
+      "recipeName": "Palm Wine",
+      "country": "Cameroon"
+    },
+    {
+      "from": "/story/palm-wine-central-africa",
+      "current": "/countries",
+      "slug": "palm-wine-central-africa",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "draft",
+      "recipeName": "Palm Wine",
+      "country": "Democratic Republic of the Congo"
+    },
+    {
+      "from": "/story/palm-wine-central-african-republic",
+      "current": "/country/central-african-republic",
+      "slug": "palm-wine-central-african-republic",
+      "action": "publish",
+      "target": "/recipe/palm-wine-central-african-republic",
+      "recipeStatus": "draft",
+      "recipeName": "Palm Wine",
+      "country": "Central African Republic"
+    },
+    {
+      "from": "/story/palm-wine-gabon",
+      "current": "/country/gabon",
+      "slug": "palm-wine-gabon",
+      "action": "publish",
+      "target": "/recipe/palm-wine-gabon",
+      "recipeStatus": "draft",
+      "recipeName": "Palm Wine",
+      "country": "Gabon"
+    },
+    {
+      "from": "/story/palm-wine-republic-of-the-congo",
+      "current": "/country/republic-of-the-congo",
+      "slug": "palm-wine-republic-of-the-congo",
+      "action": "publish",
+      "target": "/recipe/palm-wine-republic-of-the-congo",
+      "recipeStatus": "draft",
+      "recipeName": "Palm Wine",
+      "country": "Republic of the Congo"
+    },
+    {
+      "from": "/story/palm-wine-sao-tome-and-principe",
+      "current": "/country/sao-tome-and-principe",
+      "slug": "palm-wine-sao-tome-and-principe",
+      "action": "publish",
+      "target": "/recipe/palm-wine-sao-tome-and-principe",
+      "recipeStatus": "draft",
+      "recipeName": "Palm Wine",
+      "country": "Sao Tome and Principe"
+    },
+    {
+      "from": "/story/pan-fried-groundnuts-uganda",
+      "current": "/country/uganda",
+      "slug": "pan-fried-groundnuts-uganda",
+      "action": "publish",
+      "target": "/recipe/pan-fried-groundnuts-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Pan Fried Groundnuts",
+      "country": "Uganda"
+    },
+    {
+      "from": "/story/pepesoup-de-carne-equatorial-guinea",
+      "current": "/country/equatorial-guinea",
+      "slug": "pepesoup-de-carne-equatorial-guinea",
+      "action": "redirect-resolved",
+      "target": "/recipe/pepesoup-carne-eq-guinea",
+      "recipeStatus": "missing",
+      "recipeName": "Pepesoup de Carne",
+      "country": "Equatorial Guinea"
+    },
+    {
+      "from": "/story/pepesup-equatorial-guinea",
+      "current": "/country/equatorial-guinea",
+      "slug": "pepesup-equatorial-guinea",
+      "action": "redirect-published",
+      "target": "/recipe/pepesoup-carne-eq-guinea",
+      "recipeStatus": "draft",
+      "recipeName": "Pepesup",
+      "country": "Equatorial Guinea"
+    },
+    {
+      "from": "/story/phyllo-crusted-sole-with-dukkah-beurre-blanc-and-golden-raisins-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "phyllo-crusted-sole-with-dukkah-beurre-blanc-and-golden-raisins-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/phyllo-crusted-sole-with-dukkah-beurre-blanc-and-golden-raisins",
+      "recipeStatus": "draft",
+      "recipeName": "Phyllo-Crusted Sole With Dukkah Beurre Blanc And Golden Raisins",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/pilaou-comorien-comoros",
+      "current": "/country/comoros",
+      "slug": "pilaou-comorien-comoros",
+      "action": "redirect-resolved",
+      "target": "/recipe/pilaou-comorien",
+      "recipeStatus": "missing",
+      "recipeName": "Pilaou Comorien",
+      "country": "Comoros"
+    },
+    {
+      "from": "/story/plantain-gabon",
+      "current": "/country/gabon",
+      "slug": "plantain-gabon",
+      "action": "publish",
+      "target": "/recipe/plantain-gabon",
+      "recipeStatus": "draft",
+      "recipeName": "Plantain",
+      "country": "Gabon"
+    },
+    {
+      "from": "/story/plasas-sierra-leone-greens-sierra-leone",
+      "current": "/country/sierra-leone",
+      "slug": "plasas-sierra-leone-greens-sierra-leone",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "missing",
+      "recipeName": "Plasas (Sierra Leone Greens)",
+      "country": "Sierra Leone"
+    },
+    {
+      "from": "/story/prego-no-p",
+      "current": "/country/mozambique",
+      "slug": "prego-no-p",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "missing",
+      "recipeName": "",
+      "country": ""
+    },
+    {
+      "from": "/story/pure-de-platano-verde-equatorial-guinea",
+      "current": "/country/equatorial-guinea",
+      "slug": "pure-de-platano-verde-equatorial-guinea",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "missing",
+      "recipeName": "",
+      "country": ""
+    },
+    {
+      "from": "/story/puré-de-plátano-verde-equatorial-guinea",
+      "current": "/country/equatorial-guinea",
+      "slug": "puré-de-plátano-verde-equatorial-guinea",
+      "action": "publish",
+      "target": "/recipe/pure-de-platano-verde-equatorial-guinea",
+      "recipeStatus": "draft",
+      "recipeName": "Puré de Plátano Verde",
+      "country": "Equatorial Guinea"
+    },
+    {
+      "from": "/story/raib-morocco",
+      "current": "/country/morocco",
+      "slug": "raib-morocco",
+      "action": "publish",
+      "target": "/recipe/raib-morocco",
+      "recipeStatus": "draft",
+      "recipeName": "Raib (Moroccan Cultured Milk)",
+      "country": "Morocco"
+    },
+    {
+      "from": "/story/raspberry-rose-water-granita-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "raspberry-rose-water-granita-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/raspberry-rose-water-granita",
+      "recipeStatus": "draft",
+      "recipeName": "Raspberry Rose Water Granita",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/red-red-ghana",
+      "current": "/country/ghana",
+      "slug": "red-red-ghana",
+      "action": "redirect-resolved",
+      "target": "/recipe/red-red-ghanaian-bean-stew",
+      "recipeStatus": "missing",
+      "recipeName": "Red Red",
+      "country": "Ghana"
+    },
+    {
+      "from": "/story/rfalfouza-morocco",
+      "current": "/country/morocco",
+      "slug": "rfalfouza-morocco",
+      "action": "redirect-published",
+      "target": "/recipe/rfalfouza-almond-orange-cake-morocco",
+      "recipeStatus": "draft",
+      "recipeName": "Rfalfouza",
+      "country": "Morocco"
+    },
+    {
+      "from": "/story/rice-pudding-with-figs-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "rice-pudding-with-figs-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/rice-pudding-with-figs",
+      "recipeStatus": "draft",
+      "recipeName": "Rice Pudding With Figs",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/roadrunner-chicken-free-range-zimbabwe",
+      "current": "/country/zimbabwe",
+      "slug": "roadrunner-chicken-free-range-zimbabwe",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "missing",
+      "recipeName": "Roadrunner Chicken (Free-Range)",
+      "country": "Zimbabwe"
+    },
+    {
+      "from": "/story/roadrunner-chicken-zimbabwe",
+      "current": "/country/zimbabwe",
+      "slug": "roadrunner-chicken-zimbabwe",
+      "action": "publish",
+      "target": "/recipe/roadrunner-chicken-zimbabwe",
+      "recipeStatus": "draft",
+      "recipeName": "Roadrunner Chicken (Free-Range)",
+      "country": "Zimbabwe"
+    },
+    {
+      "from": "/story/roast-simsim-in-a-frying-pan-uganda",
+      "current": "/country/uganda",
+      "slug": "roast-simsim-in-a-frying-pan-uganda",
+      "action": "publish",
+      "target": "/recipe/roast-simsim-in-a-frying-pan-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Roast Simsim in a Frying Pan",
+      "country": "Uganda"
+    },
+    {
+      "from": "/story/roasted-squab-with-farro-and-rice-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "roasted-squab-with-farro-and-rice-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/roasted-squab-with-farro-and-rice",
+      "recipeStatus": "draft",
+      "recipeName": "Roasted Squab With Farro And Rice",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/roasted-squash-steak-with-brussels-sprouts-and-onion-labne-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "roasted-squash-steak-with-brussels-sprouts-and-onion-labne-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/roasted-squash-steak-with-brussels-sprouts-and-onion-labne",
+      "recipeStatus": "draft",
+      "recipeName": "Roasted Squash Steak With Brussels Sprouts And Onion Labne",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/roasted-tomatoes-with-smoked-dukkah-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "roasted-tomatoes-with-smoked-dukkah-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/roasted-tomatoes-with-smoked-dukkah",
+      "recipeStatus": "draft",
+      "recipeName": "Roasted Tomatoes With Smoked Dukkah",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/roasted-white-sweet-potatoes-with-mixed-herbs-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "roasted-white-sweet-potatoes-with-mixed-herbs-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/roasted-white-sweet-potatoes-with-mixed-herbs",
+      "recipeStatus": "draft",
+      "recipeName": "Roasted White Sweet Potatoes With Mixed Herbs",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/rooibos-tea-za",
+      "current": "/country/south-africa",
+      "slug": "rooibos-tea-za",
+      "action": "redirect-resolved",
+      "target": "/recipe/rooibos-tea-south-africa",
+      "recipeStatus": "missing",
+      "recipeName": "Rooibos Tea",
+      "country": "South Africa"
+    },
+    {
+      "from": "/story/saffron-fingerling-potatoes-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "saffron-fingerling-potatoes-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/saffron-fingerling-potatoes",
+      "recipeStatus": "draft",
+      "recipeName": "Saffron Fingerling Potatoes",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/salt-baked-whole-fish-with-zucchini-and-lemon-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "salt-baked-whole-fish-with-zucchini-and-lemon-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/salt-baked-whole-fish-with-zucchini-and-lemon",
+      "recipeStatus": "draft",
+      "recipeName": "Salt-Baked Whole Fish With Zucchini And Lemon",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/simple-syrup-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "simple-syrup-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/simple-syrup",
+      "recipeStatus": "draft",
+      "recipeName": "Simple Syrup",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/simsim-balls-uganda",
+      "current": "/country/uganda",
+      "slug": "simsim-balls-uganda",
+      "action": "publish",
+      "target": "/recipe/simsim-balls-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Simsim Balls",
+      "country": "Uganda"
+    },
+    {
+      "from": "/story/sizzling-prawns-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "sizzling-prawns-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/sizzling-prawns",
+      "recipeStatus": "draft",
+      "recipeName": "Sizzling Prawns",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/skoudehkaris-djibouti",
+      "current": "/country/djibouti",
+      "slug": "skoudehkaris-djibouti",
+      "action": "publish",
+      "target": "/recipe/skoudehkaris-djibouti",
+      "recipeStatus": "draft",
+      "recipeName": "Skoudehkaris",
+      "country": "Djibouti"
+    },
+    {
+      "from": "/story/smoked-dukkah-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "smoked-dukkah-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/smoked-dukkah",
+      "recipeStatus": "draft",
+      "recipeName": "Smoked Dukkah",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/soumbala-burkina-faso",
+      "current": "/country/burkina-faso",
+      "slug": "soumbala-burkina-faso",
+      "action": "publish",
+      "target": "/recipe/soumbala-burkina-faso",
+      "recipeStatus": "draft",
+      "recipeName": "Soumbala",
+      "country": "Burkina Faso"
+    },
+    {
+      "from": "/story/sour-milk-groundnut-paste-uganda",
+      "current": "/country/uganda",
+      "slug": "sour-milk-groundnut-paste-uganda",
+      "action": "publish",
+      "target": "/recipe/sour-milk-groundnut-paste-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Sour Milk & Groundnut Paste",
+      "country": "Uganda"
+    },
+    {
+      "from": "/story/steak-fries-with-a-trio-of-dips-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "steak-fries-with-a-trio-of-dips-egypt-mina",
+      "action": "redirect-resolved",
+      "target": "/recipe/steak-fries-with-trio-of-dips",
+      "recipeStatus": "draft",
+      "recipeName": "Steak Fries With A Trio Of Dips",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/steamed-matooke-uganda",
+      "current": "/country/uganda",
+      "slug": "steamed-matooke-uganda",
+      "action": "publish",
+      "target": "/recipe/steamed-matooke-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "Steamed Matooke",
+      "country": "Uganda"
+    },
+    {
+      "from": "/story/stuffed-grape-leaves-sy",
+      "current": "/countries",
+      "slug": "stuffed-grape-leaves-sy",
+      "action": "publish",
+      "target": "/recipe/stuffed-grape-leaves-sy",
+      "recipeStatus": "draft/noindex",
+      "recipeName": "Stuffed Grape Leaves (Yalanji)",
+      "country": "Syria"
+    },
+    {
+      "from": "/story/sukuma-wiki-kenyan-collard-greens-kenya",
+      "current": "/country/kenya",
+      "slug": "sukuma-wiki-kenyan-collard-greens-kenya",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "missing",
+      "recipeName": "Sukuma Wiki (Kenyan Collard Greens)",
+      "country": "Kenya"
+    },
+    {
+      "from": "/story/swazi-emasi-etinkhobe-soured-milk-with-pumpkin-eswatini",
+      "current": "/country/eswatini",
+      "slug": "swazi-emasi-etinkhobe-soured-milk-with-pumpkin-eswatini",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "missing",
+      "recipeName": "Swazi Emasi Etinkhobe (Soured Milk with Pumpkin)",
+      "country": "Eswatini"
+    },
+    {
+      "from": "/story/tahina",
+      "current": "/country/egypt",
+      "slug": "tahina",
+      "action": "publish",
+      "target": "/recipe/tahina",
+      "recipeStatus": "draft",
+      "recipeName": "Tahina",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/tahina-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "tahina-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/tahina",
+      "recipeStatus": "draft",
+      "recipeName": "Tahina",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/tangerine-carrot-juice-with-aleppo-sugar-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "tangerine-carrot-juice-with-aleppo-sugar-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/tangerine-carrot-juice-with-aleppo-sugar",
+      "recipeStatus": "draft",
+      "recipeName": "Tangerine Carrot Juice With Aleppo Sugar",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/thiakry-degue-senegal",
+      "current": "/country/senegal",
+      "slug": "thiakry-degue-senegal",
+      "action": "redirect-published",
+      "target": "/recipe/thiakry-senegal",
+      "recipeStatus": "draft",
+      "recipeName": "Thiakry (Degue)",
+      "country": "Senegal"
+    },
+    {
+      "from": "/story/tibs-ethiopia",
+      "current": "/country/ethiopia",
+      "slug": "tibs-ethiopia",
+      "action": "redirect-published",
+      "target": "/recipe/tibs-sizzling-ethiopian",
+      "recipeStatus": "draft",
+      "recipeName": "Tibs",
+      "country": "Ethiopia"
+    },
+    {
+      "from": "/story/tomato-braised-fennel-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "tomato-braised-fennel-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/tomato-braised-fennel",
+      "recipeStatus": "draft",
+      "recipeName": "Tomato-Braised Fennel",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/tomato-ginger-glazed-salmon-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "tomato-ginger-glazed-salmon-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/tomato-ginger-glazed-salmon",
+      "recipeStatus": "draft",
+      "recipeName": "Tomato-Ginger Glazed Salmon",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/tope-equatorial-guinea",
+      "current": "/country/equatorial-guinea",
+      "slug": "tope-equatorial-guinea",
+      "action": "publish",
+      "target": "/recipe/tope-equatorial-guinea",
+      "recipeStatus": "draft",
+      "recipeName": "Tope",
+      "country": "Equatorial Guinea"
+    },
+    {
+      "from": "/story/ugali-kenya",
+      "current": "/country/kenya",
+      "slug": "ugali-kenya",
+      "action": "publish",
+      "target": "/recipe/ugali-kenya",
+      "recipeStatus": "draft",
+      "recipeName": "Ugali",
+      "country": "Kenya"
+    },
+    {
+      "from": "/story/vanilla-roasted-figs-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "vanilla-roasted-figs-egypt-mina",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "draft",
+      "recipeName": "Vanilla-Roasted Figs",
+      "country": "Egypt"
+    },
+    {
+      "from": "/story/vetkoek-mince-south-africa",
+      "current": "/country/south-africa",
+      "slug": "vetkoek-mince-south-africa",
+      "action": "redirect-published",
+      "target": "/recipe/vetkoek-south-africa",
+      "recipeStatus": "draft",
+      "recipeName": "Vetkoek with Mince",
+      "country": "South Africa"
+    },
+    {
+      "from": "/story/vetkoek-with-mince-south-africa",
+      "current": "/country/south-africa",
+      "slug": "vetkoek-with-mince-south-africa",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "missing",
+      "recipeName": "Vetkoek with Mince",
+      "country": "South Africa"
+    },
+    {
+      "from": "/story/white-ants-uganda",
+      "current": "/country/uganda",
+      "slug": "white-ants-uganda",
+      "action": "publish",
+      "target": "/recipe/white-ants-uganda",
+      "recipeStatus": "draft",
+      "recipeName": "White Ants",
+      "country": "Uganda"
+    },
+    {
+      "from": "/story/zambian-nshima-with-ifisashi-zambia",
+      "current": "/country/zambia",
+      "slug": "zambian-nshima-with-ifisashi-zambia",
+      "action": "unresolved",
+      "target": "",
+      "recipeStatus": "missing",
+      "recipeName": "Zambian Nshima with Ifisashi",
+      "country": "Zambia"
+    },
+    {
+      "from": "/story/zucchini-mahshi-egypt-mina",
+      "current": "/country/egypt",
+      "slug": "zucchini-mahshi-egypt-mina",
+      "action": "publish",
+      "target": "/recipe/zucchini-mahshi",
+      "recipeStatus": "draft",
+      "recipeName": "Zucchini Mahshi",
+      "country": "Egypt"
+    }
+  ]
+}

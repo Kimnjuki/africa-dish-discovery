@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "umfino-south-africa",
+    "previous": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80&sig=1",
+    "source": "File:Pap and spinach.jpg",
+    "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/umfino-south-africa.jpg",
+    "http": 200,
+    "type": "image/jpeg",
+    "bytes": 289458,
+    "db": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/umfino-south-africa.jpg"
+  },
+  {
+    "slug": "tomato-bredie-south-africa",
+    "previous": "https://images.unsplash.com/photo-1610440042657-612c34d95e9f?auto=format&fit=crop&w=800&q=80&sig=13",
+    "source": "File:Tamatie Bredie.jpg",
+    "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/tomato-bredie-south-africa.jpg",
+    "http": 200,
+    "type": "image/jpeg",
+    "bytes": 974293,
+    "db": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/tomato-bredie-south-africa.jpg"
+  },
+  {
+    "slug": "ujeqe-south-africa",
+    "previous": "https://images.unsplash.com/photo-1612927601601-6638404737ce?auto=format&fit=crop&w=800&q=80&sig=15",
+    "source": "File:Wiki Loves Africa14.JPG",
+    "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/ujeqe-south-africa.jpg",
+    "http": 200,
+    "type": "image/jpeg",
+    "bytes": 169241,
+    "db": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/ujeqe-south-africa.jpg"
+  },
+  {
+    "slug": "koko-porridge-nigeria-nigeria",
+    "previous": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/koko-porridge-nigeria-nigeria.jpg",
+    "source": "File:Pap (ogi).jpg",
+    "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/koko-porridge-nigeria-nigeria.jpg",
+    "http": 200,
+    "type": "image/jpeg",
+    "bytes": 296329,
+    "db": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/koko-porridge-nigeria-nigeria.jpg"
+  }
+]

@@ -1,0 +1,97 @@
+{
+  "before": [
+    {
+      "slug": "crispy-chickpeas",
+      "image_url": null,
+      "updated_at": "2026-12-29T20:20:08.981824+00:00",
+      "status": "published",
+      "noindex": false
+    },
+    {
+      "slug": "egyptian-goulash-sweet",
+      "image_url": null,
+      "updated_at": "2026-12-29T20:20:09.686485+00:00",
+      "status": "published",
+      "noindex": false
+    },
+    {
+      "slug": "egyptian-lentil-dip",
+      "image_url": null,
+      "updated_at": "2026-12-29T20:20:10.013643+00:00",
+      "status": "published",
+      "noindex": false
+    },
+    {
+      "slug": "egyptian-lentil-rice",
+      "image_url": null,
+      "updated_at": "2026-12-29T20:20:10.339124+00:00",
+      "status": "published",
+      "noindex": false
+    },
+    {
+      "slug": "koshari-sauce-daqqa",
+      "image_url": null,
+      "updated_at": "2026-12-29T20:20:13.822733+00:00",
+      "status": "published",
+      "noindex": false
+    },
+    {
+      "slug": "steak-fries-with-trio-of-dips",
+      "image_url": null,
+      "updated_at": "2026-12-29T20:20:15.617909+00:00",
+      "status": "published",
+      "noindex": false
+    },
+    {
+      "slug": "turkey-hawawshi",
+      "image_url": null,
+      "updated_at": "2026-12-29T20:20:16.529803+00:00",
+      "status": "published",
+      "noindex": false
+    }
+  ],
+  "credits": {
+    "crispy-chickpeas": {
+      "author": "A Healthier Michigan from Detroit, United States",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Eating_Healthy_on_the_Run_Protein_Bites,_Roasted_Chickpeas_(35527731653).jpg"
+    },
+    "egyptian-lentil-rice": {
+      "author": "白と赤茶",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Mujaddara_Safra_with_red_lentils.jpg"
+    },
+    "turkey-hawawshi": {
+      "author": "Mkevy",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Egyptian_meatloaf_1.jpg"
+    },
+    "steak-fries-with-trio-of-dips": {
+      "author": "Luca Hammer from Paderborn, Germany",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Potato_wedges_at_Mensa_Paderborn_(11956794164).jpg"
+    },
+    "koshari-sauce-daqqa": {
+      "author": "Turnopoems",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Zooba-koshari.jpg"
+    },
+    "egyptian-lentil-dip": {
+      "author": "Yannismarou",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Greek_fava.jpg"
+    },
+    "egyptian-goulash-sweet": {
+      "author": "TorbeyCharbel",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:A_tray_of_baklava.jpg"
+    }
+  }
+}

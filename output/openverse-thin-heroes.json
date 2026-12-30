@@ -1,0 +1,113 @@
+{
+  "downloaded": [
+    {
+      "name": "Zanzibar_pizza_flickr.jpg",
+      "status": 200,
+      "bytes": 224792,
+      "type": "image/jpeg"
+    },
+    {
+      "name": "Zanzibar_pizza_mercury.jpg",
+      "status": 200,
+      "bytes": 223504,
+      "type": "image/jpeg"
+    }
+  ],
+  "searches": {
+    "cassava peanut Uganda": [
+      {
+        "title": "Malakwang dish",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Malakwang_dish.jpg",
+        "license": "by-sa",
+        "source": "wikimedia"
+      }
+    ],
+    "boiled cassava": [
+      {
+        "title": "Woman turning boiled cassava prior to adding to dish, Barotse floodplain, Zambia.",
+        "url": "https://live.staticflickr.com/292/19363778558_f7b1bffcfd_b.jpg",
+        "license": "by-nc-nd",
+        "source": "flickr"
+      },
+      {
+        "title": "homegrown boiled cassava with coconut oil chili onion chutney",
+        "url": "https://live.staticflickr.com/7656/17266145053_be1818e7ba.jpg",
+        "license": "by-sa",
+        "source": "flickr"
+      },
+      {
+        "title": "homegrown boiled cassava with wasabi mayonnaise",
+        "url": "https://live.staticflickr.com/7745/17886547585_f57060d036.jpg",
+        "license": "by-sa",
+        "source": "flickr"
+      },
+      {
+        "title": "Charcoal Roasted Pork Served with Boiled Cassava",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Charcoal_Roasted_Pork_Served_with_Boiled_Cassava.jpg",
+        "license": "by-sa",
+        "source": "wikimedia"
+      },
+      {
+        "title": "Traditional Boiled Cassava",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Traditional_Boiled_Cassava.jpg",
+        "license": "by",
+        "source": "wikimedia"
+      },
+      {
+        "title": "Boiled cassava,",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Boiled_cassava%2C.jpg",
+        "license": "by",
+        "source": "wikimedia"
+      },
+      {
+        "title": "Boiled cassava (mandioca) from Ruiz de Montoya, Misiones, Argentina",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Boiled_cassava_%28mandioca%29_from_Ruiz_de_Montoya%2C_Misiones%2C_Argentina.jpg",
+        "license": "by-sa",
+        "source": "wikimedia"
+      },
+      {
+        "title": "A participant of the Wiki Loves Africa in Niger Delta having a taste of boiled cassava and oil meal",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/A_participant_of_the_Wiki_Loves_Africa_in_Niger_Delta_having_a_taste_of_boiled_cassava_and_oil_meal.jpg",
+        "license": "by",
+        "source": "wikimedia"
+      }
+    ],
+    "groundnut paste cassava": [
+      {
+        "title": "File:Lenthok Pj DSC 2274.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Lenthok_Pj_DSC_2274.jpg",
+        "license": "cc0",
+        "source": "wikimedia"
+      }
+    ],
+    "wali wa nazi": [],
+    "coconut rice Tanzania": [
+      {
+        "title": "Kunde na nahzi (chickpeas in coconut milk), Tanzania",
+        "url": "https://live.staticflickr.com/8391/8621881297_d7aa612612_b.jpg",
+        "license": "by",
+        "source": "flickr"
+      },
+      {
+        "title": "Vegetable Curry at Livingstone's",
+        "url": "https://live.staticflickr.com/4024/4323907305_f1f9f1db0d_b.jpg",
+        "license": "by-nc-nd",
+        "source": "flickr"
+      },
+      {
+        "title": "Vanilla and Coconut Shrimp",
+        "url": "https://live.staticflickr.com/2297/2543247558_e9f722a18d_b.jpg",
+        "license": "by-nc-nd",
+        "source": "flickr"
+      },
+      {
+        "title": "our lunch",
+        "url": "https://live.staticflickr.com/7155/6573640119_05652e96c4_b.jpg",
+        "license": "by-nc-sa",
+        "source": "flickr"
+      }
+    ],
+    "mkate mayai Tanzania": [],
+    "bread omelette Zanzibar": []
+  }
+}

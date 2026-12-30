@@ -1,0 +1,401 @@
+{
+ "trending": [
+  {
+   "href": "/recipe/jollof-rice-nigeria",
+   "text": "Cook jollof",
+   "img": null
+  },
+  {
+   "href": "/recipe/braised-oxtails-with-potatoes-and-shaved-carrots",
+   "text": "#1 Quick Braised Oxtails with Potatoes and Shaved Carrots Egypt",
+   "section": "Discover What's Cooking",
+   "img": "https://www.ladhaquest.com/og-image.jpg",
+   "ok": 1920
+  },
+  {
+   "href": "/recipe/spiced-tomato-braised-lamb-shanks",
+   "text": "#2 Quick Spiced Tomato Braised Lamb Shanks Egypt",
+   "section": "Discover What's Cooking",
+   "img": "https://www.ladhaquest.com/og-image.jpg",
+   "ok": 1920
+  },
+  {
+   "href": "/recipe/lemon-saffron-couscous",
+   "text": "#3 Quick Lemon Saffron Couscous Egypt",
+   "section": "Discover What's Cooking",
+   "img": "https://www.ladhaquest.com/og-image.jpg",
+   "ok": 1920
+  },
+  {
+   "href": "/recipe/mashed-dukkah-cauliflower",
+   "text": "Quick Mashed Dukkah Cauliflower Egypt",
+   "section": "Discover What's Cooking",
+   "img": "https://www.ladhaquest.com/og-image.jpg",
+   "ok": 1920
+  },
+  {
+   "href": "/recipe/samak-singari",
+   "text": "Quick Samak Singari Egypt",
+   "section": "Discover What's Cooking",
+   "img": "https://www.ladhaquest.com/og-image.jpg",
+   "ok": 1920
+  },
+  {
+   "href": "/recipe/carob-ice-cream",
+   "text": "Quick Carob Ice Cream Egypt",
+   "section": "Discover What's Cooking",
+   "img": "https://www.ladhaquest.com/og-image.jpg",
+   "ok": 1920
+  },
+  {
+   "href": "/recipe/beef-tenderloin-kebabs-with-egyptian-pepper-sauce",
+   "text": "Quick Beef Tenderloin Kebabs with Egyptian Pepper Sauce Egypt",
+   "section": "Discover What's Cooking",
+   "img": "https://www.ladhaquest.com/og-image.jpg",
+   "ok": 1920
+  },
+  {
+   "href": "/recipe/harissa-ratatouille",
+   "text": "Quick Harissa Ratatouille Egypt",
+   "section": "Discover What's Cooking",
+   "img": "https://www.ladhaquest.com/og-image.jpg",
+   "ok": 1920
+  },
+  {
+   "href": "/recipe/baked-feta-pasta",
+   "text": "View Recipe",
+   "section": "Trending Recipes",
+   "img": null
+  },
+  {
+   "href": "/recipe/dubai-chocolate",
+   "text": "View Recipe",
+   "section": "Trending Recipes",
+   "img": null
+  },
+  {
+   "href": "/recipe/chamoy-pickle",
+   "text": "View Recipe",
+   "section": "Trending Recipes",
+   "img": null
+  },
+  {
+   "href": "/recipe/whipped-coffee-dalgona",
+   "text": "View Recipe",
+   "section": "Trending Recipes",
+   "img": null
+  },
+  {
+   "href": "/recipe/cottage-cheese-bowl",
+   "text": "View Recipe",
+   "section": "Trending Recipes",
+   "img": null
+  },
+  {
+   "href": "/recipe/tanghulu",
+   "text": "View Recipe",
+   "section": "Trending Recipes",
+   "img": null
+  },
+  {
+   "href": "/recipe/crispy-pancakes-tiktok",
+   "text": "View Recipe",
+   "section": "Trending Recipes",
+   "img": null
+  },
+  {
+   "href": "/recipe/dirty-shirley",
+   "text": "View Recipe",
+   "section": "Trending Recipes",
+   "img": null
+  },
+  {
+   "href": "/recipe/mandazi-uganda",
+   "text": "Uganda",
+   "section": "Featured African Recipes",
+   "img": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/mandazi-uganda.jpg",
+   "ok": 576
+  },
+  {
+   "href": "/recipe/mandazi-uganda",
+   "text": "Mandazi",
+   "section": "Featured African Recipes",
+   "img": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/mandazi-uganda.jpg"
+  },
+  {
+   "href": "/recipe/mandazi-uganda",
+   "text": "View recipe",
+   "section": "Featured African Recipes",
+   "img": null
+  },
+  {
+   "href": "/recipe/chapati-uganda",
+   "text": "Uganda",
+   "section": "Featured African Recipes",
+   "img": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/chapati-uganda.jpg",
+   "ok": 3484
+  },
+  {
+   "href": "/recipe/chapati-uganda",
+   "text": "Chapati",
+   "section": "Featured African Recipes",
+   "img": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/chapati-uganda.jpg"
+  },
+  {
+   "href": "/recipe/chapati-uganda",
+   "text": "View recipe",
+   "section": "Featured African Recipes",
+   "img": null
+  },
+  {
+   "href": "/recipe/gonja-uganda",
+   "text": "Uganda",
+   "section": "Featured African Recipes",
+   "img": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/gonja-uganda.jpg",
+   "ok": 1920
+  },
+  {
+   "href": "/recipe/gonja-uganda",
+   "text": "Gonja",
+   "section": "Featured African Recipes",
+   "img": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/gonja-uganda.jpg"
+  },
+  {
+   "href": "/recipe/gonja-uganda",
+   "text": "View recipe",
+   "section": "Featured African Recipes",
+   "img": null
+  },
+  {
+   "href": "/recipe/nswa-uganda",
+   "text": "Uganda",
+   "section": "Featured African Recipes",
+   "img": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/nswa-uganda.jpg",
+   "ok": 1440
+  },
+  {
+   "href": "/recipe/nswa-uganda",
+   "text": "Nswa",
+   "section": "Featured African Recipes",
+   "img": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/nswa-uganda.jpg"
+  },
+  {
+   "href": "/recipe/nswa-uganda",
+   "text": "View recipe",
+   "section": "Featured African Recipes",
+   "img": null
+  },
+  {
+   "href": "/recipe/ggobe-uganda",
+   "text": "Uganda",
+   "section": "Featured African Recipes",
+   "img": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/ggobe-uganda.jpg",
+   "ok": 600
+  },
+  {
+   "href": "/recipe/ggobe-uganda",
+   "text": "Ggobe",
+   "section": "Featured African Recipes",
+   "img": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/ggobe-uganda.jpg"
+  },
+  {
+   "href": "/recipe/ggobe-uganda",
+   "text": "View recipe",
+   "section": "Featured African Recipes",
+   "img": null
+  },
+  {
+   "href": "/recipe/kabalagala-uganda",
+   "text": "Uganda",
+   "section": "Featured African Recipes",
+   "img": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/kabalagala-uganda.jpg",
+   "ok": 1920
+  },
+  {
+   "href": "/recipe/kabalagala-uganda",
+   "text": "Kabalagala",
+   "section": "Featured African Recipes",
+   "img": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/kabalagala-uganda.jpg"
+  },
+  {
+   "href": "/recipe/kabalagala-uganda",
+   "text": "View recipe",
+   "section": "Featured African Recipes",
+   "img": null
+  }
+ ],
+ "Under 30 Min": [
+  {
+   "href": "/recipe/kataifi-wrapped-shrimp-with-mango-chile-sauce-egypt-mina",
+   "text": "Kataifi-Wrapped Shrimp With Mango Chile Sauce Egypt 45m",
+   "section": "Discover What's Cooking",
+   "img": null,
+   "ok": 0
+  },
+  {
+   "href": "/recipe/lasary-voatabia-madagascar",
+   "text": "Quick Lasary Voatabia Madagascar 10m",
+   "section": "Discover What's Cooking",
+   "img": null,
+   "ok": 0
+  },
+  {
+   "href": "/recipe/feta-brined-spatchcock-chicken-with-mint-and-green-onions",
+   "text": "Feta-Brined Spatchcock Chicken With Mint And Green Onions Egypt 45m",
+   "section": "Discover What's Cooking",
+   "img": null,
+   "ok": 0
+  },
+  {
+   "href": "/recipe/vanilla-roasted-figs",
+   "text": "Quick Vanilla-Roasted Figs Egypt 15m",
+   "section": "Discover What's Cooking",
+   "img": null,
+   "ok": 0
+  },
+  {
+   "href": "/recipe/chapman-nigeria",
+   "text": "Quick Chapman Nigeria 10m",
+   "section": "Discover What's Cooking",
+   "img": null,
+   "ok": 0
+  },
+  {
+   "href": "/recipe/beef-tenderloin-kebabs-with-egyptian-pepper-sauce",
+   "text": "Beef Tenderloin Kebabs With Egyptian Pepper Sauce Egypt 40m",
+   "section": "Discover What's Cooking",
+   "img": null,
+   "ok": 0
+  },
+  {
+   "href": "/recipe/preserved-lemons",
+   "text": "Quick Preserved Lemons Morocco 15m",
+   "section": "Discover What's Cooking",
+   "img": null,
+   "ok": 0
+  },
+  {
+   "href": "/recipe/mango-ketchup",
+   "text": "Quick Mango Ketchup Egypt 0",
+   "section": "Discover What's Cooking",
+   "img": null,
+   "ok": 0
+  }
+ ],
+ "Seasonal Picks": [
+  {
+   "href": "/recipe/denningvleis-south-africa",
+   "text": "Denningvleis South Africa 170m",
+   "section": "Discover What's Cooking",
+   "img": null,
+   "ok": 0
+  },
+  {
+   "href": "/recipe/guru-nemunyemba-zimbabwe",
+   "text": "Guru neMunyemba Zimbabwe 720m",
+   "section": "Discover What's Cooking",
+   "img": null,
+   "ok": 0
+  },
+  {
+   "href": "/recipe/mazondo-zimbabwe",
+   "text": "Mazondo Zimbabwe 255m",
+   "section": "Discover What's Cooking",
+   "img": null,
+   "ok": 0
+  },
+  {
+   "href": "/recipe/waterblommetjiebredie-south-africa",
+   "text": "Waterblommetjiebredie South Africa 145m",
+   "section": "Discover What's Cooking",
+   "img": null,
+   "ok": 0
+  },
+  {
+   "href": "/recipe/malewa-smoked-bamboo-uganda",
+   "text": "Malewa (Smoked Bamboo Shoots) Uganda 75m",
+   "section": "Discover What's Cooking",
+   "img": null,
+   "ok": 0
+  },
+  {
+   "href": "/recipe/fumbwa-drc",
+   "text": "Fumbwa Democratic Republic of the Congo 65m",
+   "section": "Discover What's Cooking",
+   "img": null,
+   "ok": 0
+  },
+  {
+   "href": "/recipe/cassava-leaves-uganda",
+   "text": "Cassava Leaves Uganda 80m",
+   "section": "Discover What's Cooking",
+   "img": null,
+   "ok": 0
+  },
+  {
+   "href": "/recipe/nhedzi-zimbabwe",
+   "text": "Nhedzi Zimbabwe 45m",
+   "section": "Discover What's Cooking",
+   "img": null,
+   "ok": 0
+  }
+ ],
+ "Just Added": [
+  {
+   "href": "/recipe/braised-oxtails-with-potatoes-and-shaved-carrots",
+   "text": "Quick Braised Oxtails with Potatoes and Shaved Carrots Egypt",
+   "section": "Discover What's Cooking",
+   "img": "https://www.ladhaquest.com/og-image.jpg",
+   "ok": 1920
+  },
+  {
+   "href": "/recipe/spiced-tomato-braised-lamb-shanks",
+   "text": "Quick Spiced Tomato Braised Lamb Shanks Egypt",
+   "section": "Discover What's Cooking",
+   "img": "https://www.ladhaquest.com/og-image.jpg",
+   "ok": 1920
+  },
+  {
+   "href": "/recipe/lemon-saffron-couscous",
+   "text": "Quick Lemon Saffron Couscous Egypt",
+   "section": "Discover What's Cooking",
+   "img": "https://www.ladhaquest.com/og-image.jpg",
+   "ok": 1920
+  },
+  {
+   "href": "/recipe/mashed-dukkah-cauliflower",
+   "text": "Quick Mashed Dukkah Cauliflower Egypt",
+   "section": "Discover What's Cooking",
+   "img": "https://www.ladhaquest.com/og-image.jpg",
+   "ok": 1920
+  },
+  {
+   "href": "/recipe/samak-singari",
+   "text": "Quick Samak Singari Egypt",
+   "section": "Discover What's Cooking",
+   "img": "https://www.ladhaquest.com/og-image.jpg",
+   "ok": 1920
+  },
+  {
+   "href": "/recipe/carob-ice-cream",
+   "text": "Quick Carob Ice Cream Egypt",
+   "section": "Discover What's Cooking",
+   "img": "https://www.ladhaquest.com/og-image.jpg",
+   "ok": 1920
+  },
+  {
+   "href": "/recipe/beef-tenderloin-kebabs-with-egyptian-pepper-sauce",
+   "text": "Quick Beef Tenderloin Kebabs with Egyptian Pepper Sauce Egypt",
+   "section": "Discover What's Cooking",
+   "img": "https://www.ladhaquest.com/og-image.jpg",
+   "ok": 1920
+  },
+  {
+   "href": "/recipe/harissa-ratatouille",
+   "text": "Quick Harissa Ratatouille Egypt",
+   "section": "Discover What's Cooking",
+   "img": "https://www.ladhaquest.com/og-image.jpg",
+   "ok": 1920
+  }
+ ]
+}

@@ -1,0 +1,281 @@
+{
+  "local": [
+    {
+      "slug": "hertzoggie-south-africa",
+      "file": "tmp/repair-candidates/Hertzoggies.jpg",
+      "bytes": 491137,
+      "jpeg": true,
+      "sha256": "2a750b34fa9b59a07b489729b046a448923de0170b4359e644c68747490c4327"
+    },
+    {
+      "slug": "ravitoto-mitsivalana-madagascar",
+      "file": "tmp/repair-candidates/Ravitoto.jpg",
+      "bytes": 297209,
+      "jpeg": true,
+      "sha256": "000d2f10a9f6ee0fe7559232fc7a283713e8b56e830920d80c974ad94ea27430"
+    },
+    {
+      "slug": "sosaties-south-africa",
+      "file": "tmp/repair-candidates/Sosaties_braai.jpg",
+      "bytes": 469970,
+      "jpeg": true,
+      "sha256": "9242dc503a24ca188dee112de4fe35871257a2e1fe42440a4e3d2156a5384158"
+    },
+    {
+      "slug": "mahindi-choma-kenya",
+      "file": "tmp/repair-candidates/Grilled_mealie_cobs.jpg",
+      "bytes": 157587,
+      "jpeg": true,
+      "sha256": "9e0264dab4017de35836ffae04132166525a9ff32c8ec88f7ca1241a87ca6388"
+    },
+    {
+      "slug": "kapenta-nemuriwo-zimbabwe",
+      "file": "tmp/repair-candidates/Kapenta.jpg",
+      "bytes": 286390,
+      "jpeg": true,
+      "sha256": "b7bf9261e7e1d7255c7fe938edd66458f432197daea5f21256f48423bc85cb50"
+    },
+    {
+      "slug": "bouyon-bred-seychelles",
+      "file": "tmp/repair-candidates/Spinach_soup.jpg",
+      "bytes": 472639,
+      "jpeg": true,
+      "sha256": "6440b071f45a6ddc2407c3f119ac2d4b2300ebe6a570bb1b16dd3fbd0d4acdaa"
+    },
+    {
+      "slug": "koliko-c-te-d-ivoire",
+      "file": "tmp/repair-candidates/Fried_yam.jpg",
+      "bytes": 120409,
+      "jpeg": true,
+      "sha256": "7746de33d3db5df4e141c7f1e19aedd9426cebc93faab6ad475b620664cec69c"
+    }
+  ],
+  "relatedCount": 43,
+  "collisions": [
+    {
+      "slug": "koliko-c-te-d-ivoire",
+      "file": "tmp/repair-candidates/Fried_yam.jpg",
+      "bytes": 120409,
+      "jpeg": true,
+      "sha256": "7746de33d3db5df4e141c7f1e19aedd9426cebc93faab6ad475b620664cec69c",
+      "usedBy": "dundu-da-yaji-niger"
+    }
+  ],
+  "live": [
+    {
+      "slug": "ayamase-ofada-green-stew-nigeria",
+      "sha256": "a182f160f0b2119a0be1d024c334584feec405af2e09964f03df5dc7fa995c32",
+      "bytes": 93880
+    },
+    {
+      "slug": "bouyon-bred-seychelles",
+      "sha256": "511b645f86b168dc35b41a93bc0231a9287aa4ebe9f99a43fa0882eb537ce24e",
+      "bytes": 188974
+    },
+    {
+      "slug": "cocoyam-pottage-sl",
+      "sha256": "3ecc36c669b5324e5b790f1e3aa12f79ca7428ca4c0cc6bc7878b7c1994f118b",
+      "bytes": 158185
+    },
+    {
+      "slug": "dundu-da-yaji-niger",
+      "sha256": "7746de33d3db5df4e141c7f1e19aedd9426cebc93faab6ad475b620664cec69c",
+      "bytes": 120409
+    },
+    {
+      "slug": "egyptian-spinach-stew",
+      "sha256": "088d78394e9f1b0cf3587079d149dbad0dd4e6335197b8ae51a342713c4954c8",
+      "bytes": 291565
+    },
+    {
+      "slug": "eru-wild-spinach-southwest-cm",
+      "sha256": "e16485580d87eda7dc04a04ecf0b88069a65ca6c8429c90fe7fcacef6dc472e2",
+      "bytes": 348066
+    },
+    {
+      "slug": "groenboontjiebredie-south-africa",
+      "sha256": "cacb1436685a2b44259b7cdd5ac8100add23e4275909f66e41eedbd13c87df43",
+      "bytes": 513610
+    },
+    {
+      "slug": "hertzoggie-south-africa",
+      "sha256": "837c1b1a3dcc66febc2d1f5fca36f42758641d3a87ed95ee57cc0eb9c37695a4",
+      "bytes": 52583
+    },
+    {
+      "slug": "ibirayi-na-inyama-rwanda",
+      "sha256": "01e4ea9351d05895395b102558e56e4dc47e045007e20cee2ed125d496004cea",
+      "bytes": 133122
+    },
+    {
+      "slug": "ifisashi-zambian-greens-peanut",
+      "sha256": "0c29ab8ad4ba4ca29b63ec9d017357ef03ca46bd90f72e5659c3810512ba3e58",
+      "bytes": 189171
+    },
+    {
+      "slug": "inyama-yenkhukhu-eswatini",
+      "sha256": "60a4b858e7fee5b83e6a7ec2c508e17cd728bd57bb8ad0020a82f1ce83b6ef25",
+      "bytes": 141802
+    },
+    {
+      "slug": "kapenta-ne-sadza-zimbabwe",
+      "sha256": "e04a4f90f30b7f9c60983b3b5fc15d5b43b29010e0671a9a278ea8535f188caa",
+      "bytes": 167490
+    },
+    {
+      "slug": "kapenta-nemuriwo-zimbabwe",
+      "sha256": "4d8f3e15b7c60c2d67aae9c8dccc34ac6f5c5d5126bd95f0b9909427b757a7c5",
+      "bytes": 52588
+    },
+    {
+      "slug": "kapenta-sadza-zambia",
+      "sha256": "f36c628d28b3e69687479c2d67b583c4a277b4fb1254f09fdc666ed6358c2bc8",
+      "bytes": 242926
+    },
+    {
+      "slug": "kapenta-zambia",
+      "sha256": "f729eb596c056737887978ddf786570d16aa90f992d031f5aacd53830a35067f",
+      "bytes": 63798
+    },
+    {
+      "slug": "koliko-c-te-d-ivoire",
+      "sha256": "27a844b2e34d2606d7925659dd1e79efa593dd55ee65530e2147474249895f9c",
+      "bytes": 103115
+    },
+    {
+      "slug": "mahindi-choma-kenya",
+      "sha256": "837c1b1a3dcc66febc2d1f5fca36f42758641d3a87ed95ee57cc0eb9c37695a4",
+      "bytes": 52583
+    },
+    {
+      "slug": "morogo-amaranth-greens-botswana-sa",
+      "sha256": "a3866c98ef9f58428f8ef00c6b131c7fcba1b1f18ea2f2c141805429973ad800",
+      "bytes": 284810
+    },
+    {
+      "slug": "muriwo-une-dovi-zimbabwe",
+      "sha256": "1f3cf0a448dbce145153fe00cd4aaf1f8f26738b193a45e7781aad3a6abf95f5",
+      "bytes": 180051
+    },
+    {
+      "slug": "ndiwo-yamasamba-malawi",
+      "sha256": "2380569c7381aa76e666d837982b4c0909b116c90bb85f6eed8266da28efb21d",
+      "bytes": 133472
+    },
+    {
+      "slug": "ndizi-nyama-tanzania",
+      "sha256": "06c53ee128fcdc5ac61b6739b5ec536418db12b3e47cb9612df935f4ebf993d8",
+      "bytes": 617953
+    },
+    {
+      "slug": "nshima-kapenta-zambia-zimbabwe",
+      "sha256": "b62c6c23d880c61f0b9c904cd1d122e96d1a9058dcfdceab6548bae4fdfddd00",
+      "bytes": 152188
+    },
+    {
+      "slug": "nyama-choma",
+      "sha256": "6911afd2528c2c8dda24c5c5038dad8567c571a233012441cae4e1358d77fbea",
+      "bytes": 313848
+    },
+    {
+      "slug": "nyama-choma-kenyan-bbq",
+      "sha256": "c37728f63eacdd2a669b89328eb1cab5182e69ee6ecd656e7a424b5f3dcecf31",
+      "bytes": 286443
+    },
+    {
+      "slug": "nyama-choma-pwani-tanzania",
+      "sha256": "c40076676ddc80270b17b5c4fd878e7a880284662385fbf079bc2d34678a2f87",
+      "bytes": 174260
+    },
+    {
+      "slug": "ofada-rice-ng",
+      "sha256": "50ed1912c573a9839ed420b3d661ca302d8fc4d844f42596fd71c77828bae71e",
+      "bytes": 388286
+    },
+    {
+      "slug": "ofada-stew-ayamase-green",
+      "sha256": "d6f78d1e0062cec5a7688df39de12d4b8b94baeedcc638387054f8840a1b89b7",
+      "bytes": 519185
+    },
+    {
+      "slug": "plasas-leafy-greens-stew-sierra-leone",
+      "sha256": "c64847a51edc82970d88f32eedc3882af1e66ec80fdc5e2f90da8c02f4333382",
+      "bytes": 217657
+    },
+    {
+      "slug": "pounded-yam-nigeria",
+      "sha256": "81bf3b1c289fd6d97bd40065092848c4e8401cba5b37565b48b7aa52248dc1ec",
+      "bytes": 626294
+    },
+    {
+      "slug": "pounded-yam-ofe-nsala-nigeria",
+      "sha256": "978ac18483f726155e1d6fc2b77c7577b7ff65490743c72244365c38e97b74c8",
+      "bytes": 98079
+    },
+    {
+      "slug": "ravitoto-mitsivalana-madagascar",
+      "sha256": "837c1b1a3dcc66febc2d1f5fca36f42758641d3a87ed95ee57cc0eb9c37695a4",
+      "bytes": 52583
+    },
+    {
+      "slug": "ravitoto-sy-henakisoa-madagascar",
+      "sha256": "3c0bba48e8893eac7ec3f736865b599e970a175c4c20e59174abe9851759d999",
+      "bytes": 217520
+    },
+    {
+      "slug": "sadza-ne-nyama-zimbabwe",
+      "sha256": "341ce36dc41f33a1b3f3cefc10eb6eff65754b02dda9d4748b26bfc62c3363ba",
+      "bytes": 53984
+    },
+    {
+      "slug": "sosaties-south-africa",
+      "sha256": "d944b05b799f4a429ae4a68016f68f898eec13c03cc7c321f1bea0edb43712dd",
+      "bytes": 166506
+    },
+    {
+      "slug": "supu-ya-nyama-tanzania",
+      "sha256": "e84070ea8f749b5908b5403a6eada5fff89ee077d06cb7d5cc80ac807aa7085f",
+      "bytes": 1046580
+    },
+    {
+      "slug": "tomato-bredie-south-africa",
+      "sha256": "49d9fbed675631519f44fa81608d1b806f454a96445e35345a0ea2e8c50279f7",
+      "bytes": 974293
+    },
+    {
+      "slug": "waterblommetjiebredie-south-africa",
+      "sha256": "107b03b5e1c465dbd85dae4521ce643793cfd2d25d90320fb1d1b13271848de0",
+      "bytes": 110311
+    },
+    {
+      "slug": "wild-spinach-and-peanut-botswana",
+      "sha256": "88047b3cce6594f1739e4a0db40eb8f23dbc8cc465c27a3698d80395c3232790",
+      "bytes": 536770
+    },
+    {
+      "slug": "yam-abunu-abunu-ghana",
+      "sha256": "b9144f81176888af8bd8910a9f82be3aa423b365ea6a28ff29269302bd39d4c5",
+      "bytes": 888143
+    },
+    {
+      "slug": "yam-and-egg-sauce-nigeria",
+      "sha256": "71969f2583eae94ab76acfd06d3c30d65de10265cae4655c71b44010cbd8669e",
+      "bytes": 56294
+    },
+    {
+      "slug": "yam-porridge-asaro-nigeria",
+      "sha256": "b9cabd40a7a15da06611529ccbd1db307950435249625097bb9498d8ac2b6b77",
+      "bytes": 305571
+    },
+    {
+      "slug": "yam-pottage",
+      "sha256": "1d95e4ae87f795cb766f24308af7b7dba14dd224d6c215d38b908895437d4901",
+      "bytes": 126211
+    },
+    {
+      "slug": "yamaccu-burkina-faso",
+      "sha256": "02982b4ab8c05fa8f520e102324ba85c46b01a974135e59a938bbf0ea9c9f742",
+      "bytes": 90691
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "mopane": [
+    {
+      "slug": "madora-zimbabwe-mopane-worms",
+      "name": "Madora",
+      "country": "Zimbabwe",
+      "status": "published",
+      "noindex": false,
+      "summary": "Fried mopane worms — Zimbabwe's protein-rich indigenous snack, crunchy and savory.",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Crispy_fries_and_green_salad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "content_rights_status": "legacy_unreviewed",
+      "servings": 4,
+      "prep_time_minutes": 10,
+      "cook_time_minutes": 15,
+      "ing_json": 5,
+      "steps_json": 5,
+      "blockers": [],
+      "ri": 5,
+      "steps": 5
+    },
+    {
+      "slug": "mopane-worms-zimbabwe",
+      "name": "Mopane Worms",
+      "country": "Zimbabwe",
+      "status": "draft",
+      "noindex": false,
+      "summary": "Sun-dried or fried mopane caterpillars eaten as a high-protein snack or relish.",
+      "image_url": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=800&q=80&auto=format&fit=crop",
+      "content_rights_status": "legacy_unreviewed",
+      "servings": 4,
+      "prep_time_minutes": 45,
+      "cook_time_minutes": 40,
+      "ing_json": 11,
+      "steps_json": 9,
+      "blockers": [],
+      "ri": 11,
+      "steps": 9
+    }
+  ],
+  "zimbabwePublished": [
+    {
+      "slug": "chimodzi-zimbabwe",
+      "name": "Chimodzi",
+      "status": "published",
+      "noindex": false,
+      "summary": "A thick porridge made from millet flour, serving as a staple carbohydrate similar to sadza but with a distinct taste."
+    },
+    {
+      "slug": "chimukuyu-zimbabwe",
+      "name": "Chimukuyu",
+      "status": "published",
+      "noindex": false,
+      "summary": "Traditional Zimbabwean air-dried meat, similar to biltong but often simpler in its seasoning."
+    },
+    {
+      "slug": "derere-zimbabwe",
+      "name": "Derere",
+      "status": "published",
+      "noindex": false,
+      "summary": "A simple relish made from okra, known for its slippery (slimy) texture, often cooked with tomato and onion."
+    },
+    {
+      "slug": "dovi-zimbabwe-peanut-stew",
+      "name": "Dovi",
+      "status": "published",
+      "noindex": false,
+      "summary": "Zimbabwean peanut butter stew with chicken and greens — hearty, creamy, and deeply satisfying."
+    },
+    {
+      "slug": "guru-nemunyemba-zimbabwe",
+      "name": "Guru neMunyemba",
+      "status": "published",
+      "noindex": false,
+      "summary": "A rich, traditional stew of beef tripe (guru) cooked with beans (munyemba), a popular and savory delicacy."
+    },
+    {
+      "slug": "hodzeko-zimbabwe",
+      "name": "Hodzeko",
+      "status": "published",
+      "noindex": false,
+      "summary": "A traditional dish made from chanterelle mushrooms, often stewed with onions, tomatoes, and peanut butter."
+    },
+    {
+      "slug": "kapenta-ne-sadza-zimbabwe",
+      "name": "Kapenta ne Sadza",
+      "status": "published",
+      "noindex": false,
+      "summary": "Dried kapenta fish cooked in tomato sauce and served with sadza."
+    },
+    {
+      "slug": "kapenta-nemuriwo-zimbabwe",
+      "name": "Kapenta neMuriwo",
+      "status": "published",
+      "noindex": false,
+      "summary": "A relish combining dried Tanganyika sardines (similar to kapenta) with leafy greens, cooked in a tomato and onion sauce."
+    },
+    {
+      "slug": "madora-zimbabwe-mopane-worms",
+      "name": "Madora",
+      "status": "published",
+      "noindex": false,
+      "summary": "Fried mopane worms — Zimbabwe's protein-rich indigenous snack, crunchy and savory."
+    },
+    {
+      "slug": "maheu-zimbabwe",
+      "name": "Maheu",
+      "status": "published",
+      "noindex": false,
+      "summary": "Zimbabwean creamy fermented maize drink - thick, tangy, and naturally sweet."
+    },
+    {
+      "slug": "mazondo-zimbabwe",
+      "name": "Mazondo",
+      "status": "published",
+      "noindex": false,
+      "summary": "A rich, gelatinous stew made from slow-cooked beef or pork trotters (feet and heels)."
+    },
+    {
+      "slug": "mhandire-zimbabwe",
+      "name": "Mhandire",
+      "status": "published",
+      "noindex": false,
+      "summary": "A simple dish of roasted and ground peanuts, often mixed with roasted maize kernels."
+    },
+    {
+      "slug": "muboora-zimbabwe",
+      "name": "Muboora",
+      "status": "published",
+      "noindex": false,
+      "summary": "A simple relish of cooked pumpkin leaves, often prepared with just tomato, onion, and salt."
+    },
+    {
+      "slug": "mupunga-unedovi-zimbabwe",
+      "name": "Mupunga unedovi",
+      "status": "published",
+      "noindex": false,
+      "summary": "Flavorful rice cooked with peanut butter, a simple yet delicious and nutritious Zimbabwean side dish."
+    },
+    {
+      "slug": "muriwo-une-dovi-zimbabwe",
+      "name": "Muriwo une Dovi",
+      "status": "published",
+      "noindex": false,
+      "summary": "Beloved peanut greens."
+    },
+    {
+      "slug": "mutakura-zimbabwe",
+      "name": "Mutakura",
+      "status": "published",
+      "noindex": false,
+      "summary": "A wholesome, slow-cooked mix of maize kernels, bambara nuts, peanuts, and cowpeas."
+    },
+    {
+      "slug": "mutsine-zimbabwe",
+      "name": "Mutsine",
+      "status": "published",
+      "noindex": false,
+      "summary": "A relish made from a type of wild spinach or blackjack leaves, known for its slightly bitter but pleasant taste."
+    },
+    {
+      "slug": "nhedzi-zimbabwe",
+      "name": "Nhedzi",
+      "status": "published",
+      "noindex": false,
+      "summary": "A type of large, meaty wild mushroom, often a species of Termitomyces, stewed as a savory relish."
+    },
+    {
+      "slug": "nhopi-zimbabwe",
+      "name": "Nhopi",
+      "status": "published",
+      "noindex": false,
+      "summary": "A thick, savory porridge made from mashed pumpkin, maize meal, and sometimes peanut butter."
+    },
+    {
+      "slug": "nthochi-bread-zimbabwe",
+      "name": "Nthochi Bread",
+      "status": "published",
+      "noindex": false,
+      "summary": "A sweet, moist banana bread, a very popular baked treat across Zimbabwe, similar to the Malawian version."
+    },
+    {
+      "slug": "paida-zimbabwe",
+      "name": "Paida",
+      "status": "published",
+      "noindex": false,
+      "summary": "A traditional dish made from pumpkin leaves cooked in a savory peanut butter sauce."
+    },
+    {
+      "slug": "sadza-zimbabwe",
+      "name": "Sadza",
+      "status": "published",
+      "noindex": false,
+      "summary": "Zimbabwe's staple food, a thick maize porridge eaten with relishes, stews, and vegetables."
+    },
+    {
+      "slug": "sadza-ne-nyama-zimbabwe",
+      "name": "Sadza ne Nyama",
+      "status": "published",
+      "noindex": false,
+      "summary": "Weeknight favorite."
+    },
+    {
+      "slug": "umxhanxa-zimbabwe",
+      "name": "Umxhanxa",
+      "status": "published",
+      "noindex": false,
+      "summary": "Zimbabwean Pumpkin & Corn Dish. A traditional harvest dish, Umxhanxa utilizes two of Zimbabwe's most important seasonal crops to create a filling and nutritious meal."
+    },
+    {
+      "slug": "zvinyenze-zimbabwe",
+      "name": "Zvinyenze",
+      "status": "published",
+      "noindex": false,
+      "summary": "Edible cicadas, a seasonal delicacy, typically roasted or fried and eaten as a crunchy, protein-rich snack."
+    }
+  ],
+  "thinWeakImages": [
+    {
+      "slug": "bananes-au-four-gabon",
+      "name": "Bananes au Four",
+      "country": "Gabon",
+      "image_url": "https://images.unsplash.com/photo-1578474846511-04ba529f0b88?w=800&q=80&auto=format"
+    },
+    {
+      "slug": "fumbwa-gabonese-gabon",
+      "name": "Fumbwa Gabonese Style",
+      "country": "Gabon",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTPeJ8IhkkUje2N8lRd4RAs1lH-DgoYBLtJtcQQ9OUldHt1ThNrJA2f2pi&s=10"
+    },
+    {
+      "slug": "liboke-ya-malangwa-republic-of-the-congo",
+      "name": "Liboke ya Malangwa",
+      "country": "Republic of the Congo",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCAM4Txsw4q9EdG3gybBXhvFeySfecHSIZM-QxoWGlRonzk7CyuB4IjgzA&s=10"
+    },
+    {
+      "slug": "mkate-mayai",
+      "name": "Mkate Mayai",
+      "country": "Tanzania",
+      "image_url": "https://images.unsplash.com/photo-1509722747041-616f39b57569?w=1200&q=85&fm=jpg"
+    },
+    {
+      "slug": "wali-wa-nazi-tanzania",
+      "name": "Wali wa Nazi",
+      "country": "Tanzania",
+      "image_url": "https://images.unsplash.com/photo-1559054663-e8d23213f55c?w=800&q=80&auto=format"
+    },
+    {
+      "slug": "zanzibar-pizza-tanzania",
+      "name": "Zanzibar Pizza",
+      "country": "Tanzania",
+      "image_url": "https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=800&q=80&auto=format"
+    },
+    {
+      "slug": "cassava-groundnut-uganda",
+      "name": "Cassava with Groundnut Paste",
+      "country": "Uganda",
+      "image_url": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=800&q=80&auto=format&fit=crop"
+    }
+  ],
+  "downloads": [
+    {
+      "slug": "bananes-au-four-gabon",
+      "status": 200,
+      "bytes": 118605,
+      "file": "C:\\Users\\Administrator\\Downloads\\africa-dish-discovery-main\\tmp\\thin-remaining-heroes\\bananes-au-four-gabon.jpg"
+    },
+    {
+      "slug": "fumbwa-gabonese-gabon",
+      "status": 200,
+      "bytes": 47999,
+      "file": "C:\\Users\\Administrator\\Downloads\\africa-dish-discovery-main\\tmp\\thin-remaining-heroes\\fumbwa-gabonese-gabon.jpg"
+    },
+    {
+      "slug": "liboke-ya-malangwa-republic-of-the-congo",
+      "status": 200,
+      "bytes": 24068,
+      "file": "C:\\Users\\Administrator\\Downloads\\africa-dish-discovery-main\\tmp\\thin-remaining-heroes\\liboke-ya-malangwa-republic-of-the-congo.jpg"
+    },
+    {
+      "slug": "mkate-mayai",
+      "status": 200,
+      "bytes": 186711,
+      "file": "C:\\Users\\Administrator\\Downloads\\africa-dish-discovery-main\\tmp\\thin-remaining-heroes\\mkate-mayai.jpg"
+    },
+    {
+      "slug": "wali-wa-nazi-tanzania",
+      "status": 200,
+      "bytes": 167991,
+      "file": "C:\\Users\\Administrator\\Downloads\\africa-dish-discovery-main\\tmp\\thin-remaining-heroes\\wali-wa-nazi-tanzania.jpg"
+    },
+    {
+      "slug": "zanzibar-pizza-tanzania",
+      "status": 200,
+      "bytes": 87419,
+      "file": "C:\\Users\\Administrator\\Downloads\\africa-dish-discovery-main\\tmp\\thin-remaining-heroes\\zanzibar-pizza-tanzania.jpg"
+    },
+    {
+      "slug": "cassava-groundnut-uganda",
+      "status": 200,
+      "bytes": 136207,
+      "file": "C:\\Users\\Administrator\\Downloads\\africa-dish-discovery-main\\tmp\\thin-remaining-heroes\\cassava-groundnut-uganda.jpg"
+    }
+  ]
+}

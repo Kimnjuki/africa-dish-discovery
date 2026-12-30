@@ -1,0 +1,80 @@
+T01 | lint=1 (1 pre-existing error) | typecheck=2 19 errors | test:schema=0 61 passed | build=0 (resumed after transient file lock) | seo:audit=0
+shells=4107 indexable=1454 sitemap=1451
+indexable_not_in_sitemap           3
+recipe_no_breadcrumb_jsonld        1301
+recipe_no_img_in_html              1301
+recipe_under_4_ingredients         86
+recipe_under_4_steps               8
+sitemap_duplicate                  3
+T02 | lint=1 ? 45 problems (1 error, 44 warnings) | typecheck=2 19 errors | test:schema=0 Result: 61 passed, 0 failed (1 expected failure excluded from count) | build=0  | seo:audit=0 
+shells=4107 indexable=1454 sitemap=1451
+indexable_not_in_sitemap           3
+recipe_no_breadcrumb_jsonld        1301
+recipe_no_img_in_html              1301
+recipe_under_4_ingredients         86
+recipe_under_4_steps               8
+sitemap_duplicate                  3
+T03 | lint=1 ? 45 problems (1 error, 44 warnings) | typecheck=2 19 errors | test:schema=0 Result: 61 passed, 0 failed (1 expected failure excluded from count) | build=0  | seo:audit=0 
+shells=4107 indexable=1454 sitemap=1451
+indexable_not_in_sitemap           3
+recipe_no_breadcrumb_jsonld        1301
+recipe_no_img_in_html              1301
+recipe_under_4_ingredients         86
+recipe_under_4_steps               8
+sitemap_duplicate                  3
+T04 | lint=1 ? 45 problems (1 error, 44 warnings) | typecheck=2 19 errors | test:schema=0 Result: 61 passed, 0 failed (1 expected failure excluded from count) | build=0  | seo:audit=0 
+shells=4107 indexable=1454 sitemap=1451
+indexable_not_in_sitemap           3
+recipe_no_breadcrumb_jsonld        1301
+recipe_no_img_in_html              1301
+recipe_under_4_ingredients         86
+recipe_under_4_steps               8
+sitemap_duplicate                  3
+T05 | lint=1 ? 45 problems (1 error, 44 warnings) | typecheck=2 19 errors | test:schema=0 Result: 61 passed, 0 failed (1 expected failure excluded from count) | build=0  | seo:audit=0 
+shells=4107 indexable=1454 sitemap=1451
+indexable_not_in_sitemap           3
+recipe_no_breadcrumb_jsonld        1301
+recipe_no_img_in_html              1301
+recipe_under_4_ingredients         86
+recipe_under_4_steps               8
+sitemap_duplicate                  3
+T06 | lint=1 ? 45 problems (1 error, 44 warnings) | typecheck=2 19 errors | test:schema=0 Result: 61 passed, 0 failed (1 expected failure excluded from count) | build=0  | seo:audit=0 
+shells=4107 indexable=1454 sitemap=1451
+indexable_not_in_sitemap           3
+recipe_no_breadcrumb_jsonld        1301
+recipe_no_img_in_html              1301
+recipe_under_4_ingredients         86
+recipe_under_4_steps               8
+sitemap_duplicate                  3
+T08 | lint=1 ? 46 problems (1 error, 45 warnings) | typecheck=2 19 errors | test:schema=0 Result: 61 passed, 0 failed (1 expected failure excluded from count) | build=0  | seo:audit=0 
+shells=4107 indexable=1454 sitemap=1451
+indexable_not_in_sitemap           3
+recipe_no_breadcrumb_jsonld        1301
+recipe_no_img_in_html              1301
+recipe_under_4_ingredients         86
+recipe_under_4_steps               8
+sitemap_duplicate                  3
+T08 rerun | lint 1 error 44 warnings | typecheck 19 errors
+T07 | lint=1 ? 45 problems (1 error, 44 warnings) | typecheck=2 19 errors | test:schema=0 Result: 61 passed, 0 failed (1 expected failure excluded from count) | build=0  | seo:audit=0 
+shells=4107 indexable=1451 sitemap=1451
+recipe_no_breadcrumb_jsonld        1300
+recipe_no_img_in_html              1300
+recipe_under_4_ingredients         86
+recipe_under_4_steps               8
+T09 | lint=1 ? 45 problems (1 error, 44 warnings) | typecheck=2 19 errors | test:schema=0 Result: 61 passed, 0 failed (1 expected failure excluded from count) | build=0  | seo:audit=0 
+shells=4107 indexable=1451 sitemap=1451
+recipe_no_breadcrumb_jsonld        1300
+recipe_no_img_in_html              1300
+recipe_under_4_ingredients         86
+recipe_under_4_steps               8
+T10 | lint=1 ? 45 problems (1 error, 44 warnings) | typecheck=2 19 errors | test:schema=0 Result: 61 passed, 0 failed (1 expected failure excluded from count) | build=1  | seo:audit=0 
+shells=4107 indexable=1451 sitemap=1451
+recipe_no_img_in_html              8
+recipe_under_4_ingredients         86
+recipe_under_4_steps               8
+T10 | build resumed after transient file lock: build=0
+T11 | lint=1 ? 45 problems (1 error, 44 warnings) | typecheck=2 19 errors | test:schema=0 Result: 61 passed, 0 failed (1 expected failure excluded from count) | build=0  | seo:audit=0 
+shells=4107 indexable=1451 sitemap=1451
+recipe_no_img_in_html              8
+recipe_under_4_ingredients         86
+recipe_under_4_steps               8

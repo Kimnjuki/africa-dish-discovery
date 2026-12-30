@@ -1,0 +1,37 @@
+[
+  {
+    "localName": "Banana_fritters.jpg",
+    "ok": true,
+    "bytes": 140197,
+    "kind": "jpeg",
+    "title": "Banana fritters.jpg"
+  },
+  {
+    "localName": "Banana_Fritters_plate.jpg",
+    "ok": true,
+    "bytes": 328404,
+    "kind": "jpeg",
+    "title": "Banana Fritters.jpg"
+  },
+  {
+    "localName": "Sauce_pistache.jpg",
+    "ok": true,
+    "bytes": 1119316,
+    "kind": "jpeg",
+    "title": "Sauce pistache au poulet.jpg"
+  },
+  {
+    "localName": "Foutou_pistache.jpg",
+    "ok": true,
+    "bytes": 486008,
+    "kind": "jpeg",
+    "title": "Plat de foutou avec sauce pistache.jpg"
+  },
+  {
+    "localName": "Spinach_coconut_soup.jpg",
+    "ok": true,
+    "bytes": 379637,
+    "kind": "jpeg",
+    "title": "Spinach and coconut soup at Morgan Arms, Bow, London.jpg"
+  }
+]

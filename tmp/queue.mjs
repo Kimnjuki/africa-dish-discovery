@@ -1,0 +1,11 @@
+﻿import { readFileSync, writeFileSync } from "node:fs";
+for (const line of readFileSync(".env", "utf8").split(/\r?\n/)) { const i = line.indexOf("="); if (i > 0 && !line.startsWith("#")) process.env[line.slice(0, i).trim()] ??= line.slice(i + 1).trim().replace(/^"|"$/g, ""); }
+const u = process.env.SUPABASE_URL || process.env.VITE_SUPABASE_URL, k = process.env.SUPABASE_SECRET_KEY || process.env.SUPABASE_SERVICE_ROLE_KEY, h = { apikey: k, Authorization: `Bearer ${k}` };
+const all = async (p) => { const o = []; for (let f = 0; ; f += 1000) { const r = await fetch(`${u}/rest/v1/${p}&offset=${f}&limit=1000`, { headers: h }); const j = await r.json(); if (!r.ok) throw new Error(JSON.stringify(j)); o.push(...j); if (j.length < 1000) return o; } };
+const Q = await all("recipe_ingredient_parse_queue?select=*&order=id"), RI = await all("recipe_ingredients?select=*&order=id"); writeFileSync("tmp/parse-queue.json", JSON.stringify(Q)); writeFileSync("tmp/recipe-ingredients.json", JSON.stringify(RI));
+console.log("queue", Q.length, "links", RI.length, "\n", JSON.stringify(Q[0]), "\n", JSON.stringify(RI[0]));
+const R = JSON.parse(readFileSync("tmp/recipes-full.json", "utf8")).filter((r) => !r.noindex), id = new Map(R.map((r) => [r.id, r])); const q = {}; for (const x of Q) if (id.has(x.recipe_id)) (q[id.get(x.recipe_id).slug] ??= []).push(x);
+console.log("searchable recipes with queued lines", Object.keys(q).length, "status", Object.entries(Q.reduce((a, x) => ((a[x.status ?? x.resolution_status] = (a[x.status ?? x.resolution_status] || 0) + 1), a), {})));
+const t = (i) => (typeof i === "string" ? i : i.display || i.text || i.item || i.name || "");
+for (const s of ["crab-sayadeya", "koshari", "sigá-guinea-bissau", "dikgobe-botswana-bean-corn", "chiponde-malawi", "cachupa", "stuffed-pigeon-hamam-mahshi", "dalo-togo", "chapman-nigeria", "liboke-ya-malangwa-republic-of-the-congo", "kisser-chad", "poyo-sierra-leone"]) console.log("\n" + s, "| NOW:", R.find((r) => r.slug === s).ingredients.map(t).join("; "), "| QUEUE:", (q[s] || []).map((x) => x.raw_text ?? JSON.stringify(x)).join("; "));
+const ms = JSON.parse(readFileSync("tmp/missing-ing.json", "utf8")); console.log("\nof the 222 flagged, with queued lines:", ms.filter(([s]) => q[s]).length); console.log("flagged without queue:", ms.filter(([s]) => !q[s]).map(([s]) => s).join(" "));

@@ -1,0 +1,2177 @@
+{
+  "input": 116,
+  "soft": 307,
+  "hard": 12,
+  "aliasPairs": 26,
+  "softEntries": [
+    [
+      "/dish/arajira-niger",
+      "/country/niger"
+    ],
+    [
+      "/dish/araz-bil-khodra-mauritania",
+      "/country/mauritania"
+    ],
+    [
+      "/dish/ataya-mali",
+      "/country/mali"
+    ],
+    [
+      "/dish/ataya-senegal",
+      "/country/senegal"
+    ],
+    [
+      "/dish/banana-sao-tome-and-principe",
+      "/country/sao-tome-and-principe"
+    ],
+    [
+      "/dish/banana-wine-central-african-republic",
+      "/country/central-african-republic"
+    ],
+    [
+      "/dish/banfora-burkina-faso",
+      "/country/burkina-faso"
+    ],
+    [
+      "/dish/baobab-juice-mauritania",
+      "/country/mauritania"
+    ],
+    [
+      "/dish/ben-saalga-burkina-faso",
+      "/country/burkina-faso"
+    ],
+    [
+      "/dish/bengfalle-burkina-faso",
+      "/country/burkina-faso"
+    ],
+    [
+      "/dish/bili-bili-cameroon",
+      "/country/cameroon"
+    ],
+    [
+      "/dish/bili-bili-central-african-republic",
+      "/country/central-african-republic"
+    ],
+    [
+      "/dish/bissap-gabon",
+      "/recipe/bissap-senegal"
+    ],
+    [
+      "/dish/bissap-mali",
+      "/recipe/bissap-senegal"
+    ],
+    [
+      "/dish/bissap-mauritania",
+      "/recipe/bissap-senegal"
+    ],
+    [
+      "/dish/bissap-niger",
+      "/recipe/bissap-senegal"
+    ],
+    [
+      "/dish/bitoke-democratic-republic-of-the-congo",
+      "/country/democratic-republic-of-the-congo"
+    ],
+    [
+      "/dish/bouillie-de-mais-guinée-guinea",
+      "/recipe/bouillie-de-mais-guinee-guinea"
+    ],
+    [
+      "/dish/brochettes-cameroon",
+      "/country/cameroon"
+    ],
+    [
+      "/dish/cacharamba-sao-tome-and-principe",
+      "/country/sao-tome-and-principe"
+    ],
+    [
+      "/dish/camel-with-dates-mauritania",
+      "/country/mauritania"
+    ],
+    [
+      "/dish/couscous-mauritania",
+      "/recipe/couscous-morocco"
+    ],
+    [
+      "/dish/degue-burkina-faso",
+      "/country/burkina-faso"
+    ],
+    [
+      "/dish/ditakh-senegal",
+      "/country/senegal"
+    ],
+    [
+      "/dish/djablani-mali",
+      "/country/mali"
+    ],
+    [
+      "/dish/djerma-niger",
+      "/recipe/djerma-peanut-soup-niger"
+    ],
+    [
+      "/dish/dodo-niger",
+      "/country/niger"
+    ],
+    [
+      "/dish/fataya-senegal",
+      "/country/senegal"
+    ],
+    [
+      "/dish/firire-senegal",
+      "/country/senegal"
+    ],
+    [
+      "/dish/fish-in-leaves-equatorial-guinea",
+      "/country/equatorial-guinea"
+    ],
+    [
+      "/dish/ful-medames-sudan",
+      "/recipe/ful-medames"
+    ],
+    [
+      "/dish/gala-chad",
+      "/country/chad"
+    ],
+    [
+      "/dish/gapalo-burkina-faso",
+      "/country/burkina-faso"
+    ],
+    [
+      "/dish/gingembre-senegal",
+      "/country/senegal"
+    ],
+    [
+      "/dish/ginger-beer-central-african-republic",
+      "/country/central-african-republic"
+    ],
+    [
+      "/dish/ginger-drink-equatorial-guinea",
+      "/country/equatorial-guinea"
+    ],
+    [
+      "/dish/ginger-juice-cameroon",
+      "/country/cameroon"
+    ],
+    [
+      "/dish/gonre-burkina-faso",
+      "/country/burkina-faso"
+    ],
+    [
+      "/dish/gravana-rum-sao-tome-and-principe",
+      "/country/sao-tome-and-principe"
+    ],
+    [
+      "/dish/grilled-capitaine-central-african-republic",
+      "/country/central-african-republic"
+    ],
+    [
+      "/dish/grilled-fish-mauritania",
+      "/country/mauritania"
+    ],
+    [
+      "/dish/ishink-niger",
+      "/country/niger"
+    ],
+    [
+      "/dish/jabana-coffee-sudan",
+      "/country/sudan"
+    ],
+    [
+      "/dish/jus-de-weda-burkina-faso",
+      "/country/burkina-faso"
+    ],
+    [
+      "/dish/kanyanga-democratic-republic-of-the-congo",
+      "/country/democratic-republic-of-the-congo"
+    ],
+    [
+      "/dish/karkanji-central-african-republic",
+      "/recipe/bissap-senegal"
+    ],
+    [
+      "/dish/karkanji-republic-of-the-congo",
+      "/recipe/bissap-senegal"
+    ],
+    [
+      "/dish/koko-central-african-republic",
+      "/country/central-african-republic"
+    ],
+    [
+      "/dish/kossam-cameroon",
+      "/country/cameroon"
+    ],
+    [
+      "/dish/kunafa-sudan",
+      "/country/sudan"
+    ],
+    [
+      "/dish/kunu-niger",
+      "/recipe/kunu-aya-nigeria"
+    ],
+    [
+      "/dish/kwanga-central-african-republic",
+      "/recipe/kwanga-drc"
+    ],
+    [
+      "/dish/laakh-mali",
+      "/recipe/lakh-mauritania"
+    ],
+    [
+      "/dish/laban-niger",
+      "/country/niger"
+    ],
+    [
+      "/dish/lemoun-hari-niger",
+      "/country/niger"
+    ],
+    [
+      "/dish/makara-central-african-republic",
+      "/country/central-african-republic"
+    ],
+    [
+      "/dish/malamba-equatorial-guinea",
+      "/country/equatorial-guinea"
+    ],
+    [
+      "/dish/manioc-gabon",
+      "/country/gabon"
+    ],
+    [
+      "/dish/marrara-chad",
+      "/country/chad"
+    ],
+    [
+      "/dish/mbinga-equatorial-guinea",
+      "/country/equatorial-guinea"
+    ],
+    [
+      "/dish/mhancha-morocco",
+      "/country/morocco"
+    ],
+    [
+      "/dish/mint-tea-mauritania",
+      "/recipe/moroccan-mint-tea"
+    ],
+    [
+      "/dish/miondo-cameroon",
+      "/country/cameroon"
+    ],
+    [
+      "/dish/mullah-ahmar-sudan",
+      "/recipe/mullah-roab-sudan"
+    ],
+    [
+      "/dish/nasha-sudan",
+      "/country/sudan"
+    ],
+    [
+      "/dish/ngalakh-senegal",
+      "/country/senegal"
+    ],
+    [
+      "/dish/ngbako-central-african-republic",
+      "/country/central-african-republic"
+    ],
+    [
+      "/dish/ngoundja-central-african-republic",
+      "/country/central-african-republic"
+    ],
+    [
+      "/dish/odika-chicken-gabon",
+      "/recipe/nyembwe-chicken-gabon"
+    ],
+    [
+      "/dish/odontol-cameroon",
+      "/country/cameroon"
+    ],
+    [
+      "/dish/osang-tea-equatorial-guinea",
+      "/country/equatorial-guinea"
+    ],
+    [
+      "/dish/palm-wine-cameroon",
+      "/recipe/palm-wine-central-africa"
+    ],
+    [
+      "/dish/palm-wine-central-african-republic",
+      "/recipe/palm-wine-central-africa"
+    ],
+    [
+      "/dish/palm-wine-gabon",
+      "/recipe/palm-wine-central-africa"
+    ],
+    [
+      "/dish/palm-wine-republic-of-the-congo",
+      "/recipe/palm-wine-central-africa"
+    ],
+    [
+      "/dish/palm-wine-sao-tome-and-principe",
+      "/recipe/palm-wine-central-africa"
+    ],
+    [
+      "/dish/pastels-senegal",
+      "/country/senegal"
+    ],
+    [
+      "/dish/peanut-stew-equatorial-guinea",
+      "/recipe/groundnut-soup-nigeria"
+    ],
+    [
+      "/dish/plantain-gabon",
+      "/country/gabon"
+    ],
+    [
+      "/dish/poisson-a-l-etouffee-gabon",
+      "/recipe/poisson-sale-aux-bananes-gabon"
+    ],
+    [
+      "/dish/ponche-sao-tome-and-principe",
+      "/country/sao-tome-and-principe"
+    ],
+    [
+      "/dish/riz-au-gras-mali",
+      "/country/mali"
+    ],
+    [
+      "/dish/samak-mutabal-mauritania",
+      "/country/mauritania"
+    ],
+    [
+      "/dish/sanga-cameroon",
+      "/country/cameroon"
+    ],
+    [
+      "/dish/sauce-d-arachide-central-african-republic",
+      "/recipe/groundnut-soup-nigeria"
+    ],
+    [
+      "/dish/shieria-sudan",
+      "/country/sudan"
+    ],
+    [
+      "/dish/smoked-fish-republic-of-the-congo",
+      "/country/republic-of-the-congo"
+    ],
+    [
+      "/dish/spaghetti-au-soumbala-burkina-faso",
+      "/country/burkina-faso"
+    ],
+    [
+      "/dish/tabaldi-sudan",
+      "/country/sudan"
+    ],
+    [
+      "/dish/tamarind-juice-mali",
+      "/country/mali"
+    ],
+    [
+      "/dish/tamiya-sudan",
+      "/recipe/taameya"
+    ],
+    [
+      "/dish/tangawisi-democratic-republic-of-the-congo",
+      "/country/democratic-republic-of-the-congo"
+    ],
+    [
+      "/dish/tattabara-niger",
+      "/country/niger"
+    ],
+    [
+      "/dish/tea-chad",
+      "/country/chad"
+    ],
+    [
+      "/dish/tea-republic-of-the-congo",
+      "/country/republic-of-the-congo"
+    ],
+    [
+      "/dish/tedo-burkina-faso",
+      "/country/burkina-faso"
+    ],
+    [
+      "/dish/to-mali",
+      "/recipe/to-okra-sauce-mali"
+    ],
+    [
+      "/dish/tope-equatorial-guinea",
+      "/country/equatorial-guinea"
+    ],
+    [
+      "/dish/trida-handmade-pasta-with-chicken-algeria",
+      "/country/algeria"
+    ],
+    [
+      "/dish/tuwo-shinkafa-niger",
+      "/recipe/tuwo-shinkafa-miyan-taushe-nigeria"
+    ],
+    [
+      "/dish/wesla-burkina-faso",
+      "/country/burkina-faso"
+    ],
+    [
+      "/dish/yamaccu-burkina-faso",
+      "/country/burkina-faso"
+    ],
+    [
+      "/dish/zabi-burkina-faso",
+      "/country/burkina-faso"
+    ],
+    [
+      "/recipe/arajira-niger",
+      "/country/niger"
+    ],
+    [
+      "/recipe/araz-bil-khodra-mauritania",
+      "/country/mauritania"
+    ],
+    [
+      "/recipe/ataya-mali",
+      "/country/mali"
+    ],
+    [
+      "/recipe/ataya-senegal",
+      "/country/senegal"
+    ],
+    [
+      "/recipe/banana-sao-tome-and-principe",
+      "/country/sao-tome-and-principe"
+    ],
+    [
+      "/recipe/banana-wine-central-african-republic",
+      "/country/central-african-republic"
+    ],
+    [
+      "/recipe/banfora-burkina-faso",
+      "/country/burkina-faso"
+    ],
+    [
+      "/recipe/baobab-juice-mauritania",
+      "/country/mauritania"
+    ],
+    [
+      "/recipe/ben-saalga-burkina-faso",
+      "/country/burkina-faso"
+    ],
+    [
+      "/recipe/bengfalle-burkina-faso",
+      "/country/burkina-faso"
+    ],
+    [
+      "/recipe/bili-bili-cameroon",
+      "/country/cameroon"
+    ],
+    [
+      "/recipe/bili-bili-central-african-republic",
+      "/country/central-african-republic"
+    ],
+    [
+      "/recipe/bissap-gabon",
+      "/recipe/bissap-senegal"
+    ],
+    [
+      "/recipe/bissap-mali",
+      "/recipe/bissap-senegal"
+    ],
+    [
+      "/recipe/bissap-mauritania",
+      "/recipe/bissap-senegal"
+    ],
+    [
+      "/recipe/bissap-niger",
+      "/recipe/bissap-senegal"
+    ],
+    [
+      "/recipe/bitoke-democratic-republic-of-the-congo",
+      "/country/democratic-republic-of-the-congo"
+    ],
+    [
+      "/recipe/brochettes-cameroon",
+      "/country/cameroon"
+    ],
+    [
+      "/recipe/cacharamba-sao-tome-and-principe",
+      "/country/sao-tome-and-principe"
+    ],
+    [
+      "/recipe/camel-with-dates-mauritania",
+      "/country/mauritania"
+    ],
+    [
+      "/recipe/couscous-mauritania",
+      "/recipe/couscous-morocco"
+    ],
+    [
+      "/recipe/degue-burkina-faso",
+      "/country/burkina-faso"
+    ],
+    [
+      "/recipe/ditakh-senegal",
+      "/country/senegal"
+    ],
+    [
+      "/recipe/djablani-mali",
+      "/country/mali"
+    ],
+    [
+      "/recipe/djerma-niger",
+      "/recipe/djerma-peanut-soup-niger"
+    ],
+    [
+      "/recipe/dodo-niger",
+      "/country/niger"
+    ],
+    [
+      "/recipe/fataya-senegal",
+      "/country/senegal"
+    ],
+    [
+      "/recipe/firire-senegal",
+      "/country/senegal"
+    ],
+    [
+      "/recipe/fish-in-leaves-equatorial-guinea",
+      "/country/equatorial-guinea"
+    ],
+    [
+      "/recipe/ful-medames-sudan",
+      "/recipe/ful-medames"
+    ],
+    [
+      "/recipe/gala-chad",
+      "/country/chad"
+    ],
+    [
+      "/recipe/gapalo-burkina-faso",
+      "/country/burkina-faso"
+    ],
+    [
+      "/recipe/gingembre-senegal",
+      "/country/senegal"
+    ],
+    [
+      "/recipe/ginger-beer-central-african-republic",
+      "/country/central-african-republic"
+    ],
+    [
+      "/recipe/ginger-drink-equatorial-guinea",
+      "/country/equatorial-guinea"
+    ],
+    [
+      "/recipe/ginger-juice-cameroon",
+      "/country/cameroon"
+    ],
+    [
+      "/recipe/gonre-burkina-faso",
+      "/country/burkina-faso"
+    ],
+    [
+      "/recipe/gravana-rum-sao-tome-and-principe",
+      "/country/sao-tome-and-principe"
+    ],
+    [
+      "/recipe/grilled-capitaine-central-african-republic",
+      "/country/central-african-republic"
+    ],
+    [
+      "/recipe/grilled-fish-mauritania",
+      "/country/mauritania"
+    ],
+    [
+      "/recipe/ishink-niger",
+      "/country/niger"
+    ],
+    [
+      "/recipe/jabana-coffee-sudan",
+      "/country/sudan"
+    ],
+    [
+      "/recipe/jus-de-weda-burkina-faso",
+      "/country/burkina-faso"
+    ],
+    [
+      "/recipe/kanyanga-democratic-republic-of-the-congo",
+      "/country/democratic-republic-of-the-congo"
+    ],
+    [
+      "/recipe/karkanji-central-african-republic",
+      "/recipe/bissap-senegal"
+    ],
+    [
+      "/recipe/karkanji-republic-of-the-congo",
+      "/recipe/bissap-senegal"
+    ],
+    [
+      "/recipe/koko-central-african-republic",
+      "/country/central-african-republic"
+    ],
+    [
+      "/recipe/kossam-cameroon",
+      "/country/cameroon"
+    ],
+    [
+      "/recipe/kunafa-sudan",
+      "/country/sudan"
+    ],
+    [
+      "/recipe/kunu-niger",
+      "/recipe/kunu-aya-nigeria"
+    ],
+    [
+      "/recipe/kwanga-central-african-republic",
+      "/recipe/kwanga-drc"
+    ],
+    [
+      "/recipe/laakh-mali",
+      "/recipe/lakh-mauritania"
+    ],
+    [
+      "/recipe/laban-niger",
+      "/country/niger"
+    ],
+    [
+      "/recipe/lemoun-hari-niger",
+      "/country/niger"
+    ],
+    [
+      "/recipe/makara-central-african-republic",
+      "/country/central-african-republic"
+    ],
+    [
+      "/recipe/malamba-equatorial-guinea",
+      "/country/equatorial-guinea"
+    ],
+    [
+      "/recipe/manioc-gabon",
+      "/country/gabon"
+    ],
+    [
+      "/recipe/marrara-chad",
+      "/country/chad"
+    ],
+    [
+      "/recipe/mbinga-equatorial-guinea",
+      "/country/equatorial-guinea"
+    ],
+    [
+      "/recipe/mhancha-morocco",
+      "/country/morocco"
+    ],
+    [
+      "/recipe/mint-tea-mauritania",
+      "/recipe/moroccan-mint-tea"
+    ],
+    [
+      "/recipe/miondo-cameroon",
+      "/country/cameroon"
+    ],
+    [
+      "/recipe/mullah-ahmar-sudan",
+      "/recipe/mullah-roab-sudan"
+    ],
+    [
+      "/recipe/nasha-sudan",
+      "/country/sudan"
+    ],
+    [
+      "/recipe/ngalakh-senegal",
+      "/country/senegal"
+    ],
+    [
+      "/recipe/ngbako-central-african-republic",
+      "/country/central-african-republic"
+    ],
+    [
+      "/recipe/ngoundja-central-african-republic",
+      "/country/central-african-republic"
+    ],
+    [
+      "/recipe/odika-chicken-gabon",
+      "/recipe/nyembwe-chicken-gabon"
+    ],
+    [
+      "/recipe/odontol-cameroon",
+      "/country/cameroon"
+    ],
+    [
+      "/recipe/osang-tea-equatorial-guinea",
+      "/country/equatorial-guinea"
+    ],
+    [
+      "/recipe/palm-wine-cameroon",
+      "/recipe/palm-wine-central-africa"
+    ],
+    [
+      "/recipe/palm-wine-central-african-republic",
+      "/recipe/palm-wine-central-africa"
+    ],
+    [
+      "/recipe/palm-wine-gabon",
+      "/recipe/palm-wine-central-africa"
+    ],
+    [
+      "/recipe/palm-wine-republic-of-the-congo",
+      "/recipe/palm-wine-central-africa"
+    ],
+    [
+      "/recipe/palm-wine-sao-tome-and-principe",
+      "/recipe/palm-wine-central-africa"
+    ],
+    [
+      "/recipe/pastels-senegal",
+      "/country/senegal"
+    ],
+    [
+      "/recipe/peanut-stew-equatorial-guinea",
+      "/recipe/groundnut-soup-nigeria"
+    ],
+    [
+      "/recipe/plantain-gabon",
+      "/country/gabon"
+    ],
+    [
+      "/recipe/poisson-a-l-etouffee-gabon",
+      "/recipe/poisson-sale-aux-bananes-gabon"
+    ],
+    [
+      "/recipe/ponche-sao-tome-and-principe",
+      "/country/sao-tome-and-principe"
+    ],
+    [
+      "/recipe/riz-au-gras-mali",
+      "/country/mali"
+    ],
+    [
+      "/recipe/samak-mutabal-mauritania",
+      "/country/mauritania"
+    ],
+    [
+      "/recipe/sanga-cameroon",
+      "/country/cameroon"
+    ],
+    [
+      "/recipe/sauce-d-arachide-central-african-republic",
+      "/recipe/groundnut-soup-nigeria"
+    ],
+    [
+      "/recipe/shieria-sudan",
+      "/country/sudan"
+    ],
+    [
+      "/recipe/smoked-fish-republic-of-the-congo",
+      "/country/republic-of-the-congo"
+    ],
+    [
+      "/recipe/spaghetti-au-soumbala-burkina-faso",
+      "/country/burkina-faso"
+    ],
+    [
+      "/recipe/tabaldi-sudan",
+      "/country/sudan"
+    ],
+    [
+      "/recipe/tamarind-juice-mali",
+      "/country/mali"
+    ],
+    [
+      "/recipe/tamiya-sudan",
+      "/recipe/taameya"
+    ],
+    [
+      "/recipe/tangawisi-democratic-republic-of-the-congo",
+      "/country/democratic-republic-of-the-congo"
+    ],
+    [
+      "/recipe/tattabara-niger",
+      "/country/niger"
+    ],
+    [
+      "/recipe/tea-chad",
+      "/country/chad"
+    ],
+    [
+      "/recipe/tea-republic-of-the-congo",
+      "/country/republic-of-the-congo"
+    ],
+    [
+      "/recipe/tedo-burkina-faso",
+      "/country/burkina-faso"
+    ],
+    [
+      "/recipe/to-mali",
+      "/recipe/to-okra-sauce-mali"
+    ],
+    [
+      "/recipe/tope-equatorial-guinea",
+      "/country/equatorial-guinea"
+    ],
+    [
+      "/recipe/trida-handmade-pasta-with-chicken-algeria",
+      "/country/algeria"
+    ],
+    [
+      "/recipe/tuwo-shinkafa-niger",
+      "/recipe/tuwo-shinkafa-miyan-taushe-nigeria"
+    ],
+    [
+      "/recipe/wesla-burkina-faso",
+      "/country/burkina-faso"
+    ],
+    [
+      "/recipe/yamaccu-burkina-faso",
+      "/country/burkina-faso"
+    ],
+    [
+      "/recipe/zabi-burkina-faso",
+      "/country/burkina-faso"
+    ],
+    [
+      "/story/arajira-niger",
+      "/country/niger"
+    ],
+    [
+      "/story/araz-bil-khodra-mauritania",
+      "/country/mauritania"
+    ],
+    [
+      "/story/ataya-mali",
+      "/country/mali"
+    ],
+    [
+      "/story/ataya-senegal",
+      "/country/senegal"
+    ],
+    [
+      "/story/banana-sao-tome-and-principe",
+      "/country/sao-tome-and-principe"
+    ],
+    [
+      "/story/banana-wine-central-african-republic",
+      "/country/central-african-republic"
+    ],
+    [
+      "/story/banfora-burkina-faso",
+      "/country/burkina-faso"
+    ],
+    [
+      "/story/baobab-juice-mauritania",
+      "/country/mauritania"
+    ],
+    [
+      "/story/ben-saalga-burkina-faso",
+      "/country/burkina-faso"
+    ],
+    [
+      "/story/bengfalle-burkina-faso",
+      "/country/burkina-faso"
+    ],
+    [
+      "/story/bili-bili-cameroon",
+      "/country/cameroon"
+    ],
+    [
+      "/story/bili-bili-central-african-republic",
+      "/country/central-african-republic"
+    ],
+    [
+      "/story/bissap-gabon",
+      "/recipe/bissap-senegal"
+    ],
+    [
+      "/story/bissap-mali",
+      "/recipe/bissap-senegal"
+    ],
+    [
+      "/story/bissap-mauritania",
+      "/recipe/bissap-senegal"
+    ],
+    [
+      "/story/bissap-niger",
+      "/recipe/bissap-senegal"
+    ],
+    [
+      "/story/bitoke-democratic-republic-of-the-congo",
+      "/country/democratic-republic-of-the-congo"
+    ],
+    [
+      "/story/brochettes-cameroon",
+      "/country/cameroon"
+    ],
+    [
+      "/story/cacharamba-sao-tome-and-principe",
+      "/country/sao-tome-and-principe"
+    ],
+    [
+      "/story/camel-with-dates-mauritania",
+      "/country/mauritania"
+    ],
+    [
+      "/story/couscous-mauritania",
+      "/recipe/couscous-morocco"
+    ],
+    [
+      "/story/degue-burkina-faso",
+      "/country/burkina-faso"
+    ],
+    [
+      "/story/ditakh-senegal",
+      "/country/senegal"
+    ],
+    [
+      "/story/djablani-mali",
+      "/country/mali"
+    ],
+    [
+      "/story/djerma-niger",
+      "/recipe/djerma-peanut-soup-niger"
+    ],
+    [
+      "/story/dodo-niger",
+      "/country/niger"
+    ],
+    [
+      "/story/fataya-senegal",
+      "/country/senegal"
+    ],
+    [
+      "/story/firire-senegal",
+      "/country/senegal"
+    ],
+    [
+      "/story/fish-in-leaves-equatorial-guinea",
+      "/country/equatorial-guinea"
+    ],
+    [
+      "/story/ful-medames-sudan",
+      "/recipe/ful-medames"
+    ],
+    [
+      "/story/gala-chad",
+      "/country/chad"
+    ],
+    [
+      "/story/gapalo-burkina-faso",
+      "/country/burkina-faso"
+    ],
+    [
+      "/story/gingembre-senegal",
+      "/country/senegal"
+    ],
+    [
+      "/story/ginger-beer-central-african-republic",
+      "/country/central-african-republic"
+    ],
+    [
+      "/story/ginger-drink-equatorial-guinea",
+      "/country/equatorial-guinea"
+    ],
+    [
+      "/story/ginger-juice-cameroon",
+      "/country/cameroon"
+    ],
+    [
+      "/story/gonre-burkina-faso",
+      "/country/burkina-faso"
+    ],
+    [
+      "/story/gravana-rum-sao-tome-and-principe",
+      "/country/sao-tome-and-principe"
+    ],
+    [
+      "/story/grilled-capitaine-central-african-republic",
+      "/country/central-african-republic"
+    ],
+    [
+      "/story/grilled-fish-mauritania",
+      "/country/mauritania"
+    ],
+    [
+      "/story/ishink-niger",
+      "/country/niger"
+    ],
+    [
+      "/story/jabana-coffee-sudan",
+      "/country/sudan"
+    ],
+    [
+      "/story/jus-de-weda-burkina-faso",
+      "/country/burkina-faso"
+    ],
+    [
+      "/story/kanyanga-democratic-republic-of-the-congo",
+      "/country/democratic-republic-of-the-congo"
+    ],
+    [
+      "/story/karkanji-central-african-republic",
+      "/recipe/bissap-senegal"
+    ],
+    [
+      "/story/karkanji-republic-of-the-congo",
+      "/recipe/bissap-senegal"
+    ],
+    [
+      "/story/koko-central-african-republic",
+      "/country/central-african-republic"
+    ],
+    [
+      "/story/kossam-cameroon",
+      "/country/cameroon"
+    ],
+    [
+      "/story/kunafa-sudan",
+      "/country/sudan"
+    ],
+    [
+      "/story/kunu-niger",
+      "/recipe/kunu-aya-nigeria"
+    ],
+    [
+      "/story/kwanga-central-african-republic",
+      "/recipe/kwanga-drc"
+    ],
+    [
+      "/story/laakh-mali",
+      "/recipe/lakh-mauritania"
+    ],
+    [
+      "/story/laban-niger",
+      "/country/niger"
+    ],
+    [
+      "/story/lemoun-hari-niger",
+      "/country/niger"
+    ],
+    [
+      "/story/makara-central-african-republic",
+      "/country/central-african-republic"
+    ],
+    [
+      "/story/malamba-equatorial-guinea",
+      "/country/equatorial-guinea"
+    ],
+    [
+      "/story/manioc-gabon",
+      "/country/gabon"
+    ],
+    [
+      "/story/marrara-chad",
+      "/country/chad"
+    ],
+    [
+      "/story/mbinga-equatorial-guinea",
+      "/country/equatorial-guinea"
+    ],
+    [
+      "/story/mhancha-morocco",
+      "/country/morocco"
+    ],
+    [
+      "/story/mint-tea-mauritania",
+      "/recipe/moroccan-mint-tea"
+    ],
+    [
+      "/story/miondo-cameroon",
+      "/country/cameroon"
+    ],
+    [
+      "/story/mullah-ahmar-sudan",
+      "/recipe/mullah-roab-sudan"
+    ],
+    [
+      "/story/nasha-sudan",
+      "/country/sudan"
+    ],
+    [
+      "/story/ngalakh-senegal",
+      "/country/senegal"
+    ],
+    [
+      "/story/ngbako-central-african-republic",
+      "/country/central-african-republic"
+    ],
+    [
+      "/story/ngoundja-central-african-republic",
+      "/country/central-african-republic"
+    ],
+    [
+      "/story/odika-chicken-gabon",
+      "/recipe/nyembwe-chicken-gabon"
+    ],
+    [
+      "/story/odontol-cameroon",
+      "/country/cameroon"
+    ],
+    [
+      "/story/osang-tea-equatorial-guinea",
+      "/country/equatorial-guinea"
+    ],
+    [
+      "/story/palm-wine-cameroon",
+      "/recipe/palm-wine-central-africa"
+    ],
+    [
+      "/story/palm-wine-central-african-republic",
+      "/recipe/palm-wine-central-africa"
+    ],
+    [
+      "/story/palm-wine-gabon",
+      "/recipe/palm-wine-central-africa"
+    ],
+    [
+      "/story/palm-wine-republic-of-the-congo",
+      "/recipe/palm-wine-central-africa"
+    ],
+    [
+      "/story/palm-wine-sao-tome-and-principe",
+      "/recipe/palm-wine-central-africa"
+    ],
+    [
+      "/story/pastels-senegal",
+      "/country/senegal"
+    ],
+    [
+      "/story/peanut-stew-equatorial-guinea",
+      "/recipe/groundnut-soup-nigeria"
+    ],
+    [
+      "/story/plantain-gabon",
+      "/country/gabon"
+    ],
+    [
+      "/story/poisson-a-l-etouffee-gabon",
+      "/recipe/poisson-sale-aux-bananes-gabon"
+    ],
+    [
+      "/story/ponche-sao-tome-and-principe",
+      "/country/sao-tome-and-principe"
+    ],
+    [
+      "/story/riz-au-gras-mali",
+      "/country/mali"
+    ],
+    [
+      "/story/samak-mutabal-mauritania",
+      "/country/mauritania"
+    ],
+    [
+      "/story/sanga-cameroon",
+      "/country/cameroon"
+    ],
+    [
+      "/story/sauce-d-arachide-central-african-republic",
+      "/recipe/groundnut-soup-nigeria"
+    ],
+    [
+      "/story/shieria-sudan",
+      "/country/sudan"
+    ],
+    [
+      "/story/smoked-fish-republic-of-the-congo",
+      "/country/republic-of-the-congo"
+    ],
+    [
+      "/story/spaghetti-au-soumbala-burkina-faso",
+      "/country/burkina-faso"
+    ],
+    [
+      "/story/tabaldi-sudan",
+      "/country/sudan"
+    ],
+    [
+      "/story/tamarind-juice-mali",
+      "/country/mali"
+    ],
+    [
+      "/story/tamiya-sudan",
+      "/recipe/taameya"
+    ],
+    [
+      "/story/tangawisi-democratic-republic-of-the-congo",
+      "/country/democratic-republic-of-the-congo"
+    ],
+    [
+      "/story/tattabara-niger",
+      "/country/niger"
+    ],
+    [
+      "/story/tea-chad",
+      "/country/chad"
+    ],
+    [
+      "/story/tea-republic-of-the-congo",
+      "/country/republic-of-the-congo"
+    ],
+    [
+      "/story/tedo-burkina-faso",
+      "/country/burkina-faso"
+    ],
+    [
+      "/story/to-mali",
+      "/recipe/to-okra-sauce-mali"
+    ],
+    [
+      "/story/tope-equatorial-guinea",
+      "/country/equatorial-guinea"
+    ],
+    [
+      "/story/trida-handmade-pasta-with-chicken-algeria",
+      "/country/algeria"
+    ],
+    [
+      "/story/tuwo-shinkafa-niger",
+      "/recipe/tuwo-shinkafa-miyan-taushe-nigeria"
+    ],
+    [
+      "/story/wesla-burkina-faso",
+      "/country/burkina-faso"
+    ],
+    [
+      "/story/yamaccu-burkina-faso",
+      "/country/burkina-faso"
+    ],
+    [
+      "/story/zabi-burkina-faso",
+      "/country/burkina-faso"
+    ]
+  ],
+  "hardEntries": [
+    "/dish/am",
+    "/dish/bil",
+    "/dish/caribbean-beef-soup-soup",
+    "/dish/guacamole",
+    "/dish/halloumi-fries-with-harissa-mayo-cy",
+    "/dish/larb-thailand",
+    "/dish/quick-pea-soup-soup",
+    "/recipe/bean-soup-with-mushrooms-soup",
+    "/recipe/garlic-butter-grilled-scallops",
+    "/recipe/montana-stew-soup",
+    "/recipe/thai-iced-tea",
+    "/story/baklava-tr"
+  ],
+  "aliasPairsList": [
+    [
+      "bissap-mali",
+      "bissap-senegal"
+    ],
+    [
+      "bissap-gabon",
+      "bissap-senegal"
+    ],
+    [
+      "kwanga-central-african-republic",
+      "kwanga-drc"
+    ],
+    [
+      "karkanji-central-african-republic",
+      "bissap-senegal"
+    ],
+    [
+      "bissap-mauritania",
+      "bissap-senegal"
+    ],
+    [
+      "mullah-ahmar-sudan",
+      "mullah-roab-sudan"
+    ],
+    [
+      "sauce-d-arachide-central-african-republic",
+      "groundnut-soup-nigeria"
+    ],
+    [
+      "ful-medames-sudan",
+      "ful-medames"
+    ],
+    [
+      "couscous-mauritania",
+      "couscous-morocco"
+    ],
+    [
+      "kunu-niger",
+      "kunu-aya-nigeria"
+    ],
+    [
+      "djerma-niger",
+      "djerma-peanut-soup-niger"
+    ],
+    [
+      "palm-wine-central-african-republic",
+      "palm-wine-central-africa"
+    ],
+    [
+      "peanut-stew-equatorial-guinea",
+      "groundnut-soup-nigeria"
+    ],
+    [
+      "laakh-mali",
+      "lakh-mauritania"
+    ],
+    [
+      "mint-tea-mauritania",
+      "moroccan-mint-tea"
+    ],
+    [
+      "poisson-a-l-etouffee-gabon",
+      "poisson-sale-aux-bananes-gabon"
+    ],
+    [
+      "palm-wine-sao-tome-and-principe",
+      "palm-wine-central-africa"
+    ],
+    [
+      "tuwo-shinkafa-niger",
+      "tuwo-shinkafa-miyan-taushe-nigeria"
+    ],
+    [
+      "palm-wine-republic-of-the-congo",
+      "palm-wine-central-africa"
+    ],
+    [
+      "tamiya-sudan",
+      "taameya"
+    ],
+    [
+      "odika-chicken-gabon",
+      "nyembwe-chicken-gabon"
+    ],
+    [
+      "palm-wine-cameroon",
+      "palm-wine-central-africa"
+    ],
+    [
+      "palm-wine-gabon",
+      "palm-wine-central-africa"
+    ],
+    [
+      "bissap-niger",
+      "bissap-senegal"
+    ],
+    [
+      "karkanji-republic-of-the-congo",
+      "bissap-senegal"
+    ],
+    [
+      "to-mali",
+      "to-okra-sauce-mali"
+    ]
+  ],
+  "winners": [
+    "https://www.ladhaquest.com/country/algeria",
+    "https://www.ladhaquest.com/country/burkina-faso",
+    "https://www.ladhaquest.com/country/cameroon",
+    "https://www.ladhaquest.com/country/central-african-republic",
+    "https://www.ladhaquest.com/country/chad",
+    "https://www.ladhaquest.com/country/democratic-republic-of-the-congo",
+    "https://www.ladhaquest.com/country/equatorial-guinea",
+    "https://www.ladhaquest.com/country/gabon",
+    "https://www.ladhaquest.com/country/mali",
+    "https://www.ladhaquest.com/country/mauritania",
+    "https://www.ladhaquest.com/country/morocco",
+    "https://www.ladhaquest.com/country/niger",
+    "https://www.ladhaquest.com/country/republic-of-the-congo",
+    "https://www.ladhaquest.com/country/sao-tome-and-principe",
+    "https://www.ladhaquest.com/country/senegal",
+    "https://www.ladhaquest.com/country/sudan",
+    "https://www.ladhaquest.com/recipe/ataya",
+    "https://www.ladhaquest.com/recipe/bissap-senegal",
+    "https://www.ladhaquest.com/recipe/bouillie-de-mais-guinee-guinea",
+    "https://www.ladhaquest.com/recipe/couscous-morocco",
+    "https://www.ladhaquest.com/recipe/degue",
+    "https://www.ladhaquest.com/recipe/djerma-peanut-soup-niger",
+    "https://www.ladhaquest.com/recipe/fataya",
+    "https://www.ladhaquest.com/recipe/ful-medames",
+    "https://www.ladhaquest.com/recipe/ginger-juice-senegal",
+    "https://www.ladhaquest.com/recipe/groundnut-soup-nigeria",
+    "https://www.ladhaquest.com/recipe/kunu-aya-nigeria",
+    "https://www.ladhaquest.com/recipe/kwanga-drc",
+    "https://www.ladhaquest.com/recipe/lakh-mauritania",
+    "https://www.ladhaquest.com/recipe/mhancha",
+    "https://www.ladhaquest.com/recipe/miondo",
+    "https://www.ladhaquest.com/recipe/moroccan-mint-tea",
+    "https://www.ladhaquest.com/recipe/mullah-roab-sudan",
+    "https://www.ladhaquest.com/recipe/ngalakh",
+    "https://www.ladhaquest.com/recipe/nyembwe-chicken-gabon",
+    "https://www.ladhaquest.com/recipe/palm-wine-central-africa",
+    "https://www.ladhaquest.com/recipe/pastels",
+    "https://www.ladhaquest.com/recipe/poisson-sale-aux-bananes-gabon",
+    "https://www.ladhaquest.com/recipe/riz-au-gras-niger",
+    "https://www.ladhaquest.com/recipe/taameya",
+    "https://www.ladhaquest.com/recipe/to-okra-sauce-mali",
+    "https://www.ladhaquest.com/recipe/trida-algeria",
+    "https://www.ladhaquest.com/recipe/tuwo-shinkafa-miyan-taushe-nigeria"
+  ],
+  "notes": [
+    {
+      "path": "/dish/larb-thailand",
+      "action": "hard404-junk"
+    },
+    {
+      "path": "/recipe/thai-iced-tea",
+      "action": "hard404-junk"
+    },
+    {
+      "path": "/recipe/trida-handmade-pasta-with-chicken-algeria",
+      "action": "manual",
+      "to": "/recipe/trida-algeria"
+    },
+    {
+      "path": "/recipe/ginger-drink-equatorial-guinea",
+      "action": "manual",
+      "to": "/country/equatorial-guinea"
+    },
+    {
+      "path": "/recipe/garlic-butter-grilled-scallops",
+      "action": "hard404-junk"
+    },
+    {
+      "path": "/recipe/grilled-capitaine-central-african-republic",
+      "action": "manual",
+      "to": "/country/central-african-republic"
+    },
+    {
+      "path": "/recipe/odontol-cameroon",
+      "action": "manual",
+      "to": "/country/cameroon"
+    },
+    {
+      "path": "/recipe/ditakh-senegal",
+      "action": "manual",
+      "to": "/country/senegal"
+    },
+    {
+      "path": "/recipe/jollof-arancini-italy-nigeria",
+      "action": "already-mapped"
+    },
+    {
+      "path": "/recipe/banfora-burkina-faso",
+      "action": "manual",
+      "to": "/country/burkina-faso"
+    },
+    {
+      "path": "/recipe/gingembre-senegal",
+      "action": "manual",
+      "to": "/recipe/ginger-juice-senegal"
+    },
+    {
+      "path": "/recipe/tamarind-juice-mali",
+      "action": "manual",
+      "to": "/country/mali"
+    },
+    {
+      "path": "/recipe/dodo-niger",
+      "action": "manual",
+      "to": "/country/niger"
+    },
+    {
+      "path": "/recipe/montana-stew-soup",
+      "action": "hard404-junk"
+    },
+    {
+      "path": "/recipe/fish-in-leaves-equatorial-guinea",
+      "action": "manual",
+      "to": "/country/equatorial-guinea"
+    },
+    {
+      "path": "/recipe/shieria-sudan",
+      "action": "manual",
+      "to": "/country/sudan"
+    },
+    {
+      "path": "/recipe/firire-senegal",
+      "action": "manual",
+      "to": "/country/senegal"
+    },
+    {
+      "path": "/recipe/bissap-mali",
+      "action": "manual",
+      "to": "/recipe/bissap-senegal"
+    },
+    {
+      "path": "/recipe/bissap-gabon",
+      "action": "manual",
+      "to": "/recipe/bissap-senegal"
+    },
+    {
+      "path": "/recipe/kwanga-central-african-republic",
+      "action": "manual",
+      "to": "/recipe/kwanga-drc"
+    },
+    {
+      "path": "/recipe/nasha-sudan",
+      "action": "manual",
+      "to": "/country/sudan"
+    },
+    {
+      "path": "/recipe/gapalo-burkina-faso",
+      "action": "manual",
+      "to": "/country/burkina-faso"
+    },
+    {
+      "path": "/recipe/karkanji-central-african-republic",
+      "action": "manual",
+      "to": "/recipe/bissap-senegal"
+    },
+    {
+      "path": "/recipe/makara-central-african-republic",
+      "action": "manual",
+      "to": "/country/central-african-republic"
+    },
+    {
+      "path": "/recipe/banana-wine-central-african-republic",
+      "action": "manual",
+      "to": "/country/central-african-republic"
+    },
+    {
+      "path": "/recipe/sanga-cameroon",
+      "action": "manual",
+      "to": "/country/cameroon"
+    },
+    {
+      "path": "/recipe/tea-chad",
+      "action": "manual",
+      "to": "/country/chad"
+    },
+    {
+      "path": "/recipe/marrara-chad",
+      "action": "manual",
+      "to": "/country/chad"
+    },
+    {
+      "path": "/recipe/ngalakh-senegal",
+      "action": "manual",
+      "to": "/recipe/ngalakh"
+    },
+    {
+      "path": "/recipe/spaghetti-au-soumbala-burkina-faso",
+      "action": "manual",
+      "to": "/country/burkina-faso"
+    },
+    {
+      "path": "/recipe/tabaldi-sudan",
+      "action": "manual",
+      "to": "/country/sudan"
+    },
+    {
+      "path": "/recipe/pastels-senegal",
+      "action": "manual",
+      "to": "/recipe/pastels"
+    },
+    {
+      "path": "/recipe/ishink-niger",
+      "action": "manual",
+      "to": "/country/niger"
+    },
+    {
+      "path": "/recipe/bissap-mauritania",
+      "action": "manual",
+      "to": "/recipe/bissap-senegal"
+    },
+    {
+      "path": "/recipe/baobab-juice-mauritania",
+      "action": "manual",
+      "to": "/country/mauritania"
+    },
+    {
+      "path": "/recipe/malamba-equatorial-guinea",
+      "action": "manual",
+      "to": "/country/equatorial-guinea"
+    },
+    {
+      "path": "/recipe/mullah-ahmar-sudan",
+      "action": "manual",
+      "to": "/recipe/mullah-roab-sudan"
+    },
+    {
+      "path": "/recipe/bengfalle-burkina-faso",
+      "action": "manual",
+      "to": "/country/burkina-faso"
+    },
+    {
+      "path": "/recipe/ataya-mali",
+      "action": "manual",
+      "to": "/recipe/ataya"
+    },
+    {
+      "path": "/recipe/sauce-d-arachide-central-african-republic",
+      "action": "manual",
+      "to": "/recipe/groundnut-soup-nigeria"
+    },
+    {
+      "path": "/recipe/bitoke-democratic-republic-of-the-congo",
+      "action": "manual",
+      "to": "/country/democratic-republic-of-the-congo"
+    },
+    {
+      "path": "/recipe/djablani-mali",
+      "action": "manual",
+      "to": "/country/mali"
+    },
+    {
+      "path": "/recipe/ful-medames-sudan",
+      "action": "manual",
+      "to": "/recipe/ful-medames"
+    },
+    {
+      "path": "/recipe/tope-equatorial-guinea",
+      "action": "manual",
+      "to": "/country/equatorial-guinea"
+    },
+    {
+      "path": "/recipe/wesla-burkina-faso",
+      "action": "manual",
+      "to": "/country/burkina-faso"
+    },
+    {
+      "path": "/recipe/couscous-mauritania",
+      "action": "manual",
+      "to": "/recipe/couscous-morocco"
+    },
+    {
+      "path": "/recipe/kunafa-sudan",
+      "action": "manual",
+      "to": "/country/sudan"
+    },
+    {
+      "path": "/recipe/arajira-niger",
+      "action": "manual",
+      "to": "/country/niger"
+    },
+    {
+      "path": "/recipe/miondo-cameroon",
+      "action": "manual",
+      "to": "/recipe/miondo"
+    },
+    {
+      "path": "/recipe/kunu-niger",
+      "action": "manual",
+      "to": "/recipe/kunu-aya-nigeria"
+    },
+    {
+      "path": "/recipe/bili-bili-central-african-republic",
+      "action": "manual",
+      "to": "/country/central-african-republic"
+    },
+    {
+      "path": "/recipe/ataya-senegal",
+      "action": "manual",
+      "to": "/recipe/ataya"
+    },
+    {
+      "path": "/recipe/gala-chad",
+      "action": "manual",
+      "to": "/country/chad"
+    },
+    {
+      "path": "/recipe/jabana-coffee-sudan",
+      "action": "manual",
+      "to": "/country/sudan"
+    },
+    {
+      "path": "/recipe/banana-sao-tome-and-principe",
+      "action": "manual",
+      "to": "/country/sao-tome-and-principe"
+    },
+    {
+      "path": "/recipe/brochettes-cameroon",
+      "action": "manual",
+      "to": "/country/cameroon"
+    },
+    {
+      "path": "/recipe/djerma-niger",
+      "action": "manual",
+      "to": "/recipe/djerma-peanut-soup-niger"
+    },
+    {
+      "path": "/recipe/palm-wine-central-african-republic",
+      "action": "manual",
+      "to": "/recipe/palm-wine-central-africa"
+    },
+    {
+      "path": "/recipe/manioc-gabon",
+      "action": "manual",
+      "to": "/country/gabon"
+    },
+    {
+      "path": "/recipe/peanut-stew-equatorial-guinea",
+      "action": "manual",
+      "to": "/recipe/groundnut-soup-nigeria"
+    },
+    {
+      "path": "/recipe/laakh-mali",
+      "action": "manual",
+      "to": "/recipe/lakh-mauritania"
+    },
+    {
+      "path": "/recipe/bili-bili-cameroon",
+      "action": "manual",
+      "to": "/country/cameroon"
+    },
+    {
+      "path": "/recipe/mint-tea-mauritania",
+      "action": "manual",
+      "to": "/recipe/moroccan-mint-tea"
+    },
+    {
+      "path": "/recipe/araz-bil-khodra-mauritania",
+      "action": "manual",
+      "to": "/country/mauritania"
+    },
+    {
+      "path": "/recipe/poisson-a-l-etouffee-gabon",
+      "action": "manual",
+      "to": "/recipe/poisson-sale-aux-bananes-gabon"
+    },
+    {
+      "path": "/recipe/palm-wine-sao-tome-and-principe",
+      "action": "manual",
+      "to": "/recipe/palm-wine-central-africa"
+    },
+    {
+      "path": "/recipe/degue-burkina-faso",
+      "action": "manual",
+      "to": "/recipe/degue"
+    },
+    {
+      "path": "/recipe/yamaccu-burkina-faso",
+      "action": "manual",
+      "to": "/country/burkina-faso"
+    },
+    {
+      "path": "/recipe/kossam-cameroon",
+      "action": "manual",
+      "to": "/country/cameroon"
+    },
+    {
+      "path": "/recipe/osang-tea-equatorial-guinea",
+      "action": "manual",
+      "to": "/country/equatorial-guinea"
+    },
+    {
+      "path": "/recipe/tuwo-shinkafa-niger",
+      "action": "manual",
+      "to": "/recipe/tuwo-shinkafa-miyan-taushe-nigeria"
+    },
+    {
+      "path": "/recipe/gonre-burkina-faso",
+      "action": "manual",
+      "to": "/country/burkina-faso"
+    },
+    {
+      "path": "/recipe/camel-with-dates-mauritania",
+      "action": "manual",
+      "to": "/country/mauritania"
+    },
+    {
+      "path": "/recipe/fataya-senegal",
+      "action": "manual",
+      "to": "/recipe/fataya"
+    },
+    {
+      "path": "/recipe/smoked-fish-republic-of-the-congo",
+      "action": "manual",
+      "to": "/country/republic-of-the-congo"
+    },
+    {
+      "path": "/recipe/ngoundja-central-african-republic",
+      "action": "manual",
+      "to": "/country/central-african-republic"
+    },
+    {
+      "path": "/recipe/lemoun-hari-niger",
+      "action": "manual",
+      "to": "/country/niger"
+    },
+    {
+      "path": "/recipe/riz-au-gras-mali",
+      "action": "manual",
+      "to": "/recipe/riz-au-gras-niger"
+    },
+    {
+      "path": "/recipe/grilled-fish-mauritania",
+      "action": "manual",
+      "to": "/country/mauritania"
+    },
+    {
+      "path": "/recipe/laban-niger",
+      "action": "manual",
+      "to": "/country/niger"
+    },
+    {
+      "path": "/recipe/tattabara-niger",
+      "action": "manual",
+      "to": "/country/niger"
+    },
+    {
+      "path": "/recipe/cacharamba-sao-tome-and-principe",
+      "action": "manual",
+      "to": "/country/sao-tome-and-principe"
+    },
+    {
+      "path": "/recipe/ginger-juice-cameroon",
+      "action": "manual",
+      "to": "/recipe/ginger-juice-senegal"
+    },
+    {
+      "path": "/recipe/koko-central-african-republic",
+      "action": "manual",
+      "to": "/country/central-african-republic"
+    },
+    {
+      "path": "/recipe/palm-wine-republic-of-the-congo",
+      "action": "manual",
+      "to": "/recipe/palm-wine-central-africa"
+    },
+    {
+      "path": "/recipe/ben-saalga-burkina-faso",
+      "action": "manual",
+      "to": "/country/burkina-faso"
+    },
+    {
+      "path": "/recipe/tamiya-sudan",
+      "action": "manual",
+      "to": "/recipe/taameya"
+    },
+    {
+      "path": "/recipe/gravana-rum-sao-tome-and-principe",
+      "action": "manual",
+      "to": "/country/sao-tome-and-principe"
+    },
+    {
+      "path": "/recipe/tea-republic-of-the-congo",
+      "action": "manual",
+      "to": "/country/republic-of-the-congo"
+    },
+    {
+      "path": "/recipe/tangawisi-democratic-republic-of-the-congo",
+      "action": "manual",
+      "to": "/country/democratic-republic-of-the-congo"
+    },
+    {
+      "path": "/recipe/ponche-sao-tome-and-principe",
+      "action": "manual",
+      "to": "/country/sao-tome-and-principe"
+    },
+    {
+      "path": "/recipe/ngbako-central-african-republic",
+      "action": "manual",
+      "to": "/country/central-african-republic"
+    },
+    {
+      "path": "/recipe/tedo-burkina-faso",
+      "action": "manual",
+      "to": "/country/burkina-faso"
+    },
+    {
+      "path": "/recipe/plantain-gabon",
+      "action": "manual",
+      "to": "/country/gabon"
+    },
+    {
+      "path": "/recipe/odika-chicken-gabon",
+      "action": "manual",
+      "to": "/recipe/nyembwe-chicken-gabon"
+    },
+    {
+      "path": "/recipe/jus-de-weda-burkina-faso",
+      "action": "manual",
+      "to": "/country/burkina-faso"
+    },
+    {
+      "path": "/dish/guacamole",
+      "action": "hard404-junk"
+    },
+    {
+      "path": "/recipe/zabi-burkina-faso",
+      "action": "manual",
+      "to": "/country/burkina-faso"
+    },
+    {
+      "path": "/recipe/ginger-beer-central-african-republic",
+      "action": "manual",
+      "to": "/country/central-african-republic"
+    },
+    {
+      "path": "/recipe/kanyanga-democratic-republic-of-the-congo",
+      "action": "manual",
+      "to": "/country/democratic-republic-of-the-congo"
+    },
+    {
+      "path": "/recipe/mbinga-equatorial-guinea",
+      "action": "manual",
+      "to": "/country/equatorial-guinea"
+    },
+    {
+      "path": "/recipe/palm-wine-cameroon",
+      "action": "manual",
+      "to": "/recipe/palm-wine-central-africa"
+    },
+    {
+      "path": "/recipe/palm-wine-gabon",
+      "action": "manual",
+      "to": "/recipe/palm-wine-central-africa"
+    },
+    {
+      "path": "/recipe/bissap-niger",
+      "action": "manual",
+      "to": "/recipe/bissap-senegal"
+    },
+    {
+      "path": "/recipe/karkanji-republic-of-the-congo",
+      "action": "manual",
+      "to": "/recipe/bissap-senegal"
+    },
+    {
+      "path": "/recipe/to-mali",
+      "action": "manual",
+      "to": "/recipe/to-okra-sauce-mali"
+    },
+    {
+      "path": "/story/baklava-tr",
+      "action": "hard404-junk"
+    },
+    {
+      "path": "/recipe/samak-mutabal-mauritania",
+      "action": "manual",
+      "to": "/country/mauritania"
+    },
+    {
+      "path": "/dish/quick-pea-soup-soup",
+      "action": "hard404-junk"
+    },
+    {
+      "path": "/recipe/bean-soup-with-mushrooms-soup",
+      "action": "hard404-unknown"
+    },
+    {
+      "path": "/dish/bil",
+      "action": "hard404-junk"
+    },
+    {
+      "path": "/dish/bouillie-de-mais-guinée-guinea",
+      "action": "alias",
+      "to": "/recipe/bouillie-de-mais-guinee-guinea"
+    },
+    {
+      "path": "/dish/am",
+      "action": "hard404-junk"
+    },
+    {
+      "path": "/dish/caribbean-beef-soup-soup",
+      "action": "hard404-junk"
+    },
+    {
+      "path": "/dish/halloumi-fries-with-harissa-mayo-cy",
+      "action": "hard404-junk"
+    },
+    {
+      "path": "/recipe/mhancha-morocco",
+      "action": "manual",
+      "to": "/recipe/mhancha"
+    }
+  ],
+  "targetProbe": [
+    {
+      "t": "/recipe/trida-algeria",
+      "status": 404,
+      "loc": ""
+    },
+    {
+      "t": "/country/equatorial-guinea",
+      "status": 200,
+      "loc": ""
+    },
+    {
+      "t": "/country/central-african-republic",
+      "status": 200,
+      "loc": ""
+    },
+    {
+      "t": "/country/cameroon",
+      "status": 200,
+      "loc": ""
+    },
+    {
+      "t": "/country/senegal",
+      "status": 200,
+      "loc": ""
+    },
+    {
+      "t": "/country/burkina-faso",
+      "status": 200,
+      "loc": ""
+    },
+    {
+      "t": "/recipe/ginger-juice-senegal",
+      "status": 404,
+      "loc": ""
+    },
+    {
+      "t": "/country/mali",
+      "status": 200,
+      "loc": ""
+    },
+    {
+      "t": "/country/niger",
+      "status": 200,
+      "loc": ""
+    },
+    {
+      "t": "/country/sudan",
+      "status": 200,
+      "loc": ""
+    },
+    {
+      "t": "/recipe/bissap-senegal",
+      "status": 200,
+      "loc": ""
+    },
+    {
+      "t": "/recipe/kwanga-drc",
+      "status": 200,
+      "loc": ""
+    },
+    {
+      "t": "/country/chad",
+      "status": 200,
+      "loc": ""
+    },
+    {
+      "t": "/recipe/ngalakh",
+      "status": 404,
+      "loc": ""
+    },
+    {
+      "t": "/recipe/pastels",
+      "status": 404,
+      "loc": ""
+    },
+    {
+      "t": "/country/mauritania",
+      "status": 200,
+      "loc": ""
+    },
+    {
+      "t": "/recipe/mullah-roab-sudan",
+      "status": 200,
+      "loc": ""
+    },
+    {
+      "t": "/recipe/ataya",
+      "status": 404,
+      "loc": ""
+    },
+    {
+      "t": "/recipe/groundnut-soup-nigeria",
+      "status": 200,
+      "loc": ""
+    },
+    {
+      "t": "/country/democratic-republic-of-the-congo",
+      "status": 200,
+      "loc": ""
+    },
+    {
+      "t": "/recipe/ful-medames",
+      "status": 200,
+      "loc": ""
+    },
+    {
+      "t": "/recipe/couscous-morocco",
+      "status": 200,
+      "loc": ""
+    },
+    {
+      "t": "/recipe/miondo",
+      "status": 404,
+      "loc": ""
+    },
+    {
+      "t": "/recipe/kunu-aya-nigeria",
+      "status": 200,
+      "loc": ""
+    },
+    {
+      "t": "/country/sao-tome-and-principe",
+      "status": 200,
+      "loc": ""
+    },
+    {
+      "t": "/recipe/djerma-peanut-soup-niger",
+      "status": 200,
+      "loc": ""
+    },
+    {
+      "t": "/recipe/palm-wine-central-africa",
+      "status": 200,
+      "loc": ""
+    },
+    {
+      "t": "/country/gabon",
+      "status": 200,
+      "loc": ""
+    },
+    {
+      "t": "/recipe/lakh-mauritania",
+      "status": 200,
+      "loc": ""
+    },
+    {
+      "t": "/recipe/moroccan-mint-tea",
+      "status": 200,
+      "loc": ""
+    },
+    {
+      "t": "/recipe/poisson-sale-aux-bananes-gabon",
+      "status": 200,
+      "loc": ""
+    },
+    {
+      "t": "/recipe/degue",
+      "status": 404,
+      "loc": ""
+    },
+    {
+      "t": "/recipe/tuwo-shinkafa-miyan-taushe-nigeria",
+      "status": 200,
+      "loc": ""
+    },
+    {
+      "t": "/recipe/fataya",
+      "status": 404,
+      "loc": ""
+    },
+    {
+      "t": "/country/republic-of-the-congo",
+      "status": 200,
+      "loc": ""
+    },
+    {
+      "t": "/recipe/riz-au-gras-niger",
+      "status": 404,
+      "loc": ""
+    },
+    {
+      "t": "/recipe/taameya",
+      "status": 200,
+      "loc": ""
+    },
+    {
+      "t": "/recipe/nyembwe-chicken-gabon",
+      "status": 200,
+      "loc": ""
+    },
+    {
+      "t": "/recipe/to-okra-sauce-mali",
+      "status": 200,
+      "loc": ""
+    },
+    {
+      "t": "/recipe/bouillie-de-mais-guinee-guinea",
+      "status": 200,
+      "loc": ""
+    },
+    {
+      "t": "/recipe/mhancha",
+      "status": 404,
+      "loc": ""
+    }
+  ]
+}

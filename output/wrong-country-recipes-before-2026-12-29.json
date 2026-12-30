@@ -1,0 +1,1834 @@
+{
+ "rows": [
+  {
+   "id": "618cc659-184f-4bae-a3c2-0e42b1e78b77",
+   "name": "Benachin (Fish)",
+   "country": "Senegal",
+   "region_id": null,
+   "summary": "Landward version of thiéboudienne using meat from the interior — adapted for Senegal's Sahel communities.",
+   "ingredients": [
+    {
+     "name": "stewing lamb or beef",
+     "unit": "g",
+     "group": null,
+     "display": "600 g stewing lamb or beef, cubed",
+     "optional": false,
+     "quantity": 600,
+     "preparation_note": "cubed"
+    },
+    {
+     "name": "palm oil",
+     "unit": "ml",
+     "group": null,
+     "display": "70 ml palm oil",
+     "optional": false,
+     "quantity": 70,
+     "preparation_note": null
+    },
+    {
+     "name": "onions",
+     "unit": null,
+     "group": null,
+     "display": "2 onions, chopped",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": "chopped"
+    },
+    {
+     "name": "garlic",
+     "unit": "cloves",
+     "group": null,
+     "display": "4 cloves garlic, crushed",
+     "optional": false,
+     "quantity": 4,
+     "preparation_note": "crushed"
+    },
+    {
+     "name": "tomato paste",
+     "unit": "g",
+     "group": null,
+     "display": "80 g tomato paste",
+     "optional": false,
+     "quantity": 80,
+     "preparation_note": null
+    },
+    {
+     "name": "dried fish",
+     "unit": "g",
+     "group": null,
+     "display": "60 g dried fish, rinsed and boned",
+     "optional": false,
+     "quantity": 60,
+     "preparation_note": "rinsed and boned"
+    },
+    {
+     "name": "fermented sea snail",
+     "unit": "g",
+     "group": null,
+     "display": "20 g fermented sea snail (yeet), rinsed",
+     "optional": false,
+     "quantity": 20,
+     "preparation_note": "rinsed"
+    },
+    {
+     "name": "salt",
+     "unit": "tsp",
+     "group": null,
+     "display": "1 tsp salt",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "water",
+     "unit": "litres",
+     "group": null,
+     "display": "1.4 litres water",
+     "optional": false,
+     "quantity": 1.4,
+     "preparation_note": null
+    },
+    {
+     "name": "sweet cassava",
+     "unit": "g",
+     "group": null,
+     "display": "300 g sweet cassava, peeled, cored and cut into chunks",
+     "optional": false,
+     "quantity": 300,
+     "preparation_note": "peeled, cored and cut into chunks"
+    },
+    {
+     "name": "carrots",
+     "unit": null,
+     "group": null,
+     "display": "2 carrots, halved",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": "halved"
+    },
+    {
+     "name": "small eggplant",
+     "unit": null,
+     "group": null,
+     "display": "1 small eggplant, quartered (about 250 g)",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": "quartered (about 250 g)"
+    },
+    {
+     "name": "scotch bonnet",
+     "unit": null,
+     "group": null,
+     "display": "1 scotch bonnet, left whole",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": "left whole"
+    },
+    {
+     "name": "tamarind paste",
+     "unit": "tbsp",
+     "group": null,
+     "display": "1 tbsp tamarind paste",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "broken rice",
+     "unit": "g",
+     "group": null,
+     "display": "350 g broken rice, rinsed",
+     "optional": false,
+     "quantity": 350,
+     "preparation_note": "rinsed"
+    }
+   ],
+   "steps": [
+    {
+     "step": 1,
+     "instruction": "Heat the palm oil in a large, heavy pot. Brown the lamb or beef on all sides for 10 minutes."
+    },
+    {
+     "step": 2,
+     "instruction": "Add the onions and garlic and cook for 5 minutes. Stir in the tomato paste and fry for 5 minutes, until it darkens."
+    },
+    {
+     "step": 3,
+     "instruction": "Add the dried fish, fermented sea snail, salt and water. Cover and simmer for 40 minutes, until the meat is almost tender."
+    },
+    {
+     "step": 4,
+     "instruction": "Meanwhile, boil the cassava in its own pan of water for 10 minutes. Drain and discard that water."
+    },
+    {
+     "step": 5,
+     "instruction": "Put the cassava, carrots, eggplant, scotch bonnet and tamarind in the stew. Cook for 15 minutes, then lift out the vegetables once they are soft and keep them warm."
+    },
+    {
+     "step": 6,
+     "instruction": "Measure the broth left in the pot. You need about 700 ml, so top up with water or boil it down. Tip in the broken rice."
+    },
+    {
+     "step": 7,
+     "instruction": "Cover tightly and cook on very low heat for 20 to 25 minutes, stirring once, until dry and tender. A brown crust underneath is prized."
+    },
+    {
+     "step": 8,
+     "instruction": "Heap the rice and meat on a platter and lay the vegetables over the top."
+    }
+   ],
+   "prep_time": 15,
+   "cook_time": 75,
+   "servings": 4,
+   "difficulty": "Hard",
+   "tags": null,
+   "image_url": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1200&q=85&auto=format&fit=crop&dish=benachin-fish-senegal",
+   "slug": "benachin-fish-senegal",
+   "is_african": true,
+   "created_at": "2026-06-05T18:57:10.281223+00:00",
+   "updated_at": "2026-12-29T18:02:18.234612+00:00",
+   "created_by": null,
+   "continent": "Africa",
+   "dish_id": "5e4be7d6-75d4-40f1-831c-003512dc2036",
+   "brief_description": "Landward version of thiéboudienne using meat from the interior — adapted for Senegal's Sahel communities.",
+   "history": "This inland adaptation of thiéboudienne emerged as Senegalese cooking spread from the coast to the Sahelian interior. Communities without access to fresh fish substituted lamb and beef, while retaining the fermented fish condiments (yeet, guedj) that provide umami. The Pulaar-speaking communities of eastern Senegal developed this variant, and it remains the dominant rice dish in non-coastal Senegambia.",
+   "cook_time_minutes": 100,
+   "cuisine_type": "Senegal",
+   "prep_time_minutes": 30,
+   "category": "Main Course",
+   "calories": 975,
+   "protein": 40,
+   "carbs": 112,
+   "fats": 41,
+   "variant_type": "Modern_City",
+   "heat_level": null,
+   "heat_profile": null,
+   "is_verified_authentic": false,
+   "world_equivalent_dish": null,
+   "global_rank_taste_atlas": null,
+   "cultural_heritage_status": "None",
+   "umami_level": null,
+   "carbon_footprint_score": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ],
+   "occasion_tags": [],
+   "allergen_tags": [
+    "shellfish",
+    "fish"
+   ],
+   "history_sources": [],
+   "item_type": null,
+   "safety_notes": null,
+   "verification_status": null,
+   "content_rights_status": "legacy_unreviewed",
+   "rights_notes": null,
+   "diet_claims_verified": false,
+   "diet_claims_verified_by": null,
+   "diet_claims_verified_at": null,
+   "country_id": "bcb3a9a2-a0af-4ec9-a25b-8ebe20928973",
+   "geo_scope": "country",
+   "status": "published",
+   "published_at": "2026-12-12T23:45:23.963749+00:00",
+   "noindex": false,
+   "passive_time_minutes": null,
+   "total_time_minutes": 130,
+   "avg_rating": null,
+   "rating_count": 0,
+   "trust_badge": "community"
+  },
+  {
+   "id": "555f2386-2676-48ae-95d7-0ba2cd257ac5",
+   "name": "Conkies",
+   "country": "Ghana",
+   "region_id": null,
+   "summary": "Sweet cornmeal, pumpkin and coconut parcels steamed in banana leaf, best known from Barbados.",
+   "ingredients": [
+    {
+     "name": "large banana leaves",
+     "unit": null,
+     "group": null,
+     "display": "2 large banana leaves",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    },
+    {
+     "name": "pumpkin",
+     "unit": "g",
+     "group": null,
+     "display": "200 g pumpkin, peeled and finely grated",
+     "optional": false,
+     "quantity": 200,
+     "preparation_note": "peeled and finely grated"
+    },
+    {
+     "name": "sweet potato",
+     "unit": "g",
+     "group": null,
+     "display": "150 g sweet potato, peeled and finely grated",
+     "optional": false,
+     "quantity": 150,
+     "preparation_note": "peeled and finely grated"
+    },
+    {
+     "name": "fresh coconut",
+     "unit": "g",
+     "group": null,
+     "display": "100 g fresh coconut, grated",
+     "optional": false,
+     "quantity": 100,
+     "preparation_note": "grated"
+    },
+    {
+     "name": "fine cornmeal",
+     "unit": "g",
+     "group": null,
+     "display": "180 g fine cornmeal",
+     "optional": false,
+     "quantity": 180,
+     "preparation_note": null
+    },
+    {
+     "name": "sugar",
+     "unit": "g",
+     "group": null,
+     "display": "80 g sugar",
+     "optional": false,
+     "quantity": 80,
+     "preparation_note": null
+    },
+    {
+     "name": "grated nutmeg",
+     "unit": "tsp",
+     "group": null,
+     "display": "0.5 tsp grated nutmeg",
+     "optional": false,
+     "quantity": 0.5,
+     "preparation_note": null
+    },
+    {
+     "name": "salt",
+     "unit": "tsp",
+     "group": null,
+     "display": "0.25 tsp salt",
+     "optional": false,
+     "quantity": 0.25,
+     "preparation_note": null
+    },
+    {
+     "name": "butter",
+     "unit": "g",
+     "group": null,
+     "display": "60 g butter, melted",
+     "optional": false,
+     "quantity": 60,
+     "preparation_note": "melted"
+    },
+    {
+     "name": "water",
+     "unit": "ml",
+     "group": null,
+     "display": "80 ml water",
+     "optional": false,
+     "quantity": 80,
+     "preparation_note": null
+    }
+   ],
+   "steps": [
+    {
+     "step": 1,
+     "instruction": "Wipe the banana leaves and cut out 8 squares, each about 20 cm. Pass them over a low flame until they turn glossy and bend without splitting. Tear the trimmings into strips for ties."
+    },
+    {
+     "step": 2,
+     "instruction": "Combine the pumpkin, sweet potato and coconut in a bowl. Stir in the cornmeal, sugar, nutmeg and salt."
+    },
+    {
+     "step": 3,
+     "instruction": "Add the melted butter and water. Mix to a thick paste that drops slowly off a spoon, adding a splash more water if your pumpkin is dry."
+    },
+    {
+     "step": 4,
+     "instruction": "Spoon 2 heaped tablespoons into the middle of each square. Fold the sides over, tuck the ends under and tie firmly."
+    },
+    {
+     "step": 5,
+     "instruction": "Stack the parcels seam side down in a steamer over boiling water. Cover tightly and steam for 60 minutes, checking the water level halfway."
+    },
+    {
+     "step": 6,
+     "instruction": "Open one to test. The filling should be set, darker in colour and come cleanly away from the leaf."
+    },
+    {
+     "step": 7,
+     "instruction": "Cool for a few minutes before unwrapping. Eat warm or cold, and leave the leaf behind."
+    }
+   ],
+   "prep_time": 15,
+   "cook_time": 60,
+   "servings": 4,
+   "difficulty": "Medium",
+   "tags": null,
+   "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/conkies-ghana.jpg",
+   "slug": "conkies-ghana",
+   "is_african": true,
+   "created_at": "2026-06-05T18:57:11.962995+00:00",
+   "updated_at": "2026-12-29T18:02:12.515602+00:00",
+   "created_by": null,
+   "continent": "Africa",
+   "dish_id": "1e33b149-7855-4cc5-b87c-56eea71d5d82",
+   "brief_description": "Sweet cornmeal, pumpkin and coconut parcels steamed in banana leaf, best known from Barbados.",
+   "history": "Conkies are eaten on Ghana's Independence Day (March 6) and is a specifically Ghanaian-Fante festive food. The dish likely developed along the Gold Coast during the colonial period, with cornmeal replacing indigenous grain and coconut (introduced from Asia) adding sweetness. The banana-leaf wrapping is a connection to ancient West African food preparation. Similar preparations exist in Barbados (also called conkies), brought by enslaved Ghanaians to the Caribbean.",
+   "cook_time_minutes": 60,
+   "cuisine_type": "Ghana",
+   "prep_time_minutes": 30,
+   "category": "Dessert",
+   "calories": 477,
+   "protein": 6,
+   "carbs": 68,
+   "fats": 22,
+   "variant_type": "Modern_City",
+   "heat_level": null,
+   "heat_profile": null,
+   "is_verified_authentic": false,
+   "world_equivalent_dish": null,
+   "global_rank_taste_atlas": null,
+   "cultural_heritage_status": "None",
+   "umami_level": null,
+   "carbon_footprint_score": null,
+   "dietary_tags": [],
+   "occasion_tags": [],
+   "allergen_tags": [
+    "dairy"
+   ],
+   "history_sources": [],
+   "item_type": null,
+   "safety_notes": null,
+   "verification_status": null,
+   "content_rights_status": "legacy_unreviewed",
+   "rights_notes": null,
+   "diet_claims_verified": false,
+   "diet_claims_verified_by": null,
+   "diet_claims_verified_at": null,
+   "country_id": "9e7fb88b-df56-408a-90bc-6e93ee36dc50",
+   "geo_scope": "country",
+   "status": "published",
+   "published_at": "2026-12-12T23:45:23.963749+00:00",
+   "noindex": false,
+   "passive_time_minutes": null,
+   "total_time_minutes": 90,
+   "avg_rating": null,
+   "rating_count": 0,
+   "trust_badge": "community"
+  },
+  {
+   "id": "6cd9fa98-e96c-4ff1-a8fa-eb3e557c0b04",
+   "name": "Kafteji Alexandrian Style",
+   "country": "Egypt",
+   "region_id": null,
+   "summary": "Fried eggplants, peppers, tomatoes, and potatoes coarsely chopped together and topped with fried eggs.",
+   "ingredients": [
+    {
+     "name": "medium aubergine",
+     "unit": null,
+     "group": null,
+     "display": "1 medium aubergine (about 300 g), cubed",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": "cubed"
+    },
+    {
+     "name": "medium potatoes",
+     "unit": null,
+     "group": null,
+     "display": "2 medium potatoes (about 400 g), peeled and cubed",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": "peeled and cubed"
+    },
+    {
+     "name": "green peppers",
+     "unit": null,
+     "group": null,
+     "display": "2 green peppers, halved and seeded",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": "halved and seeded"
+    },
+    {
+     "name": "tomatoes",
+     "unit": null,
+     "group": null,
+     "display": "2 tomatoes, halved",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": "halved"
+    },
+    {
+     "name": "eggs",
+     "unit": null,
+     "group": null,
+     "display": "4 eggs",
+     "optional": false,
+     "quantity": 4,
+     "preparation_note": null
+    },
+    {
+     "name": "garlic",
+     "unit": "cloves",
+     "group": null,
+     "display": "2 cloves garlic, crushed",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": "crushed"
+    },
+    {
+     "name": "olive oil",
+     "unit": "tbsp",
+     "group": null,
+     "display": "1 tbsp olive oil",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "ground cumin",
+     "unit": "tsp",
+     "group": null,
+     "display": "1 tsp ground cumin",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "salt",
+     "unit": "tsp",
+     "group": null,
+     "display": "1.5 tsp salt",
+     "optional": false,
+     "quantity": 1.5,
+     "preparation_note": null
+    },
+    {
+     "name": "vegetable oil",
+     "unit": "ml",
+     "group": null,
+     "display": "700 ml vegetable oil, for frying",
+     "optional": false,
+     "quantity": 700,
+     "preparation_note": "for frying"
+    }
+   ],
+   "steps": [
+    {
+     "step": 1,
+     "instruction": "Sprinkle the aubergine with half the salt and leave it while you prepare the other vegetables. Dry every piece carefully before frying."
+    },
+    {
+     "step": 2,
+     "instruction": "Heat the vegetable oil to 175°C in a deep pan, filling it no more than halfway. Fry the potatoes for 7 to 8 minutes, until golden and soft inside. Drain."
+    },
+    {
+     "step": 3,
+     "instruction": "Fry the aubergine for 5 minutes, until brown, followed by the peppers for 4 minutes, until their skins wrinkle."
+    },
+    {
+     "step": 4,
+     "instruction": "Lower in the tomatoes cut side up for 1 minute only. Use a long spoon and stand back, as they splash."
+    },
+    {
+     "step": 5,
+     "instruction": "Pile all the vegetables on a large board. Chop them together with two knives until you have a coarse, juicy hash."
+    },
+    {
+     "step": 6,
+     "instruction": "Mix in the garlic, olive oil, cumin and remaining salt, then divide between four plates."
+    },
+    {
+     "step": 7,
+     "instruction": "Fry the eggs in a spoonful of the hot oil in a frying pan for 3 minutes, until the whites are firm. Put one on each plate and serve."
+    }
+   ],
+   "prep_time": 20,
+   "cook_time": 25,
+   "servings": 4,
+   "difficulty": "Easy",
+   "tags": [
+    "Salads and Vegetables",
+    "Egypt",
+    "Egyptian"
+   ],
+   "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/commons/kafteji-alexandrian-style.jpg",
+   "slug": "kafteji-alexandrian-style",
+   "is_african": true,
+   "created_at": "2026-11-06T15:49:39.238586+00:00",
+   "updated_at": "2026-12-29T20:18:02.38897+00:00",
+   "created_by": null,
+   "continent": "Africa",
+   "dish_id": null,
+   "brief_description": "Hearty chopped fried vegetable mash crowned with sunny-side-up eggs.",
+   "history": "Influenced by North African Mediterranean fried vegetable dishes. A popular rustic lunch dish enjoyed with fresh flatbread. Native name: كفتجي. Pronounced kaf-te-jee.",
+   "cook_time_minutes": 30,
+   "cuisine_type": "Egyptian",
+   "prep_time_minutes": 20,
+   "category": "Main Course",
+   "calories": 395,
+   "protein": 10,
+   "carbs": 29,
+   "fats": 27,
+   "variant_type": "Modern_City",
+   "heat_level": null,
+   "heat_profile": null,
+   "is_verified_authentic": true,
+   "world_equivalent_dish": null,
+   "global_rank_taste_atlas": null,
+   "cultural_heritage_status": "None",
+   "umami_level": null,
+   "carbon_footprint_score": null,
+   "dietary_tags": [],
+   "occasion_tags": [],
+   "allergen_tags": [
+    "egg"
+   ],
+   "history_sources": [],
+   "item_type": "recipe",
+   "safety_notes": null,
+   "verification_status": null,
+   "content_rights_status": "legacy_unreviewed",
+   "rights_notes": null,
+   "diet_claims_verified": false,
+   "diet_claims_verified_by": null,
+   "diet_claims_verified_at": null,
+   "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+   "geo_scope": "country",
+   "status": "published",
+   "published_at": "2026-12-12T23:45:23.963749+00:00",
+   "noindex": false,
+   "passive_time_minutes": null,
+   "total_time_minutes": 50,
+   "avg_rating": null,
+   "rating_count": 0,
+   "trust_badge": "community"
+  },
+  {
+   "id": "bfdc1613-d506-44c9-ae05-9664d30535d2",
+   "name": "Kanya",
+   "country": "Chad",
+   "region_id": null,
+   "summary": "Peanut-rice fudge.",
+   "ingredients": [
+    {
+     "name": "raw peanuts",
+     "unit": "g",
+     "group": null,
+     "display": "300 g raw peanuts, shelled",
+     "optional": false,
+     "quantity": 300,
+     "preparation_note": "shelled"
+    },
+    {
+     "name": "white rice",
+     "unit": "g",
+     "group": null,
+     "display": "100 g white rice",
+     "optional": false,
+     "quantity": 100,
+     "preparation_note": null
+    },
+    {
+     "name": "sugar",
+     "unit": "g",
+     "group": null,
+     "display": "150 g sugar",
+     "optional": false,
+     "quantity": 150,
+     "preparation_note": null
+    },
+    {
+     "name": "salt",
+     "unit": "pinch",
+     "group": null,
+     "display": "1 pinch salt",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "water",
+     "unit": "tbsp",
+     "group": null,
+     "display": "2 tbsp water",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    }
+   ],
+   "steps": [
+    {
+     "step": 1,
+     "instruction": "Toast the rice in a dry pan over medium heat for 8 minutes, stirring all the time, until it is pale gold and smells like popcorn. Tip it out to cool."
+    },
+    {
+     "step": 2,
+     "instruction": "Roast the peanuts in the same pan for 10 to 12 minutes, until the skins loosen and the nuts are lightly browned."
+    },
+    {
+     "step": 3,
+     "instruction": "Rub the peanuts in a cloth and blow or pick away the skins."
+    },
+    {
+     "step": 4,
+     "instruction": "Grind the cooled rice to a fine powder and sieve it, because any coarse bits will feel gritty."
+    },
+    {
+     "step": 5,
+     "instruction": "Grind the peanuts with the sugar and salt until oily and clumping. Work in the rice powder, then sprinkle on just enough of the water to make a mixture that holds when squeezed."
+    },
+    {
+     "step": 6,
+     "instruction": "Press firmly into a lined 20 cm tin, to a depth of about 2 cm. Leave for 30 minutes to set."
+    },
+    {
+     "step": 7,
+     "instruction": "Cut into small diamonds and store in an airtight tin for up to 4 days."
+    }
+   ],
+   "prep_time": 10,
+   "cook_time": 10,
+   "servings": 8,
+   "difficulty": "Medium",
+   "tags": [
+    "dessert",
+    "heritage"
+   ],
+   "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/kanya-chad.jpg",
+   "slug": "kanya-chad",
+   "is_african": true,
+   "created_at": "2026-07-24T12:37:26.504542+00:00",
+   "updated_at": "2026-12-29T18:03:16.213638+00:00",
+   "created_by": null,
+   "continent": "Africa",
+   "dish_id": "1cc5af1f-eba0-456b-83e8-c905639d05aa",
+   "brief_description": null,
+   "history": "Kanya is a traditional Chadian sweet treat, deeply rooted in the culinary practices of various ethnic groups across the Sahelian nation. Originating from indigenous ingredients readily available in the region, such as groundnuts and rice, it represents a simple yet beloved confection. Historically, Kanya was, and still is, primarily made in homes, often prepared by women for family consumption or for communal gatherings. It serves as a popular snack, a quick energy booster, and a common offering during social visits and festivities. While exact historical records are scarce, the long-standing cultivation of groundnuts in Chad and the widespread use of rice solidify its place as an ancient and authentic part of Chadian gastronomy, embodying resourcefulness and local flavors.",
+   "cook_time_minutes": 20,
+   "cuisine_type": null,
+   "prep_time_minutes": 25,
+   "category": "Dessert",
+   "calories": 338,
+   "protein": 10,
+   "carbs": 36,
+   "fats": 18,
+   "variant_type": "Modern_City",
+   "heat_level": 0,
+   "heat_profile": null,
+   "is_verified_authentic": true,
+   "world_equivalent_dish": null,
+   "global_rank_taste_atlas": null,
+   "cultural_heritage_status": "None",
+   "umami_level": null,
+   "carbon_footprint_score": null,
+   "dietary_tags": [
+    "vegetarian",
+    "dairy-free",
+    "halal",
+    "gluten-free"
+   ],
+   "occasion_tags": [
+    "everyday",
+    "snack",
+    "holiday",
+    "celebration"
+   ],
+   "allergen_tags": [
+    "peanut"
+   ],
+   "history_sources": [],
+   "item_type": null,
+   "safety_notes": null,
+   "verification_status": null,
+   "content_rights_status": "legacy_unreviewed",
+   "rights_notes": null,
+   "diet_claims_verified": false,
+   "diet_claims_verified_by": null,
+   "diet_claims_verified_at": null,
+   "country_id": "9f480a0e-6947-438d-8fbb-3a4b42322889",
+   "geo_scope": "country",
+   "status": "published",
+   "published_at": "2026-12-18T19:53:52.424+00:00",
+   "noindex": false,
+   "passive_time_minutes": 30,
+   "total_time_minutes": 45,
+   "avg_rating": null,
+   "rating_count": 0,
+   "trust_badge": "community"
+  },
+  {
+   "id": "339e10ff-0b61-4744-9372-c564c2cd74e2",
+   "name": "Kittelly",
+   "country": "Liberia",
+   "region_id": null,
+   "summary": "Sesame-cassava cakes.",
+   "ingredients": [
+    {
+     "name": "cassava flour",
+     "unit": "g",
+     "group": null,
+     "display": "300 g cassava flour",
+     "optional": false,
+     "quantity": 300,
+     "preparation_note": null
+    },
+    {
+     "name": "sesame seeds",
+     "unit": "g",
+     "group": null,
+     "display": "80 g sesame seeds",
+     "optional": false,
+     "quantity": 80,
+     "preparation_note": null
+    },
+    {
+     "name": "sugar",
+     "unit": "g",
+     "group": null,
+     "display": "100 g sugar",
+     "optional": false,
+     "quantity": 100,
+     "preparation_note": null
+    },
+    {
+     "name": "butter",
+     "unit": "g",
+     "group": null,
+     "display": "120 g butter, softened",
+     "optional": false,
+     "quantity": 120,
+     "preparation_note": "softened"
+    },
+    {
+     "name": "salt",
+     "unit": "tsp",
+     "group": null,
+     "display": "0.25 tsp salt",
+     "optional": false,
+     "quantity": 0.25,
+     "preparation_note": null
+    },
+    {
+     "name": "water",
+     "unit": "ml",
+     "group": null,
+     "display": "110 ml water",
+     "optional": false,
+     "quantity": 110,
+     "preparation_note": null
+    }
+   ],
+   "steps": [
+    {
+     "step": 1,
+     "instruction": "Heat the oven to 180°C and line a baking tray with paper."
+    },
+    {
+     "step": 2,
+     "instruction": "Toast the sesame seeds in a dry frying pan over medium heat for about 4 minutes. Shake the pan often and tip them out as soon as they turn pale gold."
+    },
+    {
+     "step": 3,
+     "instruction": "Pound or grind half of the seeds to a coarse meal. Leave the others whole for crunch."
+    },
+    {
+     "step": 4,
+     "instruction": "Beat the butter and sugar for 2 minutes, until creamy. Mix in all the sesame, the cassava flour and the salt."
+    },
+    {
+     "step": 5,
+     "instruction": "Add the water gradually until the dough holds when squeezed. Cassava flour has no gluten, so it will feel crumbly rather than stretchy."
+    },
+    {
+     "step": 6,
+     "instruction": "Press into 16 small cakes, about 1 cm thick, and smooth any cracks with a damp finger."
+    },
+    {
+     "step": 7,
+     "instruction": "Bake for 20 minutes, until firm and lightly coloured underneath. Cool on the tray, because they are fragile while hot."
+    }
+   ],
+   "prep_time": 10,
+   "cook_time": 20,
+   "servings": 8,
+   "difficulty": "Medium",
+   "tags": [
+    "dessert",
+    "heritage"
+   ],
+   "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/kittelly-liberia.jpg",
+   "slug": "kittelly-liberia",
+   "is_african": true,
+   "created_at": "2026-07-24T12:37:26.504542+00:00",
+   "updated_at": "2026-12-29T18:03:11.779489+00:00",
+   "created_by": null,
+   "continent": "Africa",
+   "dish_id": "99522caf-e796-4a3d-b12e-f38e0a359d4b",
+   "brief_description": null,
+   "history": "Kittelly, a dish of cassava and sesame, has a history in Liberia that is closely tied to the availability of its core ingredients. Cassava, introduced to West Africa by Portuguese traders in the 16th century, became a staple crop due to its resilience and ability to grow in various conditions. Sesame, also known as 'benniseed' in West Africa, has a long history of cultivation in the region, prized for its oil and nutritional value. The combination of these two ingredients into a cake or fritter likely emerged as a practical way to create a nutritious and satisfying food from readily available resources. Its preparation method, often involving frying, reflects common cooking techniques found throughout West African culinary traditions. The dish has evolved over time within Liberian households as a consistent, yet adaptable, part of the diet.",
+   "cook_time_minutes": 25,
+   "cuisine_type": null,
+   "prep_time_minutes": 20,
+   "category": "Dessert",
+   "calories": 341,
+   "protein": 3,
+   "carbs": 46,
+   "fats": 17,
+   "variant_type": "Modern_City",
+   "heat_level": null,
+   "heat_profile": null,
+   "is_verified_authentic": true,
+   "world_equivalent_dish": null,
+   "global_rank_taste_atlas": null,
+   "cultural_heritage_status": "None",
+   "umami_level": null,
+   "carbon_footprint_score": null,
+   "dietary_tags": [],
+   "occasion_tags": [],
+   "allergen_tags": [
+    "dairy",
+    "sesame"
+   ],
+   "history_sources": [],
+   "item_type": null,
+   "safety_notes": "Use shop-bought cassava flour sold for cooking. Do not make it from untreated raw cassava.",
+   "verification_status": null,
+   "content_rights_status": "legacy_unreviewed",
+   "rights_notes": null,
+   "diet_claims_verified": false,
+   "diet_claims_verified_by": null,
+   "diet_claims_verified_at": null,
+   "country_id": "b03945e5-ac7b-498b-afb6-7f0f05002abe",
+   "geo_scope": "country",
+   "status": "published",
+   "published_at": "2026-12-12T23:45:23.963749+00:00",
+   "noindex": false,
+   "passive_time_minutes": null,
+   "total_time_minutes": 45,
+   "avg_rating": null,
+   "rating_count": 0,
+   "trust_badge": "community"
+  },
+  {
+   "id": "d80305ba-92aa-4ed1-8aa9-7d2079695c14",
+   "name": "Matapa",
+   "country": "Guinea-Bissau",
+   "region_id": null,
+   "summary": "Cassava leaves in coconut milk with clams or shrimp — a dish that crosses from Mozambique to Guinea-Bissau.",
+   "ingredients": [
+    {
+     "name": "cassava leaves",
+     "unit": "g",
+     "group": null,
+     "display": "600 g cassava leaves, finely pounded",
+     "optional": false,
+     "quantity": 600,
+     "preparation_note": "finely pounded"
+    },
+    {
+     "name": "coconut milk",
+     "unit": "ml",
+     "group": null,
+     "display": "400 ml coconut milk",
+     "optional": false,
+     "quantity": 400,
+     "preparation_note": null
+    },
+    {
+     "name": "raw shrimp",
+     "unit": "g",
+     "group": null,
+     "display": "300 g raw shrimp, peeled and deveined",
+     "optional": false,
+     "quantity": 300,
+     "preparation_note": "peeled and deveined"
+    },
+    {
+     "name": "onion",
+     "unit": null,
+     "group": null,
+     "display": "1 onion, chopped",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": "chopped"
+    },
+    {
+     "name": "garlic",
+     "unit": "cloves",
+     "group": null,
+     "display": "3 cloves garlic, crushed",
+     "optional": false,
+     "quantity": 3,
+     "preparation_note": "crushed"
+    },
+    {
+     "name": "scotch bonnet chilli",
+     "unit": null,
+     "group": null,
+     "display": "1 scotch bonnet chilli, whole",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": "whole"
+    },
+    {
+     "name": "salt",
+     "unit": "tsp",
+     "group": null,
+     "display": "0.5 tsp salt",
+     "optional": false,
+     "quantity": 0.5,
+     "preparation_note": null
+    },
+    {
+     "name": "vegetable stock cube",
+     "unit": null,
+     "group": null,
+     "display": "1 vegetable stock cube",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "red palm oil",
+     "unit": "tbsp",
+     "group": null,
+     "display": "3 tbsp red palm oil",
+     "optional": false,
+     "quantity": 3,
+     "preparation_note": null
+    },
+    {
+     "name": "water",
+     "unit": "litres",
+     "group": null,
+     "display": "1.5 litres water",
+     "optional": false,
+     "quantity": 1.5,
+     "preparation_note": null
+    }
+   ],
+   "steps": [
+    {
+     "step": 1,
+     "instruction": "Bring the water to a rolling boil. Add the cassava leaves and cook without a lid for 45 minutes, until they lose their raw, grassy smell."
+    },
+    {
+     "step": 2,
+     "instruction": "Drain through a fine sieve and discard the liquid."
+    },
+    {
+     "step": 3,
+     "instruction": "Melt the palm oil in a clean pot over medium heat. Fry the onion for 5 minutes and the garlic for 1 minute."
+    },
+    {
+     "step": 4,
+     "instruction": "Add the leaves, coconut milk, vegetable stock cube, salt and whole scotch bonnet. Stir until the cube breaks down."
+    },
+    {
+     "step": 5,
+     "instruction": "Simmer over low heat for 15 to 18 minutes, stirring often, until creamy and dark green."
+    },
+    {
+     "step": 6,
+     "instruction": "Stir in the shrimp and cook for 4 to 5 minutes, just until pink and firm. Adding them late keeps them from toughening."
+    },
+    {
+     "step": 7,
+     "instruction": "Lift out the scotch bonnet and serve with rice."
+    }
+   ],
+   "prep_time": 15,
+   "cook_time": 50,
+   "servings": 4,
+   "difficulty": "Medium",
+   "tags": null,
+   "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/matapa-guinea-bissau.jpg",
+   "slug": "matapa-guinea-bissau",
+   "is_african": true,
+   "created_at": "2026-06-05T18:57:15.247028+00:00",
+   "updated_at": "2026-12-29T18:02:37.579421+00:00",
+   "created_by": null,
+   "continent": "Africa",
+   "dish_id": "355ddb7f-4dc8-491e-a96a-e7422583151f",
+   "brief_description": "Cassava leaves in coconut milk with clams or shrimp — a dish that crosses from Mozambique to Guinea-Bissau.",
+   "history": "Matapa reflects the extraordinary connection between Guinea-Bissau and Mozambique via Portuguese colonial networks. The dish is identical in both countries — cassava leaves cooked in coconut milk — because Portuguese traders and administrators moved this preparation across Portuguese African colonies in the 16th–20th centuries. In Guinea-Bissau, it is particularly associated with the Bijagós Islands, where coconut palms and shellfish are abundant.",
+   "cook_time_minutes": 75,
+   "cuisine_type": "Guinea-Bissau",
+   "prep_time_minutes": 20,
+   "category": "Stew",
+   "calories": 458,
+   "protein": 25,
+   "carbs": 21,
+   "fats": 34,
+   "variant_type": "Modern_City",
+   "heat_level": null,
+   "heat_profile": null,
+   "is_verified_authentic": false,
+   "world_equivalent_dish": null,
+   "global_rank_taste_atlas": null,
+   "cultural_heritage_status": "None",
+   "umami_level": null,
+   "carbon_footprint_score": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ],
+   "occasion_tags": [],
+   "allergen_tags": [
+    "shellfish"
+   ],
+   "history_sources": [],
+   "item_type": null,
+   "safety_notes": "Cassava leaves are poisonous raw. Pound them finely and boil them uncovered for the full 45 minutes.",
+   "verification_status": null,
+   "content_rights_status": "legacy_unreviewed",
+   "rights_notes": null,
+   "diet_claims_verified": false,
+   "diet_claims_verified_by": null,
+   "diet_claims_verified_at": null,
+   "country_id": "d4f53079-e5e0-4805-8d4d-4a77be168074",
+   "geo_scope": "country",
+   "status": "published",
+   "published_at": "2026-12-12T23:45:23.963749+00:00",
+   "noindex": false,
+   "passive_time_minutes": null,
+   "total_time_minutes": 95,
+   "avg_rating": null,
+   "rating_count": 0,
+   "trust_badge": "community"
+  },
+  {
+   "id": "90ab1823-e337-4263-a07a-7c7b7426a7aa",
+   "name": "Matapa",
+   "country": "Mozambique",
+   "region_id": "c3aeadc3-06ff-4754-98d4-cff7278b53c1",
+   "summary": "Creamy coastal greens.",
+   "ingredients": [
+    {
+     "name": "cassava leaves"
+    },
+    {
+     "name": "coconut milk"
+    },
+    {
+     "name": "peanuts or cashews"
+    },
+    {
+     "name": "garlic"
+    },
+    {
+     "name": "prawns (optional)"
+    },
+    {
+     "name": "oil"
+    },
+    {
+     "name": "salt"
+    }
+   ],
+   "steps": [
+    "Wash cassava leaves thoroughly and pound them using a mortar and pestle (or finely pulse in a food processor) until they form a coarse paste. This breaks down fibers and reduces bitterness. Set aside.",
+    "In a dry pan, lightly toast the raw peanuts over medium heat until fragrant, then grind them into a coarse paste. Set aside.",
+    "In a large pot, combine the pounded cassava leaves with 1 cup of water. Bring to a boil and simmer for at least 1-2 hours, stirring occasionally, adding more water if it becomes too dry. This long cooking process is crucial to remove any lingering bitterness.",
+    "Drain any excess water from the cassava leaves. Add the chopped onion, minced garlic, and the grounded peanut paste to the pot with the cassava leaves. Mix well.",
+    "Pour in the coconut milk and add the dried shrimp (if using) and salt. Bring the mixture to a gentle boil, then reduce heat to low.",
+    "Simmer for another 30-45 minutes, stirring frequently to prevent sticking, until the matapa thickens and the flavors meld. The final consistency should be creamy."
+   ],
+   "prep_time": 30,
+   "cook_time": 45,
+   "servings": 4,
+   "difficulty": "Medium",
+   "tags": [
+    "mozambique",
+    "matapa",
+    "cassava",
+    "coconut",
+    "peanut",
+    "greens",
+    "southern-africa"
+   ],
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Paparis_em_Lisboa.JPG/1280px-Paparis_em_Lisboa.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "slug": "matapa-mozambique",
+   "is_african": true,
+   "created_at": "2025-09-03T14:03:00.705357+00:00",
+   "updated_at": "2026-12-12T23:51:36.767034+00:00",
+   "created_by": null,
+   "continent": "Africa",
+   "dish_id": "7d608a6f-1b95-459e-9f06-1e9215def089",
+   "brief_description": null,
+   "history": "Matapa is a traditional Mozambican dish of cassava leaves cooked with ground peanuts, coconut milk, and crab or shrimp. This dish reflects the coastal Swahili and Portuguese colonial influences on Mozambican cuisine. The combination of African, Asian, and European elements creates a uniquely Mozambican flavor.",
+   "cook_time_minutes": 150,
+   "cuisine_type": null,
+   "prep_time_minutes": 30,
+   "category": null,
+   "calories": 450,
+   "protein": 18,
+   "carbs": 35,
+   "fats": 30,
+   "variant_type": "Modern_City",
+   "heat_level": 0,
+   "heat_profile": null,
+   "is_verified_authentic": true,
+   "world_equivalent_dish": null,
+   "global_rank_taste_atlas": null,
+   "cultural_heritage_status": "None",
+   "umami_level": null,
+   "carbon_footprint_score": null,
+   "dietary_tags": [
+    "gluten-free",
+    "dairy-free",
+    "pescatarian"
+   ],
+   "occasion_tags": [
+    "everyday",
+    "family meal"
+   ],
+   "allergen_tags": [
+    "peanut",
+    "shellfish"
+   ],
+   "history_sources": [],
+   "item_type": null,
+   "safety_notes": null,
+   "verification_status": null,
+   "content_rights_status": "legacy_unreviewed",
+   "rights_notes": null,
+   "diet_claims_verified": false,
+   "diet_claims_verified_by": null,
+   "diet_claims_verified_at": null,
+   "country_id": "c7325f22-303e-42c5-8e03-f3b13b8edec5",
+   "geo_scope": "country",
+   "status": "draft",
+   "published_at": null,
+   "noindex": false,
+   "passive_time_minutes": null,
+   "total_time_minutes": 180,
+   "avg_rating": null,
+   "rating_count": 0,
+   "trust_badge": "community"
+  },
+  {
+   "id": "a82873e0-0178-41b0-aec9-34f5a154ccff",
+   "name": "Torbojee",
+   "country": "Liberia",
+   "region_id": null,
+   "summary": "Beef and cassava-leaf stew.",
+   "ingredients": [
+    {
+     "name": "stewing beef",
+     "unit": "g",
+     "group": null,
+     "display": "400 g stewing beef, cubed",
+     "optional": false,
+     "quantity": 400,
+     "preparation_note": "cubed"
+    },
+    {
+     "name": "cassava leaves",
+     "unit": "g",
+     "group": null,
+     "display": "500 g cassava leaves, finely ground",
+     "optional": false,
+     "quantity": 500,
+     "preparation_note": "finely ground"
+    },
+    {
+     "name": "palm oil",
+     "unit": "tbsp",
+     "group": null,
+     "display": "5 tbsp palm oil",
+     "optional": false,
+     "quantity": 5,
+     "preparation_note": null
+    },
+    {
+     "name": "onion",
+     "unit": null,
+     "group": null,
+     "display": "1 onion, chopped",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": "chopped"
+    },
+    {
+     "name": "hot chillies",
+     "unit": null,
+     "group": null,
+     "display": "2 hot chillies, pounded",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": "pounded"
+    },
+    {
+     "name": "bicarbonate of soda",
+     "unit": "tsp",
+     "group": null,
+     "display": "0.25 tsp bicarbonate of soda",
+     "optional": false,
+     "quantity": 0.25,
+     "preparation_note": null
+    },
+    {
+     "name": "salt",
+     "unit": "tsp",
+     "group": null,
+     "display": "1 tsp salt",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "water",
+     "unit": "litres",
+     "group": null,
+     "display": "2 litres water",
+     "optional": false,
+     "quantity": 2,
+     "preparation_note": null
+    }
+   ],
+   "steps": [
+    {
+     "step": 1,
+     "instruction": "Boil the cassava leaves in 1.4 litres of the water for 1 hour with the lid off. Strain through a sieve, press out the liquid and discard it."
+    },
+    {
+     "step": 2,
+     "instruction": "While the leaves boil, brown the beef in 2 tablespoons of the palm oil for 10 minutes over fairly high heat."
+    },
+    {
+     "step": 3,
+     "instruction": "Add the onion, chillies and salt to the beef and fry for 5 minutes. Pour in the last 600 ml of water and simmer, covered, for 45 minutes."
+    },
+    {
+     "step": 4,
+     "instruction": "Stir the bicarbonate of soda into the beef. It stands in for the country soda used in Liberia, and it will fizz briefly."
+    },
+    {
+     "step": 5,
+     "instruction": "Mix in the boiled leaves and the remaining palm oil."
+    },
+    {
+     "step": 6,
+     "instruction": "Cook on low for 40 minutes, stirring often. Add a splash of water if it catches before the beef is tender."
+    },
+    {
+     "step": 7,
+     "instruction": "Serve when the stew is dark, soft and slick with oil, alongside fufu or rice."
+    }
+   ],
+   "prep_time": 20,
+   "cook_time": 80,
+   "servings": 4,
+   "difficulty": "Medium",
+   "tags": [
+    "stew",
+    "heritage"
+   ],
+   "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/torbojee-liberia.jpg",
+   "slug": "torbojee-liberia",
+   "is_african": true,
+   "created_at": "2026-07-24T12:37:26.504542+00:00",
+   "updated_at": "2026-12-29T18:03:12.428377+00:00",
+   "created_by": null,
+   "continent": "Africa",
+   "dish_id": "8cd032e5-10fc-4ebd-b06f-a3887d937120",
+   "brief_description": null,
+   "history": "Beef and cassava-leaf stew from Bassa villages, thick with palm oil. Within the wider food culture of Liberia: Liberian cuisine refers to the cuisine of Liberia. It is centered on rice, cassava, plantain, yam, tropical fruits and vegetables (potatoes, greens, cassava leaf, okra, cabbage), as well as fish and meat. Liberian cuisine is also influenced by African Americans through Americo-Liberians and Caribbean food and recipes. Liberia also has a tradition of baking, including cornbread, sour bread, rice bread, banana bread, and cakes.",
+   "cook_time_minutes": 100,
+   "cuisine_type": null,
+   "prep_time_minutes": 25,
+   "category": "Stew",
+   "calories": 457,
+   "protein": 29,
+   "carbs": 15,
+   "fats": 33,
+   "variant_type": "Modern_City",
+   "heat_level": null,
+   "heat_profile": null,
+   "is_verified_authentic": true,
+   "world_equivalent_dish": null,
+   "global_rank_taste_atlas": null,
+   "cultural_heritage_status": "None",
+   "umami_level": null,
+   "carbon_footprint_score": null,
+   "dietary_tags": [
+    "dairy-free",
+    "gluten-free",
+    "halal",
+    "nut-free"
+   ],
+   "occasion_tags": [],
+   "allergen_tags": [],
+   "history_sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Liberian_cuisine",
+     "title": "Liberian cuisine",
+     "publisher": "Wikipedia"
+    }
+   ],
+   "item_type": null,
+   "safety_notes": "Cassava leaves are unsafe raw or lightly cooked. Give them the full hour of boiling and never use the first water.",
+   "verification_status": null,
+   "content_rights_status": "legacy_unreviewed",
+   "rights_notes": null,
+   "diet_claims_verified": false,
+   "diet_claims_verified_by": null,
+   "diet_claims_verified_at": null,
+   "country_id": "b03945e5-ac7b-498b-afb6-7f0f05002abe",
+   "geo_scope": "country",
+   "status": "published",
+   "published_at": "2026-12-12T23:45:23.963749+00:00",
+   "noindex": false,
+   "passive_time_minutes": null,
+   "total_time_minutes": 125,
+   "avg_rating": null,
+   "rating_count": 0,
+   "trust_badge": "community"
+  },
+  {
+   "id": "4108b260-5146-4ec8-b0a6-c49704f14cbd",
+   "name": "Tzatziki",
+   "country": "Egypt",
+   "region_id": null,
+   "summary": "Cooling yogurt and cucumber dip infused with garlic, olive oil, and mint.",
+   "ingredients": [
+    {
+     "name": "Persian cucumber",
+     "unit": null,
+     "group": null,
+     "display": "1 Persian cucumber (about 120 g)",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "salt",
+     "unit": "tsp",
+     "group": null,
+     "display": "0.5 tsp salt",
+     "optional": false,
+     "quantity": 0.5,
+     "preparation_note": null
+    },
+    {
+     "name": "Greek yogurt",
+     "unit": "g",
+     "group": null,
+     "display": "375 g Greek yogurt",
+     "optional": false,
+     "quantity": 375,
+     "preparation_note": null
+    },
+    {
+     "name": "garlic",
+     "unit": "clove",
+     "group": null,
+     "display": "1 clove garlic, finely grated",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": "finely grated"
+    },
+    {
+     "name": "olive oil",
+     "unit": "tbsp",
+     "group": null,
+     "display": "1 tbsp olive oil",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "white vinegar",
+     "unit": "tsp",
+     "group": null,
+     "display": "1 tsp white vinegar",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": null
+    },
+    {
+     "name": "fresh mint",
+     "unit": "tbsp",
+     "group": null,
+     "display": "1 tbsp fresh mint, finely chopped",
+     "optional": false,
+     "quantity": 1,
+     "preparation_note": "finely chopped"
+    }
+   ],
+   "steps": [
+    {
+     "step": 1,
+     "instruction": "Grate the cucumber on the coarse side of the grater. Mix it with half the salt and let it sit for 5 minutes."
+    },
+    {
+     "step": 2,
+     "instruction": "Wrap it in a clean tea towel and wring hard over the sink until hardly any liquid drips out. Wet cucumber makes a runny dip."
+    },
+    {
+     "step": 3,
+     "instruction": "Combine the garlic, olive oil, vinegar and remaining salt in a bowl, then stir in the Greek yogurt."
+    },
+    {
+     "step": 4,
+     "instruction": "Fold the cucumber and mint through the yogurt with a spoon."
+    },
+    {
+     "step": 5,
+     "instruction": "Refrigerate for 30 minutes so the garlic mellows. Stir again and serve cold with grilled meat, fried vegetables or bread. Use within 2 days."
+    }
+   ],
+   "prep_time": 10,
+   "cook_time": 0,
+   "servings": 4,
+   "difficulty": "Easy",
+   "tags": [
+    "Setting the Table",
+    "Egypt",
+    "Egyptian"
+   ],
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Tzatziki_IMGP1411.jpg/1280px-Tzatziki_IMGP1411.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "slug": "tzatziki",
+   "is_african": true,
+   "created_at": "2026-11-06T15:49:38.400071+00:00",
+   "updated_at": "2026-12-29T18:01:53.708911+00:00",
+   "created_by": null,
+   "continent": "Africa",
+   "dish_id": null,
+   "brief_description": "Refreshing strained Greek yogurt dip with grated cucumber and garlic.",
+   "history": "Adopted from Mediterranean culinary traditions, pairing naturally with Middle Eastern grilled meats. Provides a cooling contrast to spiced, smoky grilled dishes. Native name: تزاتيكي. Pronounced tzah-tzee-kee.",
+   "cook_time_minutes": 0,
+   "cuisine_type": "Egyptian",
+   "prep_time_minutes": 10,
+   "category": "Condiment",
+   "calories": 97,
+   "protein": 3,
+   "carbs": 6,
+   "fats": 7,
+   "variant_type": "Modern_City",
+   "heat_level": null,
+   "heat_profile": null,
+   "is_verified_authentic": true,
+   "world_equivalent_dish": null,
+   "global_rank_taste_atlas": null,
+   "cultural_heritage_status": "None",
+   "umami_level": null,
+   "carbon_footprint_score": null,
+   "dietary_tags": [],
+   "occasion_tags": [],
+   "allergen_tags": [
+    "dairy"
+   ],
+   "history_sources": [],
+   "item_type": "recipe",
+   "safety_notes": null,
+   "verification_status": null,
+   "content_rights_status": "legacy_unreviewed",
+   "rights_notes": null,
+   "diet_claims_verified": false,
+   "diet_claims_verified_by": null,
+   "diet_claims_verified_at": null,
+   "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+   "geo_scope": "country",
+   "status": "published",
+   "published_at": "2026-12-12T23:45:23.963749+00:00",
+   "noindex": false,
+   "passive_time_minutes": 30,
+   "total_time_minutes": 10,
+   "avg_rating": null,
+   "rating_count": 0,
+   "trust_badge": "community"
+  },
+  {
+   "id": "2ede1837-b978-46d9-8025-c986b9df9cf2",
+   "name": "Tzatziki with Pita Chips",
+   "country": "GR",
+   "region_id": null,
+   "summary": "Cool yogurt-cucumber dip with homemade toasted pita.",
+   "ingredients": [
+    {
+     "name": "yogurt",
+     "unit": "cup",
+     "quantity": 1
+    },
+    {
+     "name": "cucumber",
+     "unit": "cup",
+     "quantity": 0.5
+    },
+    {
+     "name": "garlic",
+     "unit": "clove",
+     "quantity": 1
+    },
+    {
+     "name": "dill",
+     "unit": "tbsp",
+     "quantity": 1
+    },
+    {
+     "name": "lemon juice",
+     "unit": "tbsp",
+     "quantity": 1
+    },
+    {
+     "name": "pita bread",
+     "unit": "pieces",
+     "quantity": 4
+    }
+   ],
+   "steps": [
+    "Grate cucumber, squeeze dry.",
+    "Mix with yogurt, garlic, dill, lemon.",
+    "Cut pita into wedges, toast until crisp."
+   ],
+   "prep_time": 15,
+   "cook_time": 10,
+   "servings": 4,
+   "difficulty": "Easy",
+   "tags": [
+    "appetizer",
+    "greek",
+    "dip",
+    "vegetarian"
+   ],
+   "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Kreta_%28GR%29%2C_Rethymno%2C_K%C3%BCchenutensilien_--_2023_--_8185.jpg/1280px-Kreta_%28GR%29%2C_Rethymno%2C_K%C3%BCchenutensilien_--_2023_--_8185.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "slug": "tzatziki-pita-gr",
+   "is_african": false,
+   "created_at": "2025-09-04T18:15:58.176925+00:00",
+   "updated_at": "2026-12-12T23:51:36.767034+00:00",
+   "created_by": null,
+   "continent": "Europe",
+   "dish_id": "f5ce96ce-0402-42b1-aac3-145991ad8c82",
+   "brief_description": null,
+   "history": "Tzatziki is a classic Greek condiment of yogurt, cucumber, garlic, and olive oil. Its origins trace to the Persian \"mast-o-khiar\" but it became quintessentially Greek. Tzatziki embodies the Mediterranean philosophy of simple, fresh ingredients and has been a cornerstone of Greek mezze culture for centuries.",
+   "cook_time_minutes": 10,
+   "cuisine_type": null,
+   "prep_time_minutes": 15,
+   "category": null,
+   "calories": 231,
+   "protein": 8,
+   "carbs": 29,
+   "fats": 5,
+   "variant_type": "Modern_City",
+   "heat_level": null,
+   "heat_profile": null,
+   "is_verified_authentic": false,
+   "world_equivalent_dish": null,
+   "global_rank_taste_atlas": null,
+   "cultural_heritage_status": "None",
+   "umami_level": null,
+   "carbon_footprint_score": null,
+   "dietary_tags": [],
+   "occasion_tags": [],
+   "allergen_tags": [],
+   "history_sources": [],
+   "item_type": null,
+   "safety_notes": null,
+   "verification_status": null,
+   "content_rights_status": "legacy_unreviewed",
+   "rights_notes": null,
+   "diet_claims_verified": false,
+   "diet_claims_verified_by": null,
+   "diet_claims_verified_at": null,
+   "country_id": "b9c72b89-f2e2-46d8-83a1-394a0475916e",
+   "geo_scope": "country",
+   "status": "draft",
+   "published_at": null,
+   "noindex": true,
+   "passive_time_minutes": null,
+   "total_time_minutes": 25,
+   "avg_rating": null,
+   "rating_count": 0,
+   "trust_badge": "community"
+  }
+ ],
+ "dishes": [
+  {
+   "id": "1cc5af1f-eba0-456b-83e8-c905639d05aa",
+   "name": "Kanya",
+   "region": "Central Africa",
+   "country": "Chad",
+   "continent": "Africa",
+   "summary": "Peanut-rice fudge.",
+   "created_at": "2026-07-24T12:36:54.595164+00:00",
+   "updated_at": "2026-08-04T14:28:19.549+00:00",
+   "original_name_native": "Kanya",
+   "audio_pronunciation_url": null,
+   "phonetic_spelling": "kahn-yah",
+   "cultural_significance": "Kanya holds a notable place in Chadian snack culture, often prepared in homes across various ethnic groups, including the Sara and Toubou. While it is a common everyday snack, it gains prominence during specific social gatherings and celebrations. It is frequently offered as a welcoming treat to guests, signifying hospitality. Women typically prepare kanya, often involving collective effort within households or communities, making it a symbol of domestic skill and communal bonding. Its dense and satisfying nature also makes it a popular food for children and as a quick energy boost for those working in fields or undertaking long journeys.",
+   "primary_tribe_ethnicity": "Sara",
+   "slug": "kanya-chad",
+   "cultural_sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Chadian_cuisine",
+     "title": "Chadian cuisine",
+     "publisher": "Wikipedia"
+    }
+   ],
+   "country_id": "9f480a0e-6947-438d-8fbb-3a4b42322889",
+   "content_quality": "reviewed",
+   "noindex": false
+  },
+  {
+   "id": "1e33b149-7855-4cc5-b87c-56eea71d5d82",
+   "name": "Conkies",
+   "region": "West Africa",
+   "country": "Ghana",
+   "continent": "Africa",
+   "summary": "Steamed cornmeal and coconut parcels in banana leaf — a festive Ghanaian Independence Day sweet.",
+   "created_at": "2026-06-05T18:57:11.962995+00:00",
+   "updated_at": "2026-06-05T18:57:11.962995+00:00",
+   "original_name_native": "Conkies",
+   "audio_pronunciation_url": null,
+   "phonetic_spelling": null,
+   "cultural_significance": "Conkies are eaten on Ghana's Independence Day (March 6) and is a specifically Ghanaian-Fante festive food. The dish likely developed along the Gold Coast during the colonial period, with cornmeal replacing indigenous grain and coconut (introduced from Asia) adding sweetness. The banana-leaf wrapping is a connection to ancient West African food preparation. Similar preparations exist in Barbados (also called conkies), brought by enslaved Ghanaians to the Caribbean.",
+   "primary_tribe_ethnicity": null,
+   "slug": "conkies-ghana",
+   "cultural_sources": [],
+   "country_id": "9e7fb88b-df56-408a-90bc-6e93ee36dc50",
+   "content_quality": "draft",
+   "noindex": false
+  },
+  {
+   "id": "355ddb7f-4dc8-491e-a96a-e7422583151f",
+   "name": "Matapa",
+   "region": "West Africa",
+   "country": "Guinea-Bissau",
+   "continent": "Africa",
+   "summary": "Cassava leaves in coconut milk with clams or shrimp — a dish that crosses from Mozambique to Guinea-Bissau.",
+   "created_at": "2026-06-05T18:57:15.247028+00:00",
+   "updated_at": "2026-06-05T18:57:15.247028+00:00",
+   "original_name_native": "Matapa",
+   "audio_pronunciation_url": null,
+   "phonetic_spelling": null,
+   "cultural_significance": "Matapa reflects the extraordinary connection between Guinea-Bissau and Mozambique via Portuguese colonial networks. The dish is identical in both countries — cassava leaves cooked in coconut milk — because Portuguese traders and administrators moved this preparation across Portuguese African colonies in the 16th–20th centuries. In Guinea-Bissau, it is particularly associated with the Bijagós Islands, where coconut palms and shellfish are abundant.",
+   "primary_tribe_ethnicity": null,
+   "slug": "matapa-guinea-bissau",
+   "cultural_sources": [],
+   "country_id": "d4f53079-e5e0-4805-8d4d-4a77be168074",
+   "content_quality": "draft",
+   "noindex": false
+  },
+  {
+   "id": "5e4be7d6-75d4-40f1-831c-003512dc2036",
+   "name": "Benachin (Fish)",
+   "region": "West Africa",
+   "country": "Senegal",
+   "continent": "Africa",
+   "summary": "Landward version of thiéboudienne using meat from the interior — adapted for Senegal's Sahel communities.",
+   "created_at": "2026-06-05T18:57:10.281223+00:00",
+   "updated_at": "2026-06-05T18:57:10.281223+00:00",
+   "original_name_native": "Ceebu Jën Yappa",
+   "audio_pronunciation_url": null,
+   "phonetic_spelling": null,
+   "cultural_significance": "This inland adaptation of thiéboudienne emerged as Senegalese cooking spread from the coast to the Sahelian interior. Communities without access to fresh fish substituted lamb and beef, while retaining the fermented fish condiments (yeet, guedj) that provide umami. The Pulaar-speaking communities of eastern Senegal developed this variant, and it remains the dominant rice dish in non-coastal Senegambia.",
+   "primary_tribe_ethnicity": null,
+   "slug": "benachin-fish-senegal",
+   "cultural_sources": [],
+   "country_id": "bcb3a9a2-a0af-4ec9-a25b-8ebe20928973",
+   "content_quality": "draft",
+   "noindex": false
+  },
+  {
+   "id": "7d608a6f-1b95-459e-9f06-1e9215def089",
+   "name": "Matapa",
+   "region": "Southern Africa",
+   "country": "Mozambique",
+   "continent": "Africa",
+   "summary": null,
+   "created_at": "2026-03-18T13:19:15.930458+00:00",
+   "updated_at": "2026-03-18T13:19:15.930458+00:00",
+   "original_name_native": null,
+   "audio_pronunciation_url": null,
+   "phonetic_spelling": null,
+   "cultural_significance": "A traditional dish deeply rooted in the culinary heritage of Mozambique, representing centuries of indigenous cooking wisdom and communal dining traditions.",
+   "primary_tribe_ethnicity": null,
+   "slug": "matapa-mozambique",
+   "cultural_sources": [],
+   "country_id": "c7325f22-303e-42c5-8e03-f3b13b8edec5",
+   "content_quality": "template",
+   "noindex": true
+  },
+  {
+   "id": "8cd032e5-10fc-4ebd-b06f-a3887d937120",
+   "name": "Torbojee",
+   "region": "West Africa",
+   "country": "Liberia",
+   "continent": "Africa",
+   "summary": "Beef and cassava-leaf stew.",
+   "created_at": "2026-07-24T12:36:54.595164+00:00",
+   "updated_at": "2026-07-24T12:36:54.595164+00:00",
+   "original_name_native": "Torbojee",
+   "audio_pronunciation_url": null,
+   "phonetic_spelling": "tor-BOH-jee",
+   "cultural_significance": "Beef and cassava-leaf stew from Bassa villages, thick with palm oil.",
+   "primary_tribe_ethnicity": null,
+   "slug": "torbojee-liberia",
+   "cultural_sources": [],
+   "country_id": "b03945e5-ac7b-498b-afb6-7f0f05002abe",
+   "content_quality": "draft",
+   "noindex": false
+  },
+  {
+   "id": "99522caf-e796-4a3d-b12e-f38e0a359d4b",
+   "name": "Kittelly",
+   "region": "West Africa",
+   "country": "Liberia",
+   "continent": "Africa",
+   "summary": "Sesame-cassava cakes.",
+   "created_at": "2026-07-24T12:36:54.595164+00:00",
+   "updated_at": "2026-08-04T14:29:05.105+00:00",
+   "original_name_native": "Kittelly",
+   "audio_pronunciation_url": null,
+   "phonetic_spelling": "kih-TEH-lee",
+   "cultural_significance": "Kittelly holds a place in Liberian cuisine as a versatile and accessible food, often prepared in homes across various communities. It is typically a dish made by women, who process the cassava and sesame to create the cakes. While not strictly tied to grand ceremonies, it serves as a comforting and practical meal or snack. It can be found in everyday settings, from family meals to street food vendors, reflecting its broad appeal. Its simplicity and use of local ingredients make it a resilient food, particularly important in times when other food sources might be scarce. The act of preparing and sharing kittelly reinforces communal bonds and practical sustenance within families.",
+   "primary_tribe_ethnicity": null,
+   "slug": "kittelly-liberia",
+   "cultural_sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Liberian_cuisine",
+     "title": "Liberian cuisine",
+     "publisher": "Wikipedia"
+    }
+   ],
+   "country_id": "b03945e5-ac7b-498b-afb6-7f0f05002abe",
+   "content_quality": "reviewed",
+   "noindex": false
+  },
+  {
+   "id": "f5ce96ce-0402-42b1-aac3-145991ad8c82",
+   "name": "Tzatziki with Pita Chips",
+   "region": null,
+   "country": "GR",
+   "continent": "Europe",
+   "summary": null,
+   "created_at": "2026-03-18T13:19:15.930458+00:00",
+   "updated_at": "2026-03-18T13:19:15.930458+00:00",
+   "original_name_native": null,
+   "audio_pronunciation_url": null,
+   "phonetic_spelling": null,
+   "cultural_significance": "A beloved dish from GR, representing the distinctive culinary identity and gastronomic traditions of European cuisine.",
+   "primary_tribe_ethnicity": null,
+   "slug": "tzatziki-with-pita-chips-gr",
+   "cultural_sources": [],
+   "country_id": "b9c72b89-f2e2-46d8-83a1-394a0475916e",
+   "content_quality": "template",
+   "noindex": true
+  }
+ ]
+}

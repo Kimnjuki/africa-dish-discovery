@@ -1,0 +1,118 @@
+{
+  "view": " SELECT id,\n    slug,\n    name,\n    status,\n    noindex,\n    content_rights_status,\n    country,\n    is_african,\n    array_remove(ARRAY[\n        CASE\n            WHEN country_id IS NULL AND geo_scope = 'country'::text THEN 'missing_country'::text\n            ELSE NULL::text\n        END,\n        CASE\n            WHEN content_rights_status = ANY (ARRAY['needs_review'::content_rights_status, 'quarantined'::content_rights_status]) THEN 'rights_unconfirmed'::text\n            ELSE NULL::text\n        END,\n        CASE\n            WHEN (( SELECT count(*)::integer AS count\n               FROM recipe_ingredients ri\n              WHERE ri.recipe_id = r.id)) < 3 THEN 'ingredients_not_normalised'::text\n            ELSE NULL::text\n        END,\n        CASE\n            WHEN prep_time_minutes IS NULL OR cook_time_minutes IS NULL THEN 'missing_times'::text\n            ELSE NULL::text\n        END,\n        CASE\n            WHEN servings IS NULL THEN 'missing_servings'::text\n            ELSE NULL::text\n        END,\n        CASE\n            WHEN COALESCE(summary, ''::text) = ''::text THEN 'missing_summary'::text\n            ELSE NULL::text\n        END,\n        CASE\n            WHEN NOT COALESCE(is_african, false) THEN 'non_african_pending_d1'::text\n            ELSE NULL::text\n        END,\n        CASE\n            WHEN image_url IS NULL OR btrim(image_url) = ''::text THEN 'missing_image'::text\n            ELSE NULL::text\n        END,\n        CASE\n            WHEN steps IS NULL OR jsonb_typeof(steps) <> 'array'::text OR jsonb_array_length(steps) < 2 THEN 'missing_steps'::text\n            ELSE NULL::text\n        END], NULL::text) AS blockers\n   FROM recipes r;",
+  "stepsCols": [
+    {
+      "column_name": "id",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()"
+    },
+    {
+      "column_name": "recipe_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "column_name": "step_number",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "column_name": "instruction",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "column_name": "duration_seconds",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "column_name": "temperature_c",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "column_name": "heat_note",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "column_name": "created_at",
+      "is_nullable": "NO",
+      "column_default": "now()"
+    }
+  ],
+  "stepsConstraints": [
+    {
+      "conname": "recipe_steps_duration_seconds_check",
+      "def": "CHECK (((duration_seconds IS NULL) OR ((duration_seconds >= 1) AND (duration_seconds <= 604800))))"
+    },
+    {
+      "conname": "recipe_steps_instruction_check",
+      "def": "CHECK ((length(btrim(instruction)) > 0))"
+    },
+    {
+      "conname": "recipe_steps_pkey",
+      "def": "PRIMARY KEY (id)"
+    },
+    {
+      "conname": "recipe_steps_recipe_id_fkey",
+      "def": "FOREIGN KEY (recipe_id) REFERENCES recipes(id) ON DELETE CASCADE"
+    },
+    {
+      "conname": "recipe_steps_recipe_id_step_number_key",
+      "def": "UNIQUE (recipe_id, step_number)"
+    },
+    {
+      "conname": "recipe_steps_step_number_check",
+      "def": "CHECK ((step_number > 0))"
+    }
+  ],
+  "recipeTriggers": [
+    {
+      "tgname": "trg_assert_publishable",
+      "tgenabled": "O",
+      "def": "CREATE TRIGGER trg_assert_publishable BEFORE INSERT OR UPDATE OF status ON public.recipes FOR EACH ROW EXECUTE FUNCTION assert_recipe_publishable()"
+    },
+    {
+      "tgname": "trg_assert_trust_badge_verified",
+      "tgenabled": "O",
+      "def": "CREATE TRIGGER trg_assert_trust_badge_verified BEFORE INSERT OR UPDATE OF trust_badge ON public.recipes FOR EACH ROW EXECUTE FUNCTION assert_trust_badge_verified()"
+    },
+    {
+      "tgname": "trg_block_legacy_writes",
+      "tgenabled": "O",
+      "def": "CREATE TRIGGER trg_block_legacy_writes BEFORE UPDATE ON public.recipes FOR EACH ROW EXECUTE FUNCTION block_legacy_writes()"
+    },
+    {
+      "tgname": "trg_sync_recipe_country_text",
+      "tgenabled": "O",
+      "def": "CREATE TRIGGER trg_sync_recipe_country_text BEFORE INSERT OR UPDATE OF country_id, geo_scope ON public.recipes FOR EACH ROW EXECUTE FUNCTION sync_recipe_country_text()"
+    },
+    {
+      "tgname": "update_recipes_updated_at",
+      "tgenabled": "O",
+      "def": "CREATE TRIGGER update_recipes_updated_at BEFORE UPDATE ON public.recipes FOR EACH ROW EXECUTE FUNCTION update_updated_at_column()"
+    }
+  ],
+  "luwombo": [
+    {
+      "slug": "luwombo-nsenene-uganda",
+      "image_url": "https://images.unsplash.com/photo-1558857563-b371033873b8?w=800&q=80&auto=format&fit=crop"
+    },
+    {
+      "slug": "luwombo-uganda",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/luwombo-uganda.jpg"
+    }
+  ],
+  "groundnut": {
+    "ingredient_id": "63af8c94-4cad-4c84-b19a-6e9f55a76aa2",
+    "score": "1.0",
+    "via": "alias_exact"
+  },
+  "cowpea": {
+    "ingredient_id": "6ede4282-a061-4d54-b07e-b8fe17e35f4e",
+    "score": "0.666667",
+    "via": "alias_trgm"
+  }
+}

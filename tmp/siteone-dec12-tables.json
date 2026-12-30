@@ -1,0 +1,1897 @@
+{
+  "tableTitles": {
+    "404": "404 URLs",
+    "redirects": "Redirected URLs",
+    "certificate-info": "SSL/TLS info",
+    "fastest-urls": "TOP fastest URLs",
+    "slowest-urls": "TOP slowest URLs",
+    "seo": "SEO metadata",
+    "open-graph": "OpenGraph metadata",
+    "seo-headings": "Heading structure",
+    "headers": "HTTP headers",
+    "headers-values": "HTTP header values",
+    "non-unique-titles": "TOP non-unique titles",
+    "non-unique-descriptions": "TOP non-unique descriptions",
+    "best-practices": "Best practices",
+    "accessibility": "Accessibility",
+    "source-domains": "Source domains",
+    "content-types": "Content types",
+    "content-types-raw": "Content types (MIME types)",
+    "dns": "DNS info",
+    "security": "Security",
+    "analysis-stats": "Analysis stats"
+  },
+  "status400": [],
+  "status404": [
+    "https://www.ladhaquest.com/assets/index-DH_VAsXm.js",
+    "https://www.ladhaquest.com/cdn-cgi/l/email-protection"
+  ],
+  "redirects": [],
+  "seoIssues": [
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "LadhaQuest | Authentic African Recipes from 54 Countries",
+      "descLen": 133,
+      "titleLen": 56
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "About LadhaQuest | Our Mission",
+      "descLen": 86,
+      "titleLen": 30
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "African Food Atlas | Landmark Dishes to Cook",
+      "descLen": 155,
+      "titleLen": 44
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "African Food Blog | LadhaQuest",
+      "descLen": 70,
+      "titleLen": 30
+    },
+    {
+      "flags": [
+        "title-long:62",
+        "missing-canonical"
+      ],
+      "title": "Ethiopian Doro Wat: The Ultimate Spicy Chicken S… | LadhaQuest",
+      "descLen": 145,
+      "titleLen": 62
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "Contact LadhaQuest | Partnerships & Support",
+      "descLen": 85,
+      "titleLen": 43
+    },
+    {
+      "flags": [
+        "desc-short:65",
+        "missing-canonical"
+      ],
+      "title": "African Regional Cuisines | LadhaQuest",
+      "descLen": 65,
+      "titleLen": 38
+    },
+    {
+      "flags": [
+        "desc-short:57",
+        "missing-canonical"
+      ],
+      "title": "Browse Recipes by Country | LadhaQuest",
+      "descLen": 57,
+      "titleLen": 38
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "Cape Verde Food & Recipes | LadhaQuest",
+      "descLen": 144,
+      "titleLen": 38
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "Ethiopia Food & Recipes | LadhaQuest",
+      "descLen": 147,
+      "titleLen": 36
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "Gabon Food & Recipes | LadhaQuest",
+      "descLen": 148,
+      "titleLen": 33
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "Ghana Food & Recipes | LadhaQuest",
+      "descLen": 151,
+      "titleLen": 33
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "Kenya Food & Recipes | LadhaQuest",
+      "descLen": 153,
+      "titleLen": 33
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "Liberia Food & Recipes | LadhaQuest",
+      "descLen": 150,
+      "titleLen": 35
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "Madagascar Food & Recipes | LadhaQuest",
+      "descLen": 151,
+      "titleLen": 38
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "Malawi Food & Recipes | LadhaQuest",
+      "descLen": 149,
+      "titleLen": 34
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "Nigeria Food & Recipes | LadhaQuest",
+      "descLen": 152,
+      "titleLen": 35
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "Sudan Food & Recipes | LadhaQuest",
+      "descLen": 148,
+      "titleLen": 33
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "Tanzania Food & Recipes | LadhaQuest",
+      "descLen": 149,
+      "titleLen": 36
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "Zambia Food & Recipes | LadhaQuest",
+      "descLen": 153,
+      "titleLen": 34
+    },
+    {
+      "flags": [
+        "desc-short:64",
+        "missing-canonical"
+      ],
+      "title": "Cuisine Map of Africa | LadhaQuest",
+      "descLen": 64,
+      "titleLen": 34
+    },
+    {
+      "flags": [
+        "desc-short:68",
+        "missing-canonical"
+      ],
+      "title": "African Cooking Ingredients Guide",
+      "descLen": 68,
+      "titleLen": 33
+    },
+    {
+      "flags": [
+        "desc-short:60",
+        "missing-canonical"
+      ],
+      "title": "African Breakfast, Lunch & Dinner",
+      "descLen": 60,
+      "titleLen": 33
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "LadhaQuest | Authentic African Recipes from 54 Countries",
+      "descLen": 133,
+      "titleLen": 56
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "Privacy Policy | How LadhaQuest Uses Data",
+      "descLen": 89,
+      "titleLen": 41
+    },
+    {
+      "flags": [
+        "desc-short:58",
+        "missing-canonical"
+      ],
+      "title": "Recipe Index by Country & Diet | LadhaQuest",
+      "descLen": 58,
+      "titleLen": 43
+    },
+    {
+      "flags": [
+        "desc-short:28",
+        "missing-canonical"
+      ],
+      "title": "Abacha (African Salad) Recipe — Nigeria | LadhaQuest",
+      "descLen": 28,
+      "titleLen": 52
+    },
+    {
+      "flags": [
+        "desc-short:55",
+        "missing-canonical"
+      ],
+      "title": "Abacha (African Salad) Recipe — Nigeria | LadhaQuest",
+      "descLen": 55,
+      "titleLen": 52
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "Abacha (African Salad) Recipe — Nigeria | LadhaQuest",
+      "descLen": 90,
+      "titleLen": 52
+    },
+    {
+      "flags": [
+        "desc-short:48",
+        "missing-canonical"
+      ],
+      "title": "Abacha with Ugba (Abacha na Ugba) Recipe — Nigeria",
+      "descLen": 48,
+      "titleLen": 50
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "Abala Recipe — Nigeria | LadhaQuest",
+      "descLen": 93,
+      "titleLen": 35
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "Abenkwan Recipe — Ghana | LadhaQuest",
+      "descLen": 88,
+      "titleLen": 36
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "Abula (Abula (Gbegiri + Ewedu + Amala)) Recipe — Nigeria",
+      "descLen": 82,
+      "titleLen": 56
+    },
+    {
+      "flags": [
+        "desc-short:49",
+        "missing-canonical"
+      ],
+      "title": "Achara (Pickled Vegetables) Recipe — Nigeria | LadhaQuest",
+      "descLen": 49,
+      "titleLen": 57
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "Adalu Recipe — Nigeria | LadhaQuest",
+      "descLen": 93,
+      "titleLen": 35
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "Afang Soup Recipe — Nigeria | LadhaQuest",
+      "descLen": 110,
+      "titleLen": 40
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "African Tea Recipe — Kenya | LadhaQuest",
+      "descLen": 127,
+      "titleLen": 39
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "Akara and Pap Recipe — Nigeria | LadhaQuest",
+      "descLen": 137,
+      "titleLen": 43
+    },
+    {
+      "flags": [
+        "desc-short:25",
+        "missing-canonical"
+      ],
+      "title": "Akara (Beans Fritters) Recipe — Nigeria | LadhaQuest",
+      "descLen": 25,
+      "titleLen": 52
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "Akara Recipe — Nigerian Bean Fritters",
+      "descLen": 108,
+      "titleLen": 37
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "Akaun Taushe (Miyan Taushe) Recipe — Nigeria | LadhaQuest",
+      "descLen": 91,
+      "titleLen": 57
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "Akidi Recipe — Nigeria | LadhaQuest",
+      "descLen": 100,
+      "titleLen": 35
+    },
+    {
+      "flags": [
+        "desc-short:42",
+        "missing-canonical"
+      ],
+      "title": "Akoho sy Sakay Recipe — Madagascar | LadhaQuest",
+      "descLen": 42,
+      "titleLen": 47
+    },
+    {
+      "flags": [
+        "desc-short:44",
+        "missing-canonical"
+      ],
+      "title": "Akoho sy Voanio Recipe — Madagascar | LadhaQuest",
+      "descLen": 44,
+      "titleLen": 48
+    },
+    {
+      "flags": [
+        "desc-short:61",
+        "missing-canonical"
+      ],
+      "title": "Akotonshi (Stuffed Crabs) Recipe — Ghana | LadhaQuest",
+      "descLen": 61,
+      "titleLen": 53
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "Akpeteshie Chicken Recipe — Ghana | LadhaQuest",
+      "descLen": 77,
+      "titleLen": 46
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "Akpiti Recipe — Ghana | LadhaQuest",
+      "descLen": 87,
+      "titleLen": 34
+    },
+    {
+      "flags": [
+        "desc-short:31",
+        "missing-canonical"
+      ],
+      "title": "Aprapransa Recipe — Ghana | LadhaQuest",
+      "descLen": 31,
+      "titleLen": 38
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "Asaanaa Recipe — Ghana | LadhaQuest",
+      "descLen": 153,
+      "titleLen": 35
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "Aseeda Recipe — Sudanese Sorghum Porridge",
+      "descLen": 113,
+      "titleLen": 41
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "Asun Recipe — Nigeria | LadhaQuest",
+      "descLen": 84,
+      "titleLen": 34
+    },
+    {
+      "flags": [
+        "desc-short:69",
+        "missing-canonical"
+      ],
+      "title": "Atakilt Wat Recipe — Ethiopia | LadhaQuest",
+      "descLen": 69,
+      "titleLen": 42
+    },
+    {
+      "flags": [
+        "desc-short:24",
+        "missing-canonical"
+      ],
+      "title": "Atanga et Manioc (Atanga na Manioc) Recipe — Gabon",
+      "descLen": 24,
+      "titleLen": 50
+    },
+    {
+      "flags": [
+        "desc-short:24",
+        "missing-canonical"
+      ],
+      "title": "Ayamase (Ofada Green Stew) Recipe — Nigeria | LadhaQuest",
+      "descLen": 24,
+      "titleLen": 56
+    },
+    {
+      "flags": [
+        "desc-short:57",
+        "missing-canonical"
+      ],
+      "title": "Ayib Recipe — Ethiopia | LadhaQuest",
+      "descLen": 57,
+      "titleLen": 35
+    },
+    {
+      "flags": [
+        "desc-short:22",
+        "missing-canonical"
+      ],
+      "title": "Bamiya bil-Lahma Sudani (بامية باللحمة) Recipe — Sudan",
+      "descLen": 22,
+      "titleLen": 54
+    },
+    {
+      "flags": [
+        "desc-short:68",
+        "missing-canonical"
+      ],
+      "title": "Bananes au Four Recipe — Gabon | LadhaQuest",
+      "descLen": 68,
+      "titleLen": 43
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "Banga Rice Recipe — Nigeria | LadhaQuest",
+      "descLen": 94,
+      "titleLen": 40
+    },
+    {
+      "flags": [
+        "desc-short:40",
+        "missing-canonical"
+      ],
+      "title": "Banga Soup (Niger Delta) Recipe — Nigeria | LadhaQuest",
+      "descLen": 40,
+      "titleLen": 54
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "Banga Soup (Ofe Akwu) Recipe — Nigeria | LadhaQuest",
+      "descLen": 102,
+      "titleLen": 51
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "Banku and Tilapia Recipe — Ghana | LadhaQuest",
+      "descLen": 114,
+      "titleLen": 45
+    },
+    {
+      "flags": [
+        "desc-short:52",
+        "missing-canonical"
+      ],
+      "title": "Banku (Fermented Corn & Cassava) Recipe — Ghana",
+      "descLen": 52,
+      "titleLen": 47
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "Banku Recipe — Ghana | LadhaQuest",
+      "descLen": 105,
+      "titleLen": 33
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "Banku with Okro Stew — Ghana Recipe | LadhaQuest",
+      "descLen": 104,
+      "titleLen": 48
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "Beef Stew with Ugali (Beef Stew na Ugali) Recipe — Kenya",
+      "descLen": 72,
+      "titleLen": 56
+    },
+    {
+      "flags": [
+        "desc-short:56",
+        "missing-canonical"
+      ],
+      "title": "Beyaynetu Recipe — Ethiopia | LadhaQuest",
+      "descLen": 56,
+      "titleLen": 40
+    },
+    {
+      "flags": [
+        "desc-short:24",
+        "missing-canonical"
+      ],
+      "title": "Biriyani ya Pwani Recipe — Kenya | LadhaQuest",
+      "descLen": 24,
+      "titleLen": 45
+    },
+    {
+      "flags": [
+        "desc-short:61",
+        "missing-canonical"
+      ],
+      "title": "Biryani ya Pwani Recipe — Tanzania | LadhaQuest",
+      "descLen": 61,
+      "titleLen": 47
+    },
+    {
+      "flags": [
+        "desc-short:55",
+        "missing-canonical"
+      ],
+      "title": "Bofrot (Puff Puff) Recipe — Ghana | LadhaQuest",
+      "descLen": 55,
+      "titleLen": 46
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "Bofrot Recipe — Ghana | LadhaQuest",
+      "descLen": 97,
+      "titleLen": 34
+    },
+    {
+      "flags": [
+        "desc-short:19",
+        "missing-canonical"
+      ],
+      "title": "Boisson Gingembre Recipe — Gabon | LadhaQuest",
+      "descLen": 19,
+      "titleLen": 45
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "Boli (Bọ̀lì) Recipe — Nigeria | LadhaQuest",
+      "descLen": 101,
+      "titleLen": 42
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "Bonbon Coco Recipe — Madagascar | LadhaQuest",
+      "descLen": 116,
+      "titleLen": 44
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "Bondwe Recipe — Zambia | LadhaQuest",
+      "descLen": 98,
+      "titleLen": 35
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "Bonongwe Recipe — Malawian Greens | LadhaQuest",
+      "descLen": 102,
+      "titleLen": 46
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "Burukutu and Pito Recipe — Nigeria | LadhaQuest",
+      "descLen": 148,
+      "titleLen": 47
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "Burukutu (Brukutu) Drink Recipe | LadhaQuest",
+      "descLen": 115,
+      "titleLen": 44
+    },
+    {
+      "flags": [
+        "desc-short:65",
+        "missing-canonical"
+      ],
+      "title": "Bush Meat Stew (Viande de Brousse) Recipe — Gabon",
+      "descLen": 65,
+      "titleLen": 49
+    },
+    {
+      "flags": [
+        "missing-canonical"
+      ],
+      "title": "Cachupa Recipe — Cape Verde Stew | LadhaQuest",
+      "descLen": 117,
+      "titleLen": 45
+    },
+    {
+      "flags": [
+        "desc-short:20",
+        "missing-canonical"
+      ],
+      "title": "Cachupa Rica Recipe — Cape Verde | LadhaQuest",
+      "descLen": 20,
+      "titleLen": 45
+    }
+  ],
+  "duplicateTitles": [
+    {
+      "title": "Abacha (African Salad) Recipe — Nigeria | LadhaQuest",
+      "count": 3,
+      "urls": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "title": "LadhaQuest | Authentic African Recipes from 54 Countries",
+      "count": 2,
+      "urls": [
+        null,
+        null
+      ]
+    },
+    {
+      "title": "Chikanda Recipe — Zambia | LadhaQuest",
+      "count": 2,
+      "urls": [
+        null,
+        null
+      ]
+    },
+    {
+      "title": "Injera with Doro Wat Recipe — Ethiopia | LadhaQuest",
+      "count": 2,
+      "urls": [
+        null,
+        null
+      ]
+    },
+    {
+      "title": "Kitfo (ክትፎ) Recipe — Ethiopia | LadhaQuest",
+      "count": 2,
+      "urls": [
+        null,
+        null
+      ]
+    },
+    {
+      "title": "Palava Sauce Recipe — Liberia | LadhaQuest",
+      "count": 2,
+      "urls": [
+        null,
+        null
+      ]
+    }
+  ],
+  "duplicateDescriptions": [
+    {
+      "desc": "Cook authentic African food at home. 2,100+ recipes with local ingredient names, substitutions, meal",
+      "count": 2,
+      "urls": [
+        null,
+        null
+      ]
+    }
+  ],
+  "a11y": {
+    "accessibility": {
+      "title": "Accessibility",
+      "rows": 3,
+      "sample": [
+        {
+          "analysisName": "Missing aria labels",
+          "ok": 0,
+          "notice": 0,
+          "warning": 577,
+          "critical": 1
+        },
+        {
+          "analysisName": "Missing roles",
+          "ok": 0,
+          "notice": 0,
+          "warning": 4,
+          "critical": 0
+        },
+        {
+          "analysisName": "Missing html lang attribute",
+          "ok": 1,
+          "notice": 0,
+          "warning": 0,
+          "critical": 0
+        }
+      ]
+    }
+  },
+  "bestPractice": {
+    "seo": {
+      "title": "SEO metadata",
+      "rows": 279,
+      "sample": [
+        {
+          "urlUqId": "58019441",
+          "urlPathAndQuery": "/",
+          "title": "LadhaQuest | Authentic African Recipes from 54 Countries",
+          "description": "Cook authentic African food at home. 2,100+ recipes with local ingredient names, substitutions, meal planning, and offline cook mode.",
+          "keywords": "african recipes, african food, nigerian recipes, jollof rice, egusi soup, ethiopian recipes, doro wat, kenyan food, ghanaian recipes, moroccan tagine, african cooking, pantry matching",
+          "h1": "LadhaQuest — Authentic African Recipes from 54 Countries",
+          "robotsIndex": 1,
+          "robotsFollow": 1,
+          "deniedByRobotsTxt": false,
+          "ogTitle": "LadhaQuest | Authentic African Recipes from 54 Countries",
+          "ogType": "website",
+          "ogImage": "https://www.ladhaquest.com/og-image.jpg",
+          "ogUrl": "https://www.ladhaquest.com/",
+          "ogDescription": "Cook authentic African food at home. 2,100+ recipes with local ingredient names, substitutions, meal planning, and offline cook mode.",
+          "ogSiteName": "LadhaQuest",
+          "twitterCard": "summary_large_image",
+          "twitterSite": null,
+          "twitterCreator": null,
+          "twitterTitle": "LadhaQuest | Authentic African Recipes from 54 Countries",
+          "twitterDescription": "Cook authentic African food at home. 2,100+ recipes with local ingredient names, substitutions, meal planning, and offline cook mode.",
+          "twitterImage": "https://www.ladhaquest.com/og-image.jpg",
+          "headingTreeItems": [
+            {
+              "level": 1,
+              "realLevel": 1,
+              "text": "LadhaQuest — Authentic African Recipes from 54 Countries",
+              "id": null,
+              "children": [
+                {
+                  "level": 2,
+                  "realLevel": 2,
+                  "text": "Cook Africa from your kitchen",
+                  "id": null,
+                  "children": [],
+                  "errorText": null
+                },
+                {
+                  "level": 2,
+                  "realLevel": 2,
+                  "text": "Why LadhaQuest is Africa-first",
+                  "id": null,
+                  "children": [],
+                  "errorText": null
+                },
+                {
+                  "level": 2,
+                  "realLevel": 2,
+                  "text": "Explore LadhaQuest",
+                  "id": null,
+                  "children": [],
+                  "errorText": null
+                }
+              ],
+              "errorText": null
+            }
+          ],
+          "headingsCount": 4,
+          "headingsErrorsCount": 0
+        },
+        {
+          "urlUqId": "b27674bd",
+          "urlPathAndQuery": "/about",
+          "title": "About LadhaQuest | Our Mission",
+          "description": "LadhaQuest shares authentic African recipes, local ingredients, and culinary heritage.",
+          "keywords": "african recipes, african food, nigerian recipes, jollof rice, egusi soup, ethiopian recipes, doro wat, kenyan food, ghanaian recipes, moroccan tagine, african cooking, pantry matching",
+          "h1": "About LadhaQuest — Mission &amp; Story",
+          "robotsIndex": 1,
+          "robotsFollow": 1,
+          "deniedByRobotsTxt": false,
+          "ogTitle": "About LadhaQuest | Our Mission",
+          "ogType": "website",
+          "ogImage": "https://www.ladhaquest.com/og-image.jpg",
+          "ogUrl": "https://www.ladhaquest.com/about",
+          "ogDescription": "LadhaQuest shares authentic African recipes, local ingredients, and culinary heritage.",
+          "ogSiteName": "LadhaQuest",
+          "twitterCard": "summary_large_image",
+          "twitterSite": null,
+          "twitterCreator": null,
+          "twitterTitle": "About LadhaQuest | Our Mission",
+          "twitterDescription": "LadhaQuest shares authentic African recipes, local ingredients, and culinary heritage.",
+          "twitterImage": "https://www.ladhaquest.com/og-image.jpg",
+          "headingTreeItems": [
+            {
+              "level": 1,
+              "realLevel": 1,
+              "text": "About LadhaQuest — Mission &amp; Story",
+              "id": null,
+              "children": [
+                {
+                  "level": 2,
+                  "realLevel": 2,
+                  "text": "What we build",
+                  "id": null,
+                  "children": [],
+                  "errorText": null
+                },
+                {
+                  "level": 2,
+                  "realLevel": 2,
+                  "text": "Who LadhaQuest is for",
+                  "id": null,
+                  "children": [],
+                  "errorText": null
+                },
+                {
+                  "level": 2,
+                  "realLevel": 2,
+                  "text": "Explore LadhaQuest",
+                  "id": null,
+                  "children": [],
+                  "errorText": null
+                }
+              ],
+              "errorText": null
+            }
+          ],
+          "headingsCount": 4,
+          "headingsErrorsCount": 0
+        },
+        {
+          "urlUqId": "c492a8c6",
+          "urlPathAndQuery": "/atlas",
+          "title": "African Food Atlas | Landmark Dishes to Cook",
+          "description": "Explore Africa’s landmark dishes: cassava-leaf stews, East African street breads, Malagasy snacks, and ranked lists of top dishes, stews, and foods to try.",
+          "keywords": "african recipes, african food, nigerian recipes, jollof rice, egusi soup, ethiopian recipes, doro wat, kenyan food, ghanaian recipes, moroccan tagine, african cooking, pantry matching",
+          "h1": "African Food Atlas",
+          "robotsIndex": 1,
+          "robotsFollow": 1,
+          "deniedByRobotsTxt": false,
+          "ogTitle": "African Food Atlas | Landmark Dishes to Cook",
+          "ogType": "website",
+          "ogImage": "https://www.ladhaquest.com/og-image.jpg",
+          "ogUrl": "https://www.ladhaquest.com/atlas",
+          "ogDescription": "Explore Africa’s landmark dishes: cassava-leaf stews, East African street breads, Malagasy snacks, and ranked lists of top dishes, stews, and foods to try.",
+          "ogSiteName": "LadhaQuest",
+          "twitterCard": "summary_large_image",
+          "twitterSite": null,
+          "twitterCreator": null,
+          "twitterTitle": "African Food Atlas | Landmark Dishes to Cook",
+          "twitterDescription": "Explore Africa’s landmark dishes: cassava-leaf stews, East African street breads, Malagasy snacks, and ranked lists of top dishes, stews, and foods to try.",
+          "twitterImage": "https://www.ladhaquest.com/og-image.jpg",
+          "headingTreeItems": [
+            {
+              "level": 1,
+              "realLevel": 1,
+              "text": "African Food Atlas",
+              "id": null,
+              "children": [
+                {
+                  "level": 2,
+                  "realLevel": 2,
+                  "text": "Search dishes across the continent",
+                  "id": null,
+                  "children": [],
+                  "errorText": null
+                },
+                {
+                  "level": 2,
+                  "realLevel": 2,
+                  "text": "Start with dishes that already convert",
+                  "id": null,
+                  "children": [
+                    {
+                      "level": 3,
+                      "realLevel": 3,
+                      "text": "Cassava leaves &amp; greens",
+                      "id": null,
+                      "children": [],
+                      "errorText": null
+                    },
+                    {
+                      "level": 3,
+                      "realLevel": 3,
+                      "text": "East African street &amp; tea-time",
+                      "id": null,
+                      "children": [],
+                      "errorText": null
+                    },
+                    {
+                      "level": 3,
+                      "realLevel": 3,
+                      "text": "Malagasy sweets &amp; fritters",
+                      "id": null,
+                      "children": [],
+                      "errorText": null
+                    },
+                    {
+                      "level": 3,
+                      "realLevel": 3,
+                      "text": "Cape Verde &amp; São Tomé",
+                      "id": null,
+                      "children": [],
+                      "errorText": null
+                    },
+                    {
+                      "level": 3,
+                      "realLevel": 3,
+                      "text": "Indian Ocean Creole islands",
+                      "id": null,
+                      "children": [],
+                      "errorText": null
+                    },
+                    {
+                      "level": 3,
+                      "realLevel": 3,
+                      "text": "Zanzibar &amp; Swahili coast",
+                      "id": null,
+                      "children": [],
+                      "errorText": null
+                    }
+                  ],
+                  "errorText": null
+                },
+                {
+                  "level": 2,
+                  "realLevel": 2,
+                  "text": "Food Atlas FAQ",
+                  "id": null,
+                  "children": [],
+                  "errorText": null
+                },
+                {
+                  "level": 2,
+                  "realLevel": 2,
+                  "text": "Explore LadhaQuest",
+                  "id": null,
+                  "children": [],
+                  "errorText": null
+                }
+              ],
+              "errorText": null
+            }
+          ],
+          "headingsCount": 11,
+          "headingsErrorsCount": 0
+        },
+        {
+          "urlUqId": "38e25512",
+          "urlPathAndQuery": "/blog",
+          "title": "African Food Blog | LadhaQuest",
+          "description": "Guides and cooking stories covering Jollof, Egusi, Doro Wat, and more.",
+          "keywords": "african recipes, african food, nigerian recipes, jollof rice, egusi soup, ethiopian recipes, doro wat, kenyan food, ghanaian recipes, moroccan tagine, african cooking, pantry matching",
+          "h1": "African Food Blog — Recipes, Guides &amp; Stories",
+          "robotsIndex": 1,
+          "robotsFollow": 1,
+          "deniedByRobotsTxt": false,
+          "ogTitle": "African Food Blog | LadhaQuest",
+          "ogType": "website",
+          "ogImage": "https://www.ladhaquest.com/og-image.jpg",
+          "ogUrl": "https://www.ladhaquest.com/blog",
+          "ogDescription": "Guides and cooking stories covering Jollof, Egusi, Doro Wat, and more.",
+          "ogSiteName": "LadhaQuest",
+          "twitterCard": "summary_large_image",
+          "twitterSite": null,
+          "twitterCreator": null,
+          "twitterTitle": "African Food Blog | LadhaQuest",
+          "twitterDescription": "Guides and cooking stories covering Jollof, Egusi, Doro Wat, and more.",
+          "twitterImage": "https://www.ladhaquest.com/og-image.jpg",
+          "headingTreeItems": [
+            {
+              "level": 1,
+              "realLevel": 1,
+              "text": "African Food Blog — Recipes, Guides &amp; Stories",
+              "id": null,
+              "children": [
+                {
+                  "level": 2,
+                  "realLevel": 2,
+                  "text": "Learn by cooking",
+                  "id": null,
+                  "children": [],
+                  "errorText": null
+                },
+                {
+                  "level": 2,
+                  "realLevel": 2,
+                  "text": "Explore LadhaQuest",
+                  "id": null,
+                  "children": [],
+                  "errorText": null
+                }
+              ],
+              "errorText": null
+            }
+          ],
+          "headingsCount": 3,
+          "headingsErrorsCount": 0
+        },
+        {
+          "urlUqId": "27c4373e",
+          "urlPathAndQuery": "/blog/ethiopian-doro-wat-recipe",
+          "title": "Ethiopian Doro Wat: The Ultimate Spicy Chicken S… | LadhaQuest",
+          "description": "Learn to make Ethiopia's national dish - Doro Wat. This rich, spicy chicken stew is perfect served with injera bread for an authentic experience.",
+          "keywords": "african recipes, african food, nigerian recipes, jollof rice, egusi soup, ethiopian recipes, doro wat, kenyan food, ghanaian recipes, moroccan tagine, african cooking, pantry matching",
+          "h1": "LadhaQuest — Authentic African Recipes from 54 Countries",
+          "robotsIndex": 1,
+          "robotsFollow": 1,
+          "deniedByRobotsTxt": false,
+          "ogTitle": "Ethiopian Doro Wat: The Ultimate Spicy Chicken S… | LadhaQuest",
+          "ogType": "website",
+          "ogImage": "https://www.ladhaquest.com/og-image.jpg",
+          "ogUrl": "https://www.ladhaquest.com/blog/ethiopian-doro-wat-recipe",
+          "ogDescription": "Learn to make Ethiopia's national dish - Doro Wat. This rich, spicy chicken stew is perfect served with injera bread for an authentic experience.",
+          "ogSiteName": "LadhaQuest",
+          "twitterCard": "summary_large_image",
+          "twitterSite": null,
+          "twitterCreator": null,
+          "twitterTitle": "Ethiopian Doro Wat: The Ultimate Spicy Chicken S… | LadhaQuest",
+          "twitterDescription": "Learn to make Ethiopia's national dish - Doro Wat. This rich, spicy chicken stew is perfect served with injera bread for an authentic experience.",
+          "twitterImage": "https://www.ladhaquest.com/og-image.jpg",
+          "headingTreeItems": [
+            {
+              "level": 1,
+              "realLevel": 1,
+              "text": "LadhaQuest — Authentic African Recipes from 54 Countries",
+              "id": null,
+              "children": [
+                {
+                  "level": 2,
+                  "realLevel": 2,
+                  "text": "Cook Africa from your kitchen",
+                  "id": null,
+                  "children": [],
+                  "errorText": null
+                },
+                {
+                  "level": 2,
+                  "realLevel": 2,
+                  "text": "Why LadhaQuest is Africa-first",
+                  "id": null,
+                  "children": [],
+                  "errorText": null
+                },
+                {
+                  "level": 2,
+                  "realLevel": 2,
+                  "text": "Explore LadhaQuest",
+                  "id": null,
+                  "children": [],
+                  "errorText": null
+                }
+              ],
+              "errorText": null
+            }
+          ],
+          "headingsCount": 4,
+          "headingsErrorsCount": 0
+        }
+      ]
+    },
+    "open-graph": {
+      "title": "OpenGraph metadata",
+      "rows": 279,
+      "sample": [
+        {
+          "urlUqId": "58019441",
+          "urlPathAndQuery": "/",
+          "title": "LadhaQuest | Authentic African Recipes from 54 Countries",
+          "description": "Cook authentic African food at home. 2,100+ recipes with local ingredient names, substitutions, meal planning, and offline cook mode.",
+          "keywords": "african recipes, african food, nigerian recipes, jollof rice, egusi soup, ethiopian recipes, doro wat, kenyan food, ghanaian recipes, moroccan tagine, african cooking, pantry matching",
+          "h1": "LadhaQuest — Authentic African Recipes from 54 Countries",
+          "robotsIndex": 1,
+          "robotsFollow": 1,
+          "deniedByRobotsTxt": false,
+          "ogTitle": "LadhaQuest | Authentic African Recipes from 54 Countries",
+          "ogType": "website",
+          "ogImage": "https://www.ladhaquest.com/og-image.jpg",
+          "ogUrl": "https://www.ladhaquest.com/",
+          "ogDescription": "Cook authentic African food at home. 2,100+ recipes with local ingredient names, substitutions, meal planning, and offline cook mode.",
+          "ogSiteName": "LadhaQuest",
+          "twitterCard": "summary_large_image",
+          "twitterSite": null,
+          "twitterCreator": null,
+          "twitterTitle": "LadhaQuest | Authentic African Recipes from 54 Countries",
+          "twitterDescription": "Cook authentic African food at home. 2,100+ recipes with local ingredient names, substitutions, meal planning, and offline cook mode.",
+          "twitterImage": "https://www.ladhaquest.com/og-image.jpg",
+          "headingTreeItems": [
+            {
+              "level": 1,
+              "realLevel": 1,
+              "text": "LadhaQuest — Authentic African Recipes from 54 Countries",
+              "id": null,
+              "children": [
+                {
+                  "level": 2,
+                  "realLevel": 2,
+                  "text": "Cook Africa from your kitchen",
+                  "id": null,
+                  "children": [],
+                  "errorText": null
+                },
+                {
+                  "level": 2,
+                  "realLevel": 2,
+                  "text": "Why LadhaQuest is Africa-first",
+                  "id": null,
+                  "children": [],
+                  "errorText": null
+                },
+                {
+                  "level": 2,
+                  "realLevel": 2,
+                  "text": "Explore LadhaQuest",
+                  "id": null,
+                  "children": [],
+                  "errorText": null
+                }
+              ],
+              "errorText": null
+            }
+          ],
+          "headingsCount": 4,
+          "headingsErrorsCount": 0
+        },
+        {
+          "urlUqId": "b27674bd",
+          "urlPathAndQuery": "/about",
+          "title": "About LadhaQuest | Our Mission",
+          "description": "LadhaQuest shares authentic African recipes, local ingredients, and culinary heritage.",
+          "keywords": "african recipes, african food, nigerian recipes, jollof rice, egusi soup, ethiopian recipes, doro wat, kenyan food, ghanaian recipes, moroccan tagine, african cooking, pantry matching",
+          "h1": "About LadhaQuest — Mission &amp; Story",
+          "robotsIndex": 1,
+          "robotsFollow": 1,
+          "deniedByRobotsTxt": false,
+          "ogTitle": "About LadhaQuest | Our Mission",
+          "ogType": "website",
+          "ogImage": "https://www.ladhaquest.com/og-image.jpg",
+          "ogUrl": "https://www.ladhaquest.com/about",
+          "ogDescription": "LadhaQuest shares authentic African recipes, local ingredients, and culinary heritage.",
+          "ogSiteName": "LadhaQuest",
+          "twitterCard": "summary_large_image",
+          "twitterSite": null,
+          "twitterCreator": null,
+          "twitterTitle": "About LadhaQuest | Our Mission",
+          "twitterDescription": "LadhaQuest shares authentic African recipes, local ingredients, and culinary heritage.",
+          "twitterImage": "https://www.ladhaquest.com/og-image.jpg",
+          "headingTreeItems": [
+            {
+              "level": 1,
+              "realLevel": 1,
+              "text": "About LadhaQuest — Mission &amp; Story",
+              "id": null,
+              "children": [
+                {
+                  "level": 2,
+                  "realLevel": 2,
+                  "text": "What we build",
+                  "id": null,
+                  "children": [],
+                  "errorText": null
+                },
+                {
+                  "level": 2,
+                  "realLevel": 2,
+                  "text": "Who LadhaQuest is for",
+                  "id": null,
+                  "children": [],
+                  "errorText": null
+                },
+                {
+                  "level": 2,
+                  "realLevel": 2,
+                  "text": "Explore LadhaQuest",
+                  "id": null,
+                  "children": [],
+                  "errorText": null
+                }
+              ],
+              "errorText": null
+            }
+          ],
+          "headingsCount": 4,
+          "headingsErrorsCount": 0
+        },
+        {
+          "urlUqId": "c492a8c6",
+          "urlPathAndQuery": "/atlas",
+          "title": "African Food Atlas | Landmark Dishes to Cook",
+          "description": "Explore Africa’s landmark dishes: cassava-leaf stews, East African street breads, Malagasy snacks, and ranked lists of top dishes, stews, and foods to try.",
+          "keywords": "african recipes, african food, nigerian recipes, jollof rice, egusi soup, ethiopian recipes, doro wat, kenyan food, ghanaian recipes, moroccan tagine, african cooking, pantry matching",
+          "h1": "African Food Atlas",
+          "robotsIndex": 1,
+          "robotsFollow": 1,
+          "deniedByRobotsTxt": false,
+          "ogTitle": "African Food Atlas | Landmark Dishes to Cook",
+          "ogType": "website",
+          "ogImage": "https://www.ladhaquest.com/og-image.jpg",
+          "ogUrl": "https://www.ladhaquest.com/atlas",
+          "ogDescription": "Explore Africa’s landmark dishes: cassava-leaf stews, East African street breads, Malagasy snacks, and ranked lists of top dishes, stews, and foods to try.",
+          "ogSiteName": "LadhaQuest",
+          "twitterCard": "summary_large_image",
+          "twitterSite": null,
+          "twitterCreator": null,
+          "twitterTitle": "African Food Atlas | Landmark Dishes to Cook",
+          "twitterDescription": "Explore Africa’s landmark dishes: cassava-leaf stews, East African street breads, Malagasy snacks, and ranked lists of top dishes, stews, and foods to try.",
+          "twitterImage": "https://www.ladhaquest.com/og-image.jpg",
+          "headingTreeItems": [
+            {
+              "level": 1,
+              "realLevel": 1,
+              "text": "African Food Atlas",
+              "id": null,
+              "children": [
+                {
+                  "level": 2,
+                  "realLevel": 2,
+                  "text": "Search dishes across the continent",
+                  "id": null,
+                  "children": [],
+                  "errorText": null
+                },
+                {
+                  "level": 2,
+                  "realLevel": 2,
+                  "text": "Start with dishes that already convert",
+                  "id": null,
+                  "children": [
+                    {
+                      "level": 3,
+                      "realLevel": 3,
+                      "text": "Cassava leaves &amp; greens",
+                      "id": null,
+                      "children": [],
+                      "errorText": null
+                    },
+                    {
+                      "level": 3,
+                      "realLevel": 3,
+                      "text": "East African street &amp; tea-time",
+                      "id": null,
+                      "children": [],
+                      "errorText": null
+                    },
+                    {
+                      "level": 3,
+                      "realLevel": 3,
+                      "text": "Malagasy sweets &amp; fritters",
+                      "id": null,
+                      "children": [],
+                      "errorText": null
+                    },
+                    {
+                      "level": 3,
+                      "realLevel": 3,
+                      "text": "Cape Verde &amp; São Tomé",
+                      "id": null,
+                      "children": [],
+                      "errorText": null
+                    },
+                    {
+                      "level": 3,
+                      "realLevel": 3,
+                      "text": "Indian Ocean Creole islands",
+                      "id": null,
+                      "children": [],
+                      "errorText": null
+                    },
+                    {
+                      "level": 3,
+                      "realLevel": 3,
+                      "text": "Zanzibar &amp; Swahili coast",
+                      "id": null,
+                      "children": [],
+                      "errorText": null
+                    }
+                  ],
+                  "errorText": null
+                },
+                {
+                  "level": 2,
+                  "realLevel": 2,
+                  "text": "Food Atlas FAQ",
+                  "id": null,
+                  "children": [],
+                  "errorText": null
+                },
+                {
+                  "level": 2,
+                  "realLevel": 2,
+                  "text": "Explore LadhaQuest",
+                  "id": null,
+                  "children": [],
+                  "errorText": null
+                }
+              ],
+              "errorText": null
+            }
+          ],
+          "headingsCount": 11,
+          "headingsErrorsCount": 0
+        },
+        {
+          "urlUqId": "38e25512",
+          "urlPathAndQuery": "/blog",
+          "title": "African Food Blog | LadhaQuest",
+          "description": "Guides and cooking stories covering Jollof, Egusi, Doro Wat, and more.",
+          "keywords": "african recipes, african food, nigerian recipes, jollof rice, egusi soup, ethiopian recipes, doro wat, kenyan food, ghanaian recipes, moroccan tagine, african cooking, pantry matching",
+          "h1": "African Food Blog — Recipes, Guides &amp; Stories",
+          "robotsIndex": 1,
+          "robotsFollow": 1,
+          "deniedByRobotsTxt": false,
+          "ogTitle": "African Food Blog | LadhaQuest",
+          "ogType": "website",
+          "ogImage": "https://www.ladhaquest.com/og-image.jpg",
+          "ogUrl": "https://www.ladhaquest.com/blog",
+          "ogDescription": "Guides and cooking stories covering Jollof, Egusi, Doro Wat, and more.",
+          "ogSiteName": "LadhaQuest",
+          "twitterCard": "summary_large_image",
+          "twitterSite": null,
+          "twitterCreator": null,
+          "twitterTitle": "African Food Blog | LadhaQuest",
+          "twitterDescription": "Guides and cooking stories covering Jollof, Egusi, Doro Wat, and more.",
+          "twitterImage": "https://www.ladhaquest.com/og-image.jpg",
+          "headingTreeItems": [
+            {
+              "level": 1,
+              "realLevel": 1,
+              "text": "African Food Blog — Recipes, Guides &amp; Stories",
+              "id": null,
+              "children": [
+                {
+                  "level": 2,
+                  "realLevel": 2,
+                  "text": "Learn by cooking",
+                  "id": null,
+                  "children": [],
+                  "errorText": null
+                },
+                {
+                  "level": 2,
+                  "realLevel": 2,
+                  "text": "Explore LadhaQuest",
+                  "id": null,
+                  "children": [],
+                  "errorText": null
+                }
+              ],
+              "errorText": null
+            }
+          ],
+          "headingsCount": 3,
+          "headingsErrorsCount": 0
+        },
+        {
+          "urlUqId": "27c4373e",
+          "urlPathAndQuery": "/blog/ethiopian-doro-wat-recipe",
+          "title": "Ethiopian Doro Wat: The Ultimate Spicy Chicken S… | LadhaQuest",
+          "description": "Learn to make Ethiopia's national dish - Doro Wat. This rich, spicy chicken stew is perfect served with injera bread for an authentic experience.",
+          "keywords": "african recipes, african food, nigerian recipes, jollof rice, egusi soup, ethiopian recipes, doro wat, kenyan food, ghanaian recipes, moroccan tagine, african cooking, pantry matching",
+          "h1": "LadhaQuest — Authentic African Recipes from 54 Countries",
+          "robotsIndex": 1,
+          "robotsFollow": 1,
+          "deniedByRobotsTxt": false,
+          "ogTitle": "Ethiopian Doro Wat: The Ultimate Spicy Chicken S… | LadhaQuest",
+          "ogType": "website",
+          "ogImage": "https://www.ladhaquest.com/og-image.jpg",
+          "ogUrl": "https://www.ladhaquest.com/blog/ethiopian-doro-wat-recipe",
+          "ogDescription": "Learn to make Ethiopia's national dish - Doro Wat. This rich, spicy chicken stew is perfect served with injera bread for an authentic experience.",
+          "ogSiteName": "LadhaQuest",
+          "twitterCard": "summary_large_image",
+          "twitterSite": null,
+          "twitterCreator": null,
+          "twitterTitle": "Ethiopian Doro Wat: The Ultimate Spicy Chicken S… | LadhaQuest",
+          "twitterDescription": "Learn to make Ethiopia's national dish - Doro Wat. This rich, spicy chicken stew is perfect served with injera bread for an authentic experience.",
+          "twitterImage": "https://www.ladhaquest.com/og-image.jpg",
+          "headingTreeItems": [
+            {
+              "level": 1,
+              "realLevel": 1,
+              "text": "LadhaQuest — Authentic African Recipes from 54 Countries",
+              "id": null,
+              "children": [
+                {
+                  "level": 2,
+                  "realLevel": 2,
+                  "text": "Cook Africa from your kitchen",
+                  "id": null,
+                  "children": [],
+                  "errorText": null
+                },
+                {
+                  "level": 2,
+                  "realLevel": 2,
+                  "text": "Why LadhaQuest is Africa-first",
+                  "id": null,
+                  "children": [],
+                  "errorText": null
+                },
+                {
+                  "level": 2,
+                  "realLevel": 2,
+                  "text": "Explore LadhaQuest",
+                  "id": null,
+                  "children": [],
+                  "errorText": null
+                }
+              ],
+              "errorText": null
+            }
+          ],
+          "headingsCount": 4,
+          "headingsErrorsCount": 0
+        }
+      ]
+    },
+    "seo-headings": {
+      "title": "Heading structure",
+      "rows": 279,
+      "sample": [
+        {
+          "urlUqId": "58019441",
+          "urlPathAndQuery": "/",
+          "title": "LadhaQuest | Authentic African Recipes from 54 Countries",
+          "description": "Cook authentic African food at home. 2,100+ recipes with local ingredient names, substitutions, meal planning, and offline cook mode.",
+          "keywords": "african recipes, african food, nigerian recipes, jollof rice, egusi soup, ethiopian recipes, doro wat, kenyan food, ghanaian recipes, moroccan tagine, african cooking, pantry matching",
+          "h1": "LadhaQuest — Authentic African Recipes from 54 Countries",
+          "robotsIndex": 1,
+          "robotsFollow": 1,
+          "deniedByRobotsTxt": false,
+          "ogTitle": "LadhaQuest | Authentic African Recipes from 54 Countries",
+          "ogType": "website",
+          "ogImage": "https://www.ladhaquest.com/og-image.jpg",
+          "ogUrl": "https://www.ladhaquest.com/",
+          "ogDescription": "Cook authentic African food at home. 2,100+ recipes with local ingredient names, substitutions, meal planning, and offline cook mode.",
+          "ogSiteName": "LadhaQuest",
+          "twitterCard": "summary_large_image",
+          "twitterSite": null,
+          "twitterCreator": null,
+          "twitterTitle": "LadhaQuest | Authentic African Recipes from 54 Countries",
+          "twitterDescription": "Cook authentic African food at home. 2,100+ recipes with local ingredient names, substitutions, meal planning, and offline cook mode.",
+          "twitterImage": "https://www.ladhaquest.com/og-image.jpg",
+          "headingTreeItems": [
+            {
+              "level": 1,
+              "realLevel": 1,
+              "text": "LadhaQuest — Authentic African Recipes from 54 Countries",
+              "id": null,
+              "children": [
+                {
+                  "level": 2,
+                  "realLevel": 2,
+                  "text": "Cook Africa from your kitchen",
+                  "id": null,
+                  "children": [],
+                  "errorText": null
+                },
+                {
+                  "level": 2,
+                  "realLevel": 2,
+                  "text": "Why LadhaQuest is Africa-first",
+                  "id": null,
+                  "children": [],
+                  "errorText": null
+                },
+                {
+                  "level": 2,
+                  "realLevel": 2,
+                  "text": "Explore LadhaQuest",
+                  "id": null,
+                  "children": [],
+                  "errorText": null
+                }
+              ],
+              "errorText": null
+            }
+          ],
+          "headingsCount": 4,
+          "headingsErrorsCount": 0
+        },
+        {
+          "urlUqId": "d1bb8ebe",
+          "urlPathAndQuery": "/recipe-index",
+          "title": "Recipe Index by Country & Diet | LadhaQuest",
+          "description": "Search LadhaQuest recipes by country, diet, and cook time.",
+          "keywords": "african recipes, african food, nigerian recipes, jollof rice, egusi soup, ethiopian recipes, doro wat, kenyan food, ghanaian recipes, moroccan tagine, african cooking, pantry matching",
+          "h1": "Recipe index",
+          "robotsIndex": 1,
+          "robotsFollow": 1,
+          "deniedByRobotsTxt": false,
+          "ogTitle": "Recipe Index by Country & Diet | LadhaQuest",
+          "ogType": "website",
+          "ogImage": "https://www.ladhaquest.com/og-image.jpg",
+          "ogUrl": "https://www.ladhaquest.com/recipe-index",
+          "ogDescription": "Search LadhaQuest recipes by country, diet, and cook time.",
+          "ogSiteName": "LadhaQuest",
+          "twitterCard": "summary_large_image",
+          "twitterSite": null,
+          "twitterCreator": null,
+          "twitterTitle": "Recipe Index by Country & Diet | LadhaQuest",
+          "twitterDescription": "Search LadhaQuest recipes by country, diet, and cook time.",
+          "twitterImage": "https://www.ladhaquest.com/og-image.jpg",
+          "headingTreeItems": [
+            {
+              "level": 1,
+              "realLevel": 1,
+              "text": "Recipe index",
+              "id": null,
+              "children": [
+                {
+                  "level": 2,
+                  "realLevel": 2,
+                  "text": "Explore LadhaQuest",
+                  "id": null,
+                  "children": [],
+                  "errorText": null
+                }
+              ],
+              "errorText": null
+            }
+          ],
+          "headingsCount": 2,
+          "headingsErrorsCount": 0
+        },
+        {
+          "urlUqId": "adc3e338",
+          "urlPathAndQuery": "/countries",
+          "title": "Browse Recipes by Country | LadhaQuest",
+          "description": "Open a food guide for each African cuisine on LadhaQuest.",
+          "keywords": "african recipes, african food, nigerian recipes, jollof rice, egusi soup, ethiopian recipes, doro wat, kenyan food, ghanaian recipes, moroccan tagine, african cooking, pantry matching",
+          "h1": "African Recipes by Country &amp; Island",
+          "robotsIndex": 1,
+          "robotsFollow": 1,
+          "deniedByRobotsTxt": false,
+          "ogTitle": "Browse Recipes by Country | LadhaQuest",
+          "ogType": "website",
+          "ogImage": "https://www.ladhaquest.com/og-image.jpg",
+          "ogUrl": "https://www.ladhaquest.com/countries",
+          "ogDescription": "Open a food guide for each African cuisine on LadhaQuest.",
+          "ogSiteName": "LadhaQuest",
+          "twitterCard": "summary_large_image",
+          "twitterSite": null,
+          "twitterCreator": null,
+          "twitterTitle": "Browse Recipes by Country | LadhaQuest",
+          "twitterDescription": "Open a food guide for each African cuisine on LadhaQuest.",
+          "twitterImage": "https://www.ladhaquest.com/og-image.jpg",
+          "headingTreeItems": [
+            {
+              "level": 1,
+              "realLevel": 1,
+              "text": "African Recipes by Country &amp; Island",
+              "id": null,
+              "children": [
+                {
+                  "level": 2,
+                  "realLevel": 2,
+                  "text": "Mainland and island kitchens",
+                  "id": null,
+                  "children": [],
+                  "errorText": null
+                },
+                {
+                  "level": 2,
+                  "realLevel": 2,
+                  "text": "Explore LadhaQuest",
+                  "id": null,
+                  "children": [],
+                  "errorText": null
+                }
+              ],
+              "errorText": null
+            }
+          ],
+          "headingsCount": 3,
+          "headingsErrorsCount": 0
+        },
+        {
+          "urlUqId": "f42ae401",
+          "urlPathAndQuery": "/country/madagascar",
+          "title": "Madagascar Food & Recipes | LadhaQuest",
+          "description": "Malagasy cooking blends Austronesian, African and French island traditions: rice at nearly every meal, leafy greens (brèdes), coconut, and snacks like…",
+          "keywords": "african recipes, african food, nigerian recipes, jollof rice, egusi soup, ethiopian recipes, doro wat, kenyan food, ghanaian recipes, moroccan tagine, african cooking, pantry matching",
+          "h1": "Madagascar recipes",
+          "robotsIndex": 1,
+          "robotsFollow": 1,
+          "deniedByRobotsTxt": false,
+          "ogTitle": "Madagascar Food & Recipes | LadhaQuest",
+          "ogType": "website",
+          "ogImage": "https://www.ladhaquest.com/og-image.jpg",
+          "ogUrl": "https://www.ladhaquest.com/country/madagascar",
+          "ogDescription": "Malagasy cooking blends Austronesian, African and French island traditions: rice at nearly every meal, leafy greens (brèdes), coconut, and snacks like…",
+          "ogSiteName": "LadhaQuest",
+          "twitterCard": "summary_large_image",
+          "twitterSite": null,
+          "twitterCreator": null,
+          "twitterTitle": "Madagascar Food & Recipes | LadhaQuest",
+          "twitterDescription": "Malagasy cooking blends Austronesian, African and French island traditions: rice at nearly every meal, leafy greens (brèdes), coconut, and snacks like…",
+          "twitterImage": "https://www.ladhaquest.com/og-image.jpg",
+          "headingTreeItems": [
+            {
+              "level": 1,
+              "realLevel": 1,
+              "text": "Madagascar recipes",
+              "id": null,
+              "children": [
+                {
+                  "level": 2,
+                  "realLevel": 2,
+                  "text": "How meals are structured in Madagascar",
+                  "id": null,
+                  "children": [],
+                  "errorText": null
+                },
+                {
+                  "level": 2,
+                  "realLevel": 2,
+                  "text": "Festive and ceremonial cooking",
+                  "id": null,
+                  "children": [],
+                  "errorText": null
+                },
+                {
+                  "level": 2,
+                  "realLevel": 2,
+                  "text": "Popular Madagascar dishes",
+                  "id": null,
+                  "children": [],
+                  "errorText": null
+                },
+                {
+                  "level": 2,
+                  "realLevel": 2,
+                  "text": "More ways to explore Madagascar cooking",
+                  "id": null,
+                  "children": [],
+                  "errorText": null
+                }
+              ],
+              "errorText": null
+            }
+          ],
+          "headingsCount": 5,
+          "headingsErrorsCount": 0
+        },
+        {
+          "urlUqId": "57b74d62",
+          "urlPathAndQuery": "/recipe/henakisoa-anamamy-madagascar",
+          "title": "Henakisoa sy Anamamy Recipe — Madagascar | LadhaQuest",
+          "description": "Malagasy pork with water spinach — a homey stew showcasing Madagascar's Austronesian and African fusion.",
+          "keywords": "african recipes, african food, nigerian recipes, jollof rice, egusi soup, ethiopian recipes, doro wat, kenyan food, ghanaian recipes, moroccan tagine, african cooking, pantry matching",
+          "h1": "Henakisoa sy Anamamy",
+          "robotsIndex": 1,
+          "robotsFollow": 1,
+          "deniedByRobotsTxt": false,
+          "ogTitle": "Henakisoa sy Anamamy Recipe — Madagascar | LadhaQuest",
+          "ogType": "article",
+          "ogImage": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Ravimbomanga_Madagascar_Food.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "ogUrl": "https://www.ladhaquest.com/recipe/henakisoa-anamamy-madagascar",
+          "ogDescription": "Malagasy pork with water spinach — a homey stew showcasing Madagascar's Austronesian and African fusion.",
+          "ogSiteName": "LadhaQuest",
+          "twitterCard": "summary_large_image",
+          "twitterSite": null,
+          "twitterCreator": null,
+          "twitterTitle": "Henakisoa sy Anamamy Recipe — Madagascar | LadhaQuest",
+          "twitterDescription": "Malagasy pork with water spinach — a homey stew showcasing Madagascar's Austronesian and African fusion.",
+          "twitterImage": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Ravimbomanga_Madagascar_Food.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "headingTreeItems": [
+            {
+              "level": 1,
+              "realLevel": 1,
+              "text": "Henakisoa sy Anamamy",
+              "id": null,
+              "children": [
+                {
+                  "level": 2,
+                  "realLevel": 2,
+                  "text": "Nutrition (estimated per serving)",
+                  "id": null,
+                  "children": [],
+                  "errorText": null
+                },
+                {
+                  "level": 2,
+                  "realLevel": 2,
+                  "text": "Ingredients",
+                  "id": null,
+                  "children": [],
+                  "errorText": null
+                },
+                {
+                  "level": 2,
+                  "realLevel": 2,
+                  "text": "Method",
+                  "id": null,
+                  "children": [],
+                  "errorText": null
+                }
+              ],
+              "errorText": null
+            }
+          ],
+          "headingsCount": 4,
+          "headingsErrorsCount": 0
+        }
+      ]
+    },
+    "best-practices": {
+      "title": "Best practices",
+      "rows": 7,
+      "sample": [
+        {
+          "analysisName": "DOM depth",
+          "ok": 281,
+          "notice": 0,
+          "warning": 0,
+          "critical": 0
+        },
+        {
+          "analysisName": "Heading structure",
+          "ok": 562,
+          "notice": 0,
+          "warning": 0,
+          "critical": 0
+        },
+        {
+          "analysisName": "Title uniqueness",
+          "ok": 272,
+          "notice": 0,
+          "warning": 0,
+          "critical": 0
+        },
+        {
+          "analysisName": "Description uniqueness",
+          "ok": 273,
+          "notice": 0,
+          "warning": 0,
+          "critical": 0
+        },
+        {
+          "analysisName": "Brotli support",
+          "ok": 279,
+          "notice": 0,
+          "warning": 0,
+          "critical": 0
+        }
+      ]
+    },
+    "source-domains": {
+      "title": "Source domains",
+      "rows": 3,
+      "sample": [
+        {
+          "domain": "www.ladhaquest.com",
+          "totals": "325/5MB/479s",
+          "HTML": "281/3MB/421s",
+          "Image": "12/37kB/15s",
+          "JS": "9/2MB/17s",
+          "CSS": "3/143kB/3.3s",
+          "XML": "1/603B/806ms",
+          "Redirect": "11/1kB/12s",
+          "Other": "8/0B/10s",
+          "totalCount": 325
+        },
+        {
+          "domain": "static.cloudflareinsights.com",
+          "totals": "1/31kB/671ms",
+          "HTML": "",
+          "Image": "",
+          "JS": "1/31kB/671ms",
+          "CSS": "",
+          "XML": "",
+          "Redirect": "",
+          "Other": "",
+          "totalCount": 1
+        },
+        {
+          "domain": "plausible.io",
+          "totals": "1/1kB/1.1s",
+          "HTML": "",
+          "Image": "",
+          "JS": "1/1kB/1.1s",
+          "CSS": "",
+          "XML": "",
+          "Redirect": "",
+          "Other": "",
+          "totalCount": 1
+        }
+      ]
+    }
+  },
+  "slowest": [],
+  "seoIssueCount": 279,
+  "seoRowCount": 279,
+  "fromResults": {
+    "status400": [
+      "https://www.ladhaquest.com/recipe/frango-à-cabidela-santomense-sao-tome-and-principe",
+      "https://www.ladhaquest.com/recipe/fruta-pão-assada-sao-tome-and-principe",
+      "https://www.ladhaquest.com/recipe/achard-légumes-mauricien-mauritius",
+      "https://www.ladhaquest.com/recipe/achard-de-légumes-madagascar",
+      "https://www.ladhaquest.com/recipe/poisson-salé-aux-bananes-gabon",
+      "https://www.ladhaquest.com/recipe/sauce-feuille-guinée-guinea",
+      "https://www.ladhaquest.com/recipe/bourgeois-grillé-seychelles",
+      "https://www.ladhaquest.com/recipe/tilapia-à-la-vanille-madagascar"
+    ],
+    "status404": [
+      "https://www.ladhaquest.com/assets/index-DH_VAsXm.js",
+      "https://www.ladhaquest.com/cdn-cgi/l/email-protection"
+    ]
+  }
+}

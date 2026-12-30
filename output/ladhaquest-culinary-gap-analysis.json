@@ -1,0 +1,279 @@
+{
+  "meta": {
+    "title": "LadhaQuest culinary gap analysis",
+    "generated": "2026-12-18",
+    "source_export": "C:/Users/Administrator/Downloads/ladhaquest-export-2026-12-18.json",
+    "note": "The supplied export is a personal device snapshot (offline cache + recently viewed), not a catalog dump. Catalog conclusions below use the live published recipe table."
+  },
+  "export_sample": {
+    "exportedAt": "2026-12-18T19:23:43.627Z",
+    "offline_recipes": 40,
+    "recently_viewed": 24,
+    "recipe_box_entries": 0,
+    "african_countries_in_offline_set": 18,
+    "morocco_offline_share": "9/40 (22.5%)",
+    "duplicate_concepts_in_offline_set": [
+      "Fufu",
+      "Injera",
+      "Abacha"
+    ],
+    "non_african_offline_recipes": [
+      "german-beef-and-cabbage-soup-soup",
+      "pumpkin-and-coconut-cream-soup-soup"
+    ],
+    "interpretation": "The 18-country offline sample and Morocco skew describe one user's recently opened dishes. They do not mean 36 African countries are missing from LadhaQuest."
+  },
+  "live_catalog_before": {
+    "inventory_recipes": 2246,
+    "published_indexable": 1163,
+    "published_african_countries": 54,
+    "drafts": {
+      "published|noindex=false": 1163,
+      "draft|noindex=true": 652,
+      "draft|noindex=false": 431
+    },
+    "thin_public_countries": [
+      {
+        "country": "Rwanda",
+        "count": 5
+      },
+      {
+        "country": "Eritrea",
+        "count": 6
+      },
+      {
+        "country": "Somalia",
+        "count": 7
+      }
+    ],
+    "flagships_wrongly_unpublished": [
+      "injera",
+      "bobotie",
+      "suya",
+      "thieboudienne",
+      "koshari"
+    ],
+    "public_exact_name_duplicate_groups": 28,
+    "public_alias_losers_still_indexable": 107,
+    "country_label_issues": [
+      "SY",
+      "Nigeria/Japan"
+    ]
+  },
+  "claimed_roadmap_vs_reality": {
+    "claimed_new_country_additions": 36,
+    "reality": "Kenya, South Africa, Ivory Coast, DR Congo, Sudan, Tunisia and the other named countries already have published recipes. Nyama Choma, Bobotie, Attiéké, Thieboudienne, Ndolé, Cachupa, Egusi, Suya, Doro Wat and Koshari already exist in the database.",
+    "actual_p1_work": [
+      "Restore flagship canonicals that were marked non-African and unpublished",
+      "Publish zero-blocker drafts for thin countries",
+      "Collapse same-country duplicate URLs",
+      "Stop treating a personal offline export as catalog coverage"
+    ]
+  },
+  "actions_applied": {
+    "restored_flagships": [
+      "injera",
+      "bobotie",
+      "suya",
+      "thieboudienne",
+      "koshari"
+    ],
+    "published_alias_winners": [
+      "kwanga-drc",
+      "chikanda-zambia",
+      "nyembwe-chicken-gabon",
+      "piri-piri-chicken-mozambique",
+      "shiro-wat-ethiopia"
+    ],
+    "published_thin_country_drafts": 67,
+    "unpublished_same_country_duplicates": 65,
+    "country_fixes": [
+      {
+        "slug": "stuffed-grape-leaves-sy",
+        "from": "SY",
+        "to": "Syria",
+        "action": "demote_non_african"
+      },
+      {
+        "slug": "egusi-ramen-fusion",
+        "from": "Nigeria/Japan",
+        "to": "Nigeria",
+        "action": "normalize_fusion_country"
+      },
+      {
+        "slug": "suya-spiced-noodles",
+        "from": "Nigeria/Japan",
+        "to": "Nigeria",
+        "action": "normalize_fusion_country"
+      }
+    ],
+    "kept_cross_country_national_dishes_public": true,
+    "country_hub_query_fixes": [
+      "Ivory Coast hub now queries the stored Ivory Coast label",
+      "Guinea-Bissau hub now queries the hyphenated stored label",
+      "/country/cote-d-ivoire redirects to /country/ivory-coast"
+    ]
+  },
+  "live_catalog_after": {
+    "inventory_recipes": 2246,
+    "published_indexable": 1304,
+    "countries_with_published_recipes": 54,
+    "remaining_exact_name_country_dupes": 0,
+    "thinnest_public_countries": [
+      {
+        "country": "Cape Verde",
+        "count": 12
+      },
+      {
+        "country": "Gabon",
+        "count": 14
+      },
+      {
+        "country": "Republic of the Congo",
+        "count": 14
+      },
+      {
+        "country": "Eswatini",
+        "count": 14
+      },
+      {
+        "country": "Togo",
+        "count": 14
+      }
+    ],
+    "densest_public_countries": [
+      {
+        "country": "Egypt",
+        "count": 96
+      },
+      {
+        "country": "Nigeria",
+        "count": 87
+      },
+      {
+        "country": "Morocco",
+        "count": 85
+      },
+      {
+        "country": "South Africa",
+        "count": 47
+      },
+      {
+        "country": "Ghana",
+        "count": 43
+      },
+      {
+        "country": "Kenya",
+        "count": 41
+      },
+      {
+        "country": "Senegal",
+        "count": 39
+      },
+      {
+        "country": "Algeria",
+        "count": 37
+      }
+    ],
+    "second_pass": {
+      "published_thin_unique_drafts": 40,
+      "published_other_unique_drafts": 89,
+      "gabon": 14,
+      "republic_of_the_congo": 14,
+      "tanzania": 22,
+      "uganda": 29,
+      "skipped_near_duplicates": true,
+      "image_audit": {
+        "unsplash_published_before_repair": 407,
+        "unsplash_published_after_repair": 354,
+        "duplicate_unsplash_groups_after": 83,
+        "note": "Confident Wikimedia replacements were applied. Remaining Unsplash reuse is still the main image-relevance gap."
+      }
+    },
+    "flagship_status": [
+      {
+        "slug": "injera",
+        "status": "published",
+        "noindex": false,
+        "is_african": true,
+        "country": "Ethiopia"
+      },
+      {
+        "slug": "bobotie",
+        "status": "published",
+        "noindex": false,
+        "is_african": true,
+        "country": "South Africa"
+      },
+      {
+        "slug": "suya",
+        "status": "published",
+        "noindex": false,
+        "is_african": true,
+        "country": "Nigeria"
+      },
+      {
+        "slug": "thieboudienne",
+        "status": "published",
+        "noindex": false,
+        "is_african": true,
+        "country": "Senegal"
+      },
+      {
+        "slug": "koshari",
+        "status": "published",
+        "noindex": false,
+        "is_african": true,
+        "country": "Egypt"
+      },
+      {
+        "slug": "nyama-choma",
+        "status": "published",
+        "noindex": false,
+        "is_african": true,
+        "country": "Kenya"
+      },
+      {
+        "slug": "jollof-rice-nigeria",
+        "status": "published",
+        "noindex": false,
+        "is_african": true,
+        "country": "Nigeria"
+      },
+      {
+        "slug": "cachupa",
+        "status": "published",
+        "noindex": false,
+        "is_african": true,
+        "country": "Cape Verde"
+      }
+    ]
+  },
+  "remaining_roadmap": [
+    {
+      "priority": "P1",
+      "action": "Replace remaining reused Unsplash photos and fragile hotlinks",
+      "why": "354 published recipes still use Unsplash, and 83 reused-photo groups remain after the first relevance repair."
+    },
+    {
+      "priority": "P1",
+      "action": "Repair blocked thin-country drafts before publishing them",
+      "why": "Uganda still has 22 blocked drafts, mostly rights_unconfirmed cookbook rows; Gabon still has ingredients_not_normalised drafts."
+    },
+    {
+      "priority": "P2",
+      "action": "Deepen Cape Verde, still the thinnest published hub at 12 recipes",
+      "why": "Gabon, Congo, Tanzania, and Uganda are no longer the thinnest hubs after unique drafts went live."
+    },
+    {
+      "priority": "P2",
+      "action": "Keep Global cookbook imports unpublished and out of African discovery",
+      "why": "303 Global recipes remain in inventory; none are currently public."
+    },
+    {
+      "priority": "P2",
+      "action": "Use /coverage as the public 54-country dashboard",
+      "why": "A personal export cannot verify continental coverage; the ledger can."
+    }
+  ]
+}

@@ -1,0 +1,394 @@
+{
+  "existing": [],
+  "nameCollisions": [],
+  "publishedByCountry": {
+    "Gabon": [
+      "atanga-et-manioc-gabon|Atanga et Manioc",
+      "bananes-au-four-gabon|Bananes au Four",
+      "bissap-gabon|Bissap",
+      "boisson-gingembre-gabon|Boisson Gingembre",
+      "bush-meat-stew-gabon|Bush Meat Stew",
+      "feuilles-de-manioc-gabon-gabon|Feuilles de Manioc Gabon",
+      "flan-de-coco-gabon|Flan de Coco",
+      "fumbwa-gabonese-gabon|Fumbwa Gabonese Style",
+      "nyembwe-chicken-gabon|Nyembwe Chicken",
+      "nyembwe-gabonais-palm-chicken|Nyembwe Gabonais",
+      "odika-sauce-gabon|Odika Sauce",
+      "plantain-fritters-gabon|Plantain Fritters",
+      "poisson-a-l-etouffee-gabon|Poisson a l Etouffee",
+      "poisson-salé-aux-bananes-gabon|Poisson Salé aux Bananes"
+    ],
+    "Republic of the Congo": [
+      "bean-and-plantain-stew|Bean and Plantain Stew",
+      "chikwangue-republic-of-the-congo|Chikwangue",
+      "karkanji-republic-of-the-congo|Karkanji",
+      "liboke-ya-malangwa-republic-of-the-congo|Liboke ya Malangwa",
+      "loso-na-madesu-republic-of-the-congo|Loso na Madesu",
+      "mikate-ya-congo-republic-of-the-congo|Mikate ya Congo",
+      "pondu-na-ngulu-republic-of-the-congo|Pondu na Ngulu",
+      "poulet-à-la-nyembwe-congo-republic-of-the-congo|Poulet à la Nyembwe Congo",
+      "poulet-moambe-congo|Poulet Moambé",
+      "saka-madesu-republic-of-the-congo|Saka Madesu",
+      "saka-saka-congo|Saka Saka Congolais",
+      "smoked-fish-republic-of-the-congo|Smoked Fish",
+      "tea-republic-of-the-congo|Tea",
+      "viande-bouchanee-congo|Viande Bouchanée"
+    ],
+    "Tanzania": [
+      "biryani-yapwani-tanzania|Biryani ya Pwani",
+      "chapati-tanzania|Chapati",
+      "chipsi-mayai-tanzanian-omelette|Chipsi Mayai",
+      "coconut-bean-soup-tanzania|Coconut Bean Soup",
+      "dafu-tanzania|Dafu",
+      "kuku-paka-tanzania|Kuku Paka",
+      "mchemsho-tanzania|Mchemsho",
+      "mchuzi-biringani-tanzania|Mchuzi wa Biringani",
+      "mchuzi-wa-samaki-tanzania|Mchuzi wa Samaki",
+      "mishkaki-tanzania|Mishkaki",
+      "mkate-mayai|Mkate Mayai",
+      "ndizi-nyama-tanzania|Ndizi Nyama",
+      "nyama-choma-pwani-tanzania|Nyama Choma ya Pwani",
+      "pilau|Pilau",
+      "pweza-wa-nazi-octopus-zanzibar|Pweza wa Nazi (Octopus in Coconut)",
+      "tangawizi-tanzania|Tangawizi",
+      "uji-tanzania|Uji",
+      "urojo-tanzania|Urojo",
+      "urojo-mix-zanzibar-stonetown|Urojo Mix",
+      "vitumbua-tanzania|Vitumbua",
+      "wali-wa-nazi-tanzania|Wali wa Nazi",
+      "zanzibar-pizza-tanzania|Zanzibar Pizza"
+    ],
+    "Uganda": [
+      "banana-beer-uganda|Banana Beer",
+      "barafu-uganda|Barafu",
+      "bean-stew-uganda|Bean Stew",
+      "boo-stew-uganda|Boo Stew",
+      "bushera-uganda|Bushera",
+      "cassava-groundnut-uganda|Cassava with Groundnut Paste",
+      "groundnut-soup-uganda|Groundnut Soup",
+      "kabelo-uganda|Kabelo",
+      "kalo-uganda|Kalo",
+      "katogo-uganda|Katogo",
+      "luwombo-uganda|Luwombo",
+      "luwombo-royal-buganda|Luwombo Royal",
+      "luwombo-nsenene-uganda|Luwombo ya Nsenene",
+      "malakwang-uganda|Malakwang",
+      "malewa-smoked-bamboo-uganda|Malewa (Smoked Bamboo Shoots)",
+      "sweet-potatoes-uganda|Mashed Sweet Potatoes",
+      "matoke-uganda|Matoke",
+      "matoke-banana-stew-uganda|Matoke (Banana Stew)",
+      "matoke-with-beef-stew|Matoke with Beef Stew",
+      "muchomo-uganda|Muchomo",
+      "nsenene-uganda|Nsenene",
+      "posho-uganda|Posho",
+      "pumpkin-chapati-uganda|Pumpkin Chapati",
+      "queen-cake-uganda|Queen Cake",
+      "rolex-uganda|Rolex",
+      "rolex-roll-kampala-street|Rolex Roll",
+      "ugandan-milk-liver-uganda|Ugandan Milk Liver",
+      "wandegeya-street-chicken-uganda|Wandegeya Street Chicken",
+      "waragi-uganda|Waragi"
+    ]
+  },
+  "unresolved": [],
+  "resolvedCount": 150,
+  "skipRows": [
+    {
+      "slug": "achu-soup-cameroon",
+      "name": "Achu Soup",
+      "country": "Cameroon",
+      "status": "draft",
+      "noindex": false
+    },
+    {
+      "slug": "banku-gh",
+      "name": "Banku (Fermented Corn & Cassava)",
+      "country": "Ghana",
+      "status": "draft",
+      "noindex": false
+    },
+    {
+      "slug": "bitterleaf-soup-cameroon",
+      "name": "Bitterleaf Soup",
+      "country": "Cameroon",
+      "status": "draft",
+      "noindex": false
+    },
+    {
+      "slug": "cassava-leaf-stew-central-africa",
+      "name": "Cassava Leaf Stew",
+      "country": "Republic of the Congo",
+      "status": "draft",
+      "noindex": false
+    },
+    {
+      "slug": "chambo-ya-kuuka-malawi",
+      "name": "Chambo ya Kuuka",
+      "country": "Malawi",
+      "status": "draft",
+      "noindex": false
+    },
+    {
+      "slug": "chere-gambia",
+      "name": "Chere",
+      "country": "Gambia",
+      "status": "draft",
+      "noindex": false
+    },
+    {
+      "slug": "chimodho-zimbabwe",
+      "name": "Chimodho",
+      "country": "Zimbabwe",
+      "status": "draft",
+      "noindex": false
+    },
+    {
+      "slug": "dholl-puri-cari-gros-pois-mauritius",
+      "name": "Dholl Puri with Cari Gros Pois",
+      "country": "Mauritius",
+      "status": "draft",
+      "noindex": false
+    },
+    {
+      "slug": "fish-curry-east-africa",
+      "name": "Fish Curry",
+      "country": "Tanzania",
+      "status": "draft",
+      "noindex": false
+    },
+    {
+      "slug": "ifisashi-peanut-greens-zambia",
+      "name": "Ifisashi (Peanut Greens)",
+      "country": "Zambia",
+      "status": "draft",
+      "noindex": false
+    },
+    {
+      "slug": "isombe-rwanda-drc",
+      "name": "Isombe",
+      "country": "Rwanda",
+      "status": "draft",
+      "noindex": false
+    },
+    {
+      "slug": "kaimati-mahamri-breakfast-kenya-tanzania",
+      "name": "Kaimati/Mahamri Breakfast",
+      "country": "Kenya",
+      "status": "draft",
+      "noindex": false
+    },
+    {
+      "slug": "koki-cameroon",
+      "name": "Koki",
+      "country": "Cameroon",
+      "status": "draft",
+      "noindex": false
+    },
+    {
+      "slug": "laoka-madagascar",
+      "name": "Laoka",
+      "country": "Madagascar",
+      "status": "draft",
+      "noindex": false
+    },
+    {
+      "slug": "maharage-ya-nazi-tanzania",
+      "name": "Maharage ya Nazi",
+      "country": "Tanzania",
+      "status": "draft",
+      "noindex": false
+    },
+    {
+      "slug": "malewa-uganda",
+      "name": "Malewa",
+      "country": "Uganda",
+      "status": "draft",
+      "noindex": false
+    },
+    {
+      "slug": "masa-waina-nigeria-north",
+      "name": "Masa (Waina)",
+      "country": "Nigeria",
+      "status": "draft",
+      "noindex": false
+    },
+    {
+      "slug": "matapa-mozambique",
+      "name": "Matapa",
+      "country": "Mozambique",
+      "status": "draft",
+      "noindex": false
+    },
+    {
+      "slug": "matooke-groundnut-sauce-uganda",
+      "name": "Matooke with Groundnut Sauce",
+      "country": "Uganda",
+      "status": "draft",
+      "noindex": false
+    },
+    {
+      "slug": "millet-porridge-horn-africa",
+      "name": "Millet Porridge",
+      "country": "Ethiopia",
+      "status": "draft",
+      "noindex": false
+    },
+    {
+      "slug": "moimoi-pap-ng",
+      "name": "Moimoi Slices with Pap",
+      "country": "Nigeria",
+      "status": "draft",
+      "noindex": false
+    },
+    {
+      "slug": "mopane-worms-zimbabwe",
+      "name": "Mopane Worms",
+      "country": "Zimbabwe",
+      "status": "draft",
+      "noindex": false
+    },
+    {
+      "slug": "muriwo-unedovi-zimbabwe",
+      "name": "Muriwo unedovi",
+      "country": "Zimbabwe",
+      "status": "draft",
+      "noindex": false
+    },
+    {
+      "slug": "ndiwo-ya-khwanya-malawi",
+      "name": "Ndiwo ya Khwanya",
+      "country": "Malawi",
+      "status": "draft",
+      "noindex": false
+    },
+    {
+      "slug": "obushera-uganda",
+      "name": "Obushera",
+      "country": "Uganda",
+      "status": "draft",
+      "noindex": false
+    },
+    {
+      "slug": "pepesup-equatorial-guinea",
+      "name": "Pepesup",
+      "country": "Equatorial Guinea",
+      "status": "draft",
+      "noindex": false
+    },
+    {
+      "slug": "saka-saka-ya-congo",
+      "name": "Saka-Saka ya Congo",
+      "country": "Republic of the Congo",
+      "status": "draft",
+      "noindex": false
+    },
+    {
+      "slug": "spinach-stew-car",
+      "name": "Spinach Stew",
+      "country": "Central African Republic",
+      "status": "draft",
+      "noindex": false
+    },
+    {
+      "slug": "wali-na-maharage-ya-nazi",
+      "name": "Wali na Maharage ya Nazi",
+      "country": "Tanzania",
+      "status": "draft",
+      "noindex": false
+    },
+    {
+      "slug": "xima-mozambique-staple",
+      "name": "Xima",
+      "country": "Mozambique",
+      "status": "draft",
+      "noindex": false
+    },
+    {
+      "slug": "zrig-bidhan-mauritania",
+      "name": "Zrig Bidhan",
+      "country": "Mauritania",
+      "status": "draft",
+      "noindex": false
+    }
+  ],
+  "repairs": [
+    {
+      "slug": "bush-meat-stew-gabon",
+      "name": "Bush Meat Stew",
+      "country": "Gabon",
+      "image_url": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=800&q=80&auto=format&fit=crop"
+    },
+    {
+      "slug": "coconut-bean-soup-tanzania",
+      "name": "Coconut Bean Soup",
+      "country": "Tanzania",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Traditional_Tanzanian_food_-_pilau_kuku%2C_mishkaki%2C_ndizi%2C_%26c..JPG/1280px-Traditional_Tanzanian_food_-_pilau_kuku%2C_mishkaki%2C_ndizi%2C_%26c..JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "flan-de-coco-gabon",
+      "name": "Flan de Coco",
+      "country": "Gabon",
+      "image_url": "https://images.unsplash.com/photo-1580013759032-c96505e24c1f?w=800&q=80&auto=format"
+    },
+    {
+      "slug": "luwombo-nsenene-uganda",
+      "name": "Luwombo ya Nsenene",
+      "country": "Uganda",
+      "image_url": "https://images.unsplash.com/photo-1558857563-b371033873b8?w=800&q=80&auto=format&fit=crop"
+    },
+    {
+      "slug": "malewa-smoked-bamboo-uganda",
+      "name": "Malewa (Smoked Bamboo Shoots)",
+      "country": "Uganda",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Rede_Malewa%2C_Bestanddeelnr_902-1430.jpg/1280px-Rede_Malewa%2C_Bestanddeelnr_902-1430.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "mchuzi-wa-samaki-tanzania",
+      "name": "Mchuzi wa Samaki",
+      "country": "Tanzania",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/mchuzi-wa-samaki-tanzania-auth-v1.jpg"
+    },
+    {
+      "slug": "nsenene-uganda",
+      "name": "Nsenene",
+      "country": "Uganda",
+      "image_url": "https://images.unsplash.com/photo-1485921325833-c519f76c4927?w=800&q=80&auto=format"
+    },
+    {
+      "slug": "poulet-moambe-congo",
+      "name": "Poulet Moambé",
+      "country": "Republic of the Congo",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Cassava_-dried_tuber_pieces_and_ground_flour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    },
+    {
+      "slug": "queen-cake-uganda",
+      "name": "Queen Cake",
+      "country": "Uganda",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/G%C3%A2teau_Reine_%C3%89lisabeth_-_pointe.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+    },
+    {
+      "slug": "rolex-uganda",
+      "name": "Rolex",
+      "country": "Uganda",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Rolex_GMT_Master_II_Pepsi.jpg/1280px-Rolex_GMT_Master_II_Pepsi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "saka-saka-congo",
+      "name": "Saka Saka Congolais",
+      "country": "Republic of the Congo",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Chikwangue-_Traditional_African_Food_prepared_in_Leaves.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    },
+    {
+      "slug": "ugandan-milk-liver-uganda",
+      "name": "Ugandan Milk Liver",
+      "country": "Uganda",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Chapati_in_uganda.JPG/1280px-Chapati_in_uganda.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "uji-tanzania",
+      "name": "Uji",
+      "country": "Tanzania",
+      "image_url": "https://images.unsplash.com/photo-1576577445504-6af96477db52?w=800&q=80&auto=format&fit=crop"
+    }
+  ]
+}

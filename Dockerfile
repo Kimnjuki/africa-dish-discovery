@@ -47,14 +47,17 @@ RUN npm run build
 
 FROM nginx:alpine
 
+ARG LQ_SEO_BUILD_ID=2026-12-30-recipe-photos-v47
+ARG LQ_GIT_SHA=unknown
+
 RUN rm /etc/nginx/conf.d/default.conf
 # From the builder, so the route map generated during the build is the one served.
 COPY --from=builder /app/nginx.conf /etc/nginx/conf.d/default.conf
 COPY --from=builder /app/dist /usr/share/nginx/html
 # Baked SEO shells outside html/ so a sticky Coolify html volume cannot hide them.
 COPY --from=builder /app/public /usr/share/nginx/seo-root
-RUN printf '%s\n' "lq-seo-build=2026-12-24-recipe-schema-redirect-v33" > /usr/share/nginx/html/version.txt \
- && printf '%s\n' "lq-seo-build=2026-12-24-recipe-schema-redirect-v33" > /usr/share/nginx/seo-root/version.txt
+RUN printf 'lq-seo-build=%s\nlq-git-sha=%s\n' "$LQ_SEO_BUILD_ID" "$LQ_GIT_SHA" > /usr/share/nginx/html/version.txt \
+ && cp /usr/share/nginx/html/version.txt /usr/share/nginx/seo-root/version.txt
 
 EXPOSE 80
 

@@ -1,0 +1,768 @@
+{
+  "dryRun": false,
+  "startedAt": "2026-12-18T19:53:44.973Z",
+  "restored": [
+    {
+      "slug": "injera",
+      "reason": "flagship_canonical_wrongly_marked_non_african"
+    },
+    {
+      "slug": "bobotie",
+      "reason": "flagship_canonical_wrongly_marked_non_african"
+    },
+    {
+      "slug": "suya",
+      "reason": "flagship_canonical_wrongly_marked_non_african"
+    },
+    {
+      "slug": "thieboudienne",
+      "reason": "flagship_canonical_wrongly_marked_non_african"
+    },
+    {
+      "slug": "koshari",
+      "reason": "flagship_canonical_wrongly_marked_non_african"
+    }
+  ],
+  "publishedWinners": [
+    {
+      "slug": "kwanga-drc",
+      "name": "Kwanga",
+      "country": "Democratic Republic of the Congo",
+      "reason": "alias_winner_was_unpublished"
+    },
+    {
+      "slug": "chikanda-zambia",
+      "name": "Chikanda",
+      "country": "Zambia",
+      "reason": "alias_winner_was_unpublished"
+    },
+    {
+      "slug": "nyembwe-chicken-gabon",
+      "name": "Nyembwe Chicken",
+      "country": "Gabon",
+      "reason": "alias_winner_was_unpublished"
+    },
+    {
+      "slug": "piri-piri-chicken-mozambique",
+      "name": "Piri-Piri Chicken",
+      "country": "Mozambique",
+      "reason": "alias_winner_was_unpublished"
+    },
+    {
+      "slug": "shiro-wat-ethiopia",
+      "name": "Shiro Wat",
+      "country": "Ethiopia",
+      "reason": "alias_winner_was_unpublished"
+    }
+  ],
+  "publishedThin": [
+    {
+      "slug": "koulikouli-tchadien-chad",
+      "name": "Koulikouli Tchadien",
+      "country": "Chad",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "jarret-de-boeuf-chad",
+      "name": "Jarret de Boeuf",
+      "country": "Chad",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "banana-stew-urukoma-rwanda",
+      "name": "Banana Stew / Urukoma",
+      "country": "Rwanda",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "basbaas-cagaar-djibouti",
+      "name": "Basbaas Cagaar",
+      "country": "Djibouti",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "hilbet-eritrea",
+      "name": "Hilbet",
+      "country": "Eritrea",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "grilled-fish-djibouti",
+      "name": "Grilled Yemeni-Style Fish",
+      "country": "Djibouti",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "kanya-chad",
+      "name": "Kanya",
+      "country": "Chad",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "cambuulo-iyo-subag-somalia",
+      "name": "Cambuulo iyo Subag",
+      "country": "Somalia",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "maraq-djibouti",
+      "name": "Maraq",
+      "country": "Djibouti",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "maraq-fahfah-somalia-coast",
+      "name": "Maraq Fahfah",
+      "country": "Somalia",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "muqmad-somalia",
+      "name": "Muqmad",
+      "country": "Somalia",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "wal-wal-south-sudan",
+      "name": "Wal Wal",
+      "country": "South Sudan",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "asida-ya-durra-south-sudan",
+      "name": "Asida ya Durra",
+      "country": "South Sudan",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "baasto-somalia",
+      "name": "Baasto",
+      "country": "Somalia",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "bariis-iskukaris-somalia",
+      "name": "Bariis Iskukaris",
+      "country": "Somalia",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "umutsima-rwanda",
+      "name": "Umutsima",
+      "country": "Rwanda",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "lahoh-djibouti",
+      "name": "Lahoh",
+      "country": "Djibouti",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "sabaayad-somalia",
+      "name": "Sabaayad",
+      "country": "Somalia",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "saka-saka-drc",
+      "name": "Saka-Saka",
+      "country": "Democratic Republic of the Congo",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "bouillie-chad",
+      "name": "Bouillie",
+      "country": "Chad",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "ntaba-drc",
+      "name": "Ntaba",
+      "country": "Democratic Republic of the Congo",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "akabenz-rwanda",
+      "name": "Akabenz",
+      "country": "Rwanda",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "umutsima-wa-ibigori-burundi",
+      "name": "Umutsima wa Ibigori",
+      "country": "Burundi",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "liboke-ya-makemba-drc",
+      "name": "Liboke ya Makemba",
+      "country": "Democratic Republic of the Congo",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "ful-medames-eritrea",
+      "name": "Ful Medames",
+      "country": "Eritrea",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "cambuulo-somalia",
+      "name": "Cambuulo",
+      "country": "Somalia",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "lahoh-djiboutien-djibouti",
+      "name": "Lahoh Djiboutien",
+      "country": "Djibouti",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "ibirayi-na-inyama-rwanda",
+      "name": "Ibirayi na Inyama",
+      "country": "Rwanda",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "fried-plantains-central-africa",
+      "name": "Fried Plantains",
+      "country": "Democratic Republic of the Congo",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "ugali-wa-muhogo-burundi",
+      "name": "Ugali wa Muhogo",
+      "country": "Burundi",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "ibishyimbo-rwanda",
+      "name": "Ibishyimbo",
+      "country": "Rwanda",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "ubugari-rwanda",
+      "name": "Ubugari",
+      "country": "Rwanda",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "groundnut-stew-central-africa",
+      "name": "Groundnut Stew",
+      "country": "Democratic Republic of the Congo",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "south-sudanese-okra-stew-south-sudan",
+      "name": "South Sudanese Okra Stew",
+      "country": "South Sudan",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "ubunyobwa-burundi",
+      "name": "Ubunyobwa",
+      "country": "Burundi",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "madesu-drc",
+      "name": "Madesu",
+      "country": "Democratic Republic of the Congo",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "muufo-somalia",
+      "name": "Muufo",
+      "country": "Somalia",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "ibiharage-burundi",
+      "name": "Ibiharage",
+      "country": "Burundi",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "sufuf-eritrea",
+      "name": "Sufuf",
+      "country": "Eritrea",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "soja-rwanda",
+      "name": "Soja",
+      "country": "Rwanda",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "fufu-drc",
+      "name": "Fufu",
+      "country": "Democratic Republic of the Congo",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "kajaik-south-sudan",
+      "name": "Kajaik",
+      "country": "South Sudan",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "alicha-eritrea",
+      "name": "Alicha",
+      "country": "Eritrea",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "asida-eritrea",
+      "name": "Asida",
+      "country": "Eritrea",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "banana-stew-great-lakes",
+      "name": "Banana Stew",
+      "country": "Rwanda",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "brochettes-de-mouton-chad",
+      "name": "Brochettes de Mouton",
+      "country": "Chad",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "brochettes-de-poisson",
+      "name": "Brochettes de Poisson",
+      "country": "Rwanda",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "hamli-eritrea",
+      "name": "Hamli",
+      "country": "Eritrea",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "hilib-ari-somalia",
+      "name": "Hilib Ari",
+      "country": "Somalia",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "igisafuliya-rwanda",
+      "name": "Igisafuliya",
+      "country": "Rwanda",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "kop-south-sudan",
+      "name": "Kop",
+      "country": "South Sudan",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "la-boule-chad",
+      "name": "La Boule",
+      "country": "Chad",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "makayabu-drc",
+      "name": "Makayabu",
+      "country": "Democratic Republic of the Congo",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "ngai-ngai-drc",
+      "name": "Ngai Ngai",
+      "country": "Democratic Republic of the Congo",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "nyete-south-sudan",
+      "name": "Nyete",
+      "country": "South Sudan",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "okra-soup-south-sudan",
+      "name": "Okra Soup",
+      "country": "South Sudan",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "ouaddai-chad",
+      "name": "Ouaddai",
+      "country": "Chad",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "peanut-sauce-with-rice",
+      "name": "Peanut Sauce with Rice",
+      "country": "Democratic Republic of the Congo",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "plantain-stew-burundi",
+      "name": "Plantain Stew",
+      "country": "Burundi",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "somali-bariis-iskukaris-somalia",
+      "name": "Somali Bariis Iskukaris",
+      "country": "Somalia",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "somali-biryani-somalia",
+      "name": "Somali Biryani",
+      "country": "Somalia",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "south-sudanese-eggplant-salad-with-peanut-butter-south-sudan",
+      "name": "South Sudanese Eggplant Salad with Peanut Butter",
+      "country": "South Sudan",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "tihlo-eritrea",
+      "name": "Tihlo",
+      "country": "Eritrea",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "tsebhi-derho-eritrea",
+      "name": "Tsebhi Derho",
+      "country": "Eritrea",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "urwagwa-rwanda",
+      "name": "Urwagwa",
+      "country": "Rwanda",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "xalwo-somalia",
+      "name": "Xalwo",
+      "country": "Somalia",
+      "reason": "thin_country_zero_blocker_draft"
+    },
+    {
+      "slug": "zigni-eritrea",
+      "name": "Zigni",
+      "country": "Eritrea",
+      "reason": "thin_country_zero_blocker_draft"
+    }
+  ],
+  "unpublishedLosers": [
+    {
+      "loser": "cachupa-cape-verde",
+      "winner": "cachupa"
+    },
+    {
+      "loser": "cachupa-cape-verdean-national",
+      "winner": "cachupa"
+    },
+    {
+      "loser": "rfissa-morocco",
+      "winner": "rfissa-marocaine-lentil"
+    },
+    {
+      "loser": "fakoye-malien-mali",
+      "winner": "fakoye-mali"
+    },
+    {
+      "loser": "fufu-ghana-ghana",
+      "winner": "fufu-ghana"
+    },
+    {
+      "loser": "kwanga-congo",
+      "winner": "kwanga-drc"
+    },
+    {
+      "loser": "chikwanga-drc",
+      "winner": "kwanga-drc"
+    },
+    {
+      "loser": "abacha-ng",
+      "winner": "abacha-african-salad-nigeria"
+    },
+    {
+      "loser": "abacha-nigeria",
+      "winner": "abacha-african-salad-nigeria"
+    },
+    {
+      "loser": "chikanda-zambia-african-polony",
+      "winner": "chikanda-zambia"
+    },
+    {
+      "loser": "kitfo-gurage-ethiopian",
+      "winner": "kitfo-ethiopia"
+    },
+    {
+      "loser": "palava-sauce-liberia-ghana",
+      "winner": "palava-sauce-liberia"
+    },
+    {
+      "loser": "poulet-au-nyembwe-gabon-gabon",
+      "winner": "nyembwe-chicken-gabon"
+    },
+    {
+      "loser": "bunny-chow-durban-original",
+      "winner": "bunny-chow"
+    },
+    {
+      "loser": "bunny-chow-durban-curry-bread",
+      "winner": "bunny-chow"
+    },
+    {
+      "loser": "piri-piri-chicken-maputo",
+      "winner": "piri-piri-chicken-mozambique"
+    },
+    {
+      "loser": "ugandan-rolex",
+      "winner": "rolex-uganda"
+    },
+    {
+      "loser": "doro-wat-et",
+      "winner": "doro-wat-ethiopia"
+    },
+    {
+      "loser": "egusi-soup-ng",
+      "winner": "egusi-soup-nigeria"
+    },
+    {
+      "loser": "shiro-et",
+      "winner": "shiro-wat-ethiopia"
+    },
+    {
+      "loser": "sukuma-wiki-kenyan-greens",
+      "winner": "sukuma-wiki-kenya"
+    },
+    {
+      "loser": "ugali-with-sukuma-wiki",
+      "winner": "sukuma-wiki-kenya"
+    },
+    {
+      "loser": "chin-chin-ng",
+      "winner": "chin-chin-nigeria"
+    },
+    {
+      "loser": "poulet-nyembwe-gabon",
+      "winner": "nyembwe-chicken-gabon"
+    },
+    {
+      "loser": "yam-pottage-nigeria",
+      "winner": "yam-porridge-asaro-nigeria"
+    },
+    {
+      "loser": "ofada-rice-stew-nigeria",
+      "winner": "ofada-stew-ayamase-green"
+    },
+    {
+      "loser": "okra-soup-ng",
+      "winner": "okra-soup-nigeria"
+    },
+    {
+      "loser": "ogbono-soup-ng",
+      "winner": "ogbono-soup-nigeria"
+    },
+    {
+      "loser": "beghrir",
+      "winner": "baghrir"
+    },
+    {
+      "loser": "egyptian-basbousa",
+      "winner": "basbousa"
+    },
+    {
+      "loser": "koshari-lentil-sauce-egypt",
+      "winner": "koshari"
+    },
+    {
+      "loser": "suya-nigeria",
+      "winner": "suya"
+    },
+    {
+      "loser": "jollof-rice",
+      "winner": "jollof-rice-nigeria"
+    },
+    {
+      "loser": "jollof-rice-ng",
+      "winner": "jollof-rice-nigeria"
+    },
+    {
+      "loser": "nyama-choma-kenya",
+      "winner": "nyama-choma"
+    },
+    {
+      "loser": "ful-medames-egypt",
+      "winner": "ful-medames"
+    },
+    {
+      "loser": "babenda-burkina",
+      "winner": "babenda-burkina-faso"
+    },
+    {
+      "loser": "alloco-c-te-d-ivoire",
+      "winner": "alloco"
+    },
+    {
+      "loser": "sambusa-somalia",
+      "winner": "sambusa"
+    },
+    {
+      "loser": "pilau-tanzania",
+      "winner": "pilau"
+    },
+    {
+      "loser": "bissara-fava-bean-soup-morocco",
+      "winner": "bissara-morocco"
+    },
+    {
+      "loser": "d-gu-mali",
+      "winner": "degue-mali"
+    },
+    {
+      "loser": "soupou-kandja-senegal",
+      "winner": "soupou-kandja"
+    },
+    {
+      "loser": "kanda-ti-nyma-car",
+      "winner": "kanda-ti-nyma-central-african-republic"
+    },
+    {
+      "loser": "rooibos-za",
+      "winner": "rooibos-tea-south-africa"
+    },
+    {
+      "loser": "masa-northern-nigeria",
+      "winner": "masa-nigeria"
+    },
+    {
+      "loser": "ewa-agoyin",
+      "winner": "ewa-agoyin-nigeria"
+    },
+    {
+      "loser": "superkanja-gambia",
+      "winner": "superkanja"
+    },
+    {
+      "loser": "garba-ivory-coast",
+      "winner": "garba-c-te-d-ivoire"
+    },
+    {
+      "loser": "attieke-grilled-chicken",
+      "winner": "attieke-ci"
+    },
+    {
+      "loser": "brik-tunisien-fried-pastry",
+      "winner": "brik-tunisia"
+    },
+    {
+      "loser": "pepper-soup-catfish-nigerian",
+      "winner": "pepper-soup-nigeria"
+    },
+    {
+      "loser": "banku-okro-stew-ghana",
+      "winner": "banku-ghana"
+    },
+    {
+      "loser": "mullah-ahmar-sudan",
+      "winner": "mullah-roab-sudan"
+    },
+    {
+      "loser": "djerma-niger",
+      "winner": "djerma-peanut-soup-niger"
+    },
+    {
+      "loser": "odika-chicken-gabon",
+      "winner": "nyembwe-chicken-gabon"
+    },
+    {
+      "loser": "to-mali",
+      "winner": "to-okra-sauce-mali"
+    },
+    {
+      "loser": "waakye-ghanaian-rice-beans",
+      "winner": "waakye-ghana"
+    },
+    {
+      "loser": "riz-gras-burkina",
+      "winner": "riz-gras-burkina-faso"
+    },
+    {
+      "loser": "atti-k-c-te-d-ivoire",
+      "winner": "attieke-ci"
+    },
+    {
+      "loser": "bissap-juice",
+      "winner": "bissap-senegal"
+    },
+    {
+      "loser": "bissap-juice-senegal",
+      "winner": "bissap-senegal"
+    },
+    {
+      "loser": "bissap-sn",
+      "winner": "bissap-senegal"
+    },
+    {
+      "loser": "kachumbari-ke",
+      "winner": "kachumbari"
+    },
+    {
+      "loser": "mkatra-foutra-comorien-comoros",
+      "winner": "mkatra-foutra-comoros"
+    }
+  ],
+  "unpublishedNameDupes": [],
+  "countryFixes": [
+    {
+      "slug": "stuffed-grape-leaves-sy",
+      "from": "SY",
+      "to": "Syria",
+      "action": "demote_non_african"
+    },
+    {
+      "slug": "egusi-ramen-fusion",
+      "from": "Nigeria/Japan",
+      "to": "Nigeria",
+      "action": "normalize_fusion_country"
+    },
+    {
+      "slug": "suya-spiced-noodles",
+      "from": "Nigeria/Japan",
+      "to": "Nigeria",
+      "action": "normalize_fusion_country"
+    }
+  ],
+  "skipped": [
+    {
+      "slug": "isombe-rwanda-drc",
+      "reason": "thin_name_already_public"
+    },
+    {
+      "slug": "poisson-a-l-etouffee-gabon",
+      "reason": "winner_not_public",
+      "winner": "poisson-sale-aux-bananes-gabon"
+    }
+  ],
+  "errors": [],
+  "finishedAt": "2026-12-18T19:54:38.833Z",
+  "counts": {
+    "restored": 5,
+    "publishedWinners": 5,
+    "publishedThin": 67,
+    "unpublishedLosers": 65,
+    "unpublishedNameDupes": 0,
+    "countryFixes": 3,
+    "skipped": 2,
+    "errors": 0
+  }
+}

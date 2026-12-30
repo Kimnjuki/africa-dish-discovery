@@ -1,0 +1,713 @@
+[
+  {
+    "id": "6900889b-7ab7-4bec-abd4-d4c4a6df20c1",
+    "slug": "atanga-et-manioc-gabon",
+    "name": "Atanga et Manioc",
+    "country": "Gabon",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/atanga-et-manioc-gabon.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "4e39ba2f-b8b5-4dee-95af-607f9d1736bc",
+    "slug": "bananes-au-four-gabon",
+    "name": "Bananes au Four",
+    "country": "Gabon",
+    "image_url": "https://images.unsplash.com/photo-1578474846511-04ba529f0b88?w=800&q=80&auto=format",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "f713738e-fb6f-4155-b374-d03e90733eef",
+    "slug": "bissap-gabon",
+    "name": "Bissap",
+    "country": "Gabon",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/bissap-gabon.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "780ce5ae-463a-472b-acab-9186068e5a54",
+    "slug": "boisson-gingembre-gabon",
+    "name": "Boisson Gingembre",
+    "country": "Gabon",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/boisson-gingembre-gabon.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "7dda109f-bb3b-40d6-b1da-2d627fdc576f",
+    "slug": "bush-meat-stew-gabon",
+    "name": "Bush Meat Stew",
+    "country": "Gabon",
+    "image_url": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=800&q=80&auto=format&fit=crop",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "0870432d-d05f-4399-a71b-e3f08439e7bc",
+    "slug": "feuilles-de-manioc-gabon-gabon",
+    "name": "Feuilles de Manioc Gabon",
+    "country": "Gabon",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/feuilles-de-manioc-gabon-gabon.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "95fb27b4-7503-4f42-a238-41a902b4de63",
+    "slug": "flan-de-coco-gabon",
+    "name": "Flan de Coco",
+    "country": "Gabon",
+    "image_url": "https://images.unsplash.com/photo-1580013759032-c96505e24c1f?w=800&q=80&auto=format",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "0ca3a7d9-bc68-4a8f-b229-f87d60220d4c",
+    "slug": "fumbwa-gabonese-gabon",
+    "name": "Fumbwa Gabonese Style",
+    "country": "Gabon",
+    "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTPeJ8IhkkUje2N8lRd4RAs1lH-DgoYBLtJtcQQ9OUldHt1ThNrJA2f2pi&s=10",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "a3f6e97e-fcc3-4ad4-845f-c39120c459e8",
+    "slug": "nyembwe-chicken-gabon",
+    "name": "Nyembwe Chicken",
+    "country": "Gabon",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Produit_agricole_du_Gabon_38.jpg/1280px-Produit_agricole_du_Gabon_38.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "79093bfb-1be4-47b4-973e-731b7a35697e",
+    "slug": "nyembwe-gabonais-palm-chicken",
+    "name": "Nyembwe Gabonais",
+    "country": "Gabon",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Plat_de_p%C3%A2tes_d%27arachide_%C3%A0_l%27%C3%A9pinard.jpg/1280px-Plat_de_p%C3%A2tes_d%27arachide_%C3%A0_l%27%C3%A9pinard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "c03bc87f-3413-4eeb-a9a2-0a60301f9f80",
+    "slug": "odika-sauce-gabon",
+    "name": "Odika Sauce",
+    "country": "Gabon",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/odika-sauce-gabon.png",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "c60f618f-57f6-40d1-ba43-2411a4f3e315",
+    "slug": "plantain-fritters-gabon",
+    "name": "Plantain Fritters",
+    "country": "Gabon",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/plantain-fritters-gabon.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "f228d4be-7315-47f3-80bf-53d95268ebef",
+    "slug": "poisson-a-l-etouffee-gabon",
+    "name": "Poisson a l Etouffee",
+    "country": "Gabon",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/poisson-a-l-etouffee-gabon.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "aa8ea146-1726-4286-813a-e184ae1e9745",
+    "slug": "poisson-salé-aux-bananes-gabon",
+    "name": "Poisson Salé aux Bananes",
+    "country": "Gabon",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/poisson-sal-aux-bananes-gabon.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "783f0fe0-48a1-4cf4-82e9-8067bc0cd6df",
+    "slug": "bean-and-plantain-stew",
+    "name": "Bean and Plantain Stew",
+    "country": "Republic of the Congo",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/bean-and-plantain-stew.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "651989f9-822c-44bb-9b92-2fde9a2c269e",
+    "slug": "chikwangue-republic-of-the-congo",
+    "name": "Chikwangue",
+    "country": "Republic of the Congo",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/chikwangue-republic-of-the-congo.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "ca2bba96-ebbf-4342-803c-34276bc83915",
+    "slug": "karkanji-republic-of-the-congo",
+    "name": "Karkanji",
+    "country": "Republic of the Congo",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/karkanji-republic-of-the-congo.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "06a3bc2a-a6d0-47b0-9f8a-1284356669d6",
+    "slug": "liboke-ya-malangwa-republic-of-the-congo",
+    "name": "Liboke ya Malangwa",
+    "country": "Republic of the Congo",
+    "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCAM4Txsw4q9EdG3gybBXhvFeySfecHSIZM-QxoWGlRonzk7CyuB4IjgzA&s=10",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "50539809-32d8-4a38-86af-e7f01dd83a57",
+    "slug": "loso-na-madesu-republic-of-the-congo",
+    "name": "Loso na Madesu",
+    "country": "Republic of the Congo",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/loso-na-madesu-republic-of-the-congo.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "b4deb183-ef11-4ce8-a7bd-798830708d19",
+    "slug": "mikate-ya-congo-republic-of-the-congo",
+    "name": "Mikate ya Congo",
+    "country": "Republic of the Congo",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/mikate-ya-congo-republic-of-the-congo.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "acdadb0d-b2c5-4f21-8b04-0c38f0337ac1",
+    "slug": "pondu-na-ngulu-republic-of-the-congo",
+    "name": "Pondu na Ngulu",
+    "country": "Republic of the Congo",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/pondu-na-ngulu-republic-of-the-congo.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "797ba5d5-7d19-4278-86e9-27f1444b8435",
+    "slug": "poulet-à-la-nyembwe-congo-republic-of-the-congo",
+    "name": "Poulet à la Nyembwe Congo",
+    "country": "Republic of the Congo",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/poulet-la-nyembwe-congo-republic-of-the-congo.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "b46758ea-baf5-4fb7-af1c-c6dd4f65a734",
+    "slug": "poulet-moambe-congo",
+    "name": "Poulet Moambé",
+    "country": "Republic of the Congo",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Cassava_-dried_tuber_pieces_and_ground_flour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "dcf16ef1-97fd-4dc2-a825-eae66b6d9342",
+    "slug": "saka-madesu-republic-of-the-congo",
+    "name": "Saka Madesu",
+    "country": "Republic of the Congo",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/saka-madesu-republic-of-the-congo.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "fddb293d-ae31-4a65-85cc-e8f2363ade6d",
+    "slug": "saka-saka-congo",
+    "name": "Saka Saka Congolais",
+    "country": "Republic of the Congo",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Chikwangue-_Traditional_African_Food_prepared_in_Leaves.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "1cc7732d-50a7-46e6-ac16-fa27dec337d6",
+    "slug": "smoked-fish-republic-of-the-congo",
+    "name": "Smoked Fish",
+    "country": "Republic of the Congo",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/smoked-fish-republic-of-the-congo.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "511381da-51e9-42e1-8d49-0f1e841038e7",
+    "slug": "tea-republic-of-the-congo",
+    "name": "Tea",
+    "country": "Republic of the Congo",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/tea-republic-of-the-congo.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "3268430e-8703-4fda-baf7-8565851f91e8",
+    "slug": "viande-bouchanee-congo",
+    "name": "Viande Bouchanée",
+    "country": "Republic of the Congo",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/viande-bouchanee-congo.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "9da8891b-66d6-4066-91cb-a1bf99a0f489",
+    "slug": "biryani-yapwani-tanzania",
+    "name": "Biryani ya Pwani",
+    "country": "Tanzania",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/biryani-yapwani-tanzania-auth-v1.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "15b80eff-a089-4106-96e8-15e7ffb76bee",
+    "slug": "chapati-tanzania",
+    "name": "Chapati",
+    "country": "Tanzania",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/chapati-tanzania.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "58eb849e-f604-4b9a-96af-78aec27255e0",
+    "slug": "chipsi-mayai-tanzanian-omelette",
+    "name": "Chipsi Mayai",
+    "country": "Tanzania",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/chipsi-mayai-tanzanian-omelette.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "27b603d6-494e-468a-bd87-c6ed433791c7",
+    "slug": "coconut-bean-soup-tanzania",
+    "name": "Coconut Bean Soup",
+    "country": "Tanzania",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Traditional_Tanzanian_food_-_pilau_kuku%2C_mishkaki%2C_ndizi%2C_%26c..JPG/1280px-Traditional_Tanzanian_food_-_pilau_kuku%2C_mishkaki%2C_ndizi%2C_%26c..JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "2be69dda-5cc5-4048-b088-36df30d2ac16",
+    "slug": "dafu-tanzania",
+    "name": "Dafu",
+    "country": "Tanzania",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/dafu-tanzania-auth-v2.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "51ec2fc0-d3f6-44d6-b916-5b60232ba2f3",
+    "slug": "kuku-paka-tanzania",
+    "name": "Kuku Paka",
+    "country": "Tanzania",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/kuku-paka-tanzania.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "add6c05c-c977-40c0-b9ee-bb0d8cb90d7c",
+    "slug": "mchemsho-tanzania",
+    "name": "Mchemsho",
+    "country": "Tanzania",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/mchemsho-tanzania-auth-v1.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "265233e6-3aa1-4755-8eb9-a3c9c82806d4",
+    "slug": "mchuzi-biringani-tanzania",
+    "name": "Mchuzi wa Biringani",
+    "country": "Tanzania",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/mchuzi-biringani-tanzania-auth-v1.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "24988b9a-62d8-468b-a725-8ab67ab65ecb",
+    "slug": "mchuzi-wa-samaki-tanzania",
+    "name": "Mchuzi wa Samaki",
+    "country": "Tanzania",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/mchuzi-wa-samaki-tanzania-auth-v1.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "9d425802-923c-4cc1-abfa-c27280e8006a",
+    "slug": "mishkaki-tanzania",
+    "name": "Mishkaki",
+    "country": "Tanzania",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/mishkaki-tanzania.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "5854e845-b305-4008-8235-dcc4f47b05e5",
+    "slug": "mkate-mayai",
+    "name": "Mkate Mayai",
+    "country": "Tanzania",
+    "image_url": "https://images.unsplash.com/photo-1509722747041-616f39b57569?w=1200&q=85&fm=jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "a7adb8be-36a2-4a49-9950-296e419c4712",
+    "slug": "ndizi-nyama-tanzania",
+    "name": "Ndizi Nyama",
+    "country": "Tanzania",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/ndizi-nyama-tanzania.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "e5a3813f-ee7b-4b67-8920-88840f319569",
+    "slug": "nyama-choma-pwani-tanzania",
+    "name": "Nyama Choma ya Pwani",
+    "country": "Tanzania",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/nyama-choma-pwani-tanzania.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "a3690f54-0eab-4060-8804-b27856e74cdb",
+    "slug": "pilau",
+    "name": "Pilau",
+    "country": "Tanzania",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Polu.jpg/1280px-Polu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "0a9717c6-3e13-4ca2-b676-dd7edc973f3c",
+    "slug": "pweza-wa-nazi-octopus-zanzibar",
+    "name": "Pweza wa Nazi (Octopus in Coconut)",
+    "country": "Tanzania",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/THE_TANZANIAN_FOOD.jpg/1280px-THE_TANZANIAN_FOOD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "db4307e6-1693-4197-ae8d-8cf8d5b5f70c",
+    "slug": "tangawizi-tanzania",
+    "name": "Tangawizi",
+    "country": "Tanzania",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/tangawizi-tanzania-auth-v2.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "eb625680-52b0-4680-afb9-845e9900e500",
+    "slug": "uji-tanzania",
+    "name": "Uji",
+    "country": "Tanzania",
+    "image_url": "https://images.unsplash.com/photo-1576577445504-6af96477db52?w=800&q=80&auto=format&fit=crop",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "314aaaaa-2814-4b63-a622-2149a4bd7112",
+    "slug": "urojo-tanzania",
+    "name": "Urojo",
+    "country": "Tanzania",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Urojo_Zanzibar_112018.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "bb24126c-b822-4d72-b831-33f6dfa44aa6",
+    "slug": "urojo-mix-zanzibar-stonetown",
+    "name": "Urojo Mix",
+    "country": "Tanzania",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/urojo-mix-zanzibar-stonetown-auth-v1.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "0b49ba41-a471-4ebb-98af-37153adb3837",
+    "slug": "vitumbua-tanzania",
+    "name": "Vitumbua",
+    "country": "Tanzania",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/vitumbua-tanzania-auth-v1.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "6e58caa6-3b35-425a-9822-c1906d65d103",
+    "slug": "wali-wa-nazi-tanzania",
+    "name": "Wali wa Nazi",
+    "country": "Tanzania",
+    "image_url": "https://images.unsplash.com/photo-1559054663-e8d23213f55c?w=800&q=80&auto=format",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "95c25f8b-1b71-40dd-9ee9-241c077be765",
+    "slug": "zanzibar-pizza-tanzania",
+    "name": "Zanzibar Pizza",
+    "country": "Tanzania",
+    "image_url": "https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=800&q=80&auto=format",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "551e9b16-1524-4c39-aef7-5a1f2c52edda",
+    "slug": "banana-beer-uganda",
+    "name": "Banana Beer",
+    "country": "Uganda",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/banana-beer-uganda.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "12cc65b5-5e34-41a5-b475-b63f1adcb71d",
+    "slug": "barafu-uganda",
+    "name": "Barafu",
+    "country": "Uganda",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Picol%C3%A9_2026-08-07_fruit_pops.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "f5607bd4-b25f-4084-be79-302954618fbf",
+    "slug": "bean-stew-uganda",
+    "name": "Bean Stew",
+    "country": "Uganda",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/bean-stew-uganda.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "6c94bead-197a-4042-8dd7-d4831d88c5d1",
+    "slug": "boo-stew-uganda",
+    "name": "Boo Stew",
+    "country": "Uganda",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Common_Ugandan_Cuisine.jpg/1280px-Common_Ugandan_Cuisine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "f8b5586b-7785-470a-a5a3-8c0309316c24",
+    "slug": "bushera-uganda",
+    "name": "Bushera",
+    "country": "Uganda",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/A_lady_Drawing_Hot_Water_to_To_make_Bushera_from_The_Kyafola_Hot_Springs.jpg/1280px-A_lady_Drawing_Hot_Water_to_To_make_Bushera_from_The_Kyafola_Hot_Springs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "2b020e8f-718b-4a6f-9dd4-ce4fc1671152",
+    "slug": "cassava-groundnut-uganda",
+    "name": "Cassava with Groundnut Paste",
+    "country": "Uganda",
+    "image_url": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=800&q=80&auto=format&fit=crop",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "755a0939-9929-4a67-886e-cc12b5b3b79d",
+    "slug": "groundnut-soup-uganda",
+    "name": "Groundnut Soup",
+    "country": "Uganda",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/groundnut-soup-uganda.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "55631862-a1e2-43b9-8836-8b1912a2245b",
+    "slug": "kabelo-uganda",
+    "name": "Kabelo",
+    "country": "Uganda",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/African_Dish_Ugali_with_Tilapia.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "3570556c-0866-47cf-b87a-c5441ee3b7f0",
+    "slug": "kalo-uganda",
+    "name": "Kalo",
+    "country": "Uganda",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/kalo-uganda.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "9c731789-f05d-4976-9cc4-b70537d5474a",
+    "slug": "katogo-uganda",
+    "name": "Katogo",
+    "country": "Uganda",
+    "image_url": "https://live.staticflickr.com/65535/52115954022_3b7dee102a_b.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "3b82e6af-c826-4e04-a931-d26402f23553",
+    "slug": "luwombo-uganda",
+    "name": "Luwombo",
+    "country": "Uganda",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/luwombo-uganda.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "834ffc80-a796-427d-9848-5958783cc86d",
+    "slug": "luwombo-royal-buganda",
+    "name": "Luwombo Royal",
+    "country": "Uganda",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Cow_peas%2C_cuisine_of_Uganda.jpg/1280px-Cow_peas%2C_cuisine_of_Uganda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "c775112d-e210-40b6-b38b-88578acaa041",
+    "slug": "luwombo-nsenene-uganda",
+    "name": "Luwombo ya Nsenene",
+    "country": "Uganda",
+    "image_url": "https://images.unsplash.com/photo-1558857563-b371033873b8?w=800&q=80&auto=format&fit=crop",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "ba5c8f4a-53c4-46e5-9eb7-32f2b40cb1bd",
+    "slug": "malakwang-uganda",
+    "name": "Malakwang",
+    "country": "Uganda",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Malakwang_dish.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "04be5c16-c966-48c8-a1ae-d9186362ed3a",
+    "slug": "malewa-smoked-bamboo-uganda",
+    "name": "Malewa (Smoked Bamboo Shoots)",
+    "country": "Uganda",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Rede_Malewa%2C_Bestanddeelnr_902-1430.jpg/1280px-Rede_Malewa%2C_Bestanddeelnr_902-1430.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "ea8e3b40-ab69-4639-8d4a-8bdb54fea7f5",
+    "slug": "sweet-potatoes-uganda",
+    "name": "Mashed Sweet Potatoes",
+    "country": "Uganda",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/sweet-potatoes-uganda.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "efa38ef8-a953-485d-bab5-e3f12a6a7c2a",
+    "slug": "matoke-uganda",
+    "name": "Matoke",
+    "country": "Uganda",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Matoke_market_in_kampala_uganda_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "3dbedef8-59a1-45cc-bac8-de3425cb2406",
+    "slug": "matoke-banana-stew-uganda",
+    "name": "Matoke (Banana Stew)",
+    "country": "Uganda",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Ugandan_matooke_food.jpg/1280px-Ugandan_matooke_food.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "8a332dc7-f235-4872-b960-a1a05da3b840",
+    "slug": "matoke-with-beef-stew",
+    "name": "Matoke with Beef Stew",
+    "country": "Uganda",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Matoke_and_Chicken.jpg/1280px-Matoke_and_Chicken.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "4a7c50e6-3ebb-4102-888f-58b57dc36959",
+    "slug": "muchomo-uganda",
+    "name": "Muchomo",
+    "country": "Uganda",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/muchomo-uganda.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "85bc46c4-4a06-46dc-9fd7-e3d02b782ecf",
+    "slug": "nsenene-uganda",
+    "name": "Nsenene",
+    "country": "Uganda",
+    "image_url": "https://images.unsplash.com/photo-1485921325833-c519f76c4927?w=800&q=80&auto=format",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "52dd9c5e-df82-4af7-aa70-b46c863e47af",
+    "slug": "posho-uganda",
+    "name": "Posho",
+    "country": "Uganda",
+    "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/posho-uganda.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "1c0ff156-e892-4c8c-9c25-bd477add0e1e",
+    "slug": "pumpkin-chapati-uganda",
+    "name": "Pumpkin Chapati",
+    "country": "Uganda",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Preparing_pumpkin_leaves_for_supper.jpg/1280px-Preparing_pumpkin_leaves_for_supper.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "2651fae6-ecc3-459b-aae7-711310db3101",
+    "slug": "queen-cake-uganda",
+    "name": "Queen Cake",
+    "country": "Uganda",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/G%C3%A2teau_Reine_%C3%89lisabeth_-_pointe.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "e9f4e598-7b6e-4f4a-b153-4d81e06c60d7",
+    "slug": "rolex-uganda",
+    "name": "Rolex",
+    "country": "Uganda",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Rolex_GMT_Master_II_Pepsi.jpg/1280px-Rolex_GMT_Master_II_Pepsi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "cdd56e49-4454-44fb-995b-52043a597adb",
+    "slug": "rolex-roll-kampala-street",
+    "name": "Rolex Roll",
+    "country": "Uganda",
+    "image_url": "https://live.staticflickr.com/65535/52117230239_d5459c20d4_b.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "98e163b1-b470-4871-b417-71457671719b",
+    "slug": "ugandan-milk-liver-uganda",
+    "name": "Ugandan Milk Liver",
+    "country": "Uganda",
+    "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Chapati_in_uganda.JPG/1280px-Chapati_in_uganda.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "51fe0d2b-d56e-41f1-973e-24440c16c27a",
+    "slug": "wandegeya-street-chicken-uganda",
+    "name": "Wandegeya Street Chicken",
+    "country": "Uganda",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Chicken_and_chips_seller.jpg",
+    "status": "published",
+    "noindex": false
+  },
+  {
+    "id": "7ae2d3b2-7cb4-41cb-99f0-d06627b4c590",
+    "slug": "waragi-uganda",
+    "name": "Waragi",
+    "country": "Uganda",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Waragi_small.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+    "status": "published",
+    "noindex": false
+  }
+]

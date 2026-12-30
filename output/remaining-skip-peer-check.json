@@ -1,0 +1,391 @@
+{
+  "generatedAt": "2026-12-19T12:11:36.427Z",
+  "remaining": [
+    {
+      "draft": "cassava-leaf-stew-central-africa",
+      "draftStatus": "draft",
+      "peer": "saka-saka-congo",
+      "peerStatus": "published",
+      "peerPublished": true,
+      "draftStillHidden": true
+    },
+    {
+      "draft": "saka-saka-ya-congo",
+      "draftStatus": "draft",
+      "peer": "saka-saka-congo",
+      "peerStatus": "published",
+      "peerPublished": true,
+      "draftStillHidden": true
+    },
+    {
+      "draft": "smoked-fish-saka-saka-congo",
+      "draftStatus": "draft",
+      "peer": "saka-saka-congo",
+      "peerStatus": "published",
+      "peerPublished": true,
+      "draftStillHidden": true
+    },
+    {
+      "draft": "fish-curry-east-africa",
+      "draftStatus": "draft",
+      "peer": "mchuzi-wa-samaki-tanzania",
+      "peerStatus": "published",
+      "peerPublished": true,
+      "draftStillHidden": true
+    },
+    {
+      "draft": "maharage-ya-nazi-tanzania",
+      "draftStatus": "draft",
+      "peer": "coconut-bean-soup-tanzania",
+      "peerStatus": "published",
+      "peerPublished": true,
+      "draftStillHidden": true
+    },
+    {
+      "draft": "pweza-wa-nazi-tanzania",
+      "draftStatus": "draft",
+      "peer": "pweza-wa-nazi-octopus-zanzibar",
+      "peerStatus": "published",
+      "peerPublished": true,
+      "draftStillHidden": true
+    },
+    {
+      "draft": "urojo-zanzibar-mix-tanzania",
+      "draftStatus": "draft",
+      "peer": "urojo-tanzania",
+      "peerStatus": "published",
+      "peerPublished": true,
+      "draftStillHidden": true
+    },
+    {
+      "draft": "wali-na-maharage-ya-nazi",
+      "draftStatus": "draft",
+      "peer": "wali-wa-nazi-tanzania",
+      "peerStatus": "published",
+      "peerPublished": true,
+      "draftStillHidden": true
+    },
+    {
+      "draft": "obushera-uganda",
+      "draftStatus": "draft",
+      "peer": "bushera-uganda",
+      "peerStatus": "published",
+      "peerPublished": true,
+      "draftStillHidden": true
+    },
+    {
+      "draft": "luwombo-steamed-uganda",
+      "draftStatus": "draft",
+      "peer": "luwombo-uganda",
+      "peerStatus": "published",
+      "peerPublished": true,
+      "draftStillHidden": true
+    },
+    {
+      "draft": "malewa-uganda",
+      "draftStatus": "draft",
+      "peer": "malewa-smoked-bamboo-uganda",
+      "peerStatus": "published",
+      "peerPublished": true,
+      "draftStillHidden": true
+    },
+    {
+      "draft": "matooke-groundnut-sauce-uganda",
+      "draftStatus": "draft",
+      "peer": "matoke-uganda",
+      "peerStatus": "published",
+      "peerPublished": true,
+      "draftStillHidden": true
+    },
+    {
+      "draft": "achu-soup-cameroon",
+      "draftStatus": "draft",
+      "peer": "achu-yellow-soup-cameroon",
+      "peerStatus": "published",
+      "peerPublished": true,
+      "draftStillHidden": true
+    },
+    {
+      "draft": "koki-cameroon",
+      "draftStatus": "draft",
+      "peer": "koki-black-eyed-pea-pudding-cameroon",
+      "peerStatus": "published",
+      "peerPublished": true,
+      "draftStillHidden": true
+    },
+    {
+      "draft": "bitterleaf-soup-cameroon",
+      "draftStatus": "draft",
+      "peer": "ndole-cameroon",
+      "peerStatus": "published",
+      "peerPublished": true,
+      "draftStillHidden": true
+    },
+    {
+      "draft": "tibs-ethiopia",
+      "draftStatus": "draft",
+      "peer": "tibs-sizzling-ethiopian",
+      "peerStatus": "published",
+      "peerPublished": true,
+      "draftStillHidden": true
+    },
+    {
+      "draft": "firfir-chechebsa-ethiopia-eritrea",
+      "draftStatus": "draft",
+      "peer": "firfir-ethiopia",
+      "peerStatus": "published",
+      "peerPublished": true,
+      "draftStillHidden": true
+    },
+    {
+      "draft": "millet-porridge-horn-africa",
+      "draftStatus": "draft",
+      "peer": "genfo-ethiopia",
+      "peerStatus": "published",
+      "peerPublished": true,
+      "draftStillHidden": true
+    },
+    {
+      "draft": "kaimati-mahamri-breakfast-kenya-tanzania",
+      "draftStatus": "draft",
+      "peer": "mahamri-kenya",
+      "peerStatus": "published",
+      "peerPublished": true,
+      "draftStillHidden": true
+    },
+    {
+      "draft": "laoka-madagascar",
+      "draftStatus": "draft",
+      "peer": null,
+      "peerStatus": "generic-skip",
+      "peerPublished": true,
+      "draftStillHidden": true
+    },
+    {
+      "draft": "matapa-mozambique",
+      "draftStatus": "draft",
+      "peer": "matata-mozambique",
+      "peerStatus": "published",
+      "peerPublished": true,
+      "draftStillHidden": true
+    },
+    {
+      "draft": "xima-mozambique-staple",
+      "draftStatus": "draft",
+      "peer": "xima-mozambique",
+      "peerStatus": "published",
+      "peerPublished": true,
+      "draftStillHidden": true
+    },
+    {
+      "draft": "chimodho-zimbabwe",
+      "draftStatus": "draft",
+      "peer": "chimodzi-zimbabwe",
+      "peerStatus": "published",
+      "peerPublished": true,
+      "draftStillHidden": true
+    },
+    {
+      "draft": "muriwo-unedovi-zimbabwe",
+      "draftStatus": "draft",
+      "peer": "muriwo-une-dovi-zimbabwe",
+      "peerStatus": "published",
+      "peerPublished": true,
+      "draftStillHidden": true
+    },
+    {
+      "draft": "mopane-worms-zimbabwe",
+      "draftStatus": "draft",
+      "peer": "madora-zimbabwe",
+      "peerStatus": "missing",
+      "peerPublished": false,
+      "draftStillHidden": true
+    },
+    {
+      "draft": "dovi-zimbabwe",
+      "draftStatus": "draft",
+      "peer": "dovi-zimbabwe-peanut-stew",
+      "peerStatus": "published",
+      "peerPublished": true,
+      "draftStillHidden": true
+    },
+    {
+      "draft": "ifisashi-peanut-greens-zambia",
+      "draftStatus": "draft",
+      "peer": "ifisashi-zambia",
+      "peerStatus": "published",
+      "peerPublished": true,
+      "draftStillHidden": true
+    },
+    {
+      "draft": "chambo-ya-kuuka-malawi",
+      "draftStatus": "draft",
+      "peer": "chambo-malawi",
+      "peerStatus": "published",
+      "peerPublished": true,
+      "draftStillHidden": true
+    },
+    {
+      "draft": "ndiwo-ya-khwanya-malawi",
+      "draftStatus": "draft",
+      "peer": "ntedza-ndi-khwanya-malawi",
+      "peerStatus": "published",
+      "peerPublished": true,
+      "draftStillHidden": true
+    },
+    {
+      "draft": "t-burkina-faso",
+      "draftStatus": "draft",
+      "peer": "to-burkina-faso",
+      "peerStatus": "published",
+      "peerPublished": true,
+      "draftStillHidden": true
+    },
+    {
+      "draft": "banku-gh",
+      "draftStatus": "draft",
+      "peer": "banku-ghana",
+      "peerStatus": "published",
+      "peerPublished": true,
+      "draftStillHidden": true
+    },
+    {
+      "draft": "isombe-rwanda-drc",
+      "draftStatus": "draft",
+      "peer": "isombe-rwanda",
+      "peerStatus": "published",
+      "peerPublished": true,
+      "draftStillHidden": true
+    },
+    {
+      "draft": "masa-waina-nigeria-north",
+      "draftStatus": "draft",
+      "peer": "masa-nigeria",
+      "peerStatus": "published",
+      "peerPublished": true,
+      "draftStillHidden": true
+    },
+    {
+      "draft": "miyan-kuka-nigeria",
+      "draftStatus": "draft",
+      "peer": "miyan-kuka-baobab-soup-nigeria",
+      "peerStatus": "published",
+      "peerPublished": true,
+      "draftStillHidden": true
+    },
+    {
+      "draft": "ofe-oha-nigeria",
+      "draftStatus": "draft",
+      "peer": "ofe-oha-leaf-soup-nigeria",
+      "peerStatus": "published",
+      "peerPublished": true,
+      "draftStillHidden": true
+    },
+    {
+      "draft": "eru-afang-soup-nigeria-cameroon",
+      "draftStatus": "draft",
+      "peer": "afang-soup-nigeria",
+      "peerStatus": "published",
+      "peerPublished": true,
+      "draftStillHidden": true
+    },
+    {
+      "draft": "moimoi-pap-ng",
+      "draftStatus": "draft",
+      "peer": "moi-moi-nigeria",
+      "peerStatus": "published",
+      "peerPublished": true,
+      "draftStillHidden": true
+    },
+    {
+      "draft": "mahshi-cromb-egypt",
+      "draftStatus": "draft",
+      "peer": "mahshi-cromb-cairo-egypt",
+      "peerStatus": "published",
+      "peerPublished": true,
+      "draftStillHidden": true
+    },
+    {
+      "draft": "rfalfouza-morocco",
+      "draftStatus": "draft",
+      "peer": "rfalfouza-almond-orange-cake-morocco",
+      "peerStatus": "published",
+      "peerPublished": true,
+      "draftStillHidden": true
+    },
+    {
+      "draft": "thiakry-degue-senegal",
+      "draftStatus": "draft",
+      "peer": "thiakry-senegal",
+      "peerStatus": "published",
+      "peerPublished": true,
+      "draftStillHidden": true
+    },
+    {
+      "draft": "vetkoek-mince-south-africa",
+      "draftStatus": "draft",
+      "peer": "vetkoek-south-africa",
+      "peerStatus": "published",
+      "peerPublished": true,
+      "draftStillHidden": true
+    },
+    {
+      "draft": "pepesup-equatorial-guinea",
+      "draftStatus": "draft",
+      "peer": "pepesoup-carne-eq-guinea",
+      "peerStatus": "published",
+      "peerPublished": true,
+      "draftStillHidden": true
+    },
+    {
+      "draft": "zrig-bidhan-mauritania",
+      "draftStatus": "draft",
+      "peer": "zrig-mauritania",
+      "peerStatus": "published",
+      "peerPublished": true,
+      "draftStillHidden": true
+    },
+    {
+      "draft": "dholl-puri-cari-gros-pois-mauritius",
+      "draftStatus": "draft",
+      "peer": "dholl-puri-mauritius",
+      "peerStatus": "published",
+      "peerPublished": true,
+      "draftStillHidden": true
+    },
+    {
+      "draft": "ladob-sweet-seychelles",
+      "draftStatus": "draft",
+      "peer": "ladob-seychelles",
+      "peerStatus": "published",
+      "peerPublished": true,
+      "draftStillHidden": true
+    },
+    {
+      "draft": "chere-gambia",
+      "draftStatus": "draft",
+      "peer": "chereh-gambia",
+      "peerStatus": "published",
+      "peerPublished": true,
+      "draftStillHidden": true
+    },
+    {
+      "draft": "spinach-stew-car",
+      "draftStatus": "draft",
+      "peer": "ngunza-car-central-african-republic",
+      "peerStatus": "published",
+      "peerPublished": true,
+      "draftStillHidden": true
+    }
+  ],
+  "bad": [
+    {
+      "draft": "mopane-worms-zimbabwe",
+      "draftStatus": "draft",
+      "peer": "madora-zimbabwe",
+      "peerStatus": "missing",
+      "peerPublished": false,
+      "draftStillHidden": true
+    }
+  ]
+}

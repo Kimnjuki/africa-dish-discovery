@@ -1,0 +1,13 @@
+﻿import pg from "pg"; import { readFileSync } from "node:fs";
+const env = Object.fromEntries(readFileSync(".env", "utf8").split(/\r?\n/).filter((l) => l.includes("=") && !l.startsWith("#")).map((l) => [l.slice(0, l.indexOf("=")).trim(), l.slice(l.indexOf("=") + 1).trim().replace(/^"|"$/g, "")]));
+const c = new pg.Client({ connectionString: env.DIRECT_URL || env.DATABASE_URL, ssl: { rejectUnauthorized: false } }); await c.connect();
+const q = async (t, s, p) => { console.log("\n== " + t); for (const r of (await c.query(s, p)).rows) console.log(Object.values(r).map((x) => typeof x === "object" && x ? JSON.stringify(x) : x).join(" | ")); };
+await q("counts all statuses", "select status, count(*), sum(jsonb_array_length(ingredients)) from recipes group by 1");
+await q("pantry items", "select count(*), count(distinct user_id), count(ingredient_id) from pantry_items"); await q("shopping", "select (select count(*) from shopping_lists), (select count(*) from shopping_list_items)");
+await q("refs to ingredients", "select conrelid::regclass, conname from pg_constraint where confrelid='public.ingredients'::regclass");
+await q("media_assets", "select column_name, data_type from information_schema.columns where table_name='media_assets'"); await q("media rows", "select count(*), count(credit), count(license_source) from media_assets"); await q("media policies", "select policyname, cmd, roles, qual from pg_policies where tablename='media_assets'");
+await q("ri policies", "select policyname, cmd, roles, qual, with_check from pg_policies where tablename='recipe_ingredients'");
+await q("staples", "select id, slug, name, canonical_name from ingredients where slug in ('salt','water','oil','pepper','black-pepper','vegetable-oil','cooking-oil','onion','garlic','tomato','rice','sugar','palm-oil','chicken','beef')");
+await q("sample proposed", "select name from ingredients where source='t13-parser' order by random() limit 40"); await q("approved", "select string_agg(name, ', ' order by name) from ingredients where review_status='approved'");
+await q("security of view/func", "select proname, prosecdef from pg_proc where proname in ('trg_recipe_ingredients_snapshot','rebuild_recipe_ingredients_snapshot','block_legacy_writes','refresh_recipe_search','pantry_input_is_valid')"); await q("block_legacy", "select prosrc from pg_proc where proname='block_legacy_writes'"); await q("norm_text", "select pg_get_functiondef(oid) from pg_proc where proname='norm_text'");
+await c.end();

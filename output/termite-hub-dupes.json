@@ -1,0 +1,301 @@
+{
+  "ings": [
+    {
+      "id": "e1e09f9b-cd44-4bc2-a1a6-ddb5c2d9b78f",
+      "name": "2 cups sorrel leaves"
+    },
+    {
+      "id": "7fc07477-6e6e-4433-b55f-e35f59794b8a",
+      "name": "bunch of hibiscus leaves"
+    },
+    {
+      "id": "1da42542-0779-43c4-b005-790e0d805d1c",
+      "name": "clean and washed white ants"
+    },
+    {
+      "id": "cb8f1ac0-985a-4376-9c0c-02ac17aab48b",
+      "name": "Cream of Sorrel Soup"
+    },
+    {
+      "id": "ee5cb3cc-9404-4503-bad6-0cf7359e4f3a",
+      "name": "Dried Hibiscus"
+    },
+    {
+      "id": "1efdc071-c5fa-4a2a-ad0e-6519b4262051",
+      "name": "Dried hibiscus petals"
+    },
+    {
+      "id": "77dbc755-bad9-4db8-9134-e3db5c22e028",
+      "name": "fresh flying ants"
+    },
+    {
+      "id": "25913fb7-df12-4ff6-a8f1-55e0fa8ff1a1",
+      "name": "Hibiscus"
+    },
+    {
+      "id": "4d92696f-6148-4192-a601-6261cb4bf73d",
+      "name": "hibiscus flowers"
+    },
+    {
+      "id": "9935052b-7b6f-4c21-9a94-be3a53d87d26",
+      "name": "hibiscus tea"
+    },
+    {
+      "id": "fd9f68c9-0515-46fb-9845-18ca73496b25",
+      "name": "Ngai Ngai leaves"
+    }
+  ],
+  "aliases": [],
+  "resolved": [
+    {
+      "name": "Ngai Ngai leaves",
+      "cc": "CG",
+      "ingredient_id": "fd9f68c9-0515-46fb-9845-18ca73496b25",
+      "score": "1",
+      "via": "name_trgm"
+    },
+    {
+      "name": "Ngai Ngai leaves",
+      "cc": "UG",
+      "ingredient_id": "fd9f68c9-0515-46fb-9845-18ca73496b25",
+      "score": "1",
+      "via": "name_trgm"
+    },
+    {
+      "name": "Ngai Ngai",
+      "cc": "CG",
+      "ingredient_id": null
+    },
+    {
+      "name": "Ngai Ngai",
+      "cc": "UG",
+      "ingredient_id": null
+    },
+    {
+      "name": "hibiscus leaves",
+      "cc": "CG",
+      "ingredient_id": "7fc07477-6e6e-4433-b55f-e35f59794b8a",
+      "score": "0.64",
+      "via": "name_trgm"
+    },
+    {
+      "name": "hibiscus leaves",
+      "cc": "UG",
+      "ingredient_id": "7fc07477-6e6e-4433-b55f-e35f59794b8a",
+      "score": "0.64",
+      "via": "name_trgm"
+    },
+    {
+      "name": "nsenene",
+      "cc": "CG",
+      "ingredient_id": null
+    },
+    {
+      "name": "nsenene",
+      "cc": "UG",
+      "ingredient_id": null
+    },
+    {
+      "name": "Nsenene (grasshoppers)",
+      "cc": "CG",
+      "ingredient_id": "9a9627e9-0a94-4639-bb59-9c62f4a04a53",
+      "score": "1",
+      "via": "name_trgm"
+    },
+    {
+      "name": "Nsenene (grasshoppers)",
+      "cc": "UG",
+      "ingredient_id": "9a9627e9-0a94-4639-bb59-9c62f4a04a53",
+      "score": "1",
+      "via": "name_trgm"
+    },
+    {
+      "name": "ngumbi",
+      "cc": "CG",
+      "ingredient_id": null
+    },
+    {
+      "name": "ngumbi",
+      "cc": "UG",
+      "ingredient_id": null
+    },
+    {
+      "name": "flying ants",
+      "cc": "CG",
+      "ingredient_id": "77dbc755-bad9-4db8-9134-e3db5c22e028",
+      "score": "0.705882",
+      "via": "name_trgm"
+    },
+    {
+      "name": "flying ants",
+      "cc": "UG",
+      "ingredient_id": "77dbc755-bad9-4db8-9134-e3db5c22e028",
+      "score": "0.705882",
+      "via": "name_trgm"
+    },
+    {
+      "name": "white ants",
+      "cc": "CG",
+      "ingredient_id": null
+    },
+    {
+      "name": "white ants",
+      "cc": "UG",
+      "ingredient_id": null
+    }
+  ],
+  "hits": [
+    {
+      "slug": "bananes-au-four-gabon",
+      "name": "Bananes au Four",
+      "country": "Gabon",
+      "status": "published",
+      "noindex": false
+    },
+    {
+      "slug": "poisson-salé-aux-bananes-gabon",
+      "name": "Poisson Salé aux Bananes",
+      "country": "Gabon",
+      "status": "published",
+      "noindex": false
+    },
+    {
+      "slug": "poulet-au-nyembwe-gabon-gabon",
+      "name": "Poulet au Nyembwe Gabon",
+      "country": "Gabon",
+      "status": "draft",
+      "noindex": true
+    },
+    {
+      "slug": "poulet-nyembwe-gabon",
+      "name": "Poulet Nyembwe",
+      "country": "Gabon",
+      "status": "draft",
+      "noindex": true
+    },
+    {
+      "slug": "poulet-à-la-nyembwe-congo-republic-of-the-congo",
+      "name": "Poulet à la Nyembwe Congo",
+      "country": "Republic of the Congo",
+      "status": "published",
+      "noindex": false
+    },
+    {
+      "slug": "poulet-moambe-congo",
+      "name": "Poulet Moambé",
+      "country": "Republic of the Congo",
+      "status": "published",
+      "noindex": false
+    },
+    {
+      "slug": "chapati-tanzania",
+      "name": "Chapati",
+      "country": "Tanzania",
+      "status": "published",
+      "noindex": false
+    },
+    {
+      "slug": "luwombo-nsenene-uganda",
+      "name": "Luwombo ya Nsenene",
+      "country": "Uganda",
+      "status": "published",
+      "noindex": false
+    },
+    {
+      "slug": "nsenene-uganda",
+      "name": "Nsenene",
+      "country": "Uganda",
+      "status": "published",
+      "noindex": false
+    },
+    {
+      "slug": "pumpkin-chapati-uganda",
+      "name": "Pumpkin Chapati",
+      "country": "Uganda",
+      "status": "published",
+      "noindex": false
+    }
+  ],
+  "aliasCols": [
+    {
+      "column_name": "id",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()"
+    },
+    {
+      "column_name": "ingredient_id",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "column_name": "alias",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "column_name": "alias_normalized",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "column_name": "language",
+      "is_nullable": "NO",
+      "column_default": "'en'::text"
+    },
+    {
+      "column_name": "country_code",
+      "is_nullable": "NO",
+      "column_default": "''::text"
+    },
+    {
+      "column_name": "region",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "column_name": "is_primary_local_name",
+      "is_nullable": "NO",
+      "column_default": "false"
+    },
+    {
+      "column_name": "match_confidence",
+      "is_nullable": "NO",
+      "column_default": "1"
+    },
+    {
+      "column_name": "is_ambiguous",
+      "is_nullable": "NO",
+      "column_default": "false"
+    },
+    {
+      "column_name": "source",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "column_name": "licence",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "column_name": "review_status",
+      "is_nullable": "NO",
+      "column_default": "'approved'::text"
+    },
+    {
+      "column_name": "reviewed_by",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "column_name": "reviewed_at",
+      "is_nullable": "YES",
+      "column_default": null
+    },
+    {
+      "column_name": "created_at",
+      "is_nullable": "NO",
+      "column_default": "now()"
+    }
+  ]
+}

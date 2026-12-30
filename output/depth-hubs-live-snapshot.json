@@ -1,0 +1,915 @@
+{
+  "publishedByCountry": {
+    "Gabon": [
+      {
+        "slug": "boisson-gingembre-gabon",
+        "name": "Boisson Gingembre",
+        "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/boisson-gingembre-gabon.jpg",
+        "summary": "Spicy ginger drink."
+      },
+      {
+        "slug": "bissap-gabon",
+        "name": "Bissap",
+        "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/bissap-gabon.jpg",
+        "summary": "Hibiscus flower drink."
+      },
+      {
+        "slug": "odika-sauce-gabon",
+        "name": "Odika Sauce",
+        "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/odika-sauce-gabon.png",
+        "summary": "Wild-mango-seed sauce."
+      },
+      {
+        "slug": "poisson-salé-aux-bananes-gabon",
+        "name": "Poisson Salé aux Bananes",
+        "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/poisson-sal-aux-bananes-gabon.jpg",
+        "summary": "Salted fish with plantains."
+      },
+      {
+        "slug": "bush-meat-stew-gabon",
+        "name": "Bush Meat Stew",
+        "image_url": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=800&q=80&auto=format&fit=crop",
+        "summary": "Wild game meat stew with vegetables, palm oil, and forest spices."
+      },
+      {
+        "slug": "feuilles-de-manioc-gabon-gabon",
+        "name": "Feuilles de Manioc Gabon",
+        "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/feuilles-de-manioc-gabon-gabon.jpg",
+        "summary": "Pounded cassava-leaf stew."
+      },
+      {
+        "slug": "nyembwe-chicken-gabon",
+        "name": "Nyembwe Chicken",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Produit_agricole_du_Gabon_38.jpg/1280px-Produit_agricole_du_Gabon_38.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "summary": "Gabon’s national dish."
+      },
+      {
+        "slug": "atanga-et-manioc-gabon",
+        "name": "Atanga et Manioc",
+        "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/atanga-et-manioc-gabon.jpg",
+        "summary": "Safou plum with cassava."
+      },
+      {
+        "slug": "bananes-au-four-gabon",
+        "name": "Bananes au Four",
+        "image_url": "https://images.unsplash.com/photo-1578474846511-04ba529f0b88?w=800&q=80&auto=format",
+        "summary": "Oven-baked or fire-roasted plantains with spiced oil or palm butter."
+      },
+      {
+        "slug": "fumbwa-gabonese-gabon",
+        "name": "Fumbwa Gabonese Style",
+        "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTPeJ8IhkkUje2N8lRd4RAs1lH-DgoYBLtJtcQQ9OUldHt1ThNrJA2f2pi&s=10",
+        "summary": "Wild spinach cooked Gabonese-style with palm oil and smoked fish."
+      },
+      {
+        "slug": "flan-de-coco-gabon",
+        "name": "Flan de Coco",
+        "image_url": "https://images.unsplash.com/photo-1580013759032-c96505e24c1f?w=800&q=80&auto=format",
+        "summary": "Coconut flan — a French-influenced dessert beloved in Gabonese urban cuisine."
+      },
+      {
+        "slug": "plantain-fritters-gabon",
+        "name": "Plantain Fritters",
+        "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/plantain-fritters-gabon.jpg",
+        "summary": "Ripe plantains fried in palm or vegetable oil until caramelised and golden."
+      },
+      {
+        "slug": "nyembwe-gabonais-palm-chicken",
+        "name": "Nyembwe Gabonais",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Plat_de_p%C3%A2tes_d%27arachide_%C3%A0_l%27%C3%A9pinard.jpg/1280px-Plat_de_p%C3%A2tes_d%27arachide_%C3%A0_l%27%C3%A9pinard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "summary": "Gabon's national chicken in palm nut sauce."
+      },
+      {
+        "slug": "poisson-a-l-etouffee-gabon",
+        "name": "Poisson a l Etouffee",
+        "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/poisson-a-l-etouffee-gabon.jpg",
+        "summary": "Fish smothered with leaves, pepper and spices."
+      }
+    ],
+    "Republic of the Congo": [
+      {
+        "slug": "loso-na-madesu-republic-of-the-congo",
+        "name": "Loso na Madesu",
+        "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/loso-na-madesu-republic-of-the-congo.jpg",
+        "summary": "Rice and beans."
+      },
+      {
+        "slug": "pondu-na-ngulu-republic-of-the-congo",
+        "name": "Pondu na Ngulu",
+        "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/pondu-na-ngulu-republic-of-the-congo.jpg",
+        "summary": "Pounded cassava leaves with pork."
+      },
+      {
+        "slug": "viande-bouchanee-congo",
+        "name": "Viande Bouchanée",
+        "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/viande-bouchanee-congo.jpg",
+        "summary": "Smoked and dried game or domestic meat used in Congolese stews."
+      },
+      {
+        "slug": "liboke-ya-malangwa-republic-of-the-congo",
+        "name": "Liboke ya Malangwa",
+        "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCAM4Txsw4q9EdG3gybBXhvFeySfecHSIZM-QxoWGlRonzk7CyuB4IjgzA&s=10",
+        "summary": "Leaf-steamed river fish."
+      },
+      {
+        "slug": "poulet-moambe-congo",
+        "name": "Poulet Moambé",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Cassava_-dried_tuber_pieces_and_ground_flour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "summary": "Congo's national dish — chicken simmered in a rich, velvety palm butter sauce with okra and spinach, the pride of Congol"
+      },
+      {
+        "slug": "saka-saka-congo",
+        "name": "Saka Saka Congolais",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Chikwangue-_Traditional_African_Food_prepared_in_Leaves.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "summary": "Finely pounded cassava leaves slow-cooked with palm oil, smoked fish, and peanut butter — a beloved everyday Congolese s"
+      },
+      {
+        "slug": "bean-and-plantain-stew",
+        "name": "Bean and Plantain Stew",
+        "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/bean-and-plantain-stew.jpg",
+        "summary": "Slow-cooked beans with plantains in a palm oil and aromatic base."
+      },
+      {
+        "slug": "mikate-ya-congo-republic-of-the-congo",
+        "name": "Mikate ya Congo",
+        "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/mikate-ya-congo-republic-of-the-congo.jpg",
+        "summary": "Sweet fried dough."
+      },
+      {
+        "slug": "karkanji-republic-of-the-congo",
+        "name": "Karkanji",
+        "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/karkanji-republic-of-the-congo.jpg",
+        "summary": "Hibiscus drink."
+      },
+      {
+        "slug": "poulet-à-la-nyembwe-congo-republic-of-the-congo",
+        "name": "Poulet à la Nyembwe Congo",
+        "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/poulet-la-nyembwe-congo-republic-of-the-congo.jpg",
+        "summary": "Palm-butter chicken."
+      },
+      {
+        "slug": "saka-madesu-republic-of-the-congo",
+        "name": "Saka Madesu",
+        "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/saka-madesu-republic-of-the-congo.jpg",
+        "summary": "Cassava-leaf and bean stew."
+      },
+      {
+        "slug": "smoked-fish-republic-of-the-congo",
+        "name": "Smoked Fish",
+        "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/smoked-fish-republic-of-the-congo.jpg",
+        "summary": "Smoked river fish served with cassava or plantain."
+      },
+      {
+        "slug": "tea-republic-of-the-congo",
+        "name": "Tea",
+        "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/tea-republic-of-the-congo.jpg",
+        "summary": "Sweet tea with milk."
+      },
+      {
+        "slug": "chikwangue-republic-of-the-congo",
+        "name": "Chikwangue",
+        "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/chikwangue-republic-of-the-congo.jpg",
+        "summary": "Fermented cassava loaf."
+      }
+    ],
+    "Tanzania": [
+      {
+        "slug": "ndizi-nyama-tanzania",
+        "name": "Ndizi Nyama",
+        "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/ndizi-nyama-tanzania.jpg",
+        "summary": "Banana and meat stew with a sweet-savory coastal balance."
+      },
+      {
+        "slug": "mishkaki-tanzania",
+        "name": "Mishkaki",
+        "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/mishkaki-tanzania.jpg",
+        "summary": "Grilled meat skewers marinated in spices and citrus, sold street-side."
+      },
+      {
+        "slug": "pilau",
+        "name": "Pilau",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Polu.jpg/1280px-Polu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "summary": "Fragrant spiced rice with meat. Swahili coastal specialty."
+      },
+      {
+        "slug": "urojo-tanzania",
+        "name": "Urojo",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Urojo_Zanzibar_112018.jpg",
+        "summary": "Zanzibar Mix Street Soup. Often referred to as \"Zanzibar Mix,\" this is a legendary street food from the island of Zanzib"
+      },
+      {
+        "slug": "mchemsho-tanzania",
+        "name": "Mchemsho",
+        "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/mchemsho-tanzania-auth-v1.jpg",
+        "summary": "Boiled meat and vegetables served with a delicately spiced broth."
+      },
+      {
+        "slug": "biryani-yapwani-tanzania",
+        "name": "Biryani ya Pwani",
+        "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/biryani-yapwani-tanzania-auth-v1.jpg",
+        "summary": "Coastal biryani layered with spiced rice and meat or seafood."
+      },
+      {
+        "slug": "kuku-paka-tanzania",
+        "name": "Kuku Paka",
+        "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/kuku-paka-tanzania.jpg",
+        "summary": "Chicken in coconut curry, especially famous along the Swahili coast."
+      },
+      {
+        "slug": "nyama-choma-pwani-tanzania",
+        "name": "Nyama Choma ya Pwani",
+        "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/nyama-choma-pwani-tanzania.jpg",
+        "summary": "Coastal grilled meat finished with coconut and tamarind glaze."
+      },
+      {
+        "slug": "chipsi-mayai-tanzanian-omelette",
+        "name": "Chipsi Mayai",
+        "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/chipsi-mayai-tanzanian-omelette.jpg",
+        "summary": "Tanzania's iconic fry omelette — the ultimate Dar es Salaam street food."
+      },
+      {
+        "slug": "vitumbua-tanzania",
+        "name": "Vitumbua",
+        "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/vitumbua-tanzania-auth-v1.jpg",
+        "summary": "Crispy coconut rice pancakes, sweetened and spiced with cardamom - a beloved Swahili breakfast from Tanzania."
+      },
+      {
+        "slug": "coconut-bean-soup-tanzania",
+        "name": "Coconut Bean Soup",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Traditional_Tanzanian_food_-_pilau_kuku%2C_mishkaki%2C_ndizi%2C_%26c..JPG/1280px-Traditional_Tanzanian_food_-_pilau_kuku%2C_mishkaki%2C_ndizi%2C_%26c..JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "summary": "Coastal Tanzanian soup of kidney beans simmered in coconut milk with turmeric and lime."
+      },
+      {
+        "slug": "pweza-wa-nazi-octopus-zanzibar",
+        "name": "Pweza wa Nazi (Octopus in Coconut)",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/THE_TANZANIAN_FOOD.jpg/1280px-THE_TANZANIAN_FOOD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "summary": "Coastal favorite."
+      },
+      {
+        "slug": "wali-wa-nazi-tanzania",
+        "name": "Wali wa Nazi",
+        "image_url": "https://images.unsplash.com/photo-1559054663-e8d23213f55c?w=800&q=80&auto=format",
+        "summary": "Coconut rice, often paired with fish, curries, or vegetables."
+      },
+      {
+        "slug": "chapati-tanzania",
+        "name": "Chapati",
+        "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/chapati-tanzania.jpg",
+        "summary": "Soft, layered pan-fried flatbread served with stews, beans, or tea."
+      },
+      {
+        "slug": "dafu-tanzania",
+        "name": "Dafu",
+        "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/dafu-tanzania-auth-v2.jpg",
+        "summary": "Fresh coconut eaten raw or with spices, lime, and salt."
+      },
+      {
+        "slug": "mchuzi-wa-samaki-tanzania",
+        "name": "Mchuzi wa Samaki",
+        "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/mchuzi-wa-samaki-tanzania-auth-v1.jpg",
+        "summary": "Tanzanian coconut fish curry with turmeric, tamarind, and fresh vegetables - a coastal dinner specialty."
+      },
+      {
+        "slug": "mkate-mayai",
+        "name": "Mkate Mayai",
+        "image_url": "https://images.unsplash.com/photo-1509722747041-616f39b57569?w=1200&q=85&fm=jpg",
+        "summary": "Bread omelette - street food breakfast specialty."
+      },
+      {
+        "slug": "tangawizi-tanzania",
+        "name": "Tangawizi",
+        "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/tangawizi-tanzania-auth-v2.jpg",
+        "summary": "Intense Tanzanian fresh ginger juice with lime - a fiery, refreshing drink sold across the country."
+      },
+      {
+        "slug": "urojo-mix-zanzibar-stonetown",
+        "name": "Urojo Mix",
+        "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/urojo-mix-zanzibar-stonetown-auth-v1.jpg",
+        "summary": "Zanzibar's famous \"mix\" — tangy tamarind broth with bhajias, eggs, and mango."
+      },
+      {
+        "slug": "mchuzi-biringani-tanzania",
+        "name": "Mchuzi wa Biringani",
+        "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/mchuzi-biringani-tanzania-auth-v1.jpg",
+        "summary": "Eggplant stew in tomato, coconut, or spice-rich sauce."
+      },
+      {
+        "slug": "uji-tanzania",
+        "name": "Uji",
+        "image_url": "https://images.unsplash.com/photo-1576577445504-6af96477db52?w=800&q=80&auto=format&fit=crop",
+        "summary": "Fermented or plain grain porridge for breakfast or a light supper."
+      },
+      {
+        "slug": "zanzibar-pizza-tanzania",
+        "name": "Zanzibar Pizza",
+        "image_url": "https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=800&q=80&auto=format",
+        "summary": "Street-food wrap of thin dough filled with eggs, meat, vegetables, and cheese."
+      }
+    ],
+    "Uganda": [
+      {
+        "slug": "luwombo-uganda",
+        "name": "Luwombo",
+        "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/luwombo-uganda.jpg",
+        "summary": "Ugandan chicken or beef stew slow-steamed in banana leaves - a royal dinner dish from the Buganda kingdom."
+      },
+      {
+        "slug": "barafu-uganda",
+        "name": "Barafu",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Picol%C3%A9_2026-08-07_fruit_pops.jpg",
+        "summary": "Ugandan Fruit Popsicles. Named after the Swahili word for ice, these popsicles are a staple in Ugandan markets during ho"
+      },
+      {
+        "slug": "matoke-uganda",
+        "name": "Matoke",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Matoke_market_in_kampala_uganda_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "summary": "Steamed and mashed green bananas with a peanut and tomato sauce - Uganda's beloved national lunch."
+      },
+      {
+        "slug": "nsenene-uganda",
+        "name": "Nsenene",
+        "image_url": "https://images.unsplash.com/photo-1485921325833-c519f76c4927?w=800&q=80&auto=format",
+        "summary": "Fried or salted grasshoppers eaten as a crunchy seasonal snack."
+      },
+      {
+        "slug": "queen-cake-uganda",
+        "name": "Queen Cake",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/G%C3%A2teau_Reine_%C3%89lisabeth_-_pointe.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+        "summary": "Ugandan Sponge Treat. A ubiquitous tea-time treat found in Ugandan cafes, reflecting European baking influences integrat"
+      },
+      {
+        "slug": "malakwang-uganda",
+        "name": "Malakwang",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Malakwang_dish.jpg",
+        "summary": "Tangy Hibiscus Stew. Another classic from the Acholi community in Uganda, Malakwang is distinguished by its unique sour-"
+      },
+      {
+        "slug": "waragi-uganda",
+        "name": "Waragi",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Waragi_small.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original",
+        "summary": "Ugandan Traditional Potent Spirit. Known as Uganda’s most potent spirit, it has a formidable reputation and is famously "
+      },
+      {
+        "slug": "bushera-uganda",
+        "name": "Bushera",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/A_lady_Drawing_Hot_Water_to_To_make_Bushera_from_The_Kyafola_Hot_Springs.jpg/1280px-A_lady_Drawing_Hot_Water_to_To_make_Bushera_from_The_Kyafola_Hot_Springs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "summary": "Ugandan fermented millet and sorghum drink - thick, tangy, and naturally probiotic."
+      },
+      {
+        "slug": "boo-stew-uganda",
+        "name": "Boo Stew",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Common_Ugandan_Cuisine.jpg/1280px-Common_Ugandan_Cuisine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "summary": "Acholi Cowpea Leaf Stew. A foundational dish of the Acholi people of Northern Uganda, prized for its high nutritional de"
+      },
+      {
+        "slug": "posho-uganda",
+        "name": "Posho",
+        "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/posho-uganda.jpg",
+        "summary": "Firm maize porridge similar to ugali, eaten with stews and vegetables."
+      },
+      {
+        "slug": "sweet-potatoes-uganda",
+        "name": "Mashed Sweet Potatoes",
+        "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/sweet-potatoes-uganda.jpg",
+        "summary": "Soft sweet potatoes often served with beans or groundnut sauce."
+      },
+      {
+        "slug": "luwombo-nsenene-uganda",
+        "name": "Luwombo ya Nsenene",
+        "image_url": "https://images.unsplash.com/photo-1558857563-b371033873b8?w=800&q=80&auto=format&fit=crop",
+        "summary": "Grasshopper luwombo wrapped in banana leaves with spices."
+      },
+      {
+        "slug": "ugandan-milk-liver-uganda",
+        "name": "Ugandan Milk Liver",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Chapati_in_uganda.JPG/1280px-Chapati_in_uganda.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "summary": "This is a surprising and sophisticated Ugandan home recipe that uses milk to elevate a standard organ meat into a tender"
+      },
+      {
+        "slug": "matoke-with-beef-stew",
+        "name": "Matoke with Beef Stew",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Matoke_and_Chicken.jpg/1280px-Matoke_and_Chicken.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "summary": "A traditional Ugandan dish made with steamed plantains (matoke) and hearty beef stew. It’s a symbol of comfort and home "
+      },
+      {
+        "slug": "luwombo-royal-buganda",
+        "name": "Luwombo Royal",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Cow_peas%2C_cuisine_of_Uganda.jpg/1280px-Cow_peas%2C_cuisine_of_Uganda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "summary": "Ugandan stew steamed in banana leaves — a royal Buganda ceremonial dish."
+      },
+      {
+        "slug": "kalo-uganda",
+        "name": "Kalo",
+        "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/kalo-uganda.jpg",
+        "summary": "Finger millet bread eaten with soups and sauces."
+      },
+      {
+        "slug": "wandegeya-street-chicken-uganda",
+        "name": "Wandegeya Street Chicken",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Chicken_and_chips_seller.jpg",
+        "summary": "Kampala Street Recipe. Named after the iconic Wandegeya street food corner in Kampala, this dish is a celebrated part of"
+      },
+      {
+        "slug": "pumpkin-chapati-uganda",
+        "name": "Pumpkin Chapati",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Preparing_pumpkin_leaves_for_supper.jpg/1280px-Preparing_pumpkin_leaves_for_supper.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "summary": "Ugandan chapati enriched with mashed pumpkin, giving a soft, faintly sweet golden flatbread eaten at breakfast or with b"
+      },
+      {
+        "slug": "bean-stew-uganda",
+        "name": "Bean Stew",
+        "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/bean-stew-uganda.jpg",
+        "summary": "Slow-cooked beans with onions, tomatoes, and spice."
+      },
+      {
+        "slug": "matoke-banana-stew-uganda",
+        "name": "Matoke (Banana Stew)",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Ugandan_matooke_food.jpg/1280px-Ugandan_matooke_food.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "summary": "Everyday Ugandan staple."
+      },
+      {
+        "slug": "rolex-roll-kampala-street",
+        "name": "Rolex Roll",
+        "image_url": "https://live.staticflickr.com/65535/52117230239_d5459c20d4_b.jpg",
+        "summary": "Uganda's iconic rolled egg chapati — Kampala's favorite street food."
+      },
+      {
+        "slug": "rolex-uganda",
+        "name": "Rolex",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Rolex_GMT_Master_II_Pepsi.jpg/1280px-Rolex_GMT_Master_II_Pepsi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "summary": "Ugandan street food sensation - a thin chapati rolled around a spiced egg omelette with fresh vegetables."
+      },
+      {
+        "slug": "banana-beer-uganda",
+        "name": "Banana Beer",
+        "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/banana-beer-uganda.jpg",
+        "summary": "Fermented green banana brew, often paired with grilled meats or snacks."
+      },
+      {
+        "slug": "cassava-groundnut-uganda",
+        "name": "Cassava with Groundnut Paste",
+        "image_url": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=800&q=80&auto=format&fit=crop",
+        "summary": "Boiled cassava served alongside thick peanut paste and dried fish."
+      },
+      {
+        "slug": "groundnut-soup-uganda",
+        "name": "Groundnut Soup",
+        "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/groundnut-soup-uganda.jpg",
+        "summary": "Peanut-based soup enriched with vegetables and smoked fish."
+      },
+      {
+        "slug": "kabelo-uganda",
+        "name": "Kabelo",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/African_Dish_Ugali_with_Tilapia.jpg",
+        "summary": "Ugandan Lake Shore Fish specialty. A legendary \"lake shore food\" originating from the fishing communities on the banks o"
+      },
+      {
+        "slug": "katogo-uganda",
+        "name": "Katogo",
+        "image_url": "https://live.staticflickr.com/65535/52115954022_3b7dee102a_b.jpg",
+        "summary": "Hearty morning meal."
+      },
+      {
+        "slug": "malewa-smoked-bamboo-uganda",
+        "name": "Malewa (Smoked Bamboo Shoots)",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Rede_Malewa%2C_Bestanddeelnr_902-1430.jpg/1280px-Rede_Malewa%2C_Bestanddeelnr_902-1430.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "summary": "Smoked bamboo shoots in groundnut sauce — a delicacy of the Bagisu (Bamasaba) people from the slopes of Mt. Elgon in eas"
+      },
+      {
+        "slug": "muchomo-uganda",
+        "name": "Muchomo",
+        "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/muchomo-uganda.jpg",
+        "summary": "Skewered and charcoal-grilled pork, goat, or chicken sold at roadside stands."
+      }
+    ],
+    "Kenya": [
+      {
+        "slug": "african-tea-kenya",
+        "name": "African Tea",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/A_cup_of_Kenyan_tea_with_pastries.jpg",
+        "summary": "Chai ya Mazua. The standard hot beverage across East Africa, prized for providing a quick energy boost to workers and st"
+      },
+      {
+        "slug": "fried-tilapia-kenya",
+        "name": "Tilapia Fry",
+        "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/fried-tilapia-kenya.jpg",
+        "summary": "Whole lake tilapia crisped in oil, served with lemon, onions, and ugali."
+      },
+      {
+        "slug": "biriyani-ya-pwani-kenya-coast",
+        "name": "Biriyani ya Pwani",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Puri_curry_veg_biriyani_curd_sweet-Nairobi-Kenya-28.jpg/1280px-Puri_curry_veg_biriyani_curd_sweet-Nairobi-Kenya-28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "summary": "Festive Swahili biryani."
+      },
+      {
+        "slug": "irio-kenya",
+        "name": "Irio",
+        "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/irio-kenya.jpg",
+        "summary": "Mashed peas, potatoes, and maize brightened with leafy greens."
+      },
+      {
+        "slug": "kenyan-chai",
+        "name": "Kenyan Chai",
+        "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/kenyan-chai.jpg",
+        "summary": "Rich, creamy spiced tea simmered with whole milk, ginger, and cardamom - Kenya's beloved daily ritual."
+      },
+      {
+        "slug": "pilau-kenya",
+        "name": "Pilau",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Platter_of_fried_pork_in_Busia%2C_Kenya_-_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "summary": "Fragrant spiced rice cooked with meat, a beloved Swahili coast dish influenced by Arab and Indian traders."
+      },
+      {
+        "slug": "mahindi-choma-kenya",
+        "name": "Mahindi Choma",
+        "image_url": "https://images.unsplash.com/photo-1551782450-a2132b4ba21d?w=800&q=80&auto=format",
+        "summary": "Roadside roasted maize eaten with salt, lime, and chili."
+      },
+      {
+        "slug": "chai-tangawizi-kenya",
+        "name": "Chai ya Tangawizi",
+        "image_url": "https://images.unsplash.com/photo-1466637574441-749b8f19452f?w=800&q=80&auto=format",
+        "summary": "Milky black tea brewed with fresh ginger and sometimes cardamom."
+      },
+      {
+        "slug": "mahamri-kenya",
+        "name": "Mahamri",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Mahamri.JPG",
+        "summary": "Swahili Cardamom & Coconut Doughnuts. These triangular fried breads are distinguished from standard Mandazi by the essen"
+      },
+      {
+        "slug": "wali-maharage-kenya",
+        "name": "Wali na Maharage",
+        "image_url": "https://images.unsplash.com/photo-1529059997568-3d847b1154f0?w=800&q=80&auto=format&fit=crop",
+        "summary": "Rice and red kidney beans, often cooked in coconut milk."
+      },
+      {
+        "slug": "millet-groundnut-porridge-kenya",
+        "name": "Millet & Groundnut Porridge",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Sour_Porridge.jpg",
+        "summary": "Street Breakfast. A humble but highly nutritious breakfast common in Kenyan markets. It is traditionally served in biode"
+      },
+      {
+        "slug": "ingoho-luhya-chicken-kenya",
+        "name": "Ingoho (Luhya Chicken)",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Cynthia%2C_JohariJewel%2C_Kenya_Photo_3.jpg/1280px-Cynthia%2C_JohariJewel%2C_Kenya_Photo_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "summary": "Celebratory village chicken."
+      },
+      {
+        "slug": "mukimo-kenya-kikuyu",
+        "name": "Mukimo",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Mukimo_%26_Beef_Stew.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+        "summary": "Green mashed staple."
+      },
+      {
+        "slug": "beef-stew-ugali-kenya",
+        "name": "Beef Stew with Ugali",
+        "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/beef-stew-ugali-kenya.jpg",
+        "summary": "Slow-simmered beef with potatoes and tomatoes, served over maize staple."
+      },
+      {
+        "slug": "ukwaju-kenya",
+        "name": "Ukwaju",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Tamarind_drink.jpg",
+        "summary": "Swahili Tamarind Juice. A tart and refreshing beverage essential for relieving the intense heat of the Mombasa and Zanzi"
+      },
+      {
+        "slug": "samosa-kenyan-spiced-meat",
+        "name": "Samosa Kenyan",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Food_Preparation.jpg/1280px-Food_Preparation.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "summary": "Kenyan meat samosas — crispy, spiced, fried."
+      },
+      {
+        "slug": "kuku-paka-kenya",
+        "name": "Kuku Paka",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Kenyan_traditional_dish.jpg/1280px-Kenyan_traditional_dish.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "summary": "Swahili coast chargrilled chicken in coconut, lime and turmeric curry."
+      },
+      {
+        "slug": "sesame-balls-kenya",
+        "name": "Sesame Balls",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Sesame_balls.jpg",
+        "summary": "East African Coast. A rock-hard, sweet snack made from sesame seeds and honey, often found in coastal markets in Kenya a"
+      },
+      {
+        "slug": "smoked-tilapia-east-africa",
+        "name": "Smoked Tilapia",
+        "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/smoked-tilapia-east-africa.jpg",
+        "summary": "Lake-smoked tilapia eaten with ugali or rice — a Great Lakes cross-border staple."
+      },
+      {
+        "slug": "githeri-kenya",
+        "name": "Githeri",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/A_traditional_granary_for_the_Kuria_community_in_Kenya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "summary": "High-fiber one-pot."
+      },
+      {
+        "slug": "swahili-pizza-kenya",
+        "name": "Swahili Pizza",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Modern_and_traditional_charcoal_stoves.jpg/1280px-Modern_and_traditional_charcoal_stoves.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "summary": "Mombasa Street Innovation. A unique Mombasa street food more similar to Arab murtabak than Italian pizza, reflecting the"
+      },
+      {
+        "slug": "mandazi-ke",
+        "name": "Mandazi (East African Donuts)",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Kenyan_breakfast_2.jpg/1280px-Kenyan_breakfast_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "summary": "Soft, triangular fried bread spiced with cardamom."
+      },
+      {
+        "slug": "mandazi-kenyan-coconut-cardamom",
+        "name": "Mandazi Kenyan",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Traditional_Vegetables%28Mrenda%29_with_Omena%28fish%29_delicacy_from_Kenya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "summary": "East African coconut doughnuts with cardamom — the tea-time staple."
+      },
+      {
+        "slug": "sukuma-wiki-ke",
+        "name": "Sukuma Wiki with Ugali",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/TRADITIONALDANCERS-90.jpg/1280px-TRADITIONALDANCERS-90.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "summary": "Sautéed collard greens with onions and tomatoes."
+      },
+      {
+        "slug": "nyama-choma",
+        "name": "Nyama Choma",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Wedding_food_in_Nairobi.jpg/1280px-Wedding_food_in_Nairobi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "summary": "Grilled goat or beef over charcoal. Kenyan BBQ tradition."
+      },
+      {
+        "slug": "nyama-choma-kenyan-bbq",
+        "name": "Nyama Choma Kenyan",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Sagalla_traditional_foods_festival.jpg/1280px-Sagalla_traditional_foods_festival.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "summary": "Kenya's iconic barbecued meat — goat or beef grilled over charcoal, the centerpiece of every gathering."
+      },
+      {
+        "slug": "sukuma-wiki-kenya",
+        "name": "Sukuma Wiki",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Platter_of_fried_pork_in_Busia%2C_Kenya_-_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "summary": "Sautéed collard greens with tomatoes and onions - Kenya's everyday affordable lunch served with ugali."
+      },
+      {
+        "slug": "uji-kenya",
+        "name": "Uji",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/The_porridge_eater.jpg/1280px-The_porridge_eater.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "summary": "Smooth fermented millet porridge sweetened with sugar - Kenya's traditional breakfast that nourishes all ages."
+      },
+      {
+        "slug": "chapati",
+        "name": "Chapati",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Chapati_making_at_the_Chokhi_Dhani_Resort_Panchkula_12.jpg/1280px-Chapati_making_at_the_Chokhi_Dhani_Resort_Panchkula_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "summary": "Soft layered flatbread. Essential East African accompaniment."
+      },
+      {
+        "slug": "ugali-na-samaki",
+        "name": "Ugali na Samaki",
+        "image_url": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800&q=80&auto=format",
+        "summary": "Ugali served with whole fried or grilled fish — the great lakeside and coastal meal of East Africa."
+      },
+      {
+        "slug": "kachumbari",
+        "name": "Kachumbari",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Fried_Tilapia%2C_Ugali%2C_Sukuma_Wiki_and_Kachumbari_%28From_Kisumu%29.JPG/1280px-Fried_Tilapia%2C_Ugali%2C_Sukuma_Wiki_and_Kachumbari_%28From_Kisumu%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "summary": "Fresh tomato and onion salad. Perfect with grilled meats."
+      },
+      {
+        "slug": "kachumbari-stuffed-eggs-kenya",
+        "name": "Kachumbari-Stuffed Eggs",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Boiled_eggs_with_tomatoes_for_breakfast.jpg",
+        "summary": "Known in Kenya as the \"food of the voyager,\" these are prepared by mobile vendors who push small carts through crowded a"
+      },
+      {
+        "slug": "madafu-kenya",
+        "name": "Madafu",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Madafu.jpg/1280px-Madafu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "summary": "Fresh young coconut water served straight from the shell - the refreshing coastal Kenyan drink."
+      },
+      {
+        "slug": "mbaazi-za-nazi-kenya",
+        "name": "Mbaazi za Nazi",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Kenyan_breakfast_2.jpg",
+        "summary": "Pigeon Peas in Coconut Milk. A quintessential Swahili breakfast staple from the Kenyan and Tanzanian coasts, reflecting "
+      },
+      {
+        "slug": "mutura-kenya",
+        "name": "Mutura",
+        "image_url": "https://images.unsplash.com/photo-1551028150-64b9f398f678?w=800&q=80&auto=format&fit=crop",
+        "summary": "Grilled Kenyan sausage of minced goat and blood, charred on a charcoal fire."
+      },
+      {
+        "slug": "omena-fry-silver-cyprinid-kenya-luo",
+        "name": "Omena Fry (Silver Cyprinid)",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Naked_Burrito_Bowl_at_Taco_Bell_in_Iso_Omena.jpg/1280px-Naked_Burrito_Bowl_at_Taco_Bell_in_Iso_Omena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "summary": "Intensely savory small fish."
+      },
+      {
+        "slug": "pilipili-hoho-stew-kenya",
+        "name": "Pilipili Hoho Stew",
+        "image_url": "https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=800&q=80&auto=format&fit=crop",
+        "summary": "Bell pepper and tomato-based stew with meat or beans and spiced aromatics."
+      },
+      {
+        "slug": "roasted-crab-kenya",
+        "name": "Roasted Crab",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Crab_Roast.jpg",
+        "summary": "Kenyan Coast. A simple, natural \"bush feast\" prepared by fishermen on the Kenyan coast using fresh catches."
+      },
+      {
+        "slug": "samosa-kenya",
+        "name": "Samosa",
+        "image_url": "https://images.unsplash.com/photo-1544025162-d76694265947?w=800&q=80&auto=format&fit=crop",
+        "summary": "Crisp filled pastry with spiced meat, vegetables, or lentils."
+      },
+      {
+        "slug": "sugarcane-juice-with-ginger-lime-kenya",
+        "name": "Sugarcane Juice with Ginger & Lime",
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Sugarcane_juice.jpg",
+        "summary": "A staple thirst-quencher found in Mombasa and coastal East Africa, this juice provides instant energy and relief from th"
+      },
+      {
+        "slug": "mchuzi-wa-samaki-fish-kenya-tanzania",
+        "name": "Mchuzi wa Samaki (Fish in Coconut)",
+        "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/IMAGES-2651_35.jpg/1280px-IMAGES-2651_35.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "summary": "Gentle, kid-friendly curry."
+      }
+    ]
+  },
+  "packHits": [
+    {
+      "slug": "chapati-uganda",
+      "name": "Chapati",
+      "country": "Uganda",
+      "hits": [
+        "published:pumpkin-chapati-uganda|Pumpkin Chapati|Uganda"
+      ]
+    }
+  ],
+  "packClear": [
+    "capitaine-braise-gabon",
+    "sauce-arachide-gabon",
+    "bouillon-de-poisson-gabon",
+    "sauce-gombo-gabon",
+    "brochettes-de-boeuf-gabon",
+    "banane-pilee-gabon",
+    "makayabu-republic-of-the-congo",
+    "ngai-ngai-republic-of-the-congo",
+    "mbika-republic-of-the-congo",
+    "fufu-de-manioc-republic-of-the-congo",
+    "bouillon-de-poisson-republic-of-the-congo",
+    "poulet-braise-republic-of-the-congo",
+    "ugali-tanzania",
+    "mandazi-tanzania",
+    "mtori-tanzania",
+    "makande-tanzania",
+    "dagaa-wa-nazi-tanzania",
+    "mchicha-wa-nazi-tanzania",
+    "ndizi-kaanga-tanzania",
+    "supu-ya-nyama-tanzania",
+    "mukene-uganda",
+    "kabalagala-uganda",
+    "ggobe-uganda",
+    "nswa-uganda",
+    "gonja-uganda",
+    "mandazi-uganda"
+  ],
+  "sharedImages": [
+    {
+      "url": "https://encrypted-tbn0.gstatic.com/images",
+      "slugs": [
+        "Republic of the Congo:liboke-ya-malangwa-republic-of-the-congo",
+        "Gabon:fumbwa-gabonese-gabon"
+      ]
+    }
+  ],
+  "mismatchSlugs": [
+    {
+      "slug": "bush-meat-stew-gabon",
+      "name": "Bush Meat Stew",
+      "country": "Gabon",
+      "image_url": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=800&q=80&auto=format&fit=crop"
+    },
+    {
+      "slug": "flan-de-coco-gabon",
+      "name": "Flan de Coco",
+      "country": "Gabon",
+      "image_url": "https://images.unsplash.com/photo-1580013759032-c96505e24c1f?w=800&q=80&auto=format"
+    },
+    {
+      "slug": "fumbwa-gabonese-gabon",
+      "name": "Fumbwa Gabonese Style",
+      "country": "Gabon",
+      "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTPeJ8IhkkUje2N8lRd4RAs1lH-DgoYBLtJtcQQ9OUldHt1ThNrJA2f2pi&s=10"
+    },
+    {
+      "slug": "saka-saka-congo",
+      "name": "Saka Saka Congolais",
+      "country": "Republic of the Congo",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Chikwangue-_Traditional_African_Food_prepared_in_Leaves.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    },
+    {
+      "slug": "poulet-moambe-congo",
+      "name": "Poulet Moambé",
+      "country": "Republic of the Congo",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Cassava_-dried_tuber_pieces_and_ground_flour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    },
+    {
+      "slug": "bean-and-plantain-stew",
+      "name": "Bean and Plantain Stew",
+      "country": "Republic of the Congo",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/bean-and-plantain-stew.jpg"
+    },
+    {
+      "slug": "loso-na-madesu-republic-of-the-congo",
+      "name": "Loso na Madesu",
+      "country": "Republic of the Congo",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/loso-na-madesu-republic-of-the-congo.jpg"
+    },
+    {
+      "slug": "kuku-paka-tanzania",
+      "name": "Kuku Paka",
+      "country": "Tanzania",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/kuku-paka-tanzania.jpg"
+    },
+    {
+      "slug": "uji-tanzania",
+      "name": "Uji",
+      "country": "Tanzania",
+      "image_url": "https://images.unsplash.com/photo-1576577445504-6af96477db52?w=800&q=80&auto=format&fit=crop"
+    },
+    {
+      "slug": "mkate-mayai",
+      "name": "Mkate Mayai",
+      "country": "Tanzania",
+      "image_url": "https://images.unsplash.com/photo-1509722747041-616f39b57569?w=1200&q=85&fm=jpg"
+    },
+    {
+      "slug": "zanzibar-pizza-tanzania",
+      "name": "Zanzibar Pizza",
+      "country": "Tanzania",
+      "image_url": "https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=800&q=80&auto=format"
+    },
+    {
+      "slug": "coconut-bean-soup-tanzania",
+      "name": "Coconut Bean Soup",
+      "country": "Tanzania",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Traditional_Tanzanian_food_-_pilau_kuku%2C_mishkaki%2C_ndizi%2C_%26c..JPG/1280px-Traditional_Tanzanian_food_-_pilau_kuku%2C_mishkaki%2C_ndizi%2C_%26c..JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "mchuzi-wa-samaki-tanzania",
+      "name": "Mchuzi wa Samaki",
+      "country": "Tanzania",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/mchuzi-wa-samaki-tanzania-auth-v1.jpg"
+    },
+    {
+      "slug": "mishkaki-tanzania",
+      "name": "Mishkaki",
+      "country": "Tanzania",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/mishkaki-tanzania.jpg"
+    },
+    {
+      "slug": "rolex-uganda",
+      "name": "Rolex",
+      "country": "Uganda",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Rolex_GMT_Master_II_Pepsi.jpg/1280px-Rolex_GMT_Master_II_Pepsi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "malewa-smoked-bamboo-uganda",
+      "name": "Malewa (Smoked Bamboo Shoots)",
+      "country": "Uganda",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Rede_Malewa%2C_Bestanddeelnr_902-1430.jpg/1280px-Rede_Malewa%2C_Bestanddeelnr_902-1430.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "nsenene-uganda",
+      "name": "Nsenene",
+      "country": "Uganda",
+      "image_url": "https://images.unsplash.com/photo-1485921325833-c519f76c4927?w=800&q=80&auto=format"
+    },
+    {
+      "slug": "luwombo-nsenene-uganda",
+      "name": "Luwombo ya Nsenene",
+      "country": "Uganda",
+      "image_url": "https://images.unsplash.com/photo-1558857563-b371033873b8?w=800&q=80&auto=format&fit=crop"
+    },
+    {
+      "slug": "ugandan-milk-liver-uganda",
+      "name": "Ugandan Milk Liver",
+      "country": "Uganda",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Chapati_in_uganda.JPG/1280px-Chapati_in_uganda.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "queen-cake-uganda",
+      "name": "Queen Cake",
+      "country": "Uganda",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/G%C3%A2teau_Reine_%C3%89lisabeth_-_pointe.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=original"
+    },
+    {
+      "slug": "barafu-uganda",
+      "name": "Barafu",
+      "country": "Uganda",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Picol%C3%A9_2026-08-07_fruit_pops.jpg"
+    },
+    {
+      "slug": "kabelo-uganda",
+      "name": "Kabelo",
+      "country": "Uganda",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/African_Dish_Ugali_with_Tilapia.jpg"
+    }
+  ]
+}

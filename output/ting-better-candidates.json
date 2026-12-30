@@ -1,0 +1,73 @@
+{
+  "search": {
+    "bogobe": [
+      "File:Ugali and cabbage.jpg",
+      "File:Bogobe jwa lerotse (yellow melon sorghum).jpg",
+      "File:Ugali & Sukuma Wiki.jpg",
+      "File:Oat porridge in Ghana.jpg",
+      "File:Ugali with beef and sauce.JPG",
+      "File:A lady cooking Ugali.jpg",
+      "File:Ugali Posho.jpg",
+      "File:Pweza and Ugali.JPG",
+      "File:Ugali random.jpg",
+      "File:Ugali and Samaki with some side of Sukumawiki.jpg",
+      "File:Ugali, beef and vegetables.jpg",
+      "File:Kenyan Ugali with spinach.jpg"
+    ],
+    "sorghum porridge": [
+      "File:Sorghum Porridge (37080709883).jpg",
+      "File:Sorghum and wheat porr.jpg",
+      "File:White Sorghum Grains.jpg",
+      "File:Sorghum plants farm.jpg",
+      "File:Red Sorghum Grains.jpg",
+      "File:Women fanning Sorghum seeds.png",
+      "File:Fermented porridge (Bogobe jwa Ting).jpg",
+      "File:Mabele(Sorghum).jpg",
+      "File:The history and distribution of sorghum (1910) (14788847433).jpg",
+      "File:Sorghum (Doyaa).jpg",
+      "File:Women fanning Sorghum.png",
+      "File:Qoraqalpoq jo‘xorisi.png"
+    ],
+    "mabele porridge": [
+      "File:Mabele(Sorghum).jpg",
+      "File:Motoho.jpg",
+      "File:The diet of native labourers - a lecture read before the Rhodesia Scientific Association Salisbury Branch, at Salisbury, Rhodesia, 25th April, 1902 (IA dietofnativelabo00orpeiala).pdf"
+    ],
+    "intitle:ting porridge": [
+      "File:Fermented porridge (Bogobe jwa Ting).jpg"
+    ],
+    "Taste of tradition sorghum": []
+  },
+  "downloaded": [
+    {
+      "name": "Taste_of_tradition.jpg",
+      "title": "File:Taste of tradition.jpg",
+      "bytes": 542824,
+      "jpeg": true,
+      "license": "CC0",
+      "desc": "One of the tswana delicacies is the traditional sour milk.it is made by pouring fresh milk in a sack like maize  empty sack then hanging on a tree then left to ferment.Mostly eaten alone or with “motogo” sorghum porridge.",
+      "saved": true,
+      "size": 2564269
+    },
+    {
+      "name": "Bogobe.jpg",
+      "title": "File:Bogobe.jpg",
+      "missing": true,
+      "info": {
+        "title": "File:Bogobe.jpg",
+        "missing": true,
+        "desc": ""
+      }
+    },
+    {
+      "name": "Sorghum_porridge.jpg",
+      "title": "File:Sorghum porridge.jpg",
+      "missing": true,
+      "info": {
+        "title": "File:Sorghum porridge.jpg",
+        "missing": true,
+        "desc": ""
+      }
+    }
+  ]
+}

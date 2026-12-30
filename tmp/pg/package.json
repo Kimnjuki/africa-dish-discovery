@@ -1,0 +1,1 @@
+{"name":"pgtool","private":true,"dependencies":{"pg":"^8.23.1","sharp":"^0.35.6"}}

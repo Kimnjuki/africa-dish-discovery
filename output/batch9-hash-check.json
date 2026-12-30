@@ -1,0 +1,44 @@
+{
+  "local": [
+    {
+      "id": "calulu",
+      "file": "tmp/repair-candidates/Calulu_carne_seca.jpg",
+      "bytes": 500467,
+      "jpeg": true,
+      "sha256": "4f780bdf393153dc580bb38d08af2f3361b562f56d3894c0b2ae74c43ba999cd"
+    },
+    {
+      "id": "mogodu",
+      "file": "tmp/repair-candidates/Mogodu.jpg",
+      "bytes": 37470,
+      "jpeg": true,
+      "sha256": "fe5e3541234195015b810b175c9d314a9e8dc7858c8af553ecaaf9ea3148789c"
+    },
+    {
+      "id": "ting",
+      "file": "tmp/repair-candidates/Bogobe_ting.jpg",
+      "bytes": 47689,
+      "jpeg": true,
+      "sha256": "bb0836267f49f62f56f66c4a160480cc13f97faf37b573fc29be1b3a385e5053"
+    },
+    {
+      "id": "braai",
+      "file": "tmp/repair-candidates/Braai.jpg",
+      "bytes": 216983,
+      "jpeg": true,
+      "sha256": "6394caaf6de2d3f5f8edb7b3a9ed1e14dee30b1e286e66d7c3a012506956573c"
+    }
+  ],
+  "related": [
+    "boerewors-south-africa",
+    "bogobe-botswana",
+    "braai-south-africa",
+    "calulu-angola",
+    "calulu-de-peixe-angola-sao-tome",
+    "calulu-de-peixe-santomense-sao-tome-and-principe",
+    "calulu-sao-tome",
+    "mogodu-south-africa",
+    "ting-south-africa"
+  ],
+  "collisions": []
+}

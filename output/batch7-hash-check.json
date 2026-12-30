@@ -1,0 +1,90 @@
+{
+  "local": [
+    {
+      "file": "tmp/repair-candidates/Nsima_plate.jpg",
+      "bytes": 226007,
+      "sha": "3db2c2dd58b5e5a6faeb5d95dfa2b479e507d8a04d23c5f240484ee6940d2637"
+    },
+    {
+      "file": "tmp/repair-candidates/Cooked_Nsima.jpg",
+      "bytes": 83391,
+      "sha": "c336232270a48b2368c37531dfdc83b838b4cd8981ce2df9c4dd4e7648cf0d0d"
+    },
+    {
+      "file": "tmp/repair-candidates/Nsima_relishes.jpg",
+      "bytes": 140453,
+      "sha": "22cef44c4b1d73b34cf43b2d64f7532630c8b811910768305b8e10f85607790b"
+    },
+    {
+      "file": "tmp/repair-candidates/Nsima_chambo.jpg",
+      "bytes": 376768,
+      "sha": "d8b05b7e16558fb1658b8ac857ebd1d942ee73712b0fbe9e4e0632a0612cda49"
+    },
+    {
+      "file": "tmp/repair-candidates/Making_thobwa.jpg",
+      "bytes": 817240,
+      "sha": "1d1af087b7648579a236cf238e7f3d04ee26454b5087c8402c745f1273378b21"
+    },
+    {
+      "file": "tmp/repair-candidates/Cup_of_thobwa.jpg",
+      "bytes": 157832,
+      "sha": "ce59df4ba5a15438be3083cac7e07fb44fbcecd8f50c56c26fa70dbb33a1c050"
+    },
+    {
+      "file": "tmp/repair-candidates/Umngqusho.jpg",
+      "bytes": 275832,
+      "sha": "c7cfda8eb75932b0d3a6efc83c6c6fdc041d5a73be44a247e1daf92f4b5bdc5a"
+    }
+  ],
+  "remote": [
+    {
+      "slug": "thobwa-malawi",
+      "sha": "3a7ae5854f1e7ed33e6467baf4a15d88d114e2dc5704d0e5011f808c05dfef1d",
+      "bytes": 59581,
+      "http": 200
+    },
+    {
+      "slug": "nsima-malawi",
+      "sha": "a3894ab06cae303c171cd7336a91a75d4337ede376eed6636bb9dbc20e162048",
+      "bytes": 61300,
+      "http": 200
+    },
+    {
+      "slug": "nshima-ne-ndiwo-zambia",
+      "sha": "99a9c63dd2a4f16fa6615c5bb970fa7b13f2623dd241e622943753e437b8c89a",
+      "bytes": 251618,
+      "http": 200
+    },
+    {
+      "slug": "nsima-ndiwo-malawi",
+      "sha": "f3577f641db7dcec0c36b2d0e1f3b742ebeeb606baa748bac7f8536e3a6e0ca5",
+      "bytes": 88601,
+      "http": 200
+    },
+    {
+      "slug": "nshima-kapenta-zambia-zimbabwe",
+      "sha": "b62c6c23d880c61f0b9c904cd1d122e96d1a9058dcfdceab6548bae4fdfddd00",
+      "bytes": 152188,
+      "http": 200
+    },
+    {
+      "slug": "samp-and-beans-zambia",
+      "sha": "7cedde615e1e35498ad13562fad820a8e4a0bf68ef30ed5443f9c30a5b16f929",
+      "bytes": 152562,
+      "http": 200
+    },
+    {
+      "slug": "nshima-zambia",
+      "sha": "260fc015632099e9225b601295a518f38d61647e0758cfd6869e754bd12649b8",
+      "bytes": 77122,
+      "http": 200
+    },
+    {
+      "slug": "umngqusho-samp-beans-south-africa",
+      "sha": "328205882f74a62722b496405022c1c1679c505957c20f3f31d7d125ec42482c",
+      "bytes": 151706,
+      "http": 200
+    }
+  ],
+  "collisions": []
+}

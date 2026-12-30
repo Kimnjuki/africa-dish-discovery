@@ -1,0 +1,364 @@
+{
+  "local": [
+    {
+      "id": "hertzoggie",
+      "file": "tmp/repair-candidates/Hertzoggies.jpg",
+      "bytes": 491137,
+      "sha256": "2a750b34fa9b59a07b489729b046a448923de0170b4359e644c68747490c4327"
+    },
+    {
+      "id": "ravitoto",
+      "file": "tmp/repair-candidates/Ravitoto.jpg",
+      "bytes": 297209,
+      "sha256": "000d2f10a9f6ee0fe7559232fc7a283713e8b56e830920d80c974ad94ea27430"
+    },
+    {
+      "id": "sosaties",
+      "file": "tmp/repair-candidates/Sosaties.jpg",
+      "bytes": 240912,
+      "sha256": "025f604f007b99fe59890dc69aff4008a0a8eb58f7b35c7ff3cfdd30bf0cd1b8"
+    },
+    {
+      "id": "kapenta",
+      "file": "tmp/repair-candidates/Kapenta.jpg",
+      "bytes": 286390,
+      "sha256": "b7bf9261e7e1d7255c7fe938edd66458f432197daea5f21256f48423bc85cb50"
+    },
+    {
+      "id": "calulu",
+      "file": "tmp/repair-candidates/Calulu.jpg",
+      "bytes": 187978,
+      "sha256": "9338a86c86459d9c823fc265515ffd962b1666c9282e0371fad17a8097a8c92b"
+    },
+    {
+      "id": "palm-nut",
+      "file": "tmp/repair-candidates/Palm_nut_soup.jpg",
+      "bytes": 372858,
+      "sha256": "33bdcad9726c73ba34b3c6fdcdf4f31486606f14ed07d81828470ee96faeff60"
+    },
+    {
+      "id": "banga",
+      "file": "tmp/repair-candidates/B18_20_Banga_Soup.jpg",
+      "bytes": 720908,
+      "sha256": "c071119254b13d8cc11d8e2a2c92a37820242ccc623c0604573d6db08180fea0"
+    }
+  ],
+  "related": [
+    {
+      "slug": "arroz-com-feijão-de-oleo-de-palma-angola",
+      "name": "Arroz com Feijão de Oleo de Palma",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/arroz-com-feijao-de-oleo-de-palma-angola.jpg"
+    },
+    {
+      "slug": "banga-rice-nigeria",
+      "name": "Banga Rice",
+      "image_url": "https://images.unsplash.com/photo-1518779578993-ec3579fee39f?w=1200&q=85&auto=format&fit=crop&dish=banga-rice-nigeria"
+    },
+    {
+      "slug": "banga-soup-ng",
+      "name": "Banga Soup (Niger Delta)",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/banga-soup-ng.jpg"
+    },
+    {
+      "slug": "banga-soup-nigeria",
+      "name": "Banga Soup",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/banga-soup-nigeria.jpg"
+    },
+    {
+      "slug": "calulu-angola",
+      "name": "Calulu",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/COI00105844_-_Vernonia_calulu_-_Welwitsch%2C_Friedrich_-_3284.jpg/1280px-COI00105844_-_Vernonia_calulu_-_Welwitsch%2C_Friedrich_-_3284.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "calulu-de-peixe-angola-sao-tome",
+      "name": "Calulu de Peixe",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/calulu-de-peixe-angola-sao-tome.jpg"
+    },
+    {
+      "slug": "calulu-de-peixe-santomense-sao-tome-and-principe",
+      "name": "Calulu de Peixe Santomense",
+      "image_url": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "slug": "calulu-sao-tome",
+      "name": "Calulu Santomense",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Sao_Tome_Grilling_Corn_%2815629060203%29.jpg/1280px-Sao_Tome_Grilling_Corn_%2815629060203%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "feijão-com-oleo-de-palma-angola",
+      "name": "Feijão com Oleo de Palma",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/feijao-com-oleo-de-palma-angola.jpg"
+    },
+    {
+      "slug": "gafanhotos-de-palmeira-angola",
+      "name": "Gafanhotos de Palmeira",
+      "image_url": "https://cdn.tasteatlas.com//images/dishes/def63cf4ac3641b5963e6479c2d3fc11.jpg?width=320&height=205"
+    },
+    {
+      "slug": "hertzoggie-south-africa",
+      "name": "Hertzoggie",
+      "image_url": "https://images.unsplash.com/photo-1551782450-a2132b4ba21d?auto=format&fit=crop&w=800&q=80&sig=5"
+    },
+    {
+      "slug": "kapenta-ne-sadza-zimbabwe",
+      "name": "Kapenta ne Sadza",
+      "image_url": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=800&q=80&auto=format"
+    },
+    {
+      "slug": "kapenta-nemuriwo-zimbabwe",
+      "name": "Kapenta neMuriwo",
+      "image_url": "https://images.unsplash.com/photo-1551782450-a2132b4ba21d?auto=format&fit=crop&w=800&q=80&sig=46"
+    },
+    {
+      "slug": "kapenta-sadza-zambia",
+      "name": "Kapenta with Sadza",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/kapenta-sadza-zambia.jpg"
+    },
+    {
+      "slug": "kapenta-zambia",
+      "name": "Kapenta",
+      "image_url": "https://images.unsplash.com/photo-1559314809-0d155014e29e?w=800&q=80&auto=format&fit=crop"
+    },
+    {
+      "slug": "mbanga-soup-cameroon",
+      "name": "Mbanga Soup",
+      "image_url": "https://images.unsplash.com/photo-1525755662778-989d0524087e?w=800&q=80&auto=format"
+    },
+    {
+      "slug": "molho-de-palmares-guinea-bissau",
+      "name": "Molho de Palmares",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/molho-de-palmares-guinea-bissau.jpg"
+    },
+    {
+      "slug": "nshima-kapenta-zambia-zimbabwe",
+      "name": "Nshima with Kapenta",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Traditional_Foods_in_Zambia_68.jpg/1280px-Traditional_Foods_in_Zambia_68.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "nyembwe-gabonais-palm-chicken",
+      "name": "Nyembwe Gabonais",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Plat_de_p%C3%A2tes_d%27arachide_%C3%A0_l%27%C3%A9pinard.jpg/1280px-Plat_de_p%C3%A2tes_d%27arachide_%C3%A0_l%27%C3%A9pinard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "palm-butter-soup-liberia-liberia",
+      "name": "Palm Butter Soup Liberia",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/palm-butter-soup-liberia-liberia.jpg"
+    },
+    {
+      "slug": "ravitoto-mitsivalana-madagascar",
+      "name": "Ravitoto Mitsivalana",
+      "image_url": "https://images.unsplash.com/photo-1551782450-a2132b4ba21d?auto=format&fit=crop&w=800&q=80&sig=169"
+    },
+    {
+      "slug": "ravitoto-sy-henakisoa-madagascar",
+      "name": "Ravitoto sy Henakisoa",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Mofogasy%2C_petit_d%C3%A9jeuner%2C_Madagascar.jpg/1280px-Mofogasy%2C_petit_d%C3%A9jeuner%2C_Madagascar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "riz-palme-guinea",
+      "name": "Riz Palme",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/riz-palme-guinea.jpg"
+    },
+    {
+      "slug": "salad-palmis-seychelles",
+      "name": "Salad Palmis",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/salad-palmis-seychelles.jpg"
+    },
+    {
+      "slug": "sosaties-south-africa",
+      "name": "Sosaties",
+      "image_url": "https://images.unsplash.com/photo-1546069901-d5bfd2cbfb1f?auto=format&fit=crop&w=800&q=80&sig=17"
+    }
+  ],
+  "live": [
+    {
+      "slug": "arroz-com-feijão-de-oleo-de-palma-angola",
+      "name": "Arroz com Feijão de Oleo de Palma",
+      "sha256": "bbc462d392273f01da0ea871db9ca0554aa199d7880763346b1c14fdaf1b5999",
+      "bytes": 335519,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/arroz-com-feijao-de-oleo-de-palma-angola.jpg"
+    },
+    {
+      "slug": "banga-rice-nigeria",
+      "name": "Banga Rice",
+      "sha256": "45879e0302939b5b23d3aa1fc3540d0b29f6f3f803257f896b2a5d470780540c",
+      "bytes": 393995,
+      "image_url": "https://images.unsplash.com/photo-1518779578993-ec3579fee39f?w=1200&q=85&auto=format&fit=crop&dish=banga-rice-nigeria"
+    },
+    {
+      "slug": "banga-soup-ng",
+      "name": "Banga Soup (Niger Delta)",
+      "sha256": "c071119254b13d8cc11d8e2a2c92a37820242ccc623c0604573d6db08180fea0",
+      "bytes": 720908,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/banga-soup-ng.jpg"
+    },
+    {
+      "slug": "banga-soup-nigeria",
+      "name": "Banga Soup",
+      "sha256": "4efa2ef060c2268251672eedd67b24a775fa47fad0bf84964ff527f4b8d7618e",
+      "bytes": 350411,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/banga-soup-nigeria.jpg"
+    },
+    {
+      "slug": "calulu-angola",
+      "name": "Calulu",
+      "sha256": "a20eecbc2a4484574c1220595b2be11a1e050df1c8dfa92a3fe8441e38a9a2ea",
+      "bytes": 590202,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/COI00105844_-_Vernonia_calulu_-_Welwitsch%2C_Friedrich_-_3284.jpg/1280px-COI00105844_-_Vernonia_calulu_-_Welwitsch%2C_Friedrich_-_3284.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "calulu-de-peixe-angola-sao-tome",
+      "name": "Calulu de Peixe",
+      "sha256": "9338a86c86459d9c823fc265515ffd962b1666c9282e0371fad17a8097a8c92b",
+      "bytes": 187978,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/calulu-de-peixe-angola-sao-tome.jpg"
+    },
+    {
+      "slug": "calulu-de-peixe-santomense-sao-tome-and-principe",
+      "name": "Calulu de Peixe Santomense",
+      "sha256": "497b2d1d5390880d48fdfd69c50346d26d01b1448b394f96b603ee6619b3f134",
+      "bytes": 240599,
+      "image_url": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "slug": "calulu-sao-tome",
+      "name": "Calulu Santomense",
+      "sha256": "51771ae261523f1f0ecc3f6f0e3f080be951fc999ea4bcd0cdab88b34ff747b8",
+      "bytes": 350302,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Sao_Tome_Grilling_Corn_%2815629060203%29.jpg/1280px-Sao_Tome_Grilling_Corn_%2815629060203%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "feijão-com-oleo-de-palma-angola",
+      "name": "Feijão com Oleo de Palma",
+      "sha256": "70374efac4e097b023cce6e3544fc4fd2fac0ab29e4c5561e07aefa260c90130",
+      "bytes": 126240,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/feijao-com-oleo-de-palma-angola.jpg"
+    },
+    {
+      "slug": "gafanhotos-de-palmeira-angola",
+      "name": "Gafanhotos de Palmeira",
+      "sha256": "d4de715c9db3d6c980982e93e19e4c7e3455a5d2c1bea67e7316a7edf187221f",
+      "bytes": 23461,
+      "image_url": "https://cdn.tasteatlas.com//images/dishes/def63cf4ac3641b5963e6479c2d3fc11.jpg?width=320&height=205"
+    },
+    {
+      "slug": "hertzoggie-south-africa",
+      "name": "Hertzoggie",
+      "sha256": "837c1b1a3dcc66febc2d1f5fca36f42758641d3a87ed95ee57cc0eb9c37695a4",
+      "bytes": 52583,
+      "image_url": "https://images.unsplash.com/photo-1551782450-a2132b4ba21d?auto=format&fit=crop&w=800&q=80&sig=5"
+    },
+    {
+      "slug": "kapenta-ne-sadza-zimbabwe",
+      "name": "Kapenta ne Sadza",
+      "sha256": "e04a4f90f30b7f9c60983b3b5fc15d5b43b29010e0671a9a278ea8535f188caa",
+      "bytes": 167490,
+      "image_url": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=800&q=80&auto=format"
+    },
+    {
+      "slug": "kapenta-nemuriwo-zimbabwe",
+      "name": "Kapenta neMuriwo",
+      "sha256": "4d8f3e15b7c60c2d67aae9c8dccc34ac6f5c5d5126bd95f0b9909427b757a7c5",
+      "bytes": 52588,
+      "image_url": "https://images.unsplash.com/photo-1551782450-a2132b4ba21d?auto=format&fit=crop&w=800&q=80&sig=46"
+    },
+    {
+      "slug": "kapenta-sadza-zambia",
+      "name": "Kapenta with Sadza",
+      "sha256": "f36c628d28b3e69687479c2d67b583c4a277b4fb1254f09fdc666ed6358c2bc8",
+      "bytes": 242926,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/kapenta-sadza-zambia.jpg"
+    },
+    {
+      "slug": "kapenta-zambia",
+      "name": "Kapenta",
+      "sha256": "f729eb596c056737887978ddf786570d16aa90f992d031f5aacd53830a35067f",
+      "bytes": 63798,
+      "image_url": "https://images.unsplash.com/photo-1559314809-0d155014e29e?w=800&q=80&auto=format&fit=crop"
+    },
+    {
+      "slug": "mbanga-soup-cameroon",
+      "name": "Mbanga Soup",
+      "sha256": "4bb0d4672f4907ffe7ffba469ccdd3625978f308b9962ae73a977f8c9181567b",
+      "bytes": 107307,
+      "image_url": "https://images.unsplash.com/photo-1525755662778-989d0524087e?w=800&q=80&auto=format"
+    },
+    {
+      "slug": "molho-de-palmares-guinea-bissau",
+      "name": "Molho de Palmares",
+      "sha256": "50859b919564af7e8bf9df20565bccf0611496e3d86c093906566eaae499057a",
+      "bytes": 258182,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/molho-de-palmares-guinea-bissau.jpg"
+    },
+    {
+      "slug": "nshima-kapenta-zambia-zimbabwe",
+      "name": "Nshima with Kapenta",
+      "sha256": "b62c6c23d880c61f0b9c904cd1d122e96d1a9058dcfdceab6548bae4fdfddd00",
+      "bytes": 152188,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Traditional_Foods_in_Zambia_68.jpg/1280px-Traditional_Foods_in_Zambia_68.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "nyembwe-gabonais-palm-chicken",
+      "name": "Nyembwe Gabonais",
+      "sha256": "bc060b402a52206407d785907620274d933e3a119e0ea1a259972f3fe9dbeb51",
+      "bytes": 758586,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Plat_de_p%C3%A2tes_d%27arachide_%C3%A0_l%27%C3%A9pinard.jpg/1280px-Plat_de_p%C3%A2tes_d%27arachide_%C3%A0_l%27%C3%A9pinard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "palm-butter-soup-liberia-liberia",
+      "name": "Palm Butter Soup Liberia",
+      "sha256": "e2bcf42f8935e07d4eeeb6359bd7d071982b85f5c00a035a3ba7412e8e7b4e2e",
+      "bytes": 144913,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/palm-butter-soup-liberia-liberia.jpg"
+    },
+    {
+      "slug": "ravitoto-mitsivalana-madagascar",
+      "name": "Ravitoto Mitsivalana",
+      "sha256": "837c1b1a3dcc66febc2d1f5fca36f42758641d3a87ed95ee57cc0eb9c37695a4",
+      "bytes": 52583,
+      "image_url": "https://images.unsplash.com/photo-1551782450-a2132b4ba21d?auto=format&fit=crop&w=800&q=80&sig=169"
+    },
+    {
+      "slug": "ravitoto-sy-henakisoa-madagascar",
+      "name": "Ravitoto sy Henakisoa",
+      "sha256": "3c0bba48e8893eac7ec3f736865b599e970a175c4c20e59174abe9851759d999",
+      "bytes": 217520,
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Mofogasy%2C_petit_d%C3%A9jeuner%2C_Madagascar.jpg/1280px-Mofogasy%2C_petit_d%C3%A9jeuner%2C_Madagascar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "riz-palme-guinea",
+      "name": "Riz Palme",
+      "sha256": "0d87516e1126b3ffde04a3273baad81eb47f43fde406e81a15a2eea2d3be2e73",
+      "bytes": 251530,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/riz-palme-guinea.jpg"
+    },
+    {
+      "slug": "salad-palmis-seychelles",
+      "name": "Salad Palmis",
+      "sha256": "6262853540a25c5dd27f52f183c283d0138d25538e4890172831eec339a33cb9",
+      "bytes": 625205,
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/salad-palmis-seychelles.jpg"
+    },
+    {
+      "slug": "sosaties-south-africa",
+      "name": "Sosaties",
+      "sha256": "d944b05b799f4a429ae4a68016f68f898eec13c03cc7c321f1bea0edb43712dd",
+      "bytes": 166506,
+      "image_url": "https://images.unsplash.com/photo-1546069901-d5bfd2cbfb1f?auto=format&fit=crop&w=800&q=80&sig=17"
+    }
+  ],
+  "collisions": [
+    {
+      "candidate": "calulu",
+      "hits": [
+        "calulu-de-peixe-angola-sao-tome"
+      ]
+    },
+    {
+      "candidate": "banga",
+      "hits": [
+        "banga-soup-ng"
+      ]
+    }
+  ]
+}

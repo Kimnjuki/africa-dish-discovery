@@ -1,0 +1,616 @@
+
+## triggers
+recipes_sync_ingredients_insert | trg_recipes_sync_ingredients | CREATE TRIGGER recipes_sync_ingredients_insert AFTER INSERT ON public.recipes FOR EACH ROW EXECUTE FUNCTION trg_recipes_sync_ingredients()
+recipes_sync_ingredients_update | trg_recipes_sync_ingredients | CREATE TRIGGER recipes_sync_ingredients_update AFTER UPDATE OF ingredients ON public.recipes FOR EACH ROW WHEN ((old.ingredients IS DISTINCT FROM new.ingredients)) EXECUTE FUNCTION trg_recipes_sync_ingredients()
+trg_assert_publishable | assert_recipe_publishable | CREATE TRIGGER trg_assert_publishable BEFORE INSERT OR UPDATE OF status ON public.recipes FOR EACH ROW EXECUTE FUNCTION assert_recipe_publishable()
+trg_assert_trust_badge_verified | assert_trust_badge_verified | CREATE TRIGGER trg_assert_trust_badge_verified BEFORE INSERT OR UPDATE OF trust_badge ON public.recipes FOR EACH ROW EXECUTE FUNCTION assert_trust_badge_verified()
+trg_block_legacy_writes | block_legacy_writes | CREATE TRIGGER trg_block_legacy_writes BEFORE UPDATE ON public.recipes FOR EACH ROW EXECUTE FUNCTION block_legacy_writes()
+trg_sync_recipe_country_text | sync_recipe_country_text | CREATE TRIGGER trg_sync_recipe_country_text BEFORE INSERT OR UPDATE OF country_id, geo_scope ON public.recipes FOR EACH ROW EXECUTE FUNCTION sync_recipe_country_text()
+update_recipes_updated_at | update_updated_at_column | CREATE TRIGGER update_recipes_updated_at BEFORE UPDATE ON public.recipes FOR EACH ROW EXECUTE FUNCTION update_updated_at_column()
+
+## trg_recipes_sync_ingredients
+CREATE OR REPLACE FUNCTION public.trg_recipes_sync_ingredients()
+ RETURNS trigger
+ LANGUAGE plpgsql
+ SECURITY DEFINER
+ SET search_path TO 'public'
+AS $function$
+begin
+  if current_setting('app.ingredients_sync', true) = 'on' then return null; end if;
+  perform public.sync_recipe_ingredients_from_json(new.id);
+  perform public.refresh_recipe_search(new.id);
+  return null;
+end
+$function$
+
+
+## assert_recipe_publishable
+CREATE OR REPLACE FUNCTION public.assert_recipe_publishable()
+ RETURNS trigger
+ LANGUAGE plpgsql
+AS $function$
+declare
+  v_blockers text[];
+begin
+  if new.status = 'published'
+     and (tg_op = 'INSERT' or old.status is distinct from 'published') then
+    select blockers into v_blockers
+    from public.recipe_publish_readiness
+    where id = new.id;
+
+    if v_blockers is not null and array_length(v_blockers, 1) > 0 then
+      raise exception 'Recipe % cannot be published: %',
+        new.slug,
+        array_to_string(v_blockers, ', ');
+    end if;
+
+    new.published_at := coalesce(new.published_at, now());
+  end if;
+  return new;
+end;
+$function$
+
+
+## assert_trust_badge_verified
+CREATE OR REPLACE FUNCTION public.assert_trust_badge_verified()
+ RETURNS trigger
+ LANGUAGE plpgsql
+AS $function$
+begin
+  if new.trust_badge = 'verified' then
+    if not exists (
+      select 1
+      from public.recipe_verifications rv
+      where rv.recipe_id = new.id
+    ) then
+      raise exception
+        'Recipe % cannot use trust_badge verified without recipe_verifications (D4)',
+        coalesce(new.slug, new.id::text);
+    end if;
+  end if;
+
+  return new;
+end;
+$function$
+
+
+## block_legacy_writes
+CREATE OR REPLACE FUNCTION public.block_legacy_writes()
+ RETURNS trigger
+ LANGUAGE plpgsql
+ SET search_path TO 'public'
+AS $function$
+begin
+  if tg_op = 'UPDATE' and (
+    new.prep_time is distinct from old.prep_time
+    or new.cook_time is distinct from old.cook_time
+  ) then
+    raise exception 'prep_time/cook_time are deprecated; use prep_time_minutes/cook_time_minutes';
+  end if;
+  return new;
+end $function$
+
+
+## sync_recipe_country_text
+CREATE OR REPLACE FUNCTION public.sync_recipe_country_text()
+ RETURNS trigger
+ LANGUAGE plpgsql
+AS $function$
+begin
+  if new.country_id is not null then
+    select c.name, c.continent into new.country, new.continent
+    from public.countries c where c.id = new.country_id;
+  elsif new.geo_scope = 'global' then
+    new.country := 'Global';
+    new.continent := 'Global';
+  end if;
+  return new;
+end $function$
+
+
+## update_updated_at_column
+CREATE OR REPLACE FUNCTION public.update_updated_at_column()
+ RETURNS trigger
+ LANGUAGE plpgsql
+ SET search_path TO 'public'
+AS $function$
+BEGIN
+   NEW.updated_at = NOW();
+   RETURN NEW;
+END;
+$function$
+
+
+## gate
+public | match_recipes_for_ingredients | CREATE OR REPLACE FUNCTION public.match_recipes_for_ingredients(p_ingredient_ids uuid[], p_min_coverage numeric DEFAULT 0, p_limit integer DEFAULT 50)
+ RETURNS TABLE(recipe_id uuid, coverage numeric, missing_count integer)
+ LANGUAGE sql
+ STABLE
+ SET search_path TO 'public'
+AS $function$
+  with keyed as materialized (
+    select i.id, public.ingredient_match_key(i.name) as k,
+           i.slug in ('salt','water','oil','pepper','black-pepper','vegetable-oil','cooking-oil') as staple
+    from public.ingredients i
+  ),
+  owned as (
+    select distinct k from keyed where id = any (p_ingredient_ids) and k is not null
+  ),
+  required as (
+    select distinct ri.recipe_id,
+           coalesce(g.k, 'unmatched:' || ri.id::text) as k,
+           coalesce(g.staple, false) as staple
+    from public.recipe_ingredients ri
+    join public.recipes r on r.id = ri.recipe_id
+    left join keyed g on g.id = ri.ingredient_id
+    where not coalesce(ri.is_optional, false)
+      and r.status = 'published' and not coalesce(r.noindex, false)
+  ),
+  scored as (
+    select q.recipe_id,
+           count(*) as total,
+           count(*) filter (where q.staple or o.k is not null) as covered,
+           count(*) filter (where o.k is not null) as from_pantry
+    from required q
+    left join owned o on o.k = q.k
+    group by q.recipe_id
+  )
+  select s.recipe_id, round(s.covered::numeric / s.total, 4), (s.total - s.covered)::integer
+  from scored s
+  -- at least one real pantry item, so salt and water alone never suggest a recipe
+  where s.from_pantry > 0 and s.covered::numeric / s.total >= p_min_coverage
+  order by s.covered::numeric / s.total desc, s.total - s.covered, s.recipe_id
+  limit least(greatest(p_limit, 1), 500)
+$function$
+
+public | assert_recipe_publishable | CREATE OR REPLACE FUNCTION public.assert_recipe_publishable()
+ RETURNS trigger
+ LANGUAGE plpgsql
+AS $function$
+declare
+  v_blockers text[];
+begin
+  if new.status = 'published'
+     and (tg_op = 'INSERT' or old.status is distinct from 'published') then
+    select blockers into v_blockers
+    from public.recipe_publish_readiness
+    where id = new.id;
+
+    if v_blockers is not null and array_length(v_blockers, 1) > 0 then
+      raise exception 'Recipe % cannot be published: %',
+        new.slug,
+        array_to_string(v_blockers, ', ');
+    end if;
+
+    new.published_at := coalesce(new.published_at, now());
+  end if;
+  return new;
+end;
+$function$
+
+public | search_recipes | CREATE OR REPLACE FUNCTION public.search_recipes(p_query text, p_country uuid DEFAULT NULL::uuid, p_diet text[] DEFAULT NULL::text[], p_max_minutes integer DEFAULT NULL::integer, p_limit integer DEFAULT 24, p_offset integer DEFAULT 0)
+ RETURNS TABLE(recipe_id uuid, rank real, matched_via text)
+ LANGUAGE plpgsql
+ STABLE
+AS $function$
+declare
+  v_qn    text     := public.norm_text(p_query);
+  v_terms text[]   := public.expand_search_terms(p_query);
+  v_ts    tsquery;
+begin
+  select to_tsquery(
+    'simple',
+    string_agg(quote_literal(t) || ':*', ' | ')
+  )
+  into v_ts
+  from unnest(v_terms) t;
+
+  return query
+  select
+    s.recipe_id,
+    (
+      coalesce(ts_rank_cd(s.document, v_ts, 32), 0) * 1.0
+      + greatest(
+          similarity(s.name_norm,    v_qn),
+          similarity(s.aliases_norm, v_qn)
+        ) * 0.8
+    )::real as rank,
+    case
+      when s.name_norm = v_qn               then 'name_exact'
+      when v_ts is not null
+       and s.document @@ v_ts               then 'fulltext'
+      else                                       'fuzzy'
+    end as matched_via
+  from  public.recipe_search s
+  join  public.recipes r on r.id = s.recipe_id
+  where r.status = 'published'
+    and not r.noindex
+    and (
+      v_ts is null
+      or s.document    @@ v_ts
+      or s.name_norm    % v_qn
+      or s.aliases_norm % v_qn
+    )
+    and (p_country     is null or r.country_id          = p_country)
+    and (p_max_minutes is null or r.total_time_minutes <= p_max_minutes)
+    -- require ALL requested diet terms to be verified on the recipe
+    and (p_diet is null or not exists (
+      select 1
+      from   unnest(p_diet) d(slug)
+      where  not exists (
+        select 1
+        from   public.recipe_terms  rt
+        join   public.taxonomy_terms t  on t.id = rt.term_id
+        where  rt.recipe_id    = r.id
+          and  t.type          = 'diet'
+          and  t.slug          = d.slug
+          and  rt.verification in ('derived', 'verified')
+      )
+    ))
+  order by 2 desc, r.published_at desc nulls last
+  limit  least(p_limit, 100)
+  offset greatest(p_offset, 0);
+end $function$
+
+public | pantry_recipe_matches | CREATE OR REPLACE FUNCTION public.pantry_recipe_matches(p_limit integer DEFAULT 24)
+ RETURNS TABLE(recipe_id uuid, coverage numeric)
+ LANGUAGE sql
+ STABLE
+ SET search_path TO 'public'
+AS $function$
+  with pantry as (
+    select distinct public.ingredient_match_key(i.name) as k
+    from public.pantry_items p
+    join public.ingredients i on i.id = p.ingredient_id
+    where p.user_id = auth.uid()
+      and (p.expires_at is null or p.expires_at >= current_date)
+  ),
+  required as (
+    select distinct ri.recipe_id,
+           coalesce(public.ingredient_match_key(i.name), 'unmatched:' || ri.id::text) as k,
+           coalesce(i.slug in ('salt','water','oil','pepper','black-pepper','vegetable-oil','cooking-oil'), false) as staple
+    from public.recipe_ingredients ri
+    join public.recipes r on r.id = ri.recipe_id
+    left join public.ingredients i on i.id = ri.ingredient_id
+    where not ri.is_optional
+      and r.status = 'published' and not coalesce(r.noindex, false)
+  ),
+  scored as (
+    select req.recipe_id,
+           count(*) filter (where req.staple or req.k in (select k from pantry))::numeric
+             / count(*)::numeric as coverage
+    from required req
+    group by req.recipe_id
+  )
+  select s.recipe_id, s.coverage
+  from scored s
+  order by s.coverage desc, s.recipe_id
+  limit least(greatest(p_limit, 1), 500)
+$function$
+
+public | meal_plan_candidates | CREATE OR REPLACE FUNCTION public.meal_plan_candidates(p_user uuid, p_max_minutes integer DEFAULT NULL::integer)
+ RETURNS TABLE(recipe_id uuid, country_id uuid, total_time_minutes integer, course text, pantry_coverage numeric, allergen_coverage numeric)
+ LANGUAGE sql
+ STABLE
+ SET search_path TO 'public'
+AS $function$
+  with allergies as (
+    select unnest(public.user_allergen_slugs(p_user)) as slug
+  ),
+  cov as (
+    select recipe_id, coverage, allergens
+    from public.recipe_derived_flags
+  ),
+  pm as (
+    select recipe_id, coverage
+    from public.pantry_recipe_matches(500)
+  )
+  select
+    r.id,
+    r.country_id,
+    r.total_time_minutes,
+    (
+      select t.slug
+      from public.recipe_terms rt
+      join public.taxonomy_terms t on t.id = rt.term_id
+      where rt.recipe_id = r.id and t.type = 'course'
+      limit 1
+    ),
+    coalesce(pm.coverage, 0),
+    coalesce(c.coverage, 0)
+  from public.recipes r
+  left join cov c on c.recipe_id = r.id
+  left join pm on pm.recipe_id = r.id
+  where r.status = 'published'
+    and not coalesce(r.noindex, false)
+    and (p_max_minutes is null or r.total_time_minutes <= p_max_minutes)
+    and not exists (
+      select 1 from allergies a
+      where a.slug = any (coalesce(c.allergens, '{}'))
+    )
+    and (
+      not exists (select 1 from allergies)
+      or coalesce(c.coverage, 0) = 1
+    );
+$function$
+
+public | collection_recipes | CREATE OR REPLACE FUNCTION public.collection_recipes(p_slug text)
+ RETURNS TABLE(recipe_id uuid)
+ LANGUAGE plpgsql
+ STABLE
+ SET search_path TO 'public'
+AS $function$
+declare v_rule jsonb; v_id uuid;
+begin
+  select id, rule into v_id, v_rule
+  from public.collections
+  where slug = p_slug and is_active;
+
+  if v_id is null then return; end if;
+
+  return query
+  select r.id
+  from public.recipes r
+  where r.status = 'published'
+    and not coalesce(r.noindex, false)
+    and (v_rule->>'max_total_minutes' is null
+         or r.total_time_minutes <= (v_rule->>'max_total_minutes')::int)
+    and (v_rule->>'heat_level_max' is null
+         or coalesce(r.heat_level, 0) <= (v_rule->>'heat_level_max')::int)
+    and (v_rule->>'region_slug' is null or exists (
+      select 1
+      from public.country_regions cr
+      join public.regions g on g.id = cr.region_id
+      where cr.country_id = r.country_id
+        and lower(g.name) = v_rule->>'region_slug'))
+    and (v_rule->'course_slugs' is null or exists (
+      select 1 from public.recipe_terms rt
+      join public.taxonomy_terms t on t.id = rt.term_id
+      where rt.recipe_id = r.id and t.type = 'course'
+        and t.slug in (select jsonb_array_elements_text(v_rule->'course_slugs'))))
+    and (v_rule->'technique_slugs' is null or exists (
+      select 1 from public.recipe_terms rt
+      join public.taxonomy_terms t on t.id = rt.term_id
+      where rt.recipe_id = r.id and t.type = 'technique'
+        and t.slug in (select jsonb_array_elements_text(v_rule->'technique_slugs'))))
+    and (v_rule->'occasion_slugs' is null or exists (
+      select 1 from public.recipe_terms rt
+      join public.taxonomy_terms t on t.id = rt.term_id
+      where rt.recipe_id = r.id and t.type = 'occasion'
+        and t.slug in (select jsonb_array_elements_text(v_rule->'occasion_slugs'))))
+    and (v_rule->'ingredients_any' is null or exists (
+      select 1 from public.recipe_ingredients ri
+      join public.ingredients i on i.id = ri.ingredient_id
+      where ri.recipe_id = r.id
+        and i.slug in (select jsonb_array_elements_text(v_rule->'ingredients_any'))))
+    and (v_rule->'exclude_ingredients' is null or not exists (
+      select 1 from public.recipe_ingredients ri
+      join public.ingredients i on i.id = ri.ingredient_id
+      where ri.recipe_id = r.id
+        and i.slug in (select jsonb_array_elements_text(v_rule->'exclude_ingredients'))))
+  union
+  select ci.recipe_id
+  from public.collection_items ci
+  join public.recipes r on r.id = ci.recipe_id
+  where ci.collection_id = v_id and r.status = 'published';
+end $function$
+
+
+## cons
+recipes_carbon_footprint_score_check | CHECK (((carbon_footprint_score >= 1) AND (carbon_footprint_score <= 100)))
+recipes_cook_minutes_chk | CHECK (((cook_time_minutes IS NULL) OR ((cook_time_minutes >= 0) AND (cook_time_minutes <= 2880)))) NOT VALID
+recipes_country_id_fkey | FOREIGN KEY (country_id) REFERENCES countries(id)
+recipes_created_by_fkey | FOREIGN KEY (created_by) REFERENCES profiles(id)
+recipes_diet_claims_verified_by_fkey | FOREIGN KEY (diet_claims_verified_by) REFERENCES profiles(id)
+recipes_difficulty_check | CHECK ((difficulty = ANY (ARRAY['Easy'::text, 'Medium'::text, 'Hard'::text])))
+recipes_dish_id_fkey | FOREIGN KEY (dish_id) REFERENCES dishes(id) ON DELETE SET NULL
+recipes_geo_scope_check | CHECK ((geo_scope = ANY (ARRAY['country'::text, 'multi_country'::text, 'global'::text])))
+recipes_heat_level_check | CHECK (((heat_level >= 0) AND (heat_level <= 10)))
+recipes_passive_minutes_chk | CHECK (((passive_time_minutes IS NULL) OR ((passive_time_minutes >= 0) AND (passive_time_minutes <= 20160)))) NOT VALID
+recipes_pkey | PRIMARY KEY (id)
+recipes_prep_minutes_chk | CHECK (((prep_time_minutes IS NULL) OR ((prep_time_minutes >= 0) AND (prep_time_minutes <= 1440)))) NOT VALID
+recipes_region_id_fkey | FOREIGN KEY (region_id) REFERENCES regions(id) ON DELETE SET NULL
+recipes_trust_badge_check | CHECK ((trust_badge = ANY (ARRAY['community'::text, 'historic'::text, 'ai_assisted'::text, 'verified'::text])))
+recipes_umami_level_check | CHECK (((umami_level >= 1) AND (umami_level <= 10)))
+unique_recipe_slug | UNIQUE (slug)
+
+## cols
+id | uuid | NO
+name | text | NO
+country | text | NO
+ingredients | jsonb | NO
+slug | text | NO
+history_sources | jsonb | NO
+content_rights_status | USER-DEFINED | NO
+diet_claims_verified | boolean | NO
+geo_scope | text | NO
+status | USER-DEFINED | NO
+noindex | boolean | NO
+rating_count | integer | NO
+trust_badge | text | NO
+
+## fk
+recipe_steps | FOREIGN KEY (recipe_id) REFERENCES recipes(id) ON DELETE CASCADE
+favorites | FOREIGN KEY (recipe_id) REFERENCES recipes(id) ON DELETE CASCADE
+trends | FOREIGN KEY (recipe_id) REFERENCES recipes(id) ON DELETE CASCADE
+shopping_list_items | FOREIGN KEY (recipe_id) REFERENCES recipes(id)
+recipe_terms | FOREIGN KEY (recipe_id) REFERENCES recipes(id) ON DELETE CASCADE
+recipe_search | FOREIGN KEY (recipe_id) REFERENCES recipes(id) ON DELETE CASCADE
+search_log | FOREIGN KEY (clicked_recipe_id) REFERENCES recipes(id) ON DELETE SET NULL
+media_assets | FOREIGN KEY (recipe_id) REFERENCES recipes(id) ON DELETE CASCADE
+recipe_ingredients | FOREIGN KEY (recipe_id) REFERENCES recipes(id) ON DELETE CASCADE
+recipe_verifications | FOREIGN KEY (recipe_id) REFERENCES recipes(id) ON DELETE CASCADE
+planned_meals | FOREIGN KEY (recipe_id) REFERENCES recipes(id) ON DELETE CASCADE
+recipe_reviews | FOREIGN KEY (recipe_id) REFERENCES recipes(id) ON DELETE CASCADE
+user_recipe_interactions | FOREIGN KEY (recipe_id) REFERENCES recipes(id) ON DELETE CASCADE
+personalized_recommendations | FOREIGN KEY (recipe_id) REFERENCES recipes(id) ON DELETE CASCADE
+recipe_similarity_scores | FOREIGN KEY (recipe_a_id) REFERENCES recipes(id) ON DELETE CASCADE
+recipe_similarity_scores | FOREIGN KEY (recipe_b_id) REFERENCES recipes(id) ON DELETE CASCADE
+cultural_stories | FOREIGN KEY (recipe_id) REFERENCES recipes(id) ON DELETE CASCADE
+recipe_translations | FOREIGN KEY (recipe_id) REFERENCES recipes(id) ON DELETE CASCADE
+pronunciation_guides | FOREIGN KEY (recipe_id) REFERENCES recipes(id) ON DELETE CASCADE
+uploads | FOREIGN KEY (published_recipe_id) REFERENCES recipes(id) ON DELETE SET NULL
+recipe_media | FOREIGN KEY (recipe_id) REFERENCES recipes(id) ON DELETE CASCADE
+recipe_ingredient_parse_queue | FOREIGN KEY (recipe_id) REFERENCES recipes(id) ON DELETE CASCADE
+import_rows | FOREIGN KEY (matched_recipe_id) REFERENCES recipes(id)
+collection_items | FOREIGN KEY (recipe_id) REFERENCES recipes(id) ON DELETE CASCADE
+
+## views
+public | taxonomy_unmatched
+public | discover_africa
+public | needs_country_review
+public | external_image_audit
+public | recipe_publish_readiness
+public | recipe_time_conflicts
+public | recipes_without_dish
+public | data_quality_scorecard
+
+## tabs with recipe_id
+public | favorites
+public | trends
+public | shopping_list_items
+public | media_assets
+public | recipe_ingredients
+public | planned_meals
+public | recipe_reviews
+public | user_recipe_interactions
+public | personalized_recommendations
+public | cultural_stories
+public | recipe_translations
+public | pronunciation_guides
+public | recipe_ingredient_parse_queue
+public | _t16_favorites_dedupe_backup
+public | _t16_recipe_reviews_dedupe_backup
+public | _t16_recipe_reviews_orphan_backup
+public | _t16_planned_meals_dedupe_backup
+public | recipe_steps
+public | recipe_terms
+public | recipe_search
+public | recipe_verifications
+public | recipe_media
+public | collection_items
+
+## count favorites
+
+
+## count trends
+
+
+## count shopping_list_items
+
+
+## count media_assets
+cacharamba-sao-tome-and-principe | 1
+gravana-rum-sao-tome-and-principe | 1
+kanyanga-democratic-republic-of-the-congo | 1
+ngbako-central-african-republic | 1
+odontol-cameroon | 1
+ponche-sao-tome-and-principe | 1
+
+## count recipe_ingredients
+kachasu-malawi | 5
+kanyanga-democratic-republic-of-the-congo | 6
+grogue-cape-verde | 5
+ngbako-central-african-republic | 6
+gravana-rum-sao-tome-and-principe | 4
+ponche-sao-tome-and-principe | 4
+lotoko-drc | 4
+waragi-uganda | 5
+cacharamba-sao-tome-and-principe | 4
+odontol-cameroon | 5
+
+## count planned_meals
+
+
+## count recipe_reviews
+
+
+## count user_recipe_interactions
+
+
+## count personalized_recommendations
+
+
+## count cultural_stories
+
+
+## count recipe_translations
+
+
+## count pronunciation_guides
+
+
+## count recipe_ingredient_parse_queue
+kachasu-malawi | 2
+kanyanga-democratic-republic-of-the-congo | 1
+grogue-cape-verde | 1
+ngbako-central-african-republic | 1
+gravana-rum-sao-tome-and-principe | 1
+ponche-sao-tome-and-principe | 2
+waragi-uganda | 1
+cacharamba-sao-tome-and-principe | 1
+odontol-cameroon | 1
+
+## count _t16_favorites_dedupe_backup
+
+
+## count _t16_recipe_reviews_dedupe_backup
+
+
+## count _t16_recipe_reviews_orphan_backup
+
+
+## count _t16_planned_meals_dedupe_backup
+
+
+## count recipe_steps
+kachasu-malawi | 5
+kanyanga-democratic-republic-of-the-congo | 5
+ngbako-central-african-republic | 5
+grogue-cape-verde | 5
+gravana-rum-sao-tome-and-principe | 5
+ponche-sao-tome-and-principe | 5
+waragi-uganda | 8
+cacharamba-sao-tome-and-principe | 5
+odontol-cameroon | 5
+
+## count recipe_terms
+kanyanga-democratic-republic-of-the-congo | 1
+ngbako-central-african-republic | 1
+gravana-rum-sao-tome-and-principe | 1
+ponche-sao-tome-and-principe | 1
+waragi-uganda | 2
+cacharamba-sao-tome-and-principe | 1
+odontol-cameroon | 1
+kachasu-malawi | 1
+
+## count recipe_search
+kachasu-malawi | 1
+kanyanga-democratic-republic-of-the-congo | 1
+grogue-cape-verde | 1
+ngbako-central-african-republic | 1
+gravana-rum-sao-tome-and-principe | 1
+ponche-sao-tome-and-principe | 1
+lotoko-drc | 1
+waragi-uganda | 1
+cacharamba-sao-tome-and-principe | 1
+odontol-cameroon | 1
+
+## count recipe_verifications
+
+
+## count recipe_media
+
+
+## count collection_items
+
+
+## dishes
+{"id":"3fb46dcb-9c51-4201-b4c5-03170be3fc55","name":"Kachasu","slug":"kachasu-malawi","region":"Southern Africa","country":"Malawi","noindex":false,"summary":"Strong home-distilled maize spirit.","continent":"Africa","country_id":"3ba15839-af54-4588-aaa5-415d91abc0af","created_at":"2026-06-06T14:42:25.002745+00:00","updated_at":"2026-08-04T14:33:04.171+00:00","content_quality":"reviewed","cultural_sources":[{"url":"https://en.wikipedia.org/wiki/Malawian_cuisine","title":"Malawian cuisine","publisher":"Wikipedia"}],"phonetic_spelling":"kah-CHA-soo","original_name_native":"Kachasu","cultural_significance":"Kachasu holds a complex and often contradictory place in Malawian culture. While it is a significant source of informal income for many producers and traders, and a common recreational drink, it is also associated with social problems, including health issues due to unregulated production and potential for abuse. It is frequently consumed at social gatherings, informal celebrations, and sometimes during traditional ceremonies, particularly in rural settings where commercially produced alcohol may be scarce or expensive. The brewing and distillation are often carried out by women, providing a means of financial independence, though the sale and consumption are open to all. Its presence underscores the challenges and resourcefulness found within informal economies.","audio_pronunciation_url":null,"primary_tribe_ethnicity":"Chewa"}
+{"id":"1b7597be-6a9b-4d08-9630-42265cc2a47c","name":"Cacharamba","slug":"cacharamba-sao-tome-and-principe","region":"Central Africa","country":"Sao Tome and Principe","noindex":false,"summary":"Distilled sugarcane spirit.","continent":"Africa","country_id":"eb9a50bb-b771-434c-a5e7-7de7ab242e12","created_at":"2026-12-10T20:21:15.86101+00:00","updated_at":"2026-12-10T20:21:15.86101+00:00","content_quality":"draft","cultural_sources":[{"url":"https://www.saotomeexpert.pt/en/sao-tome-and-principe-factsheet-culture-heritage/","type":"secondary_web","used_for":"research database v1.0 baseline"},{"url":"LadhaQuest_Sahel_Central_Africa_Database.xlsx","type":"internal_research_db","used_for":"catalogue skeleton + gap fill 2026-12-10"}],"phonetic_spelling":null,"original_name_native":"Cacharamba","cultural_significance":"Cacharamba is São Tomé’s sugarcane distillate, related to rum/aguardente traditions.","audio_pronunciation_url":null,"primary_tribe_ethnicity":null}
+{"id":"a03f330e-7f54-458e-a366-5b81024ecd89","name":"Ponche","slug":"ponche-sao-tome-and-principe","region":"Central Africa","country":"Sao Tome and Principe","noindex":false,"summary":"Honey and aguardente punch.","continent":"Africa","country_id":"eb9a50bb-b771-434c-a5e7-7de7ab242e12","created_at":"2026-12-10T20:21:16.588351+00:00","updated_at":"2026-12-10T20:21:16.588351+00:00","content_quality":"draft","cultural_sources":[{"url":"https://www.saotomeexpert.pt/en/sao-tome-and-principe-factsheet-culture-heritage/","type":"secondary_web","used_for":"research database v1.0 baseline"},{"url":"LadhaQuest_Sahel_Central_Africa_Database.xlsx","type":"internal_research_db","used_for":"catalogue skeleton + gap fill 2026-12-10"}],"phonetic_spelling":null,"original_name_native":"Ponche","cultural_significance":"Ponche mixes honey and aguardente into a sweet local punch/liqueur of São Tomé.","audio_pronunciation_url":null,"primary_tribe_ethnicity":null}
+{"id":"f2a98101-1f55-470b-8b90-2a2b80f679ed","name":"Ngbako","slug":"ngbako-central-african-republic","region":"Central Africa","country":"Central African Republic","noindex":false,"summary":"Spirit distilled from cassava and maize flour.","continent":"Africa","country_id":"989c398d-aba5-4c21-b942-6d1e90813c67","created_at":"2026-12-10T20:21:11.053204+00:00","updated_at":"2026-12-10T20:21:11.053204+00:00","content_quality":"draft","cultural_sources":[{"url":"https://bakukitchen.com/category/countries/c-central-african-republic/","type":"secondary_web","used_for":"research database v1.0 baseline"},{"url":"LadhaQuest_Sahel_Central_Africa_Database.xlsx","type":"internal_research_db","used_for":"catalogue skeleton + gap fill 2026-12-10"}],"phonetic_spelling":null,"original_name_native":"Ngbako","cultural_significance":"Ngbako is a spirit distilled from cassava and maize in CAR—strong adult drink.","audio_pronunciation_url":null,"primary_tribe_ethnicity":null}
+{"id":"5bde39b8-4f11-448e-9c28-b458f4d6e839","name":"Grogue","slug":"grogue-cape-verde","region":"West Africa","country":"Cape Verde","noindex":false,"summary":"Cape Verdean sugar cane eau-de-vie — the national spirit, sipped neat or in ponche.","continent":"Africa","country_id":"3d09cc52-2676-40c1-8eb4-8e074fbc34f9","created_at":"2026-06-05T18:57:13.648161+00:00","updated_at":"2026-06-05T18:57:13.648161+00:00","content_quality":"draft","cultural_sources":[],"phonetic_spelling":null,"original_name_native":"Grogue","cultural_significance":"Grogue is Cape Verde's nationally protected spirit and cultural symbol. Sugarcane cultivation was introduced to the islands by the Portuguese in the 15th century, and African enslaved workers developed the distillation tradition. Each island produces its own distinct grogue — Santo Antão's is considered the finest. Grogue distillation on the islands remained a cottage industry for centuries and is deeply tied to Cape Verdean cultural identity and music (morna).","audio_pronunciation_url":null,"primary_tribe_ethnicity":null}
+{"id":"7e5b3951-2e83-4dca-9d19-6c2850d5867a","name":"Gravana Rum","slug":"gravana-rum-sao-tome-and-principe","region":"Central Africa","country":"Sao Tome and Principe","noindex":false,"summary":"Sugarcane rum from the dry season.","continent":"Africa","country_id":"eb9a50bb-b771-434c-a5e7-7de7ab242e12","created_at":"2026-12-10T20:21:16.298275+00:00","updated_at":"2026-12-10T20:21:16.298275+00:00","content_quality":"draft","cultural_sources":[{"url":"https://www.saotomeexpert.pt/en/sao-tome-and-principe-factsheet-culture-heritage/","type":"secondary_web","used_for":"research database v1.0 baseline"},{"url":"LadhaQuest_Sahel_Central_Africa_Database.xlsx","type":"internal_research_db","used_for":"catalogue skeleton + gap fill 2026-12-10"}],"phonetic_spelling":null,"original_name_native":"Gravana","cultural_significance":"Gravana rum is sugarcane spirit associated with the dry (gravana) season on São Tomé.","audio_pronunciation_url":null,"primary_tribe_ethnicity":null}
+{"id":"83ff2739-13fc-4c3f-b24d-33a82e306901","name":"Odontol","slug":"odontol-cameroon","region":"Central Africa","country":"Cameroon","noindex":false,"summary":"Distilled spirit from the eastern forest region.","continent":"Africa","country_id":"580d27a2-8f82-46dc-89e4-8fc0f7c17b2f","created_at":"2026-12-10T20:21:08.579492+00:00","updated_at":"2026-12-10T20:21:08.579492+00:00","content_quality":"draft","cultural_sources":[{"url":"https://camerattitude.com/en/cameroonian-food/","type":"secondary_web","used_for":"research database v1.0 baseline"},{"url":"LadhaQuest_Sahel_Central_Africa_Database.xlsx","type":"internal_research_db","used_for":"catalogue skeleton + gap fill 2026-12-10"}],"phonetic_spelling":null,"original_name_native":"Odontol","cultural_significance":"Odontol is a distilled spirit associated with Cameroon’s eastern forest region—adult beverage.","audio_pronunciation_url":null,"primary_tribe_ethnicity":null}
+{"id":"7fb56ad5-cae9-44b3-86d9-10400a237fa2","name":"Kanyanga","slug":"kanyanga-democratic-republic-of-the-congo","region":"Central Africa","country":"Democratic Republic of the Congo","noindex":false,"summary":"Distilled sugarcane or grain spirit.","continent":"Africa","country_id":"e014715a-2498-4f41-8892-b8b2a7760ef9","created_at":"2026-12-10T20:21:15.203467+00:00","updated_at":"2026-12-10T20:21:15.203467+00:00","content_quality":"draft","cultural_sources":[{"url":"https://thelarderjournal.com/e/congolese-cuisine-dr-congo.html","type":"secondary_web","used_for":"research database v1.0 baseline"},{"url":"LadhaQuest_Sahel_Central_Africa_Database.xlsx","type":"internal_research_db","used_for":"catalogue skeleton + gap fill 2026-12-10"}],"phonetic_spelling":null,"original_name_native":"Kanyanga","cultural_significance":"Kanyanga is a distilled sugarcane or grain spirit of the DRC—strong illicit or artisanal alcohol.","audio_pronunciation_url":null,"primary_tribe_ethnicity":null}

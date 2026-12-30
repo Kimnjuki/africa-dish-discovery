@@ -1,0 +1,52 @@
+[
+  {
+    "slug": "nsima-malawi",
+    "previous": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=800&q=80&auto=format&fit=crop",
+    "source": "File:Nsima.JPG",
+    "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/nsima-malawi.jpg",
+    "http": 200,
+    "type": "image/jpeg",
+    "bytes": 226007,
+    "db": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/nsima-malawi.jpg"
+  },
+  {
+    "slug": "nsima-ndiwo-malawi",
+    "previous": "https://upload.wikimedia.org/wikipedia/commons/8/84/Nsima_being_cooked.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "File:Nsima Relishes.JPG",
+    "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/nsima-ndiwo-malawi.jpg",
+    "http": 200,
+    "type": "image/jpeg",
+    "bytes": 140453,
+    "db": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/nsima-ndiwo-malawi.jpg"
+  },
+  {
+    "slug": "nshima-zambia",
+    "previous": "https://images.unsplash.com/photo-1536304929831-ee1ca9d44906?w=800&q=80&auto=format&fit=crop",
+    "source": "File:Cooked Nsima.JPG",
+    "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/nshima-zambia.jpg",
+    "http": 200,
+    "type": "image/jpeg",
+    "bytes": 83391,
+    "db": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/nshima-zambia.jpg"
+  },
+  {
+    "slug": "thobwa-malawi",
+    "previous": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Nsima_-_on_a_plate_-_Malawi_-_Jan_2018_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "source": "File:Making thobwa, Malawi.JPG",
+    "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/thobwa-malawi.jpg",
+    "http": 200,
+    "type": "image/jpeg",
+    "bytes": 817240,
+    "db": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/thobwa-malawi.jpg"
+  },
+  {
+    "slug": "samp-and-beans-zambia",
+    "previous": "https://images.unsplash.com/photo-1606787366850-de6330128bfc?w=800&q=80&auto=format",
+    "source": "File:Umngqusho.jpg",
+    "url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/samp-and-beans-zambia.jpg",
+    "http": 200,
+    "type": "image/jpeg",
+    "bytes": 275832,
+    "db": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/samp-and-beans-zambia.jpg"
+  }
+]

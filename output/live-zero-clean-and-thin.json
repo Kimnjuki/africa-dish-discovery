@@ -1,0 +1,1050 @@
+{
+  "remaining": [
+    {
+      "slug": "ifisashi-peanut-greens-zambia",
+      "name": "Ifisashi (Peanut Greens)",
+      "country": "Zambia",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/19/1_Ceremonies_of_Zambia_05.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "summary": "Creamy, vegan main."
+    },
+    {
+      "slug": "achu-soup-cameroon",
+      "name": "Achu Soup",
+      "country": "Cameroon",
+      "image": "https://images.unsplash.com/photo-1515516969-d4008cc6241a?w=800&q=80&auto=format&fit=crop",
+      "summary": "Yellow pounded cocoyam served with a spiced palm-oil-based soup."
+    },
+    {
+      "slug": "matooke-groundnut-sauce-uganda",
+      "name": "Matooke with Groundnut Sauce",
+      "country": "Uganda",
+      "image": "https://images.unsplash.com/photo-1493770348161-369560ae357d?w=800&q=80&auto=format",
+      "summary": "Green bananas served under a rich, nutty peanut sauce."
+    },
+    {
+      "slug": "isombe-rwanda-drc",
+      "name": "Isombe",
+      "country": "Rwanda",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Mbere_yuko_mu_Rwanda_haza_imashini_zisya_ibiribwa_bikomoka_kubuhinzi%2C_hifashishwaga_igikoresho_gakondo_kitwa_isekuru.jpg/1280px-Mbere_yuko_mu_Rwanda_haza_imashini_zisya_ibiribwa_bikomoka_kubuhinzi%2C_hifashishwaga_igikoresho_gakondo_kitwa_isekuru.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "summary": "Rwandan cassava leaves pounded and slow-cooked with generous groundnut (peanut) butter, which gives the dish its signature creamy consistency; palm oil is used only sparingly."
+    },
+    {
+      "slug": "fish-curry-east-africa",
+      "name": "Fish Curry",
+      "country": "Tanzania",
+      "image": "https://images.unsplash.com/photo-1563245372-f21724e3856d?w=800&q=80&auto=format&fit=crop",
+      "summary": "Indian Ocean-influenced fish curry with coconut, tamarind, and Swahili spices."
+    },
+    {
+      "slug": "laoka-madagascar",
+      "name": "Laoka",
+      "country": "Madagascar",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Sakafo_Malagasy_Vary_sy_Laoka.jpg",
+      "summary": "Malagasy Rice Accompaniment. In Madagascar, rice is the primary meal, and Laoka refers to any accompaniment that makes the rice palatable, reflecting the island's diverse agricultural zones."
+    },
+    {
+      "slug": "maharage-ya-nazi-tanzania",
+      "name": "Maharage ya Nazi",
+      "country": "Tanzania",
+      "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=800&q=80&auto=format&fit=crop",
+      "summary": "Beans cooked in coconut milk and aromatics."
+    },
+    {
+      "slug": "malewa-uganda",
+      "name": "Malewa",
+      "country": "Uganda",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Malewa_1.JPG",
+      "summary": "Ugandan Smoked Bamboo Shoots. This is a specialized tribal delicacy belonging to communities on the slopes of Mt. Elgon in East Africa. It reflects a deep indigenous connection to the high-altitude forest ecosystems."
+    },
+    {
+      "slug": "muriwo-unedovi-zimbabwe",
+      "name": "Muriwo unedovi",
+      "country": "Zimbabwe",
+      "image": "https://images.unsplash.com/photo-1553621042-f6e147245754?w=800&q=80&auto=format&fit=crop",
+      "summary": "Leafy greens (black jack or rape) cooked with peanut butter."
+    },
+    {
+      "slug": "kaimati-mahamri-breakfast-kenya-tanzania",
+      "name": "Kaimati/Mahamri Breakfast",
+      "country": "Kenya",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Ugali%2C_the_staple_food_in_East_Africa.jpg/1280px-Ugali%2C_the_staple_food_in_East_Africa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "summary": "Sweet spiced coastal staples."
+    },
+    {
+      "slug": "pepesup-equatorial-guinea",
+      "name": "Pepesup",
+      "country": "Equatorial Guinea",
+      "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=800&q=80&auto=format",
+      "summary": "Spiced pepper soup with fish or meat — a bold, fiery Equatoguinean classic."
+    },
+    {
+      "slug": "koki-cameroon",
+      "name": "Koki",
+      "country": "Cameroon",
+      "image": "https://images.unsplash.com/photo-1569562211093-4ed0d0758f12?w=800&q=80&auto=format&fit=crop",
+      "summary": "Black-eyed pea pudding cooked in banana leaves with palm oil and spices."
+    },
+    {
+      "slug": "chere-gambia",
+      "name": "Chere",
+      "country": "Gambia",
+      "image": "https://www.internationalcuisine.com/wp-content/uploads/2015/08/Chakery-684x1024.jpg",
+      "summary": "Millet couscous with sour milk."
+    },
+    {
+      "slug": "xima-mozambique-staple",
+      "name": "Xima",
+      "country": "Mozambique",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Peixe_Vermelha_com_Xima.jpg/1280px-Peixe_Vermelha_com_Xima.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "summary": "Mozambique's maize porridge staple — the foundation of every Mozambican meal."
+    },
+    {
+      "slug": "masa-waina-nigeria-north",
+      "name": "Masa (Waina)",
+      "country": "Nigeria",
+      "image": "https://live.staticflickr.com/65535/52775875085_2a48884b00_b.jpg",
+      "summary": "Spongy rice pancakes."
+    },
+    {
+      "slug": "cassava-leaf-stew-central-africa",
+      "name": "Cassava Leaf Stew",
+      "country": "Republic of the Congo",
+      "image": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/cassava-leaf-stew-central-africa.jpg",
+      "summary": "Pounded cassava leaves cooked with palm oil and protein — a Central African essential."
+    },
+    {
+      "slug": "ndiwo-ya-khwanya-malawi",
+      "name": "Ndiwo ya Khwanya",
+      "country": "Malawi",
+      "image": "https://images.unsplash.com/photo-1625398407796-82650a8c135f?w=800&q=80&auto=format&fit=crop",
+      "summary": "Pumpkin leaves cooked as a relish with tomatoes and onions."
+    },
+    {
+      "slug": "obushera-uganda",
+      "name": "Obushera",
+      "country": "Uganda",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9a/A_young_mukiga_lady_designed_in_the_traditional_attire_with_locally_made_woden_cup_with_Bushera.jpg",
+      "summary": "Ugandan Fermented Cereal Drink. A ubiquitous traditional beverage in Uganda, consumed daily for energy and as a symbol of hospitality."
+    },
+    {
+      "slug": "saka-saka-ya-congo",
+      "name": "Saka-Saka ya Congo",
+      "country": "Republic of the Congo",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpgqwH0CF0O48D5kp48lbgKKsyvSpS4_tDEDubmj7txPkLQ9lSFZEIu4g&s=10",
+      "summary": "Republic of Congo's version of cassava leaf stew with palm oil and dried shrimp."
+    },
+    {
+      "slug": "matapa-mozambique",
+      "name": "Matapa",
+      "country": "Mozambique",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Paparis_em_Lisboa.JPG/1280px-Paparis_em_Lisboa.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "summary": "Creamy coastal greens."
+    },
+    {
+      "slug": "zrig-bidhan-mauritania",
+      "name": "Zrig Bidhan",
+      "country": "Mauritania",
+      "image": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/zrig-bidhan-mauritania.jpg",
+      "summary": "Sweetened camel milk."
+    },
+    {
+      "slug": "bitterleaf-soup-cameroon",
+      "name": "Bitterleaf Soup",
+      "country": "Cameroon",
+      "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=800&q=80&auto=format&fit=crop",
+      "summary": "Bitterleaf and cocoyam soup with meat, crayfish, and palm oil."
+    },
+    {
+      "slug": "chimodho-zimbabwe",
+      "name": "Chimodho",
+      "country": "Zimbabwe",
+      "image": "https://images.unsplash.com/photo-1506368249639-73a05d6f6488?w=800&q=80&auto=format",
+      "summary": "Traditional Zimbabwean cornbread baked over coals or in an oven."
+    },
+    {
+      "slug": "spinach-stew-car",
+      "name": "Spinach Stew",
+      "country": "Central African Republic",
+      "image": "https://images.unsplash.com/photo-1572453800999-e8d2d1589b7c?w=800&q=80&auto=format&fit=crop",
+      "summary": "Wild or cultivated leafy greens cooked with palm oil and dried fish."
+    },
+    {
+      "slug": "banku-gh",
+      "name": "Banku (Fermented Corn & Cassava)",
+      "country": "Ghana",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Preparation_of_Banku.jpg",
+      "summary": "Sour, steamed dough from fermented corn and cassava."
+    },
+    {
+      "slug": "chambo-ya-kuuka-malawi",
+      "name": "Chambo ya Kuuka",
+      "country": "Malawi",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Jill_Biden_visits_Malawi%2C_July_2016_07.jpg/1280px-Jill_Biden_visits_Malawi%2C_July_2016_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "summary": "Lake Malawi favorite."
+    },
+    {
+      "slug": "dholl-puri-cari-gros-pois-mauritius",
+      "name": "Dholl Puri with Cari Gros Pois",
+      "country": "Mauritius",
+      "image": "https://recette-ile-maurice.com/wp-content/uploads/2025/06/dholl-puri-cari-gros-pois-ile-maurice.webp",
+      "summary": "Beloved street wrap."
+    },
+    {
+      "slug": "dovi-zimbabwe",
+      "name": "Dovi",
+      "country": "Zimbabwe",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Peanut_butter_glass_2.jpg/1280px-Peanut_butter_glass_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "summary": "Peanut butter stew with chicken or vegetables — Zimbabwe's beloved comfort dish."
+    },
+    {
+      "slug": "eru-afang-soup-nigeria-cameroon",
+      "name": "Eru (Afang) Soup",
+      "country": "Nigeria",
+      "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=1200&q=85&fm=jpg",
+      "summary": "Leaf-forward, hearty."
+    },
+    {
+      "slug": "firfir-chechebsa-ethiopia-eritrea",
+      "name": "Firfir (Chechebsa)",
+      "country": "Ethiopia",
+      "image": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/firfir-chechebsa-ethiopia-eritrea.jpg",
+      "summary": "Spicy, quick breakfast."
+    },
+    {
+      "slug": "luwombo-steamed-uganda",
+      "name": "Luwombo (Steamed in Banana Leaves)",
+      "country": "Uganda",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Luwombo_lwa_nyama.jpg/1280px-Luwombo_lwa_nyama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "summary": "Royal Buganda technique."
+    },
+    {
+      "slug": "ladob-sweet-seychelles",
+      "name": "Ladob (Sweet)",
+      "country": "Seychelles",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/49/Stamp_of_Seychelles_-_Zil_Eloigne_Sesel_-_1989_-_Colnect_633785_-_Daube.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "summary": "Island comfort pudding."
+    },
+    {
+      "slug": "mahshi-cromb-egypt",
+      "name": "Mahshi Cromb",
+      "country": "Egypt",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/13/%D9%85%D8%AD%D8%B4%D9%8A_%D9%83%D8%B1%D9%86%D8%A8.jpg",
+      "summary": "Egyptian Stuffed Cabbage. A cornerstone of Egyptian home cooking, traditionally prepared for large family gatherings."
+    },
+    {
+      "slug": "millet-porridge-horn-africa",
+      "name": "Millet Porridge",
+      "country": "Ethiopia",
+      "image": "https://images.unsplash.com/photo-1628840042765-356cda07504e?w=800&q=80&auto=format&fit=crop",
+      "summary": "Thick millet or teff porridge eaten plain or with spiced butter — ancient Horn staple."
+    },
+    {
+      "slug": "miyan-kuka-nigeria",
+      "name": "Miyan Kuka",
+      "country": "Nigeria",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6s0Tc7vkepMxg2or0MD6JxRrtIDJK3zOHpfChIUuL90up0KQloOBBikCu&s=10",
+      "summary": "Northern Nigerian Baobab Soup. An earthy, signature soup of Northern Nigeria, traditionally served with tuwo staples."
+    },
+    {
+      "slug": "moimoi-pap-ng",
+      "name": "Moimoi Slices with Pap",
+      "country": "Nigeria",
+      "image": "https://live.staticflickr.com/65535/52774927892_c89dd682e2_b.jpg",
+      "summary": "Sliced moin moin served with fermented corn pap."
+    },
+    {
+      "slug": "mopane-worms-zimbabwe",
+      "name": "Mopane Worms",
+      "country": "Zimbabwe",
+      "image": "https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=800&q=80&auto=format&fit=crop",
+      "summary": "Sun-dried or fried mopane caterpillars eaten as a high-protein snack or relish."
+    },
+    {
+      "slug": "ofe-oha-nigeria",
+      "name": "Ofe Oha",
+      "country": "Nigeria",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxGgEa6LGBQV6SpIWClPABSfqkvQ72tACzE7eSIAiJwQ&s=10",
+      "summary": "Nigeria. A prized aromatic soup from Southeastern Nigeria, it utilizes oha leaves and is traditionally thickened with cocoyam paste."
+    },
+    {
+      "slug": "pweza-wa-nazi-tanzania",
+      "name": "Pweza wa Nazi",
+      "country": "Tanzania",
+      "image": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/pweza-wa-nazi-tanzania-auth-v1.jpg",
+      "summary": "Tanzanian Octopus in Coconut. A heritage dish from Zanzibar and coastal Tanzania, highlighting the region's abundant seafood and coconut resources."
+    },
+    {
+      "slug": "rfalfouza-morocco",
+      "name": "Rfalfouza",
+      "country": "Morocco",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjqvvSTHYDTGgnK6qNYXLxf-8h5e1sgF1VA5lejojey2Pbr-zx94BNUfQs&s=10",
+      "summary": "Moroccan Almond-Orange Cake. A moist and aromatic tea cake from Morocco, Rfalfouza utilizes semolina and ground almonds instead of traditional wheat flour. It is prized for its balance of citrus brightness and nutty richness."
+    },
+    {
+      "slug": "smoked-fish-saka-saka-congo",
+      "name": "Smoked Fish with Saka-Saka",
+      "country": "Republic of the Congo",
+      "image": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/smoked-fish-saka-saka-congo.jpg",
+      "summary": "Cassava leaf stew cooked with smoked river fish — a Congo River classic."
+    },
+    {
+      "slug": "thiakry-degue-senegal",
+      "name": "Thiakry (Degue)",
+      "country": "Senegal",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Thiakry_%C3%A0_base_de_papaye_06.jpg/1280px-Thiakry_%C3%A0_base_de_papaye_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "summary": "Creamy millet dessert/breakfast."
+    },
+    {
+      "slug": "t-burkina-faso",
+      "name": "Tô",
+      "country": "Burkina Faso",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe5OSZITRhXmBHHvo3dFk90llQypuVE6VdRBkdHKwEzYoeIo_sdydlFUQ&s=10",
+      "summary": "Thick millet or sorghum porridge — the Burkinabé staple eaten with okra sauce or baobab leaf broth."
+    },
+    {
+      "slug": "tibs-ethiopia",
+      "name": "Tibs",
+      "country": "Ethiopia",
+      "image": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/tibs-ethiopia.jpg",
+      "summary": "Sautéed meat with onions, jalapeños, rosemary, and aromatics."
+    },
+    {
+      "slug": "urojo-zanzibar-mix-tanzania",
+      "name": "Urojo (Zanzibar Mix)",
+      "country": "Tanzania",
+      "image": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/urojo-zanzibar-mix-tanzania-auth-v1.jpg",
+      "summary": "Playful textures, famous in Stone Town."
+    },
+    {
+      "slug": "vetkoek-mince-south-africa",
+      "name": "Vetkoek with Mince",
+      "country": "South Africa",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/A_fat_cook_%28Vetkoek%29.jpeg/1280px-A_fat_cook_%28Vetkoek%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "summary": "Crisp outside, fluffy inside."
+    },
+    {
+      "slug": "wali-na-maharage-ya-nazi",
+      "name": "Wali na Maharage ya Nazi",
+      "country": "Tanzania",
+      "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=800&q=80&auto=format&fit=crop",
+      "summary": "Rice and beans cooked in coconut milk — a cross-border coastal staple."
+    }
+  ],
+  "clean": [
+    {
+      "slug": "matooke-groundnut-sauce-uganda",
+      "name": "Matooke with Groundnut Sauce",
+      "country": "Uganda",
+      "summary": "Green bananas served under a rich, nutty peanut sauce.",
+      "image": "https://images.unsplash.com/photo-1493770348161-369560ae357d?w=800&q=80&auto=format"
+    },
+    {
+      "slug": "fish-curry-east-africa",
+      "name": "Fish Curry",
+      "country": "Tanzania",
+      "summary": "Indian Ocean-influenced fish curry with coconut, tamarind, and Swahili spices.",
+      "image": "https://images.unsplash.com/photo-1563245372-f21724e3856d?w=800&q=80&auto=format&fit=crop"
+    },
+    {
+      "slug": "laoka-madagascar",
+      "name": "Laoka",
+      "country": "Madagascar",
+      "summary": "Malagasy Rice Accompaniment. In Madagascar, rice is the primary meal, and Laoka refers to any accompaniment that makes the rice palatable, reflecting the island's diverse agricultu",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Sakafo_Malagasy_Vary_sy_Laoka.jpg"
+    },
+    {
+      "slug": "muriwo-unedovi-zimbabwe",
+      "name": "Muriwo unedovi",
+      "country": "Zimbabwe",
+      "summary": "Leafy greens (black jack or rape) cooked with peanut butter.",
+      "image": "https://images.unsplash.com/photo-1553621042-f6e147245754?w=800&q=80&auto=format&fit=crop"
+    },
+    {
+      "slug": "pepesup-equatorial-guinea",
+      "name": "Pepesup",
+      "country": "Equatorial Guinea",
+      "summary": "Spiced pepper soup with fish or meat — a bold, fiery Equatoguinean classic.",
+      "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=800&q=80&auto=format"
+    },
+    {
+      "slug": "koki-cameroon",
+      "name": "Koki",
+      "country": "Cameroon",
+      "summary": "Black-eyed pea pudding cooked in banana leaves with palm oil and spices.",
+      "image": "https://images.unsplash.com/photo-1569562211093-4ed0d0758f12?w=800&q=80&auto=format&fit=crop"
+    },
+    {
+      "slug": "chere-gambia",
+      "name": "Chere",
+      "country": "Gambia",
+      "summary": "Millet couscous with sour milk.",
+      "image": "https://www.internationalcuisine.com/wp-content/uploads/2015/08/Chakery-684x1024.jpg"
+    },
+    {
+      "slug": "masa-waina-nigeria-north",
+      "name": "Masa (Waina)",
+      "country": "Nigeria",
+      "summary": "Spongy rice pancakes.",
+      "image": "https://live.staticflickr.com/65535/52775875085_2a48884b00_b.jpg"
+    },
+    {
+      "slug": "cassava-leaf-stew-central-africa",
+      "name": "Cassava Leaf Stew",
+      "country": "Republic of the Congo",
+      "summary": "Pounded cassava leaves cooked with palm oil and protein — a Central African essential.",
+      "image": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/cassava-leaf-stew-central-africa.jpg"
+    },
+    {
+      "slug": "ndiwo-ya-khwanya-malawi",
+      "name": "Ndiwo ya Khwanya",
+      "country": "Malawi",
+      "summary": "Pumpkin leaves cooked as a relish with tomatoes and onions.",
+      "image": "https://images.unsplash.com/photo-1625398407796-82650a8c135f?w=800&q=80&auto=format&fit=crop"
+    },
+    {
+      "slug": "matapa-mozambique",
+      "name": "Matapa",
+      "country": "Mozambique",
+      "summary": "Creamy coastal greens.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Paparis_em_Lisboa.JPG/1280px-Paparis_em_Lisboa.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "zrig-bidhan-mauritania",
+      "name": "Zrig Bidhan",
+      "country": "Mauritania",
+      "summary": "Sweetened camel milk.",
+      "image": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/zrig-bidhan-mauritania.jpg"
+    },
+    {
+      "slug": "bitterleaf-soup-cameroon",
+      "name": "Bitterleaf Soup",
+      "country": "Cameroon",
+      "summary": "Bitterleaf and cocoyam soup with meat, crayfish, and palm oil.",
+      "image": "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=800&q=80&auto=format&fit=crop"
+    },
+    {
+      "slug": "chimodho-zimbabwe",
+      "name": "Chimodho",
+      "country": "Zimbabwe",
+      "summary": "Traditional Zimbabwean cornbread baked over coals or in an oven.",
+      "image": "https://images.unsplash.com/photo-1506368249639-73a05d6f6488?w=800&q=80&auto=format"
+    },
+    {
+      "slug": "spinach-stew-car",
+      "name": "Spinach Stew",
+      "country": "Central African Republic",
+      "summary": "Wild or cultivated leafy greens cooked with palm oil and dried fish.",
+      "image": "https://images.unsplash.com/photo-1572453800999-e8d2d1589b7c?w=800&q=80&auto=format&fit=crop"
+    },
+    {
+      "slug": "ladob-sweet-seychelles",
+      "name": "Ladob (Sweet)",
+      "country": "Seychelles",
+      "summary": "Island comfort pudding.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/49/Stamp_of_Seychelles_-_Zil_Eloigne_Sesel_-_1989_-_Colnect_633785_-_Daube.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    },
+    {
+      "slug": "millet-porridge-horn-africa",
+      "name": "Millet Porridge",
+      "country": "Ethiopia",
+      "summary": "Thick millet or teff porridge eaten plain or with spiced butter — ancient Horn staple.",
+      "image": "https://images.unsplash.com/photo-1628840042765-356cda07504e?w=800&q=80&auto=format&fit=crop"
+    },
+    {
+      "slug": "moimoi-pap-ng",
+      "name": "Moimoi Slices with Pap",
+      "country": "Nigeria",
+      "summary": "Sliced moin moin served with fermented corn pap.",
+      "image": "https://live.staticflickr.com/65535/52774927892_c89dd682e2_b.jpg"
+    },
+    {
+      "slug": "t-burkina-faso",
+      "name": "Tô",
+      "country": "Burkina Faso",
+      "summary": "Thick millet or sorghum porridge — the Burkinabé staple eaten with okra sauce or baobab leaf broth.",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQe5OSZITRhXmBHHvo3dFk90llQypuVE6VdRBkdHKwEzYoeIo_sdydlFUQ&s=10"
+    },
+    {
+      "slug": "tibs-ethiopia",
+      "name": "Tibs",
+      "country": "Ethiopia",
+      "summary": "Sautéed meat with onions, jalapeños, rosemary, and aromatics.",
+      "image": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/tibs-ethiopia.jpg"
+    }
+  ],
+  "flagged": [
+    "ifisashi-peanut-greens-zambia",
+    "achu-soup-cameroon",
+    "isombe-rwanda-drc",
+    "maharage-ya-nazi-tanzania",
+    "malewa-uganda",
+    "kaimati-mahamri-breakfast-kenya-tanzania",
+    "xima-mozambique-staple",
+    "obushera-uganda",
+    "saka-saka-ya-congo",
+    "banku-gh",
+    "chambo-ya-kuuka-malawi",
+    "dholl-puri-cari-gros-pois-mauritius",
+    "dovi-zimbabwe",
+    "eru-afang-soup-nigeria-cameroon",
+    "firfir-chechebsa-ethiopia-eritrea",
+    "luwombo-steamed-uganda",
+    "mahshi-cromb-egypt",
+    "miyan-kuka-nigeria",
+    "mopane-worms-zimbabwe",
+    "ofe-oha-nigeria",
+    "pweza-wa-nazi-tanzania",
+    "rfalfouza-morocco",
+    "smoked-fish-saka-saka-congo",
+    "thiakry-degue-senegal",
+    "urojo-zanzibar-mix-tanzania",
+    "vetkoek-mince-south-africa",
+    "wali-na-maharage-ya-nazi"
+  ],
+  "thinUnpub": [
+    {
+      "slug": "matooke-groundnut-sauce-uganda",
+      "name": "Matooke with Groundnut Sauce",
+      "country": "Uganda",
+      "status": "draft",
+      "noindex": false,
+      "rights": "legacy_unreviewed",
+      "country_id": "3f711818-c22b-4851-a87f-a95e56a98015",
+      "blockers": [],
+      "image": "https://images.unsplash.com/photo-1493770348161-369560ae357d?w=800&q=80&auto=format"
+    },
+    {
+      "slug": "agira-aka-firinda-uganda",
+      "name": "Agira aka Firinda",
+      "country": "Uganda",
+      "status": "draft",
+      "noindex": false,
+      "rights": "needs_review",
+      "country_id": "3f711818-c22b-4851-a87f-a95e56a98015",
+      "blockers": [
+        "rights_unconfirmed"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Veduta_panoramica_del_paese_di_Agira.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+      "slug": "bamboo-sauce-uganda",
+      "name": "Bamboo Sauce",
+      "country": "Uganda",
+      "status": "draft",
+      "noindex": false,
+      "rights": "needs_review",
+      "country_id": "3f711818-c22b-4851-a87f-a95e56a98015",
+      "blockers": [
+        "rights_unconfirmed"
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Soba-choko_%28noodle_sauce_cup%29_with_a_design_in_blue_underglaze_of_bamboo_and_fishermen_with_straw_rain_cape_and_two_bamboo_shoots_-_Vanderbilt_Fine_Arts_Gallery_-_1994.010.tif/lossy-page1-1280px-thumbnail.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "braised-matooke-or-katogo-meatless-version-uganda",
+      "name": "Braised Matooke Or Katogo (Meatless Version)",
+      "country": "Uganda",
+      "status": "draft",
+      "noindex": false,
+      "rights": "needs_review",
+      "country_id": "3f711818-c22b-4851-a87f-a95e56a98015",
+      "blockers": [
+        "rights_unconfirmed"
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/A_sample_of_food_items_in_Uganda_%2813833%29.jpg/1280px-A_sample_of_food_items_in_Uganda_%2813833%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "groundnut-sauce-with-yam-leaves-uganda",
+      "name": "Groundnut Sauce with Yam Leaves",
+      "country": "Uganda",
+      "status": "draft",
+      "noindex": false,
+      "rights": "needs_review",
+      "country_id": "3f711818-c22b-4851-a87f-a95e56a98015",
+      "blockers": [
+        "rights_unconfirmed"
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/A_sample_of_food_items_in_Uganda_%2854020%29.jpg/1280px-A_sample_of_food_items_in_Uganda_%2854020%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "fish-curry-east-africa",
+      "name": "Fish Curry",
+      "country": "Tanzania",
+      "status": "draft",
+      "noindex": false,
+      "rights": "legacy_unreviewed",
+      "country_id": "818a808a-f82e-46a7-9980-7d5891700b0d",
+      "blockers": [],
+      "image": "https://images.unsplash.com/photo-1563245372-f21724e3856d?w=800&q=80&auto=format&fit=crop"
+    },
+    {
+      "slug": "maharage-ya-nazi-tanzania",
+      "name": "Maharage ya Nazi",
+      "country": "Tanzania",
+      "status": "draft",
+      "noindex": false,
+      "rights": "legacy_unreviewed",
+      "country_id": "818a808a-f82e-46a7-9980-7d5891700b0d",
+      "blockers": [],
+      "image": "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=800&q=80&auto=format&fit=crop"
+    },
+    {
+      "slug": "maize-with-beans-uganda",
+      "name": "Maize with Beans",
+      "country": "Uganda",
+      "status": "draft",
+      "noindex": false,
+      "rights": "needs_review",
+      "country_id": "3f711818-c22b-4851-a87f-a95e56a98015",
+      "blockers": [
+        "rights_unconfirmed"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Maize_Plant.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    },
+    {
+      "slug": "malewa-uganda",
+      "name": "Malewa",
+      "country": "Uganda",
+      "status": "draft",
+      "noindex": false,
+      "rights": "legacy_unreviewed",
+      "country_id": "3f711818-c22b-4851-a87f-a95e56a98015",
+      "blockers": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Malewa_1.JPG"
+    },
+    {
+      "slug": "palm-wine-republic-of-the-congo",
+      "name": "Palm Wine",
+      "country": "Republic of the Congo",
+      "status": "draft",
+      "noindex": false,
+      "rights": "legacy_unreviewed",
+      "country_id": "11a3141c-6ae5-41ae-8872-05b1ac0f7472",
+      "blockers": [
+        "ingredients_not_normalised"
+      ],
+      "image": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/palm-wine-republic-of-the-congo.jpg"
+    },
+    {
+      "slug": "sour-milk-groundnut-paste-uganda",
+      "name": "Sour Milk & Groundnut Paste",
+      "country": "Uganda",
+      "status": "draft",
+      "noindex": false,
+      "rights": "needs_review",
+      "country_id": "3f711818-c22b-4851-a87f-a95e56a98015",
+      "blockers": [
+        "rights_unconfirmed"
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Uganda_Traditional_Dance_Performances_at_Ndere_Centre_01.jpg/1280px-Uganda_Traditional_Dance_Performances_at_Ndere_Centre_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "palm-wine-gabon",
+      "name": "Palm Wine",
+      "country": "Gabon",
+      "status": "draft",
+      "noindex": false,
+      "rights": "legacy_unreviewed",
+      "country_id": "dfb0fbfd-d678-4d42-aa7b-0cf19701b089",
+      "blockers": [
+        "ingredients_not_normalised"
+      ],
+      "image": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/palm-wine-gabon.jpg"
+    },
+    {
+      "slug": "poulet-au-nyembwe-gabon-gabon",
+      "name": "Poulet au Nyembwe Gabon",
+      "country": "Gabon",
+      "status": "draft",
+      "noindex": true,
+      "rights": "legacy_unreviewed",
+      "country_id": "dfb0fbfd-d678-4d42-aa7b-0cf19701b089",
+      "blockers": [],
+      "image": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/poulet-au-nyembwe-gabon-gabon.jpg"
+    },
+    {
+      "slug": "cassava-leaves-uganda",
+      "name": "Cassava Leaves",
+      "country": "Uganda",
+      "status": "draft",
+      "noindex": false,
+      "rights": "needs_review",
+      "country_id": "3f711818-c22b-4851-a87f-a95e56a98015",
+      "blockers": [
+        "rights_unconfirmed"
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Tray_of_Ugandan_cuisine.jpg/1280px-Tray_of_Ugandan_cuisine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "ugandan-rolex",
+      "name": "Ugandan Rolex",
+      "country": "Uganda",
+      "status": "draft",
+      "noindex": true,
+      "rights": "legacy_unreviewed",
+      "country_id": "3f711818-c22b-4851-a87f-a95e56a98015",
+      "blockers": [],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Rolex_Chapati_Shop.jpg/1280px-Rolex_Chapati_Shop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "fried-cassava-balls-uganda",
+      "name": "Fried Cassava Balls",
+      "country": "Uganda",
+      "status": "draft",
+      "noindex": false,
+      "rights": "needs_review",
+      "country_id": "3f711818-c22b-4851-a87f-a95e56a98015",
+      "blockers": [
+        "rights_unconfirmed"
+      ],
+      "image": "https://live.staticflickr.com/65535/52115953922_f7248b690d_b.jpg"
+    },
+    {
+      "slug": "pilau-tanzania",
+      "name": "Pilau",
+      "country": "Tanzania",
+      "status": "draft",
+      "noindex": true,
+      "rights": "legacy_unreviewed",
+      "country_id": "818a808a-f82e-46a7-9980-7d5891700b0d",
+      "blockers": [],
+      "image": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/pilau-tanzania-auth-v1.jpg"
+    },
+    {
+      "slug": "odika-chicken-gabon",
+      "name": "Odika Chicken",
+      "country": "Gabon",
+      "status": "draft",
+      "noindex": true,
+      "rights": "legacy_unreviewed",
+      "country_id": "dfb0fbfd-d678-4d42-aa7b-0cf19701b089",
+      "blockers": [],
+      "image": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/odika-chicken-gabon.jpg"
+    },
+    {
+      "slug": "pan-fried-groundnuts-uganda",
+      "name": "Pan Fried Groundnuts",
+      "country": "Uganda",
+      "status": "draft",
+      "noindex": false,
+      "rights": "needs_review",
+      "country_id": "3f711818-c22b-4851-a87f-a95e56a98015",
+      "blockers": [
+        "rights_unconfirmed"
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Uganda_Traditional_Dance_Performances_at_Ndere_Centre_22.jpg/1280px-Uganda_Traditional_Dance_Performances_at_Ndere_Centre_22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "plantain-gabon",
+      "name": "Plantain",
+      "country": "Gabon",
+      "status": "draft",
+      "noindex": false,
+      "rights": "legacy_unreviewed",
+      "country_id": "dfb0fbfd-d678-4d42-aa7b-0cf19701b089",
+      "blockers": [
+        "ingredients_not_normalised"
+      ],
+      "image": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/plantain-gabon.jpg"
+    },
+    {
+      "slug": "roast-simsim-in-a-frying-pan-uganda",
+      "name": "Roast Simsim in a Frying Pan",
+      "country": "Uganda",
+      "status": "draft",
+      "noindex": false,
+      "rights": "needs_review",
+      "country_id": "3f711818-c22b-4851-a87f-a95e56a98015",
+      "blockers": [
+        "rights_unconfirmed",
+        "ingredients_not_normalised",
+        "missing_steps"
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/A_sample_of_food_items_in_Uganda_%2847719%29.jpg/1280px-A_sample_of_food_items_in_Uganda_%2847719%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "cassava-leaf-stew-central-africa",
+      "name": "Cassava Leaf Stew",
+      "country": "Republic of the Congo",
+      "status": "draft",
+      "noindex": false,
+      "rights": "legacy_unreviewed",
+      "country_id": "11a3141c-6ae5-41ae-8872-05b1ac0f7472",
+      "blockers": [],
+      "image": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/cassava-leaf-stew-central-africa.jpg"
+    },
+    {
+      "slug": "obushera-uganda",
+      "name": "Obushera",
+      "country": "Uganda",
+      "status": "draft",
+      "noindex": false,
+      "rights": "legacy_unreviewed",
+      "country_id": "3f711818-c22b-4851-a87f-a95e56a98015",
+      "blockers": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9a/A_young_mukiga_lady_designed_in_the_traditional_attire_with_locally_made_woden_cup_with_Bushera.jpg"
+    },
+    {
+      "slug": "saka-saka-ya-congo",
+      "name": "Saka-Saka ya Congo",
+      "country": "Republic of the Congo",
+      "status": "draft",
+      "noindex": false,
+      "rights": "legacy_unreviewed",
+      "country_id": "11a3141c-6ae5-41ae-8872-05b1ac0f7472",
+      "blockers": [],
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpgqwH0CF0O48D5kp48lbgKKsyvSpS4_tDEDubmj7txPkLQ9lSFZEIu4g&s=10"
+    },
+    {
+      "slug": "poulet-nyembwe-gabon",
+      "name": "Poulet Nyembwe",
+      "country": "Gabon",
+      "status": "draft",
+      "noindex": true,
+      "rights": "legacy_unreviewed",
+      "country_id": "dfb0fbfd-d678-4d42-aa7b-0cf19701b089",
+      "blockers": [],
+      "image": "https://images.unsplash.com/photo-1574894709920-11b28e7367e3?w=800&q=80&auto=format"
+    },
+    {
+      "slug": "boiled-groundnuts-in-their-pods-uganda",
+      "name": "Boiled Groundnuts in their Pods",
+      "country": "Uganda",
+      "status": "draft",
+      "noindex": false,
+      "rights": "needs_review",
+      "country_id": "3f711818-c22b-4851-a87f-a95e56a98015",
+      "blockers": [
+        "rights_unconfirmed",
+        "ingredients_not_normalised"
+      ],
+      "image": "https://live.staticflickr.com/65535/52117017798_8a65471cd0_b.jpg"
+    },
+    {
+      "slug": "cowpea-leaves-in-groundnut-uganda",
+      "name": "Cowpea Leaves in Groundnut",
+      "country": "Uganda",
+      "status": "draft",
+      "noindex": false,
+      "rights": "needs_review",
+      "country_id": "3f711818-c22b-4851-a87f-a95e56a98015",
+      "blockers": [
+        "rights_unconfirmed"
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Uganda_Traditional_Dance_Performances_at_Ndere_Centre_17.jpg/1280px-Uganda_Traditional_Dance_Performances_at_Ndere_Centre_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "dressed-chicken-luwombo-uganda",
+      "name": "Dressed Chicken Luwombo",
+      "country": "Uganda",
+      "status": "draft",
+      "noindex": false,
+      "rights": "needs_review",
+      "country_id": "3f711818-c22b-4851-a87f-a95e56a98015",
+      "blockers": [
+        "rights_unconfirmed"
+      ],
+      "image": "https://live.staticflickr.com/65535/52117018008_3bee8aa118_b.jpg"
+    },
+    {
+      "slug": "eboo-boo-uganda",
+      "name": "Eboo/Boo",
+      "country": "Uganda",
+      "status": "draft",
+      "noindex": false,
+      "rights": "needs_review",
+      "country_id": "3f711818-c22b-4851-a87f-a95e56a98015",
+      "blockers": [
+        "rights_unconfirmed"
+      ],
+      "image": "https://live.staticflickr.com/65535/52115953777_80d1330661_b.jpg"
+    },
+    {
+      "slug": "fried-grasshoppers-uganda",
+      "name": "Fried Grasshoppers",
+      "country": "Uganda",
+      "status": "draft",
+      "noindex": false,
+      "rights": "needs_review",
+      "country_id": "3f711818-c22b-4851-a87f-a95e56a98015",
+      "blockers": [
+        "rights_unconfirmed",
+        "ingredients_not_normalised"
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Fried_chicked.jpg/1280px-Fried_chicked.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "fried-maize-uganda",
+      "name": "Fried Maize",
+      "country": "Uganda",
+      "status": "draft",
+      "noindex": false,
+      "rights": "needs_review",
+      "country_id": "3f711818-c22b-4851-a87f-a95e56a98015",
+      "blockers": [
+        "rights_unconfirmed"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Waina_In_Northern_Nigeria_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    },
+    {
+      "slug": "gabonese-nyembwe-chicken",
+      "name": "Gabonese Nyembwe Chicken",
+      "country": "Gabon",
+      "status": "draft",
+      "noindex": true,
+      "rights": "legacy_unreviewed",
+      "country_id": "dfb0fbfd-d678-4d42-aa7b-0cf19701b089",
+      "blockers": [
+        "non_african_pending_d1"
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Pur%C3%A9e_de_tubercules.jpg/1280px-Pur%C3%A9e_de_tubercules.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "luwombo-steamed-uganda",
+      "name": "Luwombo (Steamed in Banana Leaves)",
+      "country": "Uganda",
+      "status": "draft",
+      "noindex": false,
+      "rights": "legacy_unreviewed",
+      "country_id": "3f711818-c22b-4851-a87f-a95e56a98015",
+      "blockers": [],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Luwombo_lwa_nyama.jpg/1280px-Luwombo_lwa_nyama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "jobyo-in-simsim-uganda",
+      "name": "Jobyo in Simsim",
+      "country": "Uganda",
+      "status": "draft",
+      "noindex": false,
+      "rights": "needs_review",
+      "country_id": "3f711818-c22b-4851-a87f-a95e56a98015",
+      "blockers": [
+        "rights_unconfirmed",
+        "ingredients_not_normalised"
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/A_sample_of_food_items_in_Uganda_%2884069%29.jpg/1280px-A_sample_of_food_items_in_Uganda_%2884069%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "manioc-gabon",
+      "name": "Manioc",
+      "country": "Gabon",
+      "status": "draft",
+      "noindex": false,
+      "rights": "legacy_unreviewed",
+      "country_id": "dfb0fbfd-d678-4d42-aa7b-0cf19701b089",
+      "blockers": [
+        "ingredients_not_normalised"
+      ],
+      "image": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/sahel-gap/manioc-gabon.jpg"
+    },
+    {
+      "slug": "matoke-ugandan-banana-stew",
+      "name": "Matoke (Ugandan Banana Stew)",
+      "country": "Uganda",
+      "status": "draft",
+      "noindex": true,
+      "rights": "legacy_unreviewed",
+      "country_id": "3f711818-c22b-4851-a87f-a95e56a98015",
+      "blockers": [
+        "non_african_pending_d1"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Food_in_Kamuli_Market.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    },
+    {
+      "slug": "simsim-balls-uganda",
+      "name": "Simsim Balls",
+      "country": "Uganda",
+      "status": "draft",
+      "noindex": false,
+      "rights": "needs_review",
+      "country_id": "3f711818-c22b-4851-a87f-a95e56a98015",
+      "blockers": [
+        "rights_unconfirmed"
+      ],
+      "image": "https://live.staticflickr.com/65535/52117018103_f73ddfbef6_b.jpg"
+    },
+    {
+      "slug": "omugoyo-uganda",
+      "name": "Omugoyo",
+      "country": "Uganda",
+      "status": "draft",
+      "noindex": false,
+      "rights": "needs_review",
+      "country_id": "3f711818-c22b-4851-a87f-a95e56a98015",
+      "blockers": [
+        "rights_unconfirmed"
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Uganda_Traditional_Dance_Performances_at_Ndere_Centre_11.jpg/1280px-Uganda_Traditional_Dance_Performances_at_Ndere_Centre_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "pweza-wa-nazi-tanzania",
+      "name": "Pweza wa Nazi",
+      "country": "Tanzania",
+      "status": "draft",
+      "noindex": false,
+      "rights": "legacy_unreviewed",
+      "country_id": "818a808a-f82e-46a7-9980-7d5891700b0d",
+      "blockers": [],
+      "image": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/pweza-wa-nazi-tanzania-auth-v1.jpg"
+    },
+    {
+      "slug": "smoked-fish-saka-saka-congo",
+      "name": "Smoked Fish with Saka-Saka",
+      "country": "Republic of the Congo",
+      "status": "draft",
+      "noindex": false,
+      "rights": "legacy_unreviewed",
+      "country_id": "11a3141c-6ae5-41ae-8872-05b1ac0f7472",
+      "blockers": [],
+      "image": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/smoked-fish-saka-saka-congo.jpg"
+    },
+    {
+      "slug": "steamed-matooke-uganda",
+      "name": "Steamed Matooke",
+      "country": "Uganda",
+      "status": "draft",
+      "noindex": false,
+      "rights": "needs_review",
+      "country_id": "3f711818-c22b-4851-a87f-a95e56a98015",
+      "blockers": [
+        "rights_unconfirmed"
+      ],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Chicken_Luwombo.JPG/1280px-Chicken_Luwombo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    },
+    {
+      "slug": "urojo-zanzibar-mix-tanzania",
+      "name": "Urojo (Zanzibar Mix)",
+      "country": "Tanzania",
+      "status": "draft",
+      "noindex": false,
+      "rights": "legacy_unreviewed",
+      "country_id": "818a808a-f82e-46a7-9980-7d5891700b0d",
+      "blockers": [],
+      "image": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/backfill/urojo-zanzibar-mix-tanzania-auth-v1.jpg"
+    },
+    {
+      "slug": "wali-na-maharage-ya-nazi",
+      "name": "Wali na Maharage ya Nazi",
+      "country": "Tanzania",
+      "status": "draft",
+      "noindex": false,
+      "rights": "legacy_unreviewed",
+      "country_id": "818a808a-f82e-46a7-9980-7d5891700b0d",
+      "blockers": [],
+      "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=800&q=80&auto=format&fit=crop"
+    },
+    {
+      "slug": "white-ants-uganda",
+      "name": "White Ants",
+      "country": "Uganda",
+      "status": "draft",
+      "noindex": false,
+      "rights": "needs_review",
+      "country_id": "3f711818-c22b-4851-a87f-a95e56a98015",
+      "blockers": [
+        "rights_unconfirmed",
+        "ingredients_not_normalised"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d2/%22Traditional_food_display_at_cultural_event_in_Uganda%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+    }
+  ]
+}

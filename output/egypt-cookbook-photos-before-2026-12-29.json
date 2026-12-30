@@ -1,0 +1,522 @@
+[
+ {
+  "id": "aa3095d6-013d-4986-a5bb-2370f776aa46",
+  "slug": "grilled-swordfish-with-nigella-seeds-preserved-lemon-and-green-onions",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P109.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "4094b773-e60f-47c7-bb47-63d601dd9a08",
+  "slug": "raspberry-rose-water-granita",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P155.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "cdb41895-681c-47e0-86f1-6d2e14286951",
+  "slug": "rice-pudding-with-figs",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P166.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "f8cb2db5-3938-4935-8e5f-a214c18064a6",
+  "slug": "roasted-squab-with-farro-and-rice",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P124.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "efc007ac-39a5-41e2-84ec-524c686673cf",
+  "slug": "roasted-squash-steak-with-brussels-sprouts-and-onion-labne",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P90.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "46ae59cc-1bc3-4a2a-9ed1-8efe4f450456",
+  "slug": "tomato-braised-fennel",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P186.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "a325fe8c-c1ce-4ebc-be3c-9893f2146eae",
+  "slug": "tomato-ginger-glazed-salmon",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P117.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "e89c5686-f4c6-471e-a5ef-98dba1d4eb49",
+  "slug": "simple-syrup",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P8.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "4a1c2697-b6e0-4765-bb0d-cb3aa9ad6fe1",
+  "slug": "zucchini-mahshi",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P89.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "bf75740f-473b-494a-a6cd-9ebfdba208be",
+  "slug": "limeade",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P2.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "579ef64c-f95c-4aab-9278-070e5ee4cd16",
+  "slug": "phyllo-crusted-sole-with-dukkah-beurre-blanc-and-golden-raisins",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P120.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "4ee4d135-bdd7-42b0-920b-2684643425b7",
+  "slug": "roasted-tomatoes-with-smoked-dukkah",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P183d.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "6f4aec0a-23c1-4bb8-bce3-9fc1ff4a5ba2",
+  "slug": "roasted-white-sweet-potatoes-with-mixed-herbs",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P86.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "5d836e98-e0cd-4af9-860d-b0a7d2093b8c",
+  "slug": "saffron-fingerling-potatoes",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P83.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "9c08b4a5-9b82-4260-9f37-be8d7862f35b",
+  "slug": "salt-baked-whole-fish-with-zucchini-and-lemon",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P116.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "aac5ab7c-4df6-4b6a-a786-f62cd45e89fd",
+  "slug": "sizzling-prawns",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P106.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "c19521e0-b6cf-41a2-92f5-1bf429a34bdf",
+  "slug": "tangerine-carrot-juice-with-aleppo-sugar",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P4.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "185ecf18-968b-4772-955e-03b3da4d4829",
+  "slug": "smoked-dukkah",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P182.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "ce90c71c-4739-4ae9-b1f7-d4163fa6ebaf",
+  "slug": "alexandria-steak-sandwiches",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P131.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "6715e08d-1aa2-4e8e-9ff7-649d61159b6f",
+  "slug": "baklava-napoleon",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P173.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "43a0b4dd-2f0f-4aac-9b3b-03d2a5e1f218",
+  "slug": "baharat",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P179.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "443bced7-a4a2-4e22-96ef-4845df03bcaf",
+  "slug": "black-harissa-lamb-chops-with-fava-beans-peas-mint-and-dried-lime-yogurt",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P138.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "04d53769-6b8f-4095-bd0f-d2cfbe6ee04f",
+  "slug": "blistered-cherry-tomatoes",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P185.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "f9ad98f7-5aaa-4a1a-b46c-f598f52ce63e",
+  "slug": "chicken-stock",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P183c.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "56e5ec19-40a5-4e8f-8a59-02fa5cf6963b",
+  "slug": "chile-oil",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P190d.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "8f69a896-0c92-4615-b58c-69ca280cc7ce",
+  "slug": "crispy-onions",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P190b.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "b5a5a464-4e58-4c7c-81e3-5766093c3647",
+  "slug": "cucumber-honeydew-juice",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P6.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "2f04a505-8481-4828-b51b-c5aadc55abfa",
+  "slug": "dukkah-spice",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P181.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "3ef797f7-b9b4-4cb8-b178-9d5f76eaa888",
+  "slug": "grilled-lamb-kofta-with-chile-labne",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P135.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "988cf3c3-5c6a-4c42-8195-5dccc4f038d4",
+  "slug": "grilled-sesame-quail-with-black-tahina",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P123.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "eac2b461-3a1f-4afa-8b41-409d05281b97",
+  "slug": "hibiscus-pomegranate-juice",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P5.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "39cf7bee-cb66-452f-992d-0dee7c41e742",
+  "slug": "how-to-make-dill-yogurt-espuma",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P119.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "0b5f1e19-882f-4833-a0fd-35617e793a74",
+  "slug": "hummus-egypt",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P14.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "a4644290-1fee-4ada-b2e4-02d56b4dd50b",
+  "slug": "hummus-with-cauliflower-pomegranate-and-foie-gras",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P67.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "900600cb-849d-46cf-ba96-e8e34eca9f3b",
+  "slug": "kataifi-wrapped-caramelized-bananas",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P160.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "542dde09-4bf5-470a-8076-0e67770bc7bf",
+  "slug": "labne",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P189.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "90c2048f-30e4-4bb2-b539-f28f1811491b",
+  "slug": "labne-frozen-yogurt-with-stone-fruit",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P157.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "e2a66919-8464-4a04-b70e-1acba291eb6c",
+  "slug": "lamb-meatballs-with-ricotta-dumplings-and-date-chutney",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P102.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "0855daa3-0c37-454a-ae4b-85e9babdd99c",
+  "slug": "lemon-potatoes",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P82.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "c00cc7b9-ac5f-4e7f-803d-1aff5622366f",
+  "slug": "lime-popsicles-with-mint-and-white-peach",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P149.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "d5a85c30-3b1e-47be-937c-29ab9e6c42af",
+  "slug": "maamoul",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P171.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "2966932e-b12d-4bb3-8e02-cbe0c731657e",
+  "slug": "mango-basbousa",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P176.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "80145c0c-7628-49be-8af5-3911974d9560",
+  "slug": "macaroni-bechamel-with-mushroom-bolognese",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P105.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "10640748-b7fc-471f-b434-117e3c23f039",
+  "slug": "mango-ketchup",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P51.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "1321b8c4-6125-45a2-9df7-5e9d06d2c661",
+  "slug": "middle-eastern-vegetable-stock",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P183a.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "03d31070-40ea-493e-aef2-63639f8b0c9b",
+  "slug": "minervas-fayesh",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P147.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "a679090d-e904-4589-b151-d87f03e82009",
+  "slug": "mushroom-stock",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P183b.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "9bb474de-2a45-4d6f-a9ef-90003a2177b9",
+  "slug": "okra-with-shallots-and-chile",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P75.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "b0f590f5-c61b-401b-88da-bb9bbf4949e9",
+  "slug": "baharat-chicken-in-grape-leaves-with-tangerine-labne",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P127.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "1c24237f-1069-4b40-87d7-3fe00adcc48f",
+  "slug": "one-pot-toasted-orzo-with-duck-ragu",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P103.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "315dee4e-ad08-4a0e-9e11-031c49cadaf2",
+  "slug": "alexandria-fish-fry",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P112.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ },
+ {
+  "id": "191023b4-bbeb-4e47-a1f5-39b42427366e",
+  "slug": "cardamom-candied-pistachios",
+  "noindex": true,
+  "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/cookbooks/egypt/Art_P151.jpeg",
+  "country_id": "c2ba923d-b2a7-4b29-9848-da2d3d61d400",
+  "countries": {
+   "name": "Egypt"
+  }
+ }
+]

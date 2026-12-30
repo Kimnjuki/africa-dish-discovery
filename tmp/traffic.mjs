@@ -1,0 +1,13 @@
+import { readFileSync, writeFileSync } from "node:fs";
+const g = JSON.parse(readFileSync("output/gsc-analysis-2026-12-03.json", "utf8"));
+const b = JSON.parse(readFileSync("tmp/seo-bing.json", "utf8"));
+const path = (u) => decodeURIComponent(new URL(u).pathname).replace(/(.)\/$/, "$1");
+const gsc = new Map();
+for (const r of [...g.winningPages, ...g.topImpLowCtrPages, ...g.bestCtrPages, ...g.dishPages.top]) gsc.set(path(r.url), r);
+const pages = {};
+const add = (p, c, i) => { const t = (pages[p] ||= { clicks: 0, impressions: 0 }); t.clicks += c; t.impressions += i; };
+for (const [p, r] of gsc) add(p, r.clicks, r.impressions);
+for (const r of b) add(path(r.Query), r.Clicks, r.Impressions);
+const dates = b.map((r) => new Date(+r.Date.match(/\d+/)[0]).toISOString().slice(0, 10)).sort();
+writeFileSync("output/search-traffic.json", JSON.stringify({ sources: [`Google Search Console ${g.chart[0].date} to ${g.chart.at(-1).date}: all pages with clicks, top pages by impressions`, `Bing Webmaster ${dates[0]} to ${dates.at(-1)}`], pages }, null, 1));
+console.log(Object.keys(pages).length, dates[0], dates.at(-1), g.chart[0].date, g.chart.at(-1).date);

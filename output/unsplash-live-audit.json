@@ -1,0 +1,862 @@
+{
+  "census": {
+    "published": 1331,
+    "unsplash_heroes": 276
+  },
+  "remaining_mismatch": [
+    {
+      "slug": "abele-sierra-leone",
+      "name": "Abele",
+      "country": "Sierra Leone",
+      "summary": "Steam-cooked cassava leaf and groundnut cake — Sierra Leone's portable party food.",
+      "image_url": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=1200&q=85&auto=format&fit=crop&dish=abele-sierra-leone"
+    },
+    {
+      "slug": "atoupkou-c-te-d-ivoire",
+      "name": "Atoupkou",
+      "country": "Ivory Coast",
+      "summary": "Steamed plantain stuffed with spiced fish — a Lagoon community delicacy from the south.",
+      "image_url": "https://images.unsplash.com/photo-1574484284002-952d92456975?w=1200&q=85&auto=format&fit=crop&dish=atoupkou-c-te-d-ivoire"
+    },
+    {
+      "slug": "caril-de-caracois-mozambique",
+      "name": "Caril de Caracois",
+      "country": "Mozambique",
+      "summary": "A curry made with sea snails, cooked in a flavorful coconut milk and spice blend.",
+      "image_url": "https://images.unsplash.com/photo-1606756790138-261d2b21cd75?auto=format&fit=crop&w=800&q=80&sig=74"
+    },
+    {
+      "slug": "denningvleis-south-africa",
+      "name": "Denningvleis",
+      "country": "South Africa",
+      "summary": "A sweet-and-sour lamb stew, slow-cooked with tamarind and spices, a cornerstone of Cape Malay cuisine.",
+      "image_url": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?auto=format&fit=crop&w=800&q=80&sig=3"
+    },
+    {
+      "slug": "isijingi-south-africa",
+      "name": "Isijingi",
+      "country": "South Africa",
+      "summary": "A sweet and savory Zulu porridge made from butternut or pumpkin cooked with maize meal, often enhanced with sugar.",
+      "image_url": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80&sig=2"
+    },
+    {
+      "slug": "likhobe-lesotho",
+      "name": "Likhobe",
+      "country": "Lesotho",
+      "summary": "A nutritious and filling one-pot stew made from a mixture of whole grains (wheat, sorghum) and beans.",
+      "image_url": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=80&sig=124"
+    },
+    {
+      "slug": "oha-seed-sauce-nigeria",
+      "name": "Oha Seed Sauce",
+      "country": "Nigeria",
+      "summary": "Palm kernel oil-based sauce with bitter seeds — an ancient Igbo ritual sauce for new yam festival.",
+      "image_url": "https://images.unsplash.com/photo-1606756790138-261d2b21cd75?w=1200&q=85&auto=format&fit=crop&dish=oha-seed-sauce-nigeria"
+    },
+    {
+      "slug": "waterblommetjiebredie-south-africa",
+      "name": "Waterblommetjiebredie",
+      "country": "South Africa",
+      "summary": "A fragrant lamb and water lily stew, a classic Western Cape delicacy enjoyed in winter and early spring.",
+      "image_url": "https://images.unsplash.com/photo-1543353071-873f17a7a088?auto=format&fit=crop&w=800&q=80&sig=0"
+    }
+  ],
+  "reuse_clusters": [
+    {
+      "photo": "photo-1564834724105-918b73d1b9e0",
+      "n": 5,
+      "slugs": [
+        "akoho-sy-voanio-madagascar",
+        "kizaca-com-peixe-angola",
+        "legwinya-la-moroko-botswana",
+        "millet-couscous-mali",
+        "zvinyenze-zimbabwe"
+      ]
+    },
+    {
+      "photo": "photo-1565958011703-44f9829ba187",
+      "n": 5,
+      "slugs": [
+        "achard-de-légumes-madagascar",
+        "chimodzi-zimbabwe",
+        "nyekoe-lesotho",
+        "skopo-south-africa",
+        "succotash-equatorial-guinea"
+      ]
+    },
+    {
+      "photo": "photo-1576091160550-2173dba999ef",
+      "n": 5,
+      "slugs": [
+        "mkatra-foutra-comoros",
+        "mpunga-ndi-nsomba-malawi",
+        "nama-ya-podi-botswana",
+        "pãozinho-mozambique",
+        "stampmielies-met-vleis-south-africa"
+      ]
+    },
+    {
+      "photo": "photo-1577906096429-f73c2c312435",
+      "n": 5,
+      "slugs": [
+        "frango-grelhado-com-gindungo-angola",
+        "mulembwe-zambia",
+        "tinkhobe-eswatini",
+        "umkhomo-south-africa",
+        "vindaye-poisson-mauritius"
+      ]
+    },
+    {
+      "photo": "photo-1604152135912-04a022e23696",
+      "n": 5,
+      "slugs": [
+        "bolo-polana-mozambique",
+        "inyama-yenkhukhu-eswatini",
+        "mtsolola-comoros",
+        "ostrich-fan-fillet-south-africa",
+        "plantain-porridge-nigeria"
+      ]
+    },
+    {
+      "photo": "photo-1632789395770-20e6f63be806",
+      "n": 5,
+      "slugs": [
+        "caril-de-amendoim-mozambique",
+        "emahewu-emaswati-eswatini",
+        "halim-mauricien-mauritius",
+        "lüderitz-oysters-namibia",
+        "perlemoen-south-africa"
+      ]
+    },
+    {
+      "photo": "photo-1547592180-85f173990554",
+      "n": 4,
+      "slugs": [
+        "kajaik-south-sudan",
+        "kat-kat-banane-seychelles",
+        "mosutlhane-botswana",
+        "theravu-malawi"
+      ]
+    },
+    {
+      "photo": "photo-1556910103-1c02745aae4d",
+      "n": 4,
+      "slugs": [
+        "menoto-botswana",
+        "moqueca-de-peixe-angola",
+        "paida-zimbabwe",
+        "vary-aminanana-madagascar"
+      ]
+    },
+    {
+      "photo": "photo-1565299585323-38d6b0865b47",
+      "n": 4,
+      "slugs": [
+        "gateau-patate-mauritius",
+        "matangara-namibia",
+        "munkoyo-drink-zambia",
+        "sishwala-eswatini"
+      ]
+    },
+    {
+      "photo": "photo-1565895405127-481853366cf8",
+      "n": 4,
+      "slugs": [
+        "akoho-sy-sakay-madagascar",
+        "geskroeide-vis-south-africa",
+        "lesotho-wheat-bread-lesotho",
+        "vinkubala-zambia"
+      ]
+    },
+    {
+      "photo": "photo-1574894709920-11b28e7367e3",
+      "n": 4,
+      "slugs": [
+        "geelrys-south-africa",
+        "goat-offal-stew-zambia",
+        "ondjuhwa-namibia",
+        "sitjwala-eswatini"
+      ]
+    },
+    {
+      "photo": "photo-1593504049359-74330189a345",
+      "n": 4,
+      "slugs": [
+        "kaiings-south-africa",
+        "koko-ya-setswana-botswana",
+        "ndiwo-yamasamba-malawi",
+        "salada-de-polvo-mozambique"
+      ]
+    },
+    {
+      "photo": "photo-1599487488170-d11ec9c172f0",
+      "n": 4,
+      "slugs": [
+        "biltong-soup-namibia",
+        "futali-malawi",
+        "peixe-grelhado-mozambique",
+        "tamatiesmoor-south-africa"
+      ]
+    },
+    {
+      "photo": "photo-1604908176997-125f25cc6f3d",
+      "n": 4,
+      "slugs": [
+        "kalembula-zambia",
+        "owo-soup-nigeria",
+        "sesotho-roasted-lamb-lesotho",
+        "tilapia-à-la-vanille-madagascar"
+      ]
+    },
+    {
+      "photo": "photo-1605007493699-af65834f8a00",
+      "n": 4,
+      "slugs": [
+        "achard-légumes-mauricien-mauritius",
+        "deutsch-südwest-kaffee-namibia",
+        "lijodvo-eswatini",
+        "umngcwamba-south-africa"
+      ]
+    },
+    {
+      "photo": "photo-1610440042657-612c34d95e9f",
+      "n": 4,
+      "slugs": [
+        "egusi-fried-rice-nigeria",
+        "rougaille-mauritius",
+        "sondashi-zambia",
+        "tinhlatsa-eswatini"
+      ]
+    },
+    {
+      "photo": "photo-1612927601601-6638404737ce",
+      "n": 4,
+      "slugs": [
+        "boulettes-mauricienne-mauritius",
+        "ifinkubala-ne-mbalala-zambia",
+        "potbrood-namibia",
+        "umncweba-eswatini"
+      ]
+    },
+    {
+      "photo": "photo-1414235077428-338989a2e8c0",
+      "n": 3,
+      "slugs": [
+        "benachin-fish-senegal",
+        "mandasi-malawi",
+        "nkisi-nigeria"
+      ]
+    },
+    {
+      "photo": "photo-1518779578993-ec3579fee39f",
+      "n": 3,
+      "slugs": [
+        "asida-ya-durra-south-sudan",
+        "banga-rice-nigeria",
+        "miyan-kuka-niger"
+      ]
+    },
+    {
+      "photo": "photo-1525755662778-989d0524087e",
+      "n": 3,
+      "slugs": [
+        "banku-ghana",
+        "mbanga-soup-cameroon",
+        "neri-senegal"
+      ]
+    },
+    {
+      "photo": "photo-1543339308-43e59d6b73a6",
+      "n": 3,
+      "slugs": [
+        "briani-mauricien-mauritius",
+        "katapa-zambia",
+        "omajowa-namibia"
+      ]
+    },
+    {
+      "photo": "photo-1546069901-d5bfd2cbfb1f",
+      "n": 3,
+      "slugs": [
+        "chitumbuwa-chabufumu-zambia",
+        "slaai-eswatini",
+        "smiley-namibia"
+      ]
+    },
+    {
+      "photo": "photo-1547592166-23ac45744acd",
+      "n": 3,
+      "slugs": [
+        "fah-fah-djibouti",
+        "makayabu-drc",
+        "shorbat-adas-sudani-sudan"
+      ]
+    },
+    {
+      "photo": "photo-1559054663-e8d23213f55c",
+      "n": 3,
+      "slugs": [
+        "beringela-recheada-angola",
+        "bondwe-zambia",
+        "sephehlo-lesotho"
+      ]
+    },
+    {
+      "photo": "photo-1568376794508-ae52c6ab3929",
+      "n": 3,
+      "slugs": [
+        "dobrada-mozambique",
+        "mkhuto-malawi",
+        "pweza-wa-nazi-comoros"
+      ]
+    },
+    {
+      "photo": "photo-1569718212165-3a8278d5f624",
+      "n": 3,
+      "slugs": [
+        "brochettes-burkina-faso",
+        "ogbono-soup-nigeria",
+        "ugali-wa-muhogo-burundi"
+      ]
+    },
+    {
+      "photo": "photo-1600891964092-4316c288032e",
+      "n": 3,
+      "slugs": [
+        "ebundu-liberia",
+        "okra-soup-south-sudan",
+        "sauce-gombo-burkina-faso"
+      ]
+    },
+    {
+      "photo": "photo-1606755962773-d324e0a13086",
+      "n": 3,
+      "slugs": [
+        "lesotho-pumpkin-bread-lesotho",
+        "tente-zambia",
+        "tsaramaso-malagasy-madagascar"
+      ]
+    },
+    {
+      "photo": "photo-1607330289024-1535c6b4e1c1",
+      "n": 3,
+      "slugs": [
+        "chimukuyu-zimbabwe",
+        "ntedza-ndi-khwanya-malawi",
+        "satini-reken-seychelles"
+      ]
+    },
+    {
+      "photo": "photo-1432139509613-5c4255815697",
+      "n": 2,
+      "slugs": [
+        "kondowole-malawi",
+        "ni-b-au-beurre-mali"
+      ]
+    },
+    {
+      "photo": "photo-1486297678162-eb2a19b0a32d",
+      "n": 2,
+      "slugs": [
+        "fried-plantains-central-africa",
+        "wagasi-benin"
+      ]
+    },
+    {
+      "photo": "photo-1490645935967-10de6ba17061",
+      "n": 2,
+      "slugs": [
+        "feijoada-tropical-sao-tome-and-principe",
+        "poulet-aux-arachides-niger"
+      ]
+    },
+    {
+      "photo": "photo-1504674900247-0877df9cc836",
+      "n": 2,
+      "slugs": [
+        "abala-nigeria",
+        "kejenou-c-te-d-ivoire"
+      ]
+    },
+    {
+      "photo": "photo-1509042239860-f550ce710b93",
+      "n": 2,
+      "slugs": [
+        "cafe-touba-senegal",
+        "kapenta-ne-sadza-zimbabwe"
+      ]
+    },
+    {
+      "photo": "photo-1511690656952-34342bb7c2f2",
+      "n": 2,
+      "slugs": [
+        "doro-wat-ethiopia",
+        "kpem-cameroon"
+      ]
+    },
+    {
+      "photo": "photo-1512058564366-18510be2db19",
+      "n": 2,
+      "slugs": [
+        "attieke-ci",
+        "ossame-sao-tome-and-principe"
+      ]
+    },
+    {
+      "photo": "photo-1517673400267-0251440c45dc",
+      "n": 2,
+      "slugs": [
+        "asida-libya",
+        "zrir"
+      ]
+    },
+    {
+      "photo": "photo-1519708227418-c8fd9a32b7a2",
+      "n": 2,
+      "slugs": [
+        "mukeke-wa-tanganyika-burundi",
+        "plantain-stew-burundi"
+      ]
+    },
+    {
+      "photo": "photo-1528735602780-2552fd46c7af",
+      "n": 2,
+      "slugs": [
+        "kelewele-ghana",
+        "ngai-ngai-drc"
+      ]
+    },
+    {
+      "photo": "photo-1534604973900-c43ab4c2e0ab",
+      "n": 2,
+      "slugs": [
+        "attieke-braise-abidjan",
+        "muqmad-somalia"
+      ]
+    },
+    {
+      "photo": "photo-1540189549336-e6e99c3679fe",
+      "n": 2,
+      "slugs": [
+        "ademe-soup-togo",
+        "kontomire-palaver-sauce-ghana"
+      ]
+    },
+    {
+      "photo": "photo-1540420773420-3366772f4999",
+      "n": 2,
+      "slugs": [
+        "salatat-aswad-sudan",
+        "zigni-eritrea"
+      ]
+    },
+    {
+      "photo": "photo-1541518763669-27fef04b14ea",
+      "n": 2,
+      "slugs": [
+        "couscous-morocco",
+        "piri-piri-chicken-mozambique"
+      ]
+    },
+    {
+      "photo": "photo-1544025162-d76694265947",
+      "n": 2,
+      "slugs": [
+        "fatta-sudaniyya-sudan",
+        "samosa-kenya"
+      ]
+    },
+    {
+      "photo": "photo-1544145945-f90425340c7e",
+      "n": 2,
+      "slugs": [
+        "folere-cameroon",
+        "ndiwo-ya-usipa-zambia"
+      ]
+    },
+    {
+      "photo": "photo-1546069901-ba9599a7e63c",
+      "n": 2,
+      "slugs": [
+        "abele-sierra-leone",
+        "likhobe-lesotho"
+      ]
+    },
+    {
+      "photo": "photo-1548940740-204726a19be3",
+      "n": 2,
+      "slugs": [
+        "bolinhos-de-feijão-guinea-bissau",
+        "ntaba-drc"
+      ]
+    },
+    {
+      "photo": "photo-1551028150-64b9f398f678",
+      "n": 2,
+      "slugs": [
+        "kilishi-niger",
+        "mutura-kenya"
+      ]
+    },
+    {
+      "photo": "photo-1551183053-bf91a1d81141",
+      "n": 2,
+      "slugs": [
+        "hilbet-eritrea",
+        "miyan-kubewa-nigeria"
+      ]
+    },
+    {
+      "photo": "photo-1551218372-a8789b81b253",
+      "n": 2,
+      "slugs": [
+        "dalo-togo",
+        "pounded-yam-nigeria"
+      ]
+    },
+    {
+      "photo": "photo-1555939594-58d7cb561ad1",
+      "n": 2,
+      "slugs": [
+        "brochettes-rwanda",
+        "sufuf-eritrea"
+      ]
+    },
+    {
+      "photo": "photo-1559847844-5315695dadae",
+      "n": 2,
+      "slugs": [
+        "abenkwan-ghana",
+        "bôbô-de-camarão-sao-tome-and-principe"
+      ]
+    },
+    {
+      "photo": "photo-1563227812-0ea4c22e6cc8",
+      "n": 2,
+      "slugs": [
+        "baasto-somalia",
+        "thiakry-dessert-senegalais"
+      ]
+    },
+    {
+      "photo": "photo-1565299715199-866c917206bb",
+      "n": 2,
+      "slugs": [
+        "caldo-verde-cape-verde-cape-verde",
+        "okpa-nigeria"
+      ]
+    },
+    {
+      "photo": "photo-1567696911980-2eed69a46042",
+      "n": 2,
+      "slugs": [
+        "boli-nigeria",
+        "obe-iru-nigeria"
+      ]
+    },
+    {
+      "photo": "photo-1570586437263-ab629fccc818",
+      "n": 2,
+      "slugs": [
+        "camarao-grelhado-mozambique",
+        "mbatata-sweet-potato-cookies-malawi"
+      ]
+    },
+    {
+      "photo": "photo-1571805529673-0f56b922b359",
+      "n": 2,
+      "slugs": [
+        "bouye-juice-senegal",
+        "ofe-onugbu-nigeria"
+      ]
+    },
+    {
+      "photo": "photo-1576107232684-1279f390859f",
+      "n": 2,
+      "slugs": [
+        "caldou-senegal",
+        "okra-soup-nigeria"
+      ]
+    },
+    {
+      "photo": "photo-1576402187878-974f70c890a5",
+      "n": 2,
+      "slugs": [
+        "dod-benin",
+        "riz-au-gras-niger-niger"
+      ]
+    },
+    {
+      "photo": "photo-1585937421612-70a008356fbe",
+      "n": 2,
+      "slugs": [
+        "egusi-ramen-fusion",
+        "grilled-fish-djibouti"
+      ]
+    },
+    {
+      "photo": "photo-1598103442097-8b74394b95c6",
+      "n": 2,
+      "slugs": [
+        "chicken-yassa-senegal",
+        "moamba-de-galinha-sao-tome"
+      ]
+    },
+    {
+      "photo": "photo-1601050690117-94f5f6fa8bd7",
+      "n": 2,
+      "slugs": [
+        "akaun-taushe-nigeria",
+        "kpomo-stew-nigeria"
+      ]
+    },
+    {
+      "photo": "photo-1604329760661-e71dc83f8f26",
+      "n": 2,
+      "slugs": [
+        "akara-and-pap-nigeria",
+        "ayamase-ofada-green-stew-nigeria"
+      ]
+    },
+    {
+      "photo": "photo-1606756790138-261d2b21cd75",
+      "n": 2,
+      "slugs": [
+        "caril-de-caracois-mozambique",
+        "oha-seed-sauce-nigeria"
+      ]
+    },
+    {
+      "photo": "photo-1606787366850-de6330128bfc",
+      "n": 2,
+      "slugs": [
+        "akidi-nigeria",
+        "waakye-shito-ghana"
+      ]
+    },
+    {
+      "photo": "photo-1623428187969-5da2dcea5ebf",
+      "n": 2,
+      "slugs": [
+        "akpan-togo",
+        "lagosta-grelhada-cape-verde"
+      ]
+    },
+    {
+      "photo": "photo-1626804475297-41608ea09aeb",
+      "n": 2,
+      "slugs": [
+        "akpeteshie-chicken-ghana",
+        "liboke-de-poisson-liberia"
+      ]
+    },
+    {
+      "photo": "photo-1626844131082-256783844137",
+      "n": 2,
+      "slugs": [
+        "aloko-poisson-c-te-d-ivoire",
+        "masa-nigeria"
+      ]
+    },
+    {
+      "photo": "photo-1631292784640-2b24be784d5d",
+      "n": 2,
+      "slugs": [
+        "akpiti-ghana",
+        "maafe-senegal"
+      ]
+    },
+    {
+      "photo": "photo-1644361566696-3d442b5b482a",
+      "n": 2,
+      "slugs": [
+        "folio-mali",
+        "taro-soup-guinea"
+      ]
+    }
+  ],
+  "diacritic_slugs": [
+    {
+      "slug": "achard-de-légumes-madagascar",
+      "image_url": "https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=800&q=80&sig=168"
+    },
+    {
+      "slug": "achard-légumes-mauricien-mauritius",
+      "image_url": "https://images.unsplash.com/photo-1605007493699-af65834f8a00?auto=format&fit=crop&w=800&q=80&sig=184"
+    },
+    {
+      "slug": "aloko-béninois-benin",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/aloko-b-ninois-benin.jpg"
+    },
+    {
+      "slug": "amêijoas-à-moçambicana-mozambique",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/am-ijoas-mo-ambicana-mozambique.jpg"
+    },
+    {
+      "slug": "angú-de-banana-sao-tome-and-principe",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/ang-de-banana-sao-tome-and-principe.jpg"
+    },
+    {
+      "slug": "arroz-com-feijão-de-oleo-de-palma-angola",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/arroz-com-feijao-de-oleo-de-palma-angola.jpg"
+    },
+    {
+      "slug": "bangui-grillé-central-african-republic",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/bangui-grill-central-african-republic.jpg"
+    },
+    {
+      "slug": "bilá-equatorial-guinea",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/bil-equatorial-guinea.jpg"
+    },
+    {
+      "slug": "bissap-burkinabé-burkina-faso",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/bissap-burkinab-burkina-faso.jpg"
+    },
+    {
+      "slug": "blablá-sao-tome-and-principe",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/blabl-sao-tome-and-principe.jpg"
+    },
+    {
+      "slug": "bôbô-de-camarão-sao-tome-and-principe",
+      "image_url": "https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "slug": "bol-renversé-mauritius",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/bol-renvers-mauritius.jpg"
+    },
+    {
+      "slug": "bolinhos-de-feijão-guinea-bissau",
+      "image_url": "https://images.unsplash.com/photo-1548940740-204726a19be3?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "slug": "bouillie-de-mais-guinée-guinea",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/bouillie-de-mais-guin-e-guinea.jpg"
+    },
+    {
+      "slug": "bouillon-brèdes-mauritius",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/bouillon-br-des-mauritius.jpg"
+    },
+    {
+      "slug": "boulettes-de-poisson-séché-chad",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/boulettes-de-poisson-s-ch-chad.jpg"
+    },
+    {
+      "slug": "bourgeois-grillé-seychelles",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/bourgeois-grill-seychelles.jpg"
+    },
+    {
+      "slug": "camarão-com-alho-mozambique",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/camar-o-com-alho-mozambique.jpg"
+    },
+    {
+      "slug": "chabéu-guinea-bissau",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/chab-u-guinea-bissau.jpg"
+    },
+    {
+      "slug": "deutsch-südwest-kaffee-namibia",
+      "image_url": "https://images.unsplash.com/photo-1605007493699-af65834f8a00?auto=format&fit=crop&w=800&q=80&sig=102"
+    },
+    {
+      "slug": "djenkoumé-togo-togo",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/djenkoum-togo-togo.jpg"
+    },
+    {
+      "slug": "feijão-com-oleo-de-palma-angola",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/relevance/feijao-com-oleo-de-palma-angola.jpg"
+    },
+    {
+      "slug": "feijoada-de-bijagós-guinea-bissau",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/feijoada-de-bijag-s-guinea-bissau.jpg"
+    },
+    {
+      "slug": "frango-à-cabidela-santomense-sao-tome-and-principe",
+      "image_url": "https://images.unsplash.com/photo-1518492104633-130d0cc84637?auto=format&fit=crop&w=1200&q=80"
+    },
+    {
+      "slug": "grüner-spargel-namibia",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/gr-ner-spargel-namibia.jpg"
+    },
+    {
+      "slug": "kuli-kuli-béninois-benin",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/kuli-kuli-b-ninois-benin.jpg"
+    },
+    {
+      "slug": "lüderitz-oysters-namibia",
+      "image_url": "https://images.unsplash.com/photo-1632789395770-20e6f63be806?auto=format&fit=crop&w=800&q=80&sig=104"
+    },
+    {
+      "slug": "pãozinho-mozambique",
+      "image_url": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80&sig=68"
+    },
+    {
+      "slug": "poisson-à-la-sauce-coco-comoros",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/poisson-la-sauce-coco-comoros.jpg"
+    },
+    {
+      "slug": "poisson-braisé-conakry-guinea",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/poisson-brais-conakry-guinea.jpg"
+    },
+    {
+      "slug": "poisson-salé-aux-bananes-gabon",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/poisson-sal-aux-bananes-gabon.jpg"
+    },
+    {
+      "slug": "poulet-à-la-moambé-centrafricain-central-african-republic",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/poulet-la-moamb-centrafricain-central-african-republic.jpg"
+    },
+    {
+      "slug": "poulet-à-la-nyembwe-congo-republic-of-the-congo",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/poulet-la-nyembwe-congo-republic-of-the-congo.jpg"
+    },
+    {
+      "slug": "poulet-à-la-vanille-comorien-comoros",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/poulet-la-vanille-comorien-comoros.jpg"
+    },
+    {
+      "slug": "poulet-à-larachide-tchadien-chad",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/poulet-larachide-tchadien-chad.jpg"
+    },
+    {
+      "slug": "poulet-kedjenou-guinée-guinea",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/poulet-kedjenou-guin-e-guinea.jpg"
+    },
+    {
+      "slug": "prego-no-pão-mozambique",
+      "image_url": "https://static.wixstatic.com/media/3c6599_d78c430659f545faa9626fca4c987d44~mv2.jpg/v1/fill/w_569,h_720,al_c,q_85/3c6599_d78c430659f545faa9626fca4c987d44~mv2.jpg"
+    },
+    {
+      "slug": "sauce-feuille-guinée-guinea",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/sauce-feuille-guin-e-guinea.jpg"
+    },
+    {
+      "slug": "sigá-guinea-bissau",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/sig-guinea-bissau.jpg"
+    },
+    {
+      "slug": "thieré-mauritanien-mauritania",
+      "image_url": "https://qfctezxqcomhrasrsvjg.supabase.co/storage/v1/object/public/recipe-uploads/recipe-images/fixed/thier-mauritanien-mauritania.jpg"
+    }
+  ],
+  "hubs": [
+    {
+      "country": "Cape Verde",
+      "n": 12
+    },
+    {
+      "country": "Gabon",
+      "n": 20
+    },
+    {
+      "country": "Republic of the Congo",
+      "n": 20
+    },
+    {
+      "country": "Tanzania",
+      "n": 30
+    },
+    {
+      "country": "Uganda",
+      "n": 36
+    }
+  ]
+}

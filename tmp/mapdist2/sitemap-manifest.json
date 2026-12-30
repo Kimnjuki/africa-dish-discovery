@@ -1,0 +1,26 @@
+{
+  "generatedAt": "2026-12-29T14:04:20.081Z",
+  "site": "https://www.ladhaquest.com",
+  "submitInBing": "https://www.ladhaquest.com/sitemap.xml",
+  "submitInGsc": "https://www.ladhaquest.com/sitemap.xml",
+  "files": [
+    "sitemap-pages.xml",
+    "sitemap-recipes.xml",
+    "sitemap-countries.xml",
+    "sitemap-blog.xml"
+  ],
+  "excluded": {
+    "aliasOrSoft404": 0,
+    "egyptMinaWhenBaseExists": 0,
+    "cookbookRightsQuarantine": 1
+  },
+  "counts": {
+    "pages": 89,
+    "t36Collections": 4,
+    "recipes": 1306,
+    "recipeImages": 1299,
+    "countries": 54,
+    "blog": 12,
+    "totalUrls": 1461
+  }
+}
