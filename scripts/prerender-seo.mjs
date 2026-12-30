@@ -58,6 +58,8 @@ import { loadTs } from "./lib-load-ts.mjs";
 import { COLLECTION_LINKS, moreCollections } from "../src/lib/collectionLinks.mjs";
 import { nextInRotation, seoTitle } from "../src/lib/seoTitle.mjs";
 import { recipeModifiedDate } from "../src/lib/recipeModifiedDate.mjs";
+import { ARTICLE_PILLARS, schemaDates } from "../src/lib/contentDates.mjs";
+import { readLedger } from "./lib-content-dates.mjs";
 import { NOT_FOUND_DESCRIPTION, NOT_FOUND_LINKS, NOT_FOUND_TITLE } from "../src/lib/notFoundLinks.mjs";
 import { publishGateBlocks } from "../src/lib/publishGate.mjs";
 import { CULTURAL_NOTE_SAFETY, culturalNoteMeta, isCulturalNote } from "../src/lib/culturalNotePages.mjs";
@@ -75,7 +77,9 @@ const HARD_NOT_FOUND_RECIPE_SLUGS = new Set(
     p.slice("/recipe/".length).replace(/\/$/, "")
   )
 );
-const SEO_DATE = new Date().toISOString().slice(0, 10);
+/** Known dates. scripts/apply-content-dates.mjs has the final say once every shell is finished. */
+const LEDGER = readLedger();
+const modifiedOn = (path) => (LEDGER[path]?.dateModified ? { dateModified: LEDGER[path].dateModified } : {});
 /** @type {Map<string, { href: string, label: string }[]>} */
 const pillarFeaturedRecipeLinks = new Map();
 
@@ -186,8 +190,7 @@ function articleSchema({ headline, description, url, image, published, modified,
     headline: String(headline || "").slice(0, 110),
     description,
     image: image || `${site}/og-image.jpg`,
-    ...(published ? { datePublished: published } : {}),
-    dateModified: modified || SEO_DATE,
+    ...schemaDates({ datePublished: published, dateModified: modified }),
     ...(section ? { articleSection: section } : {}),
     author: { "@type": "Organization", name: "LadhaQuest", url: site },
     publisher: {
@@ -211,9 +214,6 @@ function moreLinksHtml(heading, links) {
 function relatedLinksHtml(path) {
   return moreLinksHtml(RELATED_LINKS_HEADING, relatedLinks(path));
 }
-
-/** Topic hubs written as articles, not recipe listings. */
-const ARTICLE_PILLARS = new Set(["/african-breakfast-recipes", "/african-staple-foods"]);
 
 function injectJsonLd(html, data) {
   return html.replace(
@@ -602,6 +602,7 @@ function injectMeta(html, recipeRaw, rating = null, relatedRecipes = []) {
   const totalTime = toIsoDuration(times.total);
   const alternateName = collectAlternateNames(recipe);
   const photoCredit = recipePhotoCredit(recipe);
+  const dates = LEDGER[`/recipe/${publicSlug}`] || { datePublished: recipe.created_at, dateModified: recipeModifiedDate(recipe) };
 
   const schema = {
     "@context": "https://schema.org/",
@@ -633,8 +634,7 @@ function injectMeta(html, recipeRaw, rating = null, relatedRecipes = []) {
     url: canonical,
     mainEntityOfPage: canonical,
     isAccessibleForFree: true,
-    datePublished: recipe.created_at || undefined,
-    dateModified: recipeModifiedDate(recipe),
+    ...schemaDates(dates),
   };
 
   const nutrition = buildRecipeNutrition(recipe);
@@ -857,8 +857,8 @@ function injectMeta(html, recipeRaw, rating = null, relatedRecipes = []) {
         description,
         url: canonical,
         image: images.length ? images : undefined,
-        published: recipe.created_at,
-        modified: recipeModifiedDate(recipe),
+        published: dates.datePublished,
+        modified: dates.dateModified,
         section: recipe.country ? `${recipe.country} recipes` : "Recipes",
       })
     )}</script>`,
@@ -1243,10 +1243,10 @@ function shellPage(html, { title, description, canonical, h1, path, article = fa
       name: h1,
       description,
       url: canonical,
-      dateModified: SEO_DATE,
+      ...modifiedOn(path),
       isPartOf: { "@type": "WebSite", name: "LadhaQuest", url: site },
     });
-    if (article) out = injectJsonLd(out, articleSchema({ headline: h1, description, url: canonical }));
+    if (article) out = injectJsonLd(out, articleSchema({ headline: h1, description, url: canonical, published: LEDGER[path]?.datePublished, modified: LEDGER[path]?.dateModified }));
   }
   return out;
 }
@@ -1365,8 +1365,8 @@ function readStaticBlog() {
     seoTitle: post.seoTitle,
     excerpt: post.excerpt || "",
     content: post.content || post.excerpt || "",
-    publishedAt: post.publishedAt || SEO_DATE,
-    updatedAt: post.publishedAt || SEO_DATE,
+    publishedAt: post.publishedAt || "",
+    updatedAt: post.publishedAt || "",
     author: post.author || "LadhaQuest Team",
   }));
 }
@@ -1379,7 +1379,7 @@ function publishBlogPost(post, morePosts = []) {
   const title = seoTitle(post.title, post.seoTitle);
   const description = clipMeta(post.excerpt || post.title);
   const canonical = `${site}/blog/${post.slug}`;
-  const published = String(post.publishedAt || post.published_at || SEO_DATE).slice(0, 10);
+  const published = String(post.publishedAt || post.published_at || "").slice(0, 10);
   const modified = String(post.updatedAt || post.updated_at || published).slice(0, 10);
   const bodyHtml = markdownishToHtml(post.content || post.excerpt || post.title);
   let html = shellPage(baseHtml, {
@@ -1395,7 +1395,7 @@ function publishBlogPost(post, morePosts = []) {
           <article>
             <h1>${escapeHtml(post.title)}</h1>
             <p>${escapeHtml(post.excerpt || description)}</p>
-            <p><strong>Published:</strong> ${escapeHtml(published)} · <a href="/blog">African food blog</a></p>
+            <p>${published ? `<strong>Published:</strong> ${escapeHtml(published)} · ` : ""}<a href="/blog">African food blog</a></p>
             ${bodyHtml}
             ${relatedLinksHtml(`/blog/${post.slug}`)}
             <p><a href="/recipe-index">Browse recipes</a> · <a href="/countries">Country food guides</a></p>
@@ -1409,8 +1409,7 @@ function publishBlogPost(post, morePosts = []) {
     "@type": "BlogPosting",
     headline: post.title,
     description,
-    datePublished: published,
-    dateModified: modified,
+    ...schemaDates({ datePublished: published, dateModified: modified }),
         author: { "@type": "Organization", name: post.author_name || post.author || "LadhaQuest" },
     publisher: { "@type": "Organization", name: "LadhaQuest", url: site },
     mainEntityOfPage: canonical,
@@ -1500,7 +1499,7 @@ function publishSupportingShells() {
       "@type": "LearningResource",
       name: lesson.title,
       description: lesson.summary,
-      dateModified: SEO_DATE,
+      ...schemaDates(LEDGER[`/academy/${lesson.slug}`]),
       url: `${site}/academy/${lesson.slug}`,
     });
     publishHtml(`academy/${lesson.slug}`, html);
@@ -1795,7 +1794,7 @@ if (!url || !key) {
         description,
         url: canonical,
         about: { "@type": "Country", name },
-        dateModified: SEO_DATE,
+        ...modifiedOn(`/country/${slug}`),
         isPartOf: { "@type": "WebSite", name: "LadhaQuest", url: site },
         mainEntity: {
           "@type": "ItemList",

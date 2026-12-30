@@ -1,6 +1,8 @@
 import { useEffect, useMemo, useRef, useState, useCallback } from "react";
 import { Link, Navigate, useParams } from "react-router-dom";
 import Navigation from "@/components/Navigation";
+import { UpdatedDate } from "@/components/seo/ContentDates";
+import { recipeModifiedDate } from "@/lib/recipeModifiedDate.mjs";
 import { RelatedLinks } from "@/components/seo/RelatedLinks";
 import Footer from "@/components/Footer";
 import { PageMeta } from "@/components/seo/PageMeta";
@@ -772,6 +774,11 @@ const RecipeDetail = () => {
                     </div>
                   </div>
                   <RecipeTrustNotice verificationStatus={recipe.verification_status} isVerifiedAuthentic={recipe.is_verified_authentic} safetyNotes={recipe.safety_notes} itemType={recipe.item_type} className="mt-4" />
+                  <UpdatedDate
+                    path={`/recipe/${publicSlug || slug}`}
+                    fallback={{ datePublished: recipe.created_at || undefined, dateModified: recipeModifiedDate(recipe) }}
+                    className="mt-3 text-xs text-muted-foreground"
+                  />
                   <RecipeRecordStatus
                     hasPhoto={Boolean(recipe.image_url) && !isRecipeIllustration(recipe)}
                     localNameCount={localNames.length}

@@ -1,12 +1,15 @@
 import { useEffect } from 'react';
 import { BlogPost } from '@/data/blogPosts';
+import { useContentDates } from '@/hooks/useContentDates';
 
 interface BlogSchemaProps {
   post: BlogPost;
 }
 
 export const BlogSchema = ({ post }: BlogSchemaProps) => {
+  const { dates, pending } = useContentDates(`/blog/${post.slug}`);
   useEffect(() => {
+    if (pending) return;
     const schema = {
       "@context": "https://schema.org",
       "@type": "BlogPosting",
@@ -25,8 +28,8 @@ export const BlogSchema = ({ post }: BlogSchemaProps) => {
           "url": "https://www.ladhaquest.com/pwa-512x512.png"
         }
       },
-      "datePublished": post.publishedAt,
-      "dateModified": post.publishedAt,
+      "datePublished": dates?.datePublished || post.publishedAt,
+      "dateModified": dates?.dateModified || post.publishedAt,
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": `https://www.ladhaquest.com/blog/${post.slug}`
@@ -53,7 +56,7 @@ export const BlogSchema = ({ post }: BlogSchemaProps) => {
         script.remove();
       }
     };
-  }, [post]);
+  }, [post, dates, pending]);
 
   return null;
 };

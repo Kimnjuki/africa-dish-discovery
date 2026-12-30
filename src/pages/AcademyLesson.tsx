@@ -1,5 +1,6 @@
 import { Link, useParams } from "react-router-dom";
 import Navigation from "@/components/Navigation";
+import { UpdatedDate } from "@/components/seo/ContentDates";
 import { RelatedLinks } from "@/components/seo/RelatedLinks";
 import Footer from "@/components/Footer";
 import { PageMeta } from "@/components/seo/PageMeta";
@@ -32,6 +33,7 @@ const AcademyLesson = () => {
         />
         <h1 className="mb-4 text-3xl font-bold">{lesson.title}</h1>
         <p className="mb-8 text-muted-foreground">{lesson.summary}</p>
+        <UpdatedDate path={`/academy/${lesson.slug}`} className="-mt-6 mb-8 text-sm text-muted-foreground" />
         {lesson.body.map((p) => (
           <p key={p.slice(0, 40)} className="mb-4 leading-relaxed text-foreground">
             {p}

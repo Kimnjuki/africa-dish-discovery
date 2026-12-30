@@ -1,6 +1,7 @@
 import { Link, useLocation } from "react-router-dom";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
+import { UpdatedDate } from "@/components/seo/ContentDates";
 import { PageMeta } from "@/components/seo/PageMeta";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { FaqSchema } from "@/components/seo/FaqSchema";
@@ -75,6 +76,7 @@ const ComparisonGuide = () => {
               </div>
             )}
             <p className="text-muted-foreground leading-relaxed">{guide.intro}</p>
+            <UpdatedDate path={guide.path} className="mt-3 text-sm text-muted-foreground" />
           </header>
 
           {guide.sections.map((section) => (

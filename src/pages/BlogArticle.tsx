@@ -1,6 +1,7 @@
 import { useParams, Link } from "react-router-dom";
 import { ArrowLeft, Clock, User, Calendar, Share2, Bookmark, Tag } from "lucide-react";
 import Navigation from "@/components/Navigation";
+import { UpdatedDate } from "@/components/seo/ContentDates";
 import { RelatedLinks } from "@/components/seo/RelatedLinks";
 import Footer from "@/components/Footer";
 import { PageMeta } from "@/components/seo/PageMeta";
@@ -237,6 +238,7 @@ const BlogArticle = () => {
                   <Calendar className="w-4 h-4" />
                   {formatDate(post.publishedAt)}
                 </span>
+                <UpdatedDate path={`/blog/${post.slug}`} fallback={{ datePublished: post.publishedAt, dateModified: post.publishedAt }} className="" />
                 <span className="flex items-center gap-2">
                   <Clock className="w-4 h-4" />
                   {post.readTime}

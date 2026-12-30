@@ -3,6 +3,8 @@ import { Link, useLocation } from "react-router-dom";
 import Navigation from "@/components/Navigation";
 import { RelatedLinks } from "@/components/seo/RelatedLinks";
 import Footer from "@/components/Footer";
+import { UpdatedDate } from "@/components/seo/ContentDates";
+import { isDatedArticle } from "@/lib/contentDates.mjs";
 import { PageMeta } from "@/components/seo/PageMeta";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { FaqSchema } from "@/components/seo/FaqSchema";
@@ -173,6 +175,7 @@ const SeoPillar = () => {
               {pillar.directAnswer}
             </p>
             <p className="text-muted-foreground leading-relaxed">{pillar.intro}</p>
+            {isDatedArticle(pillar.path) && <UpdatedDate path={pillar.path} className="mt-3 text-sm text-muted-foreground" />}
           </header>
 
           {pillar.sections.map((section) => (

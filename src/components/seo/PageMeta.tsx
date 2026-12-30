@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
 import { toCanonicalUrl } from '@/lib/recipeSeoOverrides';
 import { buildHreflangAlternates } from '@/lib/hreflang';
+import { isDatedArticle } from '@/lib/contentDates.mjs';
 
 interface PageMetaProps {
   title: string;
@@ -96,6 +97,9 @@ export const PageMeta = ({
     // Pinterest Rich Pin / Discover-friendly hints (T-B3)
     updateMeta('pinterest-rich-pin', 'true');
     updateMeta('article:author', 'LadhaQuest', true);
+    if (!isDatedArticle(window.location.pathname.replace(/\/+$/, ''))) {
+      document.querySelectorAll('meta[property="article:published_time"], meta[property="article:modified_time"]').forEach((el) => el.remove());
+    }
 
     // Canonical URL (always slash-free on www)
     if (safeCanonical) {

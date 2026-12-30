@@ -15,6 +15,8 @@ import {
 } from "@/lib/recipeSchemaPolicy.mjs";
 import { recipeModifiedDate } from "@/lib/recipeModifiedDate.mjs";
 import { ingredientToText } from "@/lib/recipeUnits";
+import { useContentDates } from "@/hooks/useContentDates";
+import { canonicalRecipeSlug } from "@/lib/recipeSlugAliases.mjs";
 
 export interface RecipeSchemaRating {
   average: number;
@@ -91,7 +93,9 @@ export const RecipeSchema = ({
   rating = null,
   siteOrigin = "https://www.ladhaquest.com",
 }: RecipeSchemaProps) => {
+  const { dates, pending } = useContentDates(recipe.slug ? `/recipe/${canonicalRecipeSlug(recipe.slug)}` : null);
   useEffect(() => {
+    if (pending) return;
     const slug = recipe.slug || "";
     // T12 canonical columns first (minutes), then legacy prep_time / cook_time via resolveRecipeTimes.
     const times = resolveRecipeTimes({
@@ -144,8 +148,8 @@ export const RecipeSchema = ({
         name: "LadhaQuest",
         url: siteOrigin,
       },
-      datePublished: recipe.created_at || undefined,
-      dateModified: recipeModifiedDate(recipe),
+      datePublished: (dates ? dates.datePublished : recipe.created_at) || undefined,
+      dateModified: dates?.dateModified || recipeModifiedDate(recipe),
       description:
         recipe.summary ||
         recipe.brief_description ||
@@ -256,7 +260,7 @@ export const RecipeSchema = ({
     return () => {
       document.getElementById(scriptId)?.remove();
     };
-  }, [recipe, authorName, authorUrl, rating, siteOrigin]);
+  }, [recipe, authorName, authorUrl, rating, siteOrigin, dates, pending]);
 
   // The prerendered Article node describes this recipe only, so drop it on the way to another page.
   const pageSlug = recipe.slug;

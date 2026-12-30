@@ -188,6 +188,12 @@ function shellFromTemplate(template, { title, description, canonical, keywords, 
     `<meta name="twitter:title" content="${escapeHtml(title)}" />`
   );
   out = out.replace(/<main>[\s\S]*?<\/main>/i, mainHtml);
+  // The template's WebPage node describes /countries.
+  const h1 = decodeHtml(mainHtml.match(/<h1>([^<]*)<\/h1>/)?.[1] || title);
+  out = out.replace(/<script type="application\/ld\+json">(\{[^<]*"@type":"WebPage"[\s\S]*?)<\/script>/, (_m, body) => {
+    const { dateModified, ...page } = JSON.parse(body);
+    return `<script type="application/ld+json">${JSON.stringify({ ...page, name: h1, description, url: canonical })}</script>`;
+  });
   return out;
 }
 
