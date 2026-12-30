@@ -1575,6 +1575,10 @@ export type Database = {
           created_at: string | null
           id: string
           made_it: boolean | null
+          moderation_status: string
+          moderated_at: string | null
+          moderated_by: string | null
+          moderation_note: string | null
           rating: number
           recipe_id: string
           review_text: string | null
@@ -1586,6 +1590,10 @@ export type Database = {
           created_at?: string | null
           id?: string
           made_it?: boolean | null
+          moderation_status?: string
+          moderated_at?: string | null
+          moderated_by?: string | null
+          moderation_note?: string | null
           rating: number
           recipe_id: string
           review_text?: string | null
@@ -1597,6 +1605,10 @@ export type Database = {
           created_at?: string | null
           id?: string
           made_it?: boolean | null
+          moderation_status?: string
+          moderated_at?: string | null
+          moderated_by?: string | null
+          moderation_note?: string | null
           rating?: number
           recipe_id?: string
           review_text?: string | null
@@ -2769,6 +2781,122 @@ export type Database = {
           },
         ]
       }
+      recipe_steps: {
+        Row: {
+          created_at: string
+          duration_seconds: number | null
+          heat_note: string | null
+          id: string
+          instruction: string
+          recipe_id: string
+          step_number: number
+          temperature_c: number | null
+        }
+        Insert: {
+          created_at?: string
+          duration_seconds?: number | null
+          heat_note?: string | null
+          id?: string
+          instruction: string
+          recipe_id: string
+          step_number: number
+          temperature_c?: number | null
+        }
+        Update: {
+          created_at?: string
+          duration_seconds?: number | null
+          heat_note?: string | null
+          id?: string
+          instruction?: string
+          recipe_id?: string
+          step_number?: number
+          temperature_c?: number | null
+        }
+        Relationships: [
+          {
+            foreignKeyName: "recipe_steps_recipe_id_fkey"
+            columns: ["recipe_id"]
+            isOneToOne: false
+            referencedRelation: "recipes"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      recipe_terms: {
+        Row: {
+          created_at: string
+          recipe_id: string
+          source: string
+          term_id: string
+          verification: string
+        }
+        Insert: {
+          created_at?: string
+          recipe_id: string
+          source?: string
+          term_id: string
+          verification?: string
+        }
+        Update: {
+          created_at?: string
+          recipe_id?: string
+          source?: string
+          term_id?: string
+          verification?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "recipe_terms_recipe_id_fkey"
+            columns: ["recipe_id"]
+            isOneToOne: false
+            referencedRelation: "recipes"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "recipe_terms_term_id_fkey"
+            columns: ["term_id"]
+            isOneToOne: false
+            referencedRelation: "taxonomy_terms"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
+      taxonomy_terms: {
+        Row: {
+          aliases: string[]
+          created_at: string
+          description: string | null
+          id: string
+          is_active: boolean
+          label: string
+          slug: string
+          sort_order: number
+          type: string
+        }
+        Insert: {
+          aliases?: string[]
+          created_at?: string
+          description?: string | null
+          id?: string
+          is_active?: boolean
+          label: string
+          slug: string
+          sort_order?: number
+          type: string
+        }
+        Update: {
+          aliases?: string[]
+          created_at?: string
+          description?: string | null
+          id?: string
+          is_active?: boolean
+          label?: string
+          slug?: string
+          sort_order?: number
+          type?: string
+        }
+        Relationships: []
+      }
       recipe_publish_readiness: {
         Row: {
           blockers: string[] | null
@@ -2922,6 +3050,10 @@ export type Database = {
       regenerate_household_invite_code: {
         Args: { p_household_id: string }
         Returns: string
+      }
+      record_cook: {
+        Args: { p_completion?: number; p_duration_seconds?: number | null; p_recipe: string }
+        Returns: undefined
       }
       resolve_recipe_ingredient_line: {
         Args: { p_ingredient_id: string | null; p_queue_id: string }

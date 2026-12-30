@@ -89,15 +89,14 @@ const Meals = () => {
 
   const fetchRecipes = async () => {
     try {
-      const { applyPublicRecipeGate } = await import("@/lib/recipe-lifecycle");
-      const { data, error } = await applyPublicRecipeGate(
-        supabase
-          .from("recipes")
-          .select(
-            "id,name,slug,country,summary,prep_time,cook_time,prep_time_minutes,cook_time_minutes,total_time_minutes,servings,difficulty,tags,ingredients,steps,image_url,category,calories,protein,carbs,fats"
-          )
-          .or("is_african.eq.true,continent.eq.Africa")
-      )
+      const { data, error } = await supabase
+        .from("recipes")
+        .select(
+          "id,name,slug,country,summary,prep_time,cook_time,prep_time_minutes,cook_time_minutes,total_time_minutes,servings,difficulty,tags,ingredients,steps,image_url,category,calories,protein,carbs,fats"
+        )
+        .or("is_african.eq.true,continent.eq.Africa")
+        .eq("status", "published")
+        .eq("noindex", false)
         .order("created_at", { ascending: false })
         .limit(120);
 

@@ -95,12 +95,12 @@ export const RecipeReviews = ({
       // Fallback if view empty — approved ratings only (UGC / AdSense policy).
       const { data: allReviews } = await supabase
         .from("recipe_reviews")
-        .select("rating, moderation_status")
+        .select("*")
         .eq("recipe_id", recipeId);
 
       const approved = (allReviews || []).filter((r) => {
         const status = String(
-          (r as { moderation_status?: string | null }).moderation_status || "approved"
+          (r as typeof r & { moderation_status?: string | null }).moderation_status || "approved"
         ).toLowerCase();
         return status === "approved" || status === "";
       });
@@ -301,7 +301,7 @@ export const RecipeReviews = ({
           moderation_status: payload.moderation_status,
         },
       });
-      if (!result.ok) throw new Error(result.message);
+      if ("message" in result) throw new Error(result.message);
       toast.success(
         userReview
           ? "Review updated"

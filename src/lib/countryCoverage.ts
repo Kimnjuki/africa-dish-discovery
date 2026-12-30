@@ -5,7 +5,6 @@
  */
 
 import { supabase } from "@/integrations/supabase/client";
-import { applyPublicRecipeGate } from "@/lib/recipe-lifecycle";
 import {
   AFRICAN_COUNTRY_COUNT,
   COUNTRY_DEFS,
@@ -41,12 +40,12 @@ export async function fetchCountryCoverage(): Promise<CountryCoverageSnapshot> {
   const PAGE = 1000;
 
   for (let from = 0; from < 8000; from += PAGE) {
-    const { data, error } = await applyPublicRecipeGate(
-      supabase
-        .from("recipes")
-        .select("country")
-        .or("is_african.eq.true,continent.eq.Africa")
-    )
+    const { data, error } = await supabase
+      .from("recipes")
+      .select("country")
+      .or("is_african.eq.true,continent.eq.Africa")
+      .eq("status", "published")
+      .eq("noindex", false)
       .not("country", "is", null)
       .range(from, from + PAGE - 1);
 

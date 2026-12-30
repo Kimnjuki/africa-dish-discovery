@@ -7,9 +7,7 @@
 export const DISH_ALIAS_GROUPS: string[][] = [
   // Orthographic / diaspora spellings of the SAME dish (safe for equal ranking).
   ["jollof", "jolof", "jellof", "djolof", "jollof rice", "jolof rice"],
-  ["ugali", "ngali", "ogali"],
-  ["nsima", "nshima"],
-  ["sadza"],
+  ["ugali", "ngali", "ogali", "nsima", "nshima", "sadza"],
   ["pap", "mealie meal", "mealiepap", "mealie pap"],
   ["posho"],
   ["injera", "enjera", "injera bread"],

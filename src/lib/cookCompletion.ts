@@ -72,7 +72,7 @@ export async function submitQuickCookRating(opts: {
         moderation_status: "approved",
       },
     });
-    if (!result.ok) return { ok: false, reason: result.message };
+    if ("message" in result) return { ok: false, reason: result.message };
     return { ok: true };
   } catch (e) {
     return { ok: false, reason: e instanceof Error ? e.message : "unknown" };

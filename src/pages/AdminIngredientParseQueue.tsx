@@ -125,7 +125,7 @@ export default function AdminIngredientParseQueue() {
 
   return (
     <div className="min-h-screen flex flex-col">
-      <PageMeta title="Ingredient parse queue | Admin" noIndex />
+      <PageMeta title="Ingredient parse queue | Admin" description="Review ingredient parse candidates." noIndex />
       <Navigation />
       <main className="container mx-auto max-w-5xl flex-1 px-4 py-8">
         <div className="mb-6 flex flex-wrap items-end justify-between gap-3">

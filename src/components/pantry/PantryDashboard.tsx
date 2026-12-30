@@ -142,9 +142,12 @@ const PantryDashboard = () => {
           return;
         }
         const recipeIds = ranked.map((r) => r.recipe_id);
-        const { data: recipes } = await applyPublicRecipeGate(
-          supabase.from("recipes").select("id,name,slug").in("id", recipeIds)
-        );
+        const { data: recipes } = await supabase
+          .from("recipes")
+          .select("id,name,slug")
+          .in("id", recipeIds)
+          .eq("status", "published")
+          .eq("noindex", false);
         if (cancelled) return;
         const meta = new Map((recipes || []).map((r) => [r.id, r]));
         const merged = ranked

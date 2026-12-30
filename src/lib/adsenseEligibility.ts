@@ -10,6 +10,9 @@ type RecipeLike = {
   slug?: string | null;
   summary?: string | null;
   brief_description?: string | null;
+  history?: string | null;
+  category?: string | null;
+  tags?: string[] | null;
   ingredients?: unknown;
   steps?: unknown;
   country?: string | null;

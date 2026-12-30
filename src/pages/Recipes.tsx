@@ -98,10 +98,12 @@ const Recipes = () => {
     try {
       setLoading(true);
 
-      const { applyPublicRecipeGate } = await import("@/lib/recipe-lifecycle");
-      const { data, error } = await applyPublicRecipeGate(
-        supabase.from("recipes").select(LIST_SELECT).or("is_african.eq.true,continent.eq.Africa")
-      )
+      const { data, error } = await supabase
+        .from("recipes")
+        .select(LIST_SELECT)
+        .or("is_african.eq.true,continent.eq.Africa")
+        .eq("status", "published")
+        .eq("noindex", false)
         .order("created_at", { ascending: false })
         .limit(PAGE_LIMIT);
 
@@ -140,7 +142,7 @@ const Recipes = () => {
     try {
       const { addFavorite } = await import("@/lib/api/favorites");
       const result = await addFavorite({ userId: user.id, recipeId });
-      if (!result.ok) {
+      if ("message" in result) {
         toast.error(result.message);
         return;
       }

@@ -28,7 +28,7 @@ import { LocalNameToggle, usePreferLocalNames } from "@/components/recipe/LocalN
 import { shouldIndexFacetUrl, canonicalForFacetUrl } from "@/lib/facetIndexation";
 import { countryPath, facetCountryLabel, sameCountry } from "@/lib/countryCanonical";
 import { track, EVENTS } from "@/lib/analytics";
-import { applyPublicRecipeGate, isPubliclyPublished } from "@/lib/recipe-lifecycle";
+import { isPubliclyPublished } from "@/lib/recipe-lifecycle";
 import { canonicalRecipeSlug } from "@/lib/recipeSlugAliases.mjs";
 import { totalMinutes } from "@/lib/recipe-time";
 import { searchRecipes } from "@/lib/searchRecipes";
@@ -145,14 +145,14 @@ const RecipeIndex = () => {
       // Show list ASAP; enrich ingredient graph text afterward.
       // Default Africa-first catalog for topical authority; users can still
       // open ?continent=… facets once loaded (non-Africa rows simply absent here).
-      const recipeRes = await applyPublicRecipeGate(
-        supabase
-          .from("recipes")
-          .select(
-            "id,name,slug,country,continent,category,summary,difficulty,prep_time,cook_time,prep_time_minutes,cook_time_minutes,total_time_minutes,servings,tags,history,dietary_tags,image_url,ingredients,calories,protein,carbs,fats,status,noindex,content_rights_status,dishes(original_name_native)"
-          )
-          .or("is_african.eq.true,continent.eq.Africa")
-      )
+      const recipeRes = await supabase
+        .from("recipes")
+        .select(
+          "id,name,slug,country,continent,category,summary,difficulty,prep_time,cook_time,prep_time_minutes,cook_time_minutes,total_time_minutes,servings,tags,history,dietary_tags,image_url,ingredients,calories,protein,carbs,fats,status,noindex,content_rights_status,dishes(original_name_native)"
+        )
+        .or("is_african.eq.true,continent.eq.Africa")
+        .eq("status", "published")
+        .eq("noindex", false)
         .order("name", { ascending: true })
         .limit(1500);
       if (cancelled) return;

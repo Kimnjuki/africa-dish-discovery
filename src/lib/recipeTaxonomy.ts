@@ -2,29 +2,26 @@
  * T15: Read safe taxonomy terms (derived/verified diets only for filters).
  */
 import { supabase } from "@/integrations/supabase/client";
+import type { Tables } from "@/integrations/supabase/types";
 
 export interface RecipeDietTerm {
   slug: string;
   label: string;
 }
 
-const db = supabase as unknown as {
-  from: (table: string) => ReturnType<typeof supabase.from>;
-};
-
 /** Diet slugs on a recipe that are safe to show or filter (not legacy_claim). */
 export async function fetchRecipeDietTerms(recipeId: string): Promise<RecipeDietTerm[]> {
-  const { data, error } = await db
+  const { data, error } = await supabase
     .from("recipe_terms")
     .select("verification, taxonomy_terms!inner(slug,label,type)")
     .eq("recipe_id", recipeId);
 
   if (error || !data) return [];
 
-  return (data as Array<{
-    verification: string;
-    taxonomy_terms: { slug: string; label: string; type: string };
-  }>)
+  type DietJoin = Tables<"recipe_terms"> & {
+    taxonomy_terms: Pick<Tables<"taxonomy_terms">, "slug" | "label" | "type">;
+  };
+  return (data as unknown as DietJoin[])
     .filter(
       (row) =>
         row.taxonomy_terms?.type === "diet" &&
@@ -43,18 +40,17 @@ export async function fetchDietTermsByRecipeIds(
   const out = new Map<string, RecipeDietTerm[]>();
   if (!recipeIds.length) return out;
 
-  const { data, error } = await db
+  const { data, error } = await supabase
     .from("recipe_terms")
     .select("recipe_id, verification, taxonomy_terms!inner(slug,label,type)")
     .in("recipe_id", recipeIds);
 
   if (error || !data) return out;
 
-  for (const row of data as Array<{
-    recipe_id: string;
-    verification: string;
-    taxonomy_terms: { slug: string; label: string; type: string };
-  }>) {
+  type DietJoin = Tables<"recipe_terms"> & {
+    taxonomy_terms: Pick<Tables<"taxonomy_terms">, "slug" | "label" | "type">;
+  };
+  for (const row of data as unknown as DietJoin[]) {
     if (
       row.taxonomy_terms?.type !== "diet" ||
       !["derived", "verified"].includes(row.verification)

@@ -49,12 +49,13 @@ const FeaturedRecipes = () => {
       const africaFilter = "is_african.eq.true,continent.eq.Africa";
       const listCols =
         "id,name,slug,country,summary,prep_time,cook_time,prep_time_minutes,cook_time_minutes,total_time_minutes,servings,difficulty,tags,history,image_url,calories,protein,carbs,fats,ingredients,steps,status,noindex,content_rights_status";
-      const { applyPublicRecipeGate, isPubliclyPublished } = await import(
-        "@/lib/recipe-lifecycle"
-      );
-      const { data, error } = await applyPublicRecipeGate(
-        supabase.from("recipes").select(listCols).or(africaFilter)
-      )
+      const { isPubliclyPublished } = await import("@/lib/recipe-lifecycle");
+      const { data, error } = await supabase
+        .from("recipes")
+        .select(listCols)
+        .or(africaFilter)
+        .eq("status", "published")
+        .eq("noindex", false)
         .not("image_url", "is", null)
         .order("created_at", { ascending: false })
         .limit(24);
@@ -62,9 +63,12 @@ const FeaturedRecipes = () => {
       if (error) throw error;
       let rows = (data || []).filter((r) => isPubliclyPublished(r)).slice(0, 6);
       if (rows.length < 6) {
-        const { data: fallback } = await applyPublicRecipeGate(
-          supabase.from("recipes").select(listCols).or(africaFilter)
-        )
+        const { data: fallback } = await supabase
+          .from("recipes")
+          .select(listCols)
+          .or(africaFilter)
+          .eq("status", "published")
+          .eq("noindex", false)
           .order("created_at", { ascending: false })
           .limit(24);
         rows = (fallback || rows).filter((r) => isPubliclyPublished(r)).slice(0, 6);
@@ -90,7 +94,7 @@ const FeaturedRecipes = () => {
     try {
       const { addFavorite } = await import("@/lib/api/favorites");
       const result = await addFavorite({ userId: user.id, recipeId: recipe.id });
-      if (!result.ok) {
+      if ("message" in result) {
         toast.error(result.message);
         return;
       }

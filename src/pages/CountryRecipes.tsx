@@ -90,15 +90,14 @@ const CountryRecipes = () => {
     }
     (async () => {
       setLoading(true);
-      const { applyPublicRecipeGate } = await import("@/lib/recipe-lifecycle");
-      const { data } = await applyPublicRecipeGate(
-        supabase
-          .from("recipes")
-          .select(
-            "id,name,slug,image_url,brief_description,summary,difficulty,category,continent,prep_time,cook_time,prep_time_minutes,cook_time_minutes,total_time_minutes,servings,calories,protein,carbs,fats,tags,ingredients"
-          )
-          .or(countryPostgrestOr(canonicalSlug))
-      )
+      const { data } = await supabase
+        .from("recipes")
+        .select(
+          "id,name,slug,image_url,brief_description,summary,difficulty,category,continent,prep_time,cook_time,prep_time_minutes,cook_time_minutes,total_time_minutes,servings,calories,protein,carbs,fats,tags,ingredients"
+        )
+        .or(countryPostgrestOr(canonicalSlug))
+        .eq("status", "published")
+        .eq("noindex", false)
         .order("name")
         .limit(300);
 

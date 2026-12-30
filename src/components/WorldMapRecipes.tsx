@@ -296,7 +296,7 @@ const WorldMapRecipes = () => {
     try {
       const { addFavorite } = await import("@/lib/api/favorites");
       const result = await addFavorite({ userId: user.id, recipeId: recipe.id });
-      if (!result.ok) {
+      if ("message" in result) {
         toast.error(result.message);
         return;
       }

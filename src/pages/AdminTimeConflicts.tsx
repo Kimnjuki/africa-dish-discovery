@@ -110,7 +110,7 @@ export default function AdminTimeConflicts() {
 
   return (
     <div className="min-h-screen flex flex-col">
-      <PageMeta title="Time conflicts | Admin" noIndex />
+      <PageMeta title="Time conflicts | Admin" description="Review recipe preparation and cook time conflicts." noIndex />
       <Navigation />
       <main className="container mx-auto max-w-5xl flex-1 px-4 py-8">
         <div className="mb-6 flex flex-wrap items-end justify-between gap-3">

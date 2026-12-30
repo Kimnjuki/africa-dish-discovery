@@ -94,7 +94,7 @@ export default function AdminPublishReadiness() {
 
   return (
     <div className="min-h-screen flex flex-col">
-      <PageMeta title="Publish readiness | Admin" noIndex />
+      <PageMeta title="Publish readiness | Admin" description="Review recipe publication readiness." noIndex />
       <Navigation />
       <main className="container mx-auto max-w-5xl flex-1 px-4 py-8">
         <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
