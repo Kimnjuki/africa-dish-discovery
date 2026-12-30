@@ -3,6 +3,7 @@ import { useEffect } from "react";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import { PageMeta } from "@/components/seo/PageMeta";
+import { NOT_FOUND_DESCRIPTION, NOT_FOUND_LINKS, NOT_FOUND_TITLE } from "@/lib/notFoundLinks.mjs";
 
 const NotFound = () => {
   const location = useLocation();
@@ -14,9 +15,8 @@ const NotFound = () => {
   return (
     <div className="min-h-screen flex flex-col bg-background">
       <PageMeta
-        title="Page Not Found | LadhaQuest"
-        description="The page you requested could not be found on LadhaQuest."
-        canonical="https://www.ladhaquest.com/"
+        title={NOT_FOUND_TITLE}
+        description={NOT_FOUND_DESCRIPTION}
         noIndex
       />
       <Navigation />
@@ -26,14 +26,18 @@ const NotFound = () => {
           <p className="text-lg text-muted-foreground">
             That page does not exist. Try browsing recipes or return home.
           </p>
-          <div className="flex items-center justify-center gap-3">
-            <Link to="/" className="px-4 py-2 rounded-md bg-primary text-primary-foreground">
-              Home
-            </Link>
-            <Link to="/recipe-index" className="px-4 py-2 rounded-md border border-border">
-              Browse recipes
-            </Link>
-          </div>
+          <ul className="flex flex-wrap items-center justify-center gap-3">
+            {NOT_FOUND_LINKS.map((link, i) => (
+              <li key={link.href}>
+                <Link
+                  to={link.href}
+                  className={`inline-block px-4 py-2 rounded-md ${i === 0 ? "bg-primary text-primary-foreground" : "border border-border"}`}
+                >
+                  {link.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
       </main>
       <Footer />

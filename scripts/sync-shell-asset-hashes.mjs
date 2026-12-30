@@ -51,7 +51,7 @@ function walkHtmlFiles(dir, out = []) {
     const p = join(dir, name);
     const st = statSync(p);
     if (st.isDirectory()) walkHtmlFiles(p, out);
-    else if (name === "index.html") out.push(p);
+    else if (name === "index.html" || name === "404.html") out.push(p);
   }
   return out;
 }

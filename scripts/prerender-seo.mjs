@@ -56,6 +56,7 @@ import { collectionSeoDescription } from "../src/lib/collectionSeo.mjs";
 import { COLLECTION_LINKS, moreCollections } from "../src/lib/collectionLinks.mjs";
 import { nextInRotation, seoTitle } from "../src/lib/seoTitle.mjs";
 import { recipeModifiedDate } from "../src/lib/recipeModifiedDate.mjs";
+import { NOT_FOUND_DESCRIPTION, NOT_FOUND_LINKS, NOT_FOUND_TITLE } from "../src/lib/notFoundLinks.mjs";
 import { publishGateBlocks } from "../src/lib/publishGate.mjs";
 import { CULTURAL_NOTE_SAFETY, culturalNoteMeta, isCulturalNote } from "../src/lib/culturalNotePages.mjs";
 import { RECIPE_DESC_MAX, clipSeoDescription, recipeSeoDescription } from "../src/lib/seoDescription.mjs";
@@ -1558,6 +1559,29 @@ function publishSupportingShells() {
         </main>`
   );
   publishHtml("passport", passport);
+
+  // Served by nginx with status 404 for every unknown URL.
+  let notFound = shellPage(baseHtml, {
+    title: NOT_FOUND_TITLE,
+    description: NOT_FOUND_DESCRIPTION,
+    canonical: `${site}/404.html`,
+    h1: "Page not found",
+    path: "/404.html",
+  });
+  notFound = notFound
+    .replace(/<meta\s+name="robots"\s+content="[^"]*"\s*\/?>/i, `<meta name="robots" content="noindex, follow" />`)
+    .replace(/\s*<link\s+rel="canonical"[^>]*>/i, "")
+    .replace(/\s*<meta\s+property="og:url"[^>]*>/i, "")
+    .replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/gi, "");
+  notFound = injectSeoMain(
+    notFound,
+    `<main>
+          <h1>Page not found</h1>
+          <p>That page does not exist. Try browsing recipes or return home.</p>
+          <ul>${NOT_FOUND_LINKS.map((l) => `<li><a href="${l.href}">${escapeHtml(l.label)}</a></li>`).join("")}</ul>
+        </main>`
+  );
+  for (const rootDir of [distDir, publicDir]) writeFileRetry(resolve(rootDir, "404.html"), notFound);
 }
 
 const baseHtml = readFileSync(indexHtmlPath, "utf8");

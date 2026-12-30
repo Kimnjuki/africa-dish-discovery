@@ -48,7 +48,8 @@ RUN npm run build
 FROM nginx:alpine
 
 RUN rm /etc/nginx/conf.d/default.conf
-COPY nginx.conf /etc/nginx/conf.d/default.conf
+# From the builder, so the route map generated during the build is the one served.
+COPY --from=builder /app/nginx.conf /etc/nginx/conf.d/default.conf
 COPY --from=builder /app/dist /usr/share/nginx/html
 # Baked SEO shells outside html/ so a sticky Coolify html volume cannot hide them.
 COPY --from=builder /app/public /usr/share/nginx/seo-root

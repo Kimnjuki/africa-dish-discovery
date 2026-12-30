@@ -236,7 +236,7 @@ function patchPublicHtml() {
   let shortBefore = 0;
   for (const file of files) {
     const path = pathFromFile(file);
-    if (path === "/pantry") continue;
+    if (path === "/pantry" || path === "/404.html") continue;
     if (path.startsWith("/dish/") || path.startsWith("/story/")) continue;
     let html = readFileSync(file, "utf8");
     // Cultural notes are not recipes: padding their description would promise a method.
@@ -515,7 +515,7 @@ let stillShort = 0;
 const shortSamples = [];
 for (const file of walkHtml(publicDir)) {
   const path = pathFromFile(file);
-  if (path === "/pantry") continue;
+  if (path === "/pantry" || path === "/404.html") continue;
   if (path.startsWith("/dish/") || path.startsWith("/story/")) continue;
   const html = readFileSync(file, "utf8");
   if (html.includes("data-lq-cultural-note")) continue;
