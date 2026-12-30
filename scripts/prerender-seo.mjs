@@ -54,6 +54,7 @@ import {
 import { HUB_META, HOME_DESCRIPTION } from "../src/lib/hubMeta.mjs";
 import { collectionSeoDescription, collectionSeoTitle } from "../src/lib/collectionSeo.mjs";
 import { RELATED_LINKS_HEADING, lessonNeighbours, moreBlogPosts, relatedLinks } from "../src/lib/relatedLinks.mjs";
+import { ARTICLE_SCHEMA_ID, articleSchema, blogSchema } from "../src/lib/articleSchema.mjs";
 import { loadTs } from "./lib-load-ts.mjs";
 import { COLLECTION_LINKS, moreCollections } from "../src/lib/collectionLinks.mjs";
 import { nextInRotation, seoTitle } from "../src/lib/seoTitle.mjs";
@@ -183,28 +184,6 @@ function stripKeywords(html) {
   return html.replace(/\s*<meta\s+name="keywords"\s+content="[^"]*"\s*\/?>/i, "");
 }
 
-/** Article node for pages that are read as articles. Dates are left out when we do not know them. */
-function articleSchema({ headline, description, url, image, published, modified, section }) {
-  return {
-    "@context": "https://schema.org",
-    "@type": "Article",
-    headline: String(headline || "").slice(0, 110),
-    description,
-    image: image || `${site}/og-image.jpg`,
-    ...schemaDates({ datePublished: published, dateModified: modified }),
-    ...(section ? { articleSection: section } : {}),
-    author: { "@type": "Organization", name: "LadhaQuest", url: site },
-    publisher: {
-      "@type": "Organization",
-      name: "LadhaQuest",
-      url: site,
-      logo: { "@type": "ImageObject", url: `${site}/pwa-512x512.png` },
-    },
-    mainEntityOfPage: url,
-    url,
-  };
-}
-
 /** Links to neighbouring pages of the same kind. */
 function moreLinksHtml(heading, links) {
   if (!links.length) return "";
@@ -216,10 +195,10 @@ function relatedLinksHtml(path) {
   return moreLinksHtml(RELATED_LINKS_HEADING, relatedLinks(path));
 }
 
-function injectJsonLd(html, data) {
+function injectJsonLd(html, data, id = "") {
   return html.replace(
     "</head>",
-    `<script type="application/ld+json">${JSON.stringify(data)}</script>\n</head>`
+    () => `<script type="application/ld+json"${id ? ` id="${id}"` : ""}>${JSON.stringify(data)}</script>\n</head>`
   );
 }
 
@@ -1247,7 +1226,7 @@ function shellPage(html, { title, description, canonical, h1, path, article = fa
       ...modifiedOn(path),
       isPartOf: { "@type": "WebSite", name: "LadhaQuest", url: site },
     });
-    if (article) out = injectJsonLd(out, articleSchema({ headline: h1, description, url: canonical, published: LEDGER[path]?.datePublished, modified: LEDGER[path]?.dateModified }));
+    if (article) out = injectJsonLd(out, articleSchema({ headline: h1, description, url: canonical, published: LEDGER[path]?.datePublished, modified: LEDGER[path]?.dateModified }), ARTICLE_SCHEMA_ID);
   }
   return out;
 }
@@ -1369,6 +1348,9 @@ function readStaticBlog() {
     publishedAt: post.publishedAt || "",
     updatedAt: post.publishedAt || "",
     author: post.author || "LadhaQuest Team",
+    image: post.image,
+    category: post.category,
+    tags: post.tags,
   }));
 }
 
@@ -1405,17 +1387,11 @@ function publishBlogPost(post, morePosts = []) {
         </main>`
   );
   html = html.replace(/<meta\s+property="og:type"\s+content="[^"]*"\s*\/?>/i, `<meta property="og:type" content="article" />`);
-  html = injectJsonLd(html, {
-    "@context": "https://schema.org",
-    "@type": "BlogPosting",
-    headline: post.title,
-    description,
-    ...schemaDates({ datePublished: published, dateModified: modified }),
-        author: { "@type": "Organization", name: post.author_name || post.author || "LadhaQuest" },
-    publisher: { "@type": "Organization", name: "LadhaQuest", url: site },
-    mainEntityOfPage: canonical,
-    image: post.image_url || `${site}/og-image.jpg`,
-  });
+  html = injectJsonLd(
+    html,
+    blogSchema({ ...post, image: post.image_url || post.image, author: post.author_name || post.author }, { datePublished: published, dateModified: modified }),
+    ARTICLE_SCHEMA_ID
+  );
   publishHtml(`blog/${post.slug}`, html);
 }
 

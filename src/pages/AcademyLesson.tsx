@@ -1,5 +1,6 @@
 import { Link, useParams } from "react-router-dom";
 import Navigation from "@/components/Navigation";
+import { ArticleSchema } from "@/components/seo/ArticleSchema";
 import { UpdatedDate } from "@/components/seo/ContentDates";
 import { RelatedLinks } from "@/components/seo/RelatedLinks";
 import Footer from "@/components/Footer";
@@ -22,6 +23,7 @@ const AcademyLesson = () => {
         description={lesson.summary}
         canonical={`https://www.ladhaquest.com/academy/${lesson.slug}`}
       />
+      <ArticleSchema path={`/academy/${lesson.slug}`} headline={lesson.title} description={lesson.summary} />
       <Navigation />
       <main className="container mx-auto max-w-3xl px-4 pb-16 pt-24 sm:px-6">
         <Breadcrumbs

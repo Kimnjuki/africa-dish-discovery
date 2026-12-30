@@ -1,6 +1,7 @@
 import { Link, useLocation } from "react-router-dom";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
+import { ArticleSchema } from "@/components/seo/ArticleSchema";
 import { UpdatedDate } from "@/components/seo/ContentDates";
 import { PageMeta } from "@/components/seo/PageMeta";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
@@ -25,6 +26,7 @@ const ComparisonGuide = () => {
         canonical={`https://www.ladhaquest.com${guide.path}`}
       />
       <FaqSchema faqs={guide.faqs} idKey={guide.path} />
+      <ArticleSchema path={guide.path} headline={guide.h1} description={guide.description} />
       <Navigation />
       <main className="pt-20 pb-16">
         <div className="container mx-auto max-w-3xl px-4 sm:px-6">

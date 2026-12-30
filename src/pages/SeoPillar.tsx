@@ -3,6 +3,7 @@ import { Link, useLocation } from "react-router-dom";
 import Navigation from "@/components/Navigation";
 import { RelatedLinks } from "@/components/seo/RelatedLinks";
 import Footer from "@/components/Footer";
+import { ArticleSchema } from "@/components/seo/ArticleSchema";
 import { UpdatedDate } from "@/components/seo/ContentDates";
 import { isDatedArticle } from "@/lib/contentDates.mjs";
 import { PageMeta } from "@/components/seo/PageMeta";
@@ -158,6 +159,7 @@ const SeoPillar = () => {
         canonical={`https://www.ladhaquest.com${pillar.path}`}
       />
       <FaqSchema faqs={pillar.faqs} idKey={pillar.path} />
+      {isDatedArticle(pillar.path) && <ArticleSchema path={pillar.path} headline={pillar.h1} description={pillar.description} />}
       <Navigation />
       <main className="pt-20 pb-16">
         <div className="container mx-auto max-w-4xl px-4 sm:px-6">
