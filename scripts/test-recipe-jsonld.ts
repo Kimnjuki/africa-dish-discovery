@@ -2,6 +2,8 @@
  * T20: Lightweight JSON-LD helper tests (no browser).
  */
 import assert from "node:assert/strict";
+import { recipeSchemaPhotos } from "../src/lib/recipeSchemaPhoto.mjs";
+import { recipeBreadcrumbs } from "../src/lib/recipeBreadcrumbs.mjs";
 import { toIsoDuration } from "../src/lib/recipeSchemaTimes.ts";
 import { schemaAggregateRating } from "../src/lib/recipeSchemaPolicy.mjs";
 import {
@@ -40,7 +42,6 @@ assert.deepEqual(
   ),
   [
     "https://www.ladhaquest.com/media/wm/thumb/wikipedia/commons/thumb/3/33/Example.jpg/1280px-Example.jpg",
-    "https://www.ladhaquest.com/og-image.jpg",
   ]
 );
 assert.equal(
@@ -67,6 +68,12 @@ assert.equal(
   ),
   "https://www.ladhaquest.com/media/sb/qfctezxqcomhrasrsvjg/recipe-uploads/x.jpg"
 );
-assert.deepEqual(recipeSchemaImageList(null), ["https://www.ladhaquest.com/og-image.jpg"]);
+assert.deepEqual(recipeSchemaImageList(null), []);
+assert.deepEqual(recipeSchemaImageList("https://www.foodandwine.com/thmb/example.jpg"), []);
+assert.deepEqual(recipeSchemaPhotos({ slug: "x", image_url: "https://images.unsplash.com/photo-1?w=800" }), []);
+assert.deepEqual(recipeSchemaPhotos({ slug: "x", image_url: fromRender[0].replace("/x.jpg", "/recipe-images/illustrations/x.jpg") }), []);
+assert.deepEqual(recipeSchemaPhotos({ slug: "x", image_url: fromRender[0] }), fromRender);
+assert.deepEqual(recipeBreadcrumbs("Kenya", "Chapati").map((c) => c.label), ["Home", "Kenya", "Chapati"]);
+assert.equal(recipeBreadcrumbs("", "Chapati")[1].href, "/recipe-index");
 
 console.log("recipe-jsonld helper tests passed");

@@ -12,6 +12,8 @@ import { resolveRecipeSeo, toCanonicalUrl } from "../src/lib/recipeSeoOverrides.
 import { getRecipeSeoEnrichment } from "../src/lib/recipeSeoEnrichment.mjs";
 import { ATLAS_FAQS, ATLAS_SEO, ATLAS_WINNER_CLUSTERS } from "../src/lib/atlasSeo.mjs";
 import { recipeSchemaImageList, toAbsoluteImageUrl } from "../src/lib/recipeSchemaImages.mjs";
+import { recipeSchemaPhotos } from "../src/lib/recipeSchemaPhoto.mjs";
+import { BREADCRUMB_SCHEMA_ID, breadcrumbSchema, recipeBreadcrumbs } from "../src/lib/recipeBreadcrumbs.mjs";
 import { buildRecipeKeywords } from "../src/lib/recipeSchemaKeywords.mjs";
 import { buildRecipeNutrition } from "../src/lib/recipeSchemaNutrition.mjs";
 import { resolveRecipeTimes, toIsoDuration } from "../src/lib/recipeSchemaTimes.mjs";
@@ -552,6 +554,17 @@ function culturalNoteShell(html, recipe) {
   return out.replace(/<\/body>/i, () => `${initialRecipeScript(row)}\n  </body>`);
 }
 
+/** Hero picture with its credit. Same URL and size as the app requests, so it loads once. */
+function heroHtml(recipe, credit) {
+  const src = recipeImageUrl(recipe.image_url);
+  if (!src || src.endsWith("/placeholder.svg")) return "";
+  const drawn = isRecipeIllustration(recipe);
+  const caption = credit
+    ? `Photo: <a href="${escapeHtml(credit.source)}">${escapeHtml(credit.author)}</a>, <a href="${escapeHtml(credit.licenseUrl)}">${escapeHtml(credit.license)}</a>, via ${escapeHtml(credit.via)} (resized)`
+    : drawn ? escapeHtml(ILLUSTRATION_LABEL) : "";
+  return `<figure><img src="${escapeHtml(src)}" width="1200" height="900" alt="${escapeHtml(drawn ? `Illustration of ${recipe.name}` : recipe.name)}" loading="eager" fetchpriority="high" />${caption ? `<figcaption>${caption}</figcaption>` : ""}</figure>`;
+}
+
 function injectMeta(html, recipeRaw, rating = null, relatedRecipes = []) {
   if (isCulturalNote(recipeRaw)) return culturalNoteShell(html, recipeRaw);
   const recipe = withLocalNames(recipeRaw);
@@ -572,8 +585,10 @@ function injectMeta(html, recipeRaw, rating = null, relatedRecipes = []) {
   // (GSC: "Duplicate, Google chose different canonical than user").
   const publicSlug = canonicalRecipeSlug(recipe.slug);
   const canonical = toCanonicalUrl(`/recipe/${publicSlug}`);
-  const images = recipeSchemaImageList(recipe.image_url, site);
-  const image = images[0] || toAbsoluteImageUrl(null, site);
+  const images = recipeSchemaPhotos({ slug: publicSlug, image_url: recipe.image_url }, site);
+  // Link previews may still use whatever picture the page shows.
+  const image = recipeSchemaImageList(recipe.image_url, site)[0] || toAbsoluteImageUrl(null, site);
+  const crumbs = recipeBreadcrumbs(recipe.country, recipe.name);
   const ingredients = asList(recipe.ingredients).slice(0, 40);
   const steps = asList(recipe.steps).slice(0, 30);
   const times = resolveRecipeTimes(recipe);
@@ -589,10 +604,10 @@ function injectMeta(html, recipeRaw, rating = null, relatedRecipes = []) {
     "@type": "Recipe",
     name: recipeSchemaName(recipe.name, publicSlug),
     description,
-    image: images,
+    ...(images.length ? { image: images } : {}),
     recipeCuisine: recipeCuisineValues(recipe),
     recipeCategory: recipeCategoryValue(recipe.category),
-    recipeYield: `${recipe.servings || 4} servings`,
+    ...(recipe.servings ? { recipeYield: `${recipe.servings} servings` } : {}),
     ...(prepTime ? { prepTime } : {}),
     ...(cookTime ? { cookTime } : {}),
     ...(totalTime ? { totalTime } : {}),
@@ -606,7 +621,7 @@ function injectMeta(html, recipeRaw, rating = null, relatedRecipes = []) {
       text,
       url: `${canonical}#step${i + 1}`,
       // Google recommends image or video on HowToStep; use recipe hero when no step photo.
-      image: image,
+      ...(images.length ? { image: images[0] } : {}),
     })),
     keywords: buildRecipeKeywords(recipe),
     author: { "@type": "Organization", name: "LadhaQuest", url: site },
@@ -630,7 +645,7 @@ function injectMeta(html, recipeRaw, rating = null, relatedRecipes = []) {
     recipeName: schema.name,
     description,
     uploadDate: recipe.created_at,
-    thumbnailFallback: image,
+    thumbnailFallback: images[0],
   });
   if (video) schema.video = video;
 
@@ -687,6 +702,7 @@ function injectMeta(html, recipeRaw, rating = null, relatedRecipes = []) {
   const articleBody = `
     <h1>${escapeHtml(recipe.name)}</h1>
     <p>${escapeHtml(description)}</p>
+    ${heroHtml(recipe, photoCredit)}
     <p><strong>Country:</strong> ${escapeHtml(recipe.country || "Africa")}${
       recipe.category ? ` · <strong>Category:</strong> ${escapeHtml(recipe.category)}` : ""
     }</p>
@@ -727,13 +743,6 @@ function injectMeta(html, recipeRaw, rating = null, relatedRecipes = []) {
         ? `<h2>Kitchen notes</h2><p>${escapeHtml(stripHtml(recipe.safety_notes))}</p>`
         : ""
     }
-    ${
-      photoCredit
-        ? `<p>Photo: <a href="${escapeHtml(photoCredit.source)}">${escapeHtml(photoCredit.author)}</a>, <a href="${escapeHtml(photoCredit.licenseUrl)}">${escapeHtml(photoCredit.license)}</a>, via ${escapeHtml(photoCredit.via)} (resized)</p>`
-        : isRecipeIllustration(recipe)
-          ? `<p>${escapeHtml(ILLUSTRATION_LABEL)}</p>`
-          : ""
-    }
     ${faqBlock}
     ${linkBlock}
     ${relatedLinksHtml(`/recipe/${publicSlug}`)}
@@ -762,6 +771,7 @@ function injectMeta(html, recipeRaw, rating = null, relatedRecipes = []) {
   `;
 
   const recipeMain = `<main>
+          <nav aria-label="Breadcrumb"><ol>${crumbs.map((c) => (c.href ? `<li><a href="${escapeHtml(c.href)}">${escapeHtml(c.label)}</a></li>` : `<li aria-current="page">${escapeHtml(c.label)}</li>`)).join("")}</ol></nav>
           <article itemscope itemtype="https://schema.org/Recipe">
             ${articleBody}
           </article>
@@ -831,6 +841,7 @@ function injectMeta(html, recipeRaw, rating = null, relatedRecipes = []) {
   out = out.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/i, "");
   const schemaScripts = [
     `<script type="application/ld+json" id="recipe-schema-${escapeHtml(recipe.slug || "")}">${JSON.stringify(schema)}</script>`,
+    `<script type="application/ld+json" id="${BREADCRUMB_SCHEMA_ID}">${JSON.stringify(breadcrumbSchema(crumbs, `/recipe/${publicSlug}`))}</script>`,
     `<script type="application/ld+json" id="article-schema">${JSON.stringify(
       articleSchema({
         headline: title,

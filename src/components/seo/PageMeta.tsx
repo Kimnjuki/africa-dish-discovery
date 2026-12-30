@@ -3,6 +3,7 @@ import { toCanonicalUrl } from '@/lib/recipeSeoOverrides';
 import { buildHreflangAlternates } from '@/lib/hreflang';
 import { isDatedArticle } from '@/lib/contentDates.mjs';
 import { ARTICLE_SCHEMA_ID } from '@/lib/articleSchema.mjs';
+import { BREADCRUMB_SCHEMA_ID } from '@/lib/recipeBreadcrumbs.mjs';
 
 interface PageMetaProps {
   title: string;
@@ -101,6 +102,8 @@ export const PageMeta = ({
     const here = window.location.pathname.replace(/\/+$/, '');
     const article = document.getElementById(ARTICLE_SCHEMA_ID);
     if (article && !article.textContent?.includes(`"https://www.ladhaquest.com${here}"`)) article.remove();
+    const trail = document.getElementById(BREADCRUMB_SCHEMA_ID);
+    if (trail && !trail.textContent?.includes(`"https://www.ladhaquest.com${here}#breadcrumb"`)) trail.remove();
     if (!isDatedArticle(here)) {
       document.querySelectorAll('meta[property="article:published_time"], meta[property="article:modified_time"]').forEach((el) => el.remove());
     }

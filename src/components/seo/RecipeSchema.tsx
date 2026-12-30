@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import type { IngredientValue, StepValue } from "@/types/content";
-import { recipeSchemaImageList, toAbsoluteImageUrl } from "@/lib/recipeSchemaImages";
+import { recipeSchemaImageList } from "@/lib/recipeSchemaImages";
+import { recipeSchemaPhotos } from "@/lib/recipeSchemaPhoto.mjs";
 import { buildRecipeKeywords } from "@/lib/recipeSchemaKeywords";
 import { buildRecipeNutrition } from "@/lib/recipeSchemaNutrition";
 import { totalMinutes } from "@/lib/recipe-time";
@@ -108,8 +109,8 @@ export const RecipeSchema = ({
     const totalForSchema =
       recipe.total_time_minutes != null ? totalMinutes(recipe) || times.total : times.total;
 
-    // Absolute multi-size URLs for Google Recipe Gallery CTR (never placeholder.svg).
-    const images = recipeSchemaImageList(recipe.image_url, siteOrigin);
+    // Only a photo of the dish; otherwise the image is left out.
+    const images = recipeSchemaPhotos({ slug: canonicalRecipeSlug(slug), image_url: recipe.image_url }, siteOrigin);
 
     // Use Person when a named human author is available; fall back to Organization.
     // Person is preferred by Google when creator_profiles exist.
@@ -141,7 +142,7 @@ export const RecipeSchema = ({
       "@context": "https://schema.org/",
       "@type": "Recipe",
       name: resolvedName,
-      image: images,
+      image: images.length ? images : undefined,
       author: authorNode,
       publisher: {
         "@type": "Organization",
@@ -158,7 +159,7 @@ export const RecipeSchema = ({
       recipeCategory: recipeCategoryValue(recipe.category),
       keywords: buildRecipeKeywords(recipe),
       ...(alternateName.length ? { alternateName } : {}),
-      recipeYield: `${recipe.servings || 4} servings`,
+      recipeYield: recipe.servings ? `${recipe.servings} servings` : undefined,
       prepTime: toIsoDuration(times.prep),
       cookTime: toIsoDuration(times.cook, { allowZero: times.cookIsZero }),
       totalTime: toIsoDuration(totalForSchema),
@@ -171,10 +172,7 @@ export const RecipeSchema = ({
               step && typeof step === "object"
                 ? (step as { image?: string; image_url?: string })
                 : null;
-            const stepImage = toAbsoluteImageUrl(
-              stepObj?.image || stepObj?.image_url || recipe.image_url,
-              siteOrigin
-            );
+            const stepImage = recipeSchemaImageList(stepObj?.image || stepObj?.image_url, siteOrigin)[0] || images[0];
             // Always emit url — GSC flags missing HowToStep.url as an enrichment issue.
             const stepPath = slug
               ? `/recipe/${slug}`

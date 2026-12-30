@@ -50,13 +50,16 @@ for (const d of readdirSync(recipeRoot, { withFileTypes: true }).filter((x) => x
               ? node.image
               : null;
         const nextImages = recipeSchemaImageList(first);
-        node.image = nextImages;
+        if (nextImages.length) node.image = nextImages;
+        else delete node.image;
 
         if (Array.isArray(node.recipeInstructions)) {
           for (const step of node.recipeInstructions) {
             if (!step || typeof step !== "object") continue;
             if ("image" in step) {
-              step.image = toAbsoluteImageUrl(step.image || nextImages[0]);
+              const [stepImage] = recipeSchemaImageList(step.image);
+              if (stepImage) step.image = stepImage;
+              else delete step.image;
             }
           }
         }

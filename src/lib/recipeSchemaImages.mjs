@@ -10,7 +10,7 @@
  *
  * Those sources are rewritten to same-origin /media/ URLs that nginx
  * proxies without the noindex header. Other Googlebot-blocked publisher
- * hosts still fall back to the site og-image.
+ * hosts fall back to the site og-image for link previews only; Recipe JSON-LD omits them.
  */
 
 const SITE = "https://www.ladhaquest.com";
@@ -137,9 +137,8 @@ export function toAbsoluteImageUrl(url, siteOrigin = SITE) {
 }
 
 /**
- * Build a Gallery-friendly image list: absolute URLs Googlebot can fetch.
- * Unsplash keeps multi-size crops; proxied / Supabase uses a single public URL.
- * Always ends with at least one working URL.
+ * Absolute image URLs Googlebot can fetch, or [] when there is none.
+ * Unsplash keeps multi-size crops; everything else uses a single URL.
  * @param {string|null|undefined} url
  * @param {string} [siteOrigin]
  * @returns {string[]}
@@ -147,6 +146,7 @@ export function toAbsoluteImageUrl(url, siteOrigin = SITE) {
 export function recipeSchemaImageList(url, siteOrigin = SITE) {
   const fallback = `${siteOrigin}/og-image.jpg`;
   const absolute = toAbsoluteImageUrl(url, siteOrigin);
+  if (absolute === fallback || absolute === FALLBACK) return [];
 
   try {
     const u = new URL(absolute);
@@ -168,15 +168,13 @@ export function recipeSchemaImageList(url, siteOrigin = SITE) {
       u.pathname.startsWith("/media/") ||
       u.pathname.includes("/storage/v1/object/public/")
     ) {
-      const primary = `${u.origin}${u.pathname}`;
-      return primary === fallback ? [fallback] : [primary, fallback];
+      return [`${u.origin}${u.pathname}`];
     }
   } catch {
     /* fall through */
   }
 
-  if (absolute === fallback) return [fallback];
-  return [absolute, fallback];
+  return [absolute];
 }
 
 export { SITE as RECIPE_SCHEMA_SITE, FALLBACK as RECIPE_IMAGE_FALLBACK };

@@ -36,7 +36,7 @@ import {
   SOFT404_HARD_NOT_FOUND,
   SOFT404_PATH_REDIRECTS,
 } from "../src/lib/soft404PathRedirects.mjs";
-import { toAbsoluteImageUrl } from "../src/lib/recipeSchemaImages.mjs";
+import { recipeSchemaPhotos } from "../src/lib/recipeSchemaPhoto.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = resolve(__dirname, "..");
@@ -629,9 +629,9 @@ const recipesFile = writeUrlset(
       lastmod: recipeModifiedDate(r),
       changefreq: "weekly",
       priority: "0.8",
-      image: r.image_url
+      image: recipeSchemaPhotos(r, site).length
         ? {
-            loc: toAbsoluteImageUrl(r.image_url, site),
+            loc: recipeSchemaPhotos(r, site)[0],
             title: r.name,
             caption: [r.name, r.country, r.summary].filter(Boolean).join(" — "),
           }
@@ -684,7 +684,7 @@ if (!robots.endsWith("\n")) robots += "\n";
 robots += `Sitemap: ${site}/sitemap.xml\n`;
 writeFileSync(robotsPath, robots.replace(/\n{3,}/g, "\n\n"));
 
-const imageCount = [...uniqueRecipes.values()].filter((r) => absoluteUrl(r.image_url)).length;
+const imageCount = [...uniqueRecipes.values()].filter((r) => recipeSchemaPhotos(r, site).length).length;
 const summary = {
   generatedAt: new Date().toISOString(),
   site,

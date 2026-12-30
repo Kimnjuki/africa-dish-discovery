@@ -7,6 +7,7 @@ import { RelatedLinks } from "@/components/seo/RelatedLinks";
 import Footer from "@/components/Footer";
 import { PageMeta } from "@/components/seo/PageMeta";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
+import { recipeBreadcrumbs } from "@/lib/recipeBreadcrumbs.mjs";
 import { RecipeSchema } from "@/components/seo/RecipeSchema";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -610,12 +611,8 @@ const RecipeDetail = () => {
       <main className="pt-20 pb-28 md:pb-16">
         <div className="mx-auto w-full max-w-6xl px-4 sm:px-6">
           <Breadcrumbs
-            items={[
-              { label: "Home", href: "/" },
-              { label: "Recipes", href: "/recipe-index" },
-              ...(country ? [{ label: country, href: countryPath(country) }] : []),
-              { label: title },
-            ]}
+            items={recipeBreadcrumbs(recipe?.country || country, recipe?.name || title)}
+            path={recipe ? `/recipe/${publicSlug || slug}` : undefined}
           />
           {loading ? (
             <div className="space-y-4"><Skeleton className="h-72 w-full" /><Skeleton className="h-40 w-full" /></div>

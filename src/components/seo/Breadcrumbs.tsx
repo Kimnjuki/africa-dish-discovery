@@ -1,25 +1,19 @@
+import { useEffect } from "react";
 import { Link } from "react-router-dom";
 import { ChevronRight } from "lucide-react";
+import { BREADCRUMB_SCHEMA_ID, breadcrumbSchema } from "@/lib/recipeBreadcrumbs.mjs";
 
 export interface Crumb {
   label: string;
   href?: string;
 }
 
-const SITE = "https://www.ladhaquest.com";
-
-/** Visible breadcrumb trail plus matching BreadcrumbList JSON-LD. */
-export const Breadcrumbs = ({ items }: { items: Crumb[] }) => {
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    itemListElement: items.map((c, i) => ({
-      "@type": "ListItem",
-      position: i + 1,
-      name: c.label,
-      ...(c.href ? { item: `${SITE}${c.href}` } : {}),
-    })),
-  };
+export const Breadcrumbs = ({ items, path }: { items: Crumb[]; path?: string }) => {
+  const jsonLd = breadcrumbSchema(items, path);
+  // This trail replaces the one in the prerendered shell.
+  useEffect(() => {
+    document.getElementById(BREADCRUMB_SCHEMA_ID)?.remove();
+  }, []);
 
   return (
     <>
