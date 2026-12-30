@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link, Navigate, useSearchParams } from "react-router-dom";
 import Navigation from "@/components/Navigation";
+import { RelatedLinks } from "@/components/seo/RelatedLinks";
 import Footer from "@/components/Footer";
 import { PageMeta } from "@/components/seo/PageMeta";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
@@ -677,6 +678,7 @@ const RecipeIndex = () => {
                 </>
               )}
             </section>
+            <RelatedLinks path="/recipe-index" />
           </div>
         </div>
       </main>

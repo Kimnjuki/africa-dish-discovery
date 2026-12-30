@@ -3,6 +3,7 @@ import { Link, useParams } from "react-router-dom";
 import { supabase } from "@/integrations/supabase/client";
 import { CULTURAL_NOTE_SLUG_FILTER } from "@/lib/culturalNotePages.mjs";
 import Navigation from "@/components/Navigation";
+import { RelatedLinks } from "@/components/seo/RelatedLinks";
 import Footer from "@/components/Footer";
 import { PageMeta } from "@/components/seo/PageMeta";
 import { Loader2 } from "lucide-react";
@@ -176,6 +177,7 @@ export default function CollectionPage() {
                 </li>
               ))}
             </ul>
+            <RelatedLinks path={`/collections/${slug}`} />
             <section className="mt-10">
               <h2 className="mb-3 text-lg font-semibold">More collections</h2>
               <ul className="space-y-2">

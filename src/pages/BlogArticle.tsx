@@ -1,9 +1,11 @@
 import { useParams, Link } from "react-router-dom";
 import { ArrowLeft, Clock, User, Calendar, Share2, Bookmark, Tag } from "lucide-react";
 import Navigation from "@/components/Navigation";
+import { RelatedLinks } from "@/components/seo/RelatedLinks";
 import Footer from "@/components/Footer";
 import { PageMeta } from "@/components/seo/PageMeta";
 import { seoTitle } from "@/lib/seoTitle.mjs";
+import { moreBlogPosts } from "@/lib/relatedLinks.mjs";
 import { BlogSchema } from "@/components/blog/BlogSchema";
 import { BlogImagePlaceholder } from "@/components/blog/BlogImagePlaceholder";
 import { Button } from "@/components/ui/button";
@@ -176,10 +178,7 @@ const BlogArticle = () => {
     return elements;
   };
 
-  // Get related posts
-  const relatedPosts = blogPosts
-    .filter((p) => p.id !== post.id && p.category === post.category)
-    .slice(0, 3);
+  const relatedPosts = moreBlogPosts(blogPosts, post.slug);
 
   return (
     <div className="min-h-screen">
@@ -270,6 +269,8 @@ const BlogArticle = () => {
                 {renderContent(post.content)}
               </div>
             </div>
+
+            <RelatedLinks path={`/blog/${post.slug}`} />
 
             <AdSenseSlot className="mx-auto mt-10 max-w-3xl" />
 

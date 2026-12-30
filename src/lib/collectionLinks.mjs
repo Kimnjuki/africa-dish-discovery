@@ -18,6 +18,6 @@ export const COLLECTION_LINKS = [
  * @param {string} slug
  * @param {number} [count]
  */
-export function moreCollections(slug, count = 4) {
+export function moreCollections(slug, count = 3) {
   return nextInRotation(COLLECTION_LINKS, COLLECTION_LINKS.findIndex((c) => c.slug === slug), count);
 }

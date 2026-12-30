@@ -1,10 +1,12 @@
 import { Link, useParams } from "react-router-dom";
 import Navigation from "@/components/Navigation";
+import { RelatedLinks } from "@/components/seo/RelatedLinks";
 import Footer from "@/components/Footer";
 import { PageMeta } from "@/components/seo/PageMeta";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
-import { ACADEMY_LESSONS, getAcademyLesson } from "@/data/academyLessons";
-import { nextInRotation, seoTitle } from "@/lib/seoTitle.mjs";
+import { getAcademyLesson } from "@/data/academyLessons";
+import { seoTitle } from "@/lib/seoTitle.mjs";
+import { lessonNeighbours } from "@/lib/relatedLinks.mjs";
 import NotFound from "@/pages/NotFound";
 
 const AcademyLesson = () => {
@@ -47,13 +49,14 @@ const AcademyLesson = () => {
             ))}
           </ul>
         </section>
+        <RelatedLinks path={`/academy/${lesson.slug}`} />
         <section className="mt-10">
           <h2 className="mb-3 text-lg font-semibold">More lessons</h2>
           <ul className="space-y-2">
-            {nextInRotation(ACADEMY_LESSONS, ACADEMY_LESSONS.indexOf(lesson), 3).map((l) => (
-              <li key={l.slug}>
-                <Link to={`/academy/${l.slug}`} className="text-primary hover:underline">
-                  {l.title}
+            {lessonNeighbours(lesson.slug).map((l) => (
+              <li key={l.href}>
+                <Link to={l.href} className="text-primary hover:underline">
+                  {l.label}
                 </Link>
               </li>
             ))}

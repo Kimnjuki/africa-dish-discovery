@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { useParams, Link, Navigate } from "react-router-dom";
 import { supabase } from "@/integrations/supabase/client";
 import Navigation from "@/components/Navigation";
+import { RelatedLinks } from "@/components/seo/RelatedLinks";
 import Footer from "@/components/Footer";
 import { PageMeta } from "@/components/seo/PageMeta";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
@@ -486,6 +487,7 @@ const CountryRecipes = () => {
             ))}
           </div>
         )}
+        <RelatedLinks path={`/country/${canonicalSlug}`} />
       </main>
       <Footer />
     </div>

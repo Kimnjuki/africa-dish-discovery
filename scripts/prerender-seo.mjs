@@ -53,6 +53,7 @@ import {
 } from "../src/lib/recipeSchemaPolicy.mjs";
 import { HUB_META, HOME_DESCRIPTION } from "../src/lib/hubMeta.mjs";
 import { collectionSeoDescription, collectionSeoTitle } from "../src/lib/collectionSeo.mjs";
+import { RELATED_LINKS_HEADING, lessonNeighbours, moreBlogPosts, relatedLinks } from "../src/lib/relatedLinks.mjs";
 import { loadTs } from "./lib-load-ts.mjs";
 import { COLLECTION_LINKS, moreCollections } from "../src/lib/collectionLinks.mjs";
 import { nextInRotation, seoTitle } from "../src/lib/seoTitle.mjs";
@@ -205,6 +206,10 @@ function moreLinksHtml(heading, links) {
   if (!links.length) return "";
   return `<h2>${escapeHtml(heading)}</h2>
           <ul>${links.map((l) => `<li><a href="${escapeHtml(l.href)}">${escapeHtml(l.label)}</a></li>`).join("")}</ul>`;
+}
+
+function relatedLinksHtml(path) {
+  return moreLinksHtml(RELATED_LINKS_HEADING, relatedLinks(path));
 }
 
 /** Topic hubs written as articles, not recipe listings. */
@@ -751,6 +756,7 @@ function injectMeta(html, recipeRaw, rating = null, relatedRecipes = []) {
     }
     ${faqBlock}
     ${linkBlock}
+    ${relatedLinksHtml(`/recipe/${publicSlug}`)}
     <h2>Keep cooking</h2>
     <ul>
       ${
@@ -1042,7 +1048,7 @@ function countryExploreHubLinks(countrySlug) {
   return links;
 }
 
-function richGuideMain({ h1, intro, directAnswer, sections, faqs, links, canonical, table, recipeLinks }) {
+function richGuideMain({ h1, intro, directAnswer, sections, faqs, links, canonical, table, recipeLinks, path }) {
   const sectionHtml = (sections || [])
     .map((section) => {
       const h2 = section.heading ? `<h2>${escapeHtml(section.heading)}</h2>` : "";
@@ -1082,6 +1088,7 @@ function richGuideMain({ h1, intro, directAnswer, sections, faqs, links, canonic
           ${faqHtml}
           ${recipeHtml}
           ${linkHtml}
+          ${relatedLinksHtml(path)}
         </main>`;
 }
 
@@ -1104,6 +1111,7 @@ function hubMainHtml(path, { h1, description, canonical }) {
       ],
       recipeLinks: pillarFeaturedRecipeLinks.get(key) || [],
       canonical,
+      path: key,
     });
   }
   if (comparison) {
@@ -1389,6 +1397,7 @@ function publishBlogPost(post, morePosts = []) {
             <p>${escapeHtml(post.excerpt || description)}</p>
             <p><strong>Published:</strong> ${escapeHtml(published)} · <a href="/blog">African food blog</a></p>
             ${bodyHtml}
+            ${relatedLinksHtml(`/blog/${post.slug}`)}
             <p><a href="/recipe-index">Browse recipes</a> · <a href="/countries">Country food guides</a></p>
             ${moreLinksHtml("More from the blog", morePosts.map((p) => ({ href: `/blog/${p.slug}`, label: p.title || p.slug })))}
           </article>
@@ -1414,7 +1423,7 @@ function publishSupportingShells() {
   const blogPosts = readStaticBlog().sort((a, b) =>
     String(a.title || a.slug).localeCompare(String(b.title || b.slug))
   );
-  blogPosts.forEach((post, i) => publishBlogPost(post, nextInRotation(blogPosts, i, 4)));
+  blogPosts.forEach((post) => publishBlogPost(post, moreBlogPosts(blogPosts, post.slug)));
   publishHtml(
     "blog",
     injectSeoMain(
@@ -1457,7 +1466,7 @@ function publishSupportingShells() {
         </main>`
     )
   );
-  for (const [lessonIndex, lesson] of lessons.entries()) {
+  for (const lesson of lessons) {
     const related = (lesson.related || [])
       .map((l) => `<li><a href="${escapeHtml(l.href)}">${escapeHtml(l.label)}</a></li>`)
       .join("");
@@ -1481,7 +1490,8 @@ function publishSupportingShells() {
               <li><a href="/academy">Cooking Academy</a></li>
               ${related}
             </ul>
-            ${moreLinksHtml("More lessons", nextInRotation(lessons, lessonIndex, 3).map((l) => ({ href: `/academy/${l.slug}`, label: l.title })))}
+            ${relatedLinksHtml(`/academy/${lesson.slug}`)}
+            ${moreLinksHtml("More lessons", lessonNeighbours(lesson.slug))}
           </article>
         </main>`
     );
@@ -1837,6 +1847,7 @@ if (!url || !key) {
             <li><a href="/collections">Seasonal collections</a></li>
             <li><a href="/blog">Food blog</a></li>
           </ul>
+          ${relatedLinksHtml(`/country/${slug}`)}
         </main>`
       );
       // Replace homepage WebSite JSON-LD with country CollectionPage/ItemList.
@@ -1877,6 +1888,7 @@ if (!url || !key) {
           <h1>Recipes by country</h1>
           <p>Open a food guide for each of the 54 African cuisines on LadhaQuest.</p>
           <ul>${countryIndexLinks}</ul>
+          ${relatedLinksHtml("/countries")}
           ${exploreListHtml(`${site}/countries`)}
         </main>`
       )
@@ -1896,6 +1908,7 @@ if (!url || !key) {
           <p>Browse every published African recipe on LadhaQuest. Each link opens the canonical cookable recipe.</p>
           <p><a href="/countries">Browse by country</a> · <a href="/collections">Seasonal collections</a> · <a href="/blog">Food blog</a></p>
           <ul>${recipeIndexLinks}</ul>
+          ${relatedLinksHtml("/recipe-index")}
         </main>`
       )
     );
@@ -1907,13 +1920,13 @@ if (!url || !key) {
     const blogPosts = [...blogBySlug.values()].sort((a, b) =>
       String(a.title || a.slug).localeCompare(String(b.title || b.slug))
     );
-    for (const [postIndex, post] of blogPosts.entries()) {
+    for (const post of blogPosts) {
       publishBlogPost({
         ...post,
         content: post.content || post.excerpt || post.title,
         publishedAt: post.published_at || post.publishedAt,
         updatedAt: post.updated_at || post.updatedAt,
-      }, nextInRotation(blogPosts, postIndex, 4));
+      }, moreBlogPosts(blogPosts, post.slug));
     }
     publishHtml(
       "blog",
@@ -2028,6 +2041,7 @@ if (!url || !key) {
           <p>${escapeHtml(description)}</p>
           <ul>${recipeLis}</ul>
           <p><a href="/collections">All seasonal collections</a></p>
+          ${relatedLinksHtml(`/collections/${slug}`)}
           ${moreLinksHtml("More collections", moreCollections(slug))}
           ${exploreListHtml(`${site}/collections/${slug}`)}
         </main>`
@@ -2101,6 +2115,7 @@ if (!url || !key) {
           <p>${escapeHtml(description)}</p>
           <ul>${recipeLis}</ul>
           <p><a href="/collections">All collections</a> · <a href="/recipe-index">Recipe index</a></p>
+          ${relatedLinksHtml(`/collections/${col.slug}`)}
           ${moreLinksHtml("More collections", moreCollections(col.slug))}
           ${exploreListHtml(`${site}/collections/${col.slug}`)}
         </main>`

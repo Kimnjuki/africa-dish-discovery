@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import Navigation from "@/components/Navigation";
+import { RelatedLinks } from "@/components/seo/RelatedLinks";
 import Footer from "@/components/Footer";
 import { PageMeta } from "@/components/seo/PageMeta";
 import { HubSeoContent } from "@/components/seo/HubSeoContent";
@@ -139,6 +140,7 @@ const CountriesIndex = () => {
             </section>
           ))
         )}
+        <RelatedLinks path="/countries" className="my-10" />
         <HubSeoContent path="/countries" hideHeading />
       </main>
       <Footer />

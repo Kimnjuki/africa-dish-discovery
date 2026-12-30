@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import Navigation from "@/components/Navigation";
+import { RelatedLinks } from "@/components/seo/RelatedLinks";
 import Footer from "@/components/Footer";
 import { PageMeta } from "@/components/seo/PageMeta";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
@@ -277,6 +278,7 @@ const SeoPillar = () => {
               </div>
             )}
           </section>
+          <RelatedLinks path={pillar.path} className="mb-8" />
         </div>
       </main>
       <Footer />

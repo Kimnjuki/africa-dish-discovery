@@ -1,6 +1,7 @@
 import { useMemo, useState, useEffect } from "react";
 import { Link, useParams } from "react-router-dom";
 import Navigation from "@/components/Navigation";
+import { RelatedLinks } from "@/components/seo/RelatedLinks";
 import Footer from "@/components/Footer";
 import { PageMeta } from "@/components/seo/PageMeta";
 import { moreCollections } from "@/lib/collectionLinks.mjs";
@@ -211,6 +212,7 @@ const SeasonalCollections = () => {
             </li>
           ))}
         </ul>
+        <RelatedLinks path={`/collections/${collection!.slug}`} />
         <section className="mt-10">
           <h2 className="mb-3 text-lg font-semibold">More collections</h2>
           <ul className="space-y-2">
