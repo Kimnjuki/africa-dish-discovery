@@ -62,6 +62,7 @@ import { ARTICLE_PILLARS, schemaDates } from "../src/lib/contentDates.mjs";
 import { readLedger } from "./lib-content-dates.mjs";
 import { NOT_FOUND_DESCRIPTION, NOT_FOUND_LINKS, NOT_FOUND_TITLE } from "../src/lib/notFoundLinks.mjs";
 import { publishGateBlocks } from "../src/lib/publishGate.mjs";
+import { isIndexHeld } from "../src/lib/indexHolds.mjs";
 import { CULTURAL_NOTE_SAFETY, culturalNoteMeta, isCulturalNote } from "../src/lib/culturalNotePages.mjs";
 import { RECIPE_DESC_MAX, clipSeoDescription, recipeSeoDescription } from "../src/lib/seoDescription.mjs";
 
@@ -1418,6 +1419,10 @@ function publishBlogPost(post, morePosts = []) {
   publishHtml(`blog/${post.slug}`, html);
 }
 
+function noindexShell(html) {
+  return html.replace(/<meta\s+name="robots"\s+content="[^"]*"\s*\/?>/i, `<meta name="robots" content="noindex, follow" />`);
+}
+
 function publishSupportingShells() {
   const blogPosts = readStaticBlog().sort((a, b) =>
     String(a.title || a.slug).localeCompare(String(b.title || b.slug))
@@ -1548,6 +1553,26 @@ function publishSupportingShells() {
   );
   publishHtml("passport", passport);
 
+  publishHtml(
+    "pantry",
+    injectSeoMain(
+      noindexShell(
+        shellPage(baseHtml, {
+          title: "Pantry Matcher | Cook From What You Have | LadhaQuest",
+          description: "Add the African ingredients you have and instantly match recipes you can cook now — free to try, no sign-in required. Smart substitutions for diaspora kitchens.",
+          canonical: `${site}/pantry`,
+          h1: "Cook from your pantry",
+          path: "/pantry",
+        })
+      ).replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/gi, ""),
+      `<main>
+          <h1>Cook from your pantry</h1>
+          <p>List the African ingredients you have and match recipes you can make now. Free to try — sign in later to sync across devices.</p>
+          <p><a href="/recipes">Browse recipes</a> · <a href="/auth">Sign in</a> · <a href="/">Home</a></p>
+        </main>`
+    )
+  );
+
   // Served by nginx with status 404 for every unknown URL.
   let notFound = shellPage(baseHtml, {
     title: NOT_FOUND_TITLE,
@@ -1598,16 +1623,9 @@ for (const [path, title, description, h1] of hubs) {
     continue;
   }
   const canonical = path === "recipe-index" ? "__LQ_CANONICAL__" : `${site}/${path}`;
-  publishHtml(
-    path,
-    shellPage(baseHtml, {
-      title,
-      description,
-      canonical,
-      h1,
-      path: `/${path}`,
-    })
-  );
+  const shell = shellPage(baseHtml, { title, description, canonical, h1, path: `/${path}` });
+  // /install is an app utility: the app and nginx already keep it out of search.
+  publishHtml(path, path === "install" ? noindexShell(shell) : shell);
   hubCount++;
 }
 
@@ -1662,7 +1680,8 @@ if (!url || !key) {
     ]);
     const gateBlocked = new Set();
     for (const recipe of recipes) {
-      if (!publishGateBlocks(canonicalRecipeSlug(recipe.slug))) continue;
+      const held = canonicalRecipeSlug(recipe.slug);
+      if (!publishGateBlocks(held) && !isIndexHeld(held)) continue;
       recipe.noindex = true;
       gateBlocked.add(recipe.slug);
     }

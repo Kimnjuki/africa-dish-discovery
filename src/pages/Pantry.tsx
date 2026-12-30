@@ -12,6 +12,7 @@ const Pantry = () => {
         description="Add the African ingredients you have and instantly match recipes you can cook now — free to try, no sign-in required. Smart substitutions for diaspora kitchens."
         keywords="pantry matcher, cook from ingredients, african recipe matching, ingredient substitution, african cooking, meal ideas from pantry"
         canonical="https://www.ladhaquest.com/pantry"
+        noIndex
       />
 
       <Navigation />

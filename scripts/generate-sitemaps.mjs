@@ -23,6 +23,9 @@ import {
 } from "../src/lib/countryCanonical.mjs";
 import { recipeModifiedDate } from "../src/lib/recipeModifiedDate.mjs";
 import { publishGateBlocks } from "../src/lib/publishGate.mjs";
+import { isIndexHeld } from "../src/lib/indexHolds.mjs";
+import { readLedger } from "./lib-content-dates.mjs";
+import { pathOf, reconcileSitemaps, sitemapFilter } from "./lib-sitemap.mjs";
 import { listSeoPillarPaths } from "../src/lib/seoPillars.mjs";
 import { listComparisonGuidePaths } from "../src/lib/comparisonGuides.mjs";
 import {
@@ -39,7 +42,10 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const root = resolve(__dirname, "..");
 const publicDir = resolve(root, "public");
 const site = "https://www.ladhaquest.com";
-const today = new Date().toISOString().slice(0, 10);
+const ledger = readLedger();
+const rejectPath = sitemapFilter();
+/** Every URL written in this run, across all sitemap files. */
+const written = new Set();
 
 /** Paths nginx/app permanently redirect — never advertise these in sitemaps. */
 const REDIRECT_FROM = new Set(
@@ -179,6 +185,7 @@ function scrubCommittedSitemaps() {
     "sitemap-blog.xml",
   ].filter((name) => existsSync(resolve(publicDir, name)));
   writeIndex(indexChildren);
+  reconcileSitemaps();
   console.warn(
     `generate-sitemaps: scrubbed committed sitemaps (index children: ${indexChildren.join(", ")})`
   );
@@ -214,13 +221,13 @@ function mergeStaticPagesIntoCommittedSitemap() {
   for (const path of extras) {
     const loc = `${site}${path}`;
     if (xml.includes(`<loc>${loc}</loc>`)) continue;
+    const day = formatLastmod(ledger[path]?.dateModified);
     xml = xml.replace(
       "</urlset>",
-      `  <url>\n    <loc>${loc}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.85</priority>\n  </url>\n</urlset>`
+      `  <url>\n    <loc>${loc}</loc>\n${day ? `    <lastmod>${day}</lastmod>\n` : ""}    <changefreq>weekly</changefreq>\n    <priority>0.85</priority>\n  </url>\n</urlset>`
     );
     added += 1;
   }
-  xml = xml.replace(/<lastmod>[^<]*<\/lastmod>/g, `<lastmod>${today}</lastmod>`);
   writeFileSync(pagesPath, xml);
   if (added) {
     console.warn(`generate-sitemaps: added ${added} missing static URLs to sitemap-pages.xml`);
@@ -255,10 +262,11 @@ function toCountrySlug(name) {
   return canonicalToCountrySlug(name);
 }
 
+/** "" when no real date is known; <lastmod> is optional. */
 function formatLastmod(value) {
-  if (!value) return today;
+  if (!value) return "";
   const d = new Date(value);
-  if (Number.isNaN(d.getTime())) return today;
+  if (Number.isNaN(d.getTime())) return "";
   return d.toISOString().slice(0, 10);
 }
 
@@ -277,6 +285,10 @@ function clip(value, max = 200) {
 }
 
 function urlEntry({ loc, lastmod, changefreq = "weekly", priority = "0.6", image }) {
+  const path = pathOf(loc);
+  if (written.has(path) || rejectPath(path)) return "";
+  written.add(path);
+  const day = formatLastmod(ledger[path]?.dateModified || lastmod);
   const imageLoc = image ? absoluteUrl(image.loc) : "";
   const imageBlock = imageLoc
     ? `
@@ -287,14 +299,14 @@ function urlEntry({ loc, lastmod, changefreq = "weekly", priority = "0.6", image
     </image:image>`
     : "";
   return `  <url>
-    <loc>${escapeXml(loc.startsWith("http") ? loc : `${site}${loc}`)}</loc>
-    <lastmod>${formatLastmod(lastmod)}</lastmod>
+    <loc>${escapeXml(loc.startsWith("http") ? loc : `${site}${loc}`)}</loc>${day ? `\n    <lastmod>${day}</lastmod>` : ""}
     <changefreq>${changefreq}</changefreq>
     <priority>${priority}</priority>${imageBlock}
   </url>`;
 }
 
-function writeUrlset(filename, entries) {
+function writeUrlset(filename, all) {
+  const entries = all.filter(Boolean);
   const hasImages = entries.some((entry) => entry.includes("<image:image>"));
   const xmlns = hasImages
     ? `xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"`
@@ -315,7 +327,6 @@ ${children
   .map(
     (name) => `  <sitemap>
     <loc>${site}/${name}</loc>
-    <lastmod>${today}</lastmod>
   </sitemap>`
   )
   .join("\n")}
@@ -400,7 +411,7 @@ function readStaticBlogSlugs() {
   const dates = [...src.matchAll(/publishedAt:\s*"([^"]+)"/g)].map((m) => m[1]);
   return slugs.map((slug, i) => ({
     slug,
-    published_at: dates[i] || today,
+    published_at: dates[i] || "",
   }));
 }
 
@@ -540,7 +551,7 @@ for (const r of recipes) {
   // Public URL is ASCII-canonical; accented DB slugs are alias losers (T-A2).
   const publicSlug = canonicalRecipeSlug(r.slug);
   // Drop near-duplicate losers (alias pairs + soft404 recipe redirects).
-  if (RECIPE_EXCLUDE_SLUGS.has(publicSlug) || publishGateBlocks(publicSlug)) {
+  if (RECIPE_EXCLUDE_SLUGS.has(publicSlug) || publishGateBlocks(publicSlug) || isIndexHeld(publicSlug)) {
     excludedAlias += 1;
     continue;
   }
@@ -592,14 +603,18 @@ for (const name of legacyExtra) {
   if (existsSync(p)) unlinkSync(p);
 }
 
-const pagesForSitemap = [...staticPages, ...(collectionPages || [])];
+// Keyed by path: database collections overlap the static list. The first entry wins.
+const pagesForSitemap = [
+  ...[...staticPages, ...(collectionPages || [])]
+    .reduce((map, p) => (map.has(p.path) ? map : map.set(p.path, p)), new Map())
+    .values(),
+];
 
 const pagesFile = writeUrlset(
   "sitemap-pages.xml",
   pagesForSitemap.map((p) =>
     urlEntry({
       loc: p.path,
-      lastmod: today,
       changefreq: p.changefreq,
       priority: p.priority,
     })
@@ -697,7 +712,8 @@ const summary = {
 };
 
 writeFileSync(resolve(publicDir, "sitemap-manifest.json"), JSON.stringify(summary, null, 2));
-console.log(JSON.stringify(summary, null, 2));
+reconcileSitemaps();
+console.log(readFileSync(resolve(publicDir, "sitemap-manifest.json"), "utf8"));
 
 // Guard: never ship redirect losers or empty redirect-class sitemaps.
 const shippedRecipes = readFileSync(resolve(publicDir, "sitemap-recipes.xml"), "utf8");

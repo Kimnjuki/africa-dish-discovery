@@ -16,7 +16,7 @@ const END = "# END_AUTO_SPA_ROUTES";
 /** Dynamic routes whose pages all have prerendered shells, so an unknown slug is a 404. */
 const SHELL_ONLY = ["/recipe/", "/country/", "/dish/", "/story/", "/blog/", "/academy/", "/collections/", "/guides/", "/best/"];
 /** Routes that are personal or account-related without being wrapped in a guard. */
-const PRIVATE = /^\/(auth|admin|shared-meal-plan|offline-recipes|download-my-data|passport|install)(\/|$)/;
+const PRIVATE = /^\/(auth|admin|shared-meal-plan|offline-recipes|download-my-data|passport|install|pantry)(\/|$)/;
 
 export function listSpaRoutes(appSource) {
   const routes = new Map();

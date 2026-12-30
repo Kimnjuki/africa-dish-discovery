@@ -53,6 +53,7 @@ import { toAbsoluteImageUrl } from "@/lib/recipeSchemaImages";
 import { getRecipeSeoEnrichment } from "@/lib/recipeSeoEnrichment";
 import { isAfricanRecipe } from "@/lib/africaFilter";
 import { isCookbookDerived } from "@/lib/content-rights";
+import { isIndexHeld } from "@/lib/indexHolds.mjs";
 import { shouldNoIndexRecipe } from "@/lib/recipe-lifecycle";
 import { publishGateBlocks } from "@/lib/indexGate";
 import { cookMinutes, prepMinutes, totalMinutes } from "@/lib/recipe-time";
@@ -559,6 +560,7 @@ const RecipeDetail = () => {
           // Import artefacts stay reachable but out of the index until renamed.
           isEgyptMinaSlug(slug) ||
           publishGateBlocks(publicSlug || slug) ||
+          isIndexHeld(publicSlug || slug) ||
           shouldNoIndexRecipe(recipe)
         }
       />}

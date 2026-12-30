@@ -22,6 +22,8 @@ import {
   completeRecipeDescription,
   recipeFactsFromShell,
 } from "../src/lib/seoDescription.mjs";
+import { readLedger } from "./lib-content-dates.mjs";
+import { isoDay } from "../src/lib/contentDates.mjs";
 import { countryDisplayName, INDEXABLE_AFRICAN_COUNTRY_SLUGS } from "../src/lib/countryCanonical.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
@@ -385,12 +387,13 @@ function ensureSitemapUrls() {
   let xml = readFileSync(file, "utf8");
   const urls = ["/best", "/cite", ...BEST_LISTS.map((list) => list.path)];
   let added = 0;
+  const ledger = readLedger();
   for (const path of urls) {
     const loc = `${site}${path}`;
     if (xml.includes(`<loc>${loc}</loc>`)) continue;
+    const day = isoDay(ledger[path]?.dateModified);
     const block = `  <url>
-    <loc>${loc}</loc>
-    <lastmod>2026-12-19</lastmod>
+    <loc>${loc}</loc>${day ? `\n    <lastmod>${day}</lastmod>` : ""}
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
