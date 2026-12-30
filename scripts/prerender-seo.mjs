@@ -15,7 +15,7 @@ import { recipeSchemaImageList, toAbsoluteImageUrl } from "../src/lib/recipeSche
 import { buildRecipeKeywords } from "../src/lib/recipeSchemaKeywords.mjs";
 import { buildRecipeNutrition } from "../src/lib/recipeSchemaNutrition.mjs";
 import { resolveRecipeTimes, toIsoDuration } from "../src/lib/recipeSchemaTimes.mjs";
-import { recipePhotoCredit } from "../src/lib/recipePhotoCredits.mjs";
+import { ILLUSTRATION_LABEL, isRecipeIllustration, recipePhotoCredit } from "../src/lib/recipePhotoCredits.mjs";
 import { recipeImageUrl } from "../src/lib/imageUrl.mjs";
 import {
   INITIAL_RECIPE_COLUMNS,
@@ -708,7 +708,9 @@ function injectMeta(html, recipeRaw, rating = null, relatedRecipes = []) {
     ${
       photoCredit
         ? `<p>Photo: <a href="${escapeHtml(photoCredit.source)}">${escapeHtml(photoCredit.author)}</a>, <a href="${escapeHtml(photoCredit.licenseUrl)}">${escapeHtml(photoCredit.license)}</a>, via ${escapeHtml(photoCredit.via)} (resized)</p>`
-        : ""
+        : isRecipeIllustration(recipe)
+          ? `<p>${escapeHtml(ILLUSTRATION_LABEL)}</p>`
+          : ""
     }
     ${faqBlock}
     ${linkBlock}

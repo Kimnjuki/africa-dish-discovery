@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { ChefHat } from "lucide-react";
 import { recipeImageUrl } from "@/lib/imageUrl.mjs";
+import { isRecipeIllustration } from "@/lib/recipePhotoCredits.mjs";
 
 interface RecipeImagePlaceholderProps {
   name?: string;
@@ -80,7 +81,7 @@ const RecipeImagePlaceholder = ({
       <div className={frame}>
         <img
           src={optimized}
-          alt={name || "Recipe"}
+          alt={isRecipeIllustration({ image_url: imageUrl }) ? `Illustration of ${name || "the dish"}` : name || "Recipe"}
           width={width}
           height={height}
           loading={priority ? "eager" : "lazy"}

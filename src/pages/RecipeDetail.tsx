@@ -59,7 +59,7 @@ import {
   recipeStorageSlug,
 } from "@/lib/recipeSlugAliases.mjs";
 import { canonicalizeInternalHref } from "@/lib/publicInternalHref.mjs";
-import { recipePhotoCredit } from "@/lib/recipePhotoCredits.mjs";
+import { ILLUSTRATION_LABEL, isRecipeIllustration, recipePhotoCredit } from "@/lib/recipePhotoCredits.mjs";
 import { readInitialRecipe } from "@/lib/initialRecipe.mjs";
 import { RecipeSeoEnrichmentBlock } from "@/components/seo/RecipeSeoEnrichment";
 import { RecipeDirectAnswer } from "@/components/recipe/RecipeDirectAnswer";
@@ -628,6 +628,9 @@ const RecipeDetail = () => {
                       priority
                     />
                   </div>
+                  {isRecipeIllustration(recipe) && (
+                    <p className="mt-2 text-xs text-muted-foreground">{ILLUSTRATION_LABEL}</p>
+                  )}
                   {photoCredit && (
                     <p className="mt-2 text-xs text-muted-foreground">
                       Photo:{" "}
@@ -762,7 +765,7 @@ const RecipeDetail = () => {
                   </div>
                   <RecipeTrustNotice verificationStatus={recipe.verification_status} isVerifiedAuthentic={recipe.is_verified_authentic} safetyNotes={recipe.safety_notes} itemType={recipe.item_type} className="mt-4" />
                   <RecipeRecordStatus
-                    hasPhoto={Boolean(recipe.image_url)}
+                    hasPhoto={Boolean(recipe.image_url) && !isRecipeIllustration(recipe)}
                     localNameCount={localNames.length}
                     ingredientCount={Array.isArray(recipe.ingredients) ? recipe.ingredients.length : 0}
                     stepCount={steps.length}
