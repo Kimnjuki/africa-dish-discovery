@@ -56,6 +56,7 @@ import { collectionSeoDescription } from "../src/lib/collectionSeo.mjs";
 import { COLLECTION_LINKS, moreCollections } from "../src/lib/collectionLinks.mjs";
 import { nextInRotation, seoTitle } from "../src/lib/seoTitle.mjs";
 import { recipeModifiedDate } from "../src/lib/recipeModifiedDate.mjs";
+import { publishGateBlocks } from "../src/lib/publishGate.mjs";
 import { CULTURAL_NOTE_SAFETY, culturalNoteMeta, isCulturalNote } from "../src/lib/culturalNotePages.mjs";
 import { RECIPE_DESC_MAX, clipSeoDescription, recipeSeoDescription } from "../src/lib/seoDescription.mjs";
 
@@ -1647,6 +1648,12 @@ if (!url || !key) {
       fetchAfricanRecipes(),
       fetchRatingsByRecipeId(),
     ]);
+    const gateBlocked = new Set();
+    for (const recipe of recipes) {
+      if (!publishGateBlocks(canonicalRecipeSlug(recipe.slug))) continue;
+      recipe.noindex = true;
+      gateBlocked.add(recipe.slug);
+    }
     const recipeSlugSet = new Set(
       recipes
         .flatMap((r) => [r.slug, canonicalRecipeSlug(r.slug)])
@@ -2073,6 +2080,7 @@ if (!url || !key) {
                 (r) =>
                   r?.slug &&
                   r.noindex !== true &&
+                  !gateBlocked.has(r.slug) &&
                   !HARD_NOT_FOUND_RECIPE_SLUGS.has(canonicalRecipeSlug(r.slug))
               )
               .sort((a, b) => String(a.name || a.slug).localeCompare(String(b.name || b.slug)))

@@ -51,6 +51,7 @@ import { getRecipeSeoEnrichment } from "@/lib/recipeSeoEnrichment";
 import { isAfricanRecipe } from "@/lib/africaFilter";
 import { isCookbookDerived } from "@/lib/content-rights";
 import { shouldNoIndexRecipe } from "@/lib/recipe-lifecycle";
+import { publishGateBlocks } from "@/lib/indexGate";
 import { cookMinutes, prepMinutes, totalMinutes } from "@/lib/recipe-time";
 import {
   canonicalRecipeSlug,
@@ -554,6 +555,7 @@ const RecipeDetail = () => {
           (Boolean(recipe) && !african) ||
           // Import artefacts stay reachable but out of the index until renamed.
           isEgyptMinaSlug(slug) ||
+          publishGateBlocks(publicSlug || slug) ||
           shouldNoIndexRecipe(recipe)
         }
       />}

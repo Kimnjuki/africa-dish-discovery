@@ -3,6 +3,15 @@
  * Used by admin upload paths and as a checklist for editorial publish.
  */
 
+// The content-quality gate lives in plain JS so the build scripts can run the same rules.
+export {
+  evaluatePublishGate,
+  publishGateBlocks,
+  PUBLISH_GATE_ENFORCED,
+  PUBLISH_GATE_RULES,
+  SIMPLE_RECIPE_EXCEPTIONS,
+} from "./publishGate.mjs";
+
 const IMPORT_ARTEFACT_SUFFIXES = ["-egypt-mina", "-mina"] as const;
 
 export type IndexGateInput = {

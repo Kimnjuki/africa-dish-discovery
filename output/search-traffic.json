@@ -1,0 +1,552 @@
+{
+ "sources": [
+  "Google Search Console 2026-11-25 to 2026-12-01: all pages with clicks, top pages by impressions",
+  "Bing Webmaster 2026-12-11 to 2026-12-25"
+ ],
+ "pages": {
+  "/recipe/samak-singari-egypt-mina": {
+   "clicks": 1,
+   "impressions": 1
+  },
+  "/recipe/lengangale-botswana": {
+   "clicks": 1,
+   "impressions": 5
+  },
+  "/recipe/scandinavian-baked-salmon-with-dill-and-skyr-sauce": {
+   "clicks": 1,
+   "impressions": 8
+  },
+  "/recipe/zumita-libya": {
+   "clicks": 1,
+   "impressions": 16
+  },
+  "/recipe/potbrood-namibia": {
+   "clicks": 1,
+   "impressions": 17
+  },
+  "/recipe/djouka-mali": {
+   "clicks": 1,
+   "impressions": 21
+  },
+  "/recipe/koba-akondro-madagascar": {
+   "clicks": 1,
+   "impressions": 25
+  },
+  "/recipe/sauce-feuille-guinée-guinea": {
+   "clicks": 1,
+   "impressions": 25
+  },
+  "/recipe/pãozinho-mozambique": {
+   "clicks": 1,
+   "impressions": 27
+  },
+  "/dish/abala-nigeria": {
+   "clicks": 1,
+   "impressions": 33
+  },
+  "/recipe/katapa-zambia": {
+   "clicks": 1,
+   "impressions": 157
+  },
+  "/recipe/feseekh-egypt": {
+   "clicks": 1,
+   "impressions": 262
+  },
+  "/recipe/egyptian-tarb": {
+   "clicks": 0,
+   "impressions": 341
+  },
+  "/recipe/gurasa-sudan": {
+   "clicks": 0,
+   "impressions": 136
+  },
+  "/recipe/injera": {
+   "clicks": 0,
+   "impressions": 101
+  },
+  "/country/nigeria": {
+   "clicks": 0,
+   "impressions": 108
+  },
+  "/dish/isijingi-south-africa": {
+   "clicks": 0,
+   "impressions": 95
+  },
+  "/country/ghana": {
+   "clicks": 0,
+   "impressions": 87
+  },
+  "/recipe/burukutu-nigeria": {
+   "clicks": 0,
+   "impressions": 78
+  },
+  "/recipe/aseeda-sudan": {
+   "clicks": 0,
+   "impressions": 78
+  },
+  "/recipe/jollof-rice-liberian": {
+   "clicks": 0,
+   "impressions": 76
+  },
+  "/recipe/matangara-namibia": {
+   "clicks": 0,
+   "impressions": 67
+  },
+  "/recipe/dombolo-steamed-south-africa": {
+   "clicks": 0,
+   "impressions": 67
+  },
+  "/dish/lumanda-zambia": {
+   "clicks": 0,
+   "impressions": 65
+  },
+  "/recipe/tente-zambia": {
+   "clicks": 0,
+   "impressions": 65
+  },
+  "/recipe/derere-zimbabwe": {
+   "clicks": 0,
+   "impressions": 60
+  },
+  "/recipe/fruta-pão-assada-sao-tome-and-principe": {
+   "clicks": 0,
+   "impressions": 55
+  },
+  "/recipe/bonbon-coco-madagascar": {
+   "clicks": 0,
+   "impressions": 51
+  },
+  "/blog": {
+   "clicks": 0,
+   "impressions": 50
+  },
+  "/recipe/classic-beef-hawawshi": {
+   "clicks": 0,
+   "impressions": 49
+  },
+  "/recipe/mosutlhane-botswana": {
+   "clicks": 0,
+   "impressions": 44
+  },
+  "/atlas": {
+   "clicks": 0,
+   "impressions": 44
+  },
+  "/recipe/pilau-tanzania": {
+   "clicks": 0,
+   "impressions": 44
+  },
+  "/recipe/urojo-tanzania": {
+   "clicks": 0,
+   "impressions": 39
+  },
+  "/dish/bonongwe-malawi": {
+   "clicks": 0,
+   "impressions": 19
+  },
+  "/dish/cacana-com-amendoim-mozambique": {
+   "clicks": 0,
+   "impressions": 14
+  },
+  "/dish/suwa-eritrea": {
+   "clicks": 0,
+   "impressions": 13
+  },
+  "/dish/injera-pizza-ethiopian": {
+   "clicks": 0,
+   "impressions": 11
+  },
+  "/dish/alouda-mauritius": {
+   "clicks": 0,
+   "impressions": 11
+  },
+  "/dish/ugali-kenya": {
+   "clicks": 0,
+   "impressions": 10
+  },
+  "/dish/satini-reken-seychelles": {
+   "clicks": 0,
+   "impressions": 9
+  },
+  "/dish/baked-feta-pasta": {
+   "clicks": 0,
+   "impressions": 8
+  },
+  "/dish/abacha-african-salad-nigeria": {
+   "clicks": 0,
+   "impressions": 8
+  },
+  "/dish/isidudu-south-africa": {
+   "clicks": 0,
+   "impressions": 7
+  },
+  "/dish/ayib-ethiopia": {
+   "clicks": 0,
+   "impressions": 7
+  },
+  "/dish/garri-nigeria": {
+   "clicks": 0,
+   "impressions": 6
+  },
+  "/recipe/fufu-drc": {
+   "clicks": 0,
+   "impressions": 8
+  },
+  "/recipe/baasto-somalia": {
+   "clicks": 0,
+   "impressions": 4
+  },
+  "/recipe/ranonpango-madagascar": {
+   "clicks": 0,
+   "impressions": 5
+  },
+  "/recipe/poulet-bicyclette-burkina-faso": {
+   "clicks": 0,
+   "impressions": 5
+  },
+  "/recipe/sfinz": {
+   "clicks": 0,
+   "impressions": 4
+  },
+  "/recipe/fah-fah-djibouti": {
+   "clicks": 0,
+   "impressions": 2
+  },
+  "/recipe/ad-m-soup-togo": {
+   "clicks": 0,
+   "impressions": 2
+  },
+  "/recipe/mullah-roab-sudan": {
+   "clicks": 0,
+   "impressions": 2
+  },
+  "/recipe/chakchouka-algeria": {
+   "clicks": 0,
+   "impressions": 2
+  },
+  "/recipe/gateau-piment-mauritius": {
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/recipe/eba-nigeria": {
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/recipe/kalembula-zambia": {
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/recipe/fouti-guinea": {
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/recipe/sukuma-wiki-kenyan-collards": {
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/recipe/areesh-cheese-with-nigella": {
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/recipe/queen-cake-uganda": {
+   "clicks": 2,
+   "impressions": 2
+  },
+  "/recipe/sambusa-somalia": {
+   "clicks": 0,
+   "impressions": 8
+  },
+  "/recipe/tsebhi-derho-eritrea": {
+   "clicks": 0,
+   "impressions": 8
+  },
+  "/recipe/kissangua-angola": {
+   "clicks": 0,
+   "impressions": 4
+  },
+  "/recipe/brochettes-burkina-faso": {
+   "clicks": 0,
+   "impressions": 4
+  },
+  "/recipe/stuffed-pigeon-hamam-mahshi": {
+   "clicks": 0,
+   "impressions": 7
+  },
+  "/recipe/chigumu-malawi": {
+   "clicks": 0,
+   "impressions": 3
+  },
+  "/recipe/pepe-soup-nigeria": {
+   "clicks": 0,
+   "impressions": 3
+  },
+  "/recipe/kunu-aya-nigeria": {
+   "clicks": 0,
+   "impressions": 3
+  },
+  "/recipe/d-gu-mali": {
+   "clicks": 0,
+   "impressions": 2
+  },
+  "/recipe/lumanda-zambia": {
+   "clicks": 0,
+   "impressions": 3
+  },
+  "/recipe/sambos-madagascar": {
+   "clicks": 0,
+   "impressions": 2
+  },
+  "/recipe/chakery-senegal": {
+   "clicks": 0,
+   "impressions": 2
+  },
+  "/recipe/mahshi-kromb": {
+   "clicks": 0,
+   "impressions": 4
+  },
+  "/recipe/puff-puff-cm": {
+   "clicks": 0,
+   "impressions": 2
+  },
+  "/kenyan-recipes": {
+   "clicks": 0,
+   "impressions": 2
+  },
+  "/recipe/futali-malawi": {
+   "clicks": 0,
+   "impressions": 2
+  },
+  "/recipe/mullah-bamia-sudan": {
+   "clicks": 0,
+   "impressions": 2
+  },
+  "/recipe/xalwo-somalia": {
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/recipe/caril-de-caracois-mozambique": {
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/recipe/cabidela-de-galinha-angola": {
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/recipe/hodzeko-zimbabwe": {
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/recipe/boo-stew-uganda": {
+   "clicks": 0,
+   "impressions": 3
+  },
+  "/recipe/ladob-banann-seychelles": {
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/country/burkina-faso": {
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/": {
+   "clicks": 0,
+   "impressions": 2
+  },
+  "/recipe/bushera-uganda": {
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/recipe/miyan-kubewa-nigeria": {
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/recipe/zaatar-cured-salmon": {
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/recipe/t-burkina-faso": {
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/recipe/egga-egyptian-frittata": {
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/recipe/shiro-wot-ethiopia": {
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/recipe/plantain-porridge-nigeria": {
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/recipe/kwanga-drc": {
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/recipe/kicha-fit-fit-eritrea": {
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/recipe/walkie-talkies-chicken-feet-south-africa": {
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/recipe/sayadeya-rice": {
+   "clicks": 1,
+   "impressions": 5
+  },
+  "/recipe/kop-south-sudan": {
+   "clicks": 1,
+   "impressions": 2
+  },
+  "/recipe/skopo-south-africa": {
+   "clicks": 1,
+   "impressions": 1
+  },
+  "/recipe/bambucha-equatorial-guinea": {
+   "clicks": 0,
+   "impressions": 7
+  },
+  "/recipe/gomen-ethiopia": {
+   "clicks": 0,
+   "impressions": 5
+  },
+  "/recipe/bouillie-chad": {
+   "clicks": 0,
+   "impressions": 4
+  },
+  "/recipe/chibwabwa-zambia": {
+   "clicks": 0,
+   "impressions": 3
+  },
+  "/recipe/banku-ghana": {
+   "clicks": 0,
+   "impressions": 2
+  },
+  "/recipe/ingoho-luhya-chicken-kenya": {
+   "clicks": 0,
+   "impressions": 2
+  },
+  "/recipe/zvinyenze-zimbabwe": {
+   "clicks": 0,
+   "impressions": 2
+  },
+  "/recipe/poulet-nyembwe-gabon": {
+   "clicks": 0,
+   "impressions": 2
+  },
+  "/recipe/ifisashi-zambian-greens-peanut": {
+   "clicks": 0,
+   "impressions": 2
+  },
+  "/recipe/kinche-ethiopia": {
+   "clicks": 0,
+   "impressions": 2
+  },
+  "/recipe/egyptian-lentil-rice": {
+   "clicks": 0,
+   "impressions": 2
+  },
+  "/recipe/mahshi-cromb-egypt": {
+   "clicks": 0,
+   "impressions": 2
+  },
+  "/recipe/sopa-de-pescado-bata-equatorial-guinea": {
+   "clicks": 0,
+   "impressions": 2
+  },
+  "/recipe/ladob-savoury-seychelles": {
+   "clicks": 0,
+   "impressions": 2
+  },
+  "/recipe/baladi-bread": {
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/recipe/beef-stew-ugali-kenya": {
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/recipe/hssoua": {
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/recipe/cuscuz-de-milho-cape-verde": {
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/recipe/shiro-wat-ethiopia": {
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/recipe/ewa-agoyin-nigeria": {
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/recipe/walwal-south-sudan": {
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/recipe/benachin-gambia": {
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/recipe/konkonte-groundnut-soup": {
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/recipe/sabaayad-somalia": {
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/recipe/p-te-togo-togo": {
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/recipe/lamb-shank-fatteh": {
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/recipe/makayabu-drc": {
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/recipe/okok-cameroon": {
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/recipe/zomi-stew-ghana": {
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/recipe/gaat-eritrea": {
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/recipe/kaak-warka": {
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/recipe/bouye-juice-senegal": {
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/recipe/incwancwa-eswatini-fermented": {
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/recipe/cafe-touba-senegal": {
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/recipe/ogi-nigeria": {
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/recipe/catatos-angola": {
+   "clicks": 0,
+   "impressions": 1
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+  "indexable_recipes": 1301,
+  "traffic_data": true,
+  "failures": {
+    "few_ingredients": 86,
+    "no_named_source": 829,
+    "missing_quantities": 67,
+    "stock_or_wrong_image": 420,
+    "few_steps": 8,
+    "outline_method": 7,
+    "generic_method": 3
+  },
+  "actions": {
+    "noindex_until_rewritten": 105,
+    "keep_and_fix_first": 11,
+    "noindex_until_sourced_or_rephotographed": 851,
+    "review_as_simple_exception": 60,
+    "keep": 274
+  },
+  "content_only": {
+    "fail": 165,
+    "pass": 1136
+  },
+  "rewrite_batches": 5
+}

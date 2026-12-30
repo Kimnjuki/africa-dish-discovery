@@ -22,6 +22,7 @@ import {
   toCountrySlug as canonicalToCountrySlug,
 } from "../src/lib/countryCanonical.mjs";
 import { recipeModifiedDate } from "../src/lib/recipeModifiedDate.mjs";
+import { publishGateBlocks } from "../src/lib/publishGate.mjs";
 import { listSeoPillarPaths } from "../src/lib/seoPillars.mjs";
 import { listComparisonGuidePaths } from "../src/lib/comparisonGuides.mjs";
 import {
@@ -539,7 +540,7 @@ for (const r of recipes) {
   // Public URL is ASCII-canonical; accented DB slugs are alias losers (T-A2).
   const publicSlug = canonicalRecipeSlug(r.slug);
   // Drop near-duplicate losers (alias pairs + soft404 recipe redirects).
-  if (RECIPE_EXCLUDE_SLUGS.has(publicSlug)) {
+  if (RECIPE_EXCLUDE_SLUGS.has(publicSlug) || publishGateBlocks(publicSlug)) {
     excludedAlias += 1;
     continue;
   }
