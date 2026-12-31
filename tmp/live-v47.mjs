@@ -1,8 +1,0 @@
-import { readFileSync, writeFileSync } from "node:fs";
-const S = "https://www.ladhaquest.com"; const get = async (p) => { const r = await fetch(S + p, { redirect: "manual", headers: { "User-Agent": "Mozilla/5.0 (compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)", "Cache-Control": "no-cache" } }); return { s: r.status, h: await r.text() }; };
-const end = Date.now() + 60000 * Number(process.argv[2] || 60); let live = false;
-while (Date.now() < end) { try { const x = await get("/recipe/kofta-seneya"); live = x.s === 200 && x.h.includes("Illustration made with AI"); } catch {} if (live) break; await new Promise((r) => setTimeout(r, 30000)); }
-console.log("deployed", live, new Date().toISOString()); if (!live) process.exit(1);
-const slugs = JSON.parse(readFileSync("tmp/v47-slugs.json", "utf8")); const map = readFileSync("public/sitemap-recipes.xml", "utf8"); const ok = [], bad = []; const q = slugs.map((s) => `${S}/recipe/${s.normalize("NFD").replace(/[\u0300-\u036f]/g, "")}`).filter((u) => map.includes(`<loc>${u}</loc>`)); console.log("in sitemap", q.length, "of", slugs.length);
-await Promise.all(Array.from({ length: 6 }, async () => { while (q.length) { const u = q.pop(); try { const x = await get(u.slice(S.length)); const img = x.h.match(/https:\/\/www\.ladhaquest\.com\/media\/sb\/[^"]+recipe-images\/(commons|illustrations)\/[^"]+/); let good = x.s === 200 && /<p>(Photo:|Illustration made with AI)/.test(x.h) && img; if (good) { const r = await fetch(img[0], { method: "HEAD" }); good = r.ok; } (good ? ok : bad).push(u); } catch { bad.push(u); } } }));
-console.log("live ok", ok.length, "bad", bad); writeFileSync("output/indexnow-photos-2026-12-30.txt", ok.join("\n") + "\n");

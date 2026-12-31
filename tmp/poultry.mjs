@@ -1,5 +1,0 @@
-﻿import { readdirSync, readFileSync } from "node:fs";
-const dir = "scripts/data/thin-recipes/"; const blocks = readdirSync(dir).flatMap((f) => readFileSync(dir + f, "utf8").replace(/\r/g, "").split(/^# /m).slice(1).map((b) => ({ f, slug: b.split("\n")[0].trim(), b })));
-const want = "bicycle-chicken-ouaga-burkina-faso, akoho-sy-sakay-madagascar, domoda-peanut-stew-gambia, ambrevades-au-curry-comoros, poulet-à-la-vanille-comorien-comoros, canja-de-galinha-cape-verde, dalo-togo, doce-de-andu-sao-tome-and-principe, poulet-braise-republic-of-the-congo, poulet-à-la-moambé-centrafricain-central-african-republic, doro-wat-ethiopia".split(", ");
-for (const s of want) { const x = blocks.find((y) => y.slug === s); console.log(`\n${x.f} ${s}`); for (const l of x.b.split("\n")) if (/chicken|fowl|poultry|bird|pieces|joint/i.test(l)) console.log("  ", l); }
-for (const s of ["kofta-gillis", "nunu-nigeria", "fish-chermoula-morocco", "estofado-de-antelope-equatorial-guinea", "nkisi-nigeria"]) { const x = blocks.find((y) => y.slug === s); console.log("\n" + x.b); }

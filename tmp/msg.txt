@@ -1,1 +1,0 @@
-Fail the build when a page links to a redirected URL

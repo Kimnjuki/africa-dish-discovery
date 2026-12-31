@@ -1,2 +1,0 @@
-import{j as i}from"./vendor-query-MByuQNLU.js";import{C as n}from"./dishCookingFromRecipe-Cebw4BOq.js";import{r as t}from"./resolveCookSession-pe3hZ8K8.js";const u=({recipe:s,isOpen:r,onClose:o})=>{if(!r||!s)return null;const e=t(s);return e?i.jsx(n,{recipeName:e.recipeName,steps:e.steps,ingredients:e.ingredients,equipment:e.equipment,prepTasks:e.prepTasks,baseServings:e.baseServings,country:e.country,recipeId:e.recipeId,dishId:e.dishId,regionId:e.regionId,onClose:()=>o()}):null};export{u as C};
-//# sourceMappingURL=CookingPopup-Dk6USrez.js.map

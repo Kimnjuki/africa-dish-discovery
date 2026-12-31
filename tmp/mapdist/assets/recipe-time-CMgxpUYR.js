@@ -1,2 +1,0 @@
-function u(t){if(t==null||Number.isNaN(Number(t)))return null;const n=Math.round(Number(t));return n<0?null:n}function e(t){return t?u(t.prep_time_minutes??t.prep_time):null}function i(t){return t?u(t.cook_time_minutes??t.cook_time):null}function r(t){return t?t.total_time_minutes!=null&&!Number.isNaN(Number(t.total_time_minutes))?Math.max(0,Math.round(Number(t.total_time_minutes))):(e(t)||0)+(i(t)||0):0}export{i as c,e as p,r as t};
-//# sourceMappingURL=recipe-time-CMgxpUYR.js.map

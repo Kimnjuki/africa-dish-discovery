@@ -1,8 +1,0 @@
-Fix Egypt photos and the issues from the 28 December Ahrefs crawl
-
-- Add seven matching, credited photos to Egyptian recipes and host ten that loaded from Wikimedia
-- Shorten long page titles between words
-- Link blog posts, lessons, collections, rankings and diaspora guides to each other
-- Lead each recipe on to the next ones from its country instead of always the same six
-- Add Article schema to recipes, guides and lessons
-- Date recipe pages by when their text last changed, in schema and sitemap

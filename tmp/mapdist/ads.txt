@@ -1,3 +1,0 @@
-# LadhaQuest ads.txt (IAB Authorized Digital Sellers)
-# https://www.ladhaquest.com/ads.txt
-google.com, pub-1213461321881454, DIRECT, f08c47fec0942fa0

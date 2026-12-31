@@ -1,2 +1,0 @@
-function n(e){return!e||typeof e!="object"?!1:e.code==="23505"}function a(e,t){if(!n(e)){if(e&&typeof e=="object"&&"message"in e){const s=e.message;if(s)return s}return t}const i=String(e.message||"").toLowerCase();return i.includes("favorite")?"Already in favorites":i.includes("review")?"You already reviewed this recipe":i.includes("badge")?"You already have this badge":i.includes("stamp")||i.includes("passport")?"Stamp already earned for this dish":t}export{n as i,a as u};
-//# sourceMappingURL=uniqueConstraint-Bfm5emCO.js.map

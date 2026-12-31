@@ -1,8 +1,0 @@
-﻿import { readFileSync } from "node:fs";
-const R = JSON.parse(readFileSync("tmp/recipes-full.json","utf8")).filter(r=>!r.noindex), M=new Map(R.map(r=>[r.slug,r]));
-const t=(i)=>{ if(typeof i==="string") return i.trim(); const d=String(i.display||i.display_text||i.raw_text||"").trim(); if(d) return d; return [i.quantity??i.amount??"",i.unit,i.name||i.ingredient||i.item].filter(Boolean).join(" ").trim()+(i.notes?` (${i.notes})`:""); };
-for(const s of "umm-ali-sudani-sudan geskroeide-vis-south-africa umngqusho-samp-beans-south-africa zambezi-bream-namibia citronnade-tunisia makayabu-drc fatta-sudaniyya-sudan kicha-fit-fit-eritrea ndagala-burundi capitaine-brais-mali riz-palme-guinea spaghetti-au-soumbala-burkina-faso skopo-south-africa rishta-libiya-libya gbegiri-soup-benin egga-egyptian-frittata nkisi-nigeria neri-senegal ofe-onugbu-nigeria djagacida-cape-verde tej-ethiopia suwa-eritrea shorbat-adas-sudani-sudan jollof-rice-nigeria romazava-madagascar".split(" ")) console.log(s,"|",M.get(s).ingredients.map(t).join("; "));
-const q=(s)=>/\d|[½¼¾⅓⅔]/.test(s); const no=(r)=>r.ingredients.filter(i=>!q(t(i))&&!/taste|salt|pepper|garnish|serv|water/i.test(t(i))).length;
-console.log("\nno amount on any ingredient:",R.filter(r=>r.ingredients.every(i=>!q(t(i)))).length," at least half without:",R.filter(r=>no(r)>=r.ingredients.length/2).length);
-const N=R.filter(r=>r.calories==null); const ok=N.filter(r=>no(r)<=1); console.log("no nutrition",N.length,"usable amounts",ok.length); console.log(ok.map(r=>`${r.slug} (${r.servings}): ${r.ingredients.map(t).join("; ")}`).join("\n"));
-console.log("\nNOT usable:",N.filter(r=>no(r)>1).map(r=>r.slug).join(" "));

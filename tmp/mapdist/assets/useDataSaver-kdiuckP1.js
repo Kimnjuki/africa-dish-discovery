@@ -1,2 +1,0 @@
-import{r as s}from"./vendor-icons-tMSgg5R6.js";import{aQ as r,aR as v}from"./index-BnSLSrPY.js";function S(){const[n,a]=s.useState(()=>typeof window<"u"?r():!1);return s.useEffect(()=>{const e=()=>a(r()),t=o=>{const d=o.detail;a(!!d)};return window.addEventListener("storage",e),window.addEventListener("ladhaquest:data-saver",t),()=>{window.removeEventListener("storage",e),window.removeEventListener("ladhaquest:data-saver",t)}},[]),{dataSaver:n,setDataSaver:e=>{v(e),a(e)}}}export{S as u};
-//# sourceMappingURL=useDataSaver-kdiuckP1.js.map

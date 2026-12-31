@@ -1,2 +1,0 @@
-import{s as o}from"./index-BnSLSrPY.js";import{i as a,u as t}from"./uniqueConstraint-Bfm5emCO.js";import"./vendor-query-MByuQNLU.js";import"./vendor-icons-tMSgg5R6.js";import"./vendor-react-Cd0dP-fd.js";import"./vendor-supabase-DOj1SJtT.js";async function c(e){const i=e.collectionName??"",{error:r}=await o.from("favorites").insert({user_id:e.userId,recipe_id:e.recipeId,collection_name:i});return r?a(r)?{ok:!0,already:!0}:{ok:!1,message:t(r,"Failed to add to favorites")}:{ok:!0,already:!1}}export{c as addFavorite};
-//# sourceMappingURL=favorites-CvCAXfXZ.js.map
