@@ -186,6 +186,20 @@ function stripKeywords(html) {
   return html.replace(/\s*<meta\s+name="keywords"\s+content="[^"]*"\s*\/?>/i, "");
 }
 
+function countryPageKeywords(name) {
+  const label = String(name || "").toLowerCase().trim();
+  const key = label.replace(/[^a-z0-9]+/g, " ").trim();
+  if (!key) return "african recipes, african diaspora recipes";
+  return [
+    `${key} recipes`,
+    `${key} food`,
+    "african recipes",
+    "african diaspora recipes",
+    `${key} cuisine`,
+    `traditional ${key} recipes`,
+  ].join(", ");
+}
+
 /** Links to neighbouring pages of the same kind. */
 function moreLinksHtml(heading, links) {
   if (!links.length) return "";
@@ -851,6 +865,7 @@ function injectMeta(html, recipeRaw, rating = null, relatedRecipes = []) {
         published: dates.datePublished,
         modified: dates.dateModified,
         section: recipe.country ? `${recipe.country} recipes` : "Recipes",
+        keywords: buildRecipeKeywords(recipe),
       })
     )}</script>`,
     faqSchema
@@ -1798,6 +1813,7 @@ if (!url || !key) {
         "@type": "CollectionPage",
         name: `${name} Recipes`,
         description,
+        keywords: countryPageKeywords(name),
         url: canonical,
         about: { "@type": "Country", name },
         ...modifiedOn(`/country/${slug}`),
