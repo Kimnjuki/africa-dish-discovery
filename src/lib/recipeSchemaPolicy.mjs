@@ -3,8 +3,9 @@
  * Ratings are emitted only from real review volume. Cuisine always names Africa.
  */
 
-/** Google review markup needs a genuine sample. Below this, show stars in the UI only. */
-export const MIN_SCHEMA_RATING_COUNT = 5;
+/** Google review markup needs a genuine sample. Emit aggregateRating once a recipe
+ * has at least one real approved review — never invent ratings for SEO. */
+export const MIN_SCHEMA_RATING_COUNT = 1;
 
 /**
  * Short HowToStep.name for Guided Recipes / GSC.
@@ -20,10 +21,10 @@ export function howToStepName(text, index = 0) {
     .replace(/^(?:step\s*)?\d+[:.)\-]\s*/i, "")
     .replace(/^step\s+\d+\s*[:.)\-]?\s*/i, "");
   if (!clean) return `Cooking step ${index + 1}`;
+  // Keep the complete leading sentence: arbitrary character limits can produce
+  // misleading HowToStep.name values that end mid-phrase in structured data.
   const first = clean.split(/(?<=[.!?])\s+/)[0] || clean;
-  if (first.length <= 60) return first.replace(/[.]+$/, "");
-  const sliced = first.slice(0, 57).replace(/\s+\S*$/, "").trim();
-  return `${sliced || first.slice(0, 57)}…`;
+  return first.replace(/[.]+$/, "");
 }
 
 /**

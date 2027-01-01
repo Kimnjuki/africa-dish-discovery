@@ -5,7 +5,7 @@ import assert from "node:assert/strict";
 import { recipeSchemaPhotos } from "../src/lib/recipeSchemaPhoto.mjs";
 import { recipeBreadcrumbs } from "../src/lib/recipeBreadcrumbs.mjs";
 import { toIsoDuration } from "../src/lib/recipeSchemaTimes.ts";
-import { schemaAggregateRating } from "../src/lib/recipeSchemaPolicy.mjs";
+import { howToStepName, schemaAggregateRating } from "../src/lib/recipeSchemaPolicy.mjs";
 import {
   recipeSchemaImageList,
   toAbsoluteImageUrl,
@@ -16,12 +16,25 @@ assert.equal(toIsoDuration(90), "PT90M");
 assert.equal(toIsoDuration(0, { allowZero: true }), "PT0M");
 assert.equal(toIsoDuration(null), undefined);
 
+assert.equal(
+  howToStepName("Bring a wide pan of water to a boil with a good pinch of salt, a pinch of sugar, and a knob of butter."),
+  "Bring a wide pan of water to a boil with a good pinch of salt, a pinch of sugar, and a knob of butter"
+);
+assert.equal(
+  howToStepName("Add the asparagus and cook for 5-10 minutes, depending on thickness, until tender-crisp."),
+  "Add the asparagus and cook for 5-10 minutes, depending on thickness, until tender-crisp"
+);
+
 assert.equal(schemaAggregateRating(null), null);
 assert.equal(schemaAggregateRating({ average: 4.5, count: 0 }), null);
 assert.equal(schemaAggregateRating({ average: 0, count: 5 }), null);
 
 const ok = schemaAggregateRating({ average: 4.2, count: 12 });
 assert.ok(ok && (ok as { "@type": string })["@type"] === "AggregateRating");
+
+// A single real review is still a real review — emit aggregateRating for it.
+const one = schemaAggregateRating({ average: 4.5, count: 1 });
+assert.ok(one && (one as { "@type": string })["@type"] === "AggregateRating");
 
 // Googlebot cannot fetch Wikimedia (403) and cannot index Supabase objects
 // (`X-Robots-Tag: none`). Recipe.image must emit same-origin /media/ URLs
